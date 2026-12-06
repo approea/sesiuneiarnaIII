@@ -4673,7 +4673,7 @@ window.PLATFORMA = {
    "lipseste": [
     "Capitolele de examen din Braniște",
     "Foundoulis, volumul 3",
-    "Materia scrisă pe capitole"
+    "Modulele pentru capitolele de după primul (izvoarele, cultul, clerul, calendarul și anul bisericesc)"
    ],
    "resurse": [
     {
@@ -4872,6 +4872,136 @@ window.PLATFORMA = {
       "Timpul veșnic. Importanța apei. Sărbătoarea corturilor.",
       "13 ianuarie"
      ]
+    ]
+   },
+   "materie": {
+    "sursa": "Module scrise direct din Pr. Prof. Ene Braniște, „Liturgica generală”, volumul I, capitol cu capitol, în ordinea temelor de seminar. Deocamdată este scris capitolul I (p. 23–32). Nu înlocuiesc manualul.",
+    "capitole": [
+     {
+      "titlu": "1. Liturgica, disciplină teologică",
+      "intro": "Credincioșii nu îi cer preotului întâi să fie orator sau administrator. Îi cer să slujească bine. De aceea Liturgica nu este o materie între altele: este materia meseriei tale.",
+      "retine": "Liturgica este studiul metodic al cultului divin public al Bisericii Ortodoxe. Preotul este întâi de toate sfințitor, și numai un slujitor care înțelege ce face scapă de rutină.",
+      "ob": [
+       "să dai definiția Liturgicii și a cultului",
+       "să arăți împărțirea, locul în Teologie și metodele ei",
+       "să explici de ce este necesară preotului"
+      ],
+      "puncte": [
+       "Definiția Liturgicii: disciplina Teologiei practice care se ocupă cu studiul metodic și sistematic al cultului divin public al Bisericii creștine ortodoxe. Obiectul ei este cultul.",
+       "Definiția cultului: totalitatea actelor, formelor și rânduielilor întrebuințate de Biserică, prin care ea cinstește pe Dumnezeu și pe sfinți și prin care împărtășește credincioșilor harul sfințitor.",
+       "De unde vine numele: nu de la „cult”, ci de la „liturghie”. Azi liturghia este slujba în care se sfințesc Darurile și se împărtășesc credincioșii. În Biserica veche cuvântul însemna toate actele de cult și săvârșirea lor, adică ce numim azi cult și slujire sfințitoare; cu acest înțeles larg se folosește încă în teologia apuseană.",
+       "Numele este îndreptățit și altfel: Sfânta Liturghie este cea mai însemnată slujbă, centrul și inima cultului ortodox.",
+       "Ce studiază: tot ce ține de cultul Bisericii Ortodoxe: originea, istoria și evoluția lui, legile și principiile lui, formele și rânduielile din trecut și de azi, tâlcuirea lui. Este o disciplină teoretică, o „teorie a practicii liturgice”.",
+       "Cu ce nu se confundă: cu Tipicul, care arată doar rânduiala slujbelor de azi, și cu Practica liturgică sau Ritualul (germ. Rubrikenlehre), care îi învață pe viitorii clerici săvârșirea corectă a ceremonialului.",
+       "Liturgica generală (teoretică): un capitol introductiv despre Liturgică ca disciplină; teoria cultului (ființa, originea, evoluția, scopurile și factorii lui); apoi condițiile din afară ale cultului: persoanele liturgice, timpurile liturgice (anul bisericesc), locașurile de cult (arhitectura și pictura), obiectele de cult și formele de exprimare ale cultului.",
+       "Liturgica specială (practică): studiul amănunțit al slujbelor de azi: istoria lor, rânduiala și tâlcuirea lor istorică, doctrinară și simbolică. Pe scurt: Liturgica generală arată esența și principiile cultului, cea specială istoria, descrierea și explicarea slujbelor.",
+       "Liturgica comparată: disciplină mai nouă, dezvoltată deocamdată în Apus, care studiază deopotrivă cultul tuturor confesiunilor: elementele comune, deosebirile, înrudirile și înrâuririle. Manualul dă scurte informații despre cultul Bisericilor Orientale necalcedoniene, al Bisericii Romano-Catolice și al protestanților, cât este nevoie pentru înțelegerea cultului ortodox și pentru dialogul ecumenic.",
+       "Imnografia (Imnologia): disciplină mai nouă, desprinsă din Liturgică și, în parte, din Patrologie; studiază poezia religioasă creștină, imnele folosite în cult.",
+       "Vechimea: scrieri despre cult există de la începutul literaturii creștine, dar ca disciplină aparte, expusă metodic, Liturgica este relativ nouă: de la sfârșitul secolului al XVIII-lea și începutul celui de-al XIX-lea.",
+       "Locul în Teologie: în secția practică, alături de Catehetică, Omiletică, Dreptul bisericesc și Pastorală. Liturgica privește funcția sfințitoare a preoției; Catehetica și Omiletica pe cea învățătorească; Pastorala și Dreptul bisericesc pe cea de conducere. În Apus a fost tratată și ca ramură a Teologiei pastorale.",
+       "Legătura cu Dreptul canonic: multe canoane privesc chestiuni liturgice, iar unele capitole sunt comune, ca cel despre ierarhie, tratate însă din unghiuri diferite.",
+       "Legătura cu Dogmatica și Morala: este cea mai strânsă, fiindcă formele cultului pun în lucrare învățături dogmatice și reguli de viață. Exemplu: Sfintele Taine. Dogmatica le tratează ca învățătură de credință; Morala, după efectele lor în viața religioasă; Liturgica, drept unități ale cultului, cu rânduiala săvârșirii lor.",
+       "Discipline ajutătoare: Istoria bisericească universală (istoria cultului); Arheologia creștină (locașuri și obiecte vechi, rămășițe greu de înțeles în cultul de azi); Istoria artei religioase (arhitectură, pictură, sculptură, poezie, muzică); Istoria religiilor (originea unor rituri comune și altor religii: obiceiuri de sărbători, cultul morților).",
+       "Formula lui Suitbert Bäumer: Hristos este Învățător, Arhiereu și Împărat, iar Biserica are o întreită lucrare. Știința despre Ecclesia docens et credens este Dogmatica; despre Ecclesia orans et sanctificans, Liturgica; despre Ecclesia regens et gubernans, Dreptul canonic și Pastorala.",
+       "Patru metode: descriptivă sau expozitivă, cea principală, fiindcă întâi se descrie cultul de azi; istorică, fiindcă formele de azi nu se înțeleg fără originea lor, cercetată în izvoare și descoperiri arheologice; comparativă, pentru asemănări și deosebiri între confesiuni; speculativ-teologică, atunci când se caută ideile dogmatice și simbolice exprimate în cult.",
+       "De ce este însemnată: din întâietatea slujirii sfințitoare față de celelalte două. Credincioșii vor de la preot întâi mijlocirea harului și văd în el întâi un săvârșitor al cultului, abia apoi un învățător și un conducător. Preotul trebuie să fie întâi „bun bisericaș”.",
+       "Ce îi trebuie unui bun slujitor: vocație și dragoste pentru slujire, însușiri firești (voce, înfățișare, ureche muzicală), evlavie sinceră și o pregătire liturgică temeinică.",
+       "Întâiul folos, pentru slujitor: îl ajută să săvârșească exact și conștiincios rânduielile și să le pătrundă sensul. Cine știe de ce face un lucru slujește cu râvnă și este ferit de rutină și de săvârșirea mașinală, formalistă.",
+       "Al doilea folos, pentru învățător: îl ajută la cateheza mistagogică, adică la introducerea credincioșilor în tainele cultului, ca să se închine „în duh și în adevăr” (Ioan 4, 24) și să fie feriți de formalism, bigotism și superstiții. Credincioșii vor putea răspunde și obiecțiilor neoprotestante, îndreptate mai ales împotriva cultului.",
+       "Al treilea folos, pentru răspunzătorul de cult în parohie: dreptul de a supraveghea cultul și de a hotărî în materie de cult îl are Sfântul Sinod, dar nu îl poate exercita fără preoți.",
+       "Probleme care se ivesc: deosebiri de tipic care cer uniformizare; rituri vechi care ies din uz, ca ectenia pentru catehumeni; forme noi care se răspândesc, ca miruitul de la sfârșitul Liturghiei, generalizat în Muntenia și Oltenia, dar rar sau necunoscut în restul Patriarhiei.",
+       "Cine poate hotărî drept: numai cel care cunoaște legile cultului, istoria și tâlcuirea slujbelor și criteriile teologice, istorico-simbolice și practice după care se judecă formele noi. De aceea preotul de parohie trebuie să aibă măcar un minimum de cunoștințe: el îndrumă viața religioasă, semnalează neregulile și aplică hotărârile autorității bisericești."
+      ],
+      "extra": [
+       "Bibliografia capitolului, pe scurt: Pr. Petre Vintilescu, „Principiile și ființa cultului creștin-ortodox” (București, 1940); Pr. Vasile Mitrofanovici, „Liturgica Bisericii Ortodoxe” (Cernăuți, 1929); A. Baumstark, „Liturgie comparée”; A.-G. Martimort, „L’Église en prière”; M. Righetti, „Manuale di storia liturgica”; A. Raes, „Introductio in liturgiam orientalem”; Pr. Nicolae Necula, în „Studii Teologice” (1981)."
+      ],
+      "termeni": [
+       [
+        "Liturgică",
+        "Studiul metodic și sistematic al cultului divin public al Bisericii Ortodoxe."
+       ],
+       [
+        "cult",
+        "Actele, formele și rânduielile prin care Biserica Îl cinstește pe Dumnezeu și împărtășește harul."
+       ],
+       [
+        "Tipic",
+        "Expunerea rânduielilor slujbelor de azi; nu se confundă cu Liturgica."
+       ],
+       [
+        "Liturgica generală / specială",
+        "Esența și principiile cultului / istoria, descrierea și explicarea slujbelor."
+       ],
+       [
+        "Liturgica comparată",
+        "Studiul cultului tuturor confesiunilor, cu asemănările și deosebirile lor."
+       ],
+       [
+        "Imnografie",
+        "Studiul imnelor folosite în cult."
+       ],
+       [
+        "cateheză mistagogică",
+        "Introducerea credincioșilor în tainele cultului, prin predici și cateheze."
+       ],
+       [
+        "Ecclesia orans et sanctificans",
+        "Biserica rugătoare și sfințitoare: obiectul Liturgicii, după Bäumer."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care este definiția Liturgicii și care a cultului?",
+        "Liturgica: disciplina Teologiei practice care studiază metodic și sistematic cultul divin public al Bisericii Ortodoxe. Cultul: totalitatea actelor, formelor și rânduielilor prin care Biserica cinstește pe Dumnezeu și pe sfinți și împărtășește harul sfințitor."
+       ],
+       [
+        "Care sunt cele patru metode ale Liturgicii?",
+        "Descriptivă (expozitivă), istorică, comparativă și speculativ-teologică."
+       ],
+       [
+        "De ce îi este necesară Liturgica preotului?",
+        "Ca slujitor, ca să săvârșească exact și cu înțelegere; ca învățător, pentru cateheza mistagogică; ca răspunzător de aplicarea rânduielilor de cult în parohie."
+       ]
+      ],
+      "test": [
+       [
+        "Numele „Liturgică” vine de la cuvântul:",
+        [
+         "cult",
+         "liturghie",
+         "tipic"
+        ],
+        1
+       ],
+       [
+        "Ca disciplină aparte, Liturgica datează de la:",
+        [
+         "sfârșitul secolului al XVIII-lea",
+         "Sinodul I Ecumenic",
+         "secolul al XX-lea"
+        ],
+        0
+       ],
+       [
+        "Rânduiala slujbelor de azi este expusă de:",
+        [
+         "Imnografie",
+         "Liturgica comparată",
+         "Tipic"
+        ],
+        2
+       ],
+       [
+        "Miruitul de la sfârșitul Liturghiei este generalizat în:",
+        [
+         "Muntenia și Oltenia",
+         "Moldova",
+         "Transilvania"
+        ],
+        0
+       ]
+      ]
+     }
     ]
    }
   },
@@ -5312,7 +5442,8 @@ window.PLATFORMA = {
    "grup": "Materia scrisă pe capitole",
    "puncte": [
     "Scrisă: Dogmatică, Morală, Istoria religiilor.",
-    "De scris: Liturgică, Muzică (teoria glasurilor), Apologetică, Drept canonic, Pedagogie digitală.",
+    "În lucru: Liturgică (scris capitolul I din Braniște).",
+    "De scris: Muzică (teoria glasurilor), Apologetică, Drept canonic, Pedagogie digitală.",
     "Nu se pot scrie până nu apar cursurile: Catehetică, Spiritualitate."
    ]
   }
