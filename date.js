@@ -4673,7 +4673,7 @@ window.PLATFORMA = {
    "lipseste": [
     "Capitolele de examen din Braniște",
     "Foundoulis, volumul 3",
-    "Modulele pentru părțile următoare: cultul, clerul, calendarul și anul bisericesc"
+    "Modulele pentru restul temelor: scopurile, originea, istoria și trăsăturile cultului, clerul, calendarul și anul bisericesc"
    ],
    "resurse": [
     {
@@ -4875,7 +4875,7 @@ window.PLATFORMA = {
     ]
    },
    "materie": {
-    "sursa": "Module scrise direct din Pr. Prof. Ene Braniște, „Liturgica generală”, volumul I, capitol cu capitol, în ordinea temelor de seminar. Deocamdată sunt scrise capitolele I–V din partea întâi (p. 23–66). Nu înlocuiesc manualul.",
+    "sursa": "Module scrise direct din Pr. Prof. Ene Braniște, „Liturgica generală”, volumul I, capitol cu capitol, în ordinea temelor de seminar. Deocamdată sunt scrise paginile 23–92: partea întâi și primele trei capitole despre cult. Nu înlocuiesc manualul.",
     "capitole": [
      {
       "titlu": "1. Liturgica, disciplină teologică",
@@ -5138,6 +5138,275 @@ window.PLATFORMA = {
          "Veniamin Costache",
          "Nifon",
          "Melchisedec Ștefănescu"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "3. Cultul religios: definiție și feluri",
+      "intro": "Omul nu poate iubi în tăcere la nesfârșit. Ce simte cere să fie spus, cântat, făcut cu mâinile. De aici se naște cultul. Tot de aici vin și cele două boli ale lui: simțirea fără formă și forma fără simțire.",
+      "retine": "Cultul este orice act religios care îl pune pe om în legătură cu Dumnezeu: cinstire din partea omului, sfințire din partea lui Dumnezeu. Cultul întreg este intern și extern deodată. Liturgica studiază cultul public, care se deosebește de cel particular prin patru lucruri: slujitori, timp, loc și tipic.",
+      "ob": [
+       "să definești cultul și să arăți de unde vine cuvântul",
+       "să deosebești cultul intern de cel extern și cultul public de cel particular",
+       "să explici legătura dintre religie și cult"
+      ],
+      "puncte": [
+       "Cuvântul „cult”: vine din latină, de la supinul cultum al verbului colo, colere: a cultiva, a îngriji, a respecta, a adora. În antichitate, deos colere însemna atât respectul și teama față de zei, cât și ceremoniile prin care erau cinstiți.",
+       "Definiția: în creștinism, cultul este orice formă sau act religios menit să-l pună pe om în legătură cu Dumnezeu. Are două laturi: exprimă cinstirea lui Dumnezeu și mijlocește sfințirea omului, adică împărtășirea harului.",
+       "Esența cultului: sentimentul că stăm în fața lui Dumnezeu și că intrăm în legătură cu El prin chemarea numelui Său, prin rugăciune sau prin alte mijloace.",
+       "Latura omenească: cultul este o urmare firească a sentimentului religios și este cuprins în însăși noțiunea de religie. Omul îi cinstește în chip firesc pe cei mai mari și le mulțumește binefăcătorilor; cu atât mai mult simte îndemnul de a cinsti Ființa supremă.",
+       "Rădăcina cultului: conștiința măreției, atotputerniciei și desăvârșirii lui Dumnezeu, față de micimea și slăbiciunea noastră. Din ea decurge o atitudine de supunere, care se arată în forme de cinstire și de adorare.",
+       "Cultul intern: cinstirea care rămâne în suflet sau ia doar forme lăuntrice: evlavie, virtuți, contemplație, meditație. Se mai numește subiectiv sau teologic. Este individual și nevăzut.",
+       "Cultul extern: sentimentul religios cere în chip firesc să se arate în forme văzute: acte religioase, rituri. Numai așa cultul este complet, fiindcă omul este suflet și trup deodată.",
+       "Cultul este, prin ființa lui, ritual. Odată ajuns extern, capătă și caracter social: formele lui pot fi aceleași pentru mai mulți oameni, care alcătuiesc astfel o comunitate religioasă.",
+       "Legătura dintre fond și formă: trebuie să fie strânsă și neîntreruptă, ca între rădăcina copacului și coroana lui. Cultul intern este ca o sămânță sănătoasă: încolțește și iese la suprafață.",
+       "Prima boală, simțire fără formă: cultul intern lipsit de forme externe se atrofiază și moare. Iar când formele sunt înăbușite, viața religioasă degenerează în misticism exagerat, fanatism sau pietism gol.",
+       "A doua boală, formă fără simțire: formele externe lipsite de evlavie, de conștiință și de cultură religioasă devin ritualism, formalism, bigotism. Se îndeplinesc mecanic, din tradiție, deprindere sau neștiință. Așa sunt multe rituri magice ale popoarelor primitive.",
+       "Cultul adevărat și întreg: cult intern și cult extern laolaltă, adică simțire religioasă exprimată în acte de cult.",
+       "După cine îl practică: cult particular (individual, personal), practicat de fiecare în parte, și cult public (social, colectiv), practicat de o comunitate unită prin aceeași credință și aceleași forme. Acesta din urmă este cultul oficial al Bisericii, obiectul Liturgicii.",
+       "Deosebirea întâi, slujitorii: cultul public se săvârșește prin mijlocirea clerului, a persoanelor sfințite anume și învestite cu putere harică. Cultul particular nu are niciun mijlocitor între credincios și Dumnezeu.",
+       "Deosebirea a doua, timpul: cultul public are zile și ceasuri hotărâte dinainte, obligatorii pentru obște. Cel particular se poate face oricând.",
+       "Deosebirea a treia, locul: cultul public se săvârșește de regulă în biserică. Rugăciunea particulară se poate face oriunde.",
+       "Deosebirea a patra, tipicul: cultul public urmează rânduieli și formule fixe, consfințite de Biserică și scrise în cărțile de slujbă. În cel particular domnesc spontaneitatea, inspirația de moment și nota personală.",
+       "Evlavia populară: din cultul particular se nasc forme care, din creații personale, se răspândesc și pot fi primite în cultul public. Condițiile: să fie conforme cu învățătura Bisericii, să aibă claritate și putere de expresie și să răspundă unor nevoi religioase reale și generale.",
+       "Cele două nu se exclud, ci se întregesc: omul este ființă individuală și socială deodată. Viața religioasă deplină cere un echilibru între îndatoririle cultului public și nevoile evlaviei personale.",
+       "Întâietatea cultului public: în Ortodoxie, ca și în catolicism, accentul cade pe rugăciunea liturgică, fiindcă participarea la ea este necesară pentru mântuire.",
+       "Ce ne învață rugăciunea liturgică: rugăciunea personală este mânată de nevoile clipei; cea liturgică depășește particularismul și egoismul și cultivă conștiința sobornicității. Ne învață să ne rugăm și pentru alții și adevărul că nu ne mântuim singuri, ci numai în comunitate.",
+       "Religie și cult: sfera religiei este mai largă. Religia cuprinde dogma (concepția despre Dumnezeu), morala și disciplina (regulile de viață și de organizare) și cultul (formele legăturii cu Dumnezeu). Cultul este o parte a religiei, legată de ea ca partea de întreg.",
+       "Cultul izvorăște din doctrină: orice formă de cult exprimă un sentiment religios și un anumit fel de a ni-L închipui pe Dumnezeu. De aceea cultul fiecărei religii și confesiuni poartă pecetea învățăturii ei.",
+       "Dovada din istoria religiilor: riturile merg de la cruzime până la jertfa de sine. Unde temeiul era frica, zeii aveau chipuri înfricoșătoare, ca la fenicieni și la vechii slavi. Zeități setoase de sânge, ca Baal-Melkart în Fenicia și Cartagina, erau cinstite prin arderea copiilor în statuia încinsă a zeului (asemănător la vechii mexicani).",
+       "Culte imorale: religiile antropomorfice și misterele naturiste au dus la rituri în care desfrâul era îndatorire rituală: cultul zeiței Iștar la babilonieni, al Afroditei din Corint, al lui Dionysos; manualul îl pune aici și pe Mithra.",
+       "Înăuntrul creștinismului: fiecare confesiune are un modus orandi propriu, potrivit dogmei ei. Ortodoxia, romano-catolicismul și protestantismul se deosebesc și prin cult. De aceea, în vorbirea obișnuită, „cult” ajunge să însemne confesiune: cultul mozaic, cultul protestant, cultul baptist.",
+       "În Ortodoxie legătura se vede cel mai bine: dogma și-a găsit expresia în formele cultului, mai ales în imnografia bizantină (canoane, tropare, condace, stihiri), o adevărată enciclopedie teologică în versuri.",
+       "Mărturia textelor răsăritene: când protestantismul a atacat dogmele și cultul catolic, Roma a găsit cele mai bune arme în textele liturgice răsăritene, pline de mărturii despre prefacerea Darurilor și despre rostul Tainelor. Așa au apărut colecțiile lui Assemani, Renaudot și Goar.",
+       "Cultul, parte a Sfintei Tradiții: este elementul cel mai reprezentativ al unei confesiuni. În Ortodoxie, practica Bisericii, Liturghia și viața ei mistică sunt izvoare fundamentale ale Adevărului."
+      ],
+      "termeni": [
+       [
+        "cult",
+        "Orice act religios care îl pune pe om în legătură cu Dumnezeu: cinstire și sfințire."
+       ],
+       [
+        "colo, colere",
+        "Verbul latin din care vine „cult”: a cultiva, a îngriji, a respecta, a adora."
+       ],
+       [
+        "cult intern",
+        "Cinstirea rămasă în suflet: evlavie, virtuți, contemplație."
+       ],
+       [
+        "cult extern",
+        "Simțirea religioasă arătată în acte și rituri văzute."
+       ],
+       [
+        "cult public",
+        "Cultul oficial al Bisericii, cu slujitori, timp, loc și tipic."
+       ],
+       [
+        "cult particular",
+        "Rugăciunea personală, liberă de rânduieli obligatorii."
+       ],
+       [
+        "formalism",
+        "Forme de cult îndeplinite mecanic, fără simțire lăuntrică."
+       ],
+       [
+        "modus orandi",
+        "Felul de a se ruga propriu fiecărei confesiuni."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce se întâmplă când cultul intern și cel extern se despart?",
+        "Fără forme externe, cultul intern se atrofiază sau degenerează în misticism exagerat, fanatism, pietism gol. Fără fond lăuntric, formele devin ritualism, formalism, bigotism."
+       ],
+       [
+        "Prin ce se deosebește cultul public de cel particular?",
+        "Prin patru lucruri: se săvârșește prin cler, la timpuri hotărâte, de regulă în biserică și după un tipic fix."
+       ],
+       [
+        "De ce are cultul public întâietate în Ortodoxie?",
+        "Fiindcă participarea la rugăciunea liturgică este necesară pentru mântuire; ea depășește egoismul, cultivă conștiința sobornicității și ne învață că ne mântuim numai în comunitate."
+       ]
+      ],
+      "test": [
+       [
+        "Cuvântul „cult” vine din:",
+        [
+         "greacă",
+         "latină",
+         "slavonă"
+        ],
+        1
+       ],
+       [
+        "Formele de cult fără simțire lăuntrică duc la:",
+        [
+         "formalism",
+         "pietism",
+         "misticism exagerat"
+        ],
+        0
+       ],
+       [
+        "Cultul intern lipsit de forme externe:",
+        [
+         "este cel desăvârșit",
+         "se atrofiază sau degenerează",
+         "devine cult public"
+        ],
+        1
+       ],
+       [
+        "Enciclopedia teologică în versuri a Ortodoxiei este:",
+        [
+         "Tipicul",
+         "imnografia bizantină",
+         "Pidalionul"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "4. Factorii cultului: Dumnezeu și omul",
+      "intro": "Cui ne închinăm și cine se închină? Răspunsul creștin răstoarnă lumea veche: nu mai stă un rob în fața unui stăpân, ci un fiu în fața Tatălui. Tot cultul ortodox pornește de la Dumnezeu și se întoarce la El, chiar și atunci când sărutăm o icoană.",
+      "retine": "Subiectul cultului public este Biserica; obiectul lui este Sfânta Treime. Raportul dintre ei este de filiație, întemeiat pe iubire. Lui Dumnezeu I se cuvine adorare (latrie), sfinților venerare (dulie), Maicii Domnului preacinstire (hiperdulie).",
+      "ob": [
+       "să numești subiectul și obiectul cultului",
+       "să arăți cum este cinstită fiecare Persoană a Sfintei Treimi",
+       "să deosebești adorarea de venerare și să enumeri obiectivele secundare ale cultului"
+      ],
+      "puncte": [
+       "Cei doi factori: Dumnezeu este obiectul cultului, Cel către care se îndreaptă cinstirea; omul este subiectul, cel de la care ea pornește.",
+       "Subiectul cultului: omul singur este subiect doar al cultului particular. În cultul public, subiectul adevărat este Biserica, obștea credincioșilor uniți prin credință, organizare, viață religioasă și aceleași rituri. Ea se roagă și primește harul prin sfințiții slujitori.",
+       "Obiectul cultului: Drepții Vechiului Testament Îl adorau pe Dumnezeu în unitatea firii Sale. Cultul creștin, aflat pe o treaptă mai înaltă a revelației, Îl cinstește în unitatea ființei și, mai ales, în treimea Persoanelor, fiecare cu rolul ei în iconomia mântuirii.",
+       "Dumnezeu-Tatăl: Lui I se adresează în general rugăciunile, ca Născător al Fiului și Purcezător al Duhului, Ziditor și Proniator, Stăpân, Părinte al tuturor și izvor a tot binele, cum spune Rugăciunea amvonului („Părintele luminilor”). Exemplul clasic: Tatăl nostru.",
+       "Dumnezeu-Fiul: este slăvit mai ales ca Mântuitor. Este deopotrivă obiect al cultului, ca Unul din Treime, și mijlocitor al lui, ca Dumnezeu întrupat, prin care harul coboară și rugăciunile urcă (Ioan 14, 13; 16, 23; Coloseni 3, 17).",
+       "Adorarea întregii Persoane: după Sf. Ioan Damaschin, după întrupare Îl adorăm pe Fiul întrupat, om și Dumnezeu. Adorăm deci și Sfântul Trup, unit nedespărțit cu Dumnezeirea. Pe aceasta se întemeiază cultul Sfintei Euharistii, căreia i se dă aceeași cinstire ca Mântuitorului.",
+       "Cult hristocentric: fiind Persoana cea mai apropiată de noi prin întrupare, Fiul are locul cel mai mare în cult. Unele imne și rugăciuni I se adresează numai Lui: „Unule-Născut” la Liturghie, „Dumnezeul duhurilor și a tot trupul” la slujbele pentru morți.",
+       "Nu amintire, ci prezență: prin cult, Biserica nu doar își amintește de Hristos, ci Îl are prezent și viu. Cultul este viața lui Hristos prelungită în noi.",
+       "Dumnezeu-Duhul Sfânt: este invocat ca vistiernic al harului, izvor al sfințirii și al unirii noastre cu Tatăl (Efeseni 2, 18; Romani 8, 15). Prin El se continuă lucrarea de sfințire săvârșită de Hristos; Biserica este o Cincizecime neîntreruptă.",
+       "Lucrările Duhului: toate actele sfințitoare mai însemnate sunt privite ca lucrări ale Lui: întruparea Mântuitorului, în ordinea istorică; sfințirea apei la Aghiasmă și la Botez și sfințirea Darurilor la Liturghie, în ordinea liturgică. Omul conlucrează prin rugăciune, Dumnezeu prin putere.",
+       "Împreună, nu pe rând: Persoanele sunt rar invocate fiecare în parte (ca în „Împărate ceresc”, către Duhul Sfânt). De obicei sunt pomenite toate trei: în ecfonise, în binecuvântarea „Harul Domnului nostru Iisus Hristos…” (II Corinteni 13, 13), în răspunsul „Cu vrednicie și cu dreptate…”.",
+       "Doxologia mică veche: „Slavă Tatălui, prin Fiul, în Sfântul Duh”. Așa este zidită și anaforaua, marea rugăciune a Sfintei Jertfe: începe adresându-se Tatălui ca Ziditor, amintește lucrarea mântuitoare a Fiului și cere pogorârea Duhului pentru sfințirea Darurilor.",
+       "Rugăciuni și imne ale Sfintei Treimi: „Preasfântă Treime, miluiește-ne pe noi”; Canonul Sfintei Treimi (Troeșnicul) din Octoih și Troparele Treimice; rugăciunea lui Marcu Monahul din Ceaslov, toate la Miezonoptica de duminică; Slava de la Vecernia Rusaliilor, a lui Leon Împăratul; imnul Sf. Ioanichie („Nădejdea mea este Tatăl…”), la Miezonoptica de toate zilele. Sărbătoarea Sfintei Treimi este luni după Rusalii.",
+       "„Stăpân” și „robi”: limbajul acesta nu este specific creștin. Este o rămășiță a gândirii iudaice și precreștine, din lumea sclavagistă, unde temeiul cultului era frica: „Frica de Dumnezeu este începutul înțelepciunii” (Pilde 1, 7).",
+       "În creștinism, iubirea ia locul fricii: „Dumnezeu este iubire” (I Ioan 4, 8); „Atât de mult a iubit Dumnezeu lumea…” (Ioan 3, 16); „iubirea desăvârșită alungă frica” (I Ioan 4, 18). Iubirea lui Dumnezeu față de noi și a noastră față de El este temelia cultului creștin.",
+       "Din robi, fii: „De acum nu vă mai zic slugi… ci v-am numit pe voi prieteni” (Ioan 15, 15). Sf. Pavel: am primit Duhul înfierii, prin care strigăm „Avva, Părinte” (Galateni 4, 4–7; Romani 8, 14–17); suntem „casnici ai lui Dumnezeu” (Efeseni 2, 19).",
+       "Raport de filiație: de aceea, înainte de Tatăl nostru, cerem la Liturghie să fim învredniciți a-L chema pe Dumnezeu „Tată”. Sf. Chiril al Ierusalimului lămurește: Îl numim Tată nu prin fire, ci prin har, fiindcă am fost mutați din robie la înfiere.",
+       "Cum se înțelege azi „Stăpâne”: nu în sensul Vechiului Testament. Domnul S-a făcut Stăpân al sufletelor noastre luând El Însuși chip de rob și slujind robilor până la cruce, câștigându-le inimile prin jertfa de bunăvoie.",
+       "Cult teocentric: obiectivul principal și ținta ultimă a cultului este Sfânta Treime. Pe lângă El, cultul are și obiective secundare: îngerii, sfinții și unele lucruri sfinte.",
+       "Sfinții îngeri: îi cinstim din trei motive: sunt idealul nostru de desăvârșire, făpturi netrupești și fără păcat; sunt vestitori ai voii lui Dumnezeu și mijlocitori; sunt ocrotitorii fiecăruia. Ei sunt și subiecte ale cultului: slujesc Liturghia cerească (Isaia 6; Apocalipsa 5) și slujesc nevăzut împreună cu noi.",
+       "Sfinții: îi cinstim pentru viața lor curată, pentru luptele și jertfele lor, pentru alte merite în viața Bisericii și pentru puterea lor de mijlocitori. Rugăciunea către ei decurge din unitatea Bisericii, Trupul lui Hristos, din care fac parte și cei adormiți. Și ei sunt subiecte ale cultului de adorare.",
+       "Lucruri sfinte legate de Mântuitorul: Sfânta Euharistie, căreia i se dă adorare; Sfânta Cruce, altarul celei mai înalte jertfe (Ieșirea 29, 37) și semn al biruinței; celelalte unelte ale Patimilor (sulița, buretele, trestia, piroanele, cununa de spini), cu o cinstire relativă; Sfânta Evanghelie; Sfânta Masă.",
+       "Lucruri sfinte legate de sfinți: sfintele moaște, care păstrează darurile dumnezeiești ce i-au însuflețit pe sfinți, cum păstrează un vas mirosul parfumului; relicvele, ca brâul și omoforul Maicii Domnului de la Vlaherne, lanțul Sf. Petru de la Roma, mantaua Sf. Martin de Tours.",
+       "Sfintele icoane: înfățișează pe Mântuitorul, simbolurile celorlalte Persoane ale Treimii, îngerii, sfinții și fapte din istoria sfântă. Nu este idolatrie: nu ne închinăm lemnului și vopselei, ci persoanei zugrăvite. Cinstea dată icoanei urcă la prototip (Sf. Vasile cel Mare).",
+       "Adorare și venerare: în practică formele din afară sunt aceleași, dar dogmatic deosebirea este de esență. Latria (adorarea) este cultul suprem, dat numai lui Dumnezeu, pentru El Însuși. Dulia (venerarea, închinăciunea) este cult relativ, dat îngerilor, sfinților, moaștelor și icoanelor. Hiperdulia (preacinstirea) este cinstirea Maicii Domnului, mai presus de toți sfinții.",
+       "De ce este relativ cultul sfinților: nu îi cinstim pentru ei înșiși, fiindcă sunt făpturi, ci cinstim în ei darurile lui Dumnezeu. După Mărturisirea Ortodoxă, cinstea dată sfinților trece la slava lui Dumnezeu, Care este „minunat întru sfinții Săi” (Psalmul 67, 36).",
+       "Încheierea capitolului: cine cinstește pe mucenic Îl cinstește pe Dumnezeu, pentru Care a pătimit mucenicul (Leontie de Neapole, la Sf. Ioan Damaschin). Tot cultul creștin pornește de la Dumnezeu și sfârșește la Dumnezeu."
+      ],
+      "termeni": [
+       [
+        "subiectul cultului",
+        "Cel care aduce cultul: în cultul public, Biserica."
+       ],
+       [
+        "obiectul cultului",
+        "Cel care primește cultul: Sfânta Treime."
+       ],
+       [
+        "hristocentric",
+        "Cu Hristos în centru; așa este numit cultul ortodox."
+       ],
+       [
+        "teocentric",
+        "Îndreptat, în cele din urmă, numai spre Dumnezeu."
+       ],
+       [
+        "anafora",
+        "Marea rugăciune a Sfintei Jertfe, în care se sfințesc Darurile."
+       ],
+       [
+        "latrie",
+        "Adorare: cultul suprem, dat numai lui Dumnezeu."
+       ],
+       [
+        "dulie",
+        "Venerare: cultul relativ, dat îngerilor, sfinților, moaștelor și icoanelor."
+       ],
+       [
+        "hiperdulie",
+        "Preacinstire: cinstirea deosebită a Maicii Domnului."
+       ],
+       [
+        "filiație",
+        "Raportul de la fiu la Tată, întemeiat pe iubire, propriu cultului creștin."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Cine este subiectul cultului public și cine obiectul lui?",
+        "Subiectul este Biserica, obștea credincioșilor, prin sfințiții slujitori. Obiectul este Dumnezeu, în unitatea ființei și în treimea Persoanelor."
+       ],
+       [
+        "Care este deosebirea dintre latrie, dulie și hiperdulie?",
+        "Latria este adorarea, dată numai lui Dumnezeu pentru El Însuși. Dulia este venerarea sfinților, îngerilor, moaștelor și icoanelor, cult relativ. Hiperdulia este preacinstirea Maicii Domnului."
+       ],
+       [
+        "De ce nu este idolatrie cinstirea icoanelor?",
+        "Fiindcă nu ne închinăm materiei, ci persoanei zugrăvite; cinstea dată icoanei urcă la prototip."
+       ],
+       [
+        "Cum se schimbă raportul dintre om și Dumnezeu în creștinism?",
+        "Din raport de la rob la stăpân, întemeiat pe frică, devine raport de filiație, întemeiat pe iubire: am primit înfierea și Îl numim pe Dumnezeu Tată, prin har."
+       ]
+      ],
+      "test": [
+       [
+        "Cinstirea deosebită a Maicii Domnului se numește:",
+        [
+         "latrie",
+         "dulie",
+         "hiperdulie"
+        ],
+        2
+       ],
+       [
+        "Rugăciunea „Împărate ceresc” este adresată:",
+        [
+         "Tatălui",
+         "Fiului",
+         "Duhului Sfânt"
+        ],
+        2
+       ],
+       [
+        "Cultul ortodox este numit hristocentric fiindcă:",
+        [
+         "Fiul este cel mai des pomenit și invocat",
+         "Tatăl nu este invocat",
+         "sfinții nu sunt cinstiți"
+        ],
+        0
+       ],
+       [
+        "Sfintei Euharistii i se dă:",
+        [
+         "venerare",
+         "adorare",
+         "preacinstire"
+        ],
+        1
+       ],
+       [
+        "Sărbătoarea Sfintei Treimi este:",
+        [
+         "luni după Rusalii",
+         "în Duminica Rusaliilor",
+         "la Înălțare"
         ],
         0
        ]
@@ -5583,7 +5852,7 @@ window.PLATFORMA = {
    "grup": "Materia scrisă pe capitole",
    "puncte": [
     "Scrisă: Dogmatică, Morală, Istoria religiilor.",
-    "În lucru: Liturgică (scrisă partea întâi din Braniște, p. 23–66).",
+    "În lucru: Liturgică (scrise p. 23–92 din Braniște).",
     "De scris: Muzică (teoria glasurilor), Apologetică, Drept canonic, Pedagogie digitală.",
     "Nu se pot scrie până nu apar cursurile: Catehetică, Spiritualitate."
    ]

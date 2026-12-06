@@ -14,4 +14,4 @@ Conținutul se schimbă numai în `date.js`. Pagina se redesenează singură din
 
 ## Stadiu
 
-Cerințele și temele sunt trecute pentru toate cele 11 materii. Cursul pe module (materie, întrebări de verificare, test) există la Dogmatică (9 module), Morală (8 module) , Istoria religiilor (20 de module) și Liturgică (2 module). Pagina „Ce lipsește” spune ce nu este încă pus.
+Cerințele și temele sunt trecute pentru toate cele 11 materii. Cursul pe module (materie, întrebări de verificare, test) există la Dogmatică (9 module), Morală (8 module) , Istoria religiilor (20 de module) și Liturgică (4 module). Pagina „Ce lipsește” spune ce nu este încă pus.
