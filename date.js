@@ -4673,7 +4673,7 @@ window.PLATFORMA = {
    "lipseste": [
     "Capitolele de examen din Braniște",
     "Foundoulis, volumul 3",
-    "Restul arhitecturii (stilul bizantin, părțile bisericii) și calculul datei Paștilor, din Braniște",
+    "Restul arhitecturii din Braniște: stilul bizantin și părțile unei biserici ortodoxe",
     "Imnografia (temele 11–12): nu este în volumul I din Braniște"
    ],
    "resurse": [
@@ -4876,7 +4876,7 @@ window.PLATFORMA = {
     ]
    },
    "materie": {
-    "sursa": "Module scrise direct din Pr. Prof. Ene Braniște, „Liturgica generală”, volumul I, capitol cu capitol, în ordinea temelor de seminar. Sunt scrise paginile 23–206 (Liturgica privită ca disciplină, cultul, persoanele liturgice, calendarul și anul bisericesc) și 417–454 (primele locașuri de cult și bazilicile). Nu înlocuiesc manualul.",
+    "sursa": "Module scrise direct din Pr. Prof. Ene Braniște, „Liturgica generală”, volumul I, capitol cu capitol, în ordinea temelor de seminar. Sunt scrise paginile 23–206 (Liturgica privită ca disciplină, cultul, persoanele liturgice, calendarul și anul bisericesc) , 261–269 (Paștile și data lor) și 417–454 (primele locașuri de cult și bazilicile). Modulul 16 este așezat după arhitectură doar fiindcă a fost scris mai târziu; ca materie, ține de calendar. Nu înlocuiesc manualul.",
     "capitole": [
      {
       "titlu": "1. Liturgica, disciplină teologică",
@@ -6917,6 +6917,146 @@ window.PLATFORMA = {
         0
        ]
       ]
+     },
+     {
+      "titlu": "16. Sfintele Paști și data lor",
+      "intro": "De ce cade Paștile în fiecare an altfel? De ce îl ținem, noi, cei cu stilul nou, odată cu rușii și nu odată cu catolicii? Sunt întrebările pe care ți le pune orice credincios în Postul Mare. Răspunsul încape în trei reguli de la Niceea și o hotărâre din 1927.",
+      "retine": "Paștile este cea mai veche și cea mai mare sărbătoare creștină și rânduiește tot ciclul mobil al anului. Sinodul I Ecumenic a hotărât: duminica de după prima lună plină care urmează echinocțiului de primăvară. Data se mișcă între 22 martie și 25 aprilie. Din 1927, toți ortodocșii prăznuiesc după Pascalia veche.",
+      "ob": [
+       "să explici numele și începuturile sărbătorii",
+       "să arăți deosebirile vechi de dată și regulile de la Niceea",
+       "să explici de ce variază data și cum o țin azi ortodocșii"
+      ],
+      "puncte": [
+       "Sărbătoarea sărbătorilor: Paștile este cel mai de seamă praznic împărătesc, „praznic al praznicelor”, cum îl numește Canonul Paștilor. Ține trei zile.",
+       "Rânduiește ciclul mobil: de data lui atârnă șirul și numele duminicilor și săptămânilor, Evangheliile și Apostolele de peste an, cele 11 Evanghelii ale Utreniilor de duminică și șirul celor opt glasuri.",
+       "Numele: din ebraicul Pesah, trecere, ajuns la noi prin forma bizantino-latină Paschae. Evreii numeau așa sărbătoarea ieșirii din Egipt, ținută la 14 Nisan, la prima lună plină de după echinocțiul de primăvară. După unii, cuvântul și sărbătoarea ar fi de origine egipteană.",
+       "De ce a trecut la creștini: Patimile, Moartea și Învierea Domnului au căzut odată cu Paștile evreilor din anul 33. Legătura dintre cele două sărbători este numai de nume și de dată; înțelesul este cu totul altul.",
+       "Cea mai veche sărbătoare creștină: împreună cu duminica, se ține din epoca apostolică. „Hristos, Paștile nostru, S-a jertfit pentru noi” (I Corinteni 5, 7–8).",
+       "La început, pomenirea Cinei: se pare că primii creștini numeau Paști pomenirea anuală a Cinei celei de Taină, printr-o masă rituală cu Euharistie, în joia dinaintea Învierii. Ea ținea locul mesei pascale evreiești.",
+       "Trei temeiuri pentru nume: Cina, Patimile și Învierea au avut loc în preajma Paștilor evreiești; Cina a ținut locul mesei pascale; mielul pascal Îl preînchipuia pe Mântuitorul (Isaia 53, 7; Ioan 1, 29).",
+       "Paștile Crucii și Paștile Învierii: în primele veacuri, „Paști” însemna și pomenirea Patimilor, iar uneori numai pe aceasta. Săptămâna Patimilor se numea Săptămâna Paștilor. Cu timpul, numele a rămas numai Învierii.",
+       "Mesele din Joia Patimilor: au dispărut odată cu agapele. Canonul 50 de la Laodiceea le oprește, fiindcă întrerupeau postul; un canon de la Cartagina (397) le îngăduie; canonul 29 Trulan (692) le oprește definitiv.",
+       "Quartodecimanii: creștinii din Siria și Asia Mică, pe temeiul unei tradiții de la Sf. Ioan și Filip, țineau Moartea Domnului la 14 Nisan și Învierea la 16 Nisan, în orice zi a săptămânii ar fi căzut, odată cu iudeii. Pentru ei, ziua morții Domnului era zi de bucurie.",
+       "Protopashiții: iudaizanți mai moderați, din părțile Antiohiei. Prăznuiau duminica, dar numai înăuntrul săptămânii azimelor, chiar dacă aceasta cădea înaintea echinocțiului.",
+       "Cei mai mulți (Apus, Egipt, Grecia, Palestina): țineau seama de ziua săptămânii: Moartea Domnului în vinerea cea mai apropiată de 14 Nisan, cu post și întristare, iar Învierea în duminica următoare. Se întemeiau pe Sf. Petru și Pavel. Unii, în Galia, prăznuiau la dată fixă: 25 sau 27 martie.",
+       "Certuri: deosebirile au dus, mai ales în secolul al II-lea, până aproape de schismă între unele Biserici.",
+       "Sinodul I Ecumenic (Niceea, 325): din îndemnul Sf. Constantin, a primit socoteala obișnuită la Alexandria. Trei reguli: Paștile se ține totdeauna duminica; în duminica imediat următoare lunii pline de după echinocțiul de primăvară; iar când luna plină cade duminica, în duminica următoare, ca să nu fie odată cu Paștile iudeilor și nici înaintea lui.",
+       "Cine socotea data: Patriarhia Alexandriei, unde astronomia era în floare, o calcula din vreme și o vestea celorlalte Biserici.",
+       "De ce variază data: atârnă de două fenomene: echinocțiul de primăvară, socotit la 21 martie, și luna plină pascală, care cade în unii ani mai aproape, în alții mai departe de echinocțiu.",
+       "Data cea mai timpurie, 22 martie: când luna plină cade chiar la 21 martie, într-o sâmbătă.",
+       "Data cea mai târzie, 25 aprilie: când luna plină cade la 20 martie, înaintea echinocțiului, următoarea vine abia la 19 aprilie; dacă aceasta e luni, Paștile se ține duminica următoare. Răstimpul de variație: 35 de zile.",
+       "Pascaliile: tabele cu data Paștilor pe mai mulți ani, alcătuite din secolul al III-lea. Toate au fost nedesăvârșite, fiindcă echinocțiul nu era socotit peste tot la fel și din pricina greșelii calendarului iulian, folosit în Apus până la 1582, iar la noi până la 1924.",
+       "Răsărit și Apus: nici azi nu țin Paștile împreună, fiindcă nu folosesc același calendar. Apusul prăznuiește între 22 martie și 25 aprilie pe stil nou.",
+       "Ortodocșii, din 1924: s-au împărțit. Bisericile cu calendar neîndreptat au ținut Pascalia veche; cele cu calendar îndreptat au prăznuit câțiva ani (1924–1927) pe stil nou.",
+       "Hotărârea din 1927: ca să fie măcar Paștile ținut de toți ortodocșii în aceeași zi, Bisericile cu calendar îndreptat au primit să-l prăznuiască după Pascalia stilului vechi. Hotărârea a fost întărită la Consfătuirea de la Moscova, din 1948.",
+       "Aceeași duminică, date diferite: ziua este aceeași, dar se numără altfel, din pricina celor 13 zile. Dacă Paștile cade la 22 martie pe stil vechi, la noi este 4 aprilie.",
+       "Propunerea de dată aproape fixă: fiindcă duminica Învierii din anul 33 ar fi corespuns cu 9 aprilie, s-a propus ca Paștile să se țină în duminica cea mai apropiată de această dată, cu o variație de numai șapte zile.",
+       "Chambésy, 1977: Conferința Generală Ortodoxă a respins propunerea. Bisericile au căzut de acord, în principiu, să se introducă peste tot calendarul îndreptat și să se prăznuiască între 22 martie și 25 aprilie pe stil nou, după regulile de la Niceea.",
+       "Cum se prăznuia în vechime: noaptea Învierii se petrecea în priveghere; atunci se botezau catehumenii, iar neofiții purtau haine albe și făclii. Din vremea Sf. Constantin se luminau și casele, și orașele. Creștinii se salutau, până la Înălțare, cu „Hristos a înviat!” și își cereau iertare unii altora înainte de împărtășire."
+      ],
+      "extra": [
+       "Două precizări ale mele. Întâi: după hotărârea din 1927, Paștile ortodox cade, în calendarul nostru, între 4 aprilie și 8 mai (22 martie și 25 aprilie pe stil vechi, plus 13 zile); a doua limită este socoteala mea, manualul dă exemplul numai pentru prima. Al doilea: acordul de principiu de la Chambésy nu a fost pus în aplicare; ortodocșii țin și azi Pascalia veche."
+      ],
+      "termeni": [
+       [
+        "Pesah",
+        "Trecere; numele ebraic al Paștilor."
+       ],
+       [
+        "14 Nisan",
+        "Ziua Paștilor iudaic, la luna plină de primăvară."
+       ],
+       [
+        "quartodecimani",
+        "Cei care țineau Paștile la 14 Nisan, în orice zi a săptămânii."
+       ],
+       [
+        "protopashiți",
+        "Cei care prăznuiau duminica, dar uneori înaintea echinocțiului."
+       ],
+       [
+        "Paștile Crucii",
+        "Pomenirea Patimilor și a Morții Domnului."
+       ],
+       [
+        "luna plină pascală",
+        "Prima lună plină de după echinocțiul de primăvară."
+       ],
+       [
+        "Pascalie",
+        "Tabel cu data Paștilor pe mai mulți ani."
+       ],
+       [
+        "comput alexandrin",
+        "Socoteala datei Paștilor folosită la Alexandria și primită la Niceea."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt regulile de la Niceea pentru data Paștilor?",
+        "Totdeauna duminica; în duminica imediat următoare lunii pline de după echinocțiul de primăvară; dacă luna plină cade duminica, în duminica următoare."
+       ],
+       [
+        "Între ce date poate cădea Paștile și de ce?",
+        "Între 22 martie și 25 aprilie, fiindcă luna plină pascală cade când mai aproape, când mai departe de echinocțiul de la 21 martie."
+       ],
+       [
+        "Cine erau quartodecimanii?",
+        "Creștinii din Siria și Asia Mică ce țineau Paștile la 14 Nisan, odată cu iudeii, în orice zi a săptămânii."
+       ],
+       [
+        "De ce ține Biserica Ortodoxă Română Paștile după stilul vechi?",
+        "Fiindcă în 1927 Bisericile cu calendar îndreptat au hotărât, pentru unitate, să-l prăznuiască după Pascalia veche, odată cu Bisericile rămase la calendarul iulian."
+       ]
+      ],
+      "test": [
+       [
+        "Cuvântul „Paști” înseamnă la origine:",
+        [
+         "jertfă",
+         "trecere",
+         "înviere"
+        ],
+        1
+       ],
+       [
+        "Răstimpul în care poate cădea Paștile este de:",
+        [
+         "7 zile",
+         "13 zile",
+         "35 de zile"
+        ],
+        2
+       ],
+       [
+        "Data Paștilor era calculată, după Niceea, de Patriarhia din:",
+        [
+         "Alexandria",
+         "Roma",
+         "Antiohia"
+        ],
+        0
+       ],
+       [
+        "Ortodocșii cu calendar îndreptat au prăznuit Paștile pe stil nou între:",
+        [
+         "1582–1600",
+         "1924–1927",
+         "1948–1977"
+        ],
+        1
+       ],
+       [
+        "Propunerea de dată aproape fixă a fost respinsă la:",
+        [
+         "Chambésy, 1977",
+         "Moscova, 1948",
+         "Constantinopol, 1923"
+        ],
+        0
+       ]
+      ]
      }
     ]
    }
@@ -7357,7 +7497,7 @@ window.PLATFORMA = {
   {
    "grup": "Materia scrisă pe capitole",
    "puncte": [
-    "Scrisă: Dogmatică, Morală, Istoria religiilor, Liturgică (p. 23–206 și 417–454 din Braniște).",
+    "Scrisă: Dogmatică, Morală, Istoria religiilor, Liturgică (p. 23–206, 261–269 și 417–454 din Braniște).",
     "De scris: Muzică (teoria glasurilor), Apologetică, Drept canonic, Pedagogie digitală.",
     "Nu se pot scrie până nu apar cursurile: Catehetică, Spiritualitate."
    ]
