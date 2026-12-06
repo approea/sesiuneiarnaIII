@@ -2391,7 +2391,7 @@ window.PLATFORMA = {
    "lipseste": [
     "Lecturile pentru T10, T11 și T12",
     "Lista completă de pagini pentru examen",
-    "Materia scrisă pe capitole"
+    "Modulele despre religia grecilor și despre temele T8–T9"
    ],
    "resurse": [
     {
@@ -2425,7 +2425,511 @@ window.PLATFORMA = {
     "Studenții angajați dovedesc situația cu adeverință de salariat și extras din REGES. Pot intra în examen, dar fără punctajul seminarelor la care nu au participat.",
     "Participarea cu altă grupă este posibilă numai cu cerere aprobată și înregistrată la secretariat, în limita a 3–4 studenți pe grupă.",
     "Fișa model are trei rubrici: A. idei principale; B. un aspect care mi-a atras atenția; C. observații din seminar."
-   ]
+   ],
+   "materie": {
+    "sursa": "Cinci module despre India, alcătuite din rezumatul de test al lecturilor: Pr. Nicolae Achimescu, „India. Religie și filosofie” (introducerea, istoria, literatura sacră), Mircea Itu, „Cultură și civilizație indiană”, și Mircea Handoca, despre Mircea Eliade în India. Religia grecilor și temele despre dharma, caste și stadiile vieții nu sunt încă scrise.",
+    "capitole": [
+     {
+      "titlu": "1. Orientul și Occidentul",
+      "intro": "Înainte să judeci India, trebuie să afli cât de mult din ce crezi despre ea este doar un vis al Europei. Modulul acesta îți ia pământul de sub picioare, așa cum li s-a întâmplat tuturor celor care au stat de vorbă cu gânditorii Indiei.",
+      "retine": "În Orient filosofia a rămas o cale de mântuire. Iar „Nimicul absolut” al budismului este exact opusul Dumnezeului creștin, Existența supremă.",
+      "ob": [
+       "să explici de ce Orientul a fost un „mit” pentru Europa",
+       "să arăți deosebirea dintre filosofia occidentală și cea orientală",
+       "să opui Nimicul absolut învățăturii creștine"
+      ],
+      "puncte": [
+       "Orientul ca „mit”: pentru Europa, Asia a fost un „ecran comod” pe care Occidentul își proiectează propriile neajunsuri (H. Cox). Ca să cunoști Orientul real trebuie să treci de acest mit, lucru greu, fiindcă miturile nu se combat cu fapte.",
+       "Experiența dialogului: din secolul al XVI-lea, europenii care au vorbit cu gânditorii Indiei au simțit că le fuge pământul de sub picioare. Creștinul care întâlnește un budist are senzația că noțiunile i se pulverizează.",
+       "Este gândirea orientală „filosofie”? Unii filosofi occidentali cred că numai Occidentul are filosofie; L. Dumont critică această atitudine. H. Rombach îl întreabă pe Heidegger dacă Occidentul este singurul loc al împlinirii existenței. Japonezul Y. Takeuchi propune întâlnirea dintre metafizica occidentală a existenței și metafizica orientală a Nimicului.",
+       "Explicația diferenței: în Occident filosofia s-a despărțit de religie și a devenit științifică. În Orient a rămas legată de religie, ca o „cale a transcendenței de sine a omului”.",
+       "Nimicul absolut, în budism: principiul metafizic, „locul” ultim al tuturor lucrurilor, fără să fie el însuși existență. Atașarea de existență este neștiință.",
+       "În creștinism: Dumnezeu este existența supremă, „existența tuturor existențelor”. De aceea Nimicul absolut este antiteza învățăturii creștine.",
+       "Atitudinea față de adevăr: în budism și în Orient „adevărul” nu are valoare în sine. Există aversiune față de logică, este contestat principiul contradicției și este respinsă gândirea discursivă.",
+       "Viziunea indiană despre existență: omul trebuie să descopere iluzia pe care și-o face despre lume; existența este un câmp de luptă cu suferința cosmosului și cu sine; omul este silit să trăiască în lume prin ciclul reîncarnărilor."
+      ],
+      "termeni": [
+       [
+        "Nimicul absolut",
+        "Principiul ultim în budism, „locul” tuturor lucrurilor, care nu este el însuși existență."
+       ],
+       [
+        "„ecran comod”",
+        "Expresia lui H. Cox pentru Orientul pe care Occidentul își proiectează neajunsurile."
+       ],
+       [
+        "transcendență de sine",
+        "Rostul filosofiei în Orient: o cale de depășire a omului, legată de religie."
+       ]
+      ],
+      "intrebari": [
+       [
+        "De ce se deosebește filosofia orientală de cea occidentală?",
+        "În Occident filosofia s-a despărțit de religie și a devenit științifică; în Orient a rămas legată de religie, ca o cale de transcendență de sine."
+       ],
+       [
+        "Ce este Nimicul absolut și de ce este antiteza creștinismului?",
+        "Principiul ultim al budismului, care nu este existență. În creștinism Dumnezeu este existența supremă."
+       ],
+       [
+        "Care sunt cele trei trăsături ale viziunii indiene despre existență?",
+        "Lumea ca iluzie de descoperit; existența ca luptă cu suferința și cu sine; viața în lume prin ciclul reîncarnărilor."
+       ]
+      ],
+      "test": [
+       [
+        "Orientul ca „ecran comod” este expresia lui:",
+        [
+         "H. Cox",
+         "L. Dumont",
+         "Y. Takeuchi"
+        ],
+        0
+       ],
+       [
+        "Îl întreabă pe Heidegger dacă Occidentul e singurul loc al împlinirii existenței:",
+        [
+         "Dumézil",
+         "H. Rombach",
+         "Tucci"
+        ],
+        1
+       ],
+       [
+        "În budism, atașarea de existență este:",
+        [
+         "virtute",
+         "jertfă",
+         "neștiință"
+        ],
+        2
+       ],
+       [
+        "În Orient este contestat:",
+        [
+         "principiul contradicției",
+         "ciclul reîncarnărilor",
+         "rolul învățătorului"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "2. Istoria Indiei",
+      "intro": "Patru mii de ani într-un modul. Rețin-o ca pe o poveste: orașe fără temple, nobili veniți din stepă, un împărat care renunță la război și o țară care nu are o religie, ci religii.",
+      "retine": "Despre India nu se spune „religia”, ci „religiile”: vedismul arienilor, hinduismul majorității, jainismul și budismul reformatorilor.",
+      "ob": [
+       "să așezi în ordine civilizația Indusului, arienii și marile imperii",
+       "să explici cele trei funcții ale lui Dumézil",
+       "să numești religiile Indiei"
+      ],
+      "puncte": [
+       "Numele: localnicii își numeau țara Jambudvipa, „insula fructului jambu”. „India” vine de la fluviul Sindhu, devenit Hindhu în iraniana veche și Indos în greacă.",
+       "Populațiile cele mai vechi: Munda, probabil primii locuitori (azi în India centrală și în Sri Lanka), și dravidienii, foarte numeroși încă din mileniul al IV-lea î.Hr.",
+       "Civilizația din Valea Indusului (2500–1500 î.Hr.): descoperită arheologic din 1922. Centre: Harappa (Punjab) și Mohenjo-daro (la 400 km de gura Indusului). Orașele aveau citadelă, ziduri, salubritate și băi.",
+       "Fără temple: orașele aveau doar copaci sacri împrejmuiți, spre uimirea arheologilor. Sunt socotite primele exemple de secularizare urbană.",
+       "Religia Indusului se cunoaște doar din reprezentări: figurine de femei nude (cultul Zeiței-Mame), femei însărcinate (cultul fecundității), obiecte de cult falic, o figură între animale care îl prefigurează pe Śiva, „stăpânul animalelor”, și înfruntarea rituală a taurului, ca în Creta.",
+       "Sfârșitul: civilizația dispare pe la 1500 î.Hr. Nu se știe sigur dacă a fost distrusă de arieni sau s-a stins singură.",
+       "Indo-arienii: își spuneau arya, „nobilii”. Au venit din stepele Asiei Centrale, din nordul Mării Negre: nomazi, agricultori și crescători de animale, care cunoșteau metalele, roata și carul. Ajung în India pe la 2000 î.Hr.",
+       "Cele trei funcții (G. Dumézil), din care vin mai târziu castele: preoții, cu zeii Mitra și Varuna; războinicii, cu Indra și Maruții; agricultorii, cu Așvinii și Sarasvati.",
+       "Religia Vedelor este religia arienilor. Perioada vedică se încheie pe la 450 î.Hr., odată cu jainismul și budismul.",
+       "Perșii ahemenizi: Punjabul devine a 20-a satrapie; centrul se mută în regatul Magadha, cu capitala la Pataliputra, pentru peste șase secole. Alexandru cel Mare (†323 î.Hr.) ocupă Punjabul pentru scurt timp.",
+       "Imperiul Maurya (322–185 î.Hr.): primul mare imperiu indian, cu apogeul sub Așoka (272–232 î.Hr.). Așoka se convertește la budism și trimite călugări în imperiu, la vecini, în regatele elenistice și în Europa. Principiile lui: omenia, buna administrație, renunțarea la războaiele de agresiune. Este numit „Constantin cel Mare al budismului”.",
+       "După Maurya: invaziile grecilor din Bactriana (regele Milinda sau Menandru, poate convertit la budism), ale sciților, parților, hunilor și Yueh-chi. Apare arta budistă Gandhara, influențată de arta romană orientală. Imperiul Kușan, sub Kanișka, este distrus de perșii sasanizi.",
+       "Imperiul Gupta (320–647 d.Hr.): „India hindusă”, cu sinteza brahmanică a religiei, culturii, societății și ordinii politice.",
+       "Până azi: arabii musulmani sosesc din anul 1000; dinastia Mogul domnește între 1526 și 1761; Vasco da Gama ajunge în 1498; urmează companiile engleze, olandeze și franceze, dominionul britanic și independența din 1947.",
+       "India azi: țară multietnică, multilingvistică și multireligioasă, cu circa un miliard de locuitori. Limbi: munda și tibeto-birmane; dravidiene în sud (telugu, tamil, malayalam); indo-ariene.",
+       "Limbile indo-ariene: cea mai veche este sanscrita. Pali și prakrit se folosesc din secolul al III-lea î.Hr. și s-au dezvoltat paralel cu sanscrita, nu din ea. Moderne: hindi, bengali, marathi, panjabi, gujarati, rajasthani, oriya.",
+       "Religiile Indiei: vedismul, religia exclusivă a arienilor; hinduismul, contopirea elementelor ariene cu cele non-ariene, religia majorității; jainismul și budismul, mișcări reformatoare. Mai sunt musulmani, creștini, mozaici, zoroastrieni și cam 40 de milioane de adepți ai religiilor „primitive”."
+      ],
+      "termeni": [
+       [
+        "arya",
+        "„Nobilii”: numele pe care și-l dădeau indo-arienii."
+       ],
+       [
+        "Harappa și Mohenjo-daro",
+        "Centrele civilizației din Valea Indusului (2500–1500 î.Hr.)."
+       ],
+       [
+        "Așoka",
+        "Împărat Maurya (272–232 î.Hr.), convertit la budism; „Constantin cel Mare al budismului”."
+       ],
+       [
+        "Gupta",
+        "Imperiul „Indiei hinduse” (320–647 d.Hr.), cu sinteza brahmanică."
+       ],
+       [
+        "Gandhara",
+        "Arta budistă influențată de arta romană orientală."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce au neobișnuit orașele din Valea Indusului?",
+        "Nu au temple, ci doar copaci sacri împrejmuiți; sunt socotite primele exemple de secularizare urbană."
+       ],
+       [
+        "Care sunt cele trei funcții ale societății ariene după Dumézil?",
+        "Preoții (Mitra, Varuna), războinicii (Indra, Maruții) și agricultorii (Așvinii, Sarasvati)."
+       ],
+       [
+        "De ce se vorbește despre „religiile” Indiei?",
+        "Pentru că sunt mai multe: vedismul, hinduismul, jainismul și budismul, pe lângă islam, creștinism și altele."
+       ]
+      ],
+      "test": [
+       [
+        "„India” vine de la:",
+        [
+         "fluviul Sindhu",
+         "zeul Indra",
+         "regele Milinda"
+        ],
+        0
+       ],
+       [
+        "Arienii ajung în India în jurul anului:",
+        [
+         "4000 î.Hr.",
+         "2000 î.Hr.",
+         "450 î.Hr."
+        ],
+        1
+       ],
+       [
+        "„Constantin cel Mare al budismului” este:",
+        [
+         "Kanișka",
+         "Menandru",
+         "Așoka"
+        ],
+        2
+       ],
+       [
+        "Pali și prakrit s-au dezvoltat:",
+        [
+         "paralel cu sanscrita",
+         "din sanscrită",
+         "din hindi"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "3. Literatura sacră vedică",
+      "intro": "O sută de mii de versete ținute minte fără o singură greșeală, pentru că greșeala era păcat. Așa a ajuns Veda până la noi: din gură în gură.",
+      "retine": "Śruti este revelația „auzită”, Smṛti este tradiția. Dintre toate, astăzi au rămas vii doar Upanișadele.",
+      "ob": [
+       "să numești cele cinci grupe ale literaturii vedice",
+       "să deosebești śruti de smṛti",
+       "să explici transmiterea orală"
+      ],
+      "puncte": [
+       "Veda înseamnă „cunoaștere”, „cunoaștere sacră”. Literatura vedică este scrisă în sanscrită și are cinci grupe: cele patru Vede, Brahmana, Aranyaka, Upanișadele și Sutra.",
+       "Rigveda, „Veda imnurilor”: 1028 de imnuri în 10 cărți, din a doua jumătate a mileniului al II-lea î.Hr. Cea mai veche și mai importantă; nu are un singur autor; este principalul izvor pentru mitologia indo-europeană.",
+       "Samaveda, „Veda cântărilor”: imnuri luate din Rigveda, cântate de preoți în cult.",
+       "Yajurveda, „Veda formulelor sacrificiale”: formulele rostite la jertfă, în 5 colecții.",
+       "Atharvaveda, „Veda vrăjilor”: descântece și formule magice împotriva spiritelor rele; 730 de imnuri. O folosea preotul brahman, care veghea la corectitudinea ritualului.",
+       "Brahmana (1000–800 î.Hr.): tratate teologice care explică jertfele și sensul lor simbolic, „comentarii” ale Vedelor. Aitareya și Kaushitaki țin de Rigveda; Șatapatha și Taittiriya țin de Yajurveda.",
+       "Aranyaka, „Cărțile Pădurii” (800–600 î.Hr.): meditații pentru eremiții retrași în pădure. Jertfa se interiorizează; apar speculații despre legătura dintre ritual, macrocosmos și microcosmos.",
+       "Upanișadele (800 – cca. 300 î.Hr.): consacrate misticii speculative. Au apărut într-o criză a brahmanismului și se depărtează de ritualism. Numele înseamnă „stând alături de învățător”, de unde caracterul ezoteric. Din 108, doar 14 sunt socotite revelate. Cele mai importante: Aitareya, Kaushitaki, Chandogya, Kena, Brihadaranyaka, Taittiriya.",
+       "Sutra, „fir conducător”: manuale cu reguli scurte de ritual și morală. Șrauta-sutra privesc marile sacrificii, Grihya-sutra ceremoniile de acasă.",
+       "Śruti, „ce s-a auzit”: Vedele, Brahmana, Aranyaka și Upanișadele. Revelație divină, apărută „la începutul timpului”, nu operă omenească; foarte veche; la ea au acces doar castele superioare, mai ales brahmanii.",
+       "Smṛti, „tradiție”: literatura Sutra și textele de după ea. Origine omenească, dar cu autoritate deplină; apare mai ales la începutul erei creștine; este pentru toată comunitatea, inclusiv casta a patra, șudra.",
+       "Transmiterea orală: Vedele s-au transmis numai oral. Pelerinul chinez Fa Xian se mira că brahmanii recită o sută de mii de versete din minte. Savanții occidentali i-au consultat ca pe „manuscrise vii”, mai exacte decât cele scrise.",
+       "De ce oral: brahmanii credeau că scrisul face mai multe greșeli decât memoria, iar o greșeală era păcat de neiertat. Situații asemănătoare: druizii din Galia, după Iuliu Cezar, și vechea Japonie.",
+       "Astăzi: Vedele au doar o importanță „arheologică”; sunt într-o sanscrită arhaică și netraduse în limbile curente. Jertfa vedică și-a pierdut sensul, iar marii zei vedici au intrat într-un con de umbră.",
+       "Ce a rămas viu: Upanișadele, mai ales prin comentariile filosofului Șankara (secolul al VIII-lea), întemeietorul sistemului Vedanta."
+      ],
+      "termeni": [
+       [
+        "Veda",
+        "„Cunoaștere sacră”."
+       ],
+       [
+        "Upanișad",
+        "„Stând alături de învățător”: învățătură tainică, mistică speculativă."
+       ],
+       [
+        "śruti / smṛti",
+        "Revelația „auzită” / tradiția de origine omenească, cu autoritate deplină."
+       ],
+       [
+        "Aranyaka",
+        "„Cărțile Pădurii”, în care jertfa se interiorizează."
+       ],
+       [
+        "Șankara",
+        "Filosof din secolul al VIII-lea, întemeietorul sistemului Vedanta."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt cele cinci grupe ale literaturii vedice?",
+        "Cele patru Vede, Brahmana, Aranyaka, Upanișadele și Sutra."
+       ],
+       [
+        "Prin ce se deosebește śruti de smṛti?",
+        "Śruti este revelație divină, foarte veche, pentru castele superioare; smṛti este tradiție de origine omenească, mai târzie, pentru toată comunitatea."
+       ],
+       [
+        "De ce nu au fost scrise Vedele?",
+        "Brahmanii credeau că scrisul produce mai multe greșeli decât memoria, iar greșeala era păcat de neiertat."
+       ]
+      ],
+      "test": [
+       [
+        "Rigveda are:",
+        [
+         "730 de imnuri",
+         "1028 de imnuri",
+         "108 imnuri"
+        ],
+        1
+       ],
+       [
+        "„Veda vrăjilor” este:",
+        [
+         "Atharvaveda",
+         "Samaveda",
+         "Yajurveda"
+        ],
+        0
+       ],
+       [
+        "Câte Upanișade sunt socotite revelate?",
+        [
+         "108",
+         "10",
+         "14"
+        ],
+        2
+       ],
+       [
+        "Întemeietorul sistemului Vedanta:",
+        [
+         "Șankara",
+         "Așoka",
+         "Fa Xian"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "4. Lecțiile Indiei",
+      "intro": "Ce are India de spus cuiva care nu se va face niciodată hindus? Mircea Itu răspunde cu zece cuvinte. Citește-le pe rând și întreabă-te, la fiecare, ce spune Evanghelia în locul lui.",
+      "retine": "În India Absolutul este impersonal și mântuirea este ieșire din existență. În creștinism Dumnezeu este Persoană, iar mântuirea este comuniune în care omul rămâne persoană.",
+      "ob": [
+       "să numești cele trei lecții primite de Eliade",
+       "să explici cele zece lecții ale Indiei",
+       "să formulezi deosebirea creștină"
+      ],
+      "puncte": [
+       "Eliade, „cea mai bună călăuză”: în India (1928–1931) s-a „născut a doua oară” (dvija, „de două ori născut”), adică spiritual.",
+       "Lecția întâi a lui Eliade, o filosofie spirituală: l-au atras Yoga și Samkhya, „formele vii” ale spiritualității, nu Upanișadele sau Vedanta. A reținut că existența omului în lume nu este iluzorie și că destinul stă în puterile omului. L-a impresionat și Tantra, ca tehnică de transfigurare a vieții.",
+       "Lecția a doua, simbolul: într-un sat din Bengal, văzând femeile venerând statuetele lingam, a înțeles că nu obiectul este venerat, ci ceea ce simbolizează: misterul vieții, creativitatea.",
+       "Lecția a treia, omul neolitic: civilizația agricolă vede viața ciclic, ca natura care renaște primăvara. Eliade descoperă afinități cu folclorul românesc și unitatea de fond a umanității în Eurasia.",
+       "A patra lecție, nenumită, este religia cosmică: arătarea sacrului în profan și în ritmurile cosmosului. Pe Eliade nu l-a atras teoria, ci experiența religioasă vie.",
+       "Nemurirea (amritam): sensul suprem al vieții, dobândit după ieșirea din ciclul nașterilor și al morților.",
+       "Eliberarea: scopul vieții, aducătoare de libertate și pace. Mokșa în hinduism, nirvana în budism și jainism, paradisul în creștinism și islam.",
+       "Compasiunea (daya): dăruirea față de toate ființele (Buddha, Bhagavad Gita); în creștinism, mila și iertarea.",
+       "Toleranța: punte spre înțelegere și pace; India dă lumii o lecție de toleranță religioasă.",
+       "Adevărul (satya): ideal înalt; Gandhi îndeamnă la căutarea neobosită a adevărului (satyagraha).",
+       "Răbdarea: duce la calm și pace lăuntrică; mai mult orientală decât occidentală.",
+       "Altruismul: lupta cu egoismul (ahamkara), „rădăcina tuturor relelor” în budism; în creștinism, iubirea aproapelui.",
+       "Detașarea (vairagya): „privirea vulturului”. În Bhagavad Gita: a face fapta fără setea de rod. „Atașarea aduce suferință.” Eminescu: „Tu rămâi la toate rece”.",
+       "Unitatea (ekata): dată de credința în dharma, legea cosmică, și de coincidența contrariilor. Advaita Vedanta: „Există doar Unul, fără al doilea”.",
+       "Spiritualitatea: nu este spiritism. Filosofiile Indiei sunt soteriologii, învățături despre mântuire. Identitatea atman = Brahman: „tat tvam asi”, „acela tu ești”.",
+       "Date generale: 3 milioane km² și peste un miliard de locuitori, a doua țară după China. Alfabetizare 52%, sărăcie mare. Republică parlamentară cu două camere, Lok Sabha și Rajya Sabha. Capitala: New Delhi; Calcutta este centrul cultural.",
+       "Sărbători, imn, stemă: 15 august, Ziua Independenței (1947, mișcarea pașnică a lui Gandhi), și 26 ianuarie, Ziua Republicii. Imnul Janaganamana este scris de Rabindranath Tagore. Stema: capitelul cu lei de la Sarnath, de la Așoka, cu deviza „satyameva jayate”, adevărul triumfă întotdeauna.",
+       "Steagul: în centru roata (cakra), simbolul ciclului reîncarnărilor. Portocaliu: toleranță și sacrificiu, pentru hinduism și budism. Alb: adevăr și puritate, pentru jainism și sikhism. Verde: credință și tinerețe, pentru creștinism și islam. Planta este lotusul, pasărea păunul.",
+       "Religii și limbi: în India s-au născut hinduismul, budismul, jainismul și sikhismul. Sunt cam 900 de limbi și dialecte, 14 principale; hindi este limba de stat, engleza limbă oficială. Sanscrita și pali sunt limbile textelor sacre, pali fiind limba textelor budiste. Sanscrita stă la baza limbilor neo-indiene, inclusiv a limbii rromani, și este înrudită cu latina, slava și greaca veche.",
+       "Deosebirea creștină: în India Absolutul este impersonal, iar mântuirea vine prin cunoaștere și prin ieșirea din existență. În creștinism Dumnezeu este Persoană, Treime, care creează și iubește; mântuirea este comuniune cu El prin har, în care omul rămâne persoană și nu se topește în Absolut."
+      ],
+      "termeni": [
+       [
+        "dvija",
+        "„De două ori născut”: născut și spiritual."
+       ],
+       [
+        "mokșa / nirvana",
+        "Eliberarea, în hinduism / în budism și jainism."
+       ],
+       [
+        "atman / Brahman",
+        "Sinele omului / Absolutul impersonal."
+       ],
+       [
+        "tat tvam asi",
+        "„Acela tu ești”: identitatea dintre om și Absolut."
+       ],
+       [
+        "dharma",
+        "Legea cosmică."
+       ],
+       [
+        "samsara",
+        "Ciclul reîncarnărilor."
+       ],
+       [
+        "soteriologie",
+        "Învățătură despre mântuire."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt cele trei lecții pe care India i le-a dat lui Eliade?",
+        "O filosofie spirituală (Yoga, Samkhya), simbolul și întoarcerea la omul neolitic. A patra, nenumită: religia cosmică."
+       ],
+       [
+        "Enumeră cele zece lecții ale Indiei.",
+        "Nemurirea, eliberarea, compasiunea, toleranța, adevărul, răbdarea, altruismul, detașarea, unitatea, spiritualitatea."
+       ],
+       [
+        "Care este deosebirea creștină față de India?",
+        "Dumnezeu este Persoană, nu Absolut impersonal; mântuirea este comuniune prin har, în care omul rămâne persoană, nu ieșire din existență."
+       ]
+      ],
+      "test": [
+       [
+        "„Tat tvam asi” înseamnă:",
+        [
+         "adevărul triumfă",
+         "acela tu ești",
+         "de două ori născut"
+        ],
+        1
+       ],
+       [
+        "Pe Eliade l-au atras mai ales:",
+        [
+         "Yoga și Samkhya",
+         "Upanișadele",
+         "Vedanta"
+        ],
+        0
+       ],
+       [
+        "Roata de pe steag simbolizează:",
+        [
+         "soarele",
+         "legea lui Așoka",
+         "ciclul reîncarnărilor"
+        ],
+        2
+       ],
+       [
+        "Imnul Indiei este scris de:",
+        [
+         "Tagore",
+         "Gandhi",
+         "Dasgupta"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "5. Mircea Eliade în India",
+      "intro": "Un licean păcălit de o carte proastă jură să meargă la izvoare. Opt ani mai târziu stă în robă portocalie pe malul Gangelui. Asta este povestea, iar la test se cer numele și datele.",
+      "retine": "Eliade nu a căutat în India exotismul, ci unitatea adâncă dintre cultura ei veche și tradițiile populare românești. România, spune el, este un pod între Orient și Occident.",
+      "ob": [
+       "să povestești în ordine drumul lui Eliade în India",
+       "să numești oamenii și locurile",
+       "să spui ce a adus înapoi"
+      ],
+      "puncte": [
+       "Începuturile: în clasa a VI-a, Eliade ține o conferință despre Rama, luată din cartea lui Schuré, „Les Grands initiés”. Află apoi că povestea era inventată. De aici neîncrederea în diletanți și dorința de a merge la izvoare.",
+       "Pregătirea: din 1924, îndemnat de profesorul Nedelea Locusteanu, învață sanscrita; știa deja ceva ebraică și persană. Scrie articole despre India și este influențat de Carlo Formichi, „Apologia budismului”.",
+       "Bursa: în 1928, citind „Istoria filosofiei indiene” a lui Surendranath Dasgupta, îi scrie Maharajahului de Kassimbazar, Manindra Chandra Nandy, și cere o bursă. Îi scrie și lui Dasgupta, care primește să-l îndrume. Îl recomandă profesorii C. Rădulescu-Motru, D. D. Pogoneanu și D. Gusti.",
+       "Drumul: pleacă pe 22 noiembrie 1928, prin Egipt și Ceylon. La Adyar îl întâlnește prima oară pe Dasgupta. Ajunge la Calcutta în ajunul anului 1929.",
+       "Anii de la Calcutta: locuiește într-o pensiune anglo-indiană (Ripon Street 82), din bursa de 90 de rupii. Lucrează 12 ore pe zi numai la sanscrită, cu Dasgupta și cu un pandit; Dasgupta îi laudă „progresele uluitoare”.",
+       "Călătorii și întâlniri: India centrală și Himalaya (Darjeeling, mănăstiri budiste, expediția spre Sikkim). Începe romanul „Isabel și apele diavolului”. Îl cunoaște pe Tagore la Santiniketan, corespondează cu mari orientaliști și îl întâlnește pe Giuseppe Tucci.",
+       "În casa lui Dasgupta: din ianuarie 1930, după obiceiul ca ucenicul să stea lângă învățător. Poartă dhoti, mănâncă pe jos, pe frunză, și învață bengaleza. Vede marea procesiune Kumbhamela.",
+       "Episodul Maitreyi: pe 18 septembrie 1930 Dasgupta află de iubirea dintre Eliade și fiica sa și îi cere să plece.",
+       "Ashramul din Himalaya: șase luni la Swarga Ashram, lângă Rishikesh, cu guru Swami Shivananda. Robă portocalie, baie rituală în Gange, hrană puțină, meditație și yoga. Scrie romanul „Lumina ce se stinge” și studiul „Cunoștințele botanice în vechea Indie”. Tucci îi scrie că trebuie să rămână 5–6 ani; bursa i se prelungește pe 1931.",
+       "Întoarcerea: revenit la Calcutta, studiază la Imperial Library și învață tibetana. Tatăl îl cheamă acasă pentru stagiul militar, ca să nu fie socotit dezertor. Ajunge în țară în decembrie 1931.",
+       "Rodul Indiei: i-a limpezit ideile despre autenticitate și libertate și i-a trezit interesul pentru yoga și tantrism. Volumul „Yoga” (1936) este confirmat mai târziu de specialiști, între care Masson-Oursel. A scris aproape o sută de eseuri despre India.",
+       "Ideea de la capăt: Eliade nu a văzut în India exotism, ci unitatea adâncă dintre cultura aborigenă indiană și tradițiile populare românești. Într-o scrisoare către Constantin Noica (1981) visează un institut de orientalistică în România.",
+       "România, „pod între Orient și Occident”: semănăm cu orientalii nu pentru că „ne-am turcit”, ci pentru că la noi, ca în Asia, s-a păstrat creativitatea culturii de tip neolitic. I-a influențat pe indianiștii Sergiu Al-George, Anton Zigmund Cerbu și Arion Roșu."
+      ],
+      "termeni": [
+       [
+        "Surendranath Dasgupta",
+        "Profesorul lui Eliade la Calcutta, autorul „Istoriei filosofiei indiene”."
+       ],
+       [
+        "Maharajahul de Kassimbazar",
+        "Manindra Chandra Nandy, cel care i-a dat bursa."
+       ],
+       [
+        "Swarga Ashram",
+        "Ashramul de lângă Rishikesh, unde Eliade a stat șase luni cu Swami Shivananda."
+       ],
+       [
+        "„Yoga” (1936)",
+        "Volumul în care Eliade își adună cercetarea din India."
+       ]
+      ],
+      "intrebari": [
+       [
+        "De ce a hotărât Eliade să meargă „la izvoare”?",
+        "Pentru că în liceu a ținut o conferință după cartea lui Schuré și a aflat apoi că povestea era inventată."
+       ],
+       [
+        "Ce s-a întâmplat pe 18 septembrie 1930?",
+        "Dasgupta a aflat de iubirea dintre Eliade și fiica sa, Maitreyi, și i-a cerut să plece."
+       ],
+       [
+        "Ce înseamnă pentru Eliade că România este „un pod”?",
+        "Că la noi, ca în Asia, s-a păstrat creativitatea culturii de tip neolitic; asemănarea nu vine din influența turcească."
+       ]
+      ],
+      "test": [
+       [
+        "Eliade pleacă spre India în:",
+        [
+         "1924",
+         "22 noiembrie 1928",
+         "decembrie 1931"
+        ],
+        1
+       ],
+       [
+        "Guru de la Swarga Ashram:",
+        [
+         "Swami Shivananda",
+         "Tagore",
+         "Tucci"
+        ],
+        0
+       ],
+       [
+        "La sanscrită l-a îndemnat profesorul:",
+        [
+         "D. Gusti",
+         "C. Noica",
+         "Nedelea Locusteanu"
+        ],
+        2
+       ],
+       [
+        "Se întoarce în țară pentru:",
+        [
+         "stagiul militar",
+         "doctorat",
+         "o catedră"
+        ],
+        0
+       ]
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "liturgica",
@@ -3126,8 +3630,8 @@ window.PLATFORMA = {
   {
    "grup": "Materia scrisă pe capitole",
    "puncte": [
-    "Scrisă: Dogmatică, Morală.",
-    "De scris: Istoria religiilor, Liturgică, Muzică (teoria glasurilor), Apologetică, Drept canonic, Pedagogie digitală.",
+    "Scrisă: Dogmatică, Morală, Istoria religiilor (partea despre India).",
+    "De scris: Istoria religiilor (religia grecilor; dharma, caste, stadiile vieții), Liturgică, Muzică (teoria glasurilor), Apologetică, Drept canonic, Pedagogie digitală.",
     "Nu se pot scrie până nu apar cursurile: Catehetică, Spiritualitate."
    ]
   }
