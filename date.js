@@ -4673,7 +4673,7 @@ window.PLATFORMA = {
    "lipseste": [
     "Capitolele de examen din Braniște",
     "Foundoulis, volumul 3",
-    "Modulele pentru restul temelor: calendarul și anul bisericesc, apoi imnografia și arhitectura"
+    "Modulele pentru imnografie și arhitectură (alte părți din Braniște)"
    ],
    "resurse": [
     {
@@ -4875,7 +4875,7 @@ window.PLATFORMA = {
     ]
    },
    "materie": {
-    "sursa": "Module scrise direct din Pr. Prof. Ene Braniște, „Liturgica generală”, volumul I, capitol cu capitol, în ordinea temelor de seminar. Deocamdată sunt scrise paginile 23–178: partea întâi, partea despre cult și partea despre persoanele liturgice. Nu înlocuiesc manualul.",
+    "sursa": "Module scrise direct din Pr. Prof. Ene Braniște, „Liturgica generală”, volumul I, capitol cu capitol, în ordinea temelor de seminar. Sunt scrise paginile 23–206: Liturgica privită ca disciplină, cultul, persoanele liturgice, calendarul și anul bisericesc. Nu înlocuiesc manualul.",
     "capitole": [
      {
       "titlu": "1. Liturgica, disciplină teologică",
@@ -6355,6 +6355,298 @@ window.PLATFORMA = {
         2
        ]
       ]
+     },
+     {
+      "titlu": "12. Calendarul",
+      "intro": "Unsprezece minute pe an. Atât a greșit astronomul lui Cezar, și din unsprezece minute s-au făcut treisprezece zile, două calendare și o ceartă care ține de patru veacuri. Ca preot vei fi întrebat despre „stilul vechi”; aici ai răspunsul, cu cifre.",
+      "retine": "Calendarul iulian (Sosigene, 46 î.Hr.) socotește anul de 365 de zile și un sfert și rămâne în urmă cu o zi la 128 de ani. Apusul l-a îndreptat la 1582 (reforma gregoriană). Ortodocșii au hotărât îndreptarea la Constantinopol, în 1923, dar nu toți au aplicat-o. Biserica Ortodoxă Română ține un calendar mixt: stil nou pentru sărbătorile cu dată fixă, Pascalia veche pentru cele cu dată schimbătoare.",
+      "ob": [
+       "să explici unitățile de măsură a timpului și problema calendarului",
+       "să arăți greșeala calendarului iulian și cele două îndreptări",
+       "să descrii cele trei grupe în care este împărțită azi creștinătatea"
+      ],
+      "puncte": [
+       "Timpul, făcut odată cu lumea: după Fericitul Augustin, lumea n-a fost făcută în timp, ci odată cu timpul. Hristos este axa timpului: înainte de El, istoria era așteptare; după întrupare a început „plinirea vremii” (Efeseni 1, 10).",
+       "Timpul liturgic: fiindcă Hristos este veșnic prezent în Biserică, pomenirea liturgică nu este doar amintire. La marile sărbători ajungem un fel de martori ai evenimentelor. „În vremea aceea”, de la începutul fiecărei Evanghelii citite la Liturghie, este timpul sfințit, un veșnic „acum”.",
+       "Ce este calendarul: un sistem de măsurare a timpului, care îi arată durata și împărțirile. Cuvântul vine de la latinescul kalendae, prima zi a lunii, când romanii erau chemați în for pentru vestirile publice.",
+       "De ce au apărut calendarele: din nevoia de a fixa în timp sărbătorile și de a pune rânduială în munci. Se întemeiază pe mișcarea lunii și a soarelui, puși de Dumnezeu „să deosebească timpurile anului, zilele și anii” (Facerea 1, 14).",
+       "Ziua solară medie: unitatea de măsură mijlocie; timpul unei rotații a Pământului în jurul axei. Are 24 de ore.",
+       "Săptămâna: răstimpul dintre două faze ale lunii, de aproximativ șapte zile.",
+       "Luna lunară (sinodică): de la o lună nouă la alta: 29 de zile, 12 ore, 44 de minute și aproape 3 secunde.",
+       "Anul tropic (solar, astronomic): o rotație a Pământului în jurul Soarelui, de la un echinocțiu de primăvară la altul: 365 de zile, 5 ore, 48 de minute și 45–46 de secunde.",
+       "Problema calendarului: anul tropic nu are un număr întreg de zile. De aceea se folosește anul civil, convențional, numai cu zile întregi, care trebuie din când în când potrivit cu cel astronomic. Cel mai bun calendar este cel al cărui an se apropie cel mai mult de anul ceresc.",
+       "Feluri de calendare: lunare, la cele mai vechi popoare (primul calendar egiptean, de 354 de zile; la început și grecii și romanii; azi musulmanii, în viața religioasă); mixt, lunaro-solar, la evrei; solar, folosit întâi de egipteni și desăvârșit de romani.",
+       "Calendarul iulian: întocmit în anul 46 î.Hr. de astronomul alexandrin Sosigene, sub Iulius Cezar. Este primul calendar solar științific. Anul are 365 de zile, iar la patru ani se adaugă o zi: anul bisect, de 366 de zile.",
+       "Lunile și zilele: Sosigene a păstrat cele 12 luni, împărțiri convenționale, fără legătură cu mersul lunii. Februarie, pe atunci ultima lună, are 28 de zile, iar în anii bisecți 29. Numele lunilor și ale zilelor sunt latinești, afară de sâmbătă, de la sabatul iudaic, venit tot prin latină.",
+       "Începutul anului: echinocțiul cădea atunci la 24 martie, iar anul începea la 1 martie, mutat curând la 1 ianuarie. De aceea septembrie, octombrie, noiembrie și decembrie poartă încă numele de a șaptea, a opta, a noua și a zecea lună.",
+       "Ce au adăugat creștinii: sărbătorile lor și împărțirea în săptămâni de șapte zile, moștenită de la evrei, în locul grupei romane de opt zile și al numărării după calende, ide și none.",
+       "Greșeala calendarului iulian: anul lui este mai lung decât cel astronomic cu 11 minute și 14–15 secunde. Diferența face o zi la 128 de ani și trei zile la 384 de ani; calendarul rămâne în urmă.",
+       "Cum s-a văzut greșeala: prin data Paștilor, legată de echinocțiul de primăvară și de prima lună plină de după el. Echinocțiul, pus de Sosigene la 24 martie, ajunsese pe vremea Sinodului I Ecumenic la 21 martie.",
+       "Sinodul de la Niceea (325): a hotărât ca echinocțiul să fie socotit la 21 martie, dar n-a luat măsuri pentru viitor. În secolul al XVI-lea, diferența față de echinocțiul adevărat ajunsese la 10 zile.",
+       "Cine a semnalat greșeala: în secolele XIII–XIV, Roger Bacon, Nichifor Gregoras, Isaac Arghiros, Ghemistos Plethon și Nicolae Cusanus.",
+       "Reforma gregoriană (1582): făcută sub papa Grigorie al XIII-lea, din inițiativa Sinodului de la Trident, cu astronomul Luigi Lilio. S-au șters cele 10 zile: 5 octombrie 1582 a devenit 15 octombrie. Dintre anii seculari rămân bisecți numai unii: 1600 și 2000 da; 1700, 1800 și 1900 nu. Potrivirea este asigurată pentru cel puțin 3400 de ani.",
+       "Răspândirea ei: în secolele XVI–XVIII, la toate statele și Bisericile catolice și protestante; apoi și la state necreștine: Japonia (1873), China (1912), Turcia (1926), Egipt (1928).",
+       "Răsăritul nu a primit-o: din motive confesionale, Bisericile Ortodoxe au văzut în ea o unealtă a prozelitismului catolic. Au păstrat calendarul neîndreptat, numit de atunci stil vechi, față de cel gregorian, stil nou. Diferența a crescut de la 10 zile la 13, după 1900.",
+       "Statele ortodoxe trec la stilul nou în viața civilă: Bulgaria și Rusia sovietică în 1918, Serbia și România în 1919, Grecia în 1923.",
+       "Congresul de la Constantinopol (1923): a hotărât îndreptarea calendarului și în Bisericile Ortodoxe: ștergerea celor 13 zile și o regulă a anilor bisecți mai bună decât cea gregoriană. Dintre anii seculari rămân bisecți numai cei care, împărțiți la 9, dau rest 2 sau 6 (2000 și 2400 da; 2100, 2200, 2300 nu). Potrivirea ține cam 44.000 de ani.",
+       "Aplicarea, lăsată fiecărei Biserici: după manual, au primit calendarul îndreptat Patriarhia Ecumenică, Bisericile Greciei și Albaniei, Ciprul, Polonia, Antiohia, Biserica Ortodoxă Română, Alexandria (1928), Cehoslovacia, Finlanda (încă din 1917) și Bulgaria (1968).",
+       "Cine a rămas pe stil vechi: Patriarhia Ierusalimului, Biserica Rusă, Biserica Sârbă și mănăstirile Muntelui Athos. Pilda lor i-a încurajat pe disidenții de la noi și din alte părți, numiți stiliști sau calendariști.",
+       "Paștile, împreună: din pricina aceasta, și Bisericile cu calendar îndreptat au hotărât să prăznuiască Paștile și sărbătorile legate de el după Pascalia veche, odată cu cele rămase la calendarul iulian.",
+       "Trei grupe azi: Bisericile Ortodoxe pe stil vechi, cu 13 zile în urmă; Bisericile apusene, cu stilul nou aplicat întreg; și, între ele, Bisericile Ortodoxe cu calendar mixt, ca a noastră: stil nou pentru sărbătorile cu dată fixă, Pascalia veche pentru cele cu dată schimbătoare, ca îngăduință față de Bisericile rămase la stilul vechi.",
+       "Unificarea: după manual, va fi cu putință numai când și Bisericile rămase la stilul vechi vor primi calendarul îndreptat."
+      ],
+      "extra": [
+       "Două precizări ale mele. Manualul spune că rămân bisecți anii seculari „care se împart exact la patru”; regula gregoriană, mai exact, privește numărul sutelor (1600 și 2000 da, fiindcă 16 și 20 se împart la 4). Iar lista Bisericilor de pe fiecare calendar este cea din manual și poate fi depășită de schimbări mai noi; verific-o înainte s-o folosești ca dată de azi."
+      ],
+      "termeni": [
+       [
+        "an tropic",
+        "Anul astronomic: 365 de zile, 5 ore, 48 de minute și 45–46 de secunde."
+       ],
+       [
+        "an bisect",
+        "An de 366 de zile."
+       ],
+       [
+        "calendar iulian",
+        "Calendarul lui Sosigene (46 î.Hr.); stilul vechi."
+       ],
+       [
+        "calendar gregorian",
+        "Calendarul îndreptat în Apus la 1582; stilul nou."
+       ],
+       [
+        "echinocțiu de primăvară",
+        "Momentul când ziua este egală cu noaptea; socotit de Sinodul I la 21 martie."
+       ],
+       [
+        "Pascalie",
+        "Rânduiala de socotire a datei Paștilor."
+       ],
+       [
+        "calendar mixt",
+        "Stil nou pentru datele fixe, Pascalia veche pentru cele schimbătoare."
+       ],
+       [
+        "stiliști",
+        "Disidenții care țin încă stilul vechi."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care este greșeala calendarului iulian?",
+        "Anul lui este mai lung decât cel astronomic cu 11 minute și 14–15 secunde, ceea ce face o zi la 128 de ani."
+       ],
+       [
+        "Ce a făcut reforma gregoriană?",
+        "A șters 10 zile (5 octombrie 1582 a devenit 15 octombrie) și a hotărât ca dintre anii seculari să rămână bisecți numai unii (1600, 2000)."
+       ],
+       [
+        "Ce s-a hotărât la Constantinopol în 1923?",
+        "Îndreptarea calendarului și în Bisericile Ortodoxe: ștergerea celor 13 zile și o regulă mai bună a anilor bisecți, aplicarea rămânând la alegerea fiecărei Biserici."
+       ],
+       [
+        "Ce calendar ține Biserica Ortodoxă Română?",
+        "Un calendar mixt: stil nou pentru sărbătorile cu dată fixă și Pascalia veche pentru cele cu dată schimbătoare."
+       ]
+      ],
+      "test": [
+       [
+        "Calendarul iulian a fost întocmit de:",
+        [
+         "Sosigene",
+         "Luigi Lilio",
+         "Dionisie Exiguul"
+        ],
+        0
+       ],
+       [
+        "Calendarul iulian rămâne în urmă cu o zi la:",
+        [
+         "4 ani",
+         "128 de ani",
+         "384 de ani"
+        ],
+        1
+       ],
+       [
+        "Diferența dintre cele două calendare este azi de:",
+        [
+         "10 zile",
+         "11 zile",
+         "13 zile"
+        ],
+        2
+       ],
+       [
+        "Congresul interortodox pentru îndreptarea calendarului s-a ținut în:",
+        [
+         "1582",
+         "1923",
+         "1968"
+        ],
+        1
+       ],
+       [
+        "Sinodul I Ecumenic a socotit echinocțiul de primăvară la:",
+        [
+         "21 martie",
+         "24 martie",
+         "1 martie"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "13. Anul bisericesc și împărțirile lui",
+      "intro": "Biserica nu numără doar zilele, le sfințește. Fiecare seară începe o zi, fiecare zi a săptămânii are un stăpân, fiecare an spune din nou toată mântuirea. Dacă înțelegi cum se împletesc cele două cicluri, înțelegi de ce stau pe strană două cărți deodată.",
+      "retine": "Ziua liturgică începe seara, cu Vecernia. Săptămâna începe duminica și rânduiește cele opt glasuri. Anul bisericesc începe la 1 septembrie și are trei perioade: Triodul (10 săptămâni), Penticostarul (8) și Octoihul (26–40). Două cicluri se împletesc: cel mobil, pascal, și cel fix, al Mineielor.",
+      "ob": [
+       "să explici ziua, săptămâna și luna liturgică",
+       "să spui cui este închinată fiecare zi a săptămânii",
+       "să descrii cele trei perioade ale anului și cele două cicluri"
+      ],
+      "puncte": [
+       "Temeiul: „Iată, Eu cu voi sunt în toate zilele, până la sfârșitul veacului” (Matei 28, 20). Biserica face simțită prezența Mântuitorului ținând mereu vie pomenirea vieții și a faptelor Lui și ale sfinților.",
+       "Nu doar amintire, ci retrăire: prin sărbători, posturi, pomeniri și slujbe, care revin într-o anumită ordine, retrăim momentele mântuirii.",
+       "Patru cercuri concentrice: Biserica sfințește prin rugăciune toate împărțirile timpului: ziua, săptămâna, luna și anul, și prin ele toată viața noastră.",
+       "Ziua liturgică începe seara: este răstimpul dintre două seri. De aceea slujba oricărei zile începe cu Vecernia din ajun, cea dintâi dintre Laude. Datina este moștenită de la iudei: „Și a fost seară și a fost dimineață: ziua întâi” (Facerea 1, 5).",
+       "Fiecare zi are pomenirea ei: un eveniment al mântuirii sau unul ori mai mulți sfinți, cum arată calendarul de perete, sinaxarul de la sfârșitul Ceaslovului, Liturghierului și Molitfelnicului și Mineiele.",
+       "Zile de rând și zile de sărbătoare. Cele mai însemnate zile ale anului: Vinerea Patimilor, Duminica Paștilor și Duminica Rusaliilor, legate de Moartea Domnului, de Învierea Lui și de Pogorârea Duhului Sfânt.",
+       "Ceasurile: împărțire moștenită de la evrei, care o luaseră de la asiro-babilonieni. Ziua, de 12 ore, avea patru sferturi de câte trei ore: Ceasul I (cam 6–9), Ceasul III (9–12), Ceasul VI (12–15) și Ceasul IX (15–18). Noaptea era împărțită în străji.",
+       "Ceasuri inegale: orele se numărau de la răsăritul soarelui, deci ceasurile erau mai lungi vara și mai scurte iarna. Numai la echinocții erau egale. Ora a șasea din zi cădea totdeauna la amiază, iar a șasea din noapte, la miezul nopții.",
+       "Cele șapte Laude: Vecernia, Pavecernița, Miezonoptica, Utrenia și Ceasurile nu se mai săvârșesc azi exact la ceasurile din numele lor, dar închipuie zilnic toată iconomia mântuirii, de la facerea lumii până la sfârșitul ei.",
+       "Săptămâna: necunoscută lumii greco-romane dinainte de Hristos; exista la iudei. Moise i-a dat temei religios: șase zile de lucru și una de odihnă, după chipul zilelor creației. Cuvântul vine din latină: septimana.",
+       "Săptămâna liturgică: începe cu duminica, adică de la Vecernia de sâmbătă seara, și se încheie sâmbăta, cu Ceasul IX. Duminica este prima zi, sâmbăta ultima.",
+       "Glasurile: săptămâna rânduiește șirul celor opt glasuri ale Octoihului. Fiecare ține o săptămână și revine din opt în opt, începând de la Paști: glasul I în Săptămâna Luminată, glasul II în a lui Toma, glasul III în a Mironosițelor și așa mai departe.",
+       "Numărarea săptămânilor: cele 52 de săptămâni se numără după Paști și după Rusalii. Șirul începe cu Săptămâna Luminată și se încheie cu Săptămâna Patimilor (Săptămâna Mare). Între două Paști pot fi mai multe sau mai puține de 52.",
+       "Săptămânile cele mai însemnate: a Patimilor și cea Luminată. Au un rost aparte și săptămânile dinainte și de după Rusalii, Înălțarea Sfintei Cruci, Nașterea Domnului și Botezul Domnului.",
+       "Duminica: sărbătoarea săptămânală a Învierii Domnului.",
+       "Lunea: a sfinților îngeri, făcuți înaintea oamenilor și slujitori ai mântuirii lor.",
+       "Marțea: a sfinților proroci și îndeosebi a Sf. Ioan Botezătorul, cel din urmă și cel mai mare dintre ei, mijlocitor între Legea Veche și cea Nouă.",
+       "Miercurea și vinerea: ale Sfintei Cruci și ale Patimilor; miercuri s-a ținut sfatul pentru prinderea lui Iisus, vineri a fost răstignit.",
+       "Joia: a sfinților apostoli, fiindcă joi a fost Cina cea de Taină. Tot joi este pomenit Sf. Ierarh Nicolae, ca reprezentant al sfinților ierarhi, urmașii apostolilor.",
+       "Sâmbăta: a tuturor morților și întâi a mucenicilor și mărturisitorilor. Două temeiuri: în această zi Domnul a stat cu trupul în mormânt și S-a pogorât la iad; și sâmbăta, ziua odihnei Ziditorului, este icoana odihnei veșnice.",
+       "Luna: are un rol mai mic în cult decât săptămâna. Șirul lunilor bisericești începe cu septembrie și se încheie cu august. Fiecare zi a lunii are pomenirea ei, o dată pe an: 1 ianuarie, Tăierea împrejur și Sf. Vasile; 2 februarie, Întâmpinarea Domnului; 29 iunie, Sf. Apostoli Petru și Pavel. Din împărțirea pe luni s-au născut cele 12 Mineie.",
+       "Anul bisericesc începe la 1 septembrie: după tradiția moștenită din Legea Veche, în această zi a început facerea lumii și tot atunci Și-ar fi început Mântuitorul propovăduirea, citind în sinagogă din Isaia (Luca 4, 18–19). La romano-catolici, anul începe cu prima duminică din Advent, cea mai apropiată de 30 noiembrie.",
+       "Inima anului: Paștile, cu Săptămâna Patimilor dinainte. În jurul lor anul se împarte în trei perioade, numite după cartea de strană a fiecăreia.",
+       "Perioada Triodului (prepascală): de la Duminica Vameșului și a Fariseului până la Paști: zece săptămâni. Primele trei pregătesc postul; celelalte șapte sunt Postul Paștilor.",
+       "Perioada Penticostarului (pascală): de la Paști până la Duminica Tuturor Sfinților, prima după Rusalii: opt săptămâni.",
+       "Perioada Octoihului (postpascală): tot restul anului, de la sfârșitul Penticostarului la începutul Triodului. Este cea mai lungă: între 26 și 40 de săptămâni, după data Paștilor. Toate trei încep și sfârșesc la date schimbătoare.",
+       "Vârful fiecărei perioade: Octoihul are în centru Nașterea Domnului, urmată de Bobotează; Triodul urcă spre Vinerea Patimilor; Penticostarul începe cu Paștile și se încheie cu Rusaliile.",
+       "Cele trei slujiri ale Mântuitorului: Octoihul reînnoiește slujirea Lui de Învățător (Proroc); Triodul, pe cea de Arhiereu, împlinită prin jertfă; Penticostarul, pe cea de Împărat, biruitor al păcatului și al morții. Cea mai însemnată este cea arhierească; de aceea tot cultul are un caracter pascal.",
+       "Rostul anului bisericesc: prin el, viața lui Hristos este făcută prezentă în chip liturgic în fiecare an; este un fel de prelungire a întrupării. Fiecare an este istoria mântuirii pe scurt.",
+       "Două cicluri: cel mobil, pascal sau hristologic, se rotește în jurul Paștilor și Îl are în centru numai pe Mântuitorul (Octoih, Triod, Penticostar); este o rămășiță a calendarului lunar al evreilor. Cel fix, sanctoral sau mineal, pomenește sfinții fiecărei zile, din septembrie până în august; este curat creștin, așezat pe calendarul solar iulian.",
+       "De ce două cărți pe strană: fiecare zi ține de amândouă ciclurile: ca zi a săptămânii, de cel pascal; ca zi a lunii, de cel mineal. De aceea slujba ei se alcătuiește, după Tipic, din cântările Octoihului (ori ale Triodului sau Penticostarului) împletite cu ale Mineiului."
+      ],
+      "termeni": [
+       [
+        "zi liturgică",
+        "Răstimpul dintre două seri; începe cu Vecernia din ajun."
+       ],
+       [
+        "Ceasurile",
+        "Sferturile zilei (I, III, VI, IX), devenite nume de slujbe."
+       ],
+       [
+        "Săptămâna Luminată",
+        "Prima săptămână după Paști; cu ea începe șirul săptămânilor."
+       ],
+       [
+        "Triod",
+        "Cartea și perioada prepascală: zece săptămâni."
+       ],
+       [
+        "Penticostar",
+        "Cartea și perioada pascală: opt săptămâni."
+       ],
+       [
+        "Octoih",
+        "Cartea celor opt glasuri și perioada cea mai lungă a anului."
+       ],
+       [
+        "Minei",
+        "Cartea cu slujbele sfinților dintr-o lună; sunt douăsprezece."
+       ],
+       [
+        "ciclu pascal",
+        "Ciclul mobil, al sărbătorilor legate de Paști."
+       ],
+       [
+        "ciclu mineal",
+        "Ciclul fix, al sfinților de peste an."
+       ],
+       [
+        "Advent",
+        "Timpul dinaintea Crăciunului, cu care începe anul la catolici."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Când începe ziua liturgică și de ce?",
+        "Seara, cu Vecernia din ajun, după datina iudaică oglindită în Facerea 1, 5."
+       ],
+       [
+        "Cui este închinată fiecare zi a săptămânii?",
+        "Duminica: Învierii; lunea: îngerilor; marțea: prorocilor și Sf. Ioan Botezătorul; miercurea și vinerea: Crucii și Patimilor; joia: apostolilor și Sf. Nicolae; sâmbăta: morților și mucenicilor."
+       ],
+       [
+        "Care sunt cele trei perioade ale anului bisericesc și cât țin?",
+        "Triodul, zece săptămâni; Penticostarul, opt; Octoihul, restul anului, între 26 și 40 de săptămâni."
+       ],
+       [
+        "Ce sunt cele două cicluri ale anului bisericesc?",
+        "Cel mobil (pascal, hristologic), legat de Paști, și cel fix (mineal, sanctoral), al sfinților din fiecare zi a lunii."
+       ]
+      ],
+      "test": [
+       [
+        "Anul bisericesc ortodox începe la:",
+        [
+         "1 ianuarie",
+         "1 septembrie",
+         "prima duminică din Advent"
+        ],
+        1
+       ],
+       [
+        "Joia este închinată:",
+        [
+         "sfinților apostoli",
+         "sfinților îngeri",
+         "sfinților proroci"
+        ],
+        0
+       ],
+       [
+        "Perioada Penticostarului ține:",
+        [
+         "șapte săptămâni",
+         "opt săptămâni",
+         "zece săptămâni"
+        ],
+        1
+       ],
+       [
+        "Glasul I se cântă în:",
+        [
+         "Săptămâna Patimilor",
+         "Săptămâna Luminată",
+         "săptămâna Tuturor Sfinților"
+        ],
+        1
+       ],
+       [
+        "Perioada Triodului reînnoiește slujirea Mântuitorului de:",
+        [
+         "Învățător",
+         "Arhiereu",
+         "Împărat"
+        ],
+        1
+       ]
+      ]
      }
     ]
    }
@@ -6795,8 +7087,7 @@ window.PLATFORMA = {
   {
    "grup": "Materia scrisă pe capitole",
    "puncte": [
-    "Scrisă: Dogmatică, Morală, Istoria religiilor.",
-    "În lucru: Liturgică (scrise p. 23–178 din Braniște).",
+    "Scrisă: Dogmatică, Morală, Istoria religiilor, Liturgică (p. 23–206 din Braniște).",
     "De scris: Muzică (teoria glasurilor), Apologetică, Drept canonic, Pedagogie digitală.",
     "Nu se pot scrie până nu apar cursurile: Catehetică, Spiritualitate."
    ]
