@@ -563,8 +563,7 @@ window.PLATFORMA = {
    "lipseste": [
     "Lista celor 15 teme",
     "Cerințele de redactare a lucrării",
-    "Forma și data examenului",
-    "Materia scrisă pe capitole"
+    "Forma și data examenului"
    ],
    "resurse": [
     {
@@ -612,7 +611,158 @@ window.PLATFORMA = {
      "leg": "f:1qgvYx35tjnkqQsrMN-uvqOGbFYkL7ted",
      "fel": "pdf"
     }
-   ]
+   ],
+   "materie": {
+    "sursa": "Rezumat pe capitole al celor opt prelegeri de curs (Pr. Petru Cernat), sprijinite pe manualul Pr. Gheorghe Popa, „Introducere în Teologia morală”. Nu înlocuiește cursul: lecturile obligatorii de la fiecare capitol se citesc separat.",
+    "capitole": [
+     {
+      "titlu": "1. Curs introductiv: teologie și morală",
+      "puncte": [
+       "„Teologie” vine de la Theos (Dumnezeu) și logia (vorbire, învățătură).",
+       "La Platon (Republica II, 379a) teologia înseamnă mitologia în valoarea ei educativă, nu o filosofie despre Dumnezeu. Aristotel îi opune pe „teologi” (Hesiod, Homer), cu viziunea lor mitică, „fiziologilor” (Thales); în al doilea înțeles, „filosofia teologică” este treapta cea mai înaltă a filosofiei teoretice, metafizica.",
+       "În creștinism termenul înseamnă la început tot „învățătură despre zei” (Atenagora, Sf. Iustin, Clement Alexandrinul). Clement îl aplică și credinței creștine (Stromate I și V). Origen îl creștinează: a-L mărturisi pe Dumnezeu (Contra lui Celsus II). Eusebiu de Cezareea scrie „Despre teologia bisericească” (337/338).",
+       "În Biserica primară teologia răspunde unei întreite nevoi: catehetică (învățarea creștinilor), apologetică (apărarea și formularea credinței) și doxologică (lauda lui Dumnezeu).",
+       "Sf. Atanasie cel Mare (Despre întruparea Cuvântului, 57): cine vrea să-i înțeleagă pe teologi trebuie să-și curețe sufletul prin felul de viață. Teologia este efort moral și intelectual deopotrivă.",
+       "Sf. Grigorie Teologul: făptuirea este treapta spre contemplație (Cuv. 20); a vorbi despre Dumnezeu nu este al tuturor, ci al celor curățiți (Cuv. 27).",
+       "Evagrie Ponticul: viața creștină are două etape. Practicul: împlinirea poruncilor și virtutea, care duc la nepătimire. Gnosticul: contemplația naturală a sensurilor din lucruri, apoi teologia, contemplarea Sfintei Treimi. „Dacă te rogi cu adevărat, ești teolog.”",
+       "Definiția teologiei (PF Daniel): explicitarea credinței Bisericii pentru fiecare generație și context pastoral, ca să facă cunoscută iubirea lui Dumnezeu și să-i conducă pe oameni la mântuire și sfințenie.",
+       "Experiență și cunoaștere: orice experiență produce o cunoaștere și orice cunoaștere face inteligibilă o experiență. Patru tipuri, fiecare cu întrebarea ei: tehnică (funcționează?), științifică sau filosofică (este adevărat?), estetică (este frumos?), morală (este bine sau rău?).",
+       "„Morală”: din latinescul moralis, de la mos, moris (datină, obicei). În greacă ethikos, de la ethos (felul în care locuiești un spațiu, habitudine), înrudit cu ethos-ul scris cu epsilon (datină, obicei). La Homer ethos este vatra strămoșilor; la Heraclit arată legătura omului cu divinitatea.",
+       "În Noul Testament apare ethos cu epsilon, cu sensul de obicei (Luca 1, 9; 2, 42; 22, 39; Ioan 19, 40; Fapte 6, 14). I Corinteni 15, 33: tovărășiile rele strică obiceiurile bune.",
+       "Scriitorii creștini preiau termenii: Clement Romanul (ethosul ospitalității și al curăției), Clement Alexandrinul, Sf. Grigorie de Nyssa. Alte expresii pentru morală: a umbla după Duh, a trăi în Hristos. Sensul adânc al moralei creștine este participarea la viața lui Dumnezeu.",
+       "Definiția Teologiei morale: disciplina teologică ce, pe temeiul Revelației împlinite în Iisus Hristos și actualizate în spațiul sacramental și liturgic al Bisericii, analizează critic și prezintă științific principiile fundamentale ale vieții morale creștine.",
+       "Obiectul eticii este ethosul omenesc. Primele tratate: Aristotel, Etica nicomahică și Etica eudemică. Scopul este practic: să devenim virtuoși, nu să cunoaștem virtutea (Etica nicomahică II, 2).",
+       "Sf. Maxim Mărturisitorul, Răspunsuri către Talasie 27: deosebirea dintre logos (definiția poruncii) și tropos (modul de împlinire). Este lectură de curs."
+      ]
+     },
+     {
+      "titlu": "2. Omul și vocația sa morală",
+      "puncte": [
+       "Facere 1, 1. Dumnezeu: Elohim în ebraică, Theos în greacă; în Facere 2, 4, Iahve Elohim, Kyrios ho Theos. Verbul „a face” (bara) apare în trei momente: crearea cosmosului (v. 1), a vieții simțitoare (v. 21) și a omului (v. 27).",
+       "„Întru început”: „întru” înseamnă și „în”, și „înspre”. Începutul este un orizont în care se creează lumea (vezi și prologul Evangheliei după Ioan).",
+       "Facere 2, 2: odihna este un alt mod al lui Dumnezeu de a lucra și de a fi prezent în creație. Ziua a șaptea nu are seară și dimineață: timpul cosmic devine timp liturgic. El Shaddai: Atotțiitorul, Cel care își pune o limită.",
+       "Textele despre crearea omului: Facere 1, 26–27; 2, 7; 2, 16–17 (porunca); 2, 21–24 (crearea femeii); 3, 1–5 (dialogul cu șarpele); 4, 1; 4, 25; 5, 1–2.",
+       "Capitolele 1 și 5 folosesc adam (om), zakar (parte bărbătească) și neqebah (parte femeiască). Capitolele 2–4 folosesc adam, is (bărbat, mire) și issa (femeie, mireasă). Adam devine nume propriu în Septuaginta de la Facere 2, 16, iar în textul masoretic de la 4, 25.",
+       "Omul este chip și icoană a lui Dumnezeu: persoană unică și irepetabilă, interlocutor al lui Dumnezeu, nu un fenomen determinat doar biologic, psihologic și social. Chipul adevărat al lui Dumnezeu este Hristos (Coloseni 1, 15–18; II Corinteni 4, 4); omul este creat „după chipul Chipului”.",
+       "Persoana presupune individualitatea naturală, dar o depășește prin capacitatea de a se dărui liber. Persoana se cunoaște prin iubire, nu prin rațiune.",
+       "Constituția omului: trup (soma), carne (sarx, ebr. basar), suflet (psyche, ebr. nefeș), duh (pnevma, ebr. ruah). Omul din afară și omul lăuntric: II Corinteni 4, 16; Romani 7, 22; Efeseni 3, 16. La Sf. Pavel pnevma este partea superioară a sufletului, capabilă să primească harul; psyche este principiul vital.",
+       "Aspectul moral: omul trupesc (sarkinos, I Corinteni 3, 1) și cel firesc (psychikos, I Corinteni 2, 14) nu primesc cele duhovnicești. Omul duhovnicesc (pnevmatikos, I Corinteni 2, 15) își deschide mintea (nous) lucrării Duhului și ține legea, care este duhovnicească (Romani 7, 14).",
+       "Vocație: din latinescul vocatio, invitație sau citație. În Teologia morală: invitația pe care Dumnezeu o face omului de a-și asuma existența în comuniune cu El și răspunsul concret al omului.",
+       "Vocația este dar. Vocația generală este comună tuturor; vocația specifică este darul personal al Duhului, binele pe care fiecare îl datorează celorlalți (Romani 12, 5–8; I Petru 4, 10–11).",
+       "Specificul creștin: filosofia antică vedea în om un microcosmos. Părinții precizează că vocația ultimă a omului vine din calitatea de icoană a lui Dumnezeu: omul este preot al creației, chemat să o înalțe spre Dumnezeu. Creația este o „Biserică în devenire”, loc al unei Liturghii cosmice. Numirea animalelor de către Adam este investirea lui cu vocație sacerdotală.",
+       "Sf. Maxim Mărturisitorul, cele cinci distincții: necreat și creat; inteligibil și sensibil; cer și pământ; rai și restul pământului; bărbat și femeie. Vocația originară a omului era să le unească și să recapituleze în sine universul, îndumnezeindu-se împreună cu el.",
+       "Lectură obligatorie: Sf. Maxim Mărturisitorul, Ambigua 42 (PSB 80), despre căderea lui Adam. Facultativ: P. Nellas, „Omul, animal îndumnezeit”, capitolul „Veșmintele de piele”."
+      ]
+     },
+     {
+      "titlu": "3. Binele și răul. Căderea și moartea",
+      "puncte": [
+       "După Facere 1–2, binele este realitate ontologică, primordială; răul este realitate secundară și doar posibilă.",
+       "Sf. Maxim Mărturisitorul, prologul la Răspunsuri către Talasie: răul este abaterea lucrării puterilor firii de la scopul lor, adică necunoașterea Cauzei, căderea în simțualitate și iubirea de sine (filavtia).",
+       "Binele și răul sunt numele vieții și ale morții. Bine este ce păstrează și afirmă viața; rău este ce o amenință și o neagă. Miza reală a problemelor morale este viața și moartea.",
+       "Viața ca dar. Darul îl exprimă pe dăruitor și cere un răspuns, lăsând libertatea. Trei răspunsuri posibile: recunoștința și dăruirea înapoi, refuzul darului, primirea ingrată, care desparte darul de dăruitor.",
+       "Atitudinea euharistică față de viață: Sf. Ioan Damaschin, Dogmatica, „Despre paradis” (prin toate făpturile omul urcă la Făcător); „Ale Tale dintru ale Tale”. Nu putem fi mulțumiți fără a fi mulțumitori.",
+       "Interioritatea: Matei 6 (milostenia, rugăciunea și postul „în ascuns”), Matei 6, 19–21 (comoara și inima), 12, 35 și 15, 19 (din inimă ies gândurile rele). Cerul, ascunsul, cămara și inima numesc același loc. Omilia macariană 52: biserica văzută este umbra omului lăuntric.",
+       "Căderea (Facere 3) și amestecul dintre bine și rău: răul parazitează binele; răul ia chipul binelui, fiindcă nu poate ispiti altfel; adesea aflăm binele printr-o experiență a răului. Problema fundamentală a moralei: a deosebi binele real de cel aparent.",
+       "Căderea strică toate relațiile: cu Dumnezeu („m-am temut”), cu sine („sunt gol și m-am ascuns”), cu semenii („femeia mi-a dat”), cu creația („blestemat va fi pământul”).",
+       "Moartea are mai multe înțelesuri: viață care se epuizează, deces, interval de după moarte, stare veșnică. Este urmarea vieții trăite „pe cont propriu”, rupte de Viață.",
+       "Rostul îngăduirii morții: nu murim deodată, ci trăim o viață care se stinge treptat, ceea ce ne lasă vreme de întoarcere. Sf. Grigorie Teologul, Cuvântarea 45: moartea taie păcatul, ca răul să nu fie nemuritor; pedeapsa devine iubire de oameni.",
+       "Romani 5, 12 și cele două citiri ale lui „ef’ ho”: „pentru că toți au păcătuit” în Adam (cf. Evrei 7, 10) sau „în care”, adică în moarte, toți păcătuiesc, fiindcă sunt muritori (cf. Romani 5, 14).",
+       "Ce moștenim de la Adam este viața muritoare, cu toate slăbiciunile ei: „veșmintele de piele” (Facere 3, 21). „Trupul morții” (Romani 7, 24) dă naștere „trupului păcatului” (Romani 6, 6; 8, 3); frica de moarte ne ține în robie (Evrei 2, 15).",
+       "Lupta pentru supraviețuire este ambivalentă moral: amână moartea și poate prilejui mântuirea, dar predispune la păcat.",
+       "Afectele fundamentale: pofta și teama (la anticipare), plăcerea și durerea (la împlinire). „Binele” și „răul” afectiv nu coincid neapărat cu cele obiective. După cădere, binele se reduce la plăcere și răul la durere: goana după plăcere și fuga de durere, cerc vicios.",
+       "Lectură obligatorie: Romani 5 și 7, apoi 6 și 8, în această ordine."
+      ]
+     },
+     {
+      "titlu": "4. Căutarea binelui: de la întrebarea morală la știința morală",
+      "puncte": [
+       "Morala este legată de stăpânirea de sine (autexousion) și de rațiune. Spre deosebire de animale, omul își pune întrebări despre propriile fapte. Întrebarea morală este universală: se vede în maxime („cunoaște-te pe tine însuți”, „nimic peste măsură”), în poezie, în mit și în religie.",
+       "Socrate este inițiatorul eticii ca știință: mută atenția filosofiei de la natură la cunoașterea de sine (Xenofon, Memorabilia I, 1). Platon cercetează binele, cuviosul, dreptul, virtutea, fericirea.",
+       "Aristotel teoretizează morala (Etica nicomahică, Etica eudemică). Scopul este să devenim virtuoși. Cine reduce morala la cunoaștere seamănă cu bolnavul care ascultă doctorul și nu-i urmează sfatul (II, 2).",
+       "Morală și religie, dilema din Euthyphron (10a): cuviosul este plăcut zeilor fiindcă e cuvios, sau e cuvios fiindcă e plăcut zeilor? Răspunsul creștin: un lucru este bun pentru că îl voiește Dumnezeul personal, iar viața morală este conformarea liberă a voinței omului cu voia Lui. Sf. Ioan Gură de Aur, Împotriva iudeilor 4, 1: hotărârile lui Dumnezeu, nu firea lucrurilor, le fac bune sau rele.",
+       "Virtutea la greci: la început o însușire pozitivă oarecare (de pildă destoinicia în luptă). Socrate o face noțiune morală și o echivalează cu cunoașterea: nimeni nu face răul cu voia sa, ci luându-l drept bine. Nu există virtute fără phronesis.",
+       "Platon: virtutea este sănătatea sufletului. Părții raționale îi corespunde înțelepciunea (sophia), celei irascibile bărbăția (andreia), celei poftitoare cumpătarea (sophrosyne). Virtutea supremă, dreptatea, le armonizează.",
+       "Aristotel: două virtuți intelectuale, înțelepciunea (vede cele ce nu pot fi altfel) și phronesis (vede cele probabile, din timp). Morala devine știință practică, legată de alegere (proairesis). Calea de mijloc nu este absolută, ci raportată la cel care făptuiește. Virtuosul devine lege sieși (III, 6).",
+       "Fericirea: scopul final al tuturor faptelor este binele suprem, iar acesta este fericirea (I, 1–2). Binele este totdeauna scop, niciodată mijloc.",
+       "Platon caută fericirea în afara omului, în lumea ideilor. Aristotel o caută în firea omului: lucrarea sufletului după rațiune și virtute; cea mai înaltă este înțelepciunea, vederea celor divine (X, 7). Dar fericirea deplină cere nemurire, iar nemuritor este doar intelectul (nous), nu omul întreg. Din pricina morții fericirea rămâne teoretică.",
+       "Răspunsul creștin pornește de la scindarea omului între voire și faptă (Romani 7, 15–24) și o vede depășită în Persoana lui Hristos. Creștinismul nu aduce o morală nouă, ci „zidirea cea nouă” (II Corinteni 5, 17).",
+       "Adevărul creștin se cunoaște prin comuniunea cu Dumnezeu, primită ca dar, nu prin cugetare. Totul stă în biruința asupra morții (I Corinteni 15, 14).",
+       "Ethosul nou este ethosul dragostei care îl cuprinde și pe vrăjmaș, pentru că nu se mai teme de moarte. Botezul este împărtășirea de moartea și învierea lui Hristos: moare omul vechi."
+      ]
+     },
+     {
+      "titlu": "5. Legea morală sau imperativul moral",
+      "puncte": [
+       "După cădere, binele și răul trec din planul obiectiv în cel subiectiv („ce-mi place”). Planul obiectiv este legea, porunca.",
+       "Moralitatea faptelor: fapte conștiente și libere, raportate la legea morală. Există Binele în Sine, exprimat în legea și în conștiința morală, și voința liberă a omului de a participa la el.",
+       "Lege: latinescul lex, de la ligare, a lega. Legea exprimă relații constante. Constrângerea nu este același lucru cu obligația, care ține de conștiința liberă. În greacă nomos este legea juridică, iar kanon reperul moral; ebraicul Tora are amândouă sensurile.",
+       "Legea fizică și cea biologică sunt deterministe. Legea juridică are putere coercitivă. Legea morală privește faptele libere și conștiente.",
+       "Imperativul apare acolo unde există o miză. El arată un câștig (Matei 6, 21; Ioan 10, 10), iar imperativul negativ arată o pierdere de evitat. În pilda talanților (Matei 25, 14–30) imperativul este revendicarea darului de către Dăruitor, ca să dea mai mult.",
+       "Legea morală naturală: ține de firea omului și este comună tuturor. Regula de aur, negativ („ce ție nu-ți place, altuia nu-i face”) și pozitiv (Matei 7, 12). Temei: Romani 2, 14–15.",
+       "Poruncile sunt lucrări dumnezeiești: cuvinte care descoperă voia Dumnezeului personal și exprimă dragostea Lui. Cine le ține primește în sine lucrarea lui Dumnezeu și începe să-L cunoască (I Ioan 2, 5; 3, 24; 4, 16; Ioan 7, 17).",
+       "Hristos ține porunca Tatălui ca om, ca pe o lucrare dumnezeiască, nu ca pe un ordin din afară. „Porunca nouă” (Ioan 13, 34) este nouă prin conținut și prin modul împlinirii.",
+       "Călcarea poruncii are urmări ontologice: ruperea de Izvorul vieții. Vindecarea merge invers: începe ontologic, prin harul Tainelor, și se întărește moral, prin ținerea poruncilor.",
+       "Sf. Maxim Mărturisitorul: ținerea poruncilor pune de acord voia gnomică (deliberativă) cu logosul voii firești (Ambigua, PG 91, 1084B).",
+       "Când se uită că în fiecare poruncă este Dumnezeu Însuși, poruncile ajung formule seci (convenție) sau idoli (fariseism, fundamentalism).",
+       "Dreptatea lui Dumnezeu: „legea dreptății” (Romani 9, 31), „legea duhului vieții” (Romani 8, 2). Dreptatea este aici toată virtutea. Drept prin excelență este Dumnezeu; omul devine drept prin credincioșie față de voia Lui.",
+       "Sfârșitul legii este Hristos (Romani 10, 4); El este dreptatea lui Dumnezeu (I Corinteni 1, 30). Dreptatea dumnezeiască înseamnă a pătimi pentru cei ce păcătuiesc (Sf. Maxim). Ea nu se impune prin putere și nu răsplătește răul cu rău. Exemplu: dreptul Iosif.",
+       "Sensul moral al dogmelor: dogmele exprimă viața Bisericii, iar ethosul le interiorizează. Toate se cuprind în mărturisirea „Iisus este Hristosul” (I Ioan 5, 1), care rezumă dragostea și smerenia lui Dumnezeu. Smerenia este „haina Dumnezeirii” (Sf. Isaac Sirul).",
+       "Credința în Hristos este credință în Treime (Ioan 12, 44–45; Sf. Vasile cel Mare, Despre Sfântul Duh 11). Dogma Treimii este arhetipul unității Bisericii (Ioan 17).",
+       "Așa cum dogmele se cuprind în „Iisus este Hristosul”, poruncile se cuprind în porunca iubirii (Romani 13, 8). Dogmele păzesc hotarele adevărului, poruncile păzesc hotarele libertății (Marcu Ascetul).",
+       "Înaintea legii lui Moise, legea morală s-a exprimat prin legământ. Cu Noe: motivul este căderea în materialitate, semnul este curcubeul. Cu Avraam: motivul este căderea în orgoliu, semnul este tăierea împrejur."
+      ]
+     },
+     {
+      "titlu": "6. Decalogul, sinteza morală a Vechiului Testament",
+      "puncte": [
+       "Decalogul este sinteza legii morale a Vechiului Testament, „cuvintele Legământului” (Ieșire 34, 28) și „pedagog spre Hristos”: păstrează monoteismul și ideea mesianică.",
+       "Prima tablă cuprinde datoriile față de Dumnezeu și eliberează de idolatrie. A doua tablă cuprinde datoriile față de aproapele și eliberează de robia propriei dorințe (filavtia).",
+       "I (Ieșire 20, 2–3). Dumnezeul personal, Care intervine în istorie. Numai Cel care dă viață și libertate este Dumnezeu. A rămâne om înseamnă a-L recunoaște pe adevăratul Dumnezeu.",
+       "II (20, 4–6). Omul este chipul lui Dumnezeu; semenii sunt chipuri vii ale Creatorului. Icoana nu este chip cioplit: închinarea trece la cel zugrăvit. „Dumnezeu zelos”: coboară după cel iubit. Pedeapsa are scop pedagogic; vezi Iezechiel 18.",
+       "III (20, 7). Rostirea numelui este chemarea persoanei. Jurământul: Matei 5, 33–37 și Iacov 5, 12 („da, da; nu, nu”).",
+       "IV (20, 8–11). Dimensiunea liturgică a timpului. Odihna este alt mod de a lucra al lui Dumnezeu. Adevărata odihnă este Învierea.",
+       "V (20, 12). Prima poruncă cu făgăduință. Părinții dăruiesc viața; tot părinți sunt nașii, profesorii, duhovnicul. Efeseni 6, 1 și 6, 4.",
+       "VI (20, 13). Uciderea este păcat strigător la cer (Facere 4, 10). Ura este ucidere spirituală (I Ioan 3, 15). Teme: legitima apărare, avortul.",
+       "VII (20, 14). Castitatea ca pregătire a dăruirii de sine în căsătorie. I Corinteni 7: căsătorie și feciorie în Hristos.",
+       "VIII (20, 15). Porunca apără proprietatea materială, intelectuală și spirituală. Teme: dobânda, plagiatul.",
+       "IX (20, 16). Minciuna este o realitate falsă. Este posibilă fiindcă nu știm totul și depindem de ce ni se spune. Este gravă fiindcă distruge încrederea, care este și esența credinței.",
+       "X (20, 17). Arată rădăcina lăuntrică a faptelor. Romani 7: legea oprește pofta și îmi arată „închisoarea” în care sunt. Ieșirea este moartea omului vechi; de aici se trece la legea Noului Testament."
+      ]
+     },
+     {
+      "titlu": "7. Fericirile, sinteza morală a Noului Testament",
+      "puncte": [
+       "Fericirile descriu chipul lui Hristos. Sf. Grigorie de Nyssa: cuprind tot ce se înțelege prin bine. Sunt o scară a virtuților (epectază).",
+       "I. Cei săraci cu duhul. Virtutea: sărăcia cu duhul (smerenia). Răsplata: Împărăția cerurilor. Patimi opuse: lăcomia și mândria. II Corinteni 8, 9. Două mândrii: a-l disprețui pe frate și a-ți pune isprăvile pe seama ta. Două smerenii: a te socoti mai prejos decât toți și a pune toate pe seama lui Dumnezeu.",
+       "II. Cei ce plâng. Virtutea: plânsul, pocăința. Răsplata: mângâierea. Patimi opuse: nepocăința, împietrirea inimii. Pocăința este întoarcerea minții către Dumnezeu.",
+       "III. Cei blânzi. Virtutea: blândețea. Răsplata: „pământul” lăuntric, curățit prin lacrimi. Patima opusă: mânia. Matei 11, 29.",
+       "IV. Cei ce flămânzesc și însetează de dreptate. Virtutea: dreptatea. Răsplata: săturarea. Patimi opuse: nedreptatea. Aici stă înțelesul postului: foame și sete după Dumnezeu.",
+       "V. Cei milostivi. Virtutea: milostenia. Răsplata: mila Domnului. Patimi opuse: egoismul, zgârcenia. Milostenia curăță inima de ură.",
+       "VI. Cei curați cu inima. Virtutea: curăția inimii. Răsplata: vederea lui Dumnezeu (theoria). Patimi opuse: ura, grija de multe. Inima este centrul ontologic al omului.",
+       "VII. Făcătorii de pace. Virtutea: pacea. Răsplata: înfierea. Patima opusă: răzbunarea. Pacea lăuntrică este libertate.",
+       "VIII. Cei prigoniți pentru dreptate. Virtutea: dreptatea lăuntrică. Răsplata: Împărăția cerurilor. Patima opusă: individualismul. A fi drept înseamnă a-i face loc celuilalt în tine.",
+       "IX. „Fericiți veți fi când vă vor ocărî...” Virtutea: răbdarea. Răsplata: în ceruri. Patimi opuse: cârtirea, judecata. Este singura fericire în care Hristos Se referă la Sine; mărturisirea Lui nu ocolește Crucea."
+      ]
+     },
+     {
+      "titlu": "8. Condițiile spirituale ale Fericirilor. Specificul legii Noului Testament",
+      "puncte": [
+       "„Faptele dreptății voastre” (Matei 6, 1): milostenia (6, 2–4), rugăciunea (6, 5–15) și postul (6, 16–18).",
+       "Milostenia: nu se afișează și nu rănește demnitatea celui ajutat. Urcușul spre Dumnezeu începe cu cel de lângă noi.",
+       "Faptele milei trupești: a hrăni pe cel flămând, a adăpa pe cel însetat, a îmbrăca pe cel gol, a primi pe cel străin, a cerceta pe cel bolnav, a vizita pe cel din închisoare, a îngropa pe cel mort.",
+       "Faptele milei sufletești: a îndrepta pe cei păcătoși, a învăța pe cei neștiutori, a sfătui pe cei îndoielnici, a mângâia pe cei întristați, a răbda nedreptățile, a ierta pe cei ce ne-au supărat, a ne ruga pentru cei vii și pentru cei morți.",
+       "Rugăciunea presupune simțirea prezenței lui Dumnezeu și nu este niciodată individualistă. „Tatăl nostru”: adresare, șapte cereri, încheiere. Creatorul nostru prin fire devine Tatăl nostru după har.",
+       "Postul este o atitudine față de bogăție: arată că nu depindem de cele materiale și ne îngăduie să-i ajutăm pe alții.",
+       "Specificul legii Noului Testament: poruncă nouă, viață nouă, logică nouă (Ioan 13, 34; Matei 5, 44–45; cuvintele Cinei). Noul Testament nu aduce un standard de neatins, ci o viață nouă, însușită prin împreună-murirea și viețuirea cu Hristos, pe calea poruncilor.",
+       "Predica de pe Munte (Matei 5–7): logica iertării (5, 22; 6, 12), logica necondiționării (5, 45) și logica prisosului (5, 20; 5, 47). Regula de aur devine: ce voiți să vă facă vouă Dumnezeu, faceți și voi oamenilor.",
+       "„Iubiți pe vrăjmașii voștri.” În fața adversității sunt trei căi: împotrivirea, cedarea și prisosul („mergi cu el două mile”, Matei 5, 39–42). Numai ce dăruim de bunăvoie scapă fricii de moarte și rămâne al nostru („comori în cer”).",
+       "„Ce faceți voi mai mult?” (Matei 5, 47). Acest „mai mult”, oricât de mic, ține de viața cea nouă primită la Botez: omul cel nou (Efeseni 4, 24; Coloseni 3, 10). Contează direcția în care mergi, nu cât de sus ești.",
+       "Relația dintre legea Vechiului și a Noului Testament: Hristos reia poruncile („Să nu ucizi”, „Să nu fii desfrânat”, „Să nu mărturisești strâmb”) și le duce până la rădăcina lor lăuntrică."
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "spiritualitate",
@@ -1633,8 +1783,8 @@ window.PLATFORMA = {
   {
    "grup": "Materia scrisă pe capitole",
    "puncte": [
-    "Scrisă: Dogmatică.",
-    "De scris: Morală, Istoria religiilor, Liturgică, Muzică (teoria glasurilor), Apologetică, Drept canonic, Pedagogie digitală.",
+    "Scrisă: Dogmatică, Morală.",
+    "De scris: Istoria religiilor, Liturgică, Muzică (teoria glasurilor), Apologetică, Drept canonic, Pedagogie digitală.",
     "Nu se pot scrie până nu apar cursurile: Catehetică, Spiritualitate."
    ]
   }

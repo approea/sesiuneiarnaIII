@@ -14,4 +14,4 @@ Conținutul se schimbă numai în `date.js`. Pagina se redesenează singură din
 
 ## Stadiu
 
-Cerințele și temele sunt trecute pentru toate cele 11 materii. Materia scrisă pe capitole există deocamdată la Dogmatică. Pagina „Ce lipsește” spune ce nu este încă pus.
+Cerințele și temele sunt trecute pentru toate cele 11 materii. Materia scrisă pe capitole există deocamdată la Dogmatică și la Morală. Pagina „Ce lipsește” spune ce nu este încă pus.
