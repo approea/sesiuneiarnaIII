@@ -2391,7 +2391,6 @@ window.PLATFORMA = {
    "lipseste": [
     "Lecturile pentru T10, T11 și T12",
     "Lista completă de pagini pentru examen",
-    "Religia grecilor, paginile 305–309 și 318–334 (mitologia și ce urmează)",
     "Modulele pentru temele T8–T9 (dharma, caste, stadiile vieții)"
    ],
    "resurse": [
@@ -2428,7 +2427,7 @@ window.PLATFORMA = {
     "Fișa model are trei rubrici: A. idei principale; B. un aspect care mi-a atras atenția; C. observații din seminar."
    ],
    "materie": {
-    "sursa": "Modulele 1–5, despre India, sunt alcătuite din rezumatul de test al lecturilor (Achimescu, „India. Religie și filosofie”; M. Itu; M. Handoca). Modulele 6–10, despre religia grecilor, sunt scrise direct din Pr. Nicolae Achimescu, „Religii ale lumii antice”, paginile 282–291 și 294–304, anunțate pentru examen. Nu înlocuiesc cartea",
+    "sursa": "Modulele 1–5, despre India, sunt alcătuite din rezumatul de test al lecturilor (Achimescu, „India. Religie și filosofie”; M. Itu; M. Handoca). Modulele 6–15, despre religia grecilor, sunt scrise direct din Pr. Nicolae Achimescu, „Religii ale lumii antice”, paginile anunțate pentru examen: 282–291, 294–309 și 318–334. Nu înlocuiesc cartea",
     "capitole": [
      {
       "titlu": "1. Orientul și Occidentul",
@@ -3456,6 +3455,563 @@ window.PLATFORMA = {
         0
        ]
       ]
+     },
+     {
+      "titlu": "11. Miturile zeilor și ale eroilor. Templul",
+      "intro": "Miturile grecilor nu sunt povești de adormit copiii. După Eliade, în mitul lui Apollo se citește o cucerire, iar în cel al lui Prometeu o cădere. Citește-le cu ochii lui.",
+      "retine": "Mitul lui Apollo spune cum un zeu nou i-a înlocuit pe cei vechi. Mitul lui Prometeu, după Eliade, nu este al unui binefăcător: prin el s-au despărțit zeii de oameni și a intrat răul în lume.",
+      "ob": [
+       "să povestești miturile lui Apollo, Hades, Prometeu, Pandora, Herakles și ale Dioscurilor",
+       "să redai tâlcuirea lui Eliade",
+       "să descrii templul grecesc"
+      ],
+      "puncte": [
+       "Două feluri de mituri: despre zei și despre eroi. Mitologia greacă este una dintre cele mai bogate și s-a păstrat prin scriitori și artiști.",
+       "Mitul lui Apollo: titana Leto, însărcinată cu Zeus, nu găsește loc să nască, de teama Herei, care îl trimisese pe Python, balaurul din Delphi, să o urmărească. Naște în insula Delos gemenii Artemis și Apollo.",
+       "Isprăvile lui Apollo: îl pedepsește pe Python; îl ucide pe gigantul Tityas, care încercase să îi siluiască mama; îi ucide pe cei șapte fii ai Niobei, care o umilise pe Leto lăudându-se cu copiii ei; o ucide pe iubita sa Coronis, care îl înșelase cu un muritor.",
+       "Tâlcul, după Eliade: mitul acesta „agresiv” oglindește istoria pătrunderii cultului lui Apollo în Grecia, adică înlocuirea, mai mult sau mai puțin brutală, a zeităților locale preelenice. Exemplul limpede este Delphi, unde îl înlocuiește pe Python după ce îl ucide. Ca să ispășească omorul, devine zeul purificărilor.",
+       "Dionysos: varianta cea mai răspândită îl arată născut din Semele și crescut de nimfe pe muntele Nysa (poate în India), într-o peșteră cu viță și iederă, sub tutela lui Hermes. Descoperă strugurii, se îmbată cu nimfele și străbate țară după țară, răspândind cultura viței și ritualul vinului. Delirul vesel este semnul cultului dionisiac.",
+       "Hades și Persefona: Hades este unul dintre cei trei fii ai lui Kronos, frate cu Zeus. O răpește în carul lui pe Persefona, fiica lui Zeus și a Demetrei. Ca să potolească mânia Demetrei, Zeus hotărăște ca Persefona să stea o jumătate de an sub pământ și o jumătate pe pământ.",
+       "Prometeu: meșteșugar iscusit, îi face pe primii oameni din lutul găsit în Beoția. Zeus nu îi suferă: le ia focul și le cere multe jertfe. Prometeu face ca Zeus să primească doar măruntaiele, nu și carnea, apoi le dă oamenilor focul înapoi. Este înlănțuit pe un munte, unde un vultur îi mănâncă zilnic ficatul, care noaptea crește la loc.",
+       "Cum a fost judecat Prometeu: unii l-au numit „ctitorul civilizației”, „Hristos păgân”, pe linia unei tradiții în care intră și Tertulian (Adversus Marcionem I). Alții socotesc abuzivă apropierea de Hristos.",
+       "Eliade despre Prometeu: departe de a fi binefăcătorul omenirii, este răspunzător de decăderea ei. Vicleșugul de la „jertfa primordială” și răpirea focului au stârnit mânia lui Zeus și trimiterea Pandorei. Prometeu a despărțit definitiv zeii de oameni și a făcut să intre răul în lume.",
+       "Pandora: Hefaistos o face din lut, Athena îi dă viață, Afrodita frumusețe, Hermes o învață viclenia și îi rânduiește căsătoria cu Epimeteu, fratele lui Prometeu. În ciuda avertismentului, Epimeteu o ia de soție și primește ca zestre cutia pecetluită.",
+       "Cutia Pandorei: cuprinde toate relele; singurul dar bun, speranța, stă dedesubt și rămâne închisă. Deschiderea cutiei (pithos) înseamnă, la Hesiod, activarea răului, care până atunci era doar posibil. Pandora este măsura ispitelor femeiești.",
+       "Herakles (la romani Hercule): fiul lui Zeus și al Alcmenei, regina din Tiryns. Hera încearcă să îi împiedice nașterea și trimite doi șerpi în leagăn; copilul îi ucide. Mai târziu Hera îi trimite nebunia, iar el își ucide soția și copiii.",
+       "Cele douăsprezece munci: oracolul din Delphi îl trimite la regele Eurystheus, care îi dă douăsprezece însărcinări, între care leul din Nemeea, hidra din Lerna cu nouă capete și câinele cu trei capete, Kerberos. La ultima îl învinge pe Hades și dobândește nemurirea.",
+       "Eroul desăvârșit: Pindar îl numește „eroul-zeu” (Nemeene 3, 22). După Eliade, Herakles își câștigă condiția divină prin „confruntări inițiatice” din care iese biruitor, spre deosebire de Ghilgameș și de alți eroi greci, care nu ajung la nemurire.",
+       "Castor și Polydeukes (Pollux): gemeni cerești, frați cu Elena. Îi însoțesc pe Iason și pe argonauți după lâna de aur în Colhida și iau parte la salvarea Elenei, răpită de Teseu.",
+       "Răpirea verișoarelor: vor să se însoare cu Phoebe și Hilaria, făgăduite prinților Idas și Lynkeos, și le aduc la Sparta. În luptă cad Idas și Lynkeos, iar Castor este rănit de moarte. Polydeukes se oferă să își împartă nemurirea cu fratele său; Zeus hotărăște ca ei să stea, pe rând, o zi sub pământ și una în cer.",
+       "Tâlcul Dioscurilor: dragostea frățească ideală. Ivirea lor pe rând a fost mutată în cer: sunt cele două emisfere, boreală și australă.",
+       "Templul: grecii încep să ridice temple spre sfârșitul secolului al VIII-lea î.Hr., întâi din lemn, apoi din piatră, după tipul casei egeene. O încăpere centrală (naos), cu o singură ușă pe latura mică și un portic cu două coloane. Templul este „casa zeului”: în naos stă statuia, înconjurată de ofrande.",
+       "Templele mari: au și un vestibul în față (pronaos) și unul în spate (opistodom). Mărimea obișnuită este de vreo 30 pe 60 m; unele trec de 100 pe 50 m: Efes, Samos, Agrigento. Alături stau tezaurele, clădiri mai mici pentru ofrandele de preț. Cel mai însemnat complex este pe Acropole."
+      ],
+      "termeni": [
+       [
+        "Python",
+        "Balaurul din Delphi, ucis de Apollo."
+       ],
+       [
+        "pithos",
+        "„Cutia” Pandorei; deschiderea ei înseamnă activarea răului."
+       ],
+       [
+        "Epimeteu",
+        "Fratele lui Prometeu, soțul Pandorei."
+       ],
+       [
+        "Dioscuri",
+        "Castor și Polydeukes, gemenii cerești."
+       ],
+       [
+        "naos / pronaos / opistodom",
+        "Încăperea centrală a templului / vestibulul din față / vestibulul din spate."
+       ],
+       [
+        "tezaur",
+        "Clădire mică de lângă templu, în care se păstrau ofrandele de preț."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce oglindește mitul lui Apollo, după Eliade?",
+        "Pătrunderea cultului său în Grecia: înlocuirea zeităților locale preelenice, ca la Delphi, unde îl înlocuiește pe Python."
+       ],
+       [
+        "De ce nu este Prometeu un binefăcător, după Eliade?",
+        "Prin vicleșugul de la jertfă și prin răpirea focului a stârnit mânia lui Zeus și trimiterea Pandorei: a despărțit zeii de oameni și a adus răul în lume."
+       ],
+       [
+        "Prin ce se deosebește Herakles de Ghilgameș?",
+        "Herakles iese biruitor din încercările inițiatice și dobândește nemurirea; Ghilgameș nu ajunge la ea."
+       ]
+      ],
+      "test": [
+       [
+        "Apollo și Artemis se nasc în insula:",
+        [
+         "Delos",
+         "Samos",
+         "Creta"
+        ],
+        0
+       ],
+       [
+        "În cutia Pandorei rămâne închisă:",
+        [
+         "frica",
+         "speranța",
+         "moartea"
+        ],
+        1
+       ],
+       [
+        "Herakles primește cele douăsprezece munci de la:",
+        [
+         "Amfitrion",
+         "Epimeteu",
+         "Eurystheus"
+        ],
+        2
+       ],
+       [
+        "Încăperea centrală a templului se numește:",
+        [
+         "naos",
+         "pronaos",
+         "opistodom"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "12. Misterele: Eleusis și Dionysos",
+      "intro": "Zeii de pe Olimp nu aveau nimic de spus unui om care se temea de moarte. Așa au apărut misterele: culte tainice, care făgăduiau celui inițiat ceea ce religia cetății nu putea, o viață fericită dincolo.",
+      "retine": "Misterele se sprijină pe două lucruri: tăcerea asupra ritualului și făgăduința mântuirii (soteria) după moarte, prin împărtășirea de soarta zeului.",
+      "ob": [
+       "să explici de ce au apărut misterele",
+       "să numești treptele și actele inițierii",
+       "să descrii misterele de la Eleusis și pe cele dionisiace"
+      ],
+      "puncte": [
+       "De ce au apărut: religia de stat, cu antropomorfismul ei, și raționalismul sec nu mai răspundeau așteptărilor unui popor evlavios din fire. Din perioada arhaică se caută o ieșire.",
+       "Ce sunt: culte și comunități cu caracter aparte, cu un cerc restrâns de adepți față de religia de stat. Vor să dea un răspuns mai limpede despre soarta omului, mai ales dincolo de moarte. Metodele diferă, scopul este același: „mântuirea” celui inițiat.",
+       "Numele și vremea: mysteria sau orgia, culte secrete ieșite din obiceiuri primitive, lucrătoare din secolul al VII-lea î.Hr. până în secolul al IV-lea d.Hr.",
+       "Două lucruri de temelie: disciplina tăcerii („arcana”), care ferește ritualul de profanare, și făgăduința mântuirii (soteria) după moarte.",
+       "Ce înseamnă mântuirea: eliberarea de sub puterea destinului (moira), a forțelor cosmice și a morții; trecerea cu bine prin Hades; comuniunea cu divinitatea după moarte. Este socotită pe deplin garantată.",
+       "Inițierea (myesis): are mai multe acte, între care aproape peste tot o spălare, și aduce o curățire mai ales rituală. Ea deschide calea spre ritul principal (telete), care țintește „îndumnezeirea”: inițiatul se împărtășește de soarta zeului.",
+       "Cele trei feluri de acte: faptele sacre (dromena), arătarea simbolurilor (deiknymena) și rostirea formulelor (legomena).",
+       "Zeii misterelor: la început zeități htonice, ale căror mituri și sărbători sunt legate de schimbarea vegetației. Suferința și apoi biruința zeului trec asupra inițiatului și îl ajută să învingă soarta și moartea.",
+       "Fără teologie unitară: misterele se deosebesc mult între ele. După origine sunt grecești și orientale. Izvoarele sunt puține, din pricina tăcerii păstrate cu strictețe.",
+       "Eleusis: la 23 km de Atena, de obârșie preelenică. Cult agrar din perioada miceniană, cu elemente minoice. După alipirea la statul attic intră sub ocrotirea regelui Atenei. În prima jumătate a secolului al V-lea î.Hr., procesiunea anuală aduna adesea peste zece mii de oameni. Ia sfârșit în 395 d.Hr., când templul este distrus.",
+       "Imnul homeric către Demeter: din secolul al VII-lea î.Hr. Povestește răpirea fiicei ei, Kore (Persefona), de către Hades, căutarea, regăsirea și reînvierea naturii, semn al împăcării dintre Demeter, zei și oameni. Demeter cere un templu și vestește mistere de ținut în fiecare an.",
+       "Telesterionul: templul de inițiere de la Eleusis; sala cu coloane cuprindea pe trepte cam 3200 de oameni. În mijloc, sanctuarul (anaktoron), iar în fața lui tronul hierofantului. Statuia le arăta pe Demeter șezând pe un coș și pe Kore cu o făclie. Făcliile și dansurile sacre aveau un rol însemnat.",
+       "Hierofantul: căpetenia slujitorilor, cel care face să „apară” lucrurile sacre. Erau primiți bărbați, femei, copii, „barbari” vorbitori de greacă și, probabil, sclavi.",
+       "Misterele mici și mari: inițierea se făcea, în perioada târzie, la misterele mici din Agra, o suburbie a Atenei; misterele mari se țineau la Eleusis.",
+       "Ritualul misterelor mici: o jertfă de curățire, un purcel peste care preotul varsă o ofrandă lichidă, apoi măciulii de mac și prăjituri. Neofitul, cu o făclie neaprinsă, îngenunchează pe o blană de berbec, cu capul acoperit, iar o preoteasă mișcă deasupra lui o sită de cereale. La sfârșit se joacă, în fața zeițelor, cu un șarpe, animalul sacru al Demetrei.",
+       "Dionysos: al doilea zeu al religiei populare a misterelor, înconjurat de satiri și menade care dansează în sunet de flaut. Adoratorii îi refac alaiul.",
+       "Inițierea dionisiacă: neofitul este învățat de o preoteasă, postește zece zile și se înfrânează, ia parte la un ospăț, se îmbăiază și depune un jurământ în sanctuar. La început erau trei zile de inițiere pe an, mai târziu cinci zile pe lună. Erau primiți copii, școlari, „barbari”, dar mai ales femei.",
+       "Riturile de noapte: pe culmi de munte, cu cununi de iederă, coarne de țap și șerpi vii. După mult vin și dans sălbatic, mai ales femeile sfâșiau animale de vii și le mâncau carnea crudă, ca împărtășire cu trupul zeului. Inițiații simțeau că se unesc cu divinitatea și că „renasc”.",
+       "Sfârșitul: în 186 î.Hr. stăpânirea romană interzice aceste mistere; adepții sunt închiși sau uciși. Cezar (100–44 î.Hr.) readuce cultul sub numele lui Liber Pater, adică Bacchus."
+      ],
+      "termeni": [
+       [
+        "mysteria / orgia",
+        "Cultele secrete ale lumii antice."
+       ],
+       [
+        "arcana",
+        "Disciplina tăcerii asupra ritualului."
+       ],
+       [
+        "soteria",
+        "Mântuirea făgăduită inițiatului după moarte."
+       ],
+       [
+        "myesis / telete",
+        "Inițierea pregătitoare / ritul principal, care țintește îndumnezeirea."
+       ],
+       [
+        "dromena, deiknymena, legomena",
+        "Faptele sacre, simbolurile arătate și formulele rostite."
+       ],
+       [
+        "hierofant",
+        "Căpetenia cultului de la Eleusis, cel care arată lucrurile sacre."
+       ],
+       [
+        "telesterion",
+        "Templul de inițiere de la Eleusis."
+       ],
+       [
+        "Liber Pater",
+        "Numele roman sub care Cezar readuce cultul lui Dionysos."
+       ]
+      ],
+      "intrebari": [
+       [
+        "De ce au apărut misterele?",
+        "Pentru că religia de stat, antropomorfică, și raționalismul nu mai răspundeau întrebării despre soarta omului după moarte."
+       ],
+       [
+        "În ce constă mântuirea făgăduită de mistere?",
+        "Eliberarea de moira, de forțele cosmice și de moarte, trecerea cu bine prin Hades și comuniunea cu divinitatea."
+       ],
+       [
+        "Care sunt cele trei feluri de acte ale ritului?",
+        "Dromena (faptele sacre), deiknymena (simbolurile arătate) și legomena (formulele rostite)."
+       ]
+      ],
+      "test": [
+       [
+        "Misterele de la Eleusis iau sfârșit în:",
+        [
+         "186 î.Hr.",
+         "395 d.Hr.",
+         "31 î.Hr."
+        ],
+        1
+       ],
+       [
+        "Inițierea în misterele mici se făcea la:",
+        [
+         "Agra",
+         "Delphi",
+         "Crotona"
+        ],
+        0
+       ],
+       [
+        "Animalul sacru al Demetrei:",
+        [
+         "bufnița",
+         "taurul",
+         "șarpele"
+        ],
+        2
+       ],
+       [
+        "Misterele dionisiace au fost interzise de romani în:",
+        [
+         "186 î.Hr.",
+         "100 î.Hr.",
+         "44 î.Hr."
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "13. Orfismul și pitagoreismul",
+      "intro": "Pentru prima oară în Grecia cineva spune că trupul este o închisoare și că sufletul poartă o vină veche. Ideea aceasta va trece la Platon și va fi pusă, pe nedrept, și în seama Sfântului Pavel.",
+      "retine": "Orfismul aduce păcatul moștenit, sufletul întemnițat în trup și reîncarnarea. Deosebirea față de creștinism: moartea lui Hristos este jertfă conștientă și de bunăvoie.",
+      "ob": [
+       "să prezinți învățătura orfică",
+       "să răspunzi la teza „influenței” orfismului asupra creștinismului",
+       "să prezinți învățătura lui Pitagora"
+      ],
+      "puncte": [
+       "Orfeu: la origine numele unui zeu trac; după tradiție, un cântăreț de dinaintea lui Homer, care îmblânzea fiarele cu lira. Inventator al lirei și al magiei, întemeietorul misterelor care îi poartă numele.",
+       "Orfismul ca mișcare: exista în secolul al VI-lea î.Hr., mult superior cultului dionisiac, cu asociații secrete care aveau înrâurire și asupra religiei de stat.",
+       "Izvoare: scrierile orfice s-au pierdut în cea mai mare parte; doctrina se reface din scrieri neoplatonice târzii și din Imnurile orfice (secolul al VI-lea î.Hr.), poeme scurte, asemănătoare într-un fel psalmilor.",
+       "Învățătura: omul poartă din naștere un păcat „strămoșesc”, moștenit de la Titani, pe care îl ispășește prin suferință. Sufletul este închis în trup ca într-o temniță.",
+       "Calea eliberării: ca să pună capăt ciclului reîncarnărilor, inițiatul se roagă, se curățește ritual, duce o viață morală, de renunțare, și nu mănâncă nimic de origine animală.",
+       "După moarte: sufletul este pândit de ispite și primejdii; inițiații trebuie să știe formule salvatoare. În Creta și în sudul Italiei s-au găsit plăcuțe de aur cu astfel de îndrumări, atârnate la gâtul mortului, asemănătoare ca rost cu Cartea egipteană a morților.",
+       "Extazul: esența orfismului și a tuturor misterelor. Prin posturi, dansuri și cântece, inițiații ajungeau, după Eliade, la simțăminte și stări de conștiință noi. Se credea că sufletul părăsește trupul și coboară în Câmpiile Persefonei.",
+       "O comparație: orfismul a fost apropiat de „Dansul Duhului” (ghost-dance) al indienilor americani: dansuri de zile întregi, somn hipnotic și povestiri despre călătoria în lumea de dincolo. Manualul subliniază că puritatea orfismului contrastează cu aspectul barbar al acelei mișcări.",
+       "Dăinuire și înrâurire: orfismul a trăit cel puțin până în secolul al VI-lea d.Hr. I se vede urma la Pindar, în „Purificările” lui Empedocle, la pitagoreici și la Platon.",
+       "Teza „influenței” asupra creștinismului: Vittorio Macchioro și Mircea Eliade au vorbit de „corespondențe” între Orfeu și Hristos. Argumentul lor: Tarsul era un oraș sincretist, cu multe culte mistice (Attis, Osiris, Adonis), deci și cu așezăminte orfice, de care Sfântul Pavel s-ar fi lăsat înrâurit, mai ales în Romani 6, unde vorbește de moartea și învierea „împreună cu Hristos”.",
+       "Răspunsul: Pr. I. G. Coman, W. K. C. Guthrie și mai ales A. Boulanger au arătat deosebirile de fond. Cea mai însemnată: moartea lui Hristos este jertfă conștientă și de bunăvoie, ceea ce nu se întâmplă în orfism.",
+       "Pitagora (cca. 582–500 î.Hr.): din insula Samos, fiul lui Mnesarchos, dintr-o familie înstărită. Se mută la Crotona, unde întemeiază o confrerie etico-religioasă ezoterică, în care era socotit de origine divină.",
+       "Soarta ordinului: a ținut până pe la mijlocul secolului al V-lea î.Hr., când a fost prigonit. Unii au fugit în Grecia. Pe la anul 100 î.Hr. ideile revin, ca neopitagoreism.",
+       "Felul de viață: erau primite și femeile. Se deosebeau prin îmbrăcăminte, prin faptul că erau vegetarieni și prin asprimea vederilor morale.",
+       "Învățătura: divinitatea este „sufletul lumii”, prezent pretutindeni. Sufletul omului este de origine divină și nemuritor; după moarte trece prin trupuri de animale și se întoarce într-un trup de om. De aici cumpătarea și regimul alimentar strict.",
+       "Filosofia: omul își cultivă rațiunea, memoria și cunoașterea și practică „dragostea de înțelepciune”. Trebuie să respecte „limita”, adică ordinea și măsura.",
+       "Numărul: numărul și măsura cârmuiesc lumea; esența lucrurilor stă în raporturi matematice, deci numărul este principiul tuturor lucrurilor.",
+       "Mistica numerelor: fiecare număr de la 1 la 10 arată o însușire a universului. 10 este „cifra sacră”, armonia universului; primele patru numere sunt cele mai însemnate, fiindcă suma lor dă 10. 5 înseamnă căsătoria, 4 și 9 dreptatea, 7 prilejul potrivit. Curățirea se face și prin contemplarea numerelor."
+      ],
+      "termeni": [
+       [
+        "păcat „strămoșesc”",
+        "În orfism, vina moștenită de la Titani."
+       ],
+       [
+        "trupul ca temniță",
+        "Învățătura orfică despre sufletul închis în trup."
+       ],
+       [
+        "plăcuțele de aur",
+        "Îndrumări pentru lumea de dincolo, puse la gâtul mortului orfic."
+       ],
+       [
+        "extaz",
+        "Ieșirea sufletului din trup, esența misterelor."
+       ],
+       [
+        "Crotona",
+        "Orașul în care Pitagora își întemeiază confreria."
+       ],
+       [
+        "cifra sacră",
+        "10, suma primelor patru numere, armonia universului."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt cele trei idei mari ale orfismului?",
+        "Păcatul moștenit de la Titani, sufletul întemnițat în trup și ciclul reîncarnărilor, din care se iese prin curățire și viață de renunțare."
+       ],
+       [
+        "Cum se răspunde tezei că Sf. Pavel ar fi fost înrâurit de orfism?",
+        "Coman, Guthrie și Boulanger arată deosebiri de fond; cea mai însemnată: moartea lui Hristos este jertfă conștientă și de bunăvoie."
+       ],
+       [
+        "Ce este numărul pentru Pitagora?",
+        "Principiul tuturor lucrurilor: lumea este alcătuită din raporturi numerice, iar numerele au și un înțeles mistic."
+       ]
+      ],
+      "test": [
+       [
+        "Orfeu era la origine:",
+        [
+         "un zeu trac",
+         "un rege cretan",
+         "un preot egiptean"
+        ],
+        0
+       ],
+       [
+        "Pitagora era din insula:",
+        [
+         "Delos",
+         "Samos",
+         "Creta"
+        ],
+        1
+       ],
+       [
+        "Pentru pitagoreici, cifra 5 înseamnă:",
+        [
+         "dreptatea",
+         "armonia",
+         "căsătoria"
+        ],
+        2
+       ],
+       [
+        "Deosebirile dintre orfism și creștinism le-a arătat mai ales:",
+        [
+         "A. Boulanger",
+         "V. Macchioro",
+         "Empedocle"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "14. Primii filosofi și critica zeilor",
+      "intro": "„Dacă boii ar avea mâini, și-ar picta zeii ca pe niște boi.” Cu o singură frază, un filosof a dărâmat Olimpul. Aici vezi cum gândirea greacă se desparte de mit și cât de departe ajunge fără Revelație.",
+      "retine": "Milezienii caută un singur temei al lumii, dar îl găsesc tot în materie. Critica antropomorfismului duce la ideea unui Unu divin, iar Heraclit vorbește de Logos, dar îl socotește foc.",
+      "ob": [
+       "să dai principiul fiecărui filosof milezian",
+       "să redai critica antropomorfismului",
+       "să explici Logosul lui Heraclit"
+      ],
+      "puncte": [
+       "Cadrul: din perioada arhaică și mai ales în cea clasică, alături de religia populară, poeții, filosofii și oamenii de stat reflectează moral și filosofic. Se desprind de ritualism și caută o înțelegere mai adâncă a îndatoririlor omului față de zei și față de destin.",
+       "Ce se schimbă: zeii antropomorfici pierd din însemnătate; le iau locul noțiuni abstracte: „destin”, „divin”, „bun”, „frumos”. Cercetarea mitologică, cum mai este la Herodot, face loc celei filosofice.",
+       "Tales din Milet (cca. 624–546 î.Hr.): primul care urcă de la observație la un principiu al tuturor lucrurilor: apa. În spatele schimbărilor din natură stă ceva mereu același, un temei (arche) fără început, veșnic.",
+       "Greșeala lui Tales: caută temeiul ultim al realității materiale tot în ceva material.",
+       "Anaximandru (cca. 611–545 î.Hr.): elevul lui Tales. Temeiul nu poate fi decât necreat, neschimbător, nemărginit și veșnic; aici apare întâia oară ideea Nemărginitului. Îl numește apeiron, „Nedeterminatul”.",
+       "Limita lui Anaximandru: gândirea urcă de la simțuri la rațiune, dar rămâne roabă materiei. Apeiron este o materie subtilă, din care, prin diferențiere, ies contrariile (rece și cald, umed și uscat). Nu are nimic cu monoteismul iudaic sau creștin: lumea este produs mecanic al mișcării și există o infinitate de lumi care se nasc și pier.",
+       "Anaximene (582–528 î.Hr.): un pas înapoi. Principiul este aerul, care cuprinde lumea și este chiar sufletul (psyche) omului. Toți grecii credeau că sufletul este o materie fină, care la moarte merge sub pământ ca umbră; face excepție doar Platon.",
+       "Bilanțul milezienilor: sunt primii care înlocuiesc gândirea mitologică cu cea rațională, dar rămân la o concepție materialistă.",
+       "Criticul din Kolophon (cca. 570–480 î.Hr.), numit în manual „Xenophon”; în istoria filosofiei este cunoscut ca Xenofan: mai mult critic decât creator. A scris elegii și lucrarea „Despre natură”. Ia în râs „cultul mușchilor”: nu oasele învingătorilor de la Jocurile Olimpice aduc bunăstarea, ci înțelepciunea și dreptatea.",
+       "Critica antropomorfismului: Homer și Hesiod au pus pe seama zeilor tot ce este rușinos la oameni: hoția, adulterul, înșelăciunea. Zeii sunt făcuți după chipul omului: dacă boii, caii și leii ar avea mâini, și-ar picta zeii după chipul lor; etiopienii și-i închipuie negri, tracii cu ochi albaștri și păr blond.",
+       "Unul: există o singură Divinitate, care nu seamănă cu muritorii nici la chip, nici la însușiri; un „Unu” veșnic, transcendent. Aristotel îl numește primul monist dintre eleați.",
+       "Panteist sau monoteist? Fiindcă spune „Unul este Totul”, s-a discutat mult. După N. Balca, disputa nu are obiect: el apasă pe unicitatea lui Dumnezeu împotriva politeismului; este un panteism metafizic, deși unele afirmații lasă loc unei Persoane. A pus temeiurile înțelegerii existenței metafizice a lui Dumnezeu și i-a înrâurit pe unii Părinți.",
+       "Heraclit din Efes (cca. 540–480 î.Hr.): critică credințele poporului și misterele. Esența lumii este schimbarea veșnică; nimic nu rămâne neschimbat, nici omul, nici sufletul.",
+       "Contrariile: recele devine cald, caldul rece, umedul uscat. Peste tot stau împreună contrariile, iar din ele iese armonia: fără luptă nu ar fi viață.",
+       "Logosul: în haosul aparent, Heraclit vede o rațiune adâncă, Logosul, temeiul lumii, numit și „Înțeleptul” (to sophon), identic cu Divinitatea. Dar acest principiu este material: focul. De aceea poate spune că lumea nu a fost făcută de niciun Dumnezeu.",
+       "Concluzia despre Heraclit: lasă loc zeilor și spune că în mit și cult focul își dă însușirile lui Zeus. Nu deosebește un Absolut personal de unul impersonal. Concepția lui este un monism panteist."
+      ],
+      "termeni": [
+       [
+        "arche",
+        "Temeiul, începutul tuturor lucrurilor."
+       ],
+       [
+        "apeiron",
+        "„Nedeterminatul”, „Nemărginitul” lui Anaximandru."
+       ],
+       [
+        "milezienii",
+        "Tales (apa), Anaximandru (apeiron), Anaximene (aerul)."
+       ],
+       [
+        "Unul",
+        "Divinitatea unică a criticului din Kolophon, care nu seamănă cu oamenii."
+       ],
+       [
+        "Logos",
+        "La Heraclit, rațiunea lumii, identică cu Divinitatea, dar gândită ca foc."
+       ],
+       [
+        "monism panteist",
+        "Concepția după care totul este una și aceeași realitate divină."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care este principiul lumii la fiecare dintre milezieni?",
+        "Tales: apa. Anaximandru: apeiron, Nedeterminatul. Anaximene: aerul."
+       ],
+       [
+        "Care este argumentul împotriva zeilor antropomorfici?",
+        "Zeii sunt făcuți după chipul omului: dacă animalele ar putea picta, și-ar face zei asemenea lor; fiecare neam îi închipuie după sine."
+       ],
+       [
+        "De ce nu este Logosul lui Heraclit Logosul creștin?",
+        "Pentru că este un principiu material, focul, impersonal; lumea nu este creată, iar concepția este un monism panteist."
+       ]
+      ],
+      "test": [
+       [
+        "Ideea Nemărginitului apare întâi la:",
+        [
+         "Tales",
+         "Anaximandru",
+         "Heraclit"
+        ],
+        1
+       ],
+       [
+        "Pentru Anaximene, principiul este:",
+        [
+         "aerul",
+         "apa",
+         "focul"
+        ],
+        0
+       ],
+       [
+        "„Unul este Totul” a ridicat întrebarea dacă autorul este:",
+        [
+         "ateu sau sceptic",
+         "dualist sau gnostic",
+         "panteist sau monoteist"
+        ],
+        2
+       ],
+       [
+        "La Heraclit, Logosul este gândit ca:",
+        [
+         "foc",
+         "număr",
+         "apă"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "15. Socrate, Platon, Aristotel. Sfârșitul religiei grecești",
+      "intro": "Trei oameni au dus gândirea grecilor până în pragul Bisericii. Pe unul dintre ei, pictorii l-au zugrăvit pe zidurile de afară ale bisericilor noastre. Aici afli de ce, și tot aici vezi cum a murit Olimpul.",
+      "retine": "Socrate așază morala pe legea din firea omului (Romani 2, 14). Platon vede Divinitatea ca Idee a Binelui, de nenumit. Aristotel o numește Primul mișcător, dar niciodată Creator.",
+      "ob": [
+       "să prezinți concepția despre Divinitate a celor trei filosofi",
+       "să explici de ce Socrate a fost numit „creștin”",
+       "să enumeri cauzele declinului religiei grecești"
+      ],
+      "puncte": [
+       "Socrate (471–399 î.Hr.): întemeietorul eticii filosofice, pe care o vrea întemeiată științific, în afara tradiției mitologice. Este socotit raționalist, dar numai în parte pe drept: pentru el etica este strâns legată de religie.",
+       "Socrate și religia cetății: îi socotea pe zeii Atenei puteri vii, credea în mantică și în oracole și le asculta cu evlavie. Dar le mărginea la ceea ce trece de puterea de înțelegere a omului, ceea ce le reduce mult însemnătatea.",
+       "O singură Divinitate: a depășit politeismul antropomorfic din motive morale. În lume cârmuiește o Rațiune supremă, iar rațiunea omului este o parte din ea. Puterea divină este una cu Binele, Adevărul și Frumosul în sine.",
+       "„Cunoaște-te pe tine însuți”: Socrate crede în bunătatea de la început a firii omului; îndemnul înseamnă „cunoaște divinul, cunoaște Logosul din tine”.",
+       "Legea din fire: Socrate așază morala pe legile aflate în firea tuturor oamenilor, lucru pe care Sfântul Pavel îl spune după aproape 500 de ani: „Păgânii care nu au lege, din fire fac ale legii” (Romani 2, 14). Această lege neschimbată din inimi este numită de Socrate Logos. Urmând-o, omul ajunge la fericire și este liber, nu stăpânit de moira.",
+       "De ce „creștin”: pentru Socrate religia mitică nu mai are valabilitate; este monoteist. De aceea unii Părinți l-au numit creștin, iar pictorii l-au zugrăvit pe zidurile exterioare ale bisericilor, ca pe unul care s-a ridicat până aproape de creștinism.",
+       "Platon (428–348 î.Hr.): cel mai însemnat ucenic al lui Socrate. Întâia oară gândește o altă existență decât cea fizică: una ideală. „Ideea” este o esență (ousia), o existență reală, veșnic aceeași. Ideile sunt numite esențe divine, reprezentări sau rațiuni (logoi) ale lucrurilor.",
+       "Înaintași: o presimțire a unei realități pur spirituale apare la Pitagora, cu numărul, și la Anaxagora, cu Nous, gândirea curată.",
+       "Binele și răul la Platon: lumea este rânduită după scopurile unei Rațiuni universale. Răul vine din trup și din puterile de jos ale sufletului; singura lui origine este omul, fiindcă Dumnezeu este bun. Omul, cu voință liberă, își hotărăște singur soarta. Virtutea și viciul își poartă răsplata în ele însele. Alături de sufletul bun al lumii, Platon primește și unul rău, apropiindu-se de dualismul iranian.",
+       "Divinitatea la Platon: este Ideea de Bine, alături de care nu mai poate fi altă divinitate; uneori pare gândită ca ființă personală.",
+       "Cel de nenumit: nimic din lume nu Îl exprimă pe Dumnezeu. „Inexprimabilul” poate fi doar presimțit, prin credință și religie; știința duce numai până la o limită. Nici numele Nous nu Îl definește. Este unul dintre motivele pentru care Sf. Iustin Martirul și Filosoful scrie elogios despre Platon.",
+       "Platon și zeii: nu a înfierat religia strămoșilor. În statul ideal trebuie cinstiți toți zeii și eroii poporului. Recunoaște oracolul de la Delphi, dar spune că nu are însemnătate pentru cunoașterea adevăratei existențe.",
+       "Aristotel (384–322 î.Hr.): a „coborât” Ideile în lumea sensibilă. Pentru Platon lumea Ideilor era adevărata existență; pentru Aristotel rostul vieții este fericirea aici, pe pământ, ca potrivire între gândirea și viața omului.",
+       "Formă, materie, mișcare: Ideile sunt puteri lucrătoare în lume, principii de formare; de aceea le numește „formă” (eidos). Temeiul schimbării este materia (hyle). Mișcarea (kinesis) este trecerea de la posibilitate la realitate, de la materie la formă.",
+       "Primul mișcător (Proton kinoun): cauza dintâi a mișcării, nemișcată și veșnică; Ființă desăvârșită, nematerială și rațională. Este spirit pur, „gândirea gândirii” (noesis noeseos); fericirea ei veșnică este contemplarea de sine (theoria). Lumea năzuiește necontenit spre ea.",
+       "Nu „Creator”: Aristotel nu numește niciodată Divinitatea Creator, ci Primul mișcător, cel care rânduiește lumea. Prin aceasta ocolește panteismul: concepția lui este teistă, Dumnezeu fiind cu totul deosebit de lume, înaintea și în afara ei.",
+       "Declinul: începe în perioada elenistică (323–31 î.Hr.). Religia greacă câștigă adepți în Orient și în Alexandria, dar în Grecia pătrund culte orientale, ca al zeiței Isis și al lui Serapis. Apare un sincretism adânc, care crește în perioada romană (de la 31 î.Hr.).",
+       "Cine a grăbit sfârșitul: unii filosofi și mai ales sofiștii (Protagoras, Gorgias, Prodicos); scriitorii care au luat în râs panteonul, ca Euripide (cca. 480–406 î.Hr.) și Aristofan (cca. 446–385 î.Hr.); formalismul cultului.",
+       "Cultul conducătorilor și euhemerismul: grecii s-au convins că stăpânitorii lor sunt doar oameni. Euhemer, mitograf din secolul al IV-lea î.Hr., susține că personajele mitologiei sunt oameni divinizați: conducători și regi de care popoarele s-au temut."
+      ],
+      "termeni": [
+       [
+        "Logos (la Socrate)",
+        "Legea neschimbată din inimile tuturor oamenilor."
+       ],
+       [
+        "ousia",
+        "Esența: Ideea ca existență reală, veșnic aceeași."
+       ],
+       [
+        "Ideea de Bine",
+        "Divinitatea la Platon."
+       ],
+       [
+        "eidos / hyle",
+        "Forma / materia, la Aristotel."
+       ],
+       [
+        "Primul mișcător",
+        "Proton kinoun: cauza nemișcată și veșnică a mișcării."
+       ],
+       [
+        "noesis noeseos",
+        "„Gândirea gândirii”: esența Divinității la Aristotel."
+       ],
+       [
+        "sincretism",
+        "Amestecul de culte și credințe din perioada elenistică și romană."
+       ],
+       [
+        "euhemerism",
+        "Ideea că zeii sunt oameni divinizați."
+       ]
+      ],
+      "intrebari": [
+       [
+        "De ce a fost Socrate numit „creștin” de unii Părinți?",
+        "Pentru că a depășit politeismul, a vorbit de o singură Divinitate și a așezat morala pe legea din firea omului (cf. Romani 2, 14)."
+       ],
+       [
+        "Cum vede Platon Divinitatea?",
+        "Ca Idee a Binelui, „Inexprimabilul”, pe care niciun nume nu Îl definește și care poate fi doar presimțit prin credință."
+       ],
+       [
+        "De ce nu este Primul mișcător al lui Aristotel Dumnezeul creștin?",
+        "Aristotel nu Îl numește niciodată Creator: El doar mișcă și rânduiește lumea și Se contemplă pe Sine."
+       ]
+      ],
+      "test": [
+       [
+        "Romani 2, 14 este pus de manual în legătură cu:",
+        [
+         "Socrate",
+         "Heraclit",
+         "Pitagora"
+        ],
+        0
+       ],
+       [
+        "Scrie elogios despre Platon:",
+        [
+         "Tertulian",
+         "Sf. Iustin Martirul și Filosoful",
+         "Sf. Ioan Damaschin"
+        ],
+        1
+       ],
+       [
+        "„Gândirea gândirii” aparține lui:",
+        [
+         "Platon",
+         "Anaxagora",
+         "Aristotel"
+        ],
+        2
+       ],
+       [
+        "Zeii sunt oameni divinizați, susține:",
+        [
+         "Euhemer",
+         "Protagoras",
+         "Aristofan"
+        ],
+        0
+       ]
+      ]
      }
     ]
    }
@@ -4159,8 +4715,8 @@ window.PLATFORMA = {
   {
    "grup": "Materia scrisă pe capitole",
    "puncte": [
-    "Scrisă: Dogmatică, Morală, Istoria religiilor (India și religia grecilor până la pagina 304).",
-    "De scris: Istoria religiilor (paginile 305–309 și 318–334; dharma, caste, stadiile vieții), Liturgică, Muzică (teoria glasurilor), Apologetică, Drept canonic, Pedagogie digitală.",
+    "Scrisă: Dogmatică, Morală, Istoria religiilor (India și religia grecilor).",
+    "De scris: Istoria religiilor (dharma, caste, stadiile vieții), Liturgică, Muzică (teoria glasurilor), Apologetică, Drept canonic, Pedagogie digitală.",
     "Nu se pot scrie până nu apar cursurile: Catehetică, Spiritualitate."
    ]
   }
