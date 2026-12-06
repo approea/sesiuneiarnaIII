@@ -7562,7 +7562,7 @@ window.PLATFORMA = {
    ],
    "lipseste": [
     "Data colocviului",
-    "Teoria glasurilor scrisă pe capitole"
+    "Scările, apihimele și cadențele notate: se învață din suport, nu sunt în module"
    ],
    "resurse": [
     {
@@ -7744,6 +7744,786 @@ window.PLATFORMA = {
       "Supliment: irmoase calofonice de Macarie Ieromonahul",
       "Irmosul 6, „Taină străină”, glas 1, p. 19–22. Irmosul 58, „Împărăteasă prealăudată”, glas 4 aghia, p. 239–241. Irmosul 110, „Preasfântă, Stăpâna mea”, glas 8, p. 466–471 și 475."
      ]
+    ]
+   },
+   "materie": {
+    "sursa": "Module scrise după suportul de curs „Glasurile bisericești” al Pr. Conf. Ionuț-Gabriel Nastasă (124 de diapozitive). Suportul este alcătuit mai ales din scări desenate și exemple muzicale; aici este numai teoria scrisă de pe diapozitive. Scările, formulele de intonație (apihimele) și cadențele notate se învață din suport și se cântă, nu se citesc.",
+    "capitole": [
+     {
+      "titlu": "1. Glasurile: elemente, clasificare, genuri",
+      "intro": "La colocviu nu ajunge să cânți frumos. Ți se va cere să spui ce cânți: ce glas, din ce bază, cu ce cadențe. Cine știe harta nu se pierde nici când cântarea modulează.",
+      "retine": "Un glas se recunoaște după mărturie, bază, apihimă, scară, trepte principale, cadențe și atracții. Glasurile 1–4 sunt autentice, 5–8 plagale. Diatonice: 1, 4, 5, 8; cromatice: 2, 6; enarmonice: 3, 7. Trei genuri: irmologic, stihiraric, papadic.",
+      "ob": [
+       "să enumeri elementele unui glas",
+       "să clasifici cele opt glasuri",
+       "să deosebești cele trei genuri de cântări după tact"
+      ],
+      "puncte": [
+       "Elementele unui glas: mărturia (arată glasul și baza, cu ftoraua ei); baza, adică treapta I; apihima; intervalele, în structuri de tetracord sau pentacord proprii glasului; treptele principale; cadențele; atracțiile.",
+       "Apihima (enihima, proihima): formula de intonație care introduce glasul, cântată pe silabe ca „Neaghie” sau „Ne”.",
+       "Treptele principale: de regulă I, III, V și VIII.",
+       "Cadențele: opriri ale melodiei la semnele de punctuație ale textului. Imperfecte, pe treptele III, V, VIII; perfecte, pe treptele I și V; finale, pe treapta I.",
+       "Atracțiile: apropieri ale unor trepte mobile de treptele principale, care sunt fixe.",
+       "Glasurile autentice: 1, 2, 3 și 4. Se nasc prin urcare de la Di, treaptă cu treaptă: Ke, Zo', Ni', Pa'. Prin urcare de la Ni se deosebesc forma exo (superioară) și forma eso (inferioară).",
+       "Glasurile plagale: 5, 6, 7 și 8. Se nasc coborând patru trepte de la cele autentice: Pa, Vu, Ga, Di.",
+       "După gen: diatonice sunt glasurile 1, 4, 5 și 8; cromatice, 2 și 6; enarmonice, 3 și 7. Fiecare poate avea nuanță moale sau dură (după G. Konstantinou).",
+       "Genul irmologic: irmoase, tropare, condace, sedelne, luminânde, podobii. Fiecare silabă ține un timp; silabele accentuate și cadențele, doi timpi sau mai mult. Se cântă grabnic sau pe larg.",
+       "Genul stihiraric: idiomelele de la Vecernie și Utrenie. Fiecare silabă ține doi timpi; silabele accentuate și cadențele, patru sau mai mult. Grabnic, potrivit sau pe larg.",
+       "Genul papadic: compozitorul are libertate, în acord cu elementele proprii psaltichiei. Grabnic, potrivit sau pe larg.",
+       "Sistemul roții (tetrafonia): glasurile se înlănțuie din patru în patru trepte; suportul îl arată prin roata lui Hrisant (Marele Teoreticon, Trieste, 1832).",
+       "Scara diatonică are trei feluri de tonuri: mare, mijlociu și mic. Un tetracord are 30 de secțiuni.",
+       "Împărțiri ale scării, după autori: Hrisant și Macarie, 68 de secțiuni (tonuri de 12, 9 și 7); Anton Pann, 22; Comisia din 1881 și G. Konstantinou, 72 (tonuri de 12, 10 și 8). Suportul le pune alături într-o planșă comparativă.",
+       "Ftoraua: din grecește, „stricare, alterare”. Este semnul care schimbă scara, adică arată o modulație.",
+       "Ftoralele diatonice: opt, câte una pentru fiecare treaptă: Ni, Pa, Vu, Ga, Di, Ke, Zo, Ni'.",
+       "Ftoralele cromatice: pentru glasul 2, una pe Di și una pe Ke; pentru glasul 6, una pe Pa (în pasaje urcătoare) și una pe Di (în pasaje coborâtoare).",
+       "Ftoralele enarmonice: agem (pe Zo): Zo ifes și Vu ifes; nisabur (pe Di): Ga diez și Vu diez; ifesul general (pe Ke): Zo ifes pe tot parcursul, până la o nouă ftora; diezul general (pe Ga): Vu apropiat de Ga pe tot parcursul; hisar (pe Ke): Di diez și Zo ifes; muștar (pe Di): Ga diez și Pa diez.",
+       "Aplicații: suportul cere citirea cântărilor din Idiomelar și în alfabet chirilic de tipar; are o planșă cu alfabetul."
+      ],
+      "extra": [
+       "Ce nu este aici: desenul roții, semnele ftoralelor și planșa scărilor. Se văd numai în suport (diapozitivele 4, 7–9, 12, 24–26)."
+      ],
+      "termeni": [
+       [
+        "mărturie",
+        "Semnul care arată glasul și baza lui."
+       ],
+       [
+        "bază",
+        "Treapta I a glasului."
+       ],
+       [
+        "apihimă",
+        "Formula de intonație a glasului („Neaghie”, „Ananes”)."
+       ],
+       [
+        "cadență",
+        "Oprire a melodiei la un semn de punctuație al textului."
+       ],
+       [
+        "atracție",
+        "Apropierea unei trepte mobile de o treaptă principală."
+       ],
+       [
+        "glas autentic",
+        "Glasurile 1–4."
+       ],
+       [
+        "glas plagal",
+        "Glasurile 5–8, cu patru trepte mai jos decât cele autentice."
+       ],
+       [
+        "ftora",
+        "Semn de modulație; „stricare, alterare”."
+       ],
+       [
+        "irmologic",
+        "Genul în care silaba ține un timp."
+       ],
+       [
+        "stihiraric",
+        "Genul în care silaba ține doi timpi."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt elementele unui glas?",
+        "Mărturia, baza, apihima, intervalele (scara), treptele principale, cadențele și atracțiile."
+       ],
+       [
+        "Cum se împart glasurile după gen?",
+        "Diatonice: 1, 4, 5, 8. Cromatice: 2, 6. Enarmonice: 3, 7."
+       ],
+       [
+        "Prin ce se deosebește tactul irmologic de cel stihiraric?",
+        "La irmologic silaba ține un timp, iar accentele și cadențele doi sau mai mult; la stihiraric silaba ține doi timpi, iar accentele și cadențele patru sau mai mult."
+       ],
+       [
+        "Pe ce trepte se fac cadențele?",
+        "Imperfecte pe III, V, VIII; perfecte pe I și V; finale pe I."
+       ]
+      ],
+      "test": [
+       [
+        "Glasurile cromatice sunt:",
+        [
+         "1 și 5",
+         "2 și 6",
+         "3 și 7"
+        ],
+        1
+       ],
+       [
+        "Glasurile plagale se află, față de cele autentice, cu:",
+        [
+         "patru trepte mai jos",
+         "două trepte mai sus",
+         "o octavă mai jos"
+        ],
+        0
+       ],
+       [
+        "„Ftora” înseamnă:",
+        [
+         "mărturie",
+         "stricare, alterare",
+         "glas"
+        ],
+        1
+       ],
+       [
+        "Idiomelele de la Vecernie țin de genul:",
+        [
+         "irmologic",
+         "stihiraric",
+         "papadic"
+        ],
+        1
+       ],
+       [
+        "După Comisia din 1881, scara are:",
+        [
+         "22 de secțiuni",
+         "68 de secțiuni",
+         "72 de secțiuni"
+        ],
+        2
+       ]
+      ]
+     },
+     {
+      "titlu": "2. Glasul 8",
+      "intro": "Glasul 8 este casa psaltului: cel mai firesc, cel pe care îl prinzi primul. Tocmai de aceea trebuie știut fără greș.",
+      "retine": "Glasul 8 este diatonic moale, plagalul glasului 4. Are două forme: din Ni (trepte principale Ni, Vu, Di, Ni'; finală pe Ni) și din Ga, trifonic, irmologic (trepte principale Ga, Di, Ke, Ni'; finală pe Ga).",
+      "ob": [
+       "să descrii glasul 8 din Ni",
+       "să descrii glasul 8 din Ga",
+       "să spui cadențele și atracțiile fiecăruia"
+      ],
+      "puncte": [
+       "Două forme: glasul 8 din Ni și glasul 8 din Ga.",
+       "Glasul 8 din Ni: glas diatonic moale, plagalul glasului 4. Scara: două tetracorduri cu un ton despărțitor, din ton mare, ton mijlociu și ton mic (30 de secțiuni tetracordul).",
+       "Scara din Ni, pe trepte (72 de secțiuni): Ni–Pa 12, Pa–Vu 10, Vu–Ga 8, Ga–Di 12, Di–Ke 12, Ke–Zo 10, Zo–Ni' 8.",
+       "Trepte principale: Ni, Vu, Di și Ni'.",
+       "Cadențe: imperfecte pe Vu, Di, Ni'; perfecte pe Di și Ni; finale pe Ni.",
+       "Atracții: Zo spre Ni, Pa spre Vu, Ga spre Di; Zo ifes în coborâre.",
+       "Apihima: „Neaghie” sau „Ne”. Pentru cântările în limba română se recomandă formule melodice cu voce stinsă, pe note.",
+       "Formule de intonație deosebite pentru cântările grabnice și pentru cele potrivite; sunt notate în suport.",
+       "Glasul 8 din Ga: plagalul glasului 4 trifonic, în genul irmologic. Este numit și glas 3 al diatonicului moale.",
+       "Modulații: în median, pe Pa (glasul 5), și în paramedian, pe Ni (glasul 8).",
+       "Scara: tot două tetracorduri cu ton despărțitor, din ton mare, mijlociu și mic.",
+       "Trepte principale la forma din Ga: Ga, Di, Ke și Ni'.",
+       "Cadențe la forma din Ga: imperfecte pe Di, Ke, Ni', uneori pe Pa și Ni; perfecte și finale pe Ga.",
+       "Atracții la forma din Ga: Pa diez și Vu diez în urcare, la cadență; Ke ifes.",
+       "Apihima formei din Ga: „Nana”, „Neaghie”."
+      ],
+      "termeni": [
+       [
+        "glas 8 din Ni",
+        "Forma de bază, diatonică moale, cu finala pe Ni."
+       ],
+       [
+        "glas 8 din Ga",
+        "Forma trifonică, irmologică, cu finala pe Ga."
+       ],
+       [
+        "trifonie",
+        "Mutarea bazei cu trei trepte mai sus (de la Ni la Ga)."
+       ],
+       [
+        "ton despărțitor",
+        "Tonul mare dintre cele două tetracorduri ale scării."
+       ],
+       [
+        "median / paramedian",
+        "Glasuri înrudite, cu baza la două, respectiv trei trepte."
+       ],
+       [
+        "voce stinsă",
+        "Intonarea formulei pe note, fără silabele apihimei."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt treptele principale și cadențele glasului 8 din Ni?",
+        "Trepte: Ni, Vu, Di, Ni'. Cadențe imperfecte pe Vu, Di, Ni'; perfecte pe Di și Ni; finale pe Ni."
+       ],
+       [
+        "Ce este glasul 8 din Ga?",
+        "Plagalul glasului 4 trifonic, irmologic, cu treptele principale Ga, Di, Ke, Ni' și cadența perfectă și finală pe Ga."
+       ],
+       [
+        "Ce atracții are glasul 8 din Ni?",
+        "Zo spre Ni, Pa spre Vu, Ga spre Di; Zo ifes în coborâre."
+       ]
+      ],
+      "test": [
+       [
+        "Glasul 8 este plagalul glasului:",
+        [
+         "1",
+         "2",
+         "4"
+        ],
+        2
+       ],
+       [
+        "Cadența finală a glasului 8 din Ni este pe:",
+        [
+         "Ni",
+         "Di",
+         "Ga"
+        ],
+        0
+       ],
+       [
+        "Glasul 8 din Ga ține de genul:",
+        [
+         "irmologic",
+         "stihiraric",
+         "papadic"
+        ],
+        0
+       ],
+       [
+        "Apihima glasului 8 din Ni este:",
+        [
+         "Ananes",
+         "Neaghie",
+         "Nenano"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "3. Glasul 1",
+      "intro": "Glasul întâi deschide Octoihul și Săptămâna Luminată. Troparul Învierii pe glasul 1 este, probabil, prima cântare pe care o vei da la verificare.",
+      "retine": "Glasul 1 are baza de început pe Ke, mutată pe Pa (eso protos). Din Pa se cântă în toate cele trei genuri; cadența finală este pe Pa. Mai are forma tetrafonică, din Ke (exo protos), în genul papadic, și o formă cromatică moale.",
+      "ob": [
+       "să descrii glasul 1 din Pa în cele trei genuri",
+       "să spui ce este glasul 1 tetrafonic",
+       "să recunoști forma cromatică moale"
+      ],
+      "puncte": [
+       "Trei forme: din Pa, din Ke și cromatic moale.",
+       "Glasul 1 inferior (gr. eso protos): baza de început era Ke, mutată apoi pe Pa.",
+       "Scara: două tetracorduri diatonice despărțite de un ton mare. Pe trepte, de la Pa: 10, 8, 12, 12, 10, 8, 12.",
+       "Apihima clasică: „Ananes”. Suportul dă și alte formule, din gramaticile mai vechi.",
+       "Glasul 1 din Pa se cântă irmologic, stihiraric și papadic.",
+       "Irmologic: trepte principale Pa, Di, mai rar Ke. Cadențe imperfecte pe Di și Ke; perfecte și finale pe Pa.",
+       "Stihiraric și papadic: trepte principale Pa, Ga, Di, Ke, Pa'. Cadențe imperfecte pe Ga, Di, Ke; perfecte și finale pe Pa.",
+       "Atracții: Vu, Ga, Ni' diez; Zo ifes în coborâre.",
+       "Stihurile: la irmologic încep din Pa și se încheie în Di; la stihiraric încep și se încheie în Pa.",
+       "Cadențele stihirarice și irmologice sunt notate în suport; pentru cele irmologice, modelul este Troparul Învierii.",
+       "Glasul 1 tetrafonic, din Ke (exo protos): în vechime, toate cântările glasului 1 aveau baza pe Ke. Azi aceasta este forma tetrafonică (tetrafonon), în genul papadic. Scara: două tetracorduri și un ton mare.",
+       "Glasul 1 cromatic moale: „thema aploun”, cu difonie (Ni'). Azi se cântă pe scara glasului 2, cu Ke socotit Di."
+      ],
+      "termeni": [
+       [
+        "eso protos",
+        "Glasul 1 inferior, cu baza pe Pa."
+       ],
+       [
+        "exo protos",
+        "Glasul 1 superior, tetrafonic, cu baza pe Ke."
+       ],
+       [
+        "Ananes",
+        "Apihima glasului 1."
+       ],
+       [
+        "tetrafonie",
+        "Mutarea bazei cu patru trepte mai sus (de la Pa la Ke)."
+       ],
+       [
+        "thema aploun",
+        "Numele formei cromatice moi a glasului 1."
+       ],
+       [
+        "difonie",
+        "Înlănțuire din două în două trepte."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt treptele principale ale glasului 1 din Pa, la irmologic și la stihiraric?",
+        "Irmologic: Pa, Di, rar Ke. Stihiraric și papadic: Pa, Ga, Di, Ke, Pa'."
+       ],
+       [
+        "Unde se fac cadențele glasului 1?",
+        "Irmologic: imperfecte pe Di și Ke. Stihiraric: imperfecte pe Ga, Di, Ke. În ambele, perfecte și finale pe Pa."
+       ],
+       [
+        "Ce este glasul 1 tetrafonic?",
+        "Forma cu baza pe Ke (exo protos), azi în genul papadic; în vechime, toate cântările glasului 1 aveau această bază."
+       ]
+      ],
+      "test": [
+       [
+        "Baza de azi a glasului 1 este:",
+        [
+         "Ni",
+         "Pa",
+         "Di"
+        ],
+        1
+       ],
+       [
+        "Apihima glasului 1 este:",
+        [
+         "Ananes",
+         "Nana",
+         "Neaghie"
+        ],
+        0
+       ],
+       [
+        "Stihurile irmologice ale glasului 1 se încheie pe:",
+        [
+         "Pa",
+         "Di",
+         "Ke"
+        ],
+        1
+       ],
+       [
+        "Glasul 1 tetrafonic are baza pe:",
+        [
+         "Ke",
+         "Ga",
+         "Vu"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "4. Glasul 5",
+      "intro": "Glasul 5 este fratele cel grav al glasului 1: aceeași bază, altă lume. În el se cântă Prohodul și multe dintre slavele mari. Variantele lui se deosebesc după treapta pe care se oprește melodia.",
+      "retine": "Glasul 5, plagalul glasului 1, are baza pe Pa și scara din două tetracorduri despărțite de un ton mare. Variante din Pa: papadic, trifonon (cadențe pe Di), tetrafonon (pe Ke), pentafonon (Di și Zo' ifes). Forma irmologică are baza pe Ke. Există și un glas 5 enarmonic.",
+      "ob": [
+       "să descrii scara și baza glasului 5",
+       "să deosebești variantele lui după cadențe",
+       "să descrii forma irmologică din Ke"
+      ],
+      "puncte": [
+       "Formele glasului 5: din Pa, trifonon, tetrafonon, pentafonon, tetrafonic (irmologic) și diatonic dur.",
+       "Glasul 5 din Pa: scara are două tetracorduri despărțite de un ton mare. Formula glasului este notată în suport. Apare Zo ifes.",
+       "Glasul 5 papadic: polielee, doxologii, heruvice, cratime, chinonice. Cadențe imperfecte pe Ga, Ke, Pa'; perfecte și finale pe Pa.",
+       "Glasul 5 trifonon: cântări stihirarice care cadențează pe Di.",
+       "Glasul 5 tetrafonon: cântări grabnice și potrivite care cadențează pe Ke.",
+       "Glasul 5 pentafonic (pentafonon): cadențe imperfecte pe Di și pe Zo' ifes; perfecte și finale pe Pa sau pe Zo' ifes.",
+       "Glasul 5 irmologic din Ke (tetrafonic): baza pe Ke, cu ftoraua lui Pa diatonic. Cadențe imperfecte pe Ni' și Pa'; finală pe Ke. Atracții: Zo' diez, Pa' ifes.",
+       "Glasul 5 enarmonic (diatonic dur): cu Vu și Zo ifes; scara este alcătuită din tonuri mari și semitonuri. Are apihimă proprie, notată în suport."
+      ],
+      "termeni": [
+       [
+        "trifonon",
+        "Varianta care cadențează la trei trepte de bază, pe Di."
+       ],
+       [
+        "tetrafonon",
+        "Varianta care cadențează la patru trepte de bază, pe Ke."
+       ],
+       [
+        "pentafonon",
+        "Varianta care cadențează pe Zo' ifes."
+       ],
+       [
+        "glas 5 irmologic",
+        "Forma cu baza pe Ke și ftoraua lui Pa."
+       ],
+       [
+        "diatonic dur",
+        "Scară numai din tonuri mari și semitonuri; numită și enarmonică."
+       ],
+       [
+        "cratimă",
+        "Cântare papadică pe silabe fără înțeles (terirem)."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Cum se deosebesc variantele glasului 5 din Pa?",
+        "După cadențe: trifonon pe Di, tetrafonon pe Ke, pentafonon pe Di și Zo' ifes; cel papadic are imperfecte pe Ga, Ke, Pa' și finală pe Pa."
+       ],
+       [
+        "Care sunt datele glasului 5 irmologic?",
+        "Baza pe Ke, cu ftoraua lui Pa diatonic; cadențe imperfecte pe Ni' și Pa', finală pe Ke; atracții: Zo' diez și Pa' ifes."
+       ],
+       [
+        "Ce are deosebit glasul 5 enarmonic?",
+        "Vu și Zo ifes; scara din tonuri mari și semitonuri."
+       ]
+      ],
+      "test": [
+       [
+        "Glasul 5 este plagalul glasului:",
+        [
+         "1",
+         "3",
+         "4"
+        ],
+        0
+       ],
+       [
+        "Glasul 5 tetrafonon cadențează pe:",
+        [
+         "Di",
+         "Ke",
+         "Ga"
+        ],
+        1
+       ],
+       [
+        "Glasul 5 irmologic are baza pe:",
+        [
+         "Pa",
+         "Ke",
+         "Ni"
+        ],
+        1
+       ],
+       [
+        "Polieleele și heruvicele glasului 5 țin de forma:",
+        [
+         "papadică",
+         "trifonon",
+         "irmologică"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "5. Glasul 4",
+      "intro": "Glasul 4 este cel mai schimbător dintre toate: are altă bază pentru fiecare gen. Cine îl încurcă la colocviu îl încurcă aici. Ține minte trei cuvinte: Leghetos, Pa, Aghia.",
+      "retine": "Glasul 4 are trei forme de căpetenie: irmologic (Leghetos), cu baza pe Vu; stihiraric, din Pa, cu finala pe Vu; papadic (Aghia), din Di. Mai are forme enarmonice (din Di și din Pa) și cromatice (în forma glasului 2 și Nenano).",
+      "ob": [
+       "să deosebești cele trei forme de căpetenie după bază și cadențe",
+       "să descrii formele enarmonice",
+       "să spui ce este Nenano"
+      ],
+      "puncte": [
+       "Formele glasului 4 autentic: irmologic, stihiraric, papadic, enarmonic și cromatic.",
+       "Glasul 4 irmologic, Leghetos: numit și glasul 6 diatonic. Este un glas independent de octoihie, cu baza pe Vu; glas median al autenticului, care folosește scară de glas plagal, cu ton despărțitor.",
+       "Leghetos: trepte principale Vu, Di, Zo'. Cadențe imperfecte pe Di, Zo', Pa'; perfecte și finale pe Vu. Atracții: Pa spre Vu, Ga spre Di, Ke spre Zo'; Zo ifes.",
+       "Glasul 4 stihiraric din Pa: îmbinare între glasul 1 inferior și Leghetos (baza pe Pa', în antifonie). Cadențe imperfecte și perfecte pe Di, Vu, Pa; finală pe Vu.",
+       "Glasul 4 papadic din Di, Aghia: este glasul autentic în legătură cu plagalul său, glasul 8 din Ni. Scară de glas diatonic, cu ton adăugat.",
+       "Aghia: trepte principale Di, Zo', Pa'. Cadențe imperfecte pe Zo' și Pa'; perfecte pe Di și Pa'; finală pe Di. Atracții: Ga spre Di, Ke spre Zo', Ni' spre Pa'; Zo ifes.",
+       "Repertoriul Aghiei: eclogarii, polielee, pasapnoare, doxologii, heruvice, cratime.",
+       "Glasul 4 enarmonic din Di: numit de G. Konstantinou glasul 4 Aghia diatonic dur. Apare în cântările papadice Aghia și în cele irmologice și stihirarice ale glasului 5; este mai mult o nuanță trecătoare decât un glas de sine stătător. Trepte principale: Di, Zo', Pa'. Atracție: Ga spre Di. În coborâre, melodia are Vu' și Zo' ifes.",
+       "Glasul 4 enarmonic din Pa: numit glasul 4 diatonic dur de la Pa; creație mai nouă, cu trei trepte mai jos. Trepte principale: Pa, Ga, Ke, Pa'. Cadențe imperfecte pe Ga, Ke, Pa'; perfecte și finale pe Pa. Atracții: Ni spre Pa, Ga spre Di.",
+       "Glasul 4 cromatic în forma glasului 2: numit Leghetos cromatic moale sau glasul 4 median cromatic moale, cu Ke ifes. În el se cântă tropare, condace, sedelne și prochimene ale glasului 4.",
+       "Datele formei cromatice moi: trepte principale Vu, Di, Zo'. Cadențe imperfecte pe Di și Zo'; perfecte și finale pe Vu. Atracții: Pa spre Vu, Ga spre Di; Vu' ifes.",
+       "Glasul 4 cromatic dur, Nenano: forma glasului 6. Ftoraua Nenano este socotită „glasul 9”. Nenano apare și ca glasul 6 trifonic, în genul papadic: polielee, doxologii, matime.",
+       "Scară mixtă: la sedealna „Spăimântatu-s-a Iosif” se îmbină glasul 6 și glasul 4 Aghia diatonic din Di."
+      ],
+      "termeni": [
+       [
+        "Leghetos",
+        "Glasul 4 irmologic, cu baza pe Vu."
+       ],
+       [
+        "Aghia",
+        "Glasul 4 papadic, cu baza pe Di."
+       ],
+       [
+        "glas 4 stihiraric",
+        "Forma din Pa, cu finala pe Vu."
+       ],
+       [
+        "Nenano",
+        "Glasul 4 cromatic dur; ftoraua lui e numită „glasul 9”."
+       ],
+       [
+        "antifonie",
+        "Aceeași treaptă la octavă (Pa și Pa')."
+       ],
+       [
+        "ton adăugat",
+        "Tonul care întregește scara peste cele două tetracorduri."
+       ],
+       [
+        "matimă",
+        "Cântare papadică amplă, de meșteșug."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt bazele celor trei forme de căpetenie ale glasului 4?",
+        "Irmologic (Leghetos): Vu. Stihiraric: Pa, cu finala pe Vu. Papadic (Aghia): Di."
+       ],
+       [
+        "Care sunt cadențele glasului Leghetos?",
+        "Imperfecte pe Di, Zo', Pa'; perfecte și finale pe Vu."
+       ],
+       [
+        "Ce este Nenano?",
+        "Glasul 4 cromatic dur, în forma glasului 6; ftoraua lui este numită „glasul 9” și apare și ca glasul 6 trifonic."
+       ],
+       [
+        "Cu ce glas plagal este legată Aghia?",
+        "Cu glasul 8 din Ni."
+       ]
+      ],
+      "test": [
+       [
+        "Leghetos are baza pe:",
+        [
+         "Vu",
+         "Di",
+         "Pa"
+        ],
+        0
+       ],
+       [
+        "Glasul 4 papadic din Di se numește:",
+        [
+         "Nenano",
+         "Aghia",
+         "Varis"
+        ],
+        1
+       ],
+       [
+        "Cadența finală a glasului 4 stihiraric este pe:",
+        [
+         "Pa",
+         "Di",
+         "Vu"
+        ],
+        2
+       ],
+       [
+        "„Glasul 9” este numită ftoraua:",
+        [
+         "Nenano",
+         "agem",
+         "hisar"
+        ],
+        0
+       ],
+       [
+        "Troparele glasului 4 se cântă adesea în forma:",
+        [
+         "cromatică moale, a glasului 2",
+         "enarmonică din Pa",
+         "heptafonică"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "6. Glasurile cromatice: 2 și 6",
+      "intro": "Nu sunt în tematica de cântat a semestrului, dar colocviul cere teoria tuturor celor opt glasuri. Glasurile cromatice au sunetul cel mai ușor de recunoscut: tonul mărit.",
+      "retine": "Glasul 2 este cromatic moale, cu baza pe Di (ton mic, ton mărit, semiton; Ke ifes și Zo' diez), finală pe Di. Are forme mediane și inferioare, din Vu și din Pa, și una cu scară mixtă. Glasul 6 este cromatic dur, din Pa, cu tetracorduri 6+18+6, finală pe Pa; forma lui tetrafonică, irmologică, are baza pe Ga.",
+      "ob": [
+       "să descrii glasul 2 din Di",
+       "să enumeri formele glasului 2",
+       "să descrii glasul 6 din Pa și forma lui tetrafonică"
+      ],
+      "puncte": [
+       "Formele glasului 2: autentic, de pe Di; median, din Vu; inferior cromatic moale din Vu; inferior cromatic moale din Pa; paramedian, cu scară diatonică.",
+       "Cum s-a ajuns la baza Di: de la Di, urcând două trepte, baza ar fi Zo'; de la Ni, urcând două trepte, Vu. Hrisant a statornicit baza pe Di.",
+       "Scara glasului 2 cromatic moale: ton mic, ton mărit și semiton, cu Ke ifes și Zo' diez.",
+       "Glasul 2 din Di se numește stihiraric, dar se întâlnește și la tropare, sedelne, doxologii, heruvice, chinonice.",
+       "Glasul 2 din Di: trepte principale Di, Zo', Ni', Vu, Ni. Cadențe imperfecte pe Zo', Ni', Vu, Ni; perfecte și finale pe Di. Atracții: Ga spre Di, Zo' spre Ni', Pa spre Vu.",
+       "Glasul 2 median din Vu: în legătură cu autenticul, de la care ia cadențele. Scara: difonie cromatică (18 secțiuni), tetracord cromatic moale (30) și difonie cromatică (24). Cadențe imperfecte pe Di și Zo'; perfecte pe Vu, cu încheiere pe Di. În el se cântă stihiri grabnice, tropare, sedelne, condace, doxologii.",
+       "Glasul 2 inferior cromatic moale din Vu: la patru trepte sub Zo'; se numește „inferior”, nu „plagal”, și este diferit de glasul 6 cromatic dur. Derivă din Leghetos, cu Di diez și Pa' diez. Se notează cu ftoraua și mărturiile glasului 6. Cadențe pe Ke și Vu. Tropare, prosomii, canoane, catavasii, doxologii.",
+       "Glasul 2 inferior cromatic moale din Pa: notat tot cu ftoralele și mărturiile glasului 6. Cadențe pe Pa și Di, și pe Ga și Ke. Atracții: Ni spre Pa, Ga spre Di.",
+       "Glasul 2 paramedian cu scară diatonică, „defteroprotos”: îmbină glasurile 1 (5) și 2. Scara: tetracord diatonic moale, tetracord cromatic moale și ton adăugat. În el se cântă Răspunsuri mari și Axioane.",
+       "Glasul 6 cromatic dur: din Pa și din Ke (Di).",
+       "Glasul 6 din Pa: două tetracorduri cromatice de câte 6, 18 și 6 secțiuni. În trifonie devine diatonic, în Aghia. Genurile stihiraric și papadic.",
+       "Cadențele glasului 6 din Pa: imperfecte pe Ga, Ke, Pa'; perfecte și finale pe Pa. În trifonie: imperfecte pe Di și Zo'; finală pe Pa.",
+       "Glasul 6 tetrafonic cromatic dur: genul irmologic. Este plagalul glasului 2 difonic de la Pa, cu baza pe Ga; numit și glasul 2 cromatic dur. Cadențe imperfecte pe Ke (Di), Ga (Vu), Pa (Ni); perfecte și finale pe Ga (Vu).",
+       "Exemple din suport: Slava Vecerniei de la 14 octombrie, glasul 6, din Idiomelar (vol. 1, p. 76–77), în chirilice și în litere latine; glasul 6 în forma glasului 2, din Anastasimatarul lui V. Ojog; o cântare de la Înălțarea Domnului."
+      ],
+      "termeni": [
+       [
+        "cromatic moale",
+        "Scară cu ton mic, ton mărit și semiton; a glasului 2."
+       ],
+       [
+        "cromatic dur",
+        "Scară cu tetracorduri 6+18+6; a glasului 6."
+       ],
+       [
+        "ton mărit",
+        "Intervalul mare din mijlocul tetracordului cromatic."
+       ],
+       [
+        "glas inferior",
+        "Formă cu baza mai jos, deosebită de plagal."
+       ],
+       [
+        "defteroprotos",
+        "Glasul 2 paramedian, îmbinare a glasurilor 1 și 2."
+       ],
+       [
+        "difonie",
+        "Înlănțuire din două în două trepte, proprie glasului 2."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt datele glasului 2 din Di?",
+        "Cromatic moale, cu Ke ifes și Zo' diez; trepte principale Di, Zo', Ni', Vu, Ni; cadențe perfecte și finale pe Di."
+       ],
+       [
+        "De ce se spune „inferior” și nu „plagal” la glasul 2 din Vu?",
+        "Fiindcă este o formă a glasului 2 cu baza mai jos, cromatică moale, deosebită de plagalul lui, glasul 6 cromatic dur."
+       ],
+       [
+        "Care este scara glasului 6 din Pa și unde cadențează?",
+        "Două tetracorduri cromatice 6+18+6; imperfecte pe Ga, Ke, Pa'; perfecte și finale pe Pa."
+       ]
+      ],
+      "test": [
+       [
+        "Baza glasului 2 autentic este:",
+        [
+         "Di",
+         "Pa",
+         "Ga"
+        ],
+        0
+       ],
+       [
+        "Tetracordul glasului 6 are secțiunile:",
+        [
+         "12+10+8",
+         "6+18+6",
+         "8+14+8"
+        ],
+        1
+       ],
+       [
+        "Glasul 6 tetrafonic, irmologic, are baza pe:",
+        [
+         "Pa",
+         "Ga",
+         "Ni"
+        ],
+        1
+       ],
+       [
+        "Axioanele se cântă adesea în glasul 2:",
+        [
+         "paramedian, cu scară diatonică",
+         "inferior din Vu",
+         "median din Vu"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "7. Glasurile enarmonice: 3 și 7",
+      "intro": "Glasul 3 și glasul 7 sunt cele mai apropiate de urechea apuseană: tonuri mari și semitonuri. Glasul 7 poartă și un nume care îi spune firea: Varis, „cel greu”.",
+      "retine": "Glasul 3 („diatonic dur”) are trei forme: simplu sau papadic (din Ga), median (din Pa) și paramedian (din Ni). Glasul 7 are o formă enarmonică, din Ga (finală pe Ga), și una diatonică moale, din Zo, cu trei tipuri: varis simplu, tetrafonic și heptafonic.",
+      "ob": [
+       "să enumeri formele glasului 3",
+       "să descrii glasul 7 enarmonic",
+       "să deosebești cele trei tipuri de varis diatonic"
+      ],
+      "puncte": [
+       "Glasul 3, „diatonic dur”: are forma inferioară, mediană și paramediană.",
+       "Glasul 3 simplu sau papadic: din Ga.",
+       "Glasul 3 median: din Pa; se cântă irmologic și stihiraric.",
+       "Glasul 3 paramedian: din Ni. Exemplu: „Fecioara astăzi”, condacul Nașterii Domnului.",
+       "Glasul 7 enarmonic: diatonic dur, din Ga. Se numește Varis, adică „greu, grav” (zo agem).",
+       "Glasul 7 enarmonic: trepte principale Ga, Di, Ni'. Cadențe perfecte și imperfecte pe Ga, Di, Pa (ca în glasul 5) și Ni (ca în glasul 8); finale pe Ga.",
+       "Glasul 7 diatonic moale (varis), din Zo: numit și glasul 2 diatonic moale; varis sau protovaris, cu Zo în antifonie. Ține de genul papadic. Cadențează pe Zo.",
+       "Trei tipuri: varis diatonic simplu (glasul 1 sau 5 median), varis tetrafonic și varis heptafonic.",
+       "Varis diatonic simplu: scara are de două ori ton mic, ton mare și ton mijlociu, plus un ton adăugat. Trepte principale: Zo, Pa, Ga. Cadențe imperfecte și perfecte pe Pa și Ga; finale pe Zo. Atracție: Ke inferior spre Zo. Protovaris înseamnă glasul 1 median.",
+       "Varis tetrafonic: Leghetos de pe Zo, cu Ga diez (scară de plagal). Trepte principale: Zo, Pa, Ga diez, Zo'. Atracții: Ni spre Pa, Vu spre Ga diez. Ga rămâne natural când melodia se oprește pe Ga și coboară.",
+       "Varis heptafonic: începe din Zo' și se încheie în Zo de jos. Sună asemănător cu glasul 4 Aghia din Di. Trepte principale: Zo', Di, Ga, Zo. Atracții: Ke spre Zo', Ga spre Di, Vu spre Ga diez.",
+       "Scara varisului heptafonic: aceeași cu a plagalului glasului 2 diatonic moale, cu Ga diez; Ga rămâne natural când melodia coboară sub Ga."
+      ],
+      "extra": [
+       "Glasul 3 este tratat foarte pe scurt în textul suportului (diapozitivele 100–108 sunt mai ales scări și exemple). Dacă la curs s-a spus mai mult despre el, completează din notițe."
+      ],
+      "termeni": [
+       [
+        "Varis",
+        "„Greu, grav”: numele glasului 7."
+       ],
+       [
+        "protovaris",
+        "Varis diatonic simplu; glasul 1 median."
+       ],
+       [
+        "varis tetrafonic",
+        "Leghetos de pe Zo, cu Ga diez."
+       ],
+       [
+        "varis heptafonic",
+        "Forma care pornește din Zo' și se încheie în Zo de jos."
+       ],
+       [
+        "heptafonie",
+        "Întindere pe șapte trepte, de la o treaptă la octava ei."
+       ],
+       [
+        "diatonic dur",
+        "Scară din tonuri mari și semitonuri; a glasurilor 3 și 7 enarmonic."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt formele glasului 3?",
+        "Simplu sau papadic (din Ga), median (din Pa, irmologic și stihiraric) și paramedian (din Ni)."
+       ],
+       [
+        "Care sunt treptele principale și finala glasului 7 enarmonic?",
+        "Trepte: Ga, Di, Ni'; finală pe Ga."
+       ],
+       [
+        "Care sunt cele trei tipuri de varis diatonic?",
+        "Varis diatonic simplu, varis tetrafonic și varis heptafonic."
+       ]
+      ],
+      "test": [
+       [
+        "„Varis” înseamnă:",
+        [
+         "ușor",
+         "greu, grav",
+         "luminos"
+        ],
+        1
+       ],
+       [
+        "Glasul 7 enarmonic are finala pe:",
+        [
+         "Zo",
+         "Ga",
+         "Pa"
+        ],
+        1
+       ],
+       [
+        "„Fecioara astăzi” este în glasul 3:",
+        [
+         "paramedian, din Ni",
+         "median, din Pa",
+         "papadic, din Ga"
+        ],
+        0
+       ],
+       [
+        "Varisul diatonic cadențează, la final, pe:",
+        [
+         "Zo",
+         "Di",
+         "Ni"
+        ],
+        0
+       ]
+      ]
+     }
     ]
    }
   },
@@ -7937,7 +8717,8 @@ window.PLATFORMA = {
    "grup": "Materia scrisă pe capitole",
    "puncte": [
     "Scrisă: Dogmatică, Morală, Istoria religiilor, Liturgică (p. 23–206, 261–269, 417–471 și 571–603 din Braniște).",
-    "De scris: Muzică (teoria glasurilor), Apologetică, Drept canonic, Pedagogie digitală.",
+    "Scrisă și Muzica: teoria glasurilor, după suportul de curs.",
+    "De scris: Apologetică, Drept canonic, Pedagogie digitală.",
     "Nu se pot scrie până nu apar cursurile: Catehetică, Spiritualitate."
    ]
   }
