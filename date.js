@@ -2391,7 +2391,7 @@ window.PLATFORMA = {
    "lipseste": [
     "Lecturile pentru T10, T11 și T12",
     "Lista completă de pagini pentru examen",
-    "Modulul pentru tema T8: karma, samsara și mokșa („India”, p. 126–148)"
+    "Din „Religii ale lumii antice”: paginile 292–293 și 310–317, care nu erau în lista de examen"
    ],
    "resurse": [
     {
@@ -2427,7 +2427,7 @@ window.PLATFORMA = {
     "Fișa model are trei rubrici: A. idei principale; B. un aspect care mi-a atras atenția; C. observații din seminar."
    ],
    "materie": {
-    "sursa": "Modulele 1–5, despre India, sunt alcătuite din rezumatul de test al lecturilor (Achimescu, „India. Religie și filosofie”; M. Itu; M. Handoca). Modulele 6–15, despre religia grecilor, sunt scrise direct din Pr. Nicolae Achimescu, „Religii ale lumii antice”, paginile anunțate pentru examen: 282–291, 294–309 și 318–334. Modulele 16–17 sunt scrise din „India. Religie și filosofie”, paginile 118–126 și 148–156 (lecturile temei T9). Nu înlocuiesc cartea",
+    "sursa": "Modulele 1–5, despre India, sunt alcătuite din rezumatul de test al lecturilor (Achimescu, „India. Religie și filosofie”; M. Itu; M. Handoca). Modulele 6–15, despre religia grecilor, sunt scrise direct din Pr. Nicolae Achimescu, „Religii ale lumii antice”, paginile anunțate pentru examen: 282–291, 294–309 și 318–334. Modulele 16–20 sunt scrise din „India. Religie și filosofie”, paginile 118–156 (lecturile temelor T8 și T9). Nu înlocuiesc cartea",
     "capitole": [
      {
       "titlu": "1. Orientul și Occidentul",
@@ -4132,7 +4132,363 @@ window.PLATFORMA = {
       ]
      },
      {
-      "titlu": "17. Cele patru stadii ale vieții",
+      "titlu": "17. Karma și legea karmică",
+      "intro": "„Fapta își găsește făptuitorul la capătul lumii, cum își găsește vaca vițelul între o mie.” Proverbul acesta ține loc, în India, și de judecată, și de providență. Aici înveți cum lucrează legea faptei și de ce nu lasă loc întrebării despre rău.",
+      "retine": "Karma este legea prin care fapta își aduce singură urmarea, într-o viață sau în alta. Nu trebuie să renunți la faptă, ci la roadele ei: așa nu mai aduni karma.",
+      "ob": [
+       "să definești karma și să o deosebești de moira",
+       "să explici cum hotărăște karma reîncarnarea",
+       "să redai învățătura din Bhagavadgita despre fapta fără rod"
+      ],
+      "puncte": [
+       "Karma (karman) înseamnă „faptă”. În înțelesul hindus, fapta nu se sfârșește odată cu săvârșirea ei: devine o entitate de sine, care are urmări prin ea însăși, fără să mai țină seama de voința făptuitorului.",
+       "Lucrează de la sine: jertfa adusă corect lucrează ex opere operato, oricare ar fi starea lăuntrică a preotului. Școala Purvamimamsa vorbește de apurva, urmarea încă nearătată a jertfei, care îl așteaptă pe făptuitor în cer: un fel de „cont” din care ridici negreșit ce ai depus.",
+       "Ce fel de realitate este: karma nu este nici „materială”, nici „spirituală”, ci un strat de mijloc al realității. Poate crește sau scădea, poate duce la bine sau la rău, la o existență cerească sau în iad. Lucrează ca o necesitate a naturii.",
+       "Karma și moira: destinul grecilor rămâne de neatins, până și pentru zei. Karma poate fi înrâurită: Vedele spun că se schimbă prin jertfă (yajna), iar omul se poate desprinde de ea prin cunoaștere (jnana).",
+       "Totul este ciclic: în gândirea indiană nu există nimic absolut și necesar ca în filosofia greacă. Sunt nenumărate reîncarnări și nenumărate creații și pieiri ale lumii. Legea karmică nu desființează libertatea voinței, nici libertatea nu desființează karma. Toate religiile Indiei sunt un fel de „antidot” împotriva karmei.",
+       "Merit și lipsă de merit: suma faptelor, fie ele gânduri, cuvinte sau fapte trupești, are urmări bune sau rele. Fapta bună aduce merit (punya) și se arată ca plăceri, onoruri, avuții; fapta rea aduce lipsă de merit (papman), izvor de suferință.",
+       "Cum te renaști: după faptele tale, între zei, ca om sau ca animal. Cine a ucis un brahman petrece mulți ani în iaduri, apoi se naște animal, apoi candala.",
+       "Mângâiere și îngheț: doctrina explică de ce bunurile sunt împărțite atât de nedrept. Cel sărac sau bolnav știe că singurul vinovat este el și are o nădejde pentru o viață viitoare. Dar aceeași lege poate lucra și invers.",
+       "Scara ființelor: samsara cuprinde tot cosmosul. Omenirea este treapta de mijloc; deasupra sunt demoni, genii, zei și zeițe, dedesubt animalele, plantele și mineralele. Sufletele nu sunt o dată pentru totdeauna divine, omenești sau animale: primesc aceste stări după karma lor.",
+       "Moartea ca schimbare de haine: moartea este lepădarea „veșmintelor învechite” și îmbrăcarea altora noi (Bhagavadgita II, 13 și 22). Atman-Brahman rămâne neatins: nu îl taie armele, nu îl arde focul (II, 23–24). De aceea plângerea pentru soarta cuiva nu are rost.",
+       "Krișna către Arjuna: „Îi plângi pe cei pe care nu trebuie să îi plângi”; nu a fost vreme în care să nu fi existat și nu vom înceta să existăm.",
+       "Antinomia karmei: înseamnă deodată faptă și nefaptă. Krișna nu mai are nimic de dobândit și totuși lucrează: dacă s-ar opri, lumile ar pieri. Creează fără încetare prin prakriti, dar nu este legat, fiindcă este doar privitorul creației sale.",
+       "Arjuna trebuie să facă la fel: să continue să lucreze, ca să nu aducă haos prin nelucrare. Nu prin abținerea de la fapte se ajunge la nefăptuire (naiskarmya) și nici prin lepădarea de lume la desăvârșire (siddhi). Omul este „condamnat” la faptă: chiar dacă se abține, cele trei guna, tendințele născute din Natură (prakriti), îl țin legat.",
+       "Fapta fără rod: nu renunți la faptă, ci la roadele ei. „Numai fapta să-ți fie călăuză, niciodată roadele.” Jertfa, dania și asceza se împlinesc lepădând legătura cu roadele lor. Cel care socotește egale fericirea și suferința, câștigul și pierderea, nu își atrage păcatul.",
+       "Urmarea practică: nu cauți răsplată în împlinirea îndatoririlor de fiu sau tată, de brahman sau războinic. Fapta este asumarea, aproape nepăsătoare, a propriului statut: „nu te lepăda de fapta cu care te-ai născut, fie ea și cu păcat”.",
+       "Legea proprie (svadharma): mai bună este legea ta, chiar nedesăvârșită, decât una străină bine împlinită (Bhagavadgita XVIII, 47). Orice încercare de a scăpa din propria stare este sortită eșecului: Stăpânul din inima ființelor le mișcă precum trase de sfori (XVIII, 60–61).",
+       "Până și cei mai de jos: măturătorii și cei care cară leșuri își împlinesc menirea și nu trec de hotarele castei. Cine merge după bunul plac, lepădând rânduiala din șastra, nu ajunge nici la desăvârșire, nici la fericire.",
+       "Cum scapi: lucrezi impersonal, fără patimă și fără dorință, ca și cum ai lucra în locul altuia. Atunci faptele nu mai nasc urmări karmice și nu te mai leagă de ciclul reîncarnărilor.",
+       "Ce face legea aceasta în societate: un principiu al dreptății imanente, fie și întârziate, stinge orice protest și orice revendicare și întărește ordinea castelor. Înlăturând ideea celui care „suferă pe nedrept”, îi oprește pe indieni să își pună problema răului, care apasă conștiința altor religii.",
+       "Credință sau simțire: hindușii și budiștii nu „cred” în reîncarnare cum cred creștinii în învierea trupului. Au mai curând o intuiție vie: unii spun că simt pe umeri „greutatea” vieților trecute. Nu caută semne sau dovezi."
+      ],
+      "termeni": [
+       [
+        "karma / karman",
+        "„Faptă”: legea prin care fapta își aduce singură urmarea."
+       ],
+       [
+        "apurva",
+        "Urmarea încă nearătată a jertfei, în școala Purvamimamsa."
+       ],
+       [
+        "punya / papman",
+        "Meritul / lipsa de merit."
+       ],
+       [
+        "yajna / jnana",
+        "Jertfa / cunoașterea: cele două prin care karma poate fi schimbată sau depășită."
+       ],
+       [
+        "samsara",
+        "Ciclul reîncarnărilor, întins la tot cosmosul."
+       ],
+       [
+        "naiskarmya",
+        "Nefăptuirea adevărată: fapta fără legătură cu roadele ei."
+       ],
+       [
+        "svadharma",
+        "Legea proprie fiecăruia, după castă și stare."
+       ],
+       [
+        "guna",
+        "Cele trei tendințe născute din Natură (prakriti)."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Prin ce se deosebește karma de moira grecilor?",
+        "Moira este de neatins, chiar și pentru zei; karma poate fi schimbată prin jertfă și depășită prin cunoaștere."
+       ],
+       [
+        "Ce îl învață Krișna pe Arjuna despre faptă?",
+        "Să nu renunțe la faptă, ci la roadele ei: să lucreze după legea proprie, fără dorință de răsplată, privind la fel reușita și nereușita."
+       ],
+       [
+        "De ce nu își pun indienii problema răului?",
+        "Pentru că legea karmică înlătură ideea celui care suferă pe nedrept: fiecare își poartă urmările propriilor fapte."
+       ]
+      ],
+      "test": [
+       [
+        "„Karma” înseamnă literal:",
+        [
+         "soartă",
+         "faptă",
+         "lege"
+        ],
+        1
+       ],
+       [
+        "Ucigașul unui brahman se renaște, în cele din urmă, ca:",
+        [
+         "candala",
+         "șudra",
+         "vaișya"
+        ],
+        0
+       ],
+       [
+        "Arjuna este învățat de:",
+        [
+         "Vishnu-Purana",
+         "Brahma",
+         "Krișna"
+        ],
+        2
+       ],
+       [
+        "După Bhagavadgita, trebuie lepădată:",
+        [
+         "legătura cu roadele faptei",
+         "fapta însăși",
+         "casta"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "18. Samsara cosmică: cele patru vârste ale lumii",
+      "intro": "Nu doar omul se naște și moare la nesfârșit, ci și universul. Patru vârste, numite după aruncările unui joc de zaruri, coboară de la desăvârșire la întuneric. După socoteala hindusă, trăim în ultima.",
+      "retine": "Timpul hindus este ciclic: creație, pieire, creație, la nesfârșit. De aceea lumea și istoria sunt socotite iluzorii, fiindcă nu durează.",
+      "ob": [
+       "să descrii alcătuirea cosmosului hindus",
+       "să numești cele patru yuga și ce rămâne din dharma în fiecare",
+       "să explici de ce lumea este socotită iluzorie"
+      ],
+      "puncte": [
+       "Universul este și el ciclic: este creat, se distruge și, după o vreme de odihnă, este creat din nou.",
+       "Alcătuirea cosmosului: șapte straturi suprapuse; șase de sus se numesc cer, cel de jos pământ. Sub pământ sunt șapte locuri subterane (patala), unde demonii locuiesc în palate, și multe iaduri (naraka), unde cei răi se chinuie înainte de a se reîncarna.",
+       "Pământul: șapte continente rotunde, înconjurate de mare. Șase lanțuri de munți împart continentul din mijloc în șapte regiuni; cea mai de la sud este Bharata (India). În centrul întregului spațiu, numit Jambudvipa, se află muntele mitic Meru, mijlocul lumii.",
+       "Măsurile timpului: de la crearea la distrugerea universului este o kalpa. Ea are o mie de „mari vârste cosmice” (mahayuga), iar fiecare mahayuga are patru vârste (yuga): Krita, Treta, Dvapara și Kali.",
+       "Asemănarea cu Hesiod: cele patru yuga se pot pune alături de vârstele de aur, argint, bronz și fier, și tot așa arată un declin moral. La Hesiod numele vin de la metale; la hinduși, de la cele patru aruncări ale jocului de zaruri.",
+       "Krita-Yuga, „vârsta împlinită”: aruncarea câștigătoare, zarul cu patru puncte. Patru înseamnă totalitate și desăvârșire. Se mai numește Satya-Yuga, „vârsta adevărată”. Dharma este ținută de toți, de la sine, fără silă. Răspunde vârstei de aur și, în tradiția biblică, stării din rai. Brahmanii sunt sfințenia însăși, iar fiecare castă, până la paria, își ține rânduiala.",
+       "Treta-Yuga, „triada”: zarul cu trei puncte, prima cădere. Se țin doar trei sferturi din dharma. Viața omului se mișcă între muncă, suferință și moarte; datoriile nu se mai împlinesc de la sine, ci se învață. Firea castelor începe să se strice.",
+       "Dvapara-Yuga: vârsta cumpenei primejdioase între lumină și întuneric. Rămân două sferturi din dharma. Valorile se devalorizează; brahmani, regi, negustori și sclavi, orbiți de patimă, de putere și de avere, ajung lacomi și potrivnici îndatoririlor lor.",
+       "Kali-Yuga, „vârsta rea”: zarul cu un singur punct, aruncarea cu care pierzi. Rămâne un sfert din dharma. După Vishnu-Purana, semnele ei sunt: numai averea dă rang, bogăția este singurul izvor al virtuții, patima este singura legătură între soți, minciuna singura cale de reușită, iar religia, numai de formă, este luată drept spiritualitate.",
+       "Când a început: după socoteala tradițională, vineri 18 februarie 3102 î.Hr. (în textul scanat anul nu se mai citește întreg). Este vârsta în care trăim.",
+       "Kali și timpul: printr-un joc de cuvinte, vârsta a fost legată de zeița Kali, „Cea Neagră”, soția lui Șiva, și de cuvântul kala, „timp”. După Eliade, apropierea se îndreptățește în fond: timpul este „negru”, fiindcă este irațional, aspru și neîndurător, iar Kali este stăpâna timpului și a destinelor.",
+       "Răsturnarea: decăderea nu poate fi deplină și definitivă; de la o limită se întoarce în contrariul ei. Vishnu, în avatarul lui Buddha, răspândește cu bună știință doctrine „nihiliste”, ca fățarnicii să se dea pe față. Urmează ultima înfruntare între cei „răi” și cei credincioși dharmei.",
+       "Kalkin: la „plinirea vremii”, Vishnu vine în al zecelea și ultimul avatar, călare, rotind o sabie de foc. Alungă răul, reface cosmosul și readuce Krita-Yuga. Apoi ciclul o ia de la capăt.",
+       "Socoteala ciclurilor: un mahayuga ține 12.000 de „ani divini”; fiecare an divin are 360 de ani, deci 4.320.000 de ani (cifrele sunt șterse în textul scanat; le-am refăcut din înmulțire). Se încheie cu o „disoluție” (pralaya); la capătul a o mie de cicluri vine „Marea Disoluție” (mahapralaya).",
+       "Kalpa și viața lui Brahma: o mie de mahayuga fac o kalpa; paisprezece kalpa fac un manvantara, condus de un Manu, regele mitic de la început. O kalpa este o zi din viața lui Brahma, alta o noapte. O sută de asemenea „ani” sunt viața zeului. Nici ea nu epuizează timpul: zeii nu sunt veșnici.",
+       "De ce lumea este iluzorie: privite din unghiul Marelui Timp, viața omului, istoria cu imperiile ei și chiar universul sunt trecătoare și, într-un fel, ireale. Pentru idealismul indian, mai ales pentru Vedanta, lumea nu este iluzie a simțurilor, fiindcă acum există; este ireală fiindcă nu va mai fi peste o sută de mii de ani.",
+       "Timpul nostru și al lor: ideea noastră despre timp este liniară și evolutivă. Erich Frank susține că și Platon și Aristotel credeau că artele și științele au urcat și au pierit ciclic. Aceasta se potrivește cu tradiția hindusă a unei înțelepciuni veșnic tinere, pierdută și regăsită.",
+       "Istoria ca degenerare: mersul universului este o decădere treptată, biologică, morală, religioasă și socială. Abia după ce totul s-a nimicit, universul reapare în toată desăvârșirea, și așa la nesfârșit."
+      ],
+      "termeni": [
+       [
+        "kalpa",
+        "Vremea de la crearea la distrugerea universului: o zi a lui Brahma."
+       ],
+       [
+        "mahayuga",
+        "„Marea vârstă cosmică”, alcătuită din patru yuga."
+       ],
+       [
+        "Krita / Treta / Dvapara / Kali",
+        "Cele patru vârste: patru, trei, două și un sfert din dharma."
+       ],
+       [
+        "pralaya / mahapralaya",
+        "Disoluția / Marea Disoluție."
+       ],
+       [
+        "manvantara",
+        "Paisprezece kalpa, sub un Manu."
+       ],
+       [
+        "Kalkin",
+        "Al zecelea și ultimul avatar al lui Vishnu."
+       ],
+       [
+        "Meru",
+        "Muntele mitic din mijlocul lumii."
+       ],
+       [
+        "patala / naraka",
+        "Locurile subterane ale demonilor / iadurile."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt cele patru yuga și cât din dharma rămâne în fiecare?",
+        "Krita (patru sferturi), Treta (trei), Dvapara (două) și Kali (unul)."
+       ],
+       [
+        "De ce socotește Vedanta lumea iluzorie?",
+        "Nu pentru că ar fi o părere a simțurilor, ci pentru că durata ei este mărginită: în ciclul veșnic, ea nu durează."
+       ],
+       [
+        "Cum se încheie Kali-Yuga?",
+        "Vishnu vine ca Kalkin, al zecelea avatar, alungă răul, reface cosmosul și readuce Krita-Yuga."
+       ]
+      ],
+      "test": [
+       [
+        "Numele celor patru yuga vin de la:",
+        [
+         "metale",
+         "aruncările de zaruri",
+         "anotimpuri"
+        ],
+        1
+       ],
+       [
+        "Vârsta în care trăim este:",
+        [
+         "Kali-Yuga",
+         "Treta-Yuga",
+         "Krita-Yuga"
+        ],
+        0
+       ],
+       [
+        "Mijlocul lumii este muntele:",
+        [
+         "Olimp",
+         "Kailasa",
+         "Meru"
+        ],
+        2
+       ],
+       [
+        "O kalpa este:",
+        [
+         "o zi din viața lui Brahma",
+         "un an divin",
+         "o yuga"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "19. Dharma și mokșa",
+      "intro": "Aici se despart drumurile. Hindusul caută să iasă din lume și din sine; creștinul așteaptă învierea trupului. Dacă reții un singur lucru din toată India, reține deosebirea aceasta.",
+      "retine": "Dharma este ordinea pe care trebuie să o ții; mokșa este ieșirea din ea. Mokșa nu schimbă nimic în om, doar îi limpezește conștiința. Mântuirea creștină îl vindecă pe omul întreg, cu trup cu tot.",
+      "ob": [
+       "să definești dharma și svadharma",
+       "să numești cele trei scopuri ale vieții și cele trei căi spre eliberare",
+       "să opui mokșa mântuirii creștine"
+      ],
+      "puncte": [
+       "Dharma: ordinea veșnică, la nivel cosmic, social și individual. Cuprinde legile naturii și pe cele ale societății: tradiții, dreptate, evlavie, merite. De ea atârnă statornicia naturii și a vieții sociale.",
+       "Dharma și karma: cui ține dharma îi merge bine; cine o calcă ajunge o primejdie pentru ordinea întreagă. Dharma este singura care îl însoțește pe om după moarte.",
+       "Binele fără transcendent: dharma este ordinea socio-cosmică a celor „trei lumi” (trailokya): pământul, cerul și văzduhul dintre ele sau, mai târziu, regiunile de sub pământ. Este binele însuși, fără trimitere la un Bine transcendent, fiindcă ține lumea în ființă. Dacă societatea sau o castă o calcă, lumea decade.",
+       "Un imperativ din afară: nu vine din voința unui zeu și nici din conștiința omului; se impune din afară și întreg.",
+       "Omul nu este persoană: dharma nu îl cunoaște pe om ca persoană unică, ci ca bărbat sau femeie, hindus sau „barbar” (mleccha), brahman, kșatriya, vaișya sau șudra, copil, matur sau bătrân. Individul este o verigă într-un sistem de relații. Este mai curând un etos decât o etică personală: omul nu are un viitor al lui, ci preia soarta înaintașilor.",
+       "Svadharma: fiecare grup are dharma lui. Pentru brahman, slujirea sacerdotală; pentru kșatriya, cea militară și princiară; pentru vaișya, negoțul și agricultura; pentru șudra, slujirea celor trei caste de sus.",
+       "Cele trei scopuri ale vieții (trivarga): dharma; artha, adică interesul, avuția, puterea, gloria; kama, plăcerea iubirii și a simțurilor.",
+       "Kama și femeia: femeia este descrisă întâi în raport cu bărbatul de care atârnă și abia apoi ca mamă. Soția credincioasă (sati) este în familie asemenea zeiței Șri. Svadharma femeii este dragostea. Kamasutra este singurul tratat tradițional la care femeile au intrare.",
+       "Mokșa: deasupra celor trei scopuri stă țelul suprem, eliberarea de pe urmă.",
+       "Trei căi: karmamarga, calea faptei; jnanamarga, calea cunoașterii; bhaktimarga, calea iubirii devoționale.",
+       "Ce poate fiecare: calea faptei rituale nu duce de-a dreptul la eliberare, ci doar la o stare mai bună într-o viață viitoare. Cunoașterea și iubirea duc sigur la eliberare. Cunoașterea vine din vremea Upanișadelor; noutatea hinduismului este bhakti, iubirea față de un Dumnezeu personal, drumul cel mai sigur.",
+       "Două drumuri ale sufletului: cel „mântuit” merge pe o cale fără întoarcere; cel „nemântuit” se întoarce și se reîncarnează. Tema căii cunoașterii este trecerea dincolo de „moarte”.",
+       "Realitatea ultimă: stă în adâncul tuturor lucrurilor, mai subtilă decât tot ce se poate percepe. Este nemuritoare, neschimbată, nenăscută, de necunoscut, și totuși izvorul oricărei cunoașteri: satyasya satya, „Realitatea realității”. Nu se prinde prin simțuri, ci prin intuiție și prin identificare cu ea.",
+       "Miezul filosofiei indiene: deosebirea dintre real și ireal, dintre realitate și iluzie (maya), dintre Absolut și condiționat. Calea cunoașterii nu este o știință despre lucruri, ci descoperirea sinelui: cauza universului este aceeași cu cauza propriei existențe.",
+       "Prețul cunoașterii: se dobândește sub îndrumarea unui cunoscător (rishi). Regi dau mii de viței pentru ea. Chiar ordinea dharmei cedează: brahmanii merg la kșatriya ca să o primească.",
+       "De nespus: cu cât te apropii de Realitate, cu atât cuvintele se potrivesc mai puțin. Starea supremă de conștiință (turiya) se descrie doar prin afirmare și negare deodată. Maestrul este doar o călăuză; dialogurile din Upanișade seamănă cu întrebările socratice. În locul speculației se recomandă meditația (manana).",
+       "Ce este mokșa: despărțirea dintre real și ireal, dintre sine și trup. Starea Sinelui nu se schimbă; se schimbă conștiința omului, care nu se mai confundă cu trupul. Se nimicesc urmările karmice și trupul subtil (sukshma-șarira), purtătorul reîncarnării. Nu este o creație nouă, ci recunoașterea Realității care a fost mereu acolo.",
+       "Ce nu este mokșa: nu este eliberarea de suferință, ci desprinderea de ea; nu este înălțarea trupului, ci lepădarea lui; nu este rai, ci trecere dincolo de rai.",
+       "Mântuirea creștină: îl privește pe om ca ființă istorică, în care păcatul a atins însuși sinele, înțeles ca relație. Este o realitate istorică și materială: învierea trupului este desăvârșirea ei (I Corinteni 15, 42–44).",
+       "Dincolo de bine și rău: mokșa upanișadică stă dincolo de virtute și păcat, de existență și neexistență. Înseamnă până la urmă părăsirea oricărei dorințe de „mântuire”, fiindcă cine dorește ceva își ia asupra și contrariul. Jivanmukta, cel eliberat în viață, nu este un „sfânt”, ci unul care a deosebit „Sinele” de toate celelalte."
+      ],
+      "termeni": [
+       [
+        "dharma",
+        "Ordinea veșnică, cosmică, socială și individuală."
+       ],
+       [
+        "trailokya",
+        "„Cele trei lumi”."
+       ],
+       [
+        "mleccha",
+        "„Barbarul”, cel din afara lumii hinduse."
+       ],
+       [
+        "trivarga",
+        "Cele trei scopuri ale vieții: dharma, artha, kama."
+       ],
+       [
+        "karmamarga / jnanamarga / bhaktimarga",
+        "Calea faptei / a cunoașterii / a iubirii devoționale."
+       ],
+       [
+        "bhakti",
+        "Iubirea devoțională față de un Dumnezeu personal."
+       ],
+       [
+        "satyasya satya",
+        "„Realitatea realității”: Absolutul."
+       ],
+       [
+        "turiya",
+        "Starea supremă de conștiință."
+       ],
+       [
+        "sukshma-șarira",
+        "Trupul subtil, purtătorul reîncarnării."
+       ]
+      ],
+      "intrebari": [
+       [
+        "De ce nu cunoaște dharma persoana?",
+        "Pentru că îl privește pe om numai după sex, castă și vârstă, ca verigă într-un sistem de relații, nu ca ființă unică, cu un destin al ei."
+       ],
+       [
+        "Care sunt cele trei căi spre eliberare și care duc sigur la ea?",
+        "Calea faptei, a cunoașterii și a iubirii devoționale; sigure sunt cunoașterea și iubirea."
+       ],
+       [
+        "Prin ce se deosebește mokșa de mântuirea creștină?",
+        "Mokșa nu schimbă nimic în ființa omului, doar conștiința; leapădă trupul și trece dincolo de bine și rău. Mântuirea creștină vindecă sinele rănit de păcat și se desăvârșește în învierea trupului."
+       ]
+      ],
+      "test": [
+       [
+        "Noutatea hinduismului între căile de eliberare este:",
+        [
+         "bhakti",
+         "jnana",
+         "yajna"
+        ],
+        0
+       ],
+       [
+        "„Artha” înseamnă:",
+        [
+         "plăcerea",
+         "avuția și puterea",
+         "eliberarea"
+        ],
+        1
+       ],
+       [
+        "Învierea trupului ca desăvârșire a mântuirii:",
+        [
+         "Romani 2, 14",
+         "Ioan 14, 6",
+         "I Corinteni 15, 42–44"
+        ],
+        2
+       ],
+       [
+        "Prin mokșa se schimbă:",
+        [
+         "conștiința omului",
+         "starea Sinelui",
+         "casta"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "20. Cele patru stadii ale vieții",
       "intro": "Hindusul nu își trăiește viața la întâmplare: ucenic, cap de familie, pustnic, apoi om care a murit pentru lume înainte de a muri. Ultima treaptă seamănă cu monahismul nostru. Uită-te bine unde se despart.",
       "retine": "Cele patru așrama duc spre mokșa. Sannyasinul nu se leapădă de lume ca să se pocăiască, ci ca să își șteargă individualitatea și să se topească în Brahman.",
       "ob": [
@@ -4955,8 +5311,8 @@ window.PLATFORMA = {
   {
    "grup": "Materia scrisă pe capitole",
    "puncte": [
-    "Scrisă: Dogmatică, Morală, Istoria religiilor (India și religia grecilor).",
-    "De scris: Istoria religiilor (karma, samsara, mokșa), Liturgică, Muzică (teoria glasurilor), Apologetică, Drept canonic, Pedagogie digitală.",
+    "Scrisă: Dogmatică, Morală, Istoria religiilor.",
+    "De scris: Liturgică, Muzică (teoria glasurilor), Apologetică, Drept canonic, Pedagogie digitală.",
     "Nu se pot scrie până nu apar cursurile: Catehetică, Spiritualitate."
    ]
   }
