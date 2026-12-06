@@ -4673,7 +4673,8 @@ window.PLATFORMA = {
    "lipseste": [
     "Capitolele de examen din Braniște",
     "Foundoulis, volumul 3",
-    "Modulele pentru imnografie și arhitectură (alte părți din Braniște)"
+    "Restul arhitecturii (stilul bizantin, părțile bisericii) și calculul datei Paștilor, din Braniște",
+    "Imnografia (temele 11–12): nu este în volumul I din Braniște"
    ],
    "resurse": [
     {
@@ -4875,7 +4876,7 @@ window.PLATFORMA = {
     ]
    },
    "materie": {
-    "sursa": "Module scrise direct din Pr. Prof. Ene Braniște, „Liturgica generală”, volumul I, capitol cu capitol, în ordinea temelor de seminar. Sunt scrise paginile 23–206: Liturgica privită ca disciplină, cultul, persoanele liturgice, calendarul și anul bisericesc. Nu înlocuiesc manualul.",
+    "sursa": "Module scrise direct din Pr. Prof. Ene Braniște, „Liturgica generală”, volumul I, capitol cu capitol, în ordinea temelor de seminar. Sunt scrise paginile 23–206 (Liturgica privită ca disciplină, cultul, persoanele liturgice, calendarul și anul bisericesc) și 417–454 (primele locașuri de cult și bazilicile). Nu înlocuiesc manualul.",
     "capitole": [
      {
       "titlu": "1. Liturgica, disciplină teologică",
@@ -6647,6 +6648,275 @@ window.PLATFORMA = {
         1
        ]
       ]
+     },
+     {
+      "titlu": "14. Locașurile de cult în primele trei veacuri",
+      "intro": "Prima biserică a fost o sufragerie. Cuvântul „biserică” a însemnat întâi oameni adunați și abia apoi ziduri. Dacă ții minte asta, toată arhitectura care urmează are sens: zidul s-a croit după adunare, nu invers.",
+      "retine": "Primii creștini se adunau în case: foișorul Cinei din Ierusalim, apoi casele credincioșilor înstăriți. De la sfârșitul secolului al II-lea apar încăperi folosite numai pentru cult și primele biserici zidite, proprietate a comunității. Niciuna dinainte de Constantin nu s-a păstrat; le cunoaștem din scrieri și din săpături, ca la Dura-Europos.",
+      "ob": [
+       "să arăți unde se adunau creștinii în epoca apostolică",
+       "să urmărești trecerea de la casă la biserica zidită",
+       "să numești mărturiile scrise și arheologice despre primele biserici"
+      ],
+      "puncte": [
+       "Locuri de închinare înainte de creștinism: mai toate popoarele s-au închinat în locuri înalte, liniștite și frumoase: asirienii și babilonienii pe câmpii, perșii pe platouri, geto-dacii pe vârfuri de munți (Grădiștea Muncelului), galii și celții în păduri, peșteri și la izvoare. Mai târziu și-au făcut altare și temple.",
+       "La evrei: întâi altare de piatră pe înălțimi (Sichem, Betel, Ebal, Garizim); apoi Cortul Sfânt, făcut de Moise după porunca lui Dumnezeu; apoi templul gândit de David și zidit de Solomon, refăcut după robie de Ezdra și Neemia și dărâmat de Titus în anul 70.",
+       "Mântuitorul și locurile de cult: a cinstit templul, „casa Tatălui Meu”, și a intrat în sinagogi. Dar pentru rugăciunea Sa și pentru actele care stau la temelia cultului nou și-a ales alte locuri: Ghetsimani, Muntele Măslinilor, foișorul de sus în care a întemeiat Euharistia.",
+       "Apostolii: mergeau la templu, cercetau sinagogile ca să facă ucenici și se rugau și frângeau pâinea în case.",
+       "Foișorul de sus: locul Cinei, al arătărilor de după Înviere și, după toate probabilitățile, al Cincizecimii. După tradiție, era casa Mariei, mama lui Ioan Marcu, pe colina Sion; aici s-ar fi ținut Sinodul Apostolic și ar fi locuit Maica Domnului. Avea parter și etaj.",
+       "„Maica tuturor bisericilor”: așa o numesc istoricii cruciadelor. Fiind în afara zidurilor, a scăpat de Titus și de Adrian. A fost prefăcută de timpuriu în biserică (Sf. Epifanie); în epoca lui Constantin s-a zidit pe locul ei Biserica Cinei, distrusă la 1099 și rezidită de cruciați.",
+       "Casele credincioșilor: pentru Euharistie și agape se foloseau sălile mari din casele celor înstăriți, de obicei camera de sus. Scriptura le pomenește: a lui Acvila și Priscila, a Lidiei la Filipi, a lui Filimon la Colose, a lui Gaius la Roma, a lui Nimfan la Laodiceea.",
+       "Ce parte a casei: atriumul, cu bazinul lui (impluvium), sala de mese (triclinium) sau, mai ales, sala mare de primire, împărțită în trei nave prin coloane, numită uneori „sala egipteană”. La început casele slujeau doar din când în când pentru cult.",
+       "Secolele I–II: până spre sfârșitul veacului al II-lea nu avem mărturii despre clădiri creștine anume. De atunci, o încăpere a casei începe să fie păstrată numai pentru cult, fie a unui credincios, fie cumpărată de comunitate.",
+       "Exemple: casa lui Martin, lângă termele lui Timotei, unde se aduna la Roma Sf. Iustin Martirul; casa Sfintei Cecilia; vechea bazilică Sfântul Clement din Roma, la început casă particulară.",
+       "Numele locașului: ecclesia, adică adunare, a trecut de la oameni la locul adunării; înainte de anul 200 avea deja acest înțeles. Este cel mai vechi nume al bisericii, păstrat în limbile neolatine apusene (église, chiesa, iglesia).",
+       "Alte nume: casa lui Dumnezeu (domus Dei), casa Domnului (kyriakon, dominicum), casă de rugăciune (oratorium). Unele arată rostul locașului, altele prezența lui Dumnezeu în el.",
+       "Primele biserici zidite: probabil de la sfârșitul secolului al II-lea, în răstimpurile de liniște dintre prigoane: sub Antonin Pius, Comod, Alexandru Sever, Gordian al III-lea, Filip Arabul, Gallienus. În jurul anului 200, locașurile creștine erau larg răspândite.",
+       "Mărturii scrise: Tertulian vorbește de o casă de rugăciune la Cartagina; Cronica din Edesa, de una distrusă de o inundație în 201 sau 203; Sf. Grigorie Taumaturgul zidește o biserică mare la Neocezareea, pe la 240; Eusebiu spune că după 260 vechile locașuri au fost înlocuite aproape peste tot cu altele mai mari, dărâmate apoi sub Dioclețian, ca biserica din Nicomidia.",
+       "Păgânul Porfiriu: pe la 268 îi învinuiește pe creștini că își fac biserici prea mari, când s-ar putea ruga acasă.",
+       "Nume noi în secolul al III-lea: dominicum, templum, conventiculum; la sfârșitul veacului apare și „bazilică”. Rânduielile bisericești (Testamentum Domini, Constituțiile Apostolice, Didascalia) încep să dea îndrumări despre forma bisericilor și locul fiecărei cete de credincioși.",
+       "Proprietate a comunității: cearta de la Roma dintre creștini și cârciumari pentru un teren, hotărâtă de Alexandru Sever în folosul creștinilor; hotărârea lui Aurelian în cazul lui Paul de Samosata, la Antiohia; rescriptul lui Gallienus (260), care le întoarce creștinilor bisericile și cimitirele; restituirile lui Maxențiu (311) și ale Edictului de la Milano (313).",
+       "Temeiul legal: comunitățile se încadrau în legile romane despre asociațiile funerare (collegia funeraticia), care puteau stăpâni în comun cimitire și locuri de adunare.",
+       "Nu s-a păstrat niciuna: bisericile dinainte de Constantin au fost dărâmate de păgâni, mai ales sub Dioclețian, iar cele rămase au fost înlocuite de creștini cu altele mai mari. Nu exista un tip unic; aveau însă toate o sală mare pentru adunare și se pare că semănau cu sinagogile.",
+       "Mărturii arheologice: la Dura-Europos, în Mesopotamia, o casă din secolul al II-lea prefăcută în biserică pe la 232–233, cu sală de rugăciune, altar spre răsărit și încăpere pentru Botez. La Roma, cele mai vechi bazilici sunt ridicate peste case particulare (tituli). La Aquileea, bazilica episcopului Teodor (pe la 300): sală dreptunghiulară fără absidă, cu trei nave.",
+       "În toiul prigoanelor: cultul se putea săvârși numai în case sau în locuri ascunse: în cimitirele de la marginea orașelor și, uneori, în catacombe."
+      ],
+      "termeni": [
+       [
+        "foișorul de sus",
+        "Încăperea Cinei și a Cincizecimii; cel mai vechi locaș creștin."
+       ],
+       [
+        "ecclesia",
+        "Adunare; apoi locul adunării. Cel mai vechi nume al bisericii."
+       ],
+       [
+        "dominicum / kyriakon",
+        "Casa Domnului."
+       ],
+       [
+        "tituli",
+        "Case particulare din Roma trecute în folosința comunității."
+       ],
+       [
+        "triclinium",
+        "Sala de mese a casei romane."
+       ],
+       [
+        "Dura-Europos",
+        "Locul celei mai vechi case-biserică descoperite (pe la 232–233)."
+       ],
+       [
+        "collegia funeraticia",
+        "Asociații funerare romane, în ale căror legi se încadrau comunitățile creștine."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Unde se adunau creștinii în epoca apostolică?",
+        "La templu pentru rugăciune, iar pentru Euharistie și agape în case, mai ales în foișorul de sus și în casele credincioșilor înstăriți."
+       ],
+       [
+        "Când apar primele biserici zidite și ce le-a făcut cu putință?",
+        "De la sfârșitul secolului al II-lea, în răstimpurile de liniște dintre prigoane."
+       ],
+       [
+        "Cum știm că bisericile erau proprietate a comunității?",
+        "Din hotărârile lui Alexandru Sever și Aurelian, din rescriptul lui Gallienus (260) și din restituirile de la 311 și 313."
+       ],
+       [
+        "Ce s-a descoperit la Dura-Europos?",
+        "O casă prefăcută în biserică pe la 232–233, cu sală de rugăciune, altar spre răsărit și încăpere pentru Botez."
+       ]
+      ],
+      "test": [
+       [
+        "Cel mai vechi nume al locașului creștin este:",
+        [
+         "basilica",
+         "ecclesia",
+         "templum"
+        ],
+        1
+       ],
+       [
+        "Rescriptul care le întoarce creștinilor bisericile și cimitirele (260) este al lui:",
+        [
+         "Gallienus",
+         "Dioclețian",
+         "Aurelian"
+        ],
+        0
+       ],
+       [
+        "Bisericile dinainte de Constantin:",
+        [
+         "s-au păstrat în mare parte",
+         "nu s-au păstrat",
+         "erau toate în catacombe"
+        ],
+        1
+       ],
+       [
+        "Foișorul Cinei se afla, după tradiție, în casa:",
+        [
+         "Mariei, mama lui Ioan Marcu",
+         "lui Acvila și Priscila",
+         "lui Gaius"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "15. Bazilicile și stilul bazilical",
+      "intro": "Când Biserica a ieșit la lumină, n-a luat ca model templul păgân, ci sala de judecată a împăratului. Jilțul judecătorului a devenit scaunul episcopului, iar în mijloc a fost pusă Masa. De aici vine și cuvântul nostru: biserică, din basilica.",
+      "retine": "Stilul bazilical este primul stil al bisericilor creștine: plan dreptunghiular, nave despărțite prin coloane, absidă semicirculară spre care converge totul, linie dreaptă și orizontală, interior bogat și exterior simplu. Din el vin cele trei părți ale oricărei biserici: altar, naos, pronaos. Are un tip oriental și unul occidental.",
+      "ob": [
+       "să explici cum a devenit bazilica păgână biserică",
+       "să numești părțile bazilicii creștine și rostul lor",
+       "să deosebești tipul oriental de cel occidental"
+      ],
+      "puncte": [
+       "După pacea Bisericii: cultul devine solemn, iar bisericuțele vechi nu mai ajung. Unele se lărgesc; mai rar, temple și sinagogi sunt prefăcute în biserici (Parthenonul din Atena, templul Afroditei din Ancira).",
+       "Epoca marilor ctitorii: Sf. Constantin, ajutat de Sf. Elena, zidește biserici vestite la Constantinopol, Roma, Ierusalim, Betleem și în alte locuri sfinte. Îl urmează Teodosie I, Arcadie și Justinian. Biserica începe să folosească arta, potrivind formele vechi la duhul cel nou.",
+       "Cuvântul „bazilică”: din gr. basilike, locaș împărătesc. S-a păstrat numai în două limbi neolatine: în românescul biserică și în retoromanul baselgia.",
+       "Orientarea: de regulă cu altarul spre răsărit, cum cer vechile Rânduieli. Excepții vechi: bisericile Romei, cu altarul spre apus, bazilica din Tir, Biserica Învierii din Ierusalim. Se zideau de obicei pe locuri înalte.",
+       "Planuri felurite până în secolul al VI-lea: în cruce (Sfinții Apostoli din Constantinopol, Sfântul Ioan din Efes); rotund (Sfântul Mormânt, Biserica Înălțării de pe Muntele Măslinilor); octogon (Sfinții Serghie și Vah, San Vitale din Ravenna); pătrat (Sfânta Sofia din Edessa); treflat (Vlaherne).",
+       "Planul dreptunghiular alungit: ajunge de timpuriu precumpănitor și este cerut de Constituțiile Apostolice. Închipuie corabia Bisericii și amintește cele trei prototipuri din Vechiul Testament: corabia lui Noe, Cortul Mărturiei și templul lui Solomon.",
+       "Stilurile: în Răsărit, bazilical și bizantin. În Apus, bazilical, romanic, gotic, al Renașterii și clasicist. În spatele fiecărei clădiri stau puterile sufletești ale epocii ei.",
+       "Bazilica păgână publică: clădire din for pentru întruniri, judecăți și negoț. O sală dreptunghiulară lungă, cu trei sau cinci nave despărțite prin șiruri de coloane; nava din mijloc mai largă și mai înaltă. La un capăt intrarea, la celălalt absida (concha), cu tribuna magistraților.",
+       "Coloanele: podoaba de căpetenie a interiorului. După capitel, țin de cele trei ordine clasice: doric, cel mai simplu; ionic, cu două volute; corintic, cu frunze de acant. La clădirile grele, în locul lor stau pilaștri de zid.",
+       "Cum a devenit biserică: tribuna magistraților s-a făcut scaunul episcopului (cathedra), cu scaunele preoților în semicerc: sintronul. În mijlocul absidei s-a așezat altarul, o masă sau un mormânt de martir, uneori sub un baldachin pe patru coloane (ciborium). Absida a devenit altarul de azi.",
+       "Despărțirea altarului: printr-un grilaj scund de lemn, piatră sau metal (cancelli). Pe arcul triumfal dintre absidă și sală era zugrăvit Mântuitorul ca Împărat sau Judecător.",
+       "Soleea și amvoanele: locul mai înalt din fața absidei, pentru clericii inferiori, se numește solee (în Apus, chor). Tot acolo, două amvoane: unul pentru Evanghelie, altul pentru celelalte citiri.",
+       "Naosul: restul sălii, pentru credincioși: bărbații în dreapta, femeile în stânga sau în galeriile de deasupra navelor laterale. Lângă altar, locuri deosebite: senatorium pentru bărbați, matroneum pentru fecioare, diaconițe și văduve.",
+       "Pronaosul: la capătul dinspre intrare, pentru catehumeni și penitenți.",
+       "Nartica (tinda): vestibul adăugat la fațadă, uneori împărțit în două: nartica interioară, pentru catehumenii începători, și exonartexul, pentru o parte din penitenți. Se numea și „paradis”, după icoana lui Adam și a Evei zugrăvită la intrare. În ea se făceau privegherile și slujba înmormântării.",
+       "Atriumul: curte pătrată, pavată, înconjurată de porticuri, cu o fântână pentru spălarea mâinilor. Acolo stăteau cerșetorii și penitenții din treapta cea mai de jos, „plângătorii”. După dispariția catehumenatului și a penitenței publice s-a micșorat până la dispariție.",
+       "Pastoforiile: două încăperi mici de o parte și de alta a absidei: proscomidiarul, pentru darurile de pâine și vin, și diaconiconul (schevofilachionul), pentru vase, veșminte și cărți. Din secolul al VI-lea apar și bazilici cu trei abside.",
+       "Bazilicile particulare: sălile mari din casele creștinilor bogați, folosite încă dinainte de secolul al IV-lea. Nu erau totdeauna împărțite în nave. Unele bazilici romane vin din astfel de săli.",
+       "Bazilica creștină nu este o copie: modelul ei nu vine dintr-un singur izvor (bazilica publică, cea particulară, templul, sinagoga sau capelele din catacombe, cum credea de Rossi). Este rodul unei dezvoltări care a urmat pas cu pas cultul creștin.",
+       "Trăsăturile stilului bazilical: linia dreaptă, orizontală; piatra cioplită; planul dreptunghiular alungit, încheiat cu absidă semicirculară, spre care converg liniile clădirii și privirile; coloanele ca reazem; interior bogat împodobit, exterior simplu.",
+       "Tipul oriental (Siria, Asia Mică, Mesopotamia, Armenia): acoperiș boltit în locul tavanului drept, uneori cu cupolă; piatră, chiar și la acoperiș; fără atrium; fațade sculptate, cu două turnuri la intrare (element sirian, trecut apoi în Apus); pilaștri masivi; absidă închisă într-un zid drept; uși pe laturile lungi.",
+       "Spre stilul bizantin: bisericile orientale tind spre forme rotunde și spre scoaterea în față a părții centrale. Așa se nasc clădirea de plan central (martyrion) și bazilica cu cupolă, treaptă de trecere spre stilul bizantin. Armenia dă, din secolul al IV-lea, trecerea de la pătrat la cerc prin trompe de unghi, soluție de origine persană.",
+       "Bazilici orientale de ținut minte: a lui Paulin din Tir (314), descrisă de Eusebiu; a Nașterii Domnului din Betleem; complexul Sf. Simeon Stâlpnicul de la Kalat-Seman, cel mai mare din Siria; bazilica lui Iulian din Hauran (345), cea mai veche păstrată în forma ei de la început; Sfântul Ioan din Efes.",
+       "Tipul occidental (elenistic, latin): păstrează planul lung și trăsăturile bazilicii civile; clădiri mai înalte și mai zvelte, cu galerii deasupra navelor laterale. Este cel mai răspândit: în Apus, în Balcani, la Constantinopol; în Italia ține până în secolul al XIII-lea. Cele grecești au aproape toate nartică și atrium.",
+       "Schimbări din secolul al V-lea în Apus: absida se întoarce spre răsărit; pereții se acoperă cu mozaic (Santa Maria Maggiore), cu sfinți pe peretele de miazăzi și sfinte pe cel de miazănoapte. Element propriu: transeptul, nava de-a curmezișul din fața altarului.",
+       "Bazilici occidentale de ținut minte: la Roma, San Paolo fuori le mura, San Giovanni in Laterano, San Clemente, Santa Sabina (cea mai bine păstrată), Santa Maria Maggiore; la Ravenna, cele două închinate Sf. Apolinarie; în Egipt, cele de la mormântul Sf. Mina; la Tesalonic, Sfântul Dimitrie; la Constantinopol, bazilica Mănăstirii Studion (ruină).",
+       "Parohiale și cimiteriale: cele parohiale, în cetate (intra muros), pentru slujbele obișnuite; cele cimiteriale (basilicae martyrum), afară din cetate (extra muros), folosite la înmormântări și la pomenirea martirilor.",
+       "Clădirile din jur: schevofilachioane, aghiasmatare, săli pentru catehumeni (din care au crescut școli vestite, ca cea din Alexandria), biblioteci, baptisterii, clopotnițe (numai în Apus), case de oaspeți, așezăminte pentru orfani, săraci, văduve și bolnavi, locuințe pentru cler; toate închise într-un zid.",
+       "Bazilica, inima cetății: în jurul ei se strângea toată viața creștină: liturgică, socială, culturală, economică. Așa se înțelege și dreptul de azil al bisericilor (cazul lui Eutropiu, pe vremea Sf. Ioan Gură de Aur).",
+       "Pe pământ românesc: în Dobrogea (Sciția Mică), bazilici din secolele IV–VI, distruse de barbari și descoperite prin săpături: la Histria și Tropaeum Traiani (Adamclisi), la Tomis, Axiopolis, Carsium, Dinogeția, Ulmetum, Troesmis. În Dacia: Sucidava (Celei), Drobeta, Morisena (Cenad). Cele mai multe sunt de tip occidental și de oraș.",
+       "Moștenirea: tipul bazilical este tipul de început și de temelie al bisericii creștine. Împărțirea în altar, naos și pronaos, navele și absida altarului trec la toate stilurile de mai târziu."
+      ],
+      "termeni": [
+       [
+        "bazilică",
+        "Locaș împărătesc; sală publică romană, apoi biserică. De aici „biserică”."
+       ],
+       [
+        "absidă",
+        "Încăperea semicirculară de la capătul sălii; altarul de azi."
+       ],
+       [
+        "navă",
+        "Fiecare dintre secțiunile lungi ale sălii, despărțite prin coloane."
+       ],
+       [
+        "sintron",
+        "Scaunul episcopului cu scaunele preoților, în semicerc, în absidă."
+       ],
+       [
+        "ciborium",
+        "Baldachin pe patru coloane deasupra altarului."
+       ],
+       [
+        "solee",
+        "Locul mai înalt din fața altarului."
+       ],
+       [
+        "nartică",
+        "Tinda de la intrare, pentru catehumeni și penitenți."
+       ],
+       [
+        "atrium",
+        "Curtea cu porticuri din fața bazilicii."
+       ],
+       [
+        "pastoforii",
+        "Proscomidiarul și diaconiconul, de o parte și de alta a absidei."
+       ],
+       [
+        "transept",
+        "Nava de-a curmezișul din fața altarului, proprie bazilicilor apusene."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Cum a fost prefăcută bazilica păgână în biserică?",
+        "Tribuna magistraților a devenit scaunul episcopului cu sintronul; în absidă s-a așezat altarul; sala a devenit naos, iar la intrare pronaosul, pentru catehumeni și penitenți."
+       ],
+       [
+        "Care sunt trăsăturile stilului bazilical?",
+        "Linia dreaptă orizontală, piatra cioplită, planul dreptunghiular alungit cu absidă semicirculară, coloanele ca reazem, interior bogat și exterior simplu."
+       ],
+       [
+        "Prin ce se deosebește tipul oriental de cel occidental?",
+        "Cel oriental are acoperiș boltit și uneori cupolă, piatră, fațade cu două turnuri, fără atrium. Cel occidental păstrează planul lung, tavanul drept, galeriile și, mai târziu, transeptul."
+       ],
+       [
+        "Ce a lăsat stilul bazilical tuturor bisericilor de mai târziu?",
+        "Împărțirea în altar, naos și pronaos, navele și absida altarului."
+       ]
+      ],
+      "test": [
+       [
+        "Românescul „biserică” vine din:",
+        [
+         "ecclesia",
+         "basilica",
+         "kyriakon"
+        ],
+        1
+       ],
+       [
+        "Nartica se mai numea:",
+        [
+         "paradis",
+         "solee",
+         "sintron"
+        ],
+        0
+       ],
+       [
+        "Fațada cu două turnuri este un element de origine:",
+        [
+         "siriană",
+         "romană",
+         "egipteană"
+        ],
+        0
+       ],
+       [
+        "Transeptul este propriu bazilicilor de tip:",
+        [
+         "oriental",
+         "occidental",
+         "armean"
+        ],
+        1
+       ],
+       [
+        "Bazilici paleocreștine s-au descoperit la noi mai ales în:",
+        [
+         "Dobrogea",
+         "Moldova",
+         "Maramureș"
+        ],
+        0
+       ]
+      ]
      }
     ]
    }
@@ -7087,7 +7357,7 @@ window.PLATFORMA = {
   {
    "grup": "Materia scrisă pe capitole",
    "puncte": [
-    "Scrisă: Dogmatică, Morală, Istoria religiilor, Liturgică (p. 23–206 din Braniște).",
+    "Scrisă: Dogmatică, Morală, Istoria religiilor, Liturgică (p. 23–206 și 417–454 din Braniște).",
     "De scris: Muzică (teoria glasurilor), Apologetică, Drept canonic, Pedagogie digitală.",
     "Nu se pot scrie până nu apar cursurile: Catehetică, Spiritualitate."
    ]
