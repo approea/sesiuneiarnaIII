@@ -100,7 +100,7 @@ window.PLATFORMA = {
     "Lista completă a textelor repartizate la seminar",
     "Capitolele din manual care intră la examen",
     "Forma examenului",
-    "Modulele pentru restul manualului (de la p. 75 încolo)"
+    "Modulele pentru părțile a doua și a treia din manual (de la p. 105 încolo)"
    ],
    "resurse": [
     {
@@ -113,7 +113,7 @@ window.PLATFORMA = {
     "Textele vin din apologeții de limbă greacă (colecția PSB, volumul 2). Exemplu de repartizare: Sf. Teofil al Antiohiei, „Către Autolic”, cartea a II-a, capitolele 1–10."
    ],
    "materie": {
-    "sursa": "Module scrise după „Apologetica ortodoxă”, volumul I, coordonat de Adrian Lemeni (Ed. Basilica), capitol cu capitol. Manualul este scris discursiv; aici sunt ideile lui, rezumate și puse în ordine, cu întrebările de la sfârșitul fiecărui capitol. Deocamdată: Introducerea și capitolele 1–3 din partea întâi (p. 17–74). Nu înlocuiește manualul.",
+    "sursa": "Module scrise după „Apologetica ortodoxă”, volumul I, coordonat de Adrian Lemeni (Ed. Basilica), capitol cu capitol. Manualul este scris discursiv; aici sunt ideile lui, rezumate și puse în ordine, cu întrebările de la sfârșitul fiecărui capitol. Deocamdată: Introducerea și toată partea întâi (p. 17–101). Nu înlocuiește manualul.",
     "capitole": [
      {
       "titlu": "1. Ce este Apologetica ortodoxă",
@@ -528,6 +528,273 @@ window.PLATFORMA = {
          "acordul cu știința"
         ],
         1
+       ]
+      ]
+     },
+     {
+      "titlu": "4. Adevărul întrupat și rațiunea iconică",
+      "intro": "„Dumnezeu nu are nevoie de avocați, ci ne dorește martori ai slavei Sale.” Fraza aceasta din manual merită ținută minte întocmai. Capitolul arată de ce: fiindcă Adevărul are chip și se primește în Duhul, nu se câștigă la masa de dispută.",
+      "retine": "Apologetica ortodoxă este mărturie în Duh și Adevăr: ține laolaltă hristologia, pnevmatologia și triadologia și se ferește deopotrivă de raționalism și de pietism. Rațiunea este iconică, deschisă spre Logos și legată de viață; patimile o strâmbă. Hristos este Adevărul unic și absolut, propus, nu impus.",
+      "ob": [
+       "să explici ce înseamnă „mărturie în Duh și Adevăr”",
+       "să arăți ce este rațiunea iconică și cum o strâmbă patimile",
+       "să răspunzi la cele trei subiecte de la sfârșitul capitolului"
+      ],
+      "puncte": [
+       "Motto: „mare este taina dreptei credințe: Dumnezeu S-a arătat în trup” (I Timotei 3, 16).",
+       "Adevărul nu este potrivirea realității cu mintea: este un eveniment de viață, împărtășit în taina comuniunii. Nu un adevăr trăit doar emoțional, ci Adevărul primit în viața Bisericii.",
+       "Trei teologii laolaltă: nu se poate vorbi de Hristos ca Adevăr fără Tatăl și fără Duhul. Mărturisirea Apologeticii cere legătura organică dintre triadologie, hristologie și pnevmatologie.",
+       "Martori, nu avocați: Apologetica ne cheamă să fim martori ai lui Hristos cel răstignit și înviat. Dumnezeu nu are nevoie de avocați, ci de martori ai slavei Sale.",
+       "Nici raționalism, nici pietism: fiindcă Adevărul și Duhul sunt împreună, mărturisirea nu este nici încredere în puterea rațiunii, nici evlavie străină de adevărul comuniunii. Modelul: cuvântarea Sf. Petru la Cincizecime.",
+       "Eliberarea de robia conceptelor: fără a disprețui rigoarea, Apologetica arată că împărtășirea Adevărului prin har îl scoate pe om din tiparele strâmte ale rațiunii autonome. „Adevărul vă va face liberi” (Ioan 8, 32); „unde este Duhul Domnului, acolo este libertate” (II Corinteni 3, 17).",
+       "A trăi epicletic: creștinii au de învățat să nu se sprijine pe garanții obiective ale Adevărului, ci pe evenimentul comuniunii, cerut în rugăciune.",
+       "Apofatismul: coordonată de temelie a Tradiției. Nu înseamnă doar a tăgădui puterea conceptelor, ci experiența harului, care nu se poate cuprinde într-o formulare. Ne ferește de ispita de a înlocui realitatea duhovnicească prin argumente.",
+       "Christos Yannaras: în Biserică, teologia nu a fost dezvoltarea unor axiome, ci rostirea unei experiențe. Înainte de a fi învățătură, vestea cea bună este un eveniment; a-l cunoaște înseamnă a lua parte la el.",
+       "Cuvântul dintru început: prologul Sf. Ioan Îl arată pe Hristos ca adevăr, lumină, cuvânt și viață. Cuvântul este veșnic, personal și în comuniune cu Tatăl; de aceea toată creația poartă pecetea comuniunii.",
+       "Rațiunea iconică: rațiunea nu este o realitate abstractă, închisă în sine; se dezvăluie în relație. Părinții au văzut în legătura dintre minte și rațiune icoana legăturii dintre Tatăl și Fiul: Rațiunea este chipul Minții veșnice.",
+       "Rațiune și viață: adevărul rațiunii iconice este viu, nu conceptual. Prin rațiunile lumii, rațiunea omului urcă spre Rațiunea supremă și, prin ea, spre Tatăl, sensul tuturor. După Sf. Maxim, Rațiunea se contemplă tainic prin credință; rațiunea și credința nu se pot despărți.",
+       "Hristos și Duhul: Adevărul este mărturisit și primit în Duhul Adevărului. Prin Duhul avem conștiința de fii și Îl chemăm pe Dumnezeu „Tată”; Duhul Se roagă în noi „cu suspine negrăite” (Romani 8, 26).",
+       "Ce nu este Apologetica: nu este propagandă despre Hristos și nici ideologia unui adevăr conceptual. Este întruparea stării de fii, în care credinciosul se închină în Duh și Adevăr.",
+       "Pecetea Crucii și a Învierii: în stare de jertfă nu există indiferență. Apologetica poartă în trup „omorârea lui Iisus, pentru ca și viața lui Iisus să se arate” (II Corinteni 4, 10).",
+       "Transfigurarea rațiunii: mărturisindu-L pe Hristos ca Lumină a lumii, Apologetica depășește cunoașterea îngâmfată a înțelepciunii lumești.",
+       "Rațiunea pătimașă: argumentele ei izvorăsc din orgoliul de a-și impune adevărul. Demonstrația poate fi atât de abilă încât îl amăgește chiar pe cel care o face. După Părintele Stăniloae, rațiunile adevărate sunt cele în care judecățile mele se supun rațiunilor din lucruri, nu invers.",
+       "Întâietatea lucrului față de raționament: de aceea adevărul nu poate fi doar potrivire între realitate și concept, ca în gândirea scolastică.",
+       "Uitarea de sine: cine s-a apropiat de adevăr a ieșit din sine. Rațiunea nu este scoasă din lucrare, dar nu mai este rece: este ajutată de toate puterile sufletului și se simte liberă, fiindcă slujește adevărului (Părintele Stăniloae).",
+       "Cuvânt și Persoană: adevărul nu se trăiește în izolare, ci în comuniune. Cuvântul are putere de viață și de moarte; de aceea cel care vorbește poartă răspundere pentru celălalt (Matei 18, 6).",
+       "Adevărul unic și absolut: Iisus Hristos este Adevărul unic, absolut și veșnic al lumii, prin care Viața a biruit moartea. Este propus, nu impus: cere răspunsul liber al omului.",
+       "Primejdii de azi: relativismul și sincretismul, de care manualul se ocupă pe larg în volumul al II-lea.",
+       "Teoria adevărului nemanifest: foarte răspândită azi; spune că adevărul nu poate fi niciodată explicit. Lovește de-a dreptul în logica Întrupării.",
+       "Răspunderea: nu ajunge să știm că Hristos este Adevărul lumii. Apologetica are datoria să-L mărturisească, oricare ar fi împrejurările."
+      ],
+      "extra": [
+       "Subiectele de la sfârșitul capitolului, din manual: 1. Evidențiați structura iconică a Adevărului și a rațiunii și actualitatea acestor realități în contextul contemporan. 2. Analizați specificul Apologeticii eclesiale fundamentate prin taina Cuvântului întrupat. 3. Subliniați reciprocitatea dintre Adevăr și Viață mărturisită de Apologetica eclesială în contextul actual."
+      ],
+      "termeni": [
+       [
+        "în Duh și Adevăr",
+        "Mărturisire făcută în Duhul Sfânt și întemeiată pe Hristos."
+       ],
+       [
+        "triadologie",
+        "Învățătura despre Sfânta Treime."
+       ],
+       [
+        "pnevmatologie",
+        "Învățătura despre Duhul Sfânt."
+       ],
+       [
+        "pietism",
+        "Evlavie ruptă de adevărul credinței și de comuniunea Bisericii."
+       ],
+       [
+        "apofatism",
+        "Cunoașterea lui Dumnezeu prin experiența harului, mai presus de concepte."
+       ],
+       [
+        "epicletic",
+        "Întemeiat pe chemarea Duhului Sfânt."
+       ],
+       [
+        "rațiune pătimașă",
+        "Rațiunea care își apără propriul adevăr din orgoliu."
+       ],
+       [
+        "adevăr nemanifest",
+        "Teoria după care adevărul nu poate fi niciodată explicit."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce înseamnă structura iconică a rațiunii?",
+        "Rațiunea omului este chip al Rațiunii dumnezeiești: nu este închisă în sine, ci se dezvăluie în relație și urcă, prin rațiunile lumii, spre Logos și spre Tatăl."
+       ],
+       [
+        "Care este specificul Apologeticii întemeiate pe Cuvântul întrupat?",
+        "Este mărturie în Duh și Adevăr: ține laolaltă hristologia, pnevmatologia și triadologia, se ferește de raționalism și de pietism și poartă pecetea Crucii și a Învierii."
+       ],
+       [
+        "Cum se leagă Adevărul de Viață?",
+        "Adevărul este o Persoană vie, primită în comuniune; se cunoaște prin participare, nu prin concept, și cere răspunsul liber al omului."
+       ],
+       [
+        "Ce este rațiunea pătimașă?",
+        "Rațiunea care argumentează din orgoliu, punând lucrurile sub judecățile ei, în loc să-și supună judecățile rațiunilor din lucruri."
+       ]
+      ],
+      "test": [
+       [
+        "După manual, Dumnezeu ne dorește:",
+        [
+         "avocați ai Săi",
+         "martori ai slavei Sale",
+         "filosofi ai credinței"
+        ],
+        1
+       ],
+       [
+        "Apofatismul înseamnă, în Tradiție:",
+        [
+         "doar tăgăduirea conceptelor",
+         "experiența harului, mai presus de concepte",
+         "agnosticism"
+        ],
+        1
+       ],
+       [
+        "Teoria adevărului nemanifest lovește în:",
+        [
+         "logica Întrupării",
+         "învățătura despre îngeri",
+         "calendar"
+        ],
+        0
+       ],
+       [
+        "Adevărul lui Hristos este:",
+        [
+         "impus",
+         "propus, cerând răspunsul liber",
+         "relativ"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "5. Teologia mărturisitoare a Părinților",
+      "intro": "Marcion îl întreabă pe Sf. Policarp: „Mă cunoști?”. Răspunsul vine fără ocol: „Cunosc pe cel întâi născut al satanei.” Părinții n-au tratat rătăcirea cu mănuși, dar nici n-au vorbit vreodată în nume propriu. Aici stă lecția capitolului.",
+      "retine": "Teologia ortodoxă este mărturisitoare prin firea ei: apără un mod de viață, nu o doctrină abstractă. Părinții au combătut idolatria și erezia sprijinindu-se pe Scriptură și pe Tradiție, primind cu alegere cultura vremii. Apologetica este duhovnicească și eclesială: rațiune și duh împreună. Primejdia este idolatrizarea conceptelor.",
+      "ob": [
+       "să arăți pe ce se întemeiază caracterul mărturisitor al teologiei",
+       "să dai exemple de mărturisire la Părinți",
+       "să explici caracterul duhovnicesc-eclesial al Apologeticii și primejdia idolatrizării conceptelor"
+      ],
+      "puncte": [
+       "Teologia este mărturisitoare: caracterul ei eclesial și sacramental se arată ca mărturisire și apărare nu a unui conținut abstract, ci a unui mod de viață, personal și comunitar.",
+       "Rădăcina: mărturia sfinților. Experiența lor este personală, dar nedespărțită de comuniunea Bisericii. Este teologie vie, altceva decât „teologia” redusă la axiome, fără putere de a ajunge la inimă.",
+       "Echilibrul: mărturisirea Părinților nu este nici raționalizare a credinței, nici credință fără rațiune. Apofaticul și catafaticul țin de aceeași realitate.",
+       "Credință și viață: nu există viață sfântă și mărturisire dreaptă fără credință dreaptă, nici credință dreaptă fără viață sfântă. În Viețile Sfinților nu găsim nicio învoială cu idolatria culturii și a filosofiei lumii.",
+       "Deconstruirea lumii păgâne: apologeții i-au arătat, cu pilde din viața zeilor, contradicțiile și lipsa de mântuire, folosind chiar mărturiile poeților și filosofilor ei.",
+       "Teofil al Antiohiei, „Către Autolic”, cartea a III-a: înfățișează nelegiuirile și contradicțiile unei societăți care îi osândea pe creștini numai pentru nume și, în contrast, felul de viață al creștinilor.",
+       "Clement Alexandrinul, „Cuvânt de îndemn către elini”: prin idolatrie, oamenii au dat cele ale lui Dumnezeu celor ce nu sunt dumnezei. Marmura din Paros, oricât de frumoasă, nu este Poseidon. Creștinii Îl caută pe Dumnezeu, nu lucrările Lui; se închină Creatorului, nu creației.",
+       "Față de erezii: ereticii sunt chemați să arate prin ce sunt apostolici și cum stau în Tradiția Bisericii. Erezia este strâmbare a învățăturii și despărțire de trupul Bisericii, deci de Dumnezeu.",
+       "Erezia, lucrare mai rafinată a celui rău: ca și idolatria, dar ieșită din lăuntrul Bisericii.",
+       "Sf. Policarp și Marcion: întâmplarea de mai sus este povestită de Eusebiu de Cezareea (Istoria bisericească IV, 14).",
+       "Sf. Antonie cel Mare: socotește învățătura arienilor nerațională și neroditoare, „a demonilor”, nu a apostolilor. La rugămintea episcopului, coboară din munte la Alexandria ca s-o înfrunte.",
+       "Martirii: Eusebiu („Martirii din Palestina”) arată oameni de toate vârstele și stările, care au îndurat chinuri felurite și alcătuiau „o familie duhovnicească”. Mărturisirea nu este doar jertfă, ci și desăvârșire și intrare în comuniunea mărturisitorilor.",
+       "Mărturisirea nu este autonomă: se face după „metoda” Bisericii și în duhul ei. Și apologia secolului al XXI-lea trebuie să-și asume cerințele ascetice și duhovnicești ale Tradiției.",
+       "Sf. Vasile cel Mare, „Despre Sfântul Duh”: apără dumnezeirea Duhului sprijinindu-se nu pe ideile vremii, ci pe Scriptură și pe obiceiul vechi al Bisericii.",
+       "Sf. Atanasie cel Mare: scrie „după credința apostolică predată nouă de Părinți, neadăugând nimic din afară”. Arienii tâlcuiesc Scripturile după cugetări omenești.",
+       "Sf. Grigorie de Nyssa: tâlcuind Hexaimeronul, mărturisește că nu va spune nimic potrivnic Sf. Vasile; iar dacă cititorul găsește ceva străin de părerea Bisericii, să nu-l primească.",
+       "Sf. Grigorie Palama: apologia lui este rațional-duhovnicească. Pune în fața raționalismului apusean pătruns în Bizanț toată Tradiția, cu conștiința că „conglăsuiește cu sfinții”.",
+       "Au asimilat, n-au fost asimilați: sprijiniți pe Revelație, Părinții au primit cu alegere concepțiile filosofice și științifice ale lumii, văzându-le limitele.",
+       "Apologia nu se face în nume propriu: nu este creația unui apologet, oricât de învățat, ci rodul credinței Bisericii. Se întemeiază pe dogmă, cult și spiritualitate, fără a nesocoti rațiunea și știința.",
+       "Din lăuntru: apologetul adevărat trăiește viața sacramentală a Bisericii. Întâi de toate contează ce mărturisim noi din lăuntrul experienței ei, nu ce spun alții despre credință.",
+       "Experiența lărgește rațiunea: în treptele ei înalte o depășește, dar nu o contrazice și nu o desființează. Apofatismul nu duce la absență, ci la prezență; nu la agnosticism, ci la unirea cu Dumnezeu în iubire.",
+       "Biserica, loc al înnoirii minții: aici omul dobândește o nouă forma mentis. Sf. Ioan Gură de Aur: fiecare să-și aducă vasul minții și să-l umple de la izvoarele duhovnicești.",
+       "Perihoreză între rațional și duhovnicesc: fiindcă Biserica este divino-umană, puterile rațiunii și ale duhului se întrepătrund. „Eu sunt vița, voi sunteți mlădițele” (Ioan 15, 5).",
+       "Divorțul dintre rațional și duhovnicesc: este urmarea înrâuririlor apusene medievale și a dat o Apologetică raționalistă, cu metode scolastice.",
+       "Idolatrizarea conceptelor: Sf. Grigorie de Nyssa avertizează că noțiunile despre Dumnezeu pot deveni idoli. Credința poate fi înlocuită pe nesimțite cu încrederea într-un sistem teologic, luând drept Dumnezeu un produs al minții noastre.",
+       "Sf. Diadoh al Foticeii: nimic nu este mai sărac decât cugetarea care, stând în afara lui Dumnezeu, filosofează despre Dumnezeu.",
+       "Cealaltă primejdie: scoaterea raționalității din viața duhovnicească. Nici credința, nici iubirea nu sunt iraționale; iubirea este orizontul oricărei raționalități (Marko Ivan Rupnik).",
+       "Încheiere: Apologetica are de ținut împreună, fără amestecare, teologia și iconomia, eshatologia și istoria, pe Dumnezeu, om și cosmos, ferindu-se și de „apofatismul total”, și de autonomia rațiunii."
+      ],
+      "extra": [
+       "Primul subiect de la sfârșitul capitolului, din manual: „Ce are la bază dimensiunea apologetic-mărturisitoare a teologiei și cum se manifestă aceasta…”. Restul subiectelor nu le-am avut în față."
+      ],
+      "termeni": [
+       [
+        "teologie mărturisitoare",
+        "Teologia care apără și arată un mod de viață, nu o doctrină abstractă."
+       ],
+       [
+        "idolatrie",
+        "Închinarea la făptură în locul Făcătorului."
+       ],
+       [
+        "erezie",
+        "Strâmbare a învățăturii, ieșită din lăuntrul Bisericii."
+       ],
+       [
+        "catafatic / apofatic",
+        "Cunoașterea prin afirmații și cea mai presus de ele; merg împreună."
+       ],
+       [
+        "forma mentis",
+        "Chipul minții; în Biserică, omul primește unul nou."
+       ],
+       [
+        "perihoreză",
+        "Întrepătrundere fără amestecare."
+       ],
+       [
+        "idolatrizarea conceptelor",
+        "A lua drept Dumnezeu noțiunile noastre despre El."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Pe ce se întemeiază caracterul mărturisitor al teologiei?",
+        "Pe experiența sfinților, trăită în comuniunea Bisericii: teologia apără un mod de viață, iar credința dreaptă și viața sfântă nu se despart."
+       ],
+       [
+        "Cum au lucrat Părinții față de idolatrie și de erezie?",
+        "Au arătat contradicțiile lumii păgâne chiar cu mărturiile ei și au cerut ereticilor să-și dovedească apostolicitatea, sprijinindu-se pe Scriptură și Tradiție."
+       ],
+       [
+        "Ce înseamnă că apologia nu se face în nume propriu?",
+        "Că nu este creația unui apologet, ci rodul credinței Bisericii, făcută din lăuntrul vieții ei sacramentale."
+       ],
+       [
+        "Ce este idolatrizarea conceptelor?",
+        "Înlocuirea credinței vii cu încrederea într-un sistem de noțiuni despre Dumnezeu, luat drept Dumnezeu Însuși."
+       ]
+      ],
+      "test": [
+       [
+        "„Cunosc pe cel întâi născut al satanei” îi răspunde lui Marcion:",
+        [
+         "Sf. Policarp",
+         "Sf. Antonie cel Mare",
+         "Sf. Atanasie"
+        ],
+        0
+       ],
+       [
+        "„Marmura din Paros nu este Poseidon” este gândul lui:",
+        [
+         "Teofil al Antiohiei",
+         "Clement Alexandrinul",
+         "Eusebiu de Cezareea"
+        ],
+        1
+       ],
+       [
+        "Divorțul dintre rațional și duhovnicesc vine, după manual, din:",
+        [
+         "înrâuririle apusene medievale",
+         "epoca apostolică",
+         "iconoclasm"
+        ],
+        0
+       ],
+       [
+        "Experiența duhovnicească, față de rațiune:",
+        [
+         "o desființează",
+         "o lărgește",
+         "o contrazice"
+        ],
+        1
+       ],
+       [
+        "Despre cugetarea care filosofează despre Dumnezeu stând în afara Lui vorbește:",
+        [
+         "Sf. Diadoh al Foticeii",
+         "Sf. Vasile cel Mare",
+         "Sf. Grigorie Palama"
+        ],
+        0
        ]
       ]
      }
@@ -9141,7 +9408,7 @@ window.PLATFORMA = {
    "puncte": [
     "Scrisă: Dogmatică, Morală, Istoria religiilor, Liturgică (p. 23–206, 261–269, 417–471 și 571–603 din Braniște).",
     "Scrisă și Muzica: teoria glasurilor, după suportul de curs.",
-    "În lucru: Apologetică (scrise primele trei capitole din manual, p. 17–74).",
+    "În lucru: Apologetică (scrisă partea întâi din manual, p. 17–101).",
     "De scris: Drept canonic, Pedagogie digitală.",
     "Nu se pot scrie până nu apar cursurile: Catehetică, Spiritualitate."
    ]
