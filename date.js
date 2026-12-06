@@ -100,7 +100,7 @@ window.PLATFORMA = {
     "Lista completă a textelor repartizate la seminar",
     "Capitolele din manual care intră la examen",
     "Forma examenului",
-    "Modulele pentru restul manualului (de la p. 46 încolo)"
+    "Modulele pentru restul manualului (de la p. 75 încolo)"
    ],
    "resurse": [
     {
@@ -113,7 +113,7 @@ window.PLATFORMA = {
     "Textele vin din apologeții de limbă greacă (colecția PSB, volumul 2). Exemplu de repartizare: Sf. Teofil al Antiohiei, „Către Autolic”, cartea a II-a, capitolele 1–10."
    ],
    "materie": {
-    "sursa": "Module scrise după „Apologetica ortodoxă”, volumul I, coordonat de Adrian Lemeni (Ed. Basilica), capitol cu capitol. Manualul este scris discursiv; aici sunt ideile lui, rezumate și puse în ordine, cu întrebările de la sfârșitul fiecărui capitol. Deocamdată: Introducerea și capitolul 1 din partea întâi (p. 17–45). Nu înlocuiește manualul.",
+    "sursa": "Module scrise după „Apologetica ortodoxă”, volumul I, coordonat de Adrian Lemeni (Ed. Basilica), capitol cu capitol. Manualul este scris discursiv; aici sunt ideile lui, rezumate și puse în ordine, cu întrebările de la sfârșitul fiecărui capitol. Deocamdată: Introducerea și capitolele 1–3 din partea întâi (p. 17–74). Nu înlocuiește manualul.",
     "capitole": [
      {
       "titlu": "1. Ce este Apologetica ortodoxă",
@@ -264,6 +264,268 @@ window.PLATFORMA = {
          "avocați",
          "martori",
          "filosofi"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "2. Apologetică și Teologie Fundamentală",
+      "intro": "Două nume pentru aceeași materie și o istorie întreagă în spatele lor. Capitolul acesta îți dă definițiile pe care le cere orice examen: ce este Apologetica, ce metodă are și cum stă lângă celelalte discipline.",
+      "retine": "În Apus, Apologetica a crescut din scolastică, drept știință a „credibilității” credinței, cu schema demonstratio religiosa, christiana, catholica; de la mijlocul anilor ’80 a devenit Teologie Fundamentală. La noi, secolul al XX-lea a preluat modelul (Savin, Mihălcescu). Manualul propune altceva: Apologetica este teologia apologiilor, mărturisire făcută din lăuntrul experienței eclesiale, fără concordism.",
+      "ob": [
+       "să urmărești drumul de la Apologetică la Teologia Fundamentală în Apus",
+       "să numești apologeții români ai secolului al XX-lea și felul lor de a lucra",
+       "să spui obiectivele, metoda și legăturile Apologeticii ortodoxe"
+      ],
+      "puncte": [
+       "Începuturile apusene: Apologetica modernă s-a alcătuit pe linia căutării de „rațiuni pentru a crede” (Anselm de Canterbury, Proslogion, 1078) și a „pregătirii filosofice” pentru credință (Toma de Aquino, Summa contra Gentiles, 1261). Hrănită de scolastică, a devenit analiza metodică a credibilității credinței.",
+       "Felurile ei, în vorbirea apuseană: negativă, când apără religia de atacuri; constructivă, când dovedește adevărul și caracterul dumnezeiesc al creștinismului; demonstrativă, când îl întărește pe credincios și caută să-l convingă pe indiferent și pe ateu; defensivă, când îl are în față pe „anticredincios”, care luptă împotriva credinței din propriul sistem de gândire.",
+       "Schema manualului catolic: trei părți, de la general la particular: demonstratio religiosa (religia), demonstratio christiana (creștinismul) și demonstratio catholica (catolicismul). Ținta ultimă este dovedirea catolicismului ca păstrător autentic al vieții creștine, ceea ce se deosebește limpede de viziunea ortodoxă.",
+       "De la făpturi la Făcător: pentru unii apuseni, apologetul urcă numai cu rațiunea de la făpturi la Creator, iar teologia coboară de la Creator la făpturi. Părinții nu au această încredere în rațiunea autonomă. Sf. Maxim: Dumnezeu este crezut că există, pe temeiul rațiunilor din lucruri, nu demonstrat. Sf. Grigorie Palama respinge pretenția cunoașterii lui Dumnezeu numai prin darurile firii.",
+       "Apologie și Apologetică, în Apus: pentru unii, Apologetica este „arta” sau „știința apologiei”; pentru alții, ea dovedește pozitiv, iar apologia răspunde la obiecții; pentru alții, apologetica este o apologie completă, iar apologia apără un punct anume.",
+       "Criza: rațiunile de „credibilizare” rămân departe de întâlnirea cu Dumnezeul cel viu. S-a vorbit de eșecul Apologeticii ca știință obiectivă (Claude Geffré). Socotită teologic neîndestulătoare și științific neconvingătoare, a trebuit înnoită.",
+       "Teologia Fundamentală: numele noii Apologetici apusene. Este definită ca pregătire, cu uneltele rațiunii, pentru întâlnirea cu credința. Textul de referință pare enciclica Fides et ratio a papei Ioan Paul al II-lea.",
+       "Două școli, de la mijlocul anilor ’80: Universitatea Gregoriană din Roma, pentru care disciplina susține credibilitatea Revelației; și Tübingen, pentru care este teologia temeiurilor Revelației.",
+       "Schimbarea de ton: Apologetica veche voia să-l convingă pe celălalt și îi arăta lipsurile; Teologia Fundamentală preferă dialogul tolerant, mărturia despre propria credință. Este centrată mai mult pe cel care crede decât pe obiectul credinței și vrea să arate inteligibilitatea credinței între raționalitățile de azi.",
+       "La noi, în secolul al XX-lea: Apologetica a fost predată ca apărare a adevărurilor de credință cu argumente raționale, luate din filosofie, știință și metafizică. Preluarea metodei, a conceptelor și a conținutului din școlile apusene este o evidență.",
+       "Ioan Gh. Savin: manualul „Apologetica. Elemente de filosofia religiunii creștine” (1929), retipărit ca „Apărarea credinței”. Definește Apologetica drept disciplina care apără și îndreptățește religia creștină prin mijloacele rațiunii. Cuvântul vine din grecește (apologia, apărare), ca în Apologia lui Socrate.",
+       "Deosebirea lui Savin: apologia apără puncte anume de credință și respinge atacuri; apologetica apără doctrina creștină în întregul ei. La fel Părintele Dumitru Popescu. După Savin, o apologetică trebuie să fie liberă de subiectivism confesional și călăuzită de puterea adevărului și de curăția credinței.",
+       "Vechimea disciplinei, după aceeași linie: s-a dezvoltat din Evul Mediu, cu începuturi la Fericitul Augustin, Sf. Grigorie de Nyssa și Sf. Ioan Damaschin, și a atins vârful în secolul al XVIII-lea, sub atacurile filosofiei materialiste.",
+       "Mitropolitul Irineu Mihălcescu: „Teologia luptătoare” (1941). Apologetica luptă cu potrivnicii din afară ai credinței, Polemica cu cei care strâmbă învățătura dinăuntru; amândouă sunt „teologie luptătoare”. Apologetica este înțeleasă aici ca filosofie a religiei, nu ca teologie.",
+       "Semnul schimbării: Părintele Dumitru Popescu, „Apologetica rațional-duhovnicească a Ortodoxiei”: o Apologetică mai puțin scolastică, îndreptată spre întrebările de viață și hrănită din experiența duhovnicească a Bisericii.",
+       "Echivalența numelor: manualul socotește Apologetica și Teologia Fundamentală același lucru. Apologiile primelor veacuri nu tratau lucruri de margine, ci esențialul credinței. Ce contează este conținutul și duhul disciplinei.",
+       "Obiectivul, în înțeles ortodox: un adevăr de credință este o afirmație născută din întâlnirea omului cu realitatea necreată; nu poate fi făcut „credibil” într-un sistem de gândire. Argumentele logice se pot întoarce la nesfârșit pro și contra; de aceea sunt trecătoare, cum arată revizuirea neîncetată a argumentelor pentru existența lui Dumnezeu.",
+       "Definiția: Apologetica eclesială cuprinde deodată mărturisirea Adevărului primit prin Sfânta Tradiție și combaterea concepțiilor greșite care strâmbă învățătura Bisericii, ca lucrare de teologie.",
+       "Metoda: folosirea cunoștințelor din alte domenii, ca punte între cultura omului și Revelație, este îngăduită și chiar încurajată. Ele sunt însă doar haina aceleiași mărturii duhovnicești.",
+       "Fără concordism: căutarea cu orice preț a unei potriviri între Revelație și știința sau filosofia unui veac este străină Apologeticii ortodoxe. Concordismul nu respectă nici teologia, nici filosofia, nici știința.",
+       "Unde se poartă dialogul: nu la nivelul datelor științei, care nici nu dovedesc, nici nu tăgăduiesc existența lui Dumnezeu, ci la nivelul interpretărilor filosofice ale acestor date. Afirmațiile Apologeticii se zidesc totdeauna din lăuntrul experienței Bisericii.",
+       "Terminologia: vechii apologeți au ales liber, din înțelepciunea evreilor și a grecilor, ce putea sluji mărturiei. La fel se pot prelua azi unelte din Apus, cu condiția lămuririi termenilor.",
+       "Apologetica, teologia apologiilor: manualul respinge înțelegerea ei numai ca știință. Așa cum Dogmatica este studiul dogmelor, Apologetica este studiul apologiilor: le scoate la lumină conținutul teologic, îl adâncește și îl pune în lucrare pentru lumea de azi.",
+       "Legătura cu Dogmatica: scolastic, Teologia Fundamentală ar fi pregătirea rațională pentru dogme. Ortodox, este invers: apologetul are nevoie de Dogmatică, fiindcă trebuie să trăiască și să poată tălmăci temeiurile credinței.",
+       "Cu Morala și Spiritualitatea: despătimirea deschide vederea lui Dumnezeu („Fericiți cei curați cu inima”) și, prin ea, mărturisirea cu putere. Credința se apără din lăuntrul trăirii ei.",
+       "Cu disciplinele biblice: aleșii lui Dumnezeu din Scriptură sunt adevărați apologeți; multe locuri din Psalmi și din cărțile de înțelepciune au caracter apologetic.",
+       "Cu disciplinele practice: Pastorala, Omiletica și Catehetica se hrănesc din tezaurul apologetic. Liturgica: Sfânta Liturghie, ca Cincizecime reînnoită, este izvorul puterii de mărturisire.",
+       "În lumea de azi: Apologetica nu își are rostul ca disciplină care dovedește rațional existența lui Dumnezeu. Poate arăta inteligibilitatea credinței, în dialog cu științele, dar cu conștiința că harul lucrează tainic, mai presus de rațiune."
+      ],
+      "extra": [
+       "Subiectele de la sfârșitul capitolului, din manual: 1. Ce este Apologetica? 2. Care este metoda Apologeticii ortodoxe? 3. Care este relația Apologeticii cu celelalte discipline teologice?"
+      ],
+      "termeni": [
+       [
+        "apologie",
+        "Apărare, îndreptățire (gr.); la Savin, apărarea unui punct anume de credință."
+       ],
+       [
+        "demonstratio religiosa, christiana, catholica",
+        "Cele trei părți ale manualului catolic clasic de Apologetică."
+       ],
+       [
+        "credibilitate",
+        "Ținta Apologeticii apusene: a face credința acceptabilă rațiunii."
+       ],
+       [
+        "concordism",
+        "Căutarea cu orice preț a potrivirii dintre Revelație și știința unei epoci."
+       ],
+       [
+        "Fides et ratio",
+        "Enciclica lui Ioan Paul al II-lea, text de referință pentru Teologia Fundamentală catolică."
+       ],
+       [
+        "Teologia luptătoare",
+        "Numele dat de Irineu Mihălcescu Apologeticii și Polemicii împreună."
+       ],
+       [
+        "Polemică",
+        "Disciplina care combate strâmbările dinăuntru ale învățăturii."
+       ],
+       [
+        "propedeutică",
+        "Pregătire, introducere într-un domeniu."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce este Apologetica?",
+        "În înțeles ortodox: mărturisirea Adevărului primit prin Sfânta Tradiție și combaterea concepțiilor greșite care strâmbă învățătura Bisericii, ca lucrare de teologie; pe scurt, teologia apologiilor."
+       ],
+       [
+        "Care este metoda Apologeticii ortodoxe?",
+        "Vorbește din lăuntrul experienței eclesiale; folosește cunoștințe din știință și filosofie ca punte, fără concordism; poartă dialogul la nivelul interpretărilor, nu al datelor științei."
+       ],
+       [
+        "Care este relația Apologeticii cu celelalte discipline?",
+        "Are nevoie de Dogmatică pentru temeiurile credinței, de Morală și Spiritualitate pentru despătimire, de studiile biblice pentru mărturia Scripturii; hrănește Pastorala, Omiletica și Catehetica; își ia puterea din Liturghie."
+       ],
+       [
+        "Cine sunt apologeții români ai secolului al XX-lea amintiți de manual?",
+        "Ioan Gh. Savin, Mitropolitul Irineu Mihălcescu și, cu o direcție nouă, Părintele Dumitru Popescu."
+       ]
+      ],
+      "test": [
+       [
+        "Schema clasică a manualului catolic de Apologetică are:",
+        [
+         "două părți",
+         "trei părți",
+         "cinci părți"
+        ],
+        1
+       ],
+       [
+        "„Teologia luptătoare” este lucrarea lui:",
+        [
+         "Ioan Gh. Savin",
+         "Irineu Mihălcescu",
+         "Dumitru Popescu"
+        ],
+        1
+       ],
+       [
+        "Concordismul este, după manual:",
+        [
+         "metoda proprie Apologeticii ortodoxe",
+         "o atitudine străină ei",
+         "numele vechi al Polemicii"
+        ],
+        1
+       ],
+       [
+        "Cele două școli de Teologie Fundamentală de după 1985 sunt:",
+        [
+         "Gregoriana și Tübingen",
+         "Paris și Louvain",
+         "Oxford și Atena"
+        ],
+        0
+       ],
+       [
+        "După Sf. Maxim, Dumnezeu este, pe temeiul rațiunilor din lucruri:",
+        [
+         "demonstrat",
+         "crezut că există",
+         "definit"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "3. Experiența eclesială a Adevărului",
+      "intro": "Pilat a pus întrebarea greșit. A întrebat „Ce este adevărul?”, cu Adevărul stând în fața lui. Întrebarea bună era „Cine?”. Tot capitolul este desfășurarea acestei îndreptări.",
+      "retine": "Adevărul nu este un concept, ci o Persoană: Hristos, Calea, Adevărul și Viața. Grecii căutau adevărul în cosmos, evreii în istorie; Părinții le-au unit, legând Adevărul de comuniune. Scolastica a făcut din adevăr potrivirea dintre concept și realitate. Criteriul Apologeticii ortodoxe este experiența eclesială a Adevărului.",
+      "ob": [
+       "să explici de ce Adevărul este Persoană, nu concept",
+       "să arăți cum înțelegeau adevărul grecii, evreii și Părinții",
+       "să spui ce a schimbat scolastica și care este criteriul ortodox"
+      ],
+      "puncte": [
+       "Motto: „Și Cuvântul S-a făcut trup și S-a sălășluit între noi” (Ioan 1, 14).",
+       "Întrebarea lui Pilat: rezumă căutarea omenirii, dar este pusă greșit. Nu „Ce este adevărul?”, ci „Cine este Adevărul?”. Hristos nu este un adevăr de principiu, prins într-un concept, din care să iasă sisteme și coduri morale.",
+       "Tăcerea lui Hristos: Mântuitorul spune că a venit să mărturisească adevărul (Ioan 18, 37), dar nu dă o definiție. Tăcerea arată taina Adevărului, mai presus de silogisme, și cheamă la contemplare prin propria viață.",
+       "Temelia: „Eu sunt Calea, Adevărul și Viața” (Ioan 14, 6) stă în centrul credinței Bisericii și al Apologeticii.",
+       "Sf. Maxim Mărturisitorul: nu Adevărul este pentru virtuți, ci virtuțile sunt pentru Adevăr. Dacă Adevărul își pierde locul din centru, Apologetica ajunge discurs ideologic sau simplă argumentare.",
+       "Sf. Pavel: cunoaște și Legea, și filosofia greacă, dar mărturia lui nu stă în știința lui: „cuvântul și propovăduirea mea nu stăteau în cuvinte de înduplecare ale înțelepciunii omenești, ci în adeverirea Duhului și a puterii” (I Corinteni 2, 4–5).",
+       "Adevărul la greci: ține de ființa lucrurilor, de rânduiala cosmosului; este ceea ce rămâne.",
+       "Adevărul la evrei: se verifică în istorie, ca credincioșie a lui Dumnezeu față de făgăduințele Sale. De aici grija pentru semne și legăminte: „Dumnezeu credincios, Care păzește legământul Său” (Deuteronomul 7, 9). Cine împlinește porunca devine părtaș la Adevăr.",
+       "Problema: cum poate fi Adevărul deodată înțelesul statornic al ființei (grija grecilor), ținta istoriei (grija evreilor) și Hristos cel istoric (mărturia creștinilor), păstrând deosebirea dintre Dumnezeu și creație? Întrebarea este pusă cu vorbele lui Ioannis Zizioulas.",
+       "Răspunsul Părinților: au legat Adevărul de comuniune. N-au făcut-o prin analiză de concepte, ci din experiența Bisericii.",
+       "Sf. Ignatie Teoforul și Sf. Irineu: Adevărul este viață, pe linia Sf. Ioan („aceasta este viața veșnică: să Te cunoască pe Tine”, Ioan 17, 3). Pentru Sf. Irineu, Hristos este nestricăciunea ființei: Adevăr nu ca principiu care explică universul, ci ca Viață care recapitulează creația și istoria.",
+       "Sf. Atanasie și capadocienii: în teologia Treimii, cuvintele filosofiei capătă alt înțeles. Identificarea lui hypostasis cu prosopon dă persoanei greutate ontologică. A fi înseamnă a fi în relație: ontologia este a comuniunii.",
+       "Sf. Maxim Mărturisitorul: împlinește sinteza în hristologie. Reia cuvântul Logos, legat strâns de Hristos cel întrupat. Adevărul stă deodată în inima istoriei, la temelia creației și la capătul istoriei.",
+       "Ce a făcut scolastica: a despărțit Adevărul de Viață și evlavia de rigoarea științifică. Adevărul a devenit concept, supus logicii formale; criteriul lui, potrivirea dintre concept și realitate.",
+       "De la mărturisire la argumentare: în disputele scolastice, adevărul este al celui care argumentează mai subtil, un trofeu câștigat prin dialectică.",
+       "Rădăcina: despărțirea, în gândirea scolastică, dintre natural și supranatural. Apologetica scolastică este rodul ruperii dintre Logos și raționalitatea creației.",
+       "Ce trebuie regăsit: structura iconică a rațiunii și legătura dintre Rațiunea dumnezeiască, rațiunea omului și raționalitatea lumii. Pe aceste temeiuri se poate zidi o Apologetică deopotrivă duhovnicească și rațională.",
+       "Criteriul: experiența eclesială a Adevărului, adică împărtășirea deplină, în comuniune, de trupul tainic al lui Hristos, care este Biserica.",
+       "Iluzia rațiunii autonome: a identificat adevărul cu formularea lui, ca și cum a formula amănunțit ar însemna a cunoaște. Prin viață duhovnicească și pocăință, rațiunea este înnoită."
+      ],
+      "extra": [
+       "Subiectele de la sfârșitul capitolului nu le-am avut în față întregi. Bibliografia lui trimite la Zizioulas („Ființa eclesială”), Yannaras („Abecedar al credinței”) și Lemeni („Adevăr și comuniune”)."
+      ],
+      "termeni": [
+       [
+        "Adevăr-Persoană",
+        "Hristos Însuși, nu o propoziție adevărată."
+       ],
+       [
+        "experiență eclesială",
+        "Trăirea Adevărului în comuniunea Bisericii; criteriul Apologeticii ortodoxe."
+       ],
+       [
+        "hypostasis / prosopon",
+        "Ipostas și persoană; identificarea lor dă persoanei temei de ființă."
+       ],
+       [
+        "ontologia comuniunii",
+        "A fi înseamnă a fi în relație."
+       ],
+       [
+        "adecvarea conceptului la realitate",
+        "Definiția scolastică a adevărului."
+       ],
+       [
+        "recapitulare",
+        "La Sf. Irineu: Hristos adună în Sine creația și istoria."
+       ],
+       [
+        "rațiune iconică",
+        "Rațiunea ca chip, deschisă spre Arhetipul ei, Logosul."
+       ]
+      ],
+      "intrebari": [
+       [
+        "De ce este greșită întrebarea lui Pilat?",
+        "Fiindcă întreabă „ce” este adevărul, ca despre un concept, când Adevărul este „Cineva”: Hristos, care stătea în fața lui."
+       ],
+       [
+        "Cum înțelegeau adevărul grecii și cum evreii?",
+        "Grecii, ca ființă statornică a lucrurilor, în cosmos; evreii, ca credincioșie a lui Dumnezeu față de făgăduințe, în istorie."
+       ],
+       [
+        "Cum au unit Părinții cele două înțelegeri?",
+        "Legând Adevărul de comuniune: Hristos este Adevărul ca Viață (Sf. Ignatie, Sf. Irineu), persoana are temei de ființă (capadocienii), iar Logosul întrupat ține împreună creația și istoria (Sf. Maxim)."
+       ],
+       [
+        "Ce a schimbat scolastica?",
+        "A făcut din adevăr un concept, măsurat prin potrivirea cu realitatea, și a mutat adevărul de la mărturisire la argumentare."
+       ]
+      ],
+      "test": [
+       [
+        "„Nu Adevărul este pentru virtuți, ci virtuțile sunt pentru Adevăr” spune:",
+        [
+         "Sf. Maxim Mărturisitorul",
+         "Sf. Irineu",
+         "Sf. Pavel"
+        ],
+        0
+       ],
+       [
+        "Pentru tradiția iudaică, adevărul se verifică în:",
+        [
+         "cosmos",
+         "istorie",
+         "logică"
+        ],
+        1
+       ],
+       [
+        "Identificarea lui hypostasis cu prosopon ține de:",
+        [
+         "Părinții capadocieni",
+         "scolastici",
+         "apologeții latini"
+        ],
+        0
+       ],
+       [
+        "Criteriul Apologeticii ortodoxe este:",
+        [
+         "demonstrația rațională",
+         "experiența eclesială a Adevărului",
+         "acordul cu știința"
         ],
         1
        ]
@@ -8879,7 +9141,7 @@ window.PLATFORMA = {
    "puncte": [
     "Scrisă: Dogmatică, Morală, Istoria religiilor, Liturgică (p. 23–206, 261–269, 417–471 și 571–603 din Braniște).",
     "Scrisă și Muzica: teoria glasurilor, după suportul de curs.",
-    "În lucru: Apologetică (scris primul capitol din manual).",
+    "În lucru: Apologetică (scrise primele trei capitole din manual, p. 17–74).",
     "De scris: Drept canonic, Pedagogie digitală.",
     "Nu se pot scrie până nu apar cursurile: Catehetică, Spiritualitate."
    ]
