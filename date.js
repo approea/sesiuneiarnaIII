@@ -4673,7 +4673,7 @@ window.PLATFORMA = {
    "lipseste": [
     "Capitolele de examen din Braniște",
     "Foundoulis, volumul 3",
-    "Modulele pentru restul temelor: scopurile, originea, istoria și trăsăturile cultului, clerul, calendarul și anul bisericesc"
+    "Modulele pentru restul temelor: clerul, calendarul și anul bisericesc"
    ],
    "resurse": [
     {
@@ -4875,7 +4875,7 @@ window.PLATFORMA = {
     ]
    },
    "materie": {
-    "sursa": "Module scrise direct din Pr. Prof. Ene Braniște, „Liturgica generală”, volumul I, capitol cu capitol, în ordinea temelor de seminar. Deocamdată sunt scrise paginile 23–92: partea întâi și primele trei capitole despre cult. Nu înlocuiesc manualul.",
+    "sursa": "Module scrise direct din Pr. Prof. Ene Braniște, „Liturgica generală”, volumul I, capitol cu capitol, în ordinea temelor de seminar. Deocamdată sunt scrise paginile 23–125: partea întâi și toată partea despre cult. Nu înlocuiesc manualul.",
     "capitole": [
      {
       "titlu": "1. Liturgica, disciplină teologică",
@@ -5411,6 +5411,393 @@ window.PLATFORMA = {
         0
        ]
       ]
+     },
+     {
+      "titlu": "5. Scopurile cultului ortodox",
+      "intro": "De ce mergem la biserică? Ca să-I dăm ceva lui Dumnezeu, ca să primim ceva de la El sau ca să învățăm ceva? Toate trei. Dar ordinea în care le așezi spune cărei confesiuni îi aparții.",
+      "retine": "Cultul are două scopuri fundamentale: latreutic (ce urcă de la om la Dumnezeu) și harismatic sau sfințitor (ce coboară de la Dumnezeu la om), plus unul secundar, didactic. Ordinea ortodoxă: harismatic, latreutic, didactic. La catolici primul este cel latreutic; la protestanți cel didactic, iar cel harismatic lipsește.",
+      "ob": [
+       "să numești și să explici cele trei scopuri ale cultului",
+       "să arăți prin ce slujbe se împlinește fiecare",
+       "să compari ordinea scopurilor în Ortodoxie, Catolicism și Protestantism"
+      ],
+      "puncte": [
+       "Scopul general: cultul mijlocește legătura dintre cei doi factori ai săi, Dumnezeu și omul (Biserica). De aceea are două funcții fundamentale, după cum pornim de la unul sau de la celălalt.",
+       "Scopul latreutic: privit de jos în sus, cultul este adorarea lui Dumnezeu și exprimarea evlaviei, respectului, recunoștinței, admirației și dragostei noastre față de El și față de persoanele și lucrurile sfinte cinstite în legătură cu El. Prin el se arată ce pleacă de la om spre Dumnezeu.",
+       "Forma întâi, lauda: din admirația pentru măreția lui Dumnezeu izvorăște preamărirea Lui. Exemple: rugăciunea de la sfințirea apei la Botez („Mare ești, Doamne, și minunate sunt lucrurile Tale…”) și doxologia de la sfârșitul Utreniei.",
+       "Forma a doua, mulțumirea: din contemplarea bunătății și milostivirii lui Dumnezeu izvorăște recunoștința (gr. euharistia), care alcătuiește fondul celor mai multe texte liturgice.",
+       "Forma a treia, pocăința și cererea: din recunoașterea slăbiciunii și a păcatelor noastre, față de sfințenia lui Dumnezeu, se naște rugăciunea de mărturisire și de cerere a ajutorului și a îndurării. Modelul ei este Psalmul 50.",
+       "Nota ortodoxă, mulțumirea: în Liturghia ortodoxă iese în față mulțumirea; Taina cea mai însemnată se numește chiar Euharistie. Cultul catolic apasă mai mult pe adorare. Mai exact, scopul omenesc al cultului ortodox este latreutico-euharistic.",
+       "Unde se împlinește scopul latreutic: mai ales în Sfânta Liturghie și în Laudele bisericești (Vecernia, Utrenia și celelalte), în care domină lauda lui Dumnezeu și cinstirea sfinților.",
+       "Scopul harismatic (sacramental, sfințitor): privit de sus în jos, cultul împărtășește credincioșilor harul sfințitor, darurile și binefacerile lui Dumnezeu, de trebuință pentru sporirea duhovnicească și pentru mântuire. Prin el ni se dă ce coboară de la Dumnezeu spre om.",
+       "Roadele împărtășite: iertarea păcatelor și împăcarea cu Dumnezeu, moștenirea vieții veșnice, ajutorul, binecuvântarea și harul în tot ce facem, dobândirea unor bunuri vremelnice.",
+       "Unde se împlinește scopul harismatic: mai ales în Sfintele Taine și în Ierurgii, slujbele de binecuvântare și sfințire din Molitfelnic, care țin în curentul harului toată firea zidită și toată viața omului, în clipele ei însemnate.",
+       "Actul de cult, punte în două sensuri: îl ridică pe om spre Dumnezeu și coboară harul la om. Cele două scopuri alternează în slujbe, iar uneori se contopesc, ca în Sfânta Euharistie: ea este și cea mai înaltă cinstire adusă de Biserică lui Dumnezeu, și cel mai de preț dar al lui Dumnezeu către oameni.",
+       "Scopul didactic (catehetic): scop secundar, indirect. Urmărește învățarea credinței ortodoxe și sporirea vieții religios-morale, adică întărirea și răspândirea credinței și a virtuților.",
+       "Cultul, școală vie: prin strălucirea, frumusețea și bogăția lui de învățătură, cultul îi ajută pe cei de față să cunoască adevărurile de credință și să sporească în virtute. Mai ales în trecut, credincioșii simpli au învățat din slujbe și Scriptura, și credința, și regulile vieții creștine.",
+       "Exemple de învățătură în cult: rugăciunea Sf. Ioanichie cel Mare, de la Pavecerniță, spune pe scurt învățătura despre Sfânta Treime; imnul „Unule-Născut” cuprinde aproape toată hristologia; „Să ne iubim unii pe alții, ca într-un gând să mărturisim” amintește porunca iubirii (Ioan 13, 34; 15, 12).",
+       "Unde se vede cel mai bine: în partea de început a Liturghiei, numită odinioară Liturghia catehumenilor, care reînnoiește simbolic lucrarea învățătorească a Mântuitorului din cei trei ani de propovăduire. Mijloacele ei: citirile biblice (Catismele, Paremiile, Apostolul, Evanghelia), predica și cateheza.",
+       "De ce este doar secundar: pentru ortodocși, cultul este întâi glasul evlaviei omului și transmițător al harului și abia apoi școală. Învățarea este scopul principal al catehezei și al predicii, nu al cultului. După Pr. Petre Vintilescu, Liturghia nu este întâi de toate un rezumat al teologiei: ea oglindește credința, dar nu are ca scop direct s-o expună.",
+       "Ordinea ortodoxă: întâi scopul harismatic, apoi cel latreutic, la urmă cel didactic. Biserica Ortodoxă a socotit drept grija ei de căpetenie sfințirea vieții credincioșilor, de la leagăn până la mormânt, prin Taine și Ierurgii.",
+       "Molitfelnicul, „cartea” prin excelență: creștinul ortodox a căutat în cult întâi sfințirea și mântuirea sufletului. De aceea a alergat atât de des la Molitfelnic, din care preoții i-au citit și la necaz, și la bucurie.",
+       "Ordinea romano-catolică: primele două sunt inversate. Pe primul loc stă scopul latreutic, pe al doilea cel harismatic. De aici forme mai noi de adorare: cultul Sfintei Inimi (Sacré-Cœur), sărbători ale Euharistiei (Festum Sancti Corporis, Festum Sancti Sanguinis), expunerea și purtarea în procesiune a Ostiei, rozariile (Rozariul Sfintei Maria, la 7 octombrie).",
+       "Ordinea protestantă: inversă față de cea ortodoxă. Scopul didactic este ridicat pe primul loc, predica devenind centrul cultului; cel latreutic coboară pe al doilea; cel harismatic este înlăturat cu totul, fiindcă mântuirea s-ar dobândi numai prin credință (sola fide).",
+       "Urmarea: reformatorii i-au lipsit pe credincioșii lor de mijloacele de sfințire și de împărtășire a harului, care la noi sunt Sfintele Taine, cu Euharistia în frunte, și Ierurgiile."
+      ],
+      "termeni": [
+       [
+        "scop latreutic",
+        "Adorarea și lauda aduse lui Dumnezeu; ce urcă de la om."
+       ],
+       [
+        "scop harismatic",
+        "Împărtășirea harului sfințitor; ce coboară de la Dumnezeu."
+       ],
+       [
+        "scop didactic",
+        "Învățarea credinței și sporirea vieții morale prin cult."
+       ],
+       [
+        "euharistie",
+        "Mulțumire (gr.); nota de căpetenie a Liturghiei ortodoxe."
+       ],
+       [
+        "doxologie",
+        "Cuvânt de slavă adus lui Dumnezeu."
+       ],
+       [
+        "Ierurgii",
+        "Slujbele de binecuvântare și sfințire din Molitfelnic."
+       ],
+       [
+        "Liturghia catehumenilor",
+        "Partea de început a Liturghiei, cu citiri și predică."
+       ],
+       [
+        "sola fide",
+        "„Numai prin credință”: temeiul protestant pentru înlăturarea scopului harismatic."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt scopurile cultului și în ce ordine le așază Ortodoxia?",
+        "Harismatic (sfințitor), latreutic și didactic, în această ordine."
+       ],
+       [
+        "Prin ce slujbe se împlinește fiecare scop fundamental?",
+        "Cel latreutic mai ales prin Sfânta Liturghie și Laudele bisericești; cel harismatic prin Sfintele Taine și Ierurgii."
+       ],
+       [
+        "Cum diferă ordinea scopurilor la catolici și la protestanți?",
+        "La catolici: latreutic, apoi harismatic. La protestanți: didactic, apoi latreutic, iar cel harismatic este înlăturat."
+       ],
+       [
+        "În ce slujbă se contopesc scopul latreutic și cel harismatic?",
+        "În Sfânta Euharistie: cea mai înaltă cinstire adusă lui Dumnezeu și cel mai de preț dar primit de la El."
+       ]
+      ],
+      "test": [
+       [
+        "În Ortodoxie, pe primul loc stă scopul:",
+        [
+         "didactic",
+         "harismatic",
+         "latreutic"
+        ],
+        1
+       ],
+       [
+        "Psalmul 50 este modelul rugăciunii de:",
+        [
+         "laudă",
+         "mulțumire",
+         "pocăință și cerere"
+        ],
+        2
+       ],
+       [
+        "Protestanții au înlăturat cu totul scopul:",
+        [
+         "harismatic",
+         "didactic",
+         "latreutic"
+        ],
+        0
+       ],
+       [
+        "Scopul didactic se vede mai ales în:",
+        [
+         "Liturghia catehumenilor",
+         "anafora",
+         "Ierurgii"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "6. Instituirea și dezvoltarea cultului creștin",
+      "intro": "Slujba la care stai duminică are în ea ceasurile de rugăciune de la templu, o cină dintr-un foișor din Ierusalim, mormintele mucenicilor și imnele scrise împotriva ereticilor. Capitolul acesta îți arată straturile, unul câte unul.",
+      "retine": "Mântuitorul practică, reformează și întemeiază: principiul noului cult este închinarea în duh și adevăr, iar piatra de temelie, Euharistia de la Cina cea de Taină. Etapele: epoca apostolică (cult iudeo-creștin, ruptura la anul 70), prigoanele (cultul martirilor), libertatea de după 313 (înflorirea), iconoclasmul și încheierea formelor esențiale la 787.",
+      "ob": [
+       "să arăți ce a păstrat, ce a îndreptat și ce a instituit Mântuitorul",
+       "să descrii cultul în fiecare epocă, până la forma lui deplină",
+       "să explici cum s-a depărtat cultul apusean și cel protestant"
+      ],
+      "puncte": [
+       "Mântuitorul, practicant al cultului iudaic: ține sărbătorile (Paștile, sărbătoarea corturilor), cinstește templul ca „casă a Tatălui Meu” și „casă de rugăciune”, merge la templu și în sinagogi, unde se roagă și învață, mai ales sâmbăta. Se roagă îndelung, uneori nopți întregi, postește și recomandă rugăciunea și postul.",
+       "Mântuitorul, reformator: caută să înduhovnicească cultul iudaic. Osândește formalismul fariseilor (Matei 6, 5–7), jertfele sângeroase (Matei 12, 7) și pângărirea templului (Ioan 2, 13–17).",
+       "Mântuitorul, întemeietor: religia cea nouă, deosebită în duhul ei, cerea un cult nou. Temelia lui este iubirea dusă până la jertfă: întâi a Fiului lui Dumnezeu, apoi a creștinilor, care vor răspunde la nevoie cu viața, ca martirii.",
+       "Principiul noului cult: închinarea „în duh și în adevăr” (Ioan 4, 23–24), rostită în convorbirea cu samarineanca: cinstirea lui Dumnezeu din curăția inimii, din care trebuie să izvorască formele din afară. Aceasta îl deosebește de cultele păgâne și de cel iudaic, care apăsau pe rit.",
+       "Piatra de temelie: Cina cea de Taină. Acolo Mântuitorul preînchipuie nesângeros jertfa de pe Golgota și instituie Sfânta Euharistie, sâmburele din care vor crește treptat toate celelalte forme ale cultului.",
+       "Tatăl nostru: la cererea ucenicilor, Mântuitorul dă un model de rugăciune (Matei 6, 9–13; Luca 11, 2–4), pilduitor prin măsura dintre nevoile trupești și cele sufletești.",
+       "Tainele instituite de Mântuitorul: Euharistia; Botezul (Matei 28, 19); Preoția și Pocăința (Matei 18, 18; Ioan 20, 22–23).",
+       "Rituri mărunte de la Mântuitorul: binecuvântarea prin ridicarea și punerea mâinilor (asupra copiilor; ultima binecuvântare a apostolilor), punerea mâinilor peste bolnavi, îngenuncherea și ridicarea ochilor la rugăciune, cântarea de laude (Matei 26, 30).",
+       "Începutul cultului creștin: se socotește ziua Cincizecimii, când apostolii, învestiți cu preoția încă de la Cină, primesc de sus puterea Duhului Sfânt.",
+       "Epoca apostolică, un cult iudeo-creștin: primii creștini din Ierusalim merg încă la templu, în foișorul lui Solomon, la ceasurile al treilea, al șaselea și al nouălea. Dar se adună și deosebit, prin case, mai ales în foișorul Cinei din casa Mariei, mama lui Ioan Marcu (Fapte 12, 12), socotit cel mai vechi locaș de cult creștin.",
+       "Adunările creștine: centrul lor este „frângerea pâinii”, adică Euharistia. Pe lângă ea: rugăciune și laudă, citiri din cărțile sfinte, predică, cântări. Erau unite cu agapele (mesele frățești), cu colectele pentru săraci și cu arătarea harismelor (I Corinteni 11; 14; 16).",
+       "De la sâmbătă la duminică: adunările aveau loc sâmbătă seara și se prelungeau până noaptea târziu sau spre ziuă. Caracterul de priveghere a înlesnit trecerea la „ziua Domnului”, care înlocuiește sâmbăta (I Corinteni 16, 1–2; Apocalipsa 1, 10).",
+       "Primele sărbători anuale: Paștile și Cincizecimea, la început prelungiri ale sărbătorilor iudaice corespunzătoare.",
+       "Ierarhia: apare alcătuită în trei trepte: diaconatul (Fapte 6), preoția (Fapte 14, 23; Iacov 5, 14) și episcopatul (I Timotei 3, 1–7; Tit 1, 7–9).",
+       "Tainele în epoca apostolică: Botezul, Hirotonia, Mărturisirea păcatelor și Euharistia („Cina Domnului”, „Masa Domnului”, „paharul binecuvântării”), la care se adaugă Maslul (Iacov 5, 14), Căsătoria (Efeseni 5) și Mirungerea, săvârșită prin punerea mâinilor (Fapte 8), dar și prin ungere (I Ioan 2, 20).",
+       "Despărțirea de cultul iudaic: s-a făcut mai ales în diaspora, unde lipsea templul. La Ierusalim au grăbit-o prigoanele iudeilor (moartea Sf. Ștefan și a Sf. Iacov) și Sinodul Apostolic (49–50), care a hotărât că tăierea împrejur nu este obligatorie pentru creștinii dintre neamuri. Ruptura definitivă: dărâmarea templului, în anul 70.",
+       "Epoca prigoanelor: cultul rămâne simplu. Este vremea entuziasmului de început, când formele sunt mai puțin reglementate și mai mult rodite de harisme. Îi ține treji și așteptarea Parusiei, a venirii apropiate a Domnului.",
+       "Profeții și didascalii: o vreme, ierarhia își împarte slujirea liturgică cu acești misionari călători, care aveau dreptul de a săvârși Liturghia alături de clerul statornic.",
+       "Ce se dezvoltă totuși: rânduiala Liturghiei, aceeași peste tot în primele trei veacuri, se fixează, iar dreptul de a improviza rugăciunile se îngustează. Spre sfârșit apar Rânduielile bisericești; cea mai veche pare Tradiția Apostolică a Sf. Ipolit (†235).",
+       "Sărbătorile: se generalizează duminica, Cincizecimea și Paștile (cu disputele din secolele II–III asupra datei). Apar Nașterea și Botezul Domnului, prăznuite împreună la 6 ianuarie, ca Epifanie.",
+       "Locurile de adunare: casele particulare și catacombele; acum apar și primele biserici zidite la suprafață.",
+       "Cel mai mare câștig, cultul martirilor: temelia cultului sfinților. Rămășițele mucenicilor sunt îngropate cu evlavie (Sf. Ignatie al Antiohiei, Sf. Policarp al Smirnei), iar creștinii se adună an de an la mormintele lor, în ziua morții, săvârșind Liturghia și citind actele pătimirii.",
+       "După 313, înflorirea: libertatea dată de Sf. Constantin scoate cultul la lumină. Se zidesc biserici mari, la Ierusalim, Betleem, Constantinopol și Roma. Se naște arta bisericească: arhitectură (stilul bazilical, apoi bizantin), pictură, sculptură, muzică, imnografie, orfevrărie, broderie.",
+       "Păgânii convertiți: mulțimea lor cere un învățământ catehetic în cadrul slujbelor; de aici catehezele mistagogice. Unele deprinderi necreștine, frumoase și universale, sunt primite de Biserică și îmbrăcate în sens creștin.",
+       "Riturile liturgice: Liturghia unică de la început se diversifică după regiuni. Din Liturghia apostolică a Sf. Iacov se nasc, spre secolul al V-lea, Liturghiile bizantine, a Sf. Ioan Gură de Aur și a Sf. Vasile cel Mare, care le vor înlocui treptat pe cele vechi.",
+       "Cele șapte Laude: se împlinesc în secolele IV–V. La Vecernie și Utrenie, cu Ceasurile III, VI și IX moștenite din uzul iudaic, se adaugă Ceasul I, Pavecernița și Miezonoptica, cum le prevăd Regulile monahale ale Sf. Vasile; din mănăstiri trec la parohii.",
+       "Ereziile, prilej de dezvoltare: Biserica fixează prin canoane formele și textele slujbelor și îi combate pe eretici prin imne care apără dogma. Așa se naște imnografia: tropare, condace, stihiri, canoane.",
+       "Marii imnografi: Sf. Roman Melodul, Sf. Andrei Criteanul, Sf. Gherman al Constantinopolului, Sf. Ioan Damaschin, Sf. Cosma de Maiuma, Sf. Iosif și Sf. Teodor Studitul.",
+       "Primele cărți de slujbă: Tipicul (început, după tradiție, de Sf. Hariton Mărturisitorul în secolul al III-lea și continuat de Sf. Sava cel Sfințit în al V-lea); Liturghierul-Molitfelnic, de felul Evhologhiului lui Serapion; din secolele V–VI, colecțiile de imne: tropologhioane, condacarii, antologhioane.",
+       "Cultul sfinților crește: din a doua jumătate a secolului al IV-lea se zidesc biserici peste mormintele martirilor (martyria), iar moaștele sunt mutate cu procesiuni în biserici noi. Se înmulțesc pelerinajele: Locurile Sfinte, mormântul Sf. Ioan la Efes, al Sf. Simeon Stâlpnicul, al Sf. Dimitrie la Tesalonic, al Sf. Mina în Egipt.",
+       "Cultul Maicii Domnului: ia avânt din secolul al V-lea, după Sinoadele de la Efes (431) și Calcedon (451). Martirilor li se adaugă alte cete de sfinți: mărturisitori, pustnici și cuvioși, ierarhi, dascăli, făcători de minuni.",
+       "Anul liturgic se întregește: cele trei perioade (Octoihul, Triodul, Penticostarul); data Paștilor, la Sinodul I Ecumenic; sărbători noi: Crăciunul despărțit de Bobotează, Întâmpinarea Domnului, Buna Vestire, Adormirea Maicii Domnului, Înălțarea Sfintei Cruci; reguli mai precise pentru posturi.",
+       "Iconoclasmul (secolele VIII–IX): încetinește o vreme dezvoltarea, mai ales în pictură. După înfrângerea lui deplină (Constantinopol, 842–843), cultul icoanelor se fixează definitiv și se stabilește un program iconografic al bisericilor.",
+       "Încheierea: odată cu Sinodul al VII-lea Ecumenic (Niceea, 787) se încheie evoluția cultului ortodox în formele lui esențiale. Înainte de 1054 era alcătuit aproape ca azi. Mai târziu se adaugă puțin: sfinți noi, mai ales după creștinarea slavilor, și cărțile cântăreților: Ceaslovul, Octoihul, Triodul, Penticostarul, Mineiele.",
+       "Bisericile Vechi din Orient: desprinse în secolele V–VI, și-au păstrat cultul în formele de atunci, dezvoltat mai puțin decât cel ortodox.",
+       "Biserica Apuseană: din secolele V–VI ia alt drum. Răsăritul, mai păstrător, a dezvoltat doar ce exista în germene. Apusul a inovat în dogmă (Filioque, Imaculata Concepție, primatul papal) și în cult: sculptura statuară și muzica instrumentală, azima la Euharistie, cultul spectaculos al Euharistiei, cultul Inimii lui Iisus, reformarea Missei. De aceea a fost nevoie de reforma pornită la Conciliul II Vatican (1963).",
+       "Protestanții și neoprotestanții: sub cuvânt că se întorc la simplitatea de la început, au sărăcit cultul peste măsură. Nu primesc preoția sacramentală și nici ideea de jertfă: recunosc valoarea mântuitoare a Golgotei, dar tăgăduiesc jertfa liturgică. Centrul cultului lor a devenit predica, încadrată de rugăciune și cântare."
+      ],
+      "termeni": [
+       [
+        "în duh și în adevăr",
+        "Principiul noului cult (Ioan 4, 23–24): cinstirea din curăția inimii."
+       ],
+       [
+        "frângerea pâinii",
+        "Numele Euharistiei în epoca apostolică."
+       ],
+       [
+        "agape",
+        "Mesele frățești unite la început cu Euharistia."
+       ],
+       [
+        "Epifania",
+        "Sărbătoarea de la 6 ianuarie, la început și Naștere, și Botez al Domnului."
+       ],
+       [
+        "Parusia",
+        "A doua venire a Domnului, așteptată ca apropiată în vremea prigoanelor."
+       ],
+       [
+        "martyria",
+        "Biserici zidite peste mormintele martirilor."
+       ],
+       [
+        "cele șapte Laude",
+        "Slujbele zilnice, întregite în secolele IV–V."
+       ],
+       [
+        "profeți și didascali",
+        "Misionari călători care slujeau alături de clerul statornic."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt cele trei ipostaze ale Mântuitorului față de cult?",
+        "Practicant al cultului iudaic, reformator al lui și întemeietor al cultului nou."
+       ],
+       [
+        "Ce a grăbit despărțirea cultului creștin de cel iudaic și când a fost ruptura definitivă?",
+        "Viața comunităților din diaspora, prigoanele iudeilor și Sinodul Apostolic din 49–50. Ruptura definitivă: dărâmarea templului, în anul 70."
+       ],
+       [
+        "Care este cel mai mare câștig al epocii prigoanelor?",
+        "Cultul martirilor, temelia cultului sfinților."
+       ],
+       [
+        "Când se încheie evoluția cultului ortodox în formele esențiale?",
+        "Odată cu Sinodul al VII-lea Ecumenic (787); înainte de 1054 era alcătuit aproape ca azi."
+       ]
+      ],
+      "test": [
+       [
+        "Începutul cultului creștin se socotește:",
+        [
+         "Cina cea de Taină",
+         "ziua Cincizecimii",
+         "anul 313"
+        ],
+        1
+       ],
+       [
+        "Cel mai vechi locaș de cult creștin este socotit:",
+        [
+         "foișorul lui Solomon",
+         "foișorul Cinei din casa Mariei, mama lui Ioan Marcu",
+         "catacombele Romei"
+        ],
+        1
+       ],
+       [
+        "Liturghiile bizantine s-au născut din Liturghia:",
+        [
+         "Sf. Marcu",
+         "Sf. Iacov",
+         "Sf. Grigorie Dialogul"
+        ],
+        1
+       ],
+       [
+        "Ceasul I, Pavecernița și Miezonoptica se adaugă în:",
+        [
+         "secolele IV–V",
+         "epoca apostolică",
+         "secolul al IX-lea"
+        ],
+        0
+       ],
+       [
+        "Cultul icoanelor se fixează definitiv după sinodul din:",
+        [
+         "325",
+         "451",
+         "842–843"
+        ],
+        2
+       ]
+      ]
+     },
+     {
+      "titlu": "7. Trăsăturile cultului ortodox",
+      "intro": "Ce are slujba ortodoxă și nu are nimeni altcineva la fel? Șapte lucruri. Învață-le ca pe un portret: dacă le știi, poți spune oricui, în două minute, de ce cultul nostru arată așa.",
+      "retine": "Șapte trăsături: vechimea; caracterul sacrificial și ierarhic; uniformitatea și stabilitatea; bogăția și frumusețea formelor; caracterul eclesiologic (comunitar); simbolismul (epifanic și eshatologic); caracterul universal (cosmic). Ortodoxia se definește înainte de toate prin cultul ei.",
+      "ob": [
+       "să enumeri cele șapte trăsături",
+       "să spui, la fiecare, prin ce se deosebește de cultul catolic și de cel protestant",
+       "să explici de ce cultul are un rol de frunte în viața ortodoxă"
+      ],
+      "puncte": [
+       "1. Vechimea: cultul ortodox are o legătură neîntreruptă cu trecutul. Formele lui de temelie vin din Legea Veche, de la Mântuitorul și de la apostoli. Nu a inovat, ci a crescut pe linia tradiției, ca un arbore din sămânța sădită de Dumnezeu.",
+       "Un monument al Tradiției: în întregul lui, nu se deosebește mult de cultul primelor veacuri și poartă încă urmele vieții primilor creștini. Aceasta îl deosebește de cultul romano-catolic, care a inovat în elemente esențiale, și mai ales de cel protestant.",
+       "2. Caracterul sacrificial: cultul se întemeiază pe jertfa răscumpărătoare a Mântuitorului, făcută prezentă în chip nesângeros în jertfa euharistică a Sfintei Liturghii, jertfa Legii celei Noi.",
+       "Caracterul ierarhic: cultul se săvârșește prin ierarhia bisericească, în cele trei trepte, moștenitoare a preoției date apostolilor la Cină și la Cincizecime și transmise fără întrerupere prin hirotonie. Preoția este de neînlocuit, ca și la catolici.",
+       "Deosebirea de protestanți: aceștia nu primesc nici jertfa, nici preoția și deci nu au Liturghie; socotesc că omul ajunge la Dumnezeu numai prin rugăciune, direct, fără mijlocirea clerului.",
+       "3. Uniformitatea și stabilitatea: cultul are reguli precise și forme statornicite, aceleași pentru ortodocșii de pretutindeni: un limbaj comun al cinstirii lui Dumnezeu, chiar dacă limbile liturgice diferă.",
+       "Rodul uniformității: trăsătura este comună cu cultul catolic. La protestanți, în lipsa unui tipic, cultul se schimbă de la o comunitate la alta și de la o epocă la alta, ceea ce le fărâmițează unitatea. În Ortodoxie, același cult păstrează unitatea de credință dintre Bisericile autocefale.",
+       "4. Bogăția, varietatea și frumusețea: cultul ortodox se deosebește prin arta pusă în slujba lui și prin solemnitatea riturilor, care sunt expresia văzută a belșugului de simțire religioasă. Se văd mai ales la catedrale, în mănăstirile mari și în bisericile cu cler numeros.",
+       "Față de catolici, la acest punct: și cultul lor este bogat, dar se deosebește prin sculptura monumentală, prin misteriile (dramele liturgice) medievale, prin orgă și prin ceremonii mai noi, spectaculoase, ca procesiunile cu Sfânta Euharistie.",
+       "5. Caracterul eclesiologic (comunitar): cultul pune înainte rugăciunea obștii, care are în vedere nevoile întregii Biserici. Toți se simt una, peste deosebirile de vârstă, cultură, stare, neam, limbă sau rasă.",
+       "Mărturia textelor: „Domnului să ne rugăm”, „Tatăl nostru”, „Să zicem toți, din tot sufletul…”. Temeiul: „unde sunt doi sau trei adunați în numele Meu, acolo sunt și Eu în mijlocul lor” (Matei 18, 19–20).",
+       "6. Simbolismul: cultul ortodox se deosebește prin substanța lui teologică și prin simbolismul bogat. Imnele și rugăciunile spun simplu o întreagă teologie, iar riturile ridică mintea la fapte din istoria mântuirii și la realități din Biserica cerească.",
+       "Caracterul epifanic și eshatologic: slujbele nu sunt simple amintiri sau simboluri, ci lucrări tainice, teofanii, care ne fac să retrăim cu adevărat, mai ales la marile sărbători, evenimentele mântuirii. Totodată ne dau acces la Masa euharistică, adică la Împărăția Cerurilor, pe care o anticipează.",
+       "7. Caracterul universal (cosmic): rugăciunea ortodoxă cuprinde toată viața omului, dar și lucrurile și animalele gospodăriei și natura neînsuflețită. Vrea să reverse harul peste toată făptura. Acestui scop îi slujesc Ierurgiile, cea mai mare parte a Molitfelnicului.",
+       "Natura, părtașă la laudă: pilda cea mai grăitoare este marea rugăciune de sfințire a apei de la Bobotează, pusă pe seama Sf. Sofronie al Ierusalimului: soarele, luna, stelele, adâncurile și izvoarele Îl laudă pe Ziditor, împreună cu îngerii și cu oamenii.",
+       "Însemnătatea cultului: pentru cei mai mulți ortodocși, creștinismul se trăiește în bună parte prin formele de cult: botezul copiilor, cununia, spovedania și împărtășirea, cultul morților, marile sărbători.",
+       "Prin ce se definește fiecare confesiune: în Catolicism domină organizarea bisericească (unitatea cu papa); în Protestantism, cuvântul învățăturii și activitatea practică, morală; Ortodoxia se definește înainte de toate prin cultul ei, care este însăși Tradiția vie a Bisericii.",
+       "Bisericile necalcedoniene: toate aceste trăsături sunt comune și cultului lor, care a păstrat, chiar mai mult decât cel ortodox, caracteristici arhaice din primele patru-cinci veacuri."
+      ],
+      "termeni": [
+       [
+        "caracter sacrificial",
+        "Cultul se întemeiază pe jertfa lui Hristos, prezentă în Euharistie."
+       ],
+       [
+        "caracter ierarhic",
+        "Cultul se săvârșește prin cele trei trepte ale clerului."
+       ],
+       [
+        "uniformitate",
+        "Aceleași forme de cult pentru toți ortodocșii."
+       ],
+       [
+        "caracter eclesiologic",
+        "Cultul este rugăciunea obștii, nu a insului izolat."
+       ],
+       [
+        "caracter epifanic",
+        "Slujbele fac prezente evenimentele mântuirii; sunt teofanii."
+       ],
+       [
+        "caracter eshatologic",
+        "Cultul anticipează Împărăția Cerurilor."
+       ],
+       [
+        "caracter cosmic",
+        "Rugăciunea cuprinde și sfințește toată făptura."
+       ],
+       [
+        "teofanie",
+        "Arătare a lui Dumnezeu."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt cele șapte trăsături ale cultului ortodox?",
+        "Vechimea; caracterul sacrificial și ierarhic; uniformitatea și stabilitatea; bogăția, varietatea și frumusețea formelor; caracterul eclesiologic; simbolismul (epifanic și eshatologic); caracterul universal (cosmic)."
+       ],
+       [
+        "Ce trăsături are cultul ortodox în comun cu cel catolic și nu cu cel protestant?",
+        "Caracterul sacrificial și ierarhic, uniformitatea și stabilitatea, bogăția formelor externe."
+       ],
+       [
+        "Prin ce se definește fiecare dintre cele trei mari confesiuni?",
+        "Catolicismul prin organizarea bisericească, Protestantismul prin cuvântul învățăturii și activitatea morală, Ortodoxia prin cultul ei."
+       ]
+      ],
+      "test": [
+       [
+        "Rugăciunea de sfințire a apei de la Bobotează ilustrează caracterul:",
+        [
+         "ierarhic",
+         "cosmic",
+         "sacrificial"
+        ],
+        1
+       ],
+       [
+        "Lipsa unui tipic duce, la protestanți, la:",
+        [
+         "uniformitate",
+         "nestabilitate și fărâmițare",
+         "simbolism bogat"
+        ],
+        1
+       ],
+       [
+        "„Unde sunt doi sau trei adunați în numele Meu” întemeiază caracterul:",
+        [
+         "eclesiologic",
+         "eshatologic",
+         "sacrificial"
+        ],
+        0
+       ],
+       [
+        "Ortodoxia se definește înainte de toate prin:",
+        [
+         "organizare",
+         "predică",
+         "cult"
+        ],
+        2
+       ]
+      ]
      }
     ]
    }
@@ -5852,7 +6239,7 @@ window.PLATFORMA = {
    "grup": "Materia scrisă pe capitole",
    "puncte": [
     "Scrisă: Dogmatică, Morală, Istoria religiilor.",
-    "În lucru: Liturgică (scrise p. 23–92 din Braniște).",
+    "În lucru: Liturgică (scrise p. 23–125 din Braniște).",
     "De scris: Muzică (teoria glasurilor), Apologetică, Drept canonic, Pedagogie digitală.",
     "Nu se pot scrie până nu apar cursurile: Catehetică, Spiritualitate."
    ]
