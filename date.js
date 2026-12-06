@@ -2391,7 +2391,8 @@ window.PLATFORMA = {
    "lipseste": [
     "Lecturile pentru T10, T11 și T12",
     "Lista completă de pagini pentru examen",
-    "Modulele despre religia grecilor și despre temele T8–T9"
+    "Religia grecilor, paginile 305–309 și 318–334 (mitologia și ce urmează)",
+    "Modulele pentru temele T8–T9 (dharma, caste, stadiile vieții)"
    ],
    "resurse": [
     {
@@ -2427,7 +2428,7 @@ window.PLATFORMA = {
     "Fișa model are trei rubrici: A. idei principale; B. un aspect care mi-a atras atenția; C. observații din seminar."
    ],
    "materie": {
-    "sursa": "Cinci module despre India, alcătuite din rezumatul de test al lecturilor: Pr. Nicolae Achimescu, „India. Religie și filosofie” (introducerea, istoria, literatura sacră), Mircea Itu, „Cultură și civilizație indiană”, și Mircea Handoca, despre Mircea Eliade în India. Religia grecilor și temele despre dharma, caste și stadiile vieții nu sunt încă scrise.",
+    "sursa": "Modulele 1–5, despre India, sunt alcătuite din rezumatul de test al lecturilor (Achimescu, „India. Religie și filosofie”; M. Itu; M. Handoca). Modulele 6–10, despre religia grecilor, sunt scrise direct din Pr. Nicolae Achimescu, „Religii ale lumii antice”, paginile 282–291 și 294–304, anunțate pentru examen. Nu înlocuiesc cartea",
     "capitole": [
      {
       "titlu": "1. Orientul și Occidentul",
@@ -2923,6 +2924,534 @@ window.PLATFORMA = {
          "stagiul militar",
          "doctorat",
          "o catedră"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "6. Religia homerică: zeii",
+      "intro": "Iliada și Odiseea au fost numite „Biblia grecilor”. Din ele a ieșit un Olimp frumos ca o familie de nobili și la fel de pătimaș. Aici vezi și de ce frumusețea aceasta a slăbit evlavia.",
+      "retine": "Trăsătura religiei homerice este antropomorfismul: zei cu chip și patimi de om, nemuritori, dar niciodată numiți „sfinți” sau „puri”.",
+      "ob": [
+       "să așezi în timp pe Homer și pe Hesiod",
+       "să împarți zeii după originea lor",
+       "să explici antropomorfismul și urmările lui"
+      ],
+      "puncte": [
+       "Cadrul: trăsăturile religiei clasice sunt deja fixate în perioada miceniană. Secolul al XI-lea î.Hr. aduce mari schimbări; în artă domină motivele geometrice.",
+       "Homer: personalitatea perioadei geometrice, autorul Iliadei și Odiseei, „Biblia grecilor”. A trăit prin secolul al VIII-lea î.Hr. Contemporan cu el, Hesiod, cu „Theogonia” și „Munci și zile”.",
+       "Panteonul lui Homer: de o complexitate unică, adunat din Tracia, Creta, Pelopones și Asia Mică. Homer preia divinități deja formate, a căror origine se uitase, le dă nume noi și le face personaje ale unei drame divine. Astfel pune bazele teogoniei grecești.",
+       "Un sistem coerent: ierarhie limpede, zei legați prin rudenie, idee patriarhală, sub conducerea lui Zeus, „părintele” zeilor și al oamenilor. Locuiesc pe Olimp, cel mai înalt munte al Greciei (2918 m), în nordul Tesaliei, ca într-o cetate.",
+       "Zei de origine indo-europeană: Zeus, părintele cerului; Hestia, ocrotitoarea căminului; Eos, zeița zorilor; Dioscurii, gemenii Castor și Pollux.",
+       "Origine indo-europeană îndoielnică: Hera, Athena, Artemis, Demeter, Poseidon, Hefaistos, Hermes, Hades.",
+       "Origine clar neariană: Apollo-Helios, zeul soarelui și al vindecărilor; Afrodita, zeița iubirii senzuale; Dionysos, zeul vinului, venit din nord (Tracia) sau din est (Lidia, Frigia).",
+       "Origine neclară: zeii preolimpici, titanii cu Kronos, tatăl lui Zeus, și perechea primordială Uranos (cerul) și Geea (pământul).",
+       "Antropomorfismul: trăsătura de căpătâi a perioadei. Religia naturistă de dinainte devine treptat antropomorfică. Zeii primesc însușiri omenești idealizate, dar rămân nemuritori: trupuri mai fine și mai puternice, se mișcă ușor, apar și dispar, iar necazurile lor se sfârșesc mereu cu bine.",
+       "Judecata creștină: ideea ca omul să aibă un model la care să privească este bună și poate fi socotită o amintire a stării din Eden, când chipul Creatorului era idealul omului.",
+       "Reversul: antropomorfismul dus prea departe a slăbit evlavia. În spatele zeului frumos se ascundeau purtări nedemne. Hesiod spune că Nemesis, slujitoarea ordinii și întruchiparea răzbunării divine, era un „flagel” pentru muritori. Culmea antropomorfismului este Apollo, cu frumusețea lui desăvârșită.",
+       "Moralitatea zeilor: mediocră. Zeilor homerici nu li se spune niciodată „sfânt” (hagios) sau „pur” (hagnos). Poetul le arată gelozia, patimile, duplicitatea și iubirile din afara căsătoriei. Exemple: Apollo îi decimează pe greci din pricina lui Agamemnon, care ținea captiv pe cineva al lui Chryses; Poseidon îi urăște pe fenicieni din invidie, fiindcă sunt buni navigatori.",
+       "Zeii și societatea: viața zeilor oglindește viața aristocrației. Deosebirea dintre popor și nobili este socotită firească; trecerea dintr-o clasă în alta este „insolență” (hybris), care stârnește „răzbunarea” zeilor (nemesis).",
+       "Hesiod, altfel: la el viața zeilor are o tendință de moralizare. Se văd frământările unei societăți care merge spre democrație. Zeii îi pedepsesc pe asupritori și sunt aproape de cei săraci."
+      ],
+      "termeni": [
+       [
+        "antropomorfism",
+        "Înfățișarea zeilor cu chip, însușiri și patimi omenești."
+       ],
+       [
+        "hybris",
+        "„Insolența”, depășirea măsurii, care atrage răzbunarea zeilor."
+       ],
+       [
+        "nemesis",
+        "Răzbunarea divină; la Hesiod, zeița care păzește ordinea."
+       ],
+       [
+        "hagios / hagnos",
+        "„Sfânt” / „pur”: însușiri pe care zeii homerici nu le primesc niciodată."
+       ],
+       [
+        "Olimp",
+        "Muntele de 2918 m din nordul Tesaliei, locuința zeilor."
+       ]
+      ],
+      "intrebari": [
+       [
+        "De ce a slăbit antropomorfismul evlavia grecilor?",
+        "Pentru că în spatele unui zeu frumos se ascundeau purtări nedemne, uneori mai josnice decât ale oamenilor."
+       ],
+       [
+        "Cum se împart zeii după origine?",
+        "Indo-europeni (Zeus, Hestia, Eos, Dioscurii), îndoielnici (Hera, Athena, Artemis, Demeter, Poseidon, Hefaistos, Hermes, Hades), nearieni (Apollo, Afrodita, Dionysos) și cu obârșie neclară (titanii, Uranos și Geea)."
+       ],
+       [
+        "Prin ce se deosebește Hesiod de Homer în felul în care îi arată pe zei?",
+        "La Hesiod zeii sunt moralizați: îi pedepsesc pe asupritori și sunt aproape de popor; la Homer duc viața comodă a nobililor."
+       ]
+      ],
+      "test": [
+       [
+        "Homer a trăit prin secolul:",
+        [
+         "al XI-lea î.Hr.",
+         "al VIII-lea î.Hr.",
+         "al V-lea î.Hr."
+        ],
+        1
+       ],
+       [
+        "Zeu de origine clar neariană:",
+        [
+         "Dionysos",
+         "Zeus",
+         "Hestia"
+        ],
+        0
+       ],
+       [
+        "Zeilor homerici nu li se spune niciodată:",
+        [
+         "nemuritori",
+         "puternici",
+         "sfinți"
+        ],
+        2
+       ],
+       [
+        "„Munci și zile” este opera lui:",
+        [
+         "Hesiod",
+         "Homer",
+         "Eschil"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "7. Moira. Nașterea zeilor și a oamenilor",
+      "intro": "Deasupra lui Zeus mai este ceva: un fir tors la naștere, pe care nici el nu îl poate rupe. Iar lumea, pentru greci, nu a fost făcută din nimic de nimeni. Ține minte aceste două lucruri și ai cheia întregii religii grecești.",
+      "retine": "Moira este o lege impersonală, mai tare decât zeii. Iar zeii nu creează: materia a existat dintotdeauna și a fost doar modelată.",
+      "ob": [
+       "să explici ce este moira",
+       "să povestești teogonia lui Hesiod",
+       "să numești cele cinci neamuri de oameni"
+      ],
+      "puncte": [
+       "Moira: toți zeii homerici și toți oamenii poartă pecetea destinului (moira sau aisa). El hotărăște dacă o existență este muritoare sau nemuritoare și rânduiește binele și răul.",
+       "Câte sunt: Homer vorbește de mai multe moirai. Hesiod numește trei, fiice ale lui Zeus și ale lui Themis, personificarea ordinii stabilite de dreptatea divină. După alții sunt fiicele lui Nyx, Noaptea.",
+       "Ce este: nu este o divinitate și nu stă în puterea vreunui zeu. Este o forță ascunsă, o lege neînduplecată, care îi constrânge până la urmă și pe zei. Zeus însuși i se supune: nu îi poate scăpa de moarte pe Hector și pe Sarpedon.",
+       "De unde vine: ideea de destin este indo-europeană. La greci, ca la mulți indo-europeni, principiul impersonal este pus înaintea persoanei; în India se întâmplă ceva asemănător. Legăturile dintre cele două arii erau puternice în perioada geometrică.",
+       "Torcătoarele: în Odiseea destinele sunt „lucrate” de „torcătoare”, care țes soarta fiecăruia. În Iliada, Ahile îndură ce i-a tors aisa la naștere, iar moira îi toarce lui Hector, cu firul ei de in, moartea departe de părinți.",
+       "Nu există creație din nimic: la Homer niciun zeu nu este creator în sens propriu. Materia a existat dintotdeauna și a fost doar modelată. Un zeu plin de patimi, creând din nimic, ar fi dat o creație nedesăvârșită.",
+       "Proteus și Idothea: materia primordială se numește Proteus, zeul prefacerii necontenite. Ea este veche și venerabilă, amestec de elemente și izvor al tuturor ființelor. Capătă formă sub lucrarea providenței, numită Idothea, „zeița formei”. Demiurgul amestecă patru elemente: eterul, pământul, apa și aerul. Zeii și oamenii au aceeași natură.",
+       "Teogonia lui Hesiod: la început era Chaosul. Din el s-au născut Erebus (întunericul) și Nyx (Noaptea), iar din aceștia Eterul și Ziua. Tot din Chaos: Geea, Pământul-Mamă, și Eros, Dorința. Din Geea: Uranos, munții și Pontos, marea.",
+       "Titanii: din Uranos și Geea, doisprezece. Bărbați: Oceanul, Koeus, Hyperion, Iapet, Kronos. Femei: Theia, Rhea, Mnemosyne, Phoebe, Tethys, Themis.",
+       "Urmașii: din Ocean și Tethys, trei mii de fii, râurile, și trei mii de fiice. Din Hyperion și Theia: Helios, Selene și Eos. Din Kronos și Rhea: Hestia, Demeter, Hera, Hades, Poseidon și Zeus.",
+       "După Mircea Eliade: lumea și zeii au venit la existență printr-o sciziune de început, urmată de procreere. Zeii și oamenii au aceeași origine: oamenii sunt născuți din Pământ.",
+       "Cele cinci neamuri: de aur, de argint, de bronz, al eroilor și de fier.",
+       "Vârsta de aur: neam numai de bărbați, sub domnia lui Kronos. Trăiau ca zeii, fără griji, fără muncă, fără boală și bătrânețe; moartea le era ca un somn. Starea aceasta „paradisiacă”, cu corespondențe și în Vechiul Testament, se încheie cu biruința lui Zeus asupra lui Kronos.",
+       "Celelalte neamuri: cei de argint nu au vrut să aducă jertfe și au fost nimiciți de Zeus. Cei de bronz, sălbatici și războinici, s-au ucis între ei. Eroii s-au făcut vestiți la Teba și la Troia; unii au fost așezați în Insulele Fericiților, unde domnește Kronos. Despre neamul de fier Hesiod nu dă amănunte, dar se plânge că s-a născut în el.",
+       "Originea omului nu îi frământa pe greci. Îi interesa obârșia unui neam, a unui oraș, a unei dinastii. Mirmidonii se trăgeau din furnici, alții din frasini. După potop, Deucalion repopulează pământul cu „oasele mamei sale”, pietrele. După o tradiție târzie (secolul al IV-lea), Prometeu i-a plămădit pe oameni din argilă.",
+       "Pandora: Hesiod spune că Zeus le-a trimis oamenilor femeia, „frumoasa calamitate”, darul tuturor zeilor, o capcană fără ieșire."
+      ],
+      "termeni": [
+       [
+        "moira / aisa",
+        "Destinul primit la naștere, lege impersonală mai tare decât zeii."
+       ],
+       [
+        "Themis",
+        "Personificarea ordinii stabilite de dreptatea divină; mama moirelor la Hesiod."
+       ],
+       [
+        "Proteus",
+        "Materia primordială și zeul prefacerii ei necontenite."
+       ],
+       [
+        "Idothea",
+        "„Zeița formei”: providența care dă formă materiei."
+       ],
+       [
+        "Chaos",
+        "Începutul din care se nasc, la Hesiod, Erebus, Nyx, Geea și Eros."
+       ],
+       [
+        "Insulele Fericiților",
+        "Locul de la marginea pământului unde Zeus i-a așezat pe unii eroi."
+       ]
+      ],
+      "intrebari": [
+       [
+        "De ce nu este moira o divinitate?",
+        "Pentru că nu stă în puterea niciunui zeu: este o lege impersonală, care îi constrânge și pe zei, inclusiv pe Zeus."
+       ],
+       [
+        "De ce nu admit grecii creația din nimic?",
+        "Materia este veșnică și doar modelată; un zeu pătimaș care ar crea din nimic ar da o creație nedesăvârșită."
+       ],
+       [
+        "Care sunt cele cinci neamuri de oameni la Hesiod?",
+        "De aur, de argint, de bronz, al eroilor și de fier."
+       ]
+      ],
+      "test": [
+       [
+        "Zeus nu îi poate scăpa de moarte pe:",
+        [
+         "Hector și Sarpedon",
+         "Ahile și Aiax",
+         "Castor și Pollux"
+        ],
+        0
+       ],
+       [
+        "Titanii sunt în număr de:",
+        [
+         "șapte",
+         "doisprezece",
+         "trei mii"
+        ],
+        1
+       ],
+       [
+        "Vârsta de aur a fost sub domnia lui:",
+        [
+         "Zeus",
+         "Uranos",
+         "Kronos"
+        ],
+        2
+       ],
+       [
+        "După potop, pământul este repopulat de:",
+        [
+         "Deucalion",
+         "Prometeu",
+         "Proteus"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "8. Omul homeric, cultul și lumea de dincolo",
+      "intro": "Omul lui Homer este o frunză răscolită de vânt. Nu este făptura nimănui, nu are cui se ruga cu nădejde și știe că la capăt îl așteaptă o umbră fără memorie. Și totuși, din această tristețe grecii au scos bucuria de a trăi.",
+      "retine": "Religia homerică stă sub semnul pesimismului: viață scurtă, soartă hotărâtă, moarte fără răsplată. Înțeleptul trăiește deplin și nobil în prezent.",
+      "ob": [
+       "să explici cum vede Homer omul",
+       "să arăți de ce este pesimistă religia homerică",
+       "să descrii cultul și lumea de dincolo"
+      ],
+      "puncte": [
+       "Unitatea omului: la Homer viața, simțirea și cunoașterea nu sunt funcții despărțite, cum vor fi de la Platon încoace. Nu există indivizi izolați, ci membri ai unui neam; se poate vorbi de un „mare suflet” al clanului.",
+       "Nobilul homeric: se cunoaște după fericire și bunăstare. În Odiseea, fericirea regelui este o „binecuvântare” care se răsfrânge peste oameni, aștri, recolte, pomi, vite și pești.",
+       "Psyche: individualitatea aflată la temelia vieții omului. La moarte, omul este părăsit de psyche. Homer spune adesea „puterea” în loc de „om”: Herakles este „puterea herakliană”. Ahile este Peleide sau Aiakide, fiindcă poartă viața strămoșilor.",
+       "Cuvântul: ține de individualitate și poate fi binecuvântare sau blestem (are), fiindcă are parte de „forța de viață” (thymos). Manticul vede mai bine sensul și scopul (telos) lucrurilor și le poate influența.",
+       "Fapta: Homer nu are un cuvânt pentru „voință”. O faptă atârnă de psyche, de thymos și de renume sau onoare (kydos). Sfera în care se mișcă omul este moira lui.",
+       "Exemple: prezicătorul Melampus se retrage la Argos, fiindcă aisa lui era să locuiască acolo. Unii au o aisa scurtă, alții lungă. Agamemnon îi face reproșuri lui Calchas, prezicătorul din Micene care a prevestit că Troia va cădea după zece ani și numai cu ajutorul lui Ahile.",
+       "Pesimismul: existența omului este trecătoare și plină de suferință. În Iliada omul este asemănat cu „frunzele răscolite de vânt în țărână”.",
+       "Moartea: nici stingere deplină, nici început al unei vieți mai fericite. Este o post-existență micșorată și umilită în întunericul Hadesului, printre umbre palide (eidola), fără putere și fără memorie, despărțite de diafragmă (phren). Binele și răul nu sunt răsplătite acolo.",
+       "De ce pesimism, după Eliade: grecul știe că nu este „creatura” unui zeu, deci nu poate nădăjdui la o comuniune cu zeii prin rugăciune. Și știe că viața și clipa morții îi sunt hotărâte de moira încă de la naștere.",
+       "Arete și hybris: zeii nu pedepsesc fără motiv pe cel care nu își depășește limitele. Dar idealul omului este „desăvârșirea” (arete), care poate trezi „insolența” (hybris). Aiax s-a lăudat că va scăpa de moarte în ciuda zeilor și a fost zdrobit de Poseidon. Hybris îl orbește pe om și îi grăbește sfârșitul.",
+       "Înțeleptul homeric: știe că viața este scurtă și fragilă și se bucură de ce îi dă prezentul: tinerețe, sănătate, prilejuri de a-și arăta virtutea. Modelul este a trăi deplin, dar nobil, în prezent.",
+       "Valoarea religioasă a prezentului (Eliade): „bucuria de a trăi” a grecilor nu este o plăcere profană, ci fericirea de a exista și de a lua parte la măreția lumii. O sacralizare asemănătoare a vieții obișnuite se vede în China și Japonia mileniului I d.Hr.",
+       "Cultul: se săvârșește mai ales în aer liber sau în păduri; templele doar adăpostesc statuile zeilor. Cuprinde jertfe, libații și purificări. Se jertfeau mai ales boi, berbeci și capre.",
+       "Slujitorii: preoții (hiereis), care săvârșeau actele de cult, și manticii (manteis), care tălmăceau mai ales zborul păsărilor și visele. Evlavia era mică, probabil și din pricina antropomorfismului, care a dus în bună parte la declinul religiei grecești.",
+       "Jertfe pentru morți: la rugul lui Patrocle, Ahile varsă vin pe pământ, iar Patrocle „se bucură”, deși este în Hades.",
+       "Unde este Hadesul: după Iliada, sub pământ, în împărăția lui Hades și a Persefonei; după Odiseea, în apus, la marginea oceanului. În cântul al XI-lea locul se numește Nekyia.",
+       "Jertfa lui Odiseu: sapă noaptea o groapă și aduce morților lapte cu miere, vin, apă și arpacaș. Făgăduiește că, ajuns în Ithaka, va jertfi o junincă, iar lui Tiresias, prezicătorul din Teba, un țap negru.",
+       "Fără răsplată morală: poemele nu vorbesc de răsplăți sau pedepse. Numai trei sunt chinuiți: Sisif, regele Corintului, care a dat în vileag răpirea Aeginei de către Zeus; Tantalos, care a trădat tainele zeilor sau le-a dat muritorilor ambrozie furată; Titios, gigantul din Eubeea, care a vrut să o necinstească pe Leto. Unii socotesc pasajul o interpolare.",
+       "Câmpiile Elizee: singurul loc al fericirii de după moarte, la marginea pământului. Menelau ajunge acolo nu pentru vreo vrednicie, ci fiindcă era soțul Elenei, deci ginerele lui Zeus."
+      ],
+      "termeni": [
+       [
+        "psyche",
+        "Individualitatea omului, care îl părăsește la moarte."
+       ],
+       [
+        "thymos",
+        "„Forța de viață” prezentă în om și în cuvântul lui."
+       ],
+       [
+        "kydos",
+        "Renumele, onoarea."
+       ],
+       [
+        "arete",
+        "„Desăvârșirea”, idealul omului homeric."
+       ],
+       [
+        "eidola",
+        "Umbrele palide din Hades, fără putere și fără memorie."
+       ],
+       [
+        "Nekyia",
+        "Numele lumii morților în cântul al XI-lea al Odiseei."
+       ],
+       [
+        "manteis",
+        "Ghicitorii care tălmăcesc zborul păsărilor și visele."
+       ]
+      ],
+      "intrebari": [
+       [
+        "De ce este pesimistă religia homerică?",
+        "Omul nu este creatura unui zeu, deci nu poate nădăjdui la comuniune; viața și moartea îi sunt hotărâte de moira; moartea este o post-existență umilită, fără răsplată."
+       ],
+       [
+        "Care este idealul înțeleptului homeric?",
+        "Să trăiască deplin, dar nobil, în prezent, știind că viața este scurtă și fragilă."
+       ],
+       [
+        "Cine sunt cei trei chinuiți din Hades și de ce?",
+        "Sisif (a dat în vileag răpirea Aeginei), Tantalos (a trădat tainele zeilor sau a furat ambrozie) și Titios (a vrut să o necinstească pe Leto)."
+       ]
+      ],
+      "test": [
+       [
+        "Homer aseamănă omul cu:",
+        [
+         "frunzele răscolite de vânt",
+         "valurile mării",
+         "stelele cerului"
+        ],
+        0
+       ],
+       [
+        "Aiax a fost zdrobit de:",
+        [
+         "Zeus",
+         "Poseidon",
+         "Apollo"
+        ],
+        1
+       ],
+       [
+        "Menelau ajunge în Câmpiile Elizee pentru că:",
+        [
+         "a fost drept",
+         "a murit în luptă",
+         "era ginerele lui Zeus"
+        ],
+        2
+       ],
+       [
+        "Templele, la Homer, au rostul:",
+        [
+         "de a păstra statuile zeilor",
+         "de a aduna poporul",
+         "de a ține jertfele"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "9. Zeii perioadei arhaice și clasice",
+      "intro": "Nouă zei mari, fiecare cu o lume a lui. Nu îi învăța ca pe o listă: ține minte ce a văzut Eliade în fiecare, fiindcă asta se cere și asta rămâne.",
+      "retine": "Homer a unificat credințele grecilor: vechile zeități htoniene devin uraniene, iar zeii mari adună în ei zeități locale. Zeus este stăpânul lumii, dar nu creatorul ei.",
+      "ob": [
+       "să dai, pentru fiecare zeu mare, domeniul, epitetele și simbolul",
+       "să redai interpretările lui Mircea Eliade"
+      ],
+      "puncte": [
+       "Rolul lui Homer: a unificat credințele grecilor, foarte felurite după regiune. Vechile divinități, adesea htoniene, devin uraniene și cuprind uneori mai multe zeități locale, cinstite sub nume diferite.",
+       "Zeus: numele vine de la div, „a străluci”. Zeitate uraniană indo-europeană: întâi cerul, apoi zeul cerului. Stăpân al norilor, ploii, zăpezii, tunetului și fulgerului, înfățișat cu fulgerul în mână. Epitete: Ombrios și Hyettios („cel ploios”), Urios („cel ce trimite vânturi prielnice”), Bronton („cel ce tună”), Astrapios („cel ce trăsnește”).",
+       "Zeus, mai mult decât cerul: după Eliade, adună atributele unui adevărat zeu suveran indo-european, „părintele zeilor și al oamenilor” (Iliada I, 544). Eschil, în „Heliadele”, îl numește eterul, pământul, cerul, „cel mai presus de toate”.",
+       "Zeus și viața oamenilor: Chthonios, invocat la începutul muncilor agricole; Ktesios, ocrotitorul casei și al belșugului; Polieus, apărătorul cetății; Catharsios, patronul purificării; zeu al divinației la Dodona, în Epir. Nu este creatorul lumii, lucru care îl deosebește de vedicul Dyaus, dar este stăpânul zeilor și al universului. Statuia lui de fildeș, făcută de Phidias, este descrisă de Strabon (Geografia VIII, 3, 30): așezat, aproape atinge tavanul templului.",
+       "Hera: soția și sora lui Zeus, la început zeița Argosului. Wilamowitz îi explică numele ca feminin al lui heros, cu sensul de despoina, „Stăpâna noastră”. Ocrotitoarea căsătoriei și a femeilor măritate, dar și zeitate a fecundității universale. Împarte tronul, nu și puterea; geloasă și răzbunătoare. Hera Akraia: ocrotitoarea înălțimilor, cinstită într-un templu din Corint. În Antichitatea târzie rămâne o personificare a atmosferei.",
+       "Athena: născută din capul lui Zeus, în armură. Epitete războinice: Promachos, Sthenias, Areia. Poartă coif, lance și egida cu chipul Medusei. Luptă cu giganții și ține cu grecii la Troia.",
+       "Athena și Atena: în disputa cu Poseidon pentru Attica, el dăruiește calul, ea măslinul, și câștigă. Este sfătuitoarea areopagului, ocrotitoarea statului, a artelor, literaturii, agriculturii și meșteșugurilor. Homer o numește glaukopis, „cea cu ochi de bufniță”; bufnița rămâne simbolul înțelepciunii.",
+       "Athena la Eliade: atributul ei este metis, inteligența practică. Este „politehniciană”: îl învață pe fierar să facă brăzdarul, îmblânzește caii, inventează zăbala și carul. Ea arată originea divină a meseriilor care cer inteligență, iscusință și stăpânire de sine. De aceea devine, la filosofi, simbolul științei divine și al înțelepciunii omenești.",
+       "Apollo: la început zeu pastoral, cum a rămas în Arcadia și Licaonia. Apoi zeu temut, care trimite molime și săgeți aducătoare de moarte; zeu vindecător, tatăl lui Asclepios; zeu al profeției, cu oracolul de la Delphi; zeu al muzicii, poeziei și artelor, înconjurat de muze pe Parnas; ocrotitor al navigatorilor și al orașelor noi; zeu al luminii (Phoebus), identificat cu Soarele.",
+       "Cultul lui Apollo: centre la Delphi, Delos, Claros, Patara. A fost preluat de etrusci și de romani, care au instituit Ludi Apollinares; a fost mult cinstit sub Octavian Augustus.",
+       "Artemis: numele, atestat în Lydia ca Artimis, îi arată originea orientală. „Stăpâna animalelor” (potnia theron); la Homer Agrotera, la Eschil „Doamna munților sălbatici”. Vânează noaptea; leul și ursul sunt animalele ei. Este singura îndreptățită să rânduiască vânătoarea: un simbol timpuriu al echilibrului naturii.",
+       "Artemis, zeița fecioară: grecii vedeau în fecioria ei răceală față de dragoste. La Euripide își arată ura față de Afrodita. După Eliade, a preluat de timpuriu însușirile zeițelor-mame, fără să-și piardă trăsăturile vechi. Guvernează sacralitatea vieții sălbatice, care cunoaște fertilitatea și maternitatea, dar nu dragostea și căsătoria: de aici paradoxul castitate–maternitate.",
+       "Hermes: fiul lui Zeus și al Maiei, născut într-o peșteră de pe muntele Cyllene, în Arcadia. Poate la origine ocrotitor al păstorilor nomazi. Stăpânul drumurilor, călăuza turmelor, patronul hoților, curierul zeilor, zeul negustorilor, descoperitorul elocvenței, patronul jocurilor și al școlilor, inventatorul lirei, făcută dintr-o carapace de broască țestoasă. Cinstit și ca zeu falic; poate și zeu al vântului.",
+       "Hermes, călăuza sufletelor (psychopompos): după Eliade, legătura se explică prin iscusința lui, prin puterea de a se face nevăzut și de a ajunge oriunde într-o clipă. În epoca elenistică devine stăpânul gnozei și al magiei. Asimilat cu Thoth și cu Mercurius, rămâne actual ca Hermes Trismegistul, prin alchimie și hermetism, până în secolul al XVII-lea.",
+       "Hefaistos: fiul lui Zeus și al Herei, zeul focului, cu reședința în Etna, unde ucenicii lui, ciclopii, lucrează metalele. Făurește tronul de aur al Herei, armele lui Ahile, fulgerele lui Zeus, colierul Harmoniei. Ajută la nașterea Athenei, modelează trupul Pandorei și îl țintuiește pe Prometeu de Caucaz. „Zeu inginer”, stăpân al focului în trei chipuri: htonic (vulcanii), tehnic (prelucrarea metalelor) și atmosferic (fulgerele).",
+       "Afrodita: soția lui Hefaistos sau, după altă variantă, a lui Ares. Zeița iubirii senzuale, asemenea lui Iștar și Astartei. Numele vine de la „spumă” (aphros). Ocrotitoarea curtezanelor și a dragostei pătimașe, dar și idealul frumuseții feminine: statuia din Knidos, cu copii la Vatican și München, și Venus din Milo, la Luvru.",
+       "Cultul Afroditei: scade după perioada clasică și renaște în cea elenistică. La Corint, într-un templu pe o stâncă de 575 m, era slujită de 1000 de hierodule, care practicau prostituția sacră: semn al originii orientale. Templul Afroditei Pandemos din Attica a fost ridicat din impozitele caselor de toleranță înființate de Solon în 594 î.Hr.",
+       "Poseidon: zeu vechi, care și-a pierdut suveranitatea de la început; la Pylos, în perioada aheeană, stătea mai sus decât Zeus. Întâi zeu al câmpiei și ocrotitor al cailor, înfățișat ca un cal sau taur; Wilamowitz îi tălmăcește numele „soțul Pământului”. Apoi numai zeu al mării: palat de aur pe fundul oceanului și trident. Templele lui stau pe istmuri și promontorii; sanctuarul principal este la Mykale. Epitete: Genethlios („zămislitorul”) și Asphaleios („neclintitul”).",
+       "Alți zei: Dionysos și Demeter țin de misterele de la Eleusis. Ares, zeul războiului, iubește lupta de dragul ei, spre deosebire de Athena. Hades stăpânește morții cu Persefona și se mai numește Pluton, de la ploutos, „bogăție”. Mai sunt Helios, Boreas, Hestia, Pan, Asclepios și Eros.",
+       "Zeități mărunte: eriniile sau eumenidele, la romani furiile, genii răzbunătoare; nimfele, cu darul profeției, genii ocrotitoare; satirii sau silenii, la romani faunii, genii ale câmpului și pădurii."
+      ],
+      "termeni": [
+       [
+        "htonian / uranian",
+        "Legat de pământ și adâncuri / legat de cer."
+       ],
+       [
+        "metis",
+        "Inteligența practică, atributul Athenei."
+       ],
+       [
+        "glaukopis",
+        "„Cea cu ochi de bufniță”: epitetul Athenei la Homer."
+       ],
+       [
+        "potnia theron",
+        "„Stăpâna animalelor”: Artemis."
+       ],
+       [
+        "psychopompos",
+        "Călăuza sufletelor spre lumea morților: Hermes."
+       ],
+       [
+        "Hermes Trismegistul",
+        "Hermes asimilat cu Thoth, patron al alchimiei și al hermetismului."
+       ],
+       [
+        "hierodule",
+        "Slujitoarele templului Afroditei din Corint."
+       ],
+       [
+        "Pluton",
+        "Alt nume al lui Hades, de la ploutos, „bogăție”."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Prin ce se deosebește Zeus de vedicul Dyaus?",
+        "Zeus nu este creatorul lumii, al vieții și al omului, deși este stăpânul necontestat al zeilor și al universului."
+       ],
+       [
+        "Ce vede Eliade în Athena?",
+        "Patroana inteligenței practice (metis), „politehniciană”, care arată originea divină a meseriilor; de aceea devine simbolul științei și al înțelepciunii."
+       ],
+       [
+        "De ce este Hermes călăuza sufletelor?",
+        "Pentru că se orientează în întuneric, umblă cu iuțeala fulgerului și se poate face văzut și nevăzut."
+       ]
+      ],
+      "test": [
+       [
+        "Athena câștigă Attica dăruind:",
+        [
+         "calul",
+         "măslinul",
+         "vița-de-vie"
+        ],
+        1
+       ],
+       [
+        "Oracolul cel mai vestit al lui Apollo era la:",
+        [
+         "Delphi",
+         "Dodona",
+         "Mykale"
+        ],
+        0
+       ],
+       [
+        "Cele trei chipuri ale focului țin de:",
+        [
+         "Hermes",
+         "Ares",
+         "Hefaistos"
+        ],
+        2
+       ],
+       [
+        "La Pylos, în perioada aheeană, mai sus decât Zeus stătea:",
+        [
+         "Poseidon",
+         "Apollo",
+         "Hades"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "10. Eroii",
+      "intro": "Între zei și oameni, grecii au pus eroii: născuți ciudat, morți năprasnic și mai puternici după moarte decât în viață. De la mormintele lor au pornit jocurile olimpice.",
+      "retine": "Eroul nu este nemuritor, dar lucrează și după moarte: mormântul lui apără cetatea, iar numele lui rămâne.",
+      "ob": [
+       "să definești eroul și semizeul",
+       "să enumeri trăsăturile eroilor după Eliade",
+       "să explici cultul lor și originea jocurilor"
+      ],
+      "puncte": [
+       "Cultul eroilor: începe în secolele VII–VI î.Hr. Eroii (heroes) sunt fie oameni „îndumnezeiți”, fie zei decăzuți, născuți dintr-un zeu și o pământeancă sau dintr-un muritor și o zeiță. Fiindcă au parte de natura divină, li se spune și „semizei” (hemitheos).",
+       "Naștere și copilărie neobișnuite: „dublă paternitate” (Herakles din Zeus și Amfitrion, Teseu din Poseidon și Egeu); naștere în afara regulilor (Aegysthos, din incestul lui Thyestes cu fiica sa); părăsiți la naștere (Perseu, Rhesos) și alăptați de animale (Paris de o ursoaică, Aegysthos de o capră).",
+       "Creativitatea eroilor (Eliade): întemeiază instituții: legile cetății, regulile vieții urbane, monogamia, cântecul, scrisul, tactica. Sunt fondatori de cetăți și de colonii și instauratori ai jocurilor sportive. De aceea atleții vestiți trec în rândul eroilor.",
+       "Moartea eroilor: cei mai mulți mor năprasnic, în război sau prin trădare: Agamemnon ucis de Clitemnestra, Laios de Oedip. Moartea le întărește condiția supraomenească.",
+       "Activi după moarte: mormântul eroului devine heroon, centru de cult. Relicvele lui au puteri și lucrează ca talismane pentru cetate: scheletul lung de șapte coți al lui Oreste, dobândit de spartani; osemintele lui Teseu, aduse la Atena.",
+       "Ocrotitor al cetății: eroul o apără de invazii, de molime și de alte nenorociri. Plutarh îl arată pe Teseu la Maraton, în fruntea atenienilor.",
+       "Nemurirea numelui: eroul are o „nemurire” spirituală, gloria. Devine model pentru cei care vor să rămână în amintirea oamenilor: regii Spartei, luptătorii căzuți la Maraton.",
+       "Însușiri contradictorii: eroii sunt și „buni”, și „răi”. Au forță, frumusețe și spirit de jertfă (Prometeu), dar și trăsături monstruoase: statură uriașă (Heracle, Ahile, Oreste), androginie (Cecrops), schimbarea sexului (Tiresias), travestire (Heracle); adesea sunt șchiopi sau orbi.",
+       "Jertfele: se aduc noaptea sau spre apus. Sângele potolește setea eroului, iar carnea se arde, nu se mănâncă. Jertfele nesângeroase (choai) sunt din apă, lapte, miere, ulei și vin.",
+       "Jocurile: la înmormântarea lui Patrocle și a lui Oedip au fost alergări de care, box, lupte, alergări, lupta cu lancea, aruncarea discului, tragerea cu arcul și aruncarea suliței. Marile jocuri panelenice, olimpice, pithice, nemeice și istmice, își au originea în aceste întreceri, chiar dacă mai târziu s-au ținut în cinstea zeilor mari."
+      ],
+      "termeni": [
+       [
+        "heros / hemitheos",
+        "Erou / semizeu: cel care are parte de natura divină."
+       ],
+       [
+        "heroon",
+        "Mormântul eroului, devenit centru de cult."
+       ],
+       [
+        "choai",
+        "Jertfe nesângeroase: apă, lapte, miere, ulei, vin."
+       ],
+       [
+        "jocurile panelenice",
+        "Olimpice, pithice, nemeice și istmice, născute din întrecerile de la înmormântarea eroilor."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce îi deosebește pe eroi de oameni și de zei?",
+        "Nu sunt nemuritori ca zeii, dar au parte de natura divină și rămân activi după moarte, prin relicvele lor."
+       ],
+       [
+        "Ce întemeiază eroii, după Eliade?",
+        "Legile cetății, viața urbană, monogamia, cântecul, scrisul, tactica, cetăți, colonii și jocurile sportive."
+       ],
+       [
+        "De unde vin jocurile olimpice?",
+        "Din întrecerile ținute la înmormântarea unui erou."
+       ]
+      ],
+      "test": [
+       [
+        "Mormântul eroului se numește:",
+        [
+         "heroon",
+         "temenos",
+         "agora"
+        ],
+        0
+       ],
+       [
+        "Scheletul lui Oreste a fost dobândit de:",
+        [
+         "atenieni",
+         "spartani",
+         "tebani"
+        ],
+        1
+       ],
+       [
+        "Paris a fost hrănit de:",
+        [
+         "o capră",
+         "o lupoaică",
+         "o ursoaică"
+        ],
+        2
+       ],
+       [
+        "Carnea jertfei pentru erou:",
+        [
+         "se arde",
+         "se mănâncă în comun",
+         "se dă preoților"
         ],
         0
        ]
@@ -3630,8 +4159,8 @@ window.PLATFORMA = {
   {
    "grup": "Materia scrisă pe capitole",
    "puncte": [
-    "Scrisă: Dogmatică, Morală, Istoria religiilor (partea despre India).",
-    "De scris: Istoria religiilor (religia grecilor; dharma, caste, stadiile vieții), Liturgică, Muzică (teoria glasurilor), Apologetică, Drept canonic, Pedagogie digitală.",
+    "Scrisă: Dogmatică, Morală, Istoria religiilor (India și religia grecilor până la pagina 304).",
+    "De scris: Istoria religiilor (paginile 305–309 și 318–334; dharma, caste, stadiile vieții), Liturgică, Muzică (teoria glasurilor), Apologetică, Drept canonic, Pedagogie digitală.",
     "Nu se pot scrie până nu apar cursurile: Catehetică, Spiritualitate."
    ]
   }
