@@ -4673,7 +4673,7 @@ window.PLATFORMA = {
    "lipseste": [
     "Capitolele de examen din Braniște",
     "Foundoulis, volumul 3",
-    "Modulele pentru capitolele de după primul (izvoarele, cultul, clerul, calendarul și anul bisericesc)"
+    "Modulele pentru părțile următoare: cultul, clerul, calendarul și anul bisericesc"
    ],
    "resurse": [
     {
@@ -4875,7 +4875,7 @@ window.PLATFORMA = {
     ]
    },
    "materie": {
-    "sursa": "Module scrise direct din Pr. Prof. Ene Braniște, „Liturgica generală”, volumul I, capitol cu capitol, în ordinea temelor de seminar. Deocamdată este scris capitolul I (p. 23–32). Nu înlocuiesc manualul.",
+    "sursa": "Module scrise direct din Pr. Prof. Ene Braniște, „Liturgica generală”, volumul I, capitol cu capitol, în ordinea temelor de seminar. Deocamdată sunt scrise capitolele I–V din partea întâi (p. 23–66). Nu înlocuiesc manualul.",
     "capitole": [
      {
       "titlu": "1. Liturgica, disciplină teologică",
@@ -4997,6 +4997,147 @@ window.PLATFORMA = {
          "Muntenia și Oltenia",
          "Moldova",
          "Transilvania"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "2. Izvoarele Liturgicii și literatura liturgică",
+      "intro": "De unde știm cum se slujea acum o mie șase sute de ani? Dintr-o descriere a unui martir, din jurnalul unei pelerine din Spania, din tâlcuirile unor episcopi. Capitolul pare o listă de nume; citește-l ca pe un arbore al celor care au iubit slujba înaintea ta.",
+      "retine": "Izvoarele sunt directe (cărțile de slujbă, rânduielile bisericești, tâlcuirile, tradiția nescrisă, monumentele) și indirecte (Scriptura, Părinții, regulile monahale, canoanele). Linia mare a tâlcuitorilor: Sf. Chiril al Ierusalimului, Sf. Dionisie, Sf. Maxim, Sf. Gherman, Sf. Nicolae Cabasila, Sf. Simeon al Tesalonicului.",
+      "ob": [
+       "să deosebești izvoarele directe de cele indirecte, cu exemple",
+       "să numești principalele scrieri liturgice pe epoci",
+       "să numești marii tâlcuitori bizantini și liturgiștii români"
+      ],
+      "puncte": [
+       "Două feluri de izvoare: directe (nemijlocite) și indirecte (mijlocite).",
+       "Izvoarele directe: scrieri care urmăresc anume să arate rânduiala, istoria sau tâlcuirea cultului.",
+       "a) Cărțile de slujbă: edițiile de azi dau rânduiala de acum; edițiile vechi și manuscrisele arată schimbările din trecut și sunt izvorul de căpetenie pentru istoria cultului. Cele mai însemnate au fost tipărite în colecții mai ales în Apus, din secolul al XVI-lea, pentru polemică între confesiuni și pentru studiu, nu pentru slujbă.",
+       "b) Rânduielile bisericești și scrierile patristice, bizantine, neogrecești și slave închinate în întregime cultului, între care multe tâlcuiri liturgice. Li se adaugă rânduielile locale ale unor patriarhi, ca Diataxa Patriarhului Filotei (secolul al XIV-lea).",
+       "c) Tradiția nescrisă: practica veche și generală a Bisericii, cu rituri și datini netrecute în cărți, dar întărite prin folosire îndelungată; mai ales la slujbele pentru morți și la cele arhierești.",
+       "d) Monumentele arheologice: resturi de biserici vechi, obiecte liturgice, inscripții, pietre funerare, picturi.",
+       "Izvoarele indirecte: scrieri care nu au ca scop cultul, dar cuprind, în treacăt, rugăciuni, aluzii sau știri despre el.",
+       "a) Sfânta Scriptură: din Vechiul Testament mai ales Leviticul, Numerii și Psaltirea; din Noul Testament mai ales Faptele Apostolilor, I Corinteni și Apocalipsa. Pentru tâlcuirea cultului este însemnată Epistola către Evrei.",
+       "b) Scrierile Sfinților Părinți și ale scriitorilor bisericești care ating chestiuni de cult.",
+       "c) Rânduielile vieții monahale: regulile Sf. Pahomie cel Mare, ale Sf. Vasile cel Mare (Regulile mari și mici), ale Sf. Ioan Casian și Sf. Benedict de Nursia (organizatorii monahismului apusean), ale Sf. Teodor Studitul și Sf. Atanasie Athonitul. Tot pe astfel de reguli stă Tipicul cel Mare, pus sub numele Sf. Sava (secolele V–VI).",
+       "d) Canoanele Sfinților Apostoli, ale Sfinților Părinți și ale sinoadelor: de pildă cele mai multe canoane de la Laodiceea (secolul al IV-lea) și o parte din cele ale Sinodului Quinisext sau Trulan (692). Li se adaugă hotărârile sinoadelor endemice de la Constantinopol, ale patriarhilor răsăriteni și pastoralele chiriarhale.",
+       "Primele trei veacuri: din pricina prigoanelor nu există nicio expunere sistematică a cultului, doar știri răzlețe, scrise cu scop misionar sau apologetic.",
+       "Scrierile vechi: Didahia celor 12 Apostoli (cap. 9–10) dă formule euharistice de la sfârșitul veacului I, când Euharistia era unită cu agapele. Sf. Clement Romanul, Epistola către Corinteni (cap. 59–60). Sf. Iustin Martirul, Apologia I (cap. 65–67): cea mai veche și mai completă schiță a Liturghiei din primele trei veacuri.",
+       "Tertulian, Origen și Sf. Ciprian: mențiuni scurte, mai ales în tratatele lor despre Rugăciunea domnească; de la Tertulian și „Despre Botez”.",
+       "Rânduielile bisericești: scrieri anonime, puse pe seama Mântuitorului sau a Apostolilor. Cele mai de seamă: Tradiția Apostolică a Sf. Ipolit (Rânduiala bisericească egipteană), Constituțiile Apostolice (mai ales cartea a VIII-a) și Testamentul Domnului nostru Iisus Hristos, de origine siriacă. Mai puțin însemnate: Didascalia Apostolilor, Canoanele lui Ipolit. Redactate în secolele IV–V, prelucrează material mult mai vechi.",
+       "Epoca patristică (secolele IV–VIII): abia acum, în libertate, apar scrieri numai liturgice și primele cărți de slujbă, ca Evhologhiul lui Serapion de Thmuis, din Egipt, contemporan cu Sf. Atanasie.",
+       "Catehezele mistagogice: explică neofiților și candidaților la Botez cele trei Taine ale inițierii: Botezul, Mirungerea și Euharistia. În Răsărit: Sf. Chiril al Ierusalimului (†386), cu cele cinci Cateheze mistagogice; Teodor de Mopsuestia (†428), Omiliile catehetice; Sf. Ioan Gură de Aur.",
+       "Cotitura: de la sfârșitul secolului al V-lea, odată cu dispariția catehumenatului, tâlcuirile catehetice fac loc celor teologice, de înaltă speculație, pentru creștinii înaintați. Tâlcuirea Liturghiei ia o direcție alegorico-mistică.",
+       "Sf. Dionisie Areopagitul (†c. 500), „Despre ierarhia bisericească”: prima tâlcuire de acest fel; slujirea ierarhiei bisericești este o copie pământească a cultului ierarhiei cerești.",
+       "Școala bizantină: Sf. Maxim Mărturisitorul (†662), Mistagogia; Sf. Gherman al Constantinopolului (†740), Descrierea bisericii și contemplație mistică; Sf. Teodor Studitul (†826), Explicarea Liturghiei Darurilor mai înainte sfințite.",
+       "În Apus, în epoca patristică: Sf. Ambrozie al Milanului (†397), De mysteriis, și scrierea De sacramentis, atribuită tot lui. Episcopul Gherman al Parisului (secolul al VI-lea) explică Liturghia galicană; Isidor de Sevilla (†636), De ecclesiasticis officiis, pe cea spaniolă.",
+       "Pelerina Egeria: Peregrinatio ad loca sancta, de la sfârșitul secolului al IV-lea, cu amănunte bogate despre slujbele de la Ierusalim. Alți pelerini: anonimul din Bordeaux (333), Arculf (670), Willibald (720).",
+       "Bisericile Vechi-Orientale: Iacob de Edessa (†708) și Dionisie Bar Salibi (†1171) la sirienii de apus; Narsai (†506) și alții la sirienii de răsărit; Chosrov (†972) și Nerses de Lampron (†1198) la armeni.",
+       "Răsăritul după epoca patristică: Teodor al Andidelor (secolele XI–XII), cu o tâlcuire a Liturghiei; un comentariu pus pe seama Sf. Sofronie al Ierusalimului, de fapt din secolele XI–XII; descrierile ceremoniilor de la Curte ale lui Constantin Porfirogenetul (secolul al X-lea) și Gheorghios Codinos (secolul al XV-lea).",
+       "Tesalonicul: înainte de 1453, centrul literaturii liturgice se mută aici. Sf. Nicolae Cabasila (†1391), Tâlcuirea dumnezeieștii Liturghii: cea mai izbutită tâlcuire de tip teologic-speculativ, cu greutatea pe învățătura de credință, nu pe alegorie; se întregește cu „Despre viața în Hristos”.",
+       "Sf. Simeon al Tesalonicului (†1429): descrie și explică simbolismul locașului și rânduiala slujbelor. Este ultimul mare comentator original al Liturghiei bizantine; alături de Sf. Gherman și de Cabasila, cel mai mult imitat.",
+       "Apusul medieval: Amalarius de Metz (secolul al IX-lea) dă o direcție nouă, combătută de Florus și Agobard de Lyon. Raban Maurul (†856), De institutione clericorum. Walafried Strabo (†849): prima încercare de a studia riturile în dezvoltarea lor istorică.",
+       "Reforma lui Grigorie al VII-lea (secolul al XI-lea): impune ritul Romei întregii lumi catolice; o sprijină Micrologus al lui Bertold din Constanța. Scolasticii: Toma din Aquino, Albert cel Mare. Wilhelm Durandus (†1296), Rationale divinorum officiorum; papa Inocențiu al III-lea; Radulf de Rivo (†1403), ultimul mare liturgist apusean medieval.",
+       "După Reformă: tiparul, Umanismul și Contrareforma (Sinodul de la Trident) aduc o nouă înflorire. Urmarea însemnată pentru ortodocși: apusenii adună și tipăresc Liturghiile răsăritene, ca argument împotriva protestanților.",
+       "Colecțiile mari: Evhologhiul lui Iacob Goar (Paris, 1647); Arhieraticonul lui Isaac Habert (1676); colecția lui Eusebiu Renaudot (1716); Codex liturgicus al lui J. A. Assemani (Roma, 1749–1766, 15 volume) și prescurtarea lui de H. Daniel (Leipzig); Denzinger (1863); Brightman, Eastern Liturgies (Oxford, 1896).",
+       "Secolele XVIII–XIX în Apus: primul tratat sistematic de Liturgică este Principia Theologiae Liturgicae al benedictinului Gregor Köhler, la sfârșitul secolului al XVIII-lea. Urmează manualele științifice (Thalhofer, Eisenhofer, Righetti) și arheologia creștină (Martigny, Bingham). Prosper Guéranger, „L’Année liturgique”, popularizează mișcarea liturgică.",
+       "Secolul al XX-lea în Apus: două direcții. Mișcarea liturgică, din 1910, în Belgia, Olanda, Franța și Germania; și editarea critică a izvoarelor, ca Monumenta eucharistica et liturgica vetustissima a lui Johannes Quasten (Bonn, 1935–1937). Cabrol și Leclercq editează marele Dictionnaire d’archéologie chrétienne et de liturgie. Cercetători ai riturilor răsăritene: Baumstark, Jungmann, Salaville, Botte, Raes, Mateos, Arranz.",
+       "La greci: Manualul creștinesc al lui Dimitrios Darvaris (Viena, 1803); manualele lui Rompotis și Mesoloras; Kallinikos; Panaghiotis Trembelas, cu ediția critică a Liturghiilor și a Evhologhiului; Dimitrios Moraitis; Evanghelos Theodorou; Ioannis Fountoulis, la Tesalonic.",
+       "La ruși: primul manual sistematic este al lui Daniil Smolodovici (Kiev, 1861); apoi Nikolski și Lebedev; colecția de manuscrise a lui A. Dmitrievski; traducerile germane ale Protoiereului Alexei Malțev. În diaspora: Paul Evdokimov, Alexander Schmemann, Leonid Uspenski.",
+       "La bulgari și sârbi: scrieri abia de la mijlocul secolului al XX-lea: Ivan Goșev; traducerea sârbă a manualului lui Mitrofanovici, de L. Mirkovici.",
+       "La români, începuturile: traduceri de tâlcuiri din greacă. Ieremia Cacavela, „Învățătură sfântă” (Iași, 1697), prelucrare după Nicolae Vulgaris. Chesarie al Râmnicului traduce opera Sf. Simeon al Tesalonicului, „Voroavă de întrebări și răspunsuri” (București, 1765). Dimitrie Sturza traduce manualul lui Darvaris, „Mânealnic hristianesc” (Neamț, 1837).",
+       "Manualele românești de nivel universitar: Badea Cireșeanu, „Tezaurul liturgic” (3 volume, București, 1910–1912), și Pr. Vasile Mitrofanovici (†1888), „Liturgica Bisericii Ortodoxe”, editată de Tarnavschi și completată de Nectarie Cotlarciuc (Cernăuți, 1909, 1929).",
+       "Pr. Petre Vintilescu (†1974): primul liturgist român în adevăratul înțeles al cuvântului, cu metodă științifică și spirit critic. A lăsat „Principiile și ființa cultului creștin ortodox” și un Curs de istoria Liturghiei (1940). Lucrarea lui a fost continuată de Pr. Ene Braniște, autorul manualului.",
+       "Tipicul: Tipicul cel Mare al Sf. Sava, tradus de Isaac Dascălul și tipărit de Mitropolitul Veniamin Costache (Iași, 1816), folosit și azi în mănăstiri; Tipicul bisericesc tradus de Anton Pann și Pr. I. Călărășeanu, tipărit de Mitropolitul Nifon (București, 1851). Manuale de tipic au scris, între alții, Melchisedec Ștefănescu și Silvestru Morariu Andrievici."
+      ],
+      "termeni": [
+       [
+        "izvoare directe",
+        "Scrieri și mărturii care au ca scop cultul: cărți de slujbă, rânduieli, tâlcuiri, tradiția nescrisă, monumente."
+       ],
+       [
+        "izvoare indirecte",
+        "Scrieri care ating cultul în treacăt: Scriptura, Părinții, regulile monahale, canoanele."
+       ],
+       [
+        "Rânduieli bisericești",
+        "Scrieri anonime vechi cu reguli de viață și de slujbă: Tradiția Apostolică, Constituțiile Apostolice, Testamentul Domnului."
+       ],
+       [
+        "cateheze mistagogice",
+        "Tâlcuiri ale Botezului, Mirungerii și Euharistiei pentru neofiți."
+       ],
+       [
+        "Apologia I, cap. 65–67",
+        "Cea mai veche schiță completă a Liturghiei, de la Sf. Iustin Martirul."
+       ],
+       [
+        "Egeria",
+        "Pelerina din Spania care descrie slujbele de la Ierusalim, la sfârșitul secolului al IV-lea."
+       ],
+       [
+        "Sf. Nicolae Cabasila",
+        "Tâlcuitor tesalonicean (†1391), autorul celei mai izbutite tâlcuiri teologice a Liturghiei."
+       ],
+       [
+        "Sf. Simeon al Tesalonicului",
+        "Ultimul mare comentator original al Liturghiei bizantine (†1429)."
+       ],
+       [
+        "Pr. Petre Vintilescu",
+        "Primul liturgist român în adevăratul înțeles al cuvântului (†1974)."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt izvoarele directe și cele indirecte ale Liturgicii?",
+        "Directe: cărțile de slujbă, rânduielile bisericești și tâlcuirile, tradiția nescrisă, monumentele arheologice. Indirecte: Sfânta Scriptură, scrierile Părinților, regulile monahale, canoanele."
+       ],
+       [
+        "Ce se schimbă în tâlcuirea Liturghiei de la sfârșitul secolului al V-lea?",
+        "Dispare catehumenatul și, cu el, tâlcuirile catehetice; apar tâlcuirile teologice, alegorico-mistice, începând cu Sf. Dionisie Areopagitul."
+       ],
+       [
+        "Care sunt cele două manuale românești de nivel universitar de dinaintea lui Braniște?",
+        "„Tezaurul liturgic” al lui Badea Cireșeanu și „Liturgica Bisericii Ortodoxe” a Pr. Vasile Mitrofanovici."
+       ]
+      ],
+      "test": [
+       [
+        "Cea mai veche schiță completă a Liturghiei o dă:",
+        [
+         "Sf. Iustin Martirul",
+         "Tertulian",
+         "Sf. Ciprian"
+        ],
+        0
+       ],
+       [
+        "„Despre ierarhia bisericească” este scrisă de:",
+        [
+         "Sf. Maxim Mărturisitorul",
+         "Sf. Dionisie Areopagitul",
+         "Sf. Gherman"
+        ],
+        1
+       ],
+       [
+        "Opera Sf. Simeon al Tesalonicului a fost tradusă în românește de:",
+        [
+         "Ieremia Cacavela",
+         "Dimitrie Sturza",
+         "Chesarie al Râmnicului"
+        ],
+        2
+       ],
+       [
+        "Tipicul cel Mare a fost tipărit la Iași în 1816 de:",
+        [
+         "Veniamin Costache",
+         "Nifon",
+         "Melchisedec Ștefănescu"
         ],
         0
        ]
@@ -5442,7 +5583,7 @@ window.PLATFORMA = {
    "grup": "Materia scrisă pe capitole",
    "puncte": [
     "Scrisă: Dogmatică, Morală, Istoria religiilor.",
-    "În lucru: Liturgică (scris capitolul I din Braniște).",
+    "În lucru: Liturgică (scrisă partea întâi din Braniște, p. 23–66).",
     "De scris: Muzică (teoria glasurilor), Apologetică, Drept canonic, Pedagogie digitală.",
     "Nu se pot scrie până nu apar cursurile: Catehetică, Spiritualitate."
    ]
