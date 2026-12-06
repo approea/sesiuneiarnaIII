@@ -467,6 +467,31 @@ window.PLATFORMA = {
         ],
         0
        ]
+      ],
+      "intro": "Tot ce urmează în Dogmatică stă pe un singur cuvânt. Dacă știi limpede ce este dogma și de unde vine cuvântul, restul cursului se așază singur.",
+      "retine": "Dogma este adevărul revelat de Dumnezeu, formulat de Biserică și propovăduit de ea pentru mântuire. Nu este o părere și nu este o lege: Îl arată pe Hristos.",
+      "termeni": [
+       [
+        "dokeo",
+        "Verbul grecesc din care vine „dogmă”: a părea, a crede, a judeca, a hotărî."
+       ],
+       [
+        "dogmă",
+        "Adevăr revelat de Dumnezeu, formulat de Biserică și propovăduit de ea în vederea mântuirii."
+       ],
+       [
+        "canon",
+        "Regulă de viață, spre deosebire de dogmă, care este adevăr de credință."
+       ],
+       [
+        "Fapte 16, 4",
+        "Locul din care teologia ia sensul de dogmă: hotărârile Apostolilor de la Ierusalim."
+       ]
+      ],
+      "extra": [
+       "Efeseni 2, 15–16: Hristos desființează în trupul Său „legea poruncilor și învățăturile ei”. Coloseni 2, 14: șterge „zapisul” care era împotriva noastră.",
+       "Fapte 17, 7: Iason și frații sunt acuzați că lucrează împotriva poruncilor Cezarului, spunând că este un alt împărat, Iisus.",
+       "Grija Bisericii de a formula adevărul nu închide cunoașterea învățăturii, ci o păzește."
       ]
      },
      {
@@ -538,6 +563,31 @@ window.PLATFORMA = {
         ],
         0
        ]
+      ],
+      "intro": "Aici se vede de ce credința nu este o părere despre Dumnezeu, ci un răspuns dat Cuiva care Se descoperă. Și de ce, după Hristos, nu mai așteptăm o altă revelație.",
+      "retine": "Revelația s-a încheiat în Hristos. Ce crește în Biserică este înțelegerea adevărului, nu adevărul.",
+      "termeni": [
+       [
+        "revelație supranaturală",
+        "Descoperirea în care Dumnezeu Se arată mai limpede ca Persoană; culminează în Hristos."
+       ],
+       [
+        "succesiune apostolică",
+        "Șirul neîntrerupt al episcopilor, prin care învățătura Apostolilor s-a păstrat întreagă."
+       ],
+       [
+        "consensus ecclesiae dispersae",
+        "Consensul Bisericii răspândite, temeiul formulării credinței după Schismă."
+       ],
+       [
+        "Commonitorium",
+        "Lucrarea lui Vincențiu de Lerin (†450) despre progresul în înțelegerea credinței."
+       ]
+      ],
+      "extra": [
+       "Sf. Chiril al Ierusalimului: Duhul Sfânt ne introduce în adâncimile lui Hristos, dar nu ne duce mai departe de El.",
+       "I Timotei 6, 20: „O, Timotei, păzește comoara ce ți s-a încredințat”. II Timotei 1, 14: comoara se păzește cu ajutorul Duhului Sfânt.",
+       "Sinoadele Ecumenice au precizat mai ales dogmele despre Persoanele Sfintei Treimi și despre lucrarea Duhului Sfânt."
       ]
      },
      {
@@ -594,6 +644,26 @@ window.PLATFORMA = {
         ],
         0
        ]
+      ],
+      "intro": "Nu tot ce se spune în teologie are aceeași greutate. Modulul acesta te învață să deosebești ce este de crezut de ce este doar de cântărit.",
+      "retine": "Dogma obligă, teologumena se respectă, părerea teologică se cântărește cu rezervă.",
+      "termeni": [
+       [
+        "teologumenă",
+        "Învățătură cu temei în revelație, răspândită, dar fără consensul unanim al Bisericii."
+       ],
+       [
+        "părere teologică",
+        "Învățătură cu temei insuficient în revelație sau fără temei; admisă doar dacă nu contrazice dogmele."
+       ],
+       [
+        "experiența sobornicească",
+        "Felul în care Biserica întreagă primește și trăiește un adevăr stabilit ca dogmă."
+       ]
+      ],
+      "extra": [
+       "Dogma arată rolul hotărâtor al Bisericii în formularea adevărurilor revelate ca adevăruri date pentru mântuirea noastră.",
+       "Din clipa în care Biserica stabilește un adevăr ca dogmă, el este privit astfel prin experiența ei sobornicească."
       ]
      },
      {
@@ -651,6 +721,25 @@ window.PLATFORMA = {
         ],
         0
        ]
+      ],
+      "intro": "Cinci trăsături, de învățat pe de rost și de înțeles. Fiecare răspunde unei greșeli: cine le știe pe toate cinci știe și ce a respins Biserica.",
+      "retine": "Dogma este adevăr revelat, formulat de Biserică, necesar mântuirii, neschimbabil și mântuitor.",
+      "termeni": [
+       [
+        "concepția modernistă",
+        "Ideea că dogmele sunt rodul trăirii religioase subiective, nu adevăruri revelate."
+       ],
+       [
+        "antinomie",
+        "Adevăr care pare să se contrazică pentru rațiune și se rezolvă numai în contemplație."
+       ],
+       [
+        "contemplație",
+        "Forma adecvată a teologiei, în care se împacă antinomiile credinței."
+       ]
+      ],
+      "extra": [
+       "Prin a doua notă se arată că Biserica are putere creatoare de viață duhovnicească, fiindcă Duhul Sfânt este prezent în ea și o însuflețește."
       ]
      },
      {
@@ -719,6 +808,31 @@ window.PLATFORMA = {
         ],
         0
        ]
+      ],
+      "intro": "Poți ști Dogmatica și să nu fii teolog. Cursul spune limpede de ce: adevărul acesta nu se cucerește cu mintea singură, ci se primește în rugăciune și în curăție.",
+      "retine": "Teologia se face în genunchi: întâi rugăciunea și curățirea, apoi cuvântul.",
+      "termeni": [
+       [
+        "suprarațional",
+        "Mai presus de rațiune, nu împotriva ei."
+       ],
+       [
+        "chenoză",
+        "Coborârea lui Dumnezeu la măsura omului, ca să-l înalțe."
+       ],
+       [
+        "rațiune transfigurată",
+        "Rațiunea luminată de har și încălzită de iubirea dumnezeiască."
+       ],
+       [
+        "scolastică",
+        "Teologia apuseană care a raționalizat cunoașterea lui Dumnezeu."
+       ]
+      ],
+      "extra": [
+       "Cunoașterea dogmatică duce la o „dilatare” a rațiunii omenești: îl face pe credincios să pătrundă în lumea luminii.",
+       "Sf. Ioan Gură de Aur, Despre natura lui Dumnezeu cel necuprins: te poți ruga și acasă, dar nu ca în Biserică, unde sunt unitatea în cuget, legătura iubirii și rugăciunea sfinților.",
+       "În rugăciunile Bisericii se descoperă duhul ei unitar; acolo teologul se poate curăți de patimi într-un grad mai înalt."
       ]
      },
      {
@@ -777,6 +891,27 @@ window.PLATFORMA = {
         ],
         2
        ]
+      ],
+      "intro": "Creația vorbește despre Dumnezeu, dar nu spune tot. Aici înveți unde se oprește cunoașterea naturală și de ce adevărul a fost încredințat Bisericii, nu unui om.",
+      "retine": "Adevărul creștin este o Persoană și se transmite prin iubire. De aceea îl păzește Biserica întreagă.",
+      "termeni": [
+       [
+        "cunoaștere naturală",
+        "Urcarea de la făpturi la Creator; arată unele însușiri ale lui Dumnezeu, dar nu ajunge pentru mântuire."
+       ],
+       [
+        "inspirație",
+        "Actul prin care Dumnezeu îl face pe om capabil să primească și să transmită revelația."
+       ],
+       [
+        "sobornicitate",
+        "Păzirea adevărului de către Biserica întreagă, în iubire."
+       ]
+      ],
+      "extra": [
+       "Părinții arată că întreaga creație este un mijloc de dialog între Dumnezeu și om.",
+       "Fericitul Augustin: în comuniunea cu Adevărul-Persoană, omul poate deveni el însuși un adevăr.",
+       "Prin iubire pătrundem în taina Bisericii, trupul lui Hristos făcut viu prin Duhul Sfânt."
       ]
      },
      {
@@ -844,6 +979,30 @@ window.PLATFORMA = {
         ],
         0
        ]
+      ],
+      "intro": "Cum poți vorbi despre Cel care nu seamănă cu nimic? Analogia este răspunsul Bisericii: nici prea mult, ca antropomorfiștii, nici deloc, ca agnosticii.",
+      "retine": "Analogia urcă de la creație la Creator, dar cuvântul trebuie mereu curățat de sensibil.",
+      "termeni": [
+       [
+        "analogie",
+        "Metoda de a urca de la creație la Dumnezeu pe calea asemănării."
+       ],
+       [
+        "antropomorfism",
+        "Greșeala de a vorbi despre Dumnezeu și despre om în același fel."
+       ],
+       [
+        "agnosticism",
+        "Afirmarea că Dumnezeu nu poate fi cunoscut."
+       ],
+       [
+        "energie necreată",
+        "Lucrarea lui Dumnezeu cu care omul conlucrează în desăvârșire."
+       ]
+      ],
+      "extra": [
+       "La îngeri, analogia cu Ființa supremă se reflectă într-un mod mai înalt decât la oameni.",
+       "Sfânta Treime are implicații și comunitare, și personale, așa cum le au membrii unei familii."
       ]
      },
      {
@@ -913,6 +1072,27 @@ window.PLATFORMA = {
         ],
         0
        ]
+      ],
+      "intro": "Biserica vorbește în simboluri pentru că taina nu încape în definiții. Un simbol nu explică: te duce de mână până la o prezență.",
+      "retine": "Simbolul învăluie și dezvăluie. Se vede numai cu credință și nu se confundă niciodată cu Cel pe care Îl arată.",
+      "termeni": [
+       [
+        "simbol",
+        "Semn material care învăluie și dezvăluie o prezență spirituală."
+       ],
+       [
+        "apofatic",
+        "Cunoaștere care trece dincolo de concepte și nu se poate formula rațional."
+       ],
+       [
+        "nous",
+        "Partea adâncă a sufletului, căreia i se adresează revelația."
+       ]
+      ],
+      "extra": [
+       "Simbolul depășește domeniul Dogmaticii: stă și în centrul disciplinelor filosofice.",
+       "Cartea dată lui Iezechiel este și simbol al Fiului Omului (Daniel 10, 16).",
+       "Pentru omul înduhovnicit, Taina Botezului și întreaga creație devin transparente."
       ]
      },
      {
@@ -982,6 +1162,30 @@ window.PLATFORMA = {
         ],
         1
        ]
+      ],
+      "intro": "De unde știm ce știm despre Dumnezeu? Modulul acesta deschide Scriptura și arată de ce ea nu poate fi citită în afara Bisericii.",
+      "retine": "Scriptura s-a născut în Biserică și se citește în Biserică. Una fără alta nu se înțelege.",
+      "termeni": [
+       [
+        "canon",
+        "Lista cărților primite de Biserică drept Scriptură."
+       ],
+       [
+        "anaghinoscomena",
+        "Cărțile „bune de citit”, cu autoritate relativă."
+       ],
+       [
+        "apocrife",
+        "Cărți neprimite în canon."
+       ],
+       [
+        "Laodiceea, 364",
+        "Sinodul prin care Răsăritul primește în canon numai cărțile canonice (canoanele 59 și 60)."
+       ]
+      ],
+      "extra": [
+       "Revelația este posibilă din amândouă părțile: Dumnezeu Se descoperă din iubire, iar omul este creat ca să o primească.",
+       "Biserica se mișcă înlăuntrul Scripturii și al Tradiției; împletirea lor ține de lucrarea Duhului Sfânt, Care a inspirat scrierea revelației."
       ]
      }
     ]
@@ -1165,6 +1369,33 @@ window.PLATFORMA = {
         ],
         0
        ]
+      ],
+      "intro": "Înainte de orice regulă, o întrebare: ce înseamnă să faci teologie și ce înseamnă să trăiești moral? Părinții răspund la amândouă cu același cuvânt: viață.",
+      "retine": "Morala creștină nu este un cod. Este participarea omului la viața lui Dumnezeu.",
+      "termeni": [
+       [
+        "ethos",
+        "Felul de a locui, habitudinea; la Homer, vatra strămoșilor."
+       ],
+       [
+        "practic și gnostic",
+        "Cele două etape ale vieții creștine la Evagrie: făptuirea, apoi contemplația."
+       ],
+       [
+        "logos și tropos",
+        "Definiția poruncii și modul împlinirii ei (Sf. Maxim)."
+       ],
+       [
+        "teologie doxologică",
+        "Lauda lui Dumnezeu: imne, poeme, texte liturgice."
+       ]
+      ],
+      "extra": [
+       "Platon, Republica II, 379a: întemeietorii cetății trebuie să știe „canoanele” miturilor după care compun poeții.",
+       "Canonul Cuminecării, cântarea a 3-a: Tainele sunt cerute „spre cuvântarea de Dumnezeu cea adevărată”.",
+       "Sf. Vasile cel Mare, Omilii la Psalmi, 44: sufletul hrănit cu învățături sfinte „scoate cuvânt bun”.",
+       "Sf. Grigorie de Nyssa: creștinii pot primi și etica celor din afară, care se va dovedi de folos la împodobirea „templului tainei”.",
+       "Bibliografia cursului: G. Mantzaridis, „Morala creștină”; Pr. Gh. Popa, „Introducere în Teologia morală” și „Lege și iubire”; S. Moldovan, „Note de Teologie morală”; Sf. Maxim Mărturisitorul, „Răspunsuri către Talasie” și „Ambigua”."
       ]
      },
      {
@@ -1240,6 +1471,35 @@ window.PLATFORMA = {
         ],
         0
        ]
+      ],
+      "intro": "Cine ești tu, înainte de a te întreba ce ai de făcut? Scriptura răspunde: chip al lui Dumnezeu, chemat pe nume. Toată morala pornește de aici.",
+      "retine": "Omul nu este doar cununa creației, ci preotul ei: este chemat să o aducă înapoi la Dumnezeu.",
+      "termeni": [
+       [
+        "bara",
+        "Verbul ebraic „a face”, folosit în trei momente ale creației."
+       ],
+       [
+        "chipul Chipului",
+        "Omul creat după Hristos, Care este chipul adevărat al lui Dumnezeu."
+       ],
+       [
+        "pnevma și psyche",
+        "Partea superioară a sufletului, deschisă harului, și principiul vital."
+       ],
+       [
+        "vocație",
+        "Chemarea lui Dumnezeu și răspunsul omului."
+       ],
+       [
+        "microcosmos",
+        "Omul ca „lume mică”; pentru Părinți, mai puțin decât calitatea de icoană a lui Dumnezeu."
+       ]
+      ],
+      "extra": [
+       "Dumnezeu „Se odihnește” în sufletul omului, iar omul își începe lucrarea în comuniune cu El.",
+       "În prezența lui Dumnezeu, prezența omului se personalizează: numirea animalelor, recunoașterea femeii, numirea Evei, nașterea urmașilor.",
+       "Omul este „stăpân” al creației sensibile și al trupului său."
       ]
      },
      {
@@ -1316,6 +1576,37 @@ window.PLATFORMA = {
         ],
         2
        ]
+      ],
+      "intro": "Binele și răul nu sunt două etichete. Sunt viața și moartea. Modulul acesta este cel mai greu și cel mai important: aici înțelegi de ce păcătuim și de ce murim.",
+      "retine": "Răul nu are ființă proprie: trăiește din bine și ia chipul lui. A-l deosebi este toată arta vieții morale.",
+      "termeni": [
+       [
+        "filavtia",
+        "Iubirea de sine, rădăcina răului la Sf. Maxim."
+       ],
+       [
+        "veșmintele de piele",
+        "Viața muritoare moștenită după cădere (Facere 3, 21)."
+       ],
+       [
+        "trupul morții",
+        "Realitatea mortalității noastre (Romani 7, 24)."
+       ],
+       [
+        "afecte",
+        "Pofta, teama, plăcerea și durerea."
+       ],
+       [
+        "atitudine euharistică",
+        "A primi viața ca dar și a o întoarce cu mulțumire."
+       ]
+      ],
+      "extra": [
+       "Poetul Ioan Alexandru: planta mănâncă piatra, oaia planta, omul oaia; dar pe om cine îl mănâncă?",
+       "Cursul pune față în față două înțelegeri ale vieții: una fără finalitate (legi fizice, variație întâmplătoare, selecție) și una cu Creator, sens și finalitate.",
+       "Analogia vasului: viața ruptă de alimentarea la Viață se consumă până la epuizare.",
+       "Exemple pentru lupta de supraviețuire: naufragiile Meduzei (1816) și Titanicului (1912), comparate cu pandemia.",
+       "Afectele care însoțesc nevoile trupului, ca foamea și sațiul, semnalează sufletului starea trupului."
       ]
      },
      {
@@ -1389,6 +1680,36 @@ window.PLATFORMA = {
         ],
         2
        ]
+      ],
+      "intro": "Grecii au pus întrebarea cea mare: ce este fericirea? Au ajuns până în pragul răspunsului și s-au oprit în fața morții. De acolo vorbește Evanghelia.",
+      "retine": "Filosofia caută fericirea și se lovește de moarte. Hristos nu aduce o morală nouă, ci un om nou, care a trecut prin moarte.",
+      "termeni": [
+       [
+        "autexousion",
+        "Stăpânirea de sine, libertatea omului."
+       ],
+       [
+        "phronesis",
+        "Chibzuința practică, fără de care nu există virtute."
+       ],
+       [
+        "proairesis",
+        "Alegerea, opțiunea liberă."
+       ],
+       [
+        "calea de mijloc",
+        "Teza lui Aristotel: virtutea ca măsură potrivită, raportată la cel care făptuiește."
+       ],
+       [
+        "zidirea cea nouă",
+        "Omul nou în Hristos (II Corinteni 5, 17)."
+       ]
+      ],
+      "extra": [
+       "Întrebarea cursului pentru azi: omul se ocupă aproape numai de economie și tehnologie și uită de sine.",
+       "Analogia navei: nu ajunge manualul; trebuie să fii la cârmă, să înțelegi curenții și să ții direcția după far, adică după voia lui Dumnezeu.",
+       "Exemplul lui Aristotel: mijlocul dintre 2 și 10 este 6, dar 6 poate fi prea mult pentru un atlet începător.",
+       "Răutatea este ușoară și nedeterminată; virtutea este o izbândă anevoioasă."
       ]
      },
      {
@@ -1467,6 +1788,38 @@ window.PLATFORMA = {
         ],
         0
        ]
+      ],
+      "intro": "Cuvântul „trebuie” ne sperie. Cursul îl întoarce pe dos: orice poruncă arată un câștig. În fiecare poruncă este Dumnezeu Însuși, Care dă.",
+      "retine": "Porunca nu este un ordin din afară, ci dragostea lui Dumnezeu care lucrează în cel ce o ține.",
+      "termeni": [
+       [
+        "nomos și kanon",
+        "Legea juridică și reperul moral."
+       ],
+       [
+        "legea morală naturală",
+        "Legea înscrisă în firea omului, comună tuturor (Romani 2, 14–15)."
+       ],
+       [
+        "regula de aur",
+        "Matei 7, 12."
+       ],
+       [
+        "voia gnomică",
+        "Voia deliberativă a omului, care trebuie pusă de acord cu logosul firii."
+       ],
+       [
+        "legământ",
+        "Forma legii morale înainte de Moise: Dumnezeu invită, omul răspunde."
+       ]
+      ],
+      "extra": [
+       "Valorile imperativului: comandă, îndemn, sfat, indicație, cerere, amenințare, rugăminte, invitație, permisiune.",
+       "Fără imperative viața ar fi monotonă: unde este o miză, sunt și exigențe.",
+       "Rugăciunea I de mulțumire după Împărtășanie cere Tainele „spre paza poruncilor Tale”.",
+       "Tomosul aghiorit: dogmele de azi erau taine ale Legii, iar bunătățile veacului viitor sunt taine ale vieții după Evanghelie.",
+       "„Ceea ce S-a făcut, pentru noi S-a făcut Domnul” (Omilia 21): în viața lui Hristos nimic nu este în afara mântuirii omului.",
+       "Dumnezeu putea mântui prin atotputernicie, dar a ales calea dreptății (Psalmul 10, 7)."
       ]
      },
      {
@@ -1540,6 +1893,27 @@ window.PLATFORMA = {
         ],
         0
        ]
+      ],
+      "intro": "Zece cuvinte date unui popor abia scos din robie. Nu sunt gratii: sunt hotarele libertății.",
+      "retine": "Decalogul eliberează: prima tablă de idoli, a doua de robia propriei dorințe.",
+      "termeni": [
+       [
+        "Decalog",
+        "Sinteza legii morale a Vechiului Testament, „cuvintele Legământului”."
+       ],
+       [
+        "pedagog spre Hristos",
+        "Rostul Legii: păstrează monoteismul și așteptarea mesianică."
+       ],
+       [
+        "păcat strigător la cer",
+        "Uciderea (Facere 4, 10)."
+       ]
+      ],
+      "extra": [
+       "Israel este gândit ca preot al celorlalte popoare.",
+       "Întrebările cursului la porunca a VIII-a: este pruncul nenăscut proprietatea mamei?",
+       "Minciuna apare când cineva vrea să folosească în interes propriu diferența dintre realitate și felul în care o prezintă."
       ]
      },
      {
@@ -1610,6 +1984,31 @@ window.PLATFORMA = {
         ],
         0
        ]
+      ],
+      "intro": "Dacă vrei să știi cum arată Hristos, citește Fericirile. Sunt nouă trepte, iar prima este la îndemâna oricui: smerenia.",
+      "retine": "Fericirile nu sunt porunci, ci portretul lui Hristos și scara pe care urcă cel care Îl urmează.",
+      "termeni": [
+       [
+        "epectază",
+        "Urcușul fără sfârșit spre Dumnezeu."
+       ],
+       [
+        "sărăcia cu duhul",
+        "Smerenia, prima treaptă."
+       ],
+       [
+        "theoria",
+        "Vederea lui Dumnezeu, răsplata inimii curate."
+       ],
+       [
+        "înfiere",
+        "Răsplata făcătorilor de pace."
+       ]
+      ],
+      "extra": [
+       "Suntem slabi și nu ne putem osteni mult, dar putem măcar să ne smerim.",
+       "Lacrimile sunt „izvoare ale cunoașterii”; plânsul este un șir de morți și învieri.",
+       "Inima vede fiindcă a devenit lumină și fiindcă este văzută de Dumnezeu. În Biserică nu doar auzim Cuvântul, ci Îl și vedem."
       ]
      },
      {
@@ -1682,6 +2081,27 @@ window.PLATFORMA = {
         ],
         0
        ]
+      ],
+      "intro": "Fericirile nu se țin cu pumnii strânși. Se țin cu trei lucruri simple, făcute în ascuns: milostenia, rugăciunea și postul.",
+      "retine": "Numai acel „mai mult” dăruit de bunăvoie rămâne al nostru. Contează direcția, nu înălțimea.",
+      "termeni": [
+       [
+        "faptele dreptății",
+        "Milostenia, rugăciunea și postul (Matei 6)."
+       ],
+       [
+        "logica prisosului",
+        "A da mai mult decât ți se cere (Matei 5, 39–47)."
+       ],
+       [
+        "omul cel nou",
+        "Viața primită la Botez, care crește prin porunci."
+       ]
+      ],
+      "extra": [
+       "Ceea ce te preocupă, aceea te și stăpânește.",
+       "Logica cea nouă se vede la Cină: Trupul care „se frânge”, Sângele care „se varsă”.",
+       "Viața cea nouă rodește „treizeci, șaizeci, o sută” (Marcu 4, 8)."
       ]
      }
     ]
