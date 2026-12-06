@@ -7772,7 +7772,7 @@ window.PLATFORMA = {
        "Genul papadic: compozitorul are libertate, în acord cu elementele proprii psaltichiei. Grabnic, potrivit sau pe larg.",
        "Sistemul roții (tetrafonia): glasurile se înlănțuie din patru în patru trepte; suportul îl arată prin roata lui Hrisant (Marele Teoreticon, Trieste, 1832).",
        "Scara diatonică are trei feluri de tonuri: mare, mijlociu și mic. Un tetracord are 30 de secțiuni.",
-       "Împărțiri ale scării, după autori: Hrisant și Macarie, 68 de secțiuni (tonuri de 12, 9 și 7); Anton Pann, 22; Comisia din 1881 și G. Konstantinou, 72 (tonuri de 12, 10 și 8). Suportul le pune alături într-o planșă comparativă.",
+       "Împărțiri ale scării, după autori: Hrisant și Macarie, 68 de secțiuni (tonuri de 12, 9 și 7); Anton Pann, 22; Comisia și G. Konstantinou, 72 (tonuri de 12, 10 și 8). Suportul le pune alături într-o planșă comparativă.",
        "Ftoraua: din grecește, „stricare, alterare”. Este semnul care schimbă scara, adică arată o modulație.",
        "Ftoralele diatonice: opt, câte una pentru fiecare treaptă: Ni, Pa, Vu, Ga, Di, Ke, Zo, Ni'.",
        "Ftoralele cromatice: pentru glasul 2, una pe Di și una pe Ke; pentru glasul 6, una pe Pa (în pasaje urcătoare) și una pe Di (în pasaje coborâtoare).",
@@ -7780,6 +7780,7 @@ window.PLATFORMA = {
        "Aplicații: suportul cere citirea cântărilor din Idiomelar și în alfabet chirilic de tipar; are o planșă cu alfabetul."
       ],
       "extra": [
+       "Explicațiile scurte din fișe la termeni ca trifonie, antifonie, cratimă sau matimă sunt ale mele, nu de pe diapozitive.",
        "Ce nu este aici: desenul roții, semnele ftoralelor și planșa scărilor. Se văd numai în suport (diapozitivele 4, 7–9, 12, 24–26)."
       ],
       "termeni": [
@@ -7880,7 +7881,7 @@ window.PLATFORMA = {
         1
        ],
        [
-        "După Comisia din 1881, scara are:",
+        "După Comisie și G. Konstantinou, scara are:",
         [
          "22 de secțiuni",
          "68 de secțiuni",
@@ -7935,7 +7936,7 @@ window.PLATFORMA = {
        ],
        [
         "median / paramedian",
-        "Glasuri înrudite, cu baza la două, respectiv trei trepte."
+        "Forme înrudite ale unui glas, cu baza pe altă treaptă a aceleiași scări."
        ],
        [
         "voce stinsă",
@@ -8329,7 +8330,7 @@ window.PLATFORMA = {
        "Cum s-a ajuns la baza Di: de la Di, urcând două trepte, baza ar fi Zo'; de la Ni, urcând două trepte, Vu. Hrisant a statornicit baza pe Di.",
        "Scara glasului 2 cromatic moale: ton mic, ton mărit și semiton, cu Ke ifes și Zo' diez.",
        "Glasul 2 din Di se numește stihiraric, dar se întâlnește și la tropare, sedelne, doxologii, heruvice, chinonice.",
-       "Glasul 2 din Di: trepte principale Di, Zo', Ni', Vu, Ni. Cadențe imperfecte pe Zo', Ni', Vu, Ni; perfecte și finale pe Di. Atracții: Ga spre Di, Zo' spre Ni', Pa spre Vu.",
+       "Glasul 2 din Di: trepte principale Di, Zo', Ni', Vu, Ni. Cadențe imperfecte pe Zo', Ni', Vu, Ni; perfecte și finale pe Di. Atracții: Ga spre Di, Zo' spre Ni, Pa spre Vu (așa pe diapozitiv).",
        "Glasul 2 median din Vu: în legătură cu autenticul, de la care ia cadențele. Scara: difonie cromatică (18 secțiuni), tetracord cromatic moale (30) și difonie cromatică (24). Cadențe imperfecte pe Di și Zo'; perfecte pe Vu, cu încheiere pe Di. În el se cântă stihiri grabnice, tropare, sedelne, condace, doxologii.",
        "Glasul 2 inferior cromatic moale din Vu: la patru trepte sub Zo'; se numește „inferior”, nu „plagal”, și este diferit de glasul 6 cromatic dur. Derivă din Leghetos, cu Di diez și Pa' diez. Se notează cu ftoraua și mărturiile glasului 6. Cadențe pe Ke și Vu. Tropare, prosomii, canoane, catavasii, doxologii.",
        "Glasul 2 inferior cromatic moale din Pa: notat tot cu ftoralele și mărturiile glasului 6. Cadențe pe Pa și Di, și pe Ga și Ke. Atracții: Ni spre Pa, Ga spre Di.",
