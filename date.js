@@ -4673,7 +4673,7 @@ window.PLATFORMA = {
    "lipseste": [
     "Capitolele de examen din Braniște",
     "Foundoulis, volumul 3",
-    "Restul arhitecturii din Braniște: părțile unei biserici ortodoxe și arhitectura la români",
+    "Din Braniște, nescrise: stilurile apusene și arhitectura bisericească la români (p. 475–570)",
     "Imnografia (temele 11–12): nu este în volumul I din Braniște"
    ],
    "resurse": [
@@ -4876,7 +4876,7 @@ window.PLATFORMA = {
     ]
    },
    "materie": {
-    "sursa": "Module scrise direct din Pr. Prof. Ene Braniște, „Liturgica generală”, volumul I, capitol cu capitol, în ordinea temelor de seminar. Sunt scrise paginile 23–206 (Liturgica privită ca disciplină, cultul, persoanele liturgice, calendarul și anul bisericesc) , 261–269 (Paștile și data lor) și 417–471 (primele locașuri de cult, bazilicile și stilul bizantin). Modulul 16 este așezat după arhitectură doar fiindcă a fost scris mai târziu; ca materie, ține de calendar. Nu înlocuiesc manualul.",
+    "sursa": "Module scrise direct din Pr. Prof. Ene Braniște, „Liturgica generală”, volumul I, capitol cu capitol, în ordinea temelor de seminar. Sunt scrise paginile 23–206 (Liturgica privită ca disciplină, cultul, persoanele liturgice, calendarul și anul bisericesc) , 261–269 (Paștile și data lor) , 417–471 (primele locașuri de cult, bazilicile și stilul bizantin) și 571–603 (părțile unei biserici ortodoxe). Modulul 16 este așezat după arhitectură doar fiindcă a fost scris mai târziu; ca materie, ține de calendar. Nu înlocuiesc manualul.",
     "capitole": [
      {
       "titlu": "1. Liturgica, disciplină teologică",
@@ -7196,6 +7196,306 @@ window.PLATFORMA = {
         1
        ]
       ]
+     },
+     {
+      "titlu": "18. Biserica și altarul: împărțire și simbolism",
+      "intro": "Fiecare lucru de pe Sfânta Masă are un nume și un înțeles. Le vei atinge în fiecare zi de slujbă; n-ai voie să le atingi fără să știi ce sunt. Modulul acesta este, practic, inventarul altarului tău.",
+      "retine": "Biserica ortodoxă are trei părți: altarul (al clerului), naosul (al credincioșilor) și pronaosul (odinioară al catehumenilor și penitenților). Ea este „cerul pe pământ” (Sf. Gherman) și icoana lumii (Sf. Maxim). Altarul închipuie cerul și Golgota; în mijlocul lui stă Sfânta Masă, cu veșmintele ei, Antimisul, Crucea, Evanghelia și chivotul.",
+      "ob": [
+       "să explici împărțirea bisericii și simbolismul ei după tâlcuitori",
+       "să descrii altarul și părțile lui",
+       "să numești tot ce stă pe Sfânta Masă, cu înțelesul fiecărui lucru"
+      ],
+      "puncte": [
+       "Trei părți, neschimbate: toate bisericile ortodoxe, vechi sau noi, oricare le-ar fi planul, păstrează împărțirea în altar, naos și pronaos. Altarul, partea cea mai sfântă, este al clerului; naosul, al credincioșilor; pronaosul, „anticamera bisericii”, era al catehumenilor și al penitenților.",
+       "Cum se despart: altarul de naos, la început printr-un grilaj scund (cancelli), din care a crescut catapeteasma; naosul de pronaos, printr-un zid plin cu uși.",
+       "Zidul dintre naos și pronaos la noi: a rămas până în secolul al XVI-lea în Muntenia și al XVII-lea în Moldova. A fost înlocuit întâi prin coloane legate cu arcade, ca la biserica Sf. Neagoe Basarab de la Curtea de Argeș (1512–1517), apoi a dispărut.",
+       "„Biserică”, două înțelesuri: obștea credincioșilor și locașul. Biserica de zid adună într-o unitate văzută Biserica nevăzută, Trupul tainic al lui Hristos. Temeiul prezenței Lui: Matei 18, 20.",
+       "Corabie și templu: Părinții o aseamănă cu arca lui Noe, în care cel ce caută mântuirea scapă de valuri. Se numește și templu, fiindcă duce mai departe, la toate neamurile, rostul templului din Ierusalim, „locaș al numelui lui Dumnezeu”.",
+       "Rugăciunea lui Solomon (III Regi 8): răsună până azi în rugăciunile târnosirii. Locul chivotului Legii l-au luat Evanghelia, Crucea, sfintele moaște și mai ales chivotul cu Sfântul Trup și Sânge.",
+       "Chip al cerului: din epoca libertății, locașul este văzut tot mai mult ca o întruchipare a slavei cerești. Eusebiu, vorbind despre bazilica din Tir, spune printre cei dintâi că biserica este făcută după modelul templului de sus și oglindește frumusețea Ierusalimului ceresc.",
+       "Sf. Gherman al Constantinopolului: „Biserica este cerul pe pământ”, în care locuiește Dumnezeu; preînchipuită în patriarhi, întemeiată pe apostoli, așezată pe moaștele martirilor.",
+       "Sf. Maxim Mărturisitorul: biserica este icoană a lumii: altarul îi este cer, naosul pământ. Este un univers în mic. Și omul este o biserică: sufletul îi este altar, trupul naos.",
+       "Sf. Simeon al Tesalonicului: biserica este casa lui Dumnezeu prin târnosire; atunci „devine cer”. Împărțirea în trei are și înțeles treimic: altarul închipuie cele mai presus de ceruri, cu Sfânta Masă ca scaun al lui Dumnezeu; naosul, lumea văzută și raiul; cele din afară, pământul.",
+       "Loc despărțit de lume: prin sfințire, locul bisericii este scos din spațiul obișnuit, curățit și făcut loc al arătării lui Dumnezeu. Preotul mărturisește aceasta la intrare: „Intra-voi în casa Ta…” (Psalmul 5).",
+       "Tipul ortodox: bazilica în cruce cu cupolă, îmbinare a planului central cu cel bazilical. Cupola este un cer coborât ocrotitor peste pământ; turlele închipuie rugăciunea care urcă.",
+       "O singură Liturghie, sus și jos: după Sf. Simeon, una este Biserica din cer și cea de pe pământ; acolo slujba se face fără văluri și simboluri, aici prin ele. Îngerii slujesc împreună cu noi („Acum Puterile cerești…”; rugăciunea intrării cu Evanghelia).",
+       "Altarul: încăperea dinspre răsărit, cea mai sfântă, pentru slujitori și pentru cele mai mari taine: Liturghia, Hirotonia, sfințirea Mirului, a antimiselor și a bisericii. Ține de la zidul de răsărit până la catapeteasmă și răspunde Sfintei Sfintelor din templu.",
+       "Forma lui: absida principală, rotundă înăuntru și rotundă sau poligonală în afară, acoperită cu o semicalotă; uneori cu două abside mai mici, proscomidiarul și diaconiconul.",
+       "Un singur altar: așa a fost în primele veacuri și așa au rămas bisericile ortodoxe. Bisericile cu mai multe altare și mai multe Liturghii pe zi au apărut în Evul Mediu, în Apus. La ortodocși sunt excepții rare.",
+       "Ce închipuie altarul: Golgota, locul jertfei; ieslea și mormântul lui Hristos; altarul cel mai presus de ceruri. Cuvântul vine din latină și înseamnă loc înalt.",
+       "Cine intră: după canoane, numai persoanele sfințite. Împărații bizantini intrau pe ușile împărătești ca să-și aducă darurile sau să se împărtășească.",
+       "Sfânta Masă: lucrul cel mai sfânt din biserică. De obicei cu patru laturi, din piatră sau marmură, pe un picior sau pe patru. La început era masă de lemn; în prigoane se slujea pe mormintele martirilor; după pacea Bisericii s-a făcut din piatră, marmură, argint sau aur.",
+       "Ce închipuie Sfânta Masă: ieslea, mormântul Domnului, masa Cinei celei de Taină, scaunul lui Dumnezeu; și pe Hristos Însuși. De aceea candidatul la preoție își reazemă fruntea de ea la hirotonie.",
+       "Moaștele: la piciorul Sfintei Mese se îngroapă o părticică de sfinte moaște, după obiceiul vechi al Liturghiei pe mormintele martirilor (Apocalipsa 6, 9).",
+       "Cămașa: prima pânză, albă, legată cu șnur în jurul piciorului; închipuie giulgiul Domnului. Sub ea, la cele patru colțuri, icoanele evangheliștilor.",
+       "Endotionul: al doilea acoperământ, mai frumos și strălucitor; închipuie slava lui Dumnezeu, strălucirea de pe Tabor.",
+       "Ilitonul și Antimisul: ilitonul învelește Antimisul și închipuie giulgiul sau mahrama capului. Antimisul are cusute într-un colț sfinte moaște; pe el se așază Darurile. Închipuie mormântul Domnului. Pe el sunt zugrăvite punerea în mormânt, uneltele Patimilor și cei patru evangheliști, iar pe margine cuvintele troparului „Iosif cel cu bun chip”.",
+       "Mereu pe Sfânta Masă: Sfânta Cruce, semnul Răstignirii; Sfânta Evanghelie, care Îl închipuie pe Hristos, dătătorul Legii celei Noi; chivotul (artoforul), cutie în chip de bisericuță, cu Împărtășania pentru bolnavi.",
+       "Baldachinul și porumbelul: la unele biserici, deasupra Sfintei Mese se înalță pe patru stâlpi un baldachin, care închipuie cerul. În vechime atârna de el un porumbel de metal, cu Împărtășania pentru bolnavi, închipuind pe Duhul Sfânt.",
+       "Scaunul cel de sus: în fundul absidei, spre răsărit; în catedrale, cu scaunele preoților de o parte și de alta (sintronul), închipuind pe apostoli. Arhiereul șade pe el la Apostol, închipuindu-L pe Mântuitorul; după Sf. Gherman, arată și venirea Lui a doua.",
+       "Proscomidiarul: în partea de miazănoapte; aici se pregătesc Cinstitele Daruri și se țin de obicei sfintele vase. Închipuie ieslea din Betleem, Golgota și mormântul.",
+       "Diaconiconul (veșmântarul, schevofilachiul): în partea de miazăzi; aici se țin veșmintele, cărțile și lumânările. Numele vine de la diacon, care îl avea în grijă. La bisericile mici este doar o firidă sau un dulap."
+      ],
+      "termeni": [
+       [
+        "altar",
+        "Încăperea dinspre răsărit, a slujitorilor; „loc înalt”."
+       ],
+       [
+        "Sfânta Masă",
+        "Masa pe care se săvârșește jertfa euharistică."
+       ],
+       [
+        "cămașă (catasarcă)",
+        "Prima pânză a Sfintei Mese; giulgiul Domnului."
+       ],
+       [
+        "endotion",
+        "Al doilea acoperământ, strălucitor; slava lui Dumnezeu."
+       ],
+       [
+        "iliton",
+        "Pânza care învelește Antimisul."
+       ],
+       [
+        "Antimis",
+        "Pânza cu moaște pe care se săvârșește Liturghia; mormântul Domnului."
+       ],
+       [
+        "chivot (artofor)",
+        "Cutia în care se păstrează Împărtășania pentru bolnavi."
+       ],
+       [
+        "proscomidiar",
+        "Locul unde se pregătesc Darurile, în partea de miazănoapte."
+       ],
+       [
+        "diaconicon",
+        "Veșmântarul, în partea de miazăzi."
+       ],
+       [
+        "târnosire",
+        "Slujba sfințirii bisericii."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce spun cei trei mari tâlcuitori despre biserică?",
+        "Sf. Gherman: este cerul pe pământ. Sf. Maxim: este icoană a lumii, cu altarul drept cer și naosul drept pământ. Sf. Simeon: este casa lui Dumnezeu, sfințită prin târnosire, împărțită în trei după chipul Treimii."
+       ],
+       [
+        "Ce închipuie Sfânta Masă?",
+        "Ieslea, mormântul Domnului, masa Cinei, scaunul lui Dumnezeu și pe Hristos Însuși."
+       ],
+       [
+        "Care sunt acoperămintele Sfintei Mese, în ordine?",
+        "Cămașa, endotionul, ilitonul și Antimisul."
+       ],
+       [
+        "Ce stă mereu pe Sfânta Masă?",
+        "Antimisul, Sfânta Cruce, Sfânta Evanghelie și chivotul."
+       ]
+      ],
+      "test": [
+       [
+        "„Biserica este cerul pe pământ” spune:",
+        [
+         "Sf. Gherman al Constantinopolului",
+         "Eusebiu al Cezareei",
+         "Sf. Ioan Gură de Aur"
+        ],
+        0
+       ],
+       [
+        "Sfintele moaște sunt cusute în:",
+        [
+         "iliton",
+         "Antimis",
+         "endotion"
+        ],
+        1
+       ],
+       [
+        "Proscomidiarul se află în partea de:",
+        [
+         "miazăzi",
+         "miazănoapte",
+         "apus"
+        ],
+        1
+       ],
+       [
+        "Cămașa Sfintei Mese închipuie:",
+        [
+         "giulgiul Domnului",
+         "slava de pe Tabor",
+         "cerul"
+        ],
+        0
+       ],
+       [
+        "Bisericile ortodoxe au, de regulă:",
+        [
+         "un singur altar",
+         "trei altare",
+         "câte un altar pentru fiecare hram"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "19. Catapeteasma, naosul și pronaosul",
+      "intro": "Apusenii întreabă: de ce un perete între popor și altar, dacă perdeaua templului s-a rupt? Răspunsul ortodox este dintre cele mai frumoase din toată materia: catapeteasma nu ascunde, ci arată. Este o fereastră spre cer.",
+      "retine": "Catapeteasma a crescut din grilajul scund al bazilicilor: după iconoclasm a primit icoane, din secolul al XIV-lea rânduri suprapuse, iar la ruși a ajuns perete întreg. Are trei uși. Naosul, corabia credincioșilor, poartă turla Pantocratorului și are soleea, amvonul și stranele. Pronaosul era al catehumenilor și penitenților.",
+      "ob": [
+       "să urmărești nașterea catapetesmei și să-i explici rostul",
+       "să descrii naosul și lucrurile din el",
+       "să descrii pronaosul și pridvorul"
+      ],
+      "puncte": [
+       "Catapeteasma (tâmpla, iconostasul): peretele acoperit cu icoane care desparte altarul de naos. Este un element propriu bisericii ortodoxe, însemnat nu ca arhitectură, ci teologic și iconografic.",
+       "Numele: „tâmplă” vine, după unii, din gr. templon; după alții, mai aproape de adevăr, din lat. templa, tâmpla feței, fiindcă în Transilvania i se spunea și „fruntar”. „Iconostas” este mai nou și s-a încetățenit la ruși. La ruși s-a numit și deisis, după icoana care i-a fost sâmburele.",
+       "La început, un grilaj scund: în bazilici și în primele biserici bizantine, altarul era despărțit prin cancelli: zăbrele sau panouri între coloane legate sus printr-o grindă. La Sfântul Mormânt erau 12 coloane, după numărul apostolilor. Avea trei treceri; cea din mijloc, cu perdea.",
+       "Urme la noi: fragmente de cancelli s-au găsit în Dobrogea, la Histria, Callatis și Basarabi-Murfatlar.",
+       "Două drumuri: în Apus, grilajul s-a micșorat până la dispariție; în Răsărit s-a dezvoltat. La unele biserici, mai ales armene, a rămas doar perdeaua.",
+       "Primele icoane: înfrumusețarea începe înainte de iconoclasm. La Sfânta Sofia, pe grilajul de argint erau medalioane cu Mântuitorul, Maica Domnului, îngeri, apostoli și proroci.",
+       "După biruința icoanelor: icoanele apar întâi pe grindă, apoi între coloane: ale Mântuitorului, ale Maicii Domnului, ale apostolilor și prorocilor, iar la mijloc, deasupra ușilor, Deisis (rugăciune, mijlocire), din care a crescut tot programul catapetesmei.",
+       "Până în secolul al XIV-lea: în Balcani, la Constantinopol și la Athos mai dăinuie grilajul scund. Din secolul al XV-lea, golurile dintre coloane se zidesc: ziduri cu frescă și cu trei uși. Un astfel de perete de piatră se păstrează la Strei (Hațeg).",
+       "Rândurile de icoane: din secolul al XIV-lea se înmulțesc până la două sau trei. Așa a rămas tâmpla în Grecia, la Athos, în Balcani și în Țările Române.",
+       "Iconostasul rusesc: icoanele mari din secolele XIV–XVI (Andrei Rubliov, Teofan Grecul) duc la tipul clasic rusesc, de lemn, cu cinci până la șapte rânduri, de la podea până la boltă. Din secolul al XVI-lea se adaugă sculptura încărcată, de gust baroc.",
+       "Ușile: cele din mijloc sunt ușile împărătești; pe ele trec numai cei hirotoniți. Cele laterale se numesc îngerești sau diaconești, fiindcă pe ele trec diaconii, care îi închipuie pe îngeri.",
+       "Dvera: perdeaua ușilor împărătești (din slavonă, „ușă”); se trage în momentele însemnate ale slujbei.",
+       "Obiecția apuseană și răspunsul: unii spun că, de vreme ce perdeaua templului s-a rupt, nu mai trebuie perete între altar și naos; pe alocuri, în diaspora, s-au zidit biserici fără tâmplă. Teologii ortodocși răspund că perdeaua n-a fost desființată, ci înlocuită: catapeteasma nu desparte, ci leagă, arătând prin icoane lumea de dincolo.",
+       "Naosul: partea de mijloc, locul credincioșilor. Numele înseamnă corabie: aici credincioșii scapă de valurile vieții, ca Noe. Răspunde „Sfintei” din cortul Vechiului Testament.",
+       "Ușile frumoase (regești): ușile dintre pronaos și naos. Li se spunea așa fie pentru că prin ele se intra în casa Împăratului ceresc, fie pentru că în fața lor împărații își lăsau armele și coroana.",
+       "Forma naosului: în stilul bizantin are de obicei abside laterale; s-a păstrat însă și naosul drept, alungit, des la bisericile din vremea lui Matei Basarab și din ultimele două veacuri.",
+       "Turla Pantocratorului: se înalță deasupra naosului, pe patru arcuri mari; trecerea la tamburul rotund sau poligonal se face prin pandantivi. Deasupra, calota, iar în vârf crucea. Unirea pătratului cu cercul închipuie Ierusalimul ceresc.",
+       "Biserici fără turlă: puține; unele din vremea Sf. Ștefan cel Mare, cu bolți semicilindrice (Arbore), și bisericile de lemn.",
+       "Soleea: locul mai înalt din fața catapetesmei, la care se urcă o treaptă sau două. Acolo se închină credincioșii la icoane, își aduc darul și primesc Împărtășania. În vechime era mult mai lată și avea pe ea stranele; azi are 1,5–2 m. După Sf. Sofronie, închipuie râul de foc care îi desparte pe păcătoși de drepți.",
+       "Amvonul: în vechime, o estradă înaltă în mijlocul naosului, de unde diaconii rosteau ecteniile și citeau Evanghelia, preoții predicau, citeții citeau și psalții cântau. Bisericile mari aveau două. De pe el se citea rugăciunea de la sfârșitul Liturghiei, numită până azi Rugăciunea amvonului, și se făceau vestirile.",
+       "Simbolismul amvonului: după Sf. Simeon, închipuie piatra răsturnată de pe mormânt, pe care îngerul a vestit Învierea. Podoabele lui: porumbelul (Duhul Sfânt), crucea (credința), ancora (nădejdea), inima (dragostea), trâmbița (propovăduirea).",
+       "Azi: amvonul din mijloc a dispărut aproape peste tot; locul lui, sub policandru, este însemnat cu o cruce sau un cerc. Rostul lui îl ține analogul, un pupitru care se strânge.",
+       "Jilțuri și strane: pe latura de miazăzi, jilțul arhieresc, unde stă episcopul când nu slujește; în față, stranele oficialităților. Stranele cântăreților stau în absidele naosului, la miazăzi și miazănoapte, pentru cântarea antifonică.",
+       "Praporii: steaguri bisericești cu chipuri sfinte, pe o prăjină în chip de T, cu cruce în vârf. Închipuie steagul lui Hristos și biruința Lui; își au obârșia în steagul cu cruce al Sf. Constantin.",
+       "Pronaosul (nartica, tinda): partea dinspre apus. Aici stăteau catehumenii și penitenții; azi stau credincioșii, la sate mai ales femeile.",
+       "Gropnița: la unele biserici moldovenești din secolele XVI–XVII, între pronaos și naos este o încăpere îngustă pentru mormintele ctitorilor (Neamț, Humor). Deasupra ei, uneori, tainița, ascunzătoarea odoarelor (Rădăuți, Solca).",
+       "Pronaosul nou: la bisericile din secolele XIX–XX este o simplă prelungire a naosului. La bisericile muntenești, turla de pe pronaos slujește adesea de clopotniță.",
+       "Pridvorul: pronaosul din afară, deschis, pe stâlpi legați prin arcade. Apare la începutul secolului al XVI-lea (Humor, Moldovița, Snagov). În Moldova s-a închis; în Muntenia s-a generalizat și a devenit semn al stilului brâncovenesc.",
+       "Cele 12 trepte: la unele biserici mari (Curtea de Argeș, Domnița Bălașa), scara de la intrare are 12 trepte, închipuind pe cei 12 apostoli."
+      ],
+      "termeni": [
+       [
+        "catapeteasmă (tâmplă)",
+        "Peretele de icoane dintre altar și naos."
+       ],
+       [
+        "cancelli",
+        "Grilajul scund din care a crescut catapeteasma."
+       ],
+       [
+        "Deisis",
+        "Icoana rugăciunii de mijlocire; sâmburele catapetesmei."
+       ],
+       [
+        "uși împărătești",
+        "Ușile din mijlocul catapetesmei, pentru cei hirotoniți."
+       ],
+       [
+        "uși diaconești",
+        "Ușile laterale ale catapetesmei."
+       ],
+       [
+        "dveră",
+        "Perdeaua ușilor împărătești."
+       ],
+       [
+        "naos",
+        "Corabia; partea de mijloc, a credincioșilor."
+       ],
+       [
+        "analog",
+        "Pupitrul care ține azi locul amvonului."
+       ],
+       [
+        "prapor",
+        "Steag bisericesc cu chipuri sfinte."
+       ],
+       [
+        "gropniță",
+        "Încăperea mormintelor ctitorilor, la bisericile moldovenești."
+       ],
+       [
+        "pridvor",
+        "Pronaosul din afară, deschis, pe stâlpi cu arcade."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Cum a luat naștere catapeteasma?",
+        "Din grilajul scund (cancelli) al bazilicilor, care a primit icoane după iconoclasm, s-a zidit din secolul al XV-lea și a căpătat rânduri suprapuse de icoane din secolul al XIV-lea înainte."
+       ],
+       [
+        "Ce răspund ortodocșii la obiecția că perdeaua templului s-a rupt?",
+        "Că perdeaua n-a fost desființată, ci înlocuită cu catapeteasma, care nu desparte, ci leagă, arătând prin icoane lumea de dincolo."
+       ],
+       [
+        "Ce închipuie soleea și amvonul?",
+        "Soleea, râul de foc care desparte pe păcătoși de drepți (Sf. Sofronie); amvonul, piatra răsturnată de pe mormânt, de pe care îngerul a vestit Învierea (Sf. Simeon)."
+       ],
+       [
+        "Ce este gropnița și unde se întâlnește?",
+        "Încăperea dintre pronaos și naos cu mormintele ctitorilor, la bisericile moldovenești din secolele XVI–XVII, ca Neamț și Humor."
+       ]
+      ],
+      "test": [
+       [
+        "Icoana din care a crescut programul catapetesmei este:",
+        [
+         "Deisis",
+         "Pantocratorul",
+         "Cina cea de Taină"
+        ],
+        0
+       ],
+       [
+        "Ușile laterale ale catapetesmei se numesc:",
+        [
+         "împărătești",
+         "diaconești",
+         "frumoase"
+        ],
+        1
+       ],
+       [
+        "Iconostasul cu cinci până la șapte rânduri este de tip:",
+        [
+         "grecesc",
+         "rusesc",
+         "armean"
+        ],
+        1
+       ],
+       [
+        "Pridvorul deschis este un semn al stilului:",
+        [
+         "brâncovenesc",
+         "gotic",
+         "bazilical"
+        ],
+        0
+       ],
+       [
+        "Rugăciunea amvonului se numește așa fiindcă:",
+        [
+         "se citea de pe amvonul din mijlocul bisericii",
+         "o rostește diaconul",
+         "se citește la Vecernie"
+        ],
+        0
+       ]
+      ]
      }
     ]
    }
@@ -7636,7 +7936,7 @@ window.PLATFORMA = {
   {
    "grup": "Materia scrisă pe capitole",
    "puncte": [
-    "Scrisă: Dogmatică, Morală, Istoria religiilor, Liturgică (p. 23–206, 261–269 și 417–471 din Braniște).",
+    "Scrisă: Dogmatică, Morală, Istoria religiilor, Liturgică (p. 23–206, 261–269, 417–471 și 571–603 din Braniște).",
     "De scris: Muzică (teoria glasurilor), Apologetică, Drept canonic, Pedagogie digitală.",
     "Nu se pot scrie până nu apar cursurile: Catehetică, Spiritualitate."
    ]
