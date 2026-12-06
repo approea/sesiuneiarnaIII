@@ -4673,7 +4673,7 @@ window.PLATFORMA = {
    "lipseste": [
     "Capitolele de examen din Braniște",
     "Foundoulis, volumul 3",
-    "Restul arhitecturii din Braniște: stilul bizantin și părțile unei biserici ortodoxe",
+    "Restul arhitecturii din Braniște: părțile unei biserici ortodoxe și arhitectura la români",
     "Imnografia (temele 11–12): nu este în volumul I din Braniște"
    ],
    "resurse": [
@@ -4876,7 +4876,7 @@ window.PLATFORMA = {
     ]
    },
    "materie": {
-    "sursa": "Module scrise direct din Pr. Prof. Ene Braniște, „Liturgica generală”, volumul I, capitol cu capitol, în ordinea temelor de seminar. Sunt scrise paginile 23–206 (Liturgica privită ca disciplină, cultul, persoanele liturgice, calendarul și anul bisericesc) , 261–269 (Paștile și data lor) și 417–454 (primele locașuri de cult și bazilicile). Modulul 16 este așezat după arhitectură doar fiindcă a fost scris mai târziu; ca materie, ține de calendar. Nu înlocuiesc manualul.",
+    "sursa": "Module scrise direct din Pr. Prof. Ene Braniște, „Liturgica generală”, volumul I, capitol cu capitol, în ordinea temelor de seminar. Sunt scrise paginile 23–206 (Liturgica privită ca disciplină, cultul, persoanele liturgice, calendarul și anul bisericesc) , 261–269 (Paștile și data lor) și 417–471 (primele locașuri de cult, bazilicile și stilul bizantin). Modulul 16 este așezat după arhitectură doar fiindcă a fost scris mai târziu; ca materie, ține de calendar. Nu înlocuiesc manualul.",
     "capitole": [
      {
       "titlu": "1. Liturgica, disciplină teologică",
@@ -7057,6 +7057,145 @@ window.PLATFORMA = {
         0
        ]
       ]
+     },
+     {
+      "titlu": "17. Stilul bizantin",
+      "intro": "În bazilică, toate liniile te duc înainte, spre absidă. În biserica bizantină te ridică în sus, spre cupolă. Corabia a devenit cruce, iar deasupra ei s-a boltit cerul. Biserica în care vei sluji este, aproape sigur, urmașa acestei schimbări.",
+      "retine": "Stilul bizantin, stilul bisericilor ortodoxe, s-a născut în secolele IV–VI din întâlnirea elenismului, a Orientului și a creștinismului. Semnele lui: linia curbă, cupola centrală pe pandantivi, planul în cruce, împărțirea în altar, naos și pronaos, exterior sobru și interior împodobit prin pictură. Capodopera: Sfânta Sofia (532–537). Trei epoci de înflorire: Justinian, Macedonenii și Comnenii, Paleologii.",
+      "ob": [
+       "să arăți din ce s-a născut arta bizantină",
+       "să enumeri trăsăturile stilului bizantin față de cel bazilical",
+       "să numești epocile de înflorire și monumentele lor"
+      ],
+      "puncte": [
+       "Stilul bisericilor ortodoxe: în secolele IV–V, formele felurite ale primelor biserici se contopesc, în Răsărit, într-un stil nou, rămas până azi stilul bisericilor ortodoxe, cu multe variante regionale și naționale.",
+       "Trei izvoare: elenismul (arta clasică, cu omul în centru), cultura Orientului (Persia sasanidă, Mesopotamia, Siria, Armenia, Egipt) și creștinismul. Neîncrezător la început față de cultura păgână, creștinismul a înlesnit pătrunderea formelor orientale.",
+       "Unde s-a plămădit: născută în centre ca Alexandria, Antiohia, Efes și mai ales în Asia Mică, arta nouă își capătă unitatea la Constantinopol, în secolele IV–VI. De aici și numele.",
+       "Din Siria: ornamentația bogată cu forme geometrice și animale, contrastele de culori la exterior și, în pictură, o tradiție mai realistă și mai dramatică.",
+       "Din Egipt: altarul treflat și ornamentația bogată; din Alexandria, ținuta nobilă a portretelor, faldurile clasice ale veșmintelor, compoziția echilibrată.",
+       "Din Asia Mică și Armenia: partea de căpetenie în arhitectură: bazilica boltită și bazilica cu cupolă, care face trecerea de la tipul bazilical la cel bizantin, și clădirile de plan central.",
+       "Ce păstrează din fiecare lume: de la Orient, cupolele, gustul culorii și al podoabei; de la Roma, programele monumentale și meșteșugul construcției; de la greci, limpezimea planului, măsura și gustul pentru chipul omenesc.",
+       "Două curente: arta imperială, savantă, a Curții și a ierarhiei, în care domină elementul clasic; și arta populară și monahală, în care domină cel oriental: tehnică mai puțin scumpă, frescă în loc de mozaic, realism și emoție.",
+       "De la linia dreaptă la linia curbă: bazilica se schimbă sub înrâurirea Orientului. Arcul și zidul rotund, care apăreau doar la absidă, se întind: abside și la zidurile laterale, bolți în locul tavanului drept, semicalote și cupolă.",
+       "Cupola: acoperă centrul bisericii și se leagă de ziduri prin pandantivi (patru triunghiuri sferice între arcuri), ca în Asia Mică, sau prin trompe de unghi. Închipuie cerul și lasă loc liber la mijloc pentru vohoade și procesiuni.",
+       "Centrul de greutate se mută: în bazilică totul privea spre absidă; în biserica bizantină, spre mijloc, unde se înalță cupola, deasupra încrucișării navei lungi cu cea de-a curmezișul.",
+       "Din corabie, cruce: planul dreptunghiular devine plan central, cruciform: cruce greacă, cu brațe egale, sau latină. Crucea poate fi înscrisă în pătrat, văzută doar înăuntru (Sfânta Sofia), sau aparentă, văzută și din afară (San Marco din Veneția).",
+       "Înăuntru: șirurile de coloane se împuținează și dispar; se revine la biserica cu o singură navă. Împărțirea pe lung, în nave, este înlocuită cu împărțirea de-a curmezișul: altar, naos, pronaos, despărțite prin catapeteasmă și printr-un perete cu ușă.",
+       "Rostul coloanelor: cele rămase nu mai sunt podoabă, ci părți de rezistență: picioare ale arcurilor care poartă bolțile sau sprijin al zidurilor.",
+       "Trăsăturile stilului bizantin: absidele și acoperișul rotund; cupola centrală, singură sau cu cupole mai mici, la început joasă, mai târziu înălțată pe turlă (tambur); planul în cruce sau treflat; împărțirea în altar, naos și pronaos; exterior simplu și sobru, interior bogat; podoabă aproape numai prin pictură, foarte puțin prin sculptură și deloc prin statui.",
+       "Prima epocă de înflorire, Justinian și urmașii lui (secolele VI–VII): stilul ajunge la maturitate. Bisericile sunt încă bazilici cu cupolă, cu nave și galerii.",
+       "Sfânta Sofia din Constantinopol: zidită între 532 și 537, în locul bazilicii lui Constantin, arse în 532. Meșteri: Anthemius din Tralles și Isidor din Milet. Justinian ar fi spus la sfințire: „Te-am învins, Solomoane!”. Este pentru Răsărit ce este Sfântul Petru din Roma sau Notre-Dame din Paris pentru Apus.",
+       "Cifrele ei: un dreptunghi aproape pătrat, de 77 pe 71,70 m. Cupola: 31 m în diametru, la 54 m înălțime, cu 40 de ferestre la bază, purtată de patru pilaștri uniți prin arcuri. 107 coloane, unele aduse din temple vechi. Pereți de marmură și mozaic pe fond de aur.",
+       "Soarta ei: cupola dintâi s-a prăbușit la cutremurul din 558 și a fost refăcută în 562. La 1453 a devenit moschee: i s-au adăugat minarete, iar mozaicurile au fost acoperite. A fost restaurată la 1847 de arhitectul Fossati.",
+       "Alte biserici ale primei epoci: Sfinții Serghie și Vah din Constantinopol (octogon cu cupolă), San Vitale din Ravenna.",
+       "Iconoclasmul (secolele VIII–IX): aduce decăderea artei religioase. Biruința din 842–843 este și biruința tradițiilor elenistice asupra înrâuririlor orientale.",
+       "A doua epocă, Macedonenii și Comnenii (secolele IX–XII): teologia și monahismul modelează arta. Secolul al XI-lea este socotit vârsta de aur a artei bizantine curate.",
+       "Ce se schimbă în epoca a doua: biserici mai mici; cruce greacă înscrisă în pătrat; cupole mai mici și mai multe, înălțate pe turle; coloane subțiri; ziduri din piatră și cărămidă puse alternativ, cu arcade și ornamente; contraforturi.",
+       "Monumente ale epocii a doua: Biserica Nouă (Nea) a lui Vasile Macedoneanul, care a fixat planul clasic (distrusă după 1453); la Constantinopol, bisericile Pantocratorului și Chora; în Grecia, Dafni și primele biserici athonite (Lavra, Iviron, Vatoped).",
+       "Răspândirea: stilul se întinde în tot Răsăritul și în Italia: San Marco din Veneția (secolele X–XI), după planul Sfinților Apostoli din Constantinopol; în Sicilia, Cefalù, Monreale, Capela Palatină. În Balcani: Sfânta Sofia din Ohrida. În Rusia: Sfânta Sofia din Kiev (1037), Lavra Pecerska (1073). Stilul romanic ia de la Bizanț cupola.",
+       "A treia epocă, Paleologii (1261–1453): după decăderea adusă de ocupația latină din 1204, o ultimă renaștere. Stilul, primit de toate popoarele ortodoxe din Balcani, capătă forme regionale. Monumente: bisericile din Mistra, Sfinții Apostoli din Tesalonic, biserici athonite.",
+       "La sârbi și bulgari: stilul bizantin de tip athonit, cu două abside laterale, cupole mici pe turle înalte și zvelte, nartex dublu. Exemple: Studenița, Gracianița, Deciani, Ravanița; Boiana, Târnovo.",
+       "La ruși: din secolul al XIV-lea, înrâuriri nordice și orientale dau un stil propriu: mulțime de cupole și turle de forme felurite (ceapă, pară, cort), decor bogat. Biserica Sfântul Vasile din Moscova are, după manual, 17 turle."
+      ],
+      "termeni": [
+       [
+        "cupolă",
+        "Boltă emisferică deasupra naosului; închipuie cerul."
+       ],
+       [
+        "pandantivi",
+        "Cele patru triunghiuri sferice care leagă cupola de arcurile de sprijin."
+       ],
+       [
+        "trompe de unghi",
+        "Zidărie care umple colțurile, trecând de la pătrat la cerc."
+       ],
+       [
+        "tambur (turlă)",
+        "Cilindrul care înalță cupola."
+       ],
+       [
+        "cruce greacă",
+        "Cruce cu brațe egale; planul clasic al bisericii bizantine."
+       ],
+       [
+        "cruce înscrisă",
+        "Plan în cruce văzut numai înăuntru, zidurile din afară formând un pătrat."
+       ],
+       [
+        "plan treflat (triconc)",
+        "Plan cu trei abside, ca o frunză de trifoi."
+       ],
+       [
+        "catapeteasmă",
+        "Peretele de icoane care desparte altarul de naos."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Din ce s-a născut arta bizantină?",
+        "Din întâlnirea elenismului, a culturii Orientului și a creștinismului, plămădite la Constantinopol în secolele IV–VI."
+       ],
+       [
+        "Care sunt trăsăturile stilului bizantin?",
+        "Linia curbă și absidele, cupola centrală pe pandantivi, planul în cruce sau treflat, împărțirea în altar, naos și pronaos, exterior sobru și interior bogat, podoabă prin pictură, fără statui."
+       ],
+       [
+        "Prin ce se deosebește de stilul bazilical?",
+        "Bazilica are plan lung, linie dreaptă, tavan plat și privirea spre absidă; biserica bizantină are plan central în cruce, bolți și cupolă, cu centrul de greutate la mijloc."
+       ],
+       [
+        "Care sunt cele trei epoci de înflorire?",
+        "Epoca lui Justinian (secolele VI–VII), a Macedonenilor și Comnenilor (IX–XII) și a Paleologilor (1261–1453)."
+       ]
+      ],
+      "test": [
+       [
+        "Sfânta Sofia a fost zidită între anii:",
+        [
+         "325–330",
+         "532–537",
+         "867–886"
+        ],
+        1
+       ],
+       [
+        "Cupola se leagă de arcuri prin:",
+        [
+         "pandantivi",
+         "pilaștri",
+         "arhitrave"
+        ],
+        0
+       ],
+       [
+        "Planul clasic al bisericii bizantine este:",
+        [
+         "dreptunghiul alungit",
+         "crucea greacă înscrisă în pătrat",
+         "octogonul"
+        ],
+        1
+       ],
+       [
+        "Vârsta de aur a artei bizantine este socotit secolul:",
+        [
+         "al VI-lea",
+         "al XI-lea",
+         "al XV-lea"
+        ],
+        1
+       ],
+       [
+        "În stilul bizantin, podoaba dinăuntru se face mai ales prin:",
+        [
+         "statui",
+         "pictură",
+         "vitralii"
+        ],
+        1
+       ]
+      ]
      }
     ]
    }
@@ -7497,7 +7636,7 @@ window.PLATFORMA = {
   {
    "grup": "Materia scrisă pe capitole",
    "puncte": [
-    "Scrisă: Dogmatică, Morală, Istoria religiilor, Liturgică (p. 23–206, 261–269 și 417–454 din Braniște).",
+    "Scrisă: Dogmatică, Morală, Istoria religiilor, Liturgică (p. 23–206, 261–269 și 417–471 din Braniște).",
     "De scris: Muzică (teoria glasurilor), Apologetică, Drept canonic, Pedagogie digitală.",
     "Nu se pot scrie până nu apar cursurile: Catehetică, Spiritualitate."
    ]
