@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sesiunea de iarnă, anul III</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Cardo:wght@400&display=swap" rel="stylesheet">
+<style>
+/* Plan: stilul Theoulogos. Pictură veche pe tot fundalul, titlu mare cu literă veche direct pe pictură, foaie albă rotunjită dedesubt. O singură temă, luminoasă. */
+:root{color-scheme:light;
+  --alb:#FFFFFF; --piatra:#F3F3F2; --cerneala:#0A1217; --stins:#5B6166; --linie:#ECECEA;
+  --albastru:#14254A; --visiniu:#7A2418; --verde:#224B50; --umbra:#150609;
+  --veche:'SangBleu Empire','SangBleu Empire Trial','Cardo',Georgia,serif; --text:'Inter',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--umbra);color:var(--cerneala);font:400 16px/1.5 var(--text)}
+a{color:var(--albastru);text-underline-offset:3px}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--albastru);outline-offset:2px}
+h1,h2,h3{margin:0;font-weight:400;text-wrap:balance}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@keyframes urca{from{opacity:.4;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+.fundal{position:fixed;inset:0;background:#33080E center 40%/cover no-repeat;filter:saturate(1.1) brightness(1.07)}
+.fundal::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(21,6,9,.46) 0,rgba(21,6,9,.38) 300px,rgba(21,6,9,.12) 420px,rgba(21,6,9,.12) 100%)}
+.tot{position:relative;max-width:1080px;margin:0 auto;padding:0 clamp(12px,3vw,32px) 48px}
+.bara{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;padding:22px 4px 0;color:#fff}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none}
+.marca img{filter:brightness(0) invert(1);display:block}
+.marca .semn{width:30px;height:30px} .titlu-mic{color:#fff;font-size:15px;font-weight:500}
+.bara nav{display:flex;gap:4px;flex-wrap:wrap}
+.bara nav a{color:rgba(255,255,255,.86);text-decoration:none;font-size:15px;padding:8px 14px;border-radius:999px;transition:background-color .4s cubic-bezier(.16,1,.3,1)}
+.bara nav a:hover{background:rgba(255,255,255,.12)}
+.bara nav a[aria-current="page"]{background:rgba(255,255,255,.18);color:#fff;font-weight:500}
+
+.cap{padding:64px 4px 22px;color:#fff;animation:urca .6s cubic-bezier(.16,1,.3,1) both}
+.cap h1{font-family:var(--veche);font-size:clamp(44px,7.4vw,84px);line-height:1;letter-spacing:-.02em;max-width:16ch}
+.cap p{margin:16px 0 0;max-width:60ch;color:rgba(255,255,255,.9);font-size:16px}
+.materii{display:flex;gap:6px;overflow-x:auto;padding:0 4px 8px;scrollbar-width:none}
+.materii::-webkit-scrollbar{display:none}
+.materii a{flex:none;display:flex;align-items:center;gap:8px;white-space:nowrap;text-decoration:none;font-size:14px;color:#fff;background:rgba(21,6,9,.42);padding:8px 14px;border-radius:999px;transition:background-color .4s cubic-bezier(.16,1,.3,1)}
+.materii a:hover{background:rgba(21,6,9,.6)}
+.materii a[aria-current="page"]{background:#fff;color:var(--cerneala);font-weight:500}
+.punct{width:7px;height:7px;border-radius:50%;flex:none;background:currentColor;opacity:.55}
+.punct.urgent{background:#E8A090;opacity:1} a[aria-current="page"] .punct.urgent,.eticheta .punct.urgent{background:var(--visiniu)}
+.punct.gata{background:#9CCBB4;opacity:1} a[aria-current="page"] .punct.gata,.eticheta .punct.gata{background:var(--verde)}
+.punct.asteptare{background:#A9BDE6;opacity:1} a[aria-current="page"] .punct.asteptare,.eticheta .punct.asteptare{background:var(--albastru)}
+
+.foaie{background:var(--alb);border-radius:24px;padding:clamp(18px,3vw,36px);animation:urca .6s .08s cubic-bezier(.16,1,.3,1) both}
+.foaie>:first-child{margin-top:0}
+h2{font-family:var(--veche);font-size:30px;line-height:1.05;letter-spacing:-.01em;margin:44px 0 10px}
+.lamurire{color:var(--stins);font-size:14px;margin:6px 0 0;max-width:68ch}
+.eticheta{display:inline-flex;align-items:center;gap:7px;padding:5px 12px;border-radius:999px;font-size:13px;font-weight:500;background:var(--piatra);color:var(--cerneala);white-space:nowrap}
+.eticheta.urgent{background:var(--visiniu);color:#fff} .eticheta.urgent .punct{display:none}
+.lista{list-style:none;margin:0;padding:0}
+.lista>li{padding:16px 0;border-top:1px solid var(--linie)}
+.lista>li:first-child{border-top-color:transparent}
+.rand{display:flex;align-items:center;gap:14px}
+.rand .miez{flex:1;min-width:0}
+.rand b{display:block;font-weight:500;font-size:16px}
+.rand small{display:block;margin-top:3px;font-size:13px;color:var(--stins);line-height:1.45}
+.cerc{width:44px;height:44px;flex:none;border-radius:50%;background:var(--piatra);display:flex;align-items:center;justify-content:center;font-family:var(--veche);font-size:20px;line-height:1;font-variant-numeric:tabular-nums}
+.cerc.aproape{background:var(--visiniu);color:#fff}
+.cerc.lat{width:auto;min-width:44px;padding:0 14px;border-radius:999px;font-size:15px;white-space:nowrap}
+.capitol{font:500 17px/1.35 var(--text);margin:26px 0 6px}
+.cerc img{width:22px;height:22px}
+.trecut{opacity:.5}
+.spre{font-size:13px;color:var(--stins);white-space:nowrap;text-decoration:none}
+a.spre:hover{color:var(--cerneala)}
+.bifa{display:flex;gap:14px;align-items:center;cursor:pointer}
+.bifa input{width:22px;height:22px;margin:0;accent-color:var(--albastru);flex:none}
+.bifa input:checked+span{color:var(--stins);text-decoration:line-through}
+.grila{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.materie{display:flex;flex-direction:column;justify-content:space-between;gap:22px;min-height:124px;padding:18px;border-radius:16px;background:var(--piatra);text-decoration:none;color:var(--cerneala);transition:background-color .2s cubic-bezier(.16,1,.3,1)}
+.materie:hover{background:#E9E9E7}
+.materie strong{font-family:var(--veche);font-weight:400;font-size:26px;line-height:1}
+.materie .eticheta{background:var(--alb);align-self:flex-start} .materie .eticheta.urgent{background:var(--visiniu)}
+.etape{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.etapa{padding:16px;border-radius:16px;background:var(--piatra);font-size:13px;color:var(--stins);line-height:1.45}
+.etapa i{display:block;font:400 26px/1 var(--veche);color:var(--cerneala);margin-bottom:10px}
+.etapa b{display:block;color:var(--cerneala);font-weight:500;font-size:15px;margin-bottom:3px}
+.etapa.urmeaza{background:var(--albastru);color:rgba(255,255,255,.8)} .etapa.urmeaza b,.etapa.urmeaza i{color:#fff}
+
+.fapte{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 22px;margin:0;font-size:15px}
+.fapte dt{color:var(--stins)} .fapte dd{margin:0}
+.nota{background:var(--piatra);border-radius:16px;padding:16px 18px;margin-top:20px;max-width:74ch;font-size:15px}
+.predare{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px}
+.predare h3{font:500 16px/1.4 var(--text)} .predare .eticheta{align-self:start;justify-self:end}
+.predare .cand{font-size:13px;color:var(--visiniu);font-weight:500;grid-column:1/-1}
+.predare p{grid-column:1/-1;margin:2px 0 0;color:var(--stins);font-size:14px;max-width:74ch}
+.puncte{margin:0;padding:0 0 0 20px;max-width:78ch;font-size:15px} .puncte li{margin:8px 0}
+.lipsa{display:flex;flex-wrap:wrap;gap:8px}
+.lipsa span{background:var(--piatra);border-radius:999px;padding:6px 14px;font-size:13px;color:var(--stins)}
+.tabel{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;min-width:600px}
+th,td{text-align:left;padding:14px 16px 14px 0;border-top:1px solid var(--linie);vertical-align:top}
+th{font-weight:400;color:var(--stins);font-size:13px;border-top:0;padding-top:0}
+td.nr{font-family:var(--veche);font-size:20px;line-height:1.1;white-space:nowrap} td.cand{white-space:nowrap;color:var(--stins);font-size:13px}
+td a{display:inline-block;margin-bottom:3px}
+.gol{color:var(--stins);font-size:13px}
+.cauta{width:100%;max-width:420px;font:inherit;font-size:15px;padding:12px 18px;border:0;border-radius:999px;background:var(--piatra);color:var(--cerneala)}
+.mesaj{padding:20px 0;border-top:1px solid var(--linie)} .mesaj:first-child{border-top:0;padding-top:0}
+.mesaj header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 14px;align-items:baseline}
+.mesaj header b{font-weight:500}
+.mesaj pre{white-space:pre-wrap;font:400 15px/1.55 var(--text);margin:12px 0 14px;padding:16px 18px;background:var(--piatra);border-radius:16px}
+button{font:500 14px var(--text);min-height:40px;padding:0 20px;border-radius:999px;border:0;background:var(--albastru);color:#fff;cursor:pointer;transition:background-color .4s cubic-bezier(.16,1,.3,1)}
+button:hover{background:#0A1217}
+.subsol{display:flex;align-items:center;justify-content:center;gap:8px;color:rgba(255,255,255,.7);font-size:12px;margin-top:22px}
+.subsol img{height:12px;filter:brightness(0) invert(1);opacity:.8}
+
+@media (max-width:700px){
+  .bara{padding-top:16px} .bara nav a{padding:7px 11px;font-size:14px}
+  .cap{padding-top:40px}
+  .fapte{grid-template-columns:1fr;gap:0} .fapte dd{margin-bottom:10px}
+  .spre{display:none}
+}
+</style>
+</head>
+<body>
+<div class="fundal" id="fundal"></div>
+<div class="tot">
+  <header class="bara">
+    <a class="marca" href="#acasa" aria-label="Pagina de început"><img class="semn" src="img/semn.png" alt=""><span class="titlu-mic">Teologie Pastorală · anul III</span></a>
+    <nav id="meniu" aria-label="Pagini"></nav>
+  </header>
+  <div class="cap" id="cap"></div>
+  <nav class="materii" id="materii" aria-label="Materii"></nav>
+  <main class="foaie" id="pagina"></main>
+  <div class="subsol">Teologie Ortodoxă Pastorală, Iași · anul III · semestrul I, 2026–2027</div>
+</div>
+<script src="date.js"></script>
+<script>
+(function(){
+var D=window.PLATFORMA, AZI=new Date(); AZI.setHours(0,0,0,0);
+var LUNI=["ianuarie","februarie","martie","aprilie","mai","iunie","iulie","august","septembrie","octombrie","noiembrie","decembrie"];
+var ZILE=["duminică","luni","marți","miercuri","joi","vineri","sâmbătă"];
+var PAGINI=[["acasa","Termene și materii"],["resurse","Resurse"],["lipsuri","Ce lipsește"]];
+var PICTURI={acasa:"rau",resurse:"munti",lipsuri:"munti"};
+function e(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function leg(l){if(!l)return"";var t=l.slice(0,2),id=l.slice(2);
+  if(t==="f:")return"https://drive.google.com/file/d/"+id+"/view";
+  if(t==="d:")return"https://drive.google.com/drive/folders/"+id;
+  if(t==="s:")return"https://docs.google.com/spreadsheets/d/"+id;return l}
+function a(text,l){return l?'<a href="'+e(leg(l))+'" target="_blank" rel="noopener">'+e(text)+'</a>':e(text)}
+function materie(id){for(var i=0;i<D.materii.length;i++)if(D.materii[i].id===id)return D.materii[i];return null}
+function zile(iso){var p=iso.split("-"),d=new Date(+p[0],p[1]-1,+p[2]);return{d:d,n:Math.round((d-AZI)/864e5)}}
+function peste(n){return n<0?"a trecut":n===0?"azi":n===1?"mâine":"peste "+n+" zile"}
+function eticheta(st){return'<span class="eticheta '+e(st.tip)+'"><span class="punct '+e(st.tip)+'"></span>'+e(st.text)+'</span>'}
+var SAGEATA='<svg viewBox="0 0 16 16" aria-hidden="true" style="width:16px;height:16px;flex:none;color:#5B6166"><path d="M6.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg>';
+var bife={};try{bife=JSON.parse(localStorage.getItem("teologie-bife")||"{}")}catch(x){}
+function tine(){try{localStorage.setItem("teologie-bife",JSON.stringify(bife))}catch(x){}}
+
+function acasa(){
+  var s='<h2>Termene</h2><ul class="lista">';
+  D.termene.forEach(function(t){var z=zile(t.data),m=t.materie&&materie(t.materie);
+    s+='<li class="rand'+(z.n<0?' trecut':'')+'"><span class="cerc'+(z.n>=0&&z.n<=7?' aproape':'')+'">'+z.d.getDate()+'</span>'+
+       '<span class="miez"><b>'+e(t.titlu)+'</b><small>'+ZILE[z.d.getDay()]+', '+z.d.getDate()+' '+LUNI[z.d.getMonth()]+' · '+peste(z.n)+'</small><small>'+e(t.detaliu)+'</small></span>'+
+       (m?'<a class="spre" href="#'+m.id+'">'+e(m.scurt)+'</a>':'')+'</li>'});
+  s+='</ul>';
+  s+='<h2>Materii</h2><div class="grila">';
+  D.materii.forEach(function(m){s+='<a class="materie" href="#'+m.id+'"><strong>'+e(m.scurt)+'</strong>'+eticheta(m.stare)+'</a>'});
+  s+='</div><h2>Cum folosești pagina</h2><ul class="puncte"><li>Fiecare materie are pagina ei: ce se predă și cum se notează, temele de seminar, ce e de citit, materia scrisă pe capitole și resursele.</li><li>Unde un lucru nu se știe încă, scrie limpede că lipsește. Nimic nu e pus din presupuneri.</li><li>Datele de seminar diferă de la o grupă la alta. Unde apare o oră, este a grupei 4.</li></ul>';
+  return{titlu:"Sesiunea de iarnă",sub:"Tot ce trebuie știut la fiecare materie din semestrul I: cerințe, teme, lecturi, materie și resurse. Actualizat pe "+D.actualizat+".",html:s};
+}
+
+function pagMaterie(m){
+  var s='<dl class="fapte"><dt>Stare</dt><dd>'+eticheta(m.stare)+'</dd><dt>Orar</dt><dd>'+e(m.orar)+'</dd>';
+  m.oameni.forEach(function(o){s+='<dt>'+e(o.rol)+'</dt><dd>'+e(o.nume)+(o.contact?' · '+e(o.contact):'')+'</dd>'});
+  s+='</dl>'+(m.nota?'<div class="nota">'+e(m.nota)+'</div>':'');
+  s+='<h2>De predat</h2>';
+  if(m.predat&&m.predat.length){s+='<ul class="lista">';m.predat.forEach(function(p){
+    s+='<li class="predare"><h3>'+e(p.ce)+'</h3><span class="eticheta">'+e(p.stare)+'</span><div class="cand">'+e(p.cand)+'</div><p>'+e(p.cum)+'</p></li>'});s+='</ul>'}
+  else s+='<p class="gol">Nimic de predat.</p>';
+  if(m.teme){s+='<h2>Temele de seminar</h2><div class="tabel"><table><thead><tr><th>Tema</th><th>Data</th><th>Titlu</th><th>De citit</th></tr></thead><tbody>';
+    m.teme.forEach(function(t){s+='<tr><td class="nr">'+e(t.nr)+'</td><td class="cand">'+e(t.data)+'</td><td>'+e(t.titlu)+'</td><td>'+(t.lecturi.length?t.lecturi.map(function(l){return a(l.text,l.leg)}).join('<br>'):'<span class="gol">nu am lecturile</span>')+'</td></tr>'});
+    s+='</tbody></table></div>'}
+  if(m.tematica){s+='<h2>'+e(m.tematica.titlu)+'</h2>'+(m.tematica.nota?'<p class="lamurire" style="margin-bottom:10px">'+e(m.tematica.nota)+'</p>':'')+'<ul class="lista">';
+    m.tematica.teme.forEach(function(t){s+='<li class="rand" style="align-items:flex-start"><span class="cerc'+(t[0].length>2?' lat':'')+'">'+e(t[0])+'</span><span class="miez"><b>'+e(t[1])+'</b><small>'+e(t[2])+'</small>'+(t[3]?'<small>'+e(t[3])+'</small>':'')+'</span></li>'});s+='</ul>'}
+  if(m.seminar&&m.seminar.length)s+='<h2>La seminar</h2><ul class="puncte">'+m.seminar.map(function(x){return'<li>'+e(x)+'</li>'}).join('')+'</ul>';
+  if(m.curs&&m.curs.length)s+='<h2>La curs</h2><ul class="puncte">'+m.curs.map(function(x){return'<li>'+e(x)+'</li>'}).join('')+'</ul>';
+  if(m.citit&&m.citit.length)s+='<h2>De citit</h2><ul class="lista">'+m.citit.map(function(c){return'<li class="rand"><span class="miez">'+a(c.text,c.leg)+(c.leg?'':' <span class="gol">· nu am textul</span>')+'</span></li>'}).join('')+'</ul>';
+  if(m.lipseste&&m.lipseste.length)s+='<h2>Ce lipsește</h2><div class="lipsa">'+m.lipseste.map(function(x){return'<span>'+e(x)+'</span>'}).join('')+'</div>';
+  s+='<h2>Materia</h2>';
+  if(m.materie){s+='<p class="nota" style="margin:0 0 8px">'+e(m.materie.sursa)+'</p>';m.materie.capitole.forEach(function(c){s+='<h3 class="capitol">'+e(c.titlu)+'</h3><ul class="puncte">'+c.puncte.map(function(x){return'<li>'+e(x)+'</li>'}).join('')+'</ul>'})}
+  else s+='<p class="gol">Materia acestei discipline nu este încă scrisă pe capitole.</p>';
+  if(m.resurse&&m.resurse.length)s+='<h2>Resurse</h2>'+listaRes(m.resurse);
+  return{titlu:m.nume,sub:"",html:s};
+}
+function listaRes(r){return'<ul class="lista">'+r.map(function(x){return'<li data-nume="'+e(x.nume.toLowerCase())+'"><a class="rand" style="text-decoration:none;color:inherit" href="'+e(leg(x.leg))+'" target="_blank" rel="noopener"><span class="miez"><b>'+e(x.nume)+'</b><small>'+e(x.fel)+'</small></span>'+SAGEATA+'</a></li>'}).join('')+'</ul>'}
+
+function resurse(){
+  var n=D.alteResurse.length;D.materii.forEach(function(m){n+=m.resurse.length});
+  var s='<input class="cauta" id="cauta" type="search" placeholder="Caută după nume" aria-label="Caută în resurse">';
+  s+='<section data-grup><h2>Generale</h2>'+listaRes(D.alteResurse)+'</section>';
+  D.materii.forEach(function(m){if(m.resurse.length)s+='<section data-grup><h2>'+e(m.nume)+'</h2>'+listaRes(m.resurse)+'</section>'});
+  return{titlu:"Resurse",sub:n+" de legături, pe materii. Fișierele stau într-un dosar Google Drive și se deschid numai pentru cine are acces la el.",html:s};
+}
+function mesaje(){
+  var s='';
+  D.mesaje.forEach(function(m,i){s+='<article class="mesaj"><header><b>'+e(m.catre)+' · '+e(m.materie)+'</b><span class="gol">'+e(m.canal)+'</span></header><pre id="mesaj-'+i+'">'+e(m.text)+'</pre><button type="button" data-copie="mesaj-'+i+'">Copiază textul</button></article>'});
+  return{titlu:"Mesaje",sub:"Scrise, gata de copiat. După ce trimiți unul, bifează-l la Astăzi.",html:s};
+}
+function lipsuri(){
+  var s='';
+  D.necunoscute.forEach(function(g){s+='<h2>'+e(g.grup)+'</h2><ul class="puncte">'+g.puncte.map(function(x){return'<li>'+e(x)+'</li>'}).join('')+'</ul>'});
+  return{titlu:"Ce lipsește",sub:"Lucrurile care nu se știu încă sau nu sunt în bibliotecă. Când apar, se trec la materia lor.",html:s};
+}
+
+function arata(){
+  var h=(location.hash||"#acasa").slice(1),m=materie(h);
+  if(!m&&!PICTURI[h])h="acasa";
+  var p=m?pagMaterie(m):h==="resurse"?resurse():h==="lipsuri"?lipsuri():acasa();
+  document.getElementById("fundal").style.backgroundImage="url(img/"+(m?"vrej":PICTURI[h])+".jpg)";
+  document.getElementById("meniu").innerHTML=PAGINI.map(function(x){return'<a href="#'+x[0]+'"'+(h===x[0]?' aria-current="page"':'')+'>'+x[1]+'</a>'}).join('');
+  document.getElementById("materii").innerHTML=D.materii.map(function(x){return'<a href="#'+x.id+'"'+(h===x.id?' aria-current="page"':'')+' title="'+e(x.stare.text)+'"><span class="punct '+e(x.stare.tip)+'"></span>'+e(x.scurt)+'</a>'}).join('');
+  var cap=document.getElementById("cap");cap.innerHTML='<h1>'+e(p.titlu)+'</h1>'+(p.sub?'<p>'+e(p.sub)+'</p>':'');
+  var pg=document.getElementById("pagina");pg.innerHTML=p.html;
+  [cap,pg].forEach(function(el){el.style.animation="none";void el.offsetWidth;el.style.animation=""});
+  window.scrollTo(0,0);
+  var c=document.querySelector('.materii a[aria-current="page"]');if(c)c.parentNode.scrollLeft=c.offsetLeft-c.parentNode.offsetLeft-40;
+}
+document.addEventListener("change",function(ev){var k=ev.target.getAttribute&&ev.target.getAttribute("data-bifa");if(k){bife[k]=ev.target.checked;tine()}});
+document.addEventListener("input",function(ev){if(ev.target.id!=="cauta")return;var q=ev.target.value.trim().toLowerCase();
+  document.querySelectorAll("[data-grup]").forEach(function(g){var v=0;g.querySelectorAll("[data-nume]").forEach(function(li){var ok=!q||li.getAttribute("data-nume").indexOf(q)>=0;li.style.display=ok?"":"none";if(ok)v++});g.style.display=v?"":"none"})});
+document.addEventListener("click",function(ev){var id=ev.target.getAttribute&&ev.target.getAttribute("data-copie");if(!id)return;var b=ev.target,el=document.getElementById(id);
+  function ales(){var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent="Selectat, apasă Ctrl+C"}
+  try{navigator.clipboard.writeText(el.textContent).then(function(){b.textContent="Copiat";setTimeout(function(){b.textContent="Copiază textul"},1800)},ales)}catch(x){ales()}});
+window.addEventListener("hashchange",arata);
+arata();
+})();
+</script>
+</body>
+</html>
