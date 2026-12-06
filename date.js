@@ -411,6 +411,62 @@ window.PLATFORMA = {
        "Definiție: dogma este un adevăr revelat de Dumnezeu, formulat de Biserică și propovăduit de ea în vederea mântuirii.",
        "După cuprins, dogmele sunt punctele planului de mântuire și îndumnezeire, cuprinse și realizate în revelația supranaturală, care culminează în Hristos. Ele Îl explică pe Hristos și lucrarea Lui în relația cu Tatăl și cu Duhul Sfânt (Ioan 14, 6).",
        "Două trăsături esențiale: dogma este adevăr descoperit și adevăr formulat de Biserică. Amândouă s-au săvârșit prin lucrarea Duhului Sfânt, Care a inspirat pe profeți și a fost prezent la Sinoadele Ecumenice."
+      ],
+      "ob": [
+       "să dai definiția dogmei",
+       "să arăți sensurile cuvântului „dogmă” în Scriptură"
+      ],
+      "intrebari": [
+       [
+        "Care este definiția dogmei?",
+        "Un adevăr revelat de Dumnezeu, formulat de Biserică și propovăduit de ea în vederea mântuirii."
+       ],
+       [
+        "Care loc din Noul Testament dă sensul preluat de teologie?",
+        "Fapte 16, 4: hotărârile luate de Apostoli la Sinodul din Ierusalim."
+       ],
+       [
+        "Prin ce se deosebește dogma de canon?",
+        "Dogma este adevăr de credință, canonul este regulă de viață."
+       ]
+      ],
+      "test": [
+       [
+        "Verbul grecesc dokeo înseamnă:",
+        [
+         "a părea, a crede, a hotărî",
+         "a scrie, a însemna",
+         "a sluji, a jertfi"
+        ],
+        0
+       ],
+       [
+        "În câte locuri apare „dogmă” în Noul Testament?",
+        [
+         "3",
+         "5",
+         "7"
+        ],
+        1
+       ],
+       [
+        "Sensul politic, de edict imperial, apare la:",
+        [
+         "Coloseni 2, 14",
+         "Fapte 16, 4",
+         "Luca 2, 1"
+        ],
+        2
+       ],
+       [
+        "Cele două trăsături esențiale ale dogmei:",
+        [
+         "adevăr descoperit și adevăr formulat de Biserică",
+         "adevăr vechi și adevăr scris",
+         "adevăr rațional și adevăr demonstrat"
+        ],
+        0
+       ]
       ]
      },
      {
@@ -426,6 +482,62 @@ window.PLATFORMA = {
        "Dogma este proclamată solemn de Biserică, „stâlp și temelie a adevărului” (I Timotei 3, 15), prin Sinoadele Ecumenice. Compendiul dogmelor este Simbolul niceo-constantinopolitan.",
        "Există totuși un progres în înțelegerea adevărului revelat, nu în adevăr: Vincențiu de Lerin (†450), Commonitorium, cap. 23.",
        "După Schisma cea Mare, formularea credinței se face prin „consensus ecclesiae dispersae”, consensul Bisericii răspândite, întemeiat pe acordul Părinților între ei și cu Scriptura."
+      ],
+      "ob": [
+       "să explici legătura dintre revelație și credință",
+       "să arăți de ce revelația s-a încheiat în Hristos"
+      ],
+      "intrebari": [
+       [
+        "De ce nu se primește revelația fără credință?",
+        "Pentru că o persoană se descoperă numai celui care i se deschide. Credința este dispoziția de primire, dar nu produce revelația."
+       ],
+       [
+        "Ce arată Sf. Irineu și Tertulian împotriva gnosticilor?",
+        "Că învățătura Apostolilor s-a păstrat întreagă în Biserică prin succesiunea neîntreruptă a episcopilor."
+       ],
+       [
+        "Ce este „consensus ecclesiae dispersae”?",
+        "Consensul Bisericii răspândite, întemeiat pe acordul Părinților între ei și cu Scriptura; prin el se formulează credința după Schisma cea Mare."
+       ]
+      ],
+      "test": [
+       [
+        "Biserica este numită „stâlp și temelie a adevărului” la:",
+        [
+         "I Timotei 3, 15",
+         "Efeseni 2, 8",
+         "Galateni 4, 4"
+        ],
+        0
+       ],
+       [
+        "Vincențiu de Lerin vorbește despre:",
+        [
+         "o nouă revelație",
+         "un progres în înțelegerea credinței",
+         "schimbarea dogmelor"
+        ],
+        1
+       ],
+       [
+        "Compendiul dogmelor Bisericii este:",
+        [
+         "Decalogul",
+         "Simbolul apostolic",
+         "Simbolul niceo-constantinopolitan"
+        ],
+        2
+       ],
+       [
+        "După Efeseni 2, 8, mântuirea prin credință este:",
+        [
+         "darul lui Dumnezeu",
+         "rodul faptelor",
+         "urmarea cunoașterii"
+        ],
+        0
+       ]
       ]
      },
      {
@@ -436,6 +548,52 @@ window.PLATFORMA = {
        "Părerea teologică are un temei insuficient în revelație sau nu are deloc. Părerile particulare sunt admise numai dacă nu contrazic dogmele și se privesc cu rezervă.",
        "Învățătura Bisericii dă explicații legate de un anumit timp și este lucrarea unor membri ai ei, nu a Bisericii întregi ca trup.",
        "În Ortodoxie Biserica nu poate greși: este călăuzită de Duhul Sfânt și este trupul lui Hristos, care păzește adevărul prin trăire și îl exprimă în Sinoade prin episcopi."
+      ],
+      "ob": [
+       "să deosebești dogma, teologumena și părerea teologică"
+      ],
+      "intrebari": [
+       [
+        "Ce este o teologumenă? Dă un exemplu.",
+        "O învățătură cu temei în revelație, larg răspândită, dar fără consensul unanim al Bisericii. Exemplu: timpul creării îngerilor."
+       ],
+       [
+        "Când sunt admise părerile particulare?",
+        "Numai dacă nu contrazic dogmele; se privesc cu rezervă."
+       ],
+       [
+        "De ce Biserica nu poate greși?",
+        "Este călăuzită de Duhul Sfânt și este trupul lui Hristos, care păzește adevărul prin trăire și îl exprimă în Sinoade prin episcopi."
+       ]
+      ],
+      "test": [
+       [
+        "Exemplu de teologumenă:",
+        [
+         "Sfânta Treime",
+         "timpul creării îngerilor",
+         "întruparea Fiului"
+        ],
+        1
+       ],
+       [
+        "O teologumenă se apropie de dogmă:",
+        [
+         "cu cât este mai veche",
+         "cu cât are consensul mai deplin al Bisericii",
+         "cu cât are mai mulți autori"
+        ],
+        1
+       ],
+       [
+        "Părerea teologică are:",
+        [
+         "temei insuficient în revelație",
+         "consens unanim",
+         "definiție sinodală"
+        ],
+        0
+       ]
       ]
      },
      {
@@ -446,6 +604,53 @@ window.PLATFORMA = {
        "3. Adevăr necesar mântuirii, în care își au temeiul învățăturile morale și canoanele.",
        "4. Adevăr neschimbabil, dat o dată pentru totdeauna. Neschimbabil nu înseamnă static: adevărul este trăit de Biserică în Hristos, prin Duhul Sfânt. Antinomiile credinței se rezolvă numai în contemplație.",
        "5. Adevăr care duce la mântuire, nu dat pentru curiozitate. Fără credință nu se ajunge la mântuire, iar credința dreaptă are nevoie de dogme."
+      ],
+      "ob": [
+       "să enumeri cele cinci note ale dogmei",
+       "să spui ce concepții respinge fiecare"
+      ],
+      "intrebari": [
+       [
+        "Care sunt cele cinci note ale dogmei?",
+        "Adevăr revelat; adevăr formulat, apărat și păstrat de Biserică; adevăr necesar mântuirii; adevăr neschimbabil; adevăr care duce la mântuire."
+       ],
+       [
+        "Ce concepții sunt respinse prin primele două note?",
+        "Concepția raționalistă sau sentimentalistă (dogma ca formulă a sentimentului religios) și cea modernistă (dogma ca rod al trăirii subiective)."
+       ],
+       [
+        "Neschimbabil înseamnă static?",
+        "Nu. Adevărul este trăit de Biserică în Hristos, prin Duhul Sfânt."
+       ]
+      ],
+      "test": [
+       [
+        "Antinomiile credinței se rezolvă:",
+        [
+         "prin demonstrație",
+         "în contemplație",
+         "prin vot"
+        ],
+        1
+       ],
+       [
+        "După concepția modernistă, dogmele sunt:",
+        [
+         "adevăruri revelate",
+         "rodul trăirii religioase subiective",
+         "hotărâri politice"
+        ],
+        1
+       ],
+       [
+        "Dogma este dată:",
+        [
+         "spre mântuire",
+         "pentru curiozitate",
+         "pentru dezbatere"
+        ],
+        0
+       ]
       ]
      },
      {
@@ -458,6 +663,62 @@ window.PLATFORMA = {
        "Evagrie Ponticul: cine se roagă cu adevărat este teolog. Sf. Ioan Gură de Aur: întâi rugăciunea, apoi cuvântul (Fapte 6, 4); rugăciunea în Biserică este mai puternică decât cea de unul singur.",
        "Curățirea de patimi este condiția apropierii de Dumnezeu: Sf. Grigorie de Nazianz, Cuvântarea 20. Sf. Grigorie de Nyssa: teologia este un munte înalt și greu de urcat.",
        "Teologia scolastică, dimpotrivă, a raționalizat cunoașterea lui Dumnezeu și a simplificat tainele credinței."
+      ],
+      "ob": [
+       "să explici de ce cunoașterea dogmatică este antinomică",
+       "să arăți legătura dintre teologie și rugăciune"
+      ],
+      "intrebari": [
+       [
+        "De ce este cunoașterea dogmatică suprarațională?",
+        "Pentru că adevărul revelat este formulat de o rațiune transfigurată de har; rațiunea singură prinde numai aspecte ale realității."
+       ],
+       [
+        "Ce legătură este între teologie și rugăciune?",
+        "Cunoașterea dogmatică se desăvârșește în dialogul viu cu Hristos, care are la bază rugăciunea. Evagrie: cine se roagă cu adevărat este teolog."
+       ],
+       [
+        "Ce se reproșează teologiei scolastice?",
+        "Că a raționalizat cunoașterea lui Dumnezeu și a simplificat tainele credinței."
+       ]
+      ],
+      "test": [
+       [
+        "„Dacă te rogi cu adevărat, ești teolog” aparține lui:",
+        [
+         "Evagrie Ponticul",
+         "Tertulian",
+         "Vincențiu de Lerin"
+        ],
+        0
+       ],
+       [
+        "Teologia ca „munte înalt și greu de urcat”:",
+        [
+         "Sf. Ioan Gură de Aur",
+         "Sf. Grigorie de Nyssa",
+         "Fericitul Augustin"
+        ],
+        1
+       ],
+       [
+        "„În parte cunoaștem” se află la:",
+        [
+         "Romani 1, 20",
+         "Ioan 14, 6",
+         "I Corinteni 13, 9"
+        ],
+        2
+       ],
+       [
+        "Coborârea lui Dumnezeu la nivelul cunoașterii omului se numește:",
+        [
+         "chenoză",
+         "analogie",
+         "teologumenă"
+        ],
+        0
+       ]
       ]
      },
      {
@@ -469,6 +730,53 @@ window.PLATFORMA = {
        "Inspirația este actul prin care Dumnezeu îl face pe om capabil să primească și să transmită revelația. Dogma se deosebește de inspirație: nu mai aduce adevăruri noi, pentru că revelația s-a încheiat în Hristos. Duhul Sfânt ajută Biserica să pătrundă adevărul deja revelat.",
        "În creștinism adevărul se transmite prin iubire și este o Persoană, nu o abstracție. De aceea adevărul nu este încredințat unei singure persoane, ci Bisericii: „Părutu-s-a Duhului Sfânt și nouă” (Fapte 15, 28).",
        "A. Homiakov a scos în evidență rolul sobornicesc al Bisericii în apărarea adevărului revelat."
+      ],
+      "ob": [
+       "să dai temeiurile cunoașterii naturale",
+       "să deosebești inspirația de dogmă"
+      ],
+      "intrebari": [
+       [
+        "Care sunt temeiurile biblice ale cunoașterii naturale?",
+        "Psalmul 18, 1; Înțelepciunea lui Solomon 13, 5; Romani 1, 20."
+       ],
+       [
+        "De ce nu ajunge cunoașterea naturală?",
+        "Numai revelația supranaturală îl ferește pe om să confunde pe Creator cu natura și îi descoperă cele necesare mântuirii."
+       ],
+       [
+        "Prin ce se deosebește dogma de inspirație?",
+        "Inspirația îl face pe om capabil să primească și să transmită revelația. Dogma nu aduce adevăruri noi: Duhul ajută Biserica să pătrundă adevărul deja revelat."
+       ]
+      ],
+      "test": [
+       [
+        "„Părutu-s-a Duhului Sfânt și nouă” se află la:",
+        [
+         "Fapte 15, 28",
+         "Fapte 16, 4",
+         "Fapte 17, 7"
+        ],
+        0
+       ],
+       [
+        "Sufletul „creștin din fire” este expresia lui:",
+        [
+         "Origen",
+         "Tertulian",
+         "Homiakov"
+        ],
+        1
+       ],
+       [
+        "Rolul sobornicesc al Bisericii a fost subliniat de:",
+        [
+         "Berdiaev",
+         "Ritschl",
+         "A. Homiakov"
+        ],
+        2
+       ]
       ]
      },
      {
@@ -480,6 +788,62 @@ window.PLATFORMA = {
        "A treia este asemănarea omului cu Dumnezeu: pornește de la omul desăvârșit, iar desăvârșirea este rodul energiei necreate cu care omul conlucrează.",
        "Două rătăciri: antropomorfismul, care vorbește despre Dumnezeu și despre om în același fel, și agnosticismul, care afirmă necunoașterea lui Dumnezeu. În epoca modernă, Schleiermacher și Ritschl au negat dogmei orice caracter intelectual.",
        "Calea ortodoxă le evită pe amândouă: orice exprimare a unui conținut transcendent trebuie curățată de sensibil. Sf. Maxim Mărturisitorul, Răspunsuri către Talasie 60: cunoștința prin raționament mișcă dorința spre cunoștința trăită prin participare."
+      ],
+      "ob": [
+       "să definești analogia și cele trei feluri ale ei",
+       "să numești cele două rătăciri"
+      ],
+      "intrebari": [
+       [
+        "Ce este analogia?",
+        "Metoda prin care omul urcă de la creație la Dumnezeu pe calea asemănării."
+       ],
+       [
+        "Care sunt cele trei feluri de analogie?",
+        "Cea care pornește de la creație; cea care pornește de la om și de la îngeri; asemănarea omului cu Dumnezeu."
+       ],
+       [
+        "Ce rătăciri evită calea ortodoxă?",
+        "Antropomorfismul și agnosticismul."
+       ]
+      ],
+      "test": [
+       [
+        "Fericitul Augustin a căutat chipul Treimii în:",
+        [
+         "familie",
+         "funcțiile sufletului",
+         "cosmos"
+        ],
+        1
+       ],
+       [
+        "Părinții răsăriteni au pornit de la:",
+        [
+         "familie",
+         "funcțiile sufletului",
+         "legile naturii"
+        ],
+        0
+       ],
+       [
+        "Au negat dogmei orice caracter intelectual:",
+        [
+         "Irineu și Tertulian",
+         "Schleiermacher și Ritschl",
+         "Platon și Aristotel"
+        ],
+        1
+       ],
+       [
+        "„Către Autolic” este scrisă de:",
+        [
+         "Sf. Teofil al Antiohiei",
+         "Sf. Maxim Mărturisitorul",
+         "Sf. Iustin"
+        ],
+        0
+       ]
       ]
      },
      {
@@ -493,6 +857,62 @@ window.PLATFORMA = {
        "În Vechiul Testament: sulul cărții dat lui Iezechiel să îl mănânce (Iezechiel 2, 8–9), simbol al profeției.",
        "În Noul Testament: porumbelul (iubirea), limbile de foc (puterea curățitoare a harului), suflarea (lucrarea sacerdotală).",
        "Simbolul nu se confundă niciodată cu cel simbolizat, cum face magia. El îndeamnă la transfigurarea omului (Sf. Maxim Mărturisitorul, Scolii la Sf. Dionisie Areopagitul)."
+      ],
+      "ob": [
+       "să definești simbolul",
+       "să explici de ce simbolul nu este magie"
+      ],
+      "intrebari": [
+       [
+        "Ce este simbolul?",
+        "Un semn material care învăluie și dezvăluie o prezență spirituală; are o parte văzută și una nevăzută."
+       ],
+       [
+        "Cum se leagă simbolul de analogie?",
+        "Simbolul arată prezența divinului în uman, analogia arată modul existenței lor."
+       ],
+       [
+        "De ce simbolul nu este magie?",
+        "Pentru că simbolul nu se confundă niciodată cu cel simbolizat; el îndeamnă la transfigurarea omului."
+       ]
+      ],
+      "test": [
+       [
+        "Partea adâncă a sufletului, căreia i se adresează revelația:",
+        [
+         "nous",
+         "sarx",
+         "ethos"
+        ],
+        0
+       ],
+       [
+        "Limbile de foc simbolizează:",
+        [
+         "iubirea",
+         "puterea curățitoare a harului",
+         "lucrarea sacerdotală"
+        ],
+        1
+       ],
+       [
+        "Sulul cărții dat spre mâncare apare la:",
+        [
+         "Daniel 10",
+         "Isaia 6",
+         "Iezechiel 2, 8–9"
+        ],
+        2
+       ],
+       [
+        "Cunoașterea simbolică este condiționată de:",
+        [
+         "credință",
+         "rațiune",
+         "studiu"
+        ],
+        0
+       ]
       ]
      },
      {
@@ -506,6 +926,62 @@ window.PLATFORMA = {
        "Biserica Apuseană, la Hippo (393) și Cartagina (397), sub autoritatea Fericitului Augustin, le-a primit în canon și pe celelalte. Biserica Răsăriteană, la Laodiceea (364), canoanele 59 și 60, a primit numai cărțile canonice; cele bune de citit au autoritate relativă.",
        "Scriptura și Biserica se implică reciproc. Scriptura a fost scrisă în Biserică, iar Biserica a dat mărturie despre autenticitatea și originea ei apostolică; canonul se datorează Bisericii.",
        "Scriptura nu se naște odată cu Biserica, ci ulterior, în Biserică, ca fixare în scris a unei părți din tradiția apostolică. Biserica are față de Scriptură o întâietate în timp și una de funcție, dar se hrănește din ea și se cercetează în lumina ei."
+      ],
+      "ob": [
+       "să numești căile revelației",
+       "să explici canonul și legătura Scripturii cu Biserica"
+      ],
+      "intrebari": [
+       [
+        "Pe ce căi se dă revelația?",
+        "Pe cale naturală, pe calea credinței și prin descoperirea slavei lui Dumnezeu."
+       ],
+       [
+        "Cum diferă canonul răsăritean de cel apusean?",
+        "Răsăritul (Laodiceea, 364) primește numai cărțile canonice; Apusul (Hippo 393, Cartagina 397) le primește și pe celelalte."
+       ],
+       [
+        "Care este legătura dintre Scriptură și Biserică?",
+        "Se implică reciproc. Scriptura s-a scris în Biserică, iar Biserica îi garantează autenticitatea; Biserica are întâietate în timp și de funcție, dar se hrănește din Scriptură."
+       ]
+      ],
+      "test": [
+       [
+        "Sinodul de la Laodiceea a avut loc în:",
+        [
+         "325",
+         "364",
+         "397"
+        ],
+        1
+       ],
+       [
+        "„Anaghinoscomena” înseamnă:",
+        [
+         "cărți bune de citit",
+         "cărți oprite",
+         "cărți pierdute"
+        ],
+        0
+       ],
+       [
+        "A susținut că revelația nu s-a încheiat:",
+        [
+         "Vincențiu de Lerin",
+         "Sf. Irineu",
+         "Ioachim de Flora"
+        ],
+        2
+       ],
+       [
+        "Canonul alexandrin cuprinde:",
+        [
+         "numai cărțile canonice",
+         "și celelalte cărți",
+         "numai Noul Testament"
+        ],
+        1
+       ]
       ]
      }
     ]
@@ -633,6 +1109,62 @@ window.PLATFORMA = {
        "Definiția Teologiei morale: disciplina teologică ce, pe temeiul Revelației împlinite în Iisus Hristos și actualizate în spațiul sacramental și liturgic al Bisericii, analizează critic și prezintă științific principiile fundamentale ale vieții morale creștine.",
        "Obiectul eticii este ethosul omenesc. Primele tratate: Aristotel, Etica nicomahică și Etica eudemică. Scopul este practic: să devenim virtuoși, nu să cunoaștem virtutea (Etica nicomahică II, 2).",
        "Sf. Maxim Mărturisitorul, Răspunsuri către Talasie 27: deosebirea dintre logos (definiția poruncii) și tropos (modul de împlinire). Este lectură de curs."
+      ],
+      "ob": [
+       "să definești teologia și Teologia morală",
+       "să explici originea cuvintelor „morală” și „etică”"
+      ],
+      "intrebari": [
+       [
+        "Care este definiția Teologiei morale?",
+        "Disciplina teologică ce, pe temeiul Revelației împlinite în Hristos și actualizate în spațiul sacramental și liturgic al Bisericii, analizează critic și prezintă științific principiile fundamentale ale vieții morale creștine."
+       ],
+       [
+        "Căror trei nevoi răspundea teologia în Biserica primară?",
+        "Catehetică, apologetică și doxologică."
+       ],
+       [
+        "Care sunt cele două etape ale vieții creștine la Evagrie?",
+        "Practicul (poruncile și virtutea, care duc la nepătimire) și gnosticul (contemplația naturală, apoi teologia)."
+       ]
+      ],
+      "test": [
+       [
+        "„Moralis” vine de la:",
+        [
+         "mos, moris",
+         "mors, mortis",
+         "modus"
+        ],
+        0
+       ],
+       [
+        "Întrebarea cunoașterii morale este:",
+        [
+         "funcționează?",
+         "este frumos?",
+         "este bine sau rău?"
+        ],
+        2
+       ],
+       [
+        "Scopul eticii, după Aristotel, este:",
+        [
+         "să cunoaștem virtutea",
+         "să devenim virtuoși",
+         "să definim binele"
+        ],
+        1
+       ],
+       [
+        "Deosebirea logos–tropos apare la:",
+        [
+         "Sf. Maxim Mărturisitorul",
+         "Clement Romanul",
+         "Platon"
+        ],
+        0
+       ]
       ]
      },
      {
@@ -652,6 +1184,62 @@ window.PLATFORMA = {
        "Specificul creștin: filosofia antică vedea în om un microcosmos. Părinții precizează că vocația ultimă a omului vine din calitatea de icoană a lui Dumnezeu: omul este preot al creației, chemat să o înalțe spre Dumnezeu. Creația este o „Biserică în devenire”, loc al unei Liturghii cosmice. Numirea animalelor de către Adam este investirea lui cu vocație sacerdotală.",
        "Sf. Maxim Mărturisitorul, cele cinci distincții: necreat și creat; inteligibil și sensibil; cer și pământ; rai și restul pământului; bărbat și femeie. Vocația originară a omului era să le unească și să recapituleze în sine universul, îndumnezeindu-se împreună cu el.",
        "Lectură obligatorie: Sf. Maxim Mărturisitorul, Ambigua 42 (PSB 80), despre căderea lui Adam. Facultativ: P. Nellas, „Omul, animal îndumnezeit”, capitolul „Veșmintele de piele”."
+      ],
+      "ob": [
+       "să explici ce înseamnă omul ca chip al lui Dumnezeu",
+       "să definești vocația și specificul ei creștin"
+      ],
+      "intrebari": [
+       [
+        "Ce este vocația în Teologia morală?",
+        "Invitația pe care Dumnezeu o face omului de a-și asuma existența în comuniune cu El și răspunsul concret al omului."
+       ],
+       [
+        "Care sunt cele cinci distincții ale Sf. Maxim?",
+        "Necreat și creat; inteligibil și sensibil; cer și pământ; rai și restul pământului; bărbat și femeie."
+       ],
+       [
+        "Prin ce depășește omul calitatea de microcosmos?",
+        "Prin calitatea de icoană a lui Dumnezeu: este preot al creației, chemat să o înalțe spre Dumnezeu."
+       ]
+      ],
+      "test": [
+       [
+        "Verbul „bara” apare în Facere 1 de:",
+        [
+         "două ori",
+         "trei ori",
+         "șapte ori"
+        ],
+        1
+       ],
+       [
+        "„Is” și „issa” înseamnă:",
+        [
+         "bărbat și femeie, mire și mireasă",
+         "trup și suflet",
+         "cer și pământ"
+        ],
+        0
+       ],
+       [
+        "Omul duhovnicesc se numește:",
+        [
+         "sarkinos",
+         "psychikos",
+         "pnevmatikos"
+        ],
+        2
+       ],
+       [
+        "Numirea animalelor arată vocația:",
+        [
+         "sacerdotală a omului",
+         "războinică",
+         "economică"
+        ],
+        0
+       ]
       ]
      },
      {
@@ -672,6 +1260,62 @@ window.PLATFORMA = {
        "Lupta pentru supraviețuire este ambivalentă moral: amână moartea și poate prilejui mântuirea, dar predispune la păcat.",
        "Afectele fundamentale: pofta și teama (la anticipare), plăcerea și durerea (la împlinire). „Binele” și „răul” afectiv nu coincid neapărat cu cele obiective. După cădere, binele se reduce la plăcere și răul la durere: goana după plăcere și fuga de durere, cerc vicios.",
        "Lectură obligatorie: Romani 5 și 7, apoi 6 și 8, în această ordine."
+      ],
+      "ob": [
+       "să explici binele și răul ca viață și moarte",
+       "să arăți urmările căderii"
+      ],
+      "intrebari": [
+       [
+        "Ce este răul după Sf. Maxim?",
+        "Abaterea lucrării puterilor firii de la scopul lor: necunoașterea Cauzei, căderea în simțualitate, iubirea de sine."
+       ],
+       [
+        "Ce relații strică căderea?",
+        "Cu Dumnezeu, cu sine, cu semenii și cu creația."
+       ],
+       [
+        "Care sunt cele două citiri ale lui Romani 5, 12?",
+        "„Pentru că toți au păcătuit” în Adam, sau „în care”, adică în moarte, toți păcătuiesc, fiind muritori."
+       ]
+      ],
+      "test": [
+       [
+        "Problema fundamentală a moralei este:",
+        [
+         "a deosebi binele real de cel aparent",
+         "a defini plăcerea",
+         "a evita orice risc"
+        ],
+        0
+       ],
+       [
+        "„Trupul morții” apare la:",
+        [
+         "Romani 7, 24",
+         "Matei 6, 21",
+         "Facere 2, 7"
+        ],
+        0
+       ],
+       [
+        "Afectele de la anticipare sunt:",
+        [
+         "plăcerea și durerea",
+         "pofta și teama",
+         "bucuria și tristețea"
+        ],
+        1
+       ],
+       [
+        "Moartea „taie păcatul, ca răul să nu fie nemuritor”:",
+        [
+         "Sf. Ioan Damaschin",
+         "Sf. Macarie",
+         "Sf. Grigorie Teologul"
+        ],
+        2
+       ]
       ]
      },
      {
@@ -689,6 +1333,62 @@ window.PLATFORMA = {
        "Răspunsul creștin pornește de la scindarea omului între voire și faptă (Romani 7, 15–24) și o vede depășită în Persoana lui Hristos. Creștinismul nu aduce o morală nouă, ci „zidirea cea nouă” (II Corinteni 5, 17).",
        "Adevărul creștin se cunoaște prin comuniunea cu Dumnezeu, primită ca dar, nu prin cugetare. Totul stă în biruința asupra morții (I Corinteni 15, 14).",
        "Ethosul nou este ethosul dragostei care îl cuprinde și pe vrăjmaș, pentru că nu se mai teme de moarte. Botezul este împărtășirea de moartea și învierea lui Hristos: moare omul vechi."
+      ],
+      "ob": [
+       "să urmărești drumul de la Socrate la Aristotel",
+       "să dai răspunsul creștin la întrebarea despre fericire"
+      ],
+      "intrebari": [
+       [
+        "De ce este Socrate inițiatorul eticii?",
+        "A mutat atenția filosofiei de la natură la cunoașterea de sine a omului."
+       ],
+       [
+        "Care este dilema din Euthyphron și răspunsul creștin?",
+        "Cuviosul e plăcut zeilor fiindcă e cuvios, sau invers? Creștin: un lucru e bun pentru că îl voiește Dumnezeul personal."
+       ],
+       [
+        "De ce rămâne fericirea teoretică la Aristotel?",
+        "Pentru că fericirea deplină cere nemurire, iar nemuritor este doar intelectul, nu omul întreg."
+       ]
+      ],
+      "test": [
+       [
+        "Virtutea supremă la Platon:",
+        [
+         "dreptatea",
+         "bărbăția",
+         "cumpătarea"
+        ],
+        0
+       ],
+       [
+        "Calea de mijloc la Aristotel este:",
+        [
+         "absolută",
+         "raportată la cel care făptuiește",
+         "media aritmetică"
+        ],
+        1
+       ],
+       [
+        "Scindarea dintre voire și faptă este descrisă la:",
+        [
+         "Romani 7, 15–24",
+         "Ioan 1",
+         "Matei 5"
+        ],
+        0
+       ],
+       [
+        "Creștinismul aduce:",
+        [
+         "o morală nouă",
+         "un cod de legi",
+         "zidirea cea nouă în Hristos"
+        ],
+        2
+       ]
       ]
      },
      {
@@ -711,6 +1411,62 @@ window.PLATFORMA = {
        "Credința în Hristos este credință în Treime (Ioan 12, 44–45; Sf. Vasile cel Mare, Despre Sfântul Duh 11). Dogma Treimii este arhetipul unității Bisericii (Ioan 17).",
        "Așa cum dogmele se cuprind în „Iisus este Hristosul”, poruncile se cuprind în porunca iubirii (Romani 13, 8). Dogmele păzesc hotarele adevărului, poruncile păzesc hotarele libertății (Marcu Ascetul).",
        "Înaintea legii lui Moise, legea morală s-a exprimat prin legământ. Cu Noe: motivul este căderea în materialitate, semnul este curcubeul. Cu Avraam: motivul este căderea în orgoliu, semnul este tăierea împrejur."
+      ],
+      "ob": [
+       "să definești legea morală și imperativul",
+       "să explici poruncile ca lucrări dumnezeiești"
+      ],
+      "intrebari": [
+       [
+        "Ce este moralitatea unei fapte?",
+        "Calitatea ei de faptă conștientă și liberă, raportată la legea morală."
+       ],
+       [
+        "Cum se formulează legea morală naturală?",
+        "Negativ: ce ție nu-ți place, altuia nu-i face. Pozitiv: Matei 7, 12. Temei: Romani 2, 14–15."
+       ],
+       [
+        "Ce se întâmplă când se uită că în poruncă este Dumnezeu Însuși?",
+        "Poruncile ajung formule seci (convenție) sau idoli (fariseism, fundamentalism)."
+       ]
+      ],
+      "test": [
+       [
+        "„Lex” vine de la:",
+        [
+         "ligare, a lega",
+         "legere, a citi",
+         "levare, a ridica"
+        ],
+        0
+       ],
+       [
+        "Sfârșitul legii este Hristos:",
+        [
+         "Romani 8, 2",
+         "Romani 10, 4",
+         "Romani 13, 8"
+        ],
+        1
+       ],
+       [
+        "Semnul legământului cu Noe:",
+        [
+         "tăierea împrejur",
+         "tablele legii",
+         "curcubeul"
+        ],
+        2
+       ],
+       [
+        "Poruncile păzesc hotarele:",
+        [
+         "libertății",
+         "adevărului",
+         "cetății"
+        ],
+        0
+       ]
       ]
      },
      {
@@ -728,6 +1484,62 @@ window.PLATFORMA = {
        "VIII (20, 15). Porunca apără proprietatea materială, intelectuală și spirituală. Teme: dobânda, plagiatul.",
        "IX (20, 16). Minciuna este o realitate falsă. Este posibilă fiindcă nu știm totul și depindem de ce ni se spune. Este gravă fiindcă distruge încrederea, care este și esența credinței.",
        "X (20, 17). Arată rădăcina lăuntrică a faptelor. Romani 7: legea oprește pofta și îmi arată „închisoarea” în care sunt. Ieșirea este moartea omului vechi; de aici se trece la legea Noului Testament."
+      ],
+      "ob": [
+       "să explici rostul Decalogului",
+       "să comentezi pe scurt fiecare poruncă"
+      ],
+      "intrebari": [
+       [
+        "De ce este Decalogul „pedagog spre Hristos”?",
+        "Pentru că păstrează monoteismul și ideea mesianică."
+       ],
+       [
+        "Ce cuprind cele două table?",
+        "Prima: datoriile față de Dumnezeu (eliberarea de idolatrie). A doua: datoriile față de aproapele (eliberarea de filavtie)."
+       ],
+       [
+        "De ce este gravă minciuna?",
+        "Distruge încrederea dintre oameni, iar încrederea este și esența credinței."
+       ]
+      ],
+      "test": [
+       [
+        "Prima poruncă cu făgăduință este:",
+        [
+         "a IV-a",
+         "a V-a",
+         "a I-a"
+        ],
+        1
+       ],
+       [
+        "Ura este ucidere spirituală:",
+        [
+         "I Ioan 3, 15",
+         "Iacov 5, 12",
+         "Efeseni 6, 4"
+        ],
+        0
+       ],
+       [
+        "Porunca a X-a privește:",
+        [
+         "proprietatea",
+         "jurământul",
+         "rădăcina lăuntrică a faptelor"
+        ],
+        2
+       ],
+       [
+        "Adevărata odihnă este:",
+        [
+         "Învierea",
+         "sâmbăta",
+         "somnul"
+        ],
+        0
+       ]
       ]
      },
      {
@@ -743,6 +1555,61 @@ window.PLATFORMA = {
        "VII. Făcătorii de pace. Virtutea: pacea. Răsplata: înfierea. Patima opusă: răzbunarea. Pacea lăuntrică este libertate.",
        "VIII. Cei prigoniți pentru dreptate. Virtutea: dreptatea lăuntrică. Răsplata: Împărăția cerurilor. Patima opusă: individualismul. A fi drept înseamnă a-i face loc celuilalt în tine.",
        "IX. „Fericiți veți fi când vă vor ocărî...” Virtutea: răbdarea. Răsplata: în ceruri. Patimi opuse: cârtirea, judecata. Este singura fericire în care Hristos Se referă la Sine; mărturisirea Lui nu ocolește Crucea."
+      ],
+      "ob": [
+       "să dai virtutea, răsplata și patima opusă pentru fiecare fericire"
+      ],
+      "intrebari": [
+       [
+        "Ce descriu Fericirile?",
+        "Chipul lui Hristos; sunt o scară a virtuților."
+       ],
+       [
+        "Care sunt cele două mândrii și cele două smerenii?",
+        "Mândrii: a-l disprețui pe frate; a-ți pune isprăvile pe seama ta. Smerenii: a te socoti mai prejos decât toți; a pune toate pe seama lui Dumnezeu."
+       ],
+       [
+        "Care este singura fericire în care Hristos Se referă la Sine?",
+        "A noua: „Fericiți veți fi când vă vor ocărî... din pricina Mea”."
+       ]
+      ],
+      "test": [
+       [
+        "Patimile opuse sărăciei cu duhul:",
+        [
+         "lăcomia și mândria",
+         "mânia",
+         "răzbunarea"
+        ],
+        0
+       ],
+       [
+        "Răsplata celor curați cu inima:",
+        [
+         "înfierea",
+         "vederea lui Dumnezeu",
+         "săturarea"
+        ],
+        1
+       ],
+       [
+        "Patima opusă blândeții:",
+        [
+         "zgârcenia",
+         "nepocăința",
+         "mânia"
+        ],
+        2
+       ],
+       [
+        "Făcătorii de pace primesc:",
+        [
+         "înfierea",
+         "mângâierea",
+         "pământul"
+        ],
+        0
+       ]
       ]
      },
      {
@@ -759,6 +1626,62 @@ window.PLATFORMA = {
        "„Iubiți pe vrăjmașii voștri.” În fața adversității sunt trei căi: împotrivirea, cedarea și prisosul („mergi cu el două mile”, Matei 5, 39–42). Numai ce dăruim de bunăvoie scapă fricii de moarte și rămâne al nostru („comori în cer”).",
        "„Ce faceți voi mai mult?” (Matei 5, 47). Acest „mai mult”, oricât de mic, ține de viața cea nouă primită la Botez: omul cel nou (Efeseni 4, 24; Coloseni 3, 10). Contează direcția în care mergi, nu cât de sus ești.",
        "Relația dintre legea Vechiului și a Noului Testament: Hristos reia poruncile („Să nu ucizi”, „Să nu fii desfrânat”, „Să nu mărturisești strâmb”) și le duce până la rădăcina lor lăuntrică."
+      ],
+      "ob": [
+       "să explici milostenia, rugăciunea și postul",
+       "să arăți logica nouă a Predicii de pe Munte"
+      ],
+      "intrebari": [
+       [
+        "Care sunt „faptele dreptății” din Matei 6?",
+        "Milostenia, rugăciunea și postul."
+       ],
+       [
+        "Care sunt cele trei logici ale Predicii de pe Munte?",
+        "Logica iertării, logica necondiționării și logica prisosului."
+       ],
+       [
+        "Ce aduce nou Noul Testament?",
+        "Nu un standard de neatins, ci o viață nouă, însușită prin împreună-murirea și viețuirea cu Hristos, pe calea poruncilor."
+       ]
+      ],
+      "test": [
+       [
+        "„Tatăl nostru” are:",
+        [
+         "cinci cereri",
+         "șapte cereri",
+         "zece cereri"
+        ],
+        1
+       ],
+       [
+        "Faptă a milei sufletești:",
+        [
+         "a sfătui pe cei îndoielnici",
+         "a îmbrăca pe cei goi",
+         "a îngropa pe cei morți"
+        ],
+        0
+       ],
+       [
+        "„Mergi cu el două mile” ilustrează:",
+        [
+         "împotrivirea",
+         "cedarea",
+         "prisosul"
+        ],
+        2
+       ],
+       [
+        "Porunca nouă se află la:",
+        [
+         "Ioan 13, 34",
+         "Matei 7, 12",
+         "Romani 2, 14"
+        ],
+        0
+       ]
       ]
      }
     ]

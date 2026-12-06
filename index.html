@@ -62,6 +62,25 @@ h2{font-family:var(--veche);font-size:30px;line-height:1.05;letter-spacing:-.01e
 .rand small{display:block;margin-top:3px;font-size:13px;color:var(--stins);line-height:1.45}
 .cerc{width:44px;height:44px;flex:none;border-radius:50%;background:var(--piatra);display:flex;align-items:center;justify-content:center;font-family:var(--veche);font-size:20px;line-height:1;font-variant-numeric:tabular-nums}
 .cerc.aproape{background:var(--visiniu);color:#fff}
+.cerc.facut{background:var(--verde);color:#fff}
+.buton{display:inline-flex;align-items:center;min-height:40px;padding:0 20px;border-radius:999px;background:var(--albastru);color:#fff;text-decoration:none;font-size:14px;font-weight:500;transition:background-color .4s cubic-bezier(.16,1,.3,1)}
+.buton:hover{background:#0A1217} .buton.gol-b{background:var(--piatra);color:var(--cerneala)} .buton.gol-b:hover{background:#E9E9E7}
+.mers{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:14px 0 8px;font-size:14px;color:var(--stins)}
+.bara-mers{flex:1 1 180px;height:6px;border-radius:999px;background:var(--piatra);overflow:hidden} .bara-mers span{display:block;height:100%;background:var(--verde);border-radius:999px}
+.firimituri{margin:0;font-size:14px;color:var(--stins)}
+.pasi{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0} .pasi span{background:var(--piatra);border-radius:999px;padding:6px 14px;font-size:13px}
+.materia{margin:0;padding:0;list-style:none;counter-reset:idee;max-width:80ch}
+.materia li{counter-increment:idee;position:relative;padding:12px 0 12px 44px;border-top:1px solid var(--linie);font-size:16px;line-height:1.55} .materia li:first-child{border-top-color:transparent}
+.materia li::before{content:counter(idee);position:absolute;left:0;top:11px;width:30px;height:30px;border-radius:50%;background:var(--piatra);font:400 15px/30px var(--veche);text-align:center}
+.intrebare{border-top:1px solid var(--linie);max-width:80ch} .intrebare:first-of-type{border-top-color:transparent}
+.intrebare summary{cursor:pointer;padding:14px 0;font-weight:500} .intrebare p{margin:0 0 16px;padding:14px 18px;background:var(--piatra);border-radius:16px;font-size:15px}
+.itest{border:0;margin:0 0 18px;padding:0;max-width:80ch} .itest legend{font-weight:500;padding:0;margin-bottom:8px}
+.itest label{display:flex;gap:12px;align-items:center;padding:10px 14px;border-radius:12px;background:var(--piatra);margin-top:6px;cursor:pointer;font-size:15px}
+.itest input{width:18px;height:18px;margin:0;accent-color:var(--albastru);flex:none}
+.itest label.corect{background:#DDEBE4;box-shadow:inset 0 0 0 1.5px var(--verde)} .itest label.corect span::after{content:" · corect";color:var(--verde);font-weight:500}
+.itest label.gresit{background:#F3E1DE;box-shadow:inset 0 0 0 1.5px var(--visiniu)} .itest label.gresit span::after{content:" · greșit";color:var(--visiniu);font-weight:500}
+.rezultat{font-weight:500;margin:0 0 12px;min-height:1px} .rezultat.bine{color:var(--verde)} .rezultat.slab{color:var(--visiniu)}
+.inainte{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:28px}
 .cerc.lat{width:auto;min-width:44px;padding:0 14px;border-radius:999px;font-size:15px;white-space:nowrap}
 .capitol{font:500 17px/1.35 var(--text);margin:26px 0 6px}
 .cerc img{width:22px;height:22px}
@@ -160,7 +179,7 @@ function acasa(){
   s+='</ul>';
   s+='<h2>Materii</h2><div class="grila">';
   D.materii.forEach(function(m){s+='<a class="materie" href="#'+m.id+'"><strong>'+e(m.scurt)+'</strong>'+eticheta(m.stare)+'</a>'});
-  s+='</div><h2>Cum folosești pagina</h2><ul class="puncte"><li>Fiecare materie are pagina ei: ce se predă și cum se notează, temele de seminar, ce e de citit, materia scrisă pe capitole și resursele.</li><li>Unde un lucru nu se știe încă, scrie limpede că lipsește. Nimic nu e pus din presupuneri.</li><li>Datele de seminar diferă de la o grupă la alta. Unde apare o oră, este a grupei 4.</li></ul>';
+  s+='</div><h2>Cum folosești pagina</h2><ul class="puncte"><li>Fiecare materie are pagina ei: ce ai de făcut, cursul pe module, temele de seminar, lecturile și resursele.</li><li>Un modul se face în patru pași: citești materia, răspunzi la întrebările de verificare, dai testul, bifezi modulul. La sfârșit este testul întregii materii.</li><li>Unde un lucru nu se știe încă, scrie limpede că lipsește. Nimic nu e pus din presupuneri.</li><li>Datele de seminar diferă de la o grupă la alta. Unde apare o oră, este a grupei 4.</li></ul>';
   return{titlu:"Sesiunea de iarnă",sub:"Tot ce trebuie știut la fiecare materie din semestrul I: cerințe, teme, lecturi, materie și resurse. Actualizat pe "+D.actualizat+".",html:s};
 }
 
@@ -168,10 +187,11 @@ function pagMaterie(m){
   var s='<dl class="fapte"><dt>Stare</dt><dd>'+eticheta(m.stare)+'</dd><dt>Orar</dt><dd>'+e(m.orar)+'</dd>';
   m.oameni.forEach(function(o){s+='<dt>'+e(o.rol)+'</dt><dd>'+e(o.nume)+(o.contact?' · '+e(o.contact):'')+'</dd>'});
   s+='</dl>'+(m.nota?'<div class="nota">'+e(m.nota)+'</div>':'');
-  s+='<h2>De predat</h2>';
+  s+='<h2>Ce ai de făcut</h2>';
   if(m.predat&&m.predat.length){s+='<ul class="lista">';m.predat.forEach(function(p){
     s+='<li class="predare"><h3>'+e(p.ce)+'</h3><span class="eticheta">'+e(p.stare)+'</span><div class="cand">'+e(p.cand)+'</div><p>'+e(p.cum)+'</p></li>'});s+='</ul>'}
   else s+='<p class="gol">Nimic de predat.</p>';
+  s+=listaModule(m);
   if(m.teme){s+='<h2>Temele de seminar</h2><div class="tabel"><table><thead><tr><th>Tema</th><th>Data</th><th>Titlu</th><th>De citit</th></tr></thead><tbody>';
     m.teme.forEach(function(t){s+='<tr><td class="nr">'+e(t.nr)+'</td><td class="cand">'+e(t.data)+'</td><td>'+e(t.titlu)+'</td><td>'+(t.lecturi.length?t.lecturi.map(function(l){return a(l.text,l.leg)}).join('<br>'):'<span class="gol">nu am lecturile</span>')+'</td></tr>'});
     s+='</tbody></table></div>'}
@@ -181,11 +201,42 @@ function pagMaterie(m){
   if(m.curs&&m.curs.length)s+='<h2>La curs</h2><ul class="puncte">'+m.curs.map(function(x){return'<li>'+e(x)+'</li>'}).join('')+'</ul>';
   if(m.citit&&m.citit.length)s+='<h2>De citit</h2><ul class="lista">'+m.citit.map(function(c){return'<li class="rand"><span class="miez">'+a(c.text,c.leg)+(c.leg?'':' <span class="gol">· nu am textul</span>')+'</span></li>'}).join('')+'</ul>';
   if(m.lipseste&&m.lipseste.length)s+='<h2>Ce lipsește</h2><div class="lipsa">'+m.lipseste.map(function(x){return'<span>'+e(x)+'</span>'}).join('')+'</div>';
-  s+='<h2>Materia</h2>';
-  if(m.materie){s+='<p class="nota" style="margin:0 0 8px">'+e(m.materie.sursa)+'</p>';m.materie.capitole.forEach(function(c){s+='<h3 class="capitol">'+e(c.titlu)+'</h3><ul class="puncte">'+c.puncte.map(function(x){return'<li>'+e(x)+'</li>'}).join('')+'</ul>'})}
-  else s+='<p class="gol">Materia acestei discipline nu este încă scrisă pe capitole.</p>';
   if(m.resurse&&m.resurse.length)s+='<h2>Resurse</h2>'+listaRes(m.resurse);
   return{titlu:m.nume,sub:"",html:s};
+}
+function fn(t){return t.replace(/^\d+\.\s*/,'')}
+function gata(m,k){return !!bife['modul-'+m.id+'-'+k]}
+function listaModule(m){
+  var s='<h2>Cursul pe module</h2>';
+  if(!m.materie)return s+'<p class="gol">Modulele acestei materii nu sunt încă scrise.</p>';
+  var c=m.materie.capitole,f=0,urm=-1;c.forEach(function(x,k){if(gata(m,k))f++;else if(urm<0)urm=k});
+  s+='<p class="nota" style="margin:0 0 6px">'+e(m.materie.sursa)+'</p>';
+  s+='<div class="mers"><div class="bara-mers"><span style="width:'+Math.round(100*f/c.length)+'%"></span></div><span>'+f+' din '+c.length+' module terminate</span>'+
+     '<a class="buton" href="#'+m.id+'-m'+((urm<0?0:urm)+1)+'">'+(f===0?'Începe cu modulul 1':urm<0?'Reia de la început':'Continuă cu modulul '+(urm+1))+'</a></div><ul class="lista">';
+  c.forEach(function(x,k){s+='<li><a class="rand" style="text-decoration:none;color:inherit" href="#'+m.id+'-m'+(k+1)+'"><span class="cerc'+(gata(m,k)?' facut':'')+'">'+(k+1)+'</span><span class="miez"><b>'+e(fn(x.titlu))+'</b><small>'+x.puncte.length+' idei · '+(x.intrebari?x.intrebari.length:0)+' întrebări de verificare · test cu '+(x.test?x.test.length:0)+' întrebări'+(gata(m,k)?' · terminat':'')+'</small></span>'+SAGEATA+'</a></li>'});
+  s+='</ul><p style="margin:14px 0 0"><a class="buton gol-b" href="#'+m.id+'-test">Testul întregii materii</a></p>';
+  return s;
+}
+function intrebareTest(t,id){
+  return '<fieldset class="itest" data-ok="'+t[2]+'"><legend>'+e(t[0])+'</legend>'+t[1].map(function(o,j){return'<label><input type="radio" name="'+id+'" id="'+id+'-'+j+'" value="'+j+'"><span>'+e(o)+'</span></label>'}).join('')+'</fieldset>';
+}
+function pagModul(m,k){
+  var c=m.materie.capitole,x=c[k],s='<p class="firimituri"><a href="#'+m.id+'">'+e(m.scurt)+'</a> · Modulul '+(k+1)+' din '+c.length+'</p>';
+  s+='<div class="pasi"><span>1. Citește materia</span><span>2. Răspunde la întrebări</span><span>3. Dă testul</span><span>4. Bifează modulul</span></div>';
+  if(x.ob)s+='<h2>La final trebuie să știi</h2><ul class="puncte">'+x.ob.map(function(o){return'<li>'+e(o)+'</li>'}).join('')+'</ul>';
+  s+='<h2>Materia</h2><ol class="materia">'+x.puncte.map(function(o){return'<li>'+e(o)+'</li>'}).join('')+'</ol>';
+  if(x.intrebari){s+='<h2>Întrebări de verificare</h2><p class="lamurire" style="margin-bottom:10px">Răspunde cu voce tare sau în scris, apoi deschide răspunsul.</p>';
+    x.intrebari.forEach(function(q){s+='<details class="intrebare"><summary>'+e(q[0])+'</summary><p>'+e(q[1])+'</p></details>'})}
+  if(x.test){s+='<h2>Testează-ți cunoștințele</h2><div data-test>'+x.test.map(function(t,j){return intrebareTest(t,'t'+k+'-'+j)}).join('')+'<p class="rezultat" aria-live="polite"></p><button type="button" data-verifica>Verifică răspunsurile</button></div>'}
+  s+='<h2>Încheierea modulului</h2><label class="bifa"><input type="checkbox" id="gata-'+k+'" data-bifa="modul-'+m.id+'-'+k+'"'+(gata(m,k)?' checked':'')+'><span>Am terminat modulul</span></label>';
+  s+='<div class="inainte">'+(k>0?'<a class="buton gol-b" href="#'+m.id+'-m'+k+'">Modulul anterior</a>':'<span></span>')+(k<c.length-1?'<a class="buton" href="#'+m.id+'-m'+(k+2)+'">Modulul următor</a>':'<a class="buton" href="#'+m.id+'-test">Testul întregii materii</a>')+'</div>';
+  return{titlu:fn(x.titlu),sub:m.nume,html:s};
+}
+function pagTest(m){
+  var s='<p class="firimituri"><a href="#'+m.id+'">'+e(m.scurt)+'</a> · Testul întregii materii</p><div data-test>',n=0;
+  m.materie.capitole.forEach(function(x,k){if(!x.test)return;s+='<h3 class="capitol">Modulul '+(k+1)+'. '+e(fn(x.titlu))+'</h3>';x.test.forEach(function(t,j){s+=intrebareTest(t,'g'+k+'-'+j);n++})});
+  s+='<p class="rezultat" aria-live="polite"></p><button type="button" data-verifica>Verifică răspunsurile</button></div>';
+  return{titlu:"Testează-ți cunoștințele",sub:m.nume+' · '+n+' întrebări din toate modulele',html:s};
 }
 function listaRes(r){return'<ul class="lista">'+r.map(function(x){return'<li data-nume="'+e(x.nume.toLowerCase())+'"><a class="rand" style="text-decoration:none;color:inherit" href="'+e(leg(x.leg))+'" target="_blank" rel="noopener"><span class="miez"><b>'+e(x.nume)+'</b><small>'+e(x.fel)+'</small></span>'+SAGEATA+'</a></li>'}).join('')+'</ul>'}
 
@@ -208,9 +259,11 @@ function lipsuri(){
 }
 
 function arata(){
-  var h=(location.hash||"#acasa").slice(1),m=materie(h);
+  var h=(location.hash||"#acasa").slice(1),m=materie(h),sub=null;
+  var mm=/^([a-z]+)-(m(\d+)|test)$/.exec(h);
+  if(mm&&materie(mm[1])&&materie(mm[1]).materie){m=materie(mm[1]);var cc=m.materie.capitole;if(mm[2]==="test")sub="test";else if(+mm[3]>=1&&+mm[3]<=cc.length)sub=+mm[3]-1;h=m.id}
   if(!m&&!PICTURI[h])h="acasa";
-  var p=m?pagMaterie(m):h==="resurse"?resurse():h==="lipsuri"?lipsuri():acasa();
+  var p=sub==="test"?pagTest(m):sub!==null?pagModul(m,sub):m?pagMaterie(m):h==="resurse"?resurse():h==="lipsuri"?lipsuri():acasa();
   document.getElementById("fundal").style.backgroundImage="url(img/"+(m?"vrej":PICTURI[h])+".jpg)";
   document.getElementById("meniu").innerHTML=PAGINI.map(function(x){return'<a href="#'+x[0]+'"'+(h===x[0]?' aria-current="page"':'')+'>'+x[1]+'</a>'}).join('');
   document.getElementById("materii").innerHTML=D.materii.map(function(x){return'<a href="#'+x.id+'"'+(h===x.id?' aria-current="page"':'')+' title="'+e(x.stare.text)+'"><span class="punct '+e(x.stare.tip)+'"></span>'+e(x.scurt)+'</a>'}).join('');
@@ -223,7 +276,13 @@ function arata(){
 document.addEventListener("change",function(ev){var k=ev.target.getAttribute&&ev.target.getAttribute("data-bifa");if(k){bife[k]=ev.target.checked;tine()}});
 document.addEventListener("input",function(ev){if(ev.target.id!=="cauta")return;var q=ev.target.value.trim().toLowerCase();
   document.querySelectorAll("[data-grup]").forEach(function(g){var v=0;g.querySelectorAll("[data-nume]").forEach(function(li){var ok=!q||li.getAttribute("data-nume").indexOf(q)>=0;li.style.display=ok?"":"none";if(ok)v++});g.style.display=v?"":"none"})});
-document.addEventListener("click",function(ev){var id=ev.target.getAttribute&&ev.target.getAttribute("data-copie");if(!id)return;var b=ev.target,el=document.getElementById(id);
+document.addEventListener("click",function(ev){
+  if(ev.target.hasAttribute&&ev.target.hasAttribute("data-verifica")){var cutie=ev.target.closest("[data-test]"),bune=0,tot=0,ner=0;
+    cutie.querySelectorAll(".itest").forEach(function(f){tot++;var ok=+f.getAttribute("data-ok"),ales=f.querySelector("input:checked");
+      f.querySelectorAll("label").forEach(function(l,j){l.classList.remove("corect","gresit");if(j===ok)l.classList.add("corect")});
+      if(!ales)ner++;else if(+ales.value===ok)bune++;else ales.parentNode.classList.add("gresit")});
+    var r=cutie.querySelector(".rezultat");r.textContent=bune+" din "+tot+" corecte."+(ner?" "+ner+" fără răspuns.":"")+(bune===tot?" Poți trece mai departe.":" Recitește ideile la care ai greșit și mai încearcă o dată.");r.className="rezultat "+(bune===tot?"bine":"slab");return}
+  var id=ev.target.getAttribute&&ev.target.getAttribute("data-copie");if(!id)return;var b=ev.target,el=document.getElementById(id);
   function ales(){var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent="Selectat, apasă Ctrl+C"}
   try{navigator.clipboard.writeText(el.textContent).then(function(){b.textContent="Copiat";setTimeout(function(){b.textContent="Copiază textul"},1800)},ales)}catch(x){ales()}});
 window.addEventListener("hashchange",arata);
