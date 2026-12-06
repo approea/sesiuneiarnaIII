@@ -99,7 +99,8 @@ window.PLATFORMA = {
    "lipseste": [
     "Lista completă a textelor repartizate la seminar",
     "Capitolele din manual care intră la examen",
-    "Forma examenului"
+    "Forma examenului",
+    "Modulele pentru restul manualului (de la p. 46 încolo)"
    ],
    "resurse": [
     {
@@ -110,7 +111,166 @@ window.PLATFORMA = {
    ],
    "seminar": [
     "Textele vin din apologeții de limbă greacă (colecția PSB, volumul 2). Exemplu de repartizare: Sf. Teofil al Antiohiei, „Către Autolic”, cartea a II-a, capitolele 1–10."
-   ]
+   ],
+   "materie": {
+    "sursa": "Module scrise după „Apologetica ortodoxă”, volumul I, coordonat de Adrian Lemeni (Ed. Basilica), capitol cu capitol. Manualul este scris discursiv; aici sunt ideile lui, rezumate și puse în ordine, cu întrebările de la sfârșitul fiecărui capitol. Deocamdată: Introducerea și capitolul 1 din partea întâi (p. 17–45). Nu înlocuiește manualul.",
+    "capitole": [
+     {
+      "titlu": "1. Ce este Apologetica ortodoxă",
+      "intro": "Sf. Grigorie Palama pune o întrebare care răstoarnă tot ce credem despre apărarea credinței: orice raționament este răsturnat de alt raționament; viața însă, cine o răstoarnă? De aici pornește manualul. Apologetul nu este avocat, este martor.",
+      "retine": "Apologetica ortodoxă este mărturisirea eclesială a Adevărului, care este Hristos: mărturisire a Evangheliei și combatere a învățăturilor greșite, în duhul Părinților. Nu este demonstrație prin rațiunea autonomă, ca în schema scolastică. Părinții țin împreună două lucruri: prețuirea culturii și a rațiunii și faptul că Dumnezeu este mai presus de rațiune, cunoscut prin viață.",
+      "ob": [
+       "să spui ce este Apologetica în înțeles ortodox și prin ce se deosebește de cea scolastică",
+       "să arăți cele două perspective patristice asupra culturii și rațiunii",
+       "să răspunzi la cele trei întrebări de la sfârșitul capitolului"
+      ],
+      "puncte": [
+       "Motto-ul manualului: „Veți cunoaște Adevărul, iar Adevărul vă va face liberi” (Ioan 8, 32). Motto-ul capitolului: să fiți gata totdeauna să răspundeți oricui vă cere socoteală despre nădejdea voastră, „cu blândețe și cu frică, având cuget curat” (I Petru 3, 15–16).",
+       "De ce un manual nou: după patru decenii de dictatură ateistă, în care Apologetica a fost scoasă din școlile teologice, manualul este o reparație. Comuniștii nu puteau îngădui tocmai disciplina care pune teologia în dialog cu filosofia, știința și arta.",
+       "Urmarea: lipsește o tradiție universitară românească solidă a disciplinei și a dialogului dintre teologie, filosofie și știință.",
+       "Critica manualelor vechi: cele interbelice, oricât de valoroase, urmăreau să dovedească rațional adevăruri generale ale religiei (existența lui Dumnezeu, nemurirea sufletului) și adevăruri creștine (Dumnezeu personal, Revelația, Întruparea). Rațiunea era înțeleasă numai ca rațiune discursivă, iar metoda semăna cu a științelor profane.",
+       "Apologetică și Teologie Fundamentală: primul nume ține mai mult de metodă (apărarea credinței cu ajutorul rațiunii), al doilea de conținut (adevărurile generale ale religiei). Definirea aceasta este însă o urmare a teologiei raționaliste de tip scolastic.",
+       "Complexul teologiei: într-o lume dominată de rațiunea autonomă, teologia a ajuns să stea în defensivă față de știință și filosofie și să-și îndreptățească adevărurile prin criteriile acestora, în locul criteriilor vieții duhovnicești.",
+       "Definiția ortodoxă: Apologetica este o coordonată permanentă a Bisericii. Cuprinde deodată mărturisirea Adevărului dătător de viață al Evangheliei și combaterea concepțiilor greșite care strâmbă învățătura de credință.",
+       "Nu adaptare, ci mărturisire: Părinții au răspuns problemelor vremii lor fără a potrivi mesajul Bisericii după mentalitatea epocii; l-au rostit în Duhul Sfânt, pentru nevoile fiecărei epoci.",
+       "Fără triumfalism: felul ortodox de a face apologetică nu îngăduie o atitudine triumfalistă și mulțumită de sine. Apologetica este îmbrățișarea pe care creștinul o întinde lumii, ca s-o poarte spre viața în Hristos, Logosul în care toate își află sensul.",
+       "Rațiunea redusă: sub înrâurirea ideologiilor, rațiunea a fost ruptă de rădăcina ei religioasă și redusă la unealtă de demonstrații și algoritmi. De aici clișeul opoziției dintre rațiune și credință, un antagonism artificial.",
+       "Structura iconică a creației: prin Întrupare, creația se arată ca icoană care trimite la Hristos, Arhetipul și ținta ei. Raționalitatea lumii și rațiunea omului sunt structurate de Rațiunea-Hristos. Prin închinare, rațiunea își regăsește chemarea și depășește deopotrivă raționalismul și pietismul.",
+       "Părintele Dumitru Stăniloae: a arătat rațiunea ca împreună-lucrare a omului cu harul și a tradus și tâlcuit scrieri de căpetenie pentru Apologetică: ale Sf. Grigorie de Nyssa, Sf. Maxim Mărturisitorul și Sf. Grigorie Palama.",
+       "Chemarea românească: sinteza dintre latinitate și ortodoxie poate face punte între Răsărit și Apus. După Părintele Stăniloae, poporul nostru unește spiritul apusean, mai robit rațiunii care desparte, cu Ortodoxia răsăriteană, care pune accentul pe comuniune și pe taină.",
+       "Lumea de azi: persoana este apăsată de sistemul tehnologizat, de crize morale, economice și ecologice, de relativism, sincretism și individualism. Cu atât mai mult trebuie afirmată dimensiunea ei spirituală.",
+       "Dubla invitație a manualului: asumarea Apologeticii ca teologie mărturisitoare și deschiderea către datele filosofiei și ale științelor, citite duhovnicește.",
+       "Avertisment: credința Bisericii nu se întemeiază pe argumente omenești, oricât de rafinate. Încrederea în rațiunea autonomă naște o cunoaștere îngâmfată și micșorează credința (Ioan 5, 44).",
+       "Discernământul: se naște din smerenie (Sf. Petru Damaschinul). Puterea lui Hristos se arată în slăbiciune: „când sunt slab, atunci sunt tare” (II Corinteni 12, 9–10).",
+       "Mărturisirea, firul neîntrerupt: de la apostoli la apologeți și Părinți, aceeași afirmare: Hristos este Calea, Adevărul și Viața. Pentru iudei, El este Mesia; pentru greci, Logosul care luminează ce întrezărise filosofia; magii arată că în El se împlinesc și căutările neamurilor.",
+       "Trei legi care duc la Hristos: legea naturală din creație, Legea scrisă a Vechiului Testament („călăuză spre Hristos”, Galateni 3, 24) și legea din inima omului, care i-a călăuzit pe păgâni (Romani 2, 14–15).",
+       "Apologeții greci: Sf. Iustin Martirul: tot ce s-a spus cu dreaptă judecată de către oameni ne aparține nouă, creștinilor. Tațian, Atenagora și Teofil al Antiohiei critică politeismul și preiau, cu alegere, concepte ale filosofiei, dându-le înțelesuri noi. Clement Alexandrinul: filosofia a fost pentru greci călăuză spre Hristos, cum a fost Legea pentru evrei.",
+       "Apologeții latini: Sf. Irineu și Tertulian mai degrabă critică filosofia, socotind-o izvorul ereziilor. Recunosc totuși la păgâni o întrezărire a Adevărului, pusă nu pe seama logosului din om, ci a suflării dumnezeiești din fiecare urmaș al lui Adam.",
+       "Prima perspectivă patristică, prețuirea creației și a cunoașterii: Sf. Vasile cel Mare: lumea este școala făpturilor raționale. Sf. Grigorie de Nyssa: cum evreii au luat cu ei bogățiile egiptenilor, așa creștinul ia bogăția culturii profane (filosofia, geometria, astronomia, logica), ca să împodobească templul tainei. Sf. Maxim: rațiunea curățită de patimi poate ajunge de la făpturi la Făcător.",
+       "Adevărul la mijloc: după Sf. Grigorie de Nyssa, creștinismul păstrează din iudaism unitatea firii, iar din elenism deosebirea persoanelor, îndreptând greșeala fiecăruia.",
+       "A doua perspectivă patristică, Dumnezeu mai presus de rațiune: pentru cunoașterea Lui trebuie dezlipire de patimi și înălțare mai presus de cele văzute (Sf. Grigorie de Nazianz). Adevărul credinței nu se reduce la rațiune (Sf. Maxim).",
+       "Disputa cu Varlaam: pentru Varlaam de Calabria, filosofia și Revelația ar duce la același adevăr, iar cunoașterea teoretică ar fi mai însemnată decât virtuțile. Sf. Grigorie Palama răspunde: credința este o înțelegere mai presus de înțelegere, iar împlinirea poruncilor și despătimirea țin de cunoașterea adevărată. A-L cunoaște pe Dumnezeu înseamnă a trăi în comuniune cu El, prin energiile necreate.",
+       "Echilibrul ortodox: nici erudiție teoretică fără viață, nici făptuire care disprețuiește învățătura și efortul de înțelegere. Ortodoxia prețuiește rațiunea, dar afirmă deosebirea de ființă dintre necreat și creat.",
+       "Ascultarea de Părinți: căderea omului este ieșire din ascultare; învierea lui este chip al ascultării. Întoarcerea la Părinți nu înseamnă citate și bibliografie, ci trăirea, în același duh, a felului lor de a face teologie.",
+       "Critica scolasticii: Apologetica de azi a rămas printre ultimele redute de construcție scolastică din învățământul ortodox, mărginită la preluarea argumentelor raționale pentru existența lui Dumnezeu. Scolasticii i se reproșează că se ocupă de probleme străine de neliniștile omului (Philotheos Pharos).",
+       "Cuvântul Părinților este viu: fiindcă s-a născut din strădania lor de a răspunde în Duhul Sfânt nevoilor vremii. Îl pierdem dacă doar îl invocăm ca pe o autoritate. Părinții n-au fugit de lume și de cultură, ci le-au îndreptat spre îmbisericire.",
+       "Întrebarea capitolului 1.3: dacă mărturisirea în Duhul Sfânt nu a încetat niciodată în Biserică (Luca 12, 11–12), la ce folosește o disciplină universitară care pregătește metodic răspunsuri? Evanghelia nu are nevoie să capete credibilitate din afară; este credibilă prin Hristos.",
+       "Martori, nu avocați: apologeții nu luptă cu necredința prin constrângerea logicii, ci deschid porțile credinței. Erau conștienți că izvorul lor nu erau însușirile omenești.",
+       "Apologetica nu este luptă împotriva oamenilor: cel care se împotrivește credinței nu este dușman. Adevăratul potrivnic sunt duhurile răutății. Mărturia se dă cu pace și smerenie, cu blândețe și fermitate.",
+       "Sfinții conving altfel: omul viu în Hristos este cea mai bună mărturie. Putem ajuta pe cineva să-și schimbe gândurile (II Corinteni 10, 5), dar convertirea este darul lui Dumnezeu, nu rodul unei priceperi.",
+       "Pilda Sf. Pavel: „tuturor toate m-am făcut” (I Corinteni 9, 19–22). Nici laxism doctrinar, nici fundamentalism care calcă libertatea de căutare a aproapelui.",
+       "Planul manualului: întâi descoperirea literaturii apologetice a Bisericii; apoi aplicarea ei la o Apologetică de azi. Redescoperirea cere o inspirație hrănită liturgic: duhul mărturisirii este al Cincizecimii."
+      ],
+      "extra": [
+       "Subiectele de la sfârșitul capitolului, din manual: 1. Ce înseamnă întoarcerea la teologia Părinților? 2. Care este relația dintre Duhul Sfânt și apologie? 3. Dați câteva exemple de trăsături specifice unei Apologetici ortodoxe.",
+       "Două trimiteri biblice sunt tipărite greșit în manual, la p. 28: „în El viețuim, ne mișcăm și suntem” este Fapte 17, 28, iar „prin El și pentru El” este Coloseni 1, 16."
+      ],
+      "termeni": [
+       [
+        "Apologetică",
+        "Mărturisirea Adevărului Evangheliei și combaterea învățăturilor greșite, în viața Bisericii."
+       ],
+       [
+        "Teologie Fundamentală",
+        "Numele mai nou al disciplinei, care privește adevărurile de temelie ale credinței."
+       ],
+       [
+        "rațiune autonomă",
+        "Rațiunea ruptă de credință, socotită singura măsură a adevărului."
+       ],
+       [
+        "perspectivă eclesială",
+        "Privirea din lăuntrul vieții Bisericii, nu din afara ei."
+       ],
+       [
+        "structură iconică",
+        "Creația ca icoană care trimite la Hristos, Arhetipul ei."
+       ],
+       [
+        "îmbisericire",
+        "Aducerea lumii și a culturii în viața Bisericii."
+       ],
+       [
+        "scolastică",
+        "Teologia medievală apuseană întemeiată pe demonstrația rațională."
+       ],
+       [
+        "Varlaam de Calabria",
+        "Potrivnicul Sf. Grigorie Palama, pentru care filosofia și Revelația duc la același adevăr."
+       ],
+       [
+        "energii necreate",
+        "Lucrările lui Dumnezeu prin care omul Îl cunoaște și se unește cu El."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce înseamnă întoarcerea la teologia Părinților?",
+        "Nu citate și bibliografie, ci trăirea, în același duh, a felului lor de a face teologie: nedespărțit de viața liturgică și răspunzând în Duhul Sfânt nevoilor vremii."
+       ],
+       [
+        "Care este relația dintre Duhul Sfânt și apologie?",
+        "Apologia este mărturie insuflată de Duhul, nu rod al priceperii omenești: Hristos le făgăduiește ucenicilor că Duhul le va da cuvânt (Luca 12, 11–12). Duhul mărturisirii este al Cincizecimii."
+       ],
+       [
+        "Dați câteva trăsături ale unei Apologetici ortodoxe.",
+        "Este eclesială și duhovnicească; mărturisește, nu demonstrează; prețuiește cultura și rațiunea, dar știe că Dumnezeu este mai presus de ele; se face cu blândețe, fără triumfalism; îl vede pe celălalt ca aproape, nu ca dușman."
+       ],
+       [
+        "Care sunt cele două perspective patristice?",
+        "Prețuirea creației și a întregii cunoașteri omenești, ca drum spre Dumnezeu; și afirmarea că Dumnezeu este mai presus de rațiune, cunoscut prin despătimire și comuniune."
+       ]
+      ],
+      "test": [
+       [
+        "„Orice raționament e răsturnat de alt raționament; viața însă, cine o răstoarnă?” spune:",
+        [
+         "Sf. Grigorie Palama",
+         "Sf. Iustin Martirul",
+         "Clement Alexandrinul"
+        ],
+        0
+       ],
+       [
+        "Filosofia a fost pentru greci călăuză spre Hristos, cum a fost Legea pentru evrei, după:",
+        [
+         "Tertulian",
+         "Clement Alexandrinul",
+         "Sf. Irineu"
+        ],
+        1
+       ],
+       [
+        "Apologeții latini, ca Tertulian, văd în filosofie mai ales:",
+        [
+         "izvorul ereziilor",
+         "o pregătire a Evangheliei",
+         "o formă de rugăciune"
+        ],
+        0
+       ],
+       [
+        "Pilda bogățiilor luate de la egipteni, tâlcuită ca primire a culturii profane, este a:",
+        [
+         "Sf. Grigorie de Nyssa",
+         "Sf. Maxim Mărturisitorul",
+         "Sf. Petru Damaschinul"
+        ],
+        0
+       ],
+       [
+        "După manual, apologeții Bisericii sunt mai degrabă:",
+        [
+         "avocați",
+         "martori",
+         "filosofi"
+        ],
+        1
+       ]
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "catehetica",
@@ -8719,7 +8879,8 @@ window.PLATFORMA = {
    "puncte": [
     "Scrisă: Dogmatică, Morală, Istoria religiilor, Liturgică (p. 23–206, 261–269, 417–471 și 571–603 din Braniște).",
     "Scrisă și Muzica: teoria glasurilor, după suportul de curs.",
-    "De scris: Apologetică, Drept canonic, Pedagogie digitală.",
+    "În lucru: Apologetică (scris primul capitol din manual).",
+    "De scris: Drept canonic, Pedagogie digitală.",
     "Nu se pot scrie până nu apar cursurile: Catehetică, Spiritualitate."
    ]
   }
