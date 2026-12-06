@@ -2391,7 +2391,7 @@ window.PLATFORMA = {
    "lipseste": [
     "Lecturile pentru T10, T11 și T12",
     "Lista completă de pagini pentru examen",
-    "Modulele pentru temele T8–T9 (dharma, caste, stadiile vieții)"
+    "Modulul pentru tema T8: karma, samsara și mokșa („India”, p. 126–148)"
    ],
    "resurse": [
     {
@@ -2427,7 +2427,7 @@ window.PLATFORMA = {
     "Fișa model are trei rubrici: A. idei principale; B. un aspect care mi-a atras atenția; C. observații din seminar."
    ],
    "materie": {
-    "sursa": "Modulele 1–5, despre India, sunt alcătuite din rezumatul de test al lecturilor (Achimescu, „India. Religie și filosofie”; M. Itu; M. Handoca). Modulele 6–15, despre religia grecilor, sunt scrise direct din Pr. Nicolae Achimescu, „Religii ale lumii antice”, paginile anunțate pentru examen: 282–291, 294–309 și 318–334. Nu înlocuiesc cartea",
+    "sursa": "Modulele 1–5, despre India, sunt alcătuite din rezumatul de test al lecturilor (Achimescu, „India. Religie și filosofie”; M. Itu; M. Handoca). Modulele 6–15, despre religia grecilor, sunt scrise direct din Pr. Nicolae Achimescu, „Religii ale lumii antice”, paginile anunțate pentru examen: 282–291, 294–309 și 318–334. Modulele 16–17 sunt scrise din „India. Religie și filosofie”, paginile 118–126 și 148–156 (lecturile temei T9). Nu înlocuiesc cartea",
     "capitole": [
      {
       "titlu": "1. Orientul și Occidentul",
@@ -4012,6 +4012,246 @@ window.PLATFORMA = {
         0
        ]
       ]
+     },
+     {
+      "titlu": "16. Hinduismul ca sistem social. Castele",
+      "intro": "În India poți crede aproape orice și rămâi hindus. Dar dacă mănânci cu cine nu trebuie, ești scos afară. Modulul acesta explică de ce hinduismul se definește cel mai bine nu ca o credință, ci ca o rânduială a societății.",
+      "retine": "Ești hindus prin casta în care te-ai născut și prin regulile ei. Casta de acum este rodul faptelor din viețile trecute, iar cea viitoare se hotărăște acum.",
+      "ob": [
+       "să explici de ce hinduismul este definit ca sistem social",
+       "să deosebești varna de jati",
+       "să descrii cele patru caste și pe cei fără castă"
+      ],
+      "puncte": [
+       "Hinduismul nu are: un întemeietor, o literatură sacră comună, o divinitate supremă ca în monoteism și nici ritualuri comune. Se sprijină teoretic pe Vede, dar însemnătate practică au Upanișadele și scrierile smriti cu caracter sectar.",
+       "O țesătură de religii: pentru unii zeul suprem este Vishnu, pentru alții Șiva; unii cinstesc alți zei, alții sunt atei. Unii practică rituri înfricoșătoare și orgiastice, alții duc o viață ascetică. Hinduismul este o împletire de tipuri religioase, secte, școli teologice și sisteme filosofice.",
+       "Ce au toți în comun: fiecare om se supune ciclului reîncarnărilor, iar reîncarnările sunt rodul propriilor fapte (karman).",
+       "Cea mai bună definiție: un sistem social. Ceea ce leagă aceste credințe atât de felurite este structura socială. Ești hindus prin faptul că ții de una dintre grupele sociale consacrate și îi respecți normele, oricare ți-ar fi convingerile.",
+       "Tolerant și aspru: hinduismul este foarte îngăduitor în privința credinței, dar cine calcă normele sociale ale castei sale este scos din comunitate.",
+       "Semnele din afară: fiecare om se recunoaște după veșminte, podoabe și semnele castei și ale meseriei; pe frunte poartă pictat simbolul zeului ocrotitor. Tânăra, femeia măritată și văduva au fiecare alt costum.",
+       "Codul: un cod amănunțit spune ce ai voie să mănânci, ce poți atinge și cu cine poți vorbi. Încălcarea, chiar din greșeală, atrage pedepse aspre. Rostul lui este ocrotirea identității și a puterii spirituale date de castă.",
+       "Casta și karma: fiecare ține statutul moștenit prin naștere (jati), fiindcă este ceea ce este ca urmare a faptelor din existențele de dinainte. Casta de acum îi oglindește caracterul; casta viitoare va fi hotărâtă de ce face acum. Nimic nu este întâmplare.",
+       "Fără liber arbitru: felul drept de a te purta îl arată legile (dharma) castei (varna) și stadiul de viață (așrama) potrivit vârstei. Grija omului este să își joace rolul, fie că îi place, fie că nu.",
+       "Fiul și tatăl: fiecare se naște în mediul pe care îl merită. Fiul este „predestinat” să ia locul tatălui în meserie și este întărit în ea prin ritualurile de transmitere de pe patul de moarte; atunci devine capul familiei și poartă de grijă jertfelor.",
+       "Neamul și amestecul: un neam nu se stinge când lipsesc urmașii, fiindcă se pot face înfieri, ci când vocația și tradiția familiei sunt părăsite. Amestecul castelor ar însemna pieirea societății. Regimul castelor țintește păstrarea deplină a societății și culturii tradiționale.",
+       "Supunere oarbă: în măsura în care religia hindusă se confundă cu „legea”, ea cere supunere oarbă. Omul este socotit hindus după purtare, după „îndemânarea” de a lucra potrivit legii, nu după ce crede.",
+       "Două cuvinte pentru castă: varna, „culoare” (a pielii), și jati, „naștere”, „familie”. Jati sunt grupuri de familii cu un cod comun, care se închid față de celelalte și practică endogamia, căsătoria numai înăuntrul grupului. Sunt mii și mii. Peste ele, o ideologie milenară a pus ierarhia marilor caste, varna.",
+       "Brahmanii: prima castă. Deținătorii cuvântului sacru, ai Vedelor. Clerici și oameni de cultură: scriu tratate și comentarii, rânduiesc viața religioasă și sărbătorile, alcătuiesc tratate de medicină, arhitectură, astronomie, poezie, muzică, dans și teatru. Sunt și astrologi și sfătuitori, hotărând vremea potrivită pentru marile fapte ale regilor și pentru căsătoriile familiilor.",
+       "Brahmanii azi și rolul lor: casta dăinuie, chiar dacă au ajuns profesori, învățători, ziariști, editori, oameni politici. Ei răspund de ordinea socială, dharma, pe care au alcătuit-o în Tradiție; de aceea regele are un preot brahman și un ministru brahman.",
+       "Brahman prin naștere: ești brahman fiindcă te naști din părinți brahmani, nu prin însușiri proprii. Brahmanul este mai presus prin poziție, nu prin fire. Dacă își calcă îndatoririle, ajunge „om fără castă”, nu membru al castei de mai jos. Un șudra nu poate ajunge brahman, deși o castă întreagă poate urca în ierarhie.",
+       "Curăția brahmanului: statutul lui este legat de puritate. Ocolește orice atingere cu ce este necurat și cu moartea. Este vegetarian, mănâncă puțin și numai cu cei egali cu el. Viața îi este aspră și, teoretic, fără avere. Soția lui trebuie să fie mai puțin îndreptată spre dorințe (kama).",
+       "Kșatriya: a doua castă, războinicii: regi (rajah, maharajah) și căpetenii de oaste. Kșatriya este „sacrificantul”: nu poate asigura belșugul țării și izbânda oștii fără brahman, „sacrificatorul”. Iar brahmanul atârnă de rege pentru trai. Între ei este o legătură de reciprocitate: nu există rege bun fără brahman bun.",
+       "Felul de viață al războinicului: stăpân al bogăției regatului, o folosește și pentru binefaceri, mai ales pentru brahmani. Nu este vegetarian, bea vin, vânează, ucide în luptă și este gata să își dea viața. Restaurantele nevegetariene de pe coasta de răsărit a Deccanului se numesc și azi „restaurante militare”.",
+       "Vaișya: a treia castă: agricultorii și crescătorii de vite, cei care fac să rodească bunurile lumii. Este împărțită în clanuri (viș). Marea masă a țăranilor Indiei sunt vaișya.",
+       "Castele „nobile”: primele trei sunt arya, „pure”, cu intrare liberă în temple. Arya numește mai ales un fel de viață, legat de un ținut în care se pot aduce jertfe: acolo „unde antilopa neagră zburdă în voie” (M. Biardeau).",
+       "Șudra: a patra castă, mai jos de cele trei ariene: cei din sfera serviciilor, mai ales meșteșugari, fierari, croitori, pescari.",
+       "Cei fără castă: „excluși”, „intușabili”, numiți de portughezi paria: măturători, sclavi, oameni cu cele mai umile slujbe. Cei mai cunoscuți sunt candala, pomeniți în literatura vedică târzie: locuiau în afara așezării și, după o mărturie de pe la anul 400 d.Hr., își vesteau venirea lovind într-un lemn. Cărau leșuri și îi executau pe osândiți.",
+       "Două soluții pentru paria: Gandhi (1869–1948) a vrut să îi reintegreze sub numele de Harijan, „poporul lui Hari”, adică al lui Vishnu. Dr. Ambedkar, autorul Constituției laice a Indiei, a propus să părăsească hinduismul și a sugerat budismul, ca tradiție indiană. Cei care se fac creștini sau musulmani încetează să mai fie excluși, fiindcă ies din sistemul castelor."
+      ],
+      "termeni": [
+       [
+        "varna",
+        "„Culoare”: cele patru mari caste."
+       ],
+       [
+        "jati",
+        "„Naștere”: grupul de familii în care te naști, cu cod propriu și endogamie."
+       ],
+       [
+        "endogamie",
+        "Căsătoria numai înăuntrul grupului."
+       ],
+       [
+        "brahman / kșatriya / vaișya / șudra",
+        "Preoții / războinicii / agricultorii / cei din servicii."
+       ],
+       [
+        "arya",
+        "„Pur”, „nobil”: cele trei caste de sus."
+       ],
+       [
+        "paria, candala",
+        "Cei fără castă, „intușabilii”."
+       ],
+       [
+        "Harijan",
+        "„Poporul lui Hari”: numele dat de Gandhi celor fără castă."
+       ]
+      ],
+      "intrebari": [
+       [
+        "De ce este hinduismul definit ca sistem social?",
+        "Pentru că nu are întemeietor, scriptură, zeu suprem sau ritual comun; ceea ce îi leagă pe hinduși este structura socială a castelor și respectarea normelor ei."
+       ],
+       [
+        "Care este legătura dintre castă și karma?",
+        "Casta de acum este urmarea faptelor din existențele trecute, iar casta viitoare va fi hotărâtă de faptele de acum."
+       ],
+       [
+        "Ce au propus Gandhi și Ambedkar pentru cei fără castă?",
+        "Gandhi: reintegrarea lor ca Harijan. Ambedkar: părăsirea hinduismului, de pildă prin trecerea la budism."
+       ]
+      ],
+      "test": [
+       [
+        "„Varna” înseamnă:",
+        [
+         "naștere",
+         "culoare",
+         "lege"
+        ],
+        1
+       ],
+       [
+        "„Sacrificantul” prin excelență este:",
+        [
+         "kșatriya",
+         "brahmanul",
+         "vaișya"
+        ],
+        0
+       ],
+       [
+        "Brahmanul care își calcă îndatoririle ajunge:",
+        [
+         "kșatriya",
+         "șudra",
+         "om fără castă"
+        ],
+        2
+       ],
+       [
+        "Constituția laică a Indiei a fost alcătuită de:",
+        [
+         "Dr. Ambedkar",
+         "Gandhi",
+         "Tagore"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "17. Cele patru stadii ale vieții",
+      "intro": "Hindusul nu își trăiește viața la întâmplare: ucenic, cap de familie, pustnic, apoi om care a murit pentru lume înainte de a muri. Ultima treaptă seamănă cu monahismul nostru. Uită-te bine unde se despart.",
+      "retine": "Cele patru așrama duc spre mokșa. Sannyasinul nu se leapădă de lume ca să se pocăiască, ci ca să își șteargă individualitatea și să se topească în Brahman.",
+      "ob": [
+       "să numești și să descrii cele patru stadii",
+       "să explici renunțarea sannyasinului",
+       "să arăți deosebirea față de penitența și mântuirea creștină"
+      ],
+      "puncte": [
+       "Mokșa și mântuirea creștină (încheierea capitolului de dinainte): în creștinism păcatul a atins sinele omului, care este prin fire relație. Mokșa stă dincolo de bine și rău, de virtute și păcat, de existență și neexistență; este mai curând o metodă de deosebire și detașare decât o cale de mântuire.",
+       "Jivanmukta: cel care a ajuns la eliberare în viața aceasta nu este un „sfânt”, ci unul care a deosebit „Sinele” de toate celelalte. Mokșa este o realitate metafizică, în afara timpului; mântuirea creștină este o realitate istorică și materială: învierea trupului este desăvârșirea ei (I Corinteni 15, 42–44).",
+       "Rostul stadiilor: viața se rânduiește după dharma. Cele patru stadii (așrama) dau putința de a „evada” aici și acum din ciclul karmic. Sunt un privilegiu al bărbaților din cele trei caste de sus.",
+       "1. Brahmacarin, „practicant al lui brahman”: începe la 8–12 ani, pentru băieții „de două ori născuți”. După ceremonia de inițiere (upanayana), copilul își lasă familia și intră în comunitatea unui guru. Memorează Vedele și primește, până pe la 24 de ani, o educație religioasă și profană.",
+       "Legătura cu guru: „sfoara sfințită” îl leagă pe ucenic (antevasin) de învățător ca de un izvor de hrană spirituală. Este dator să rămână cast (brahmacarya); încălcarea atrage pedepse grele. Ucenicia este vremea credincioșiei depline (șraddha) și a ascultării (șușrușa). Omul firesc trebuie „jertfit” ca să primească înțelepciunea celui de două ori născut.",
+       "Astăzi: locul acestei ucenicii l-a luat școala. Dar tradiția este încă mai tare: se predă colectiv și pasiv, cu apel la memorie, ca în vremea Vedelor. Școala nu a ajuns încă un factor de individualizare, cu toate încercările de a aduce metode americane.",
+       "2. Grihastha, capul familiei: tânărul își întemeiază familia, preia meseria tatălui, primește soția aleasă de părinți, are copii și intră în breasla strămoșilor.",
+       "Kama și artha: își asumă plăcerile și necazurile vieții conjugale (kama) și grijile averii (artha). Averea trebuie să răspundă normelor castei și cerințelor jertfelor. Preotul de casă, gurul brahman, este sfătuitor, „duhovnic”, doctor, exorcist și descântător, plătit pentru fiecare slujire.",
+       "3. Vanaprastha, „plecarea în pădure”: trecut de jumătatea vieții, omul se desprinde de avere (artha), de viața conjugală (kama) și chiar de îndatoririle sociale (dharma), pe care le preiau fiii. Este vremea căutării Sinelui, dar tot un stadiu pregătitor.",
+       "4. Sannyasin, cel care a renunțat: orice faptă, mai ales cea rituală, îl leagă pe om de ciclul reîncarnărilor (samsara). Singura ieșire este desprinderea de karman, deci de societate, prin renunțarea deplină (sannyasa), care duce la mokșa.",
+       "De ce renunță: nu ca să își afirme individualitatea, ci ca să o șteargă: își desprinde „eul” (atman) de orice însușire individuală și îl contopește cu Brahman. Regăsirea Sinelui este leacul transmigrației; țelul mărturisit este să nu se mai nască.",
+       "Cum îl vede poporul: și cei mai mulți indieni, care nu caută acum eliberarea, o socotesc vocația de temelie a omului și îl admiră pe sannyasin. Se întâmplă ca înalți demnitari sau oameni foarte bogați să se facă dintr-odată pustnici.",
+       "„Moartea” față de lume: înainte de a porni, sannyasinul își face propriile rituri funerare. Nu este un act de penitență în felul celei creștine, ci „o schimbare de spirit”, de busolă.",
+       "Sannyasinul și societatea: nu se poate întreține singur, deci trăiește mai departe pe seama ei. Nu o critică neapărat, ci îi relativizează „în bloc” adevărurile: viața din orice castă este un „vis colectiv”, o iluzie (maya). Cei din caste îi par „somnambuli”. Ajunge oarecum „anarhic” și „antisocial”.",
+       "Regulile lui (Dharmasutra): nu mai are locuință; călătorește fără țintă; nu stă două nopți la rând în același sat și nici mai mult de cinci în același oraș. Numai în cele patru luni ploioase poate sta într-un loc de pelerinaj (tirtha), tot singur.",
+       "Viața zilnică: este bun cu orice făptură, iubitor de adevăr. Nu mai aprinde focul, nici pentru jertfă, nici pentru gătit. Trăiește din cerșit, păstrând doar cât pentru o masă, și nu se satură niciodată. Poartă haine vechi, purtate de alții.",
+       "Decăderea de azi: la sannyasa au acum intrare toate castele și femeile, iar călugării se pot căsători fără să își piardă statutul. Textele vechi amenință pe cel care nu renunță la viața sexuală cu un șir de renașteri josnice, până la om din subcasta candala.",
+       "Inițierea: diferă de la o sectă (sampradaya) la alta. După o vreme de îndrumare de către un guru, vin postul, raderea întregului păr și arderea simbolică a propriului trup: candidatul se așază pe rugul pregătit de el. De aceea, la moartea adevărată, nu va fi ars, ci îngropat.",
+       "Lepădarea semnelor: își dă jos hainele, își lasă numele și, cu el, drepturile și îndatoririle față de societate; renunță la pieptănătură, veșmânt și cordonul sacru al brahmanilor. Ruptura aceasta spune mai mult decât părăsirea averii.",
+       "Câți sunt: nu se știe exact, fiindcă umblă mereu, unii se întorc la familii, alții stau în locuri de neajuns. Sunt câteva zeci de milioane, ceea ce arată vitalitatea hinduismului."
+      ],
+      "termeni": [
+       [
+        "așrama",
+        "Stadiu al vieții; sunt patru."
+       ],
+       [
+        "brahmacarin",
+        "Ucenicul, în primul stadiu."
+       ],
+       [
+        "upanayana",
+        "Ceremonia de inițiere a ucenicului."
+       ],
+       [
+        "grihastha",
+        "Capul familiei, în al doilea stadiu."
+       ],
+       [
+        "kama / artha / dharma",
+        "Dorința și viața conjugală / averea / îndatoririle."
+       ],
+       [
+        "vanaprastha",
+        "„Plecarea în pădure”, al treilea stadiu."
+       ],
+       [
+        "sannyasin",
+        "Cel care a renunțat la lume, în al patrulea stadiu."
+       ],
+       [
+        "maya",
+        "Iluzia universală."
+       ],
+       [
+        "jivanmukta",
+        "Cel eliberat încă din această viață."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt cele patru stadii ale vieții?",
+        "Brahmacarin (ucenicul), grihastha (capul familiei), vanaprastha (retragerea în pădure) și sannyasin (renunțarea deplină)."
+       ],
+       [
+        "De ce renunță sannyasinul la lume?",
+        "Ca să se desprindă de karman și de ciclul reîncarnărilor, să își șteargă individualitatea și să își contopească atmanul cu Brahman."
+       ],
+       [
+        "Prin ce se deosebește mokșa de mântuirea creștină?",
+        "Mokșa este metafizică, în afara timpului și dincolo de bine și rău; mântuirea creștină este istorică și cuprinde trupul, desăvârșindu-se în înviere."
+       ]
+      ],
+      "test": [
+       [
+        "Ucenicia începe în jurul vârstei de:",
+        [
+         "8–12 ani",
+         "16–18 ani",
+         "24 de ani"
+        ],
+        0
+       ],
+       [
+        "Sannyasinul nu are voie să stea în același sat mai mult de:",
+        [
+         "cinci nopți",
+         "o noapte",
+         "patru luni"
+        ],
+        1
+       ],
+       [
+        "La moartea adevărată, sannyasinul este:",
+        [
+         "ars pe rug",
+         "lăsat în Gange",
+         "îngropat"
+        ],
+        2
+       ],
+       [
+        "Viața din caste este pentru sannyasin:",
+        [
+         "maya, o iluzie",
+         "dharma, o lege",
+         "artha, o avere"
+        ],
+        0
+       ]
+      ]
      }
     ]
    }
@@ -4716,7 +4956,7 @@ window.PLATFORMA = {
    "grup": "Materia scrisă pe capitole",
    "puncte": [
     "Scrisă: Dogmatică, Morală, Istoria religiilor (India și religia grecilor).",
-    "De scris: Istoria religiilor (dharma, caste, stadiile vieții), Liturgică, Muzică (teoria glasurilor), Apologetică, Drept canonic, Pedagogie digitală.",
+    "De scris: Istoria religiilor (karma, samsara, mokșa), Liturgică, Muzică (teoria glasurilor), Apologetică, Drept canonic, Pedagogie digitală.",
     "Nu se pot scrie până nu apar cursurile: Catehetică, Spiritualitate."
    ]
   }
