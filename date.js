@@ -4673,7 +4673,7 @@ window.PLATFORMA = {
    "lipseste": [
     "Capitolele de examen din Braniște",
     "Foundoulis, volumul 3",
-    "Modulele pentru restul temelor: rangurile clerului și clerul inferior, calendarul și anul bisericesc"
+    "Modulele pentru restul temelor: calendarul și anul bisericesc, apoi imnografia și arhitectura"
    ],
    "resurse": [
     {
@@ -4875,7 +4875,7 @@ window.PLATFORMA = {
     ]
    },
    "materie": {
-    "sursa": "Module scrise direct din Pr. Prof. Ene Braniște, „Liturgica generală”, volumul I, capitol cu capitol, în ordinea temelor de seminar. Deocamdată sunt scrise paginile 23–153: partea întâi, partea despre cult și primele două capitole despre cler. Nu înlocuiesc manualul.",
+    "sursa": "Module scrise direct din Pr. Prof. Ene Braniște, „Liturgica generală”, volumul I, capitol cu capitol, în ordinea temelor de seminar. Deocamdată sunt scrise paginile 23–178: partea întâi, partea despre cult și partea despre persoanele liturgice. Nu înlocuiesc manualul.",
     "capitole": [
      {
       "titlu": "1. Liturgica, disciplină teologică",
@@ -6082,6 +6082,279 @@ window.PLATFORMA = {
         0
        ]
       ]
+     },
+     {
+      "titlu": "10. Clerul inferior, în trecut și azi",
+      "intro": "Înainte să fii hirotonit diacon, vei fi făcut citeț și ipodiacon, în câteva minute. În spatele acelor minute stau veacuri întregi: oameni care păzeau ușile, ascundeau cărțile sfinte de prigonitori și săpau morminte în catacombe.",
+      "retine": "Clerul inferior s-a născut din nevoia de a-i ușura pe diaconi și se rânduiește prin hirotesie, nu prin hirotonie. Treptele lui vechi: diaconițe, ipodiaconi, citeți, psalți, exorciști, acoluți, ușieri, gropari. În Ortodoxie se mai păstrează azi două, citețul și ipodiaconul; la catolici, patru ordine mici.",
+      "ob": [
+       "să explici de ce a apărut clerul inferior",
+       "să numești treptele lui și ce făcea fiecare",
+       "să spui ce s-a păstrat azi în Răsărit și în Apus"
+      ],
+      "puncte": [
+       "La început, numai trei trepte: Biserica primară a cunoscut doar episcopatul, preoția și diaconatul. Afară de diaconițe și de presbitere (bătrâne), Scriptura și Părinții Apostolici nu pomenesc alți slujitori ai altarului.",
+       "De ce a apărut clerul inferior: înmulțirea credincioșilor și dezvoltarea cultului au făcut ca diaconii să nu mai poată face totul. Sarcinile lor mai mărunte au trecut la slujitori noi, supuși lor.",
+       "Cum erau rânduiți: prin hirotesie (punerea mâinilor). Erau înscriși în „canon”, adică în lista personalului bisericesc, și se numeau, cu un nume de obște, clerici sau slujitori.",
+       "Când s-au născut treptele: unele încă din vremea prigoanelor, cele mai multe după pacea Bisericii, în secolele IV–VI. Cele trei mai însemnate: ipodiaconul, psaltul (cântărețul) și anagnostul (citețul).",
+       "Diaconițele: cea mai veche slujire inferioară, pomenită chiar în Noul Testament (Romani 16, 1). Nu se confundă cu văduvele și presbiterele (I Timotei 5, 9; Tit 2, 3) și nici cu fecioarele, care aveau doar cinstea de a sta lângă clerici și grija rânduielii între femei.",
+       "Ce făceau diaconițele: pe lângă îngrijirea femeilor bolnave și sărace și a orfanilor, slujeau la agape, păzeau ușile pe unde intrau femeile, vegheau liniștea în partea femeilor și ajutau la botezul femeilor: le catehizau, le ajutau să intre în apă, le ungeau trupul (numai fruntea o ungea clericul) și le aduceau episcopului pentru Mir și pentru haina albă.",
+       "Alte slujiri și semne ale lor: purtau orar la slujbă și se împărtășeau în rândul clericilor inferiori. După unele izvoare, duceau Împărtășania femeilor care nu puteau veni la Liturghie și pregăteau trupurile femeilor pentru înmormântare.",
+       "Diaconițe vestite: Olimpiada, Procula și Pentada, ajutătoare ale Sf. Ioan Gură de Aur; Martana din Seleucia, prietena pelerinei Egeria; Macrina, sora Sf. Vasile cel Mare și a Sf. Grigorie de Nyssa.",
+       "Dispariția lor: în Apus, din secolele V–VI, când botezul femeilor adulte ajunsese rar; în Răsărit, mai ales la necalcedonieni, se mențin până în secolele XII–XIII. Până atunci Evhologhiile bizantine păstrează rânduiala hirotesiei lor.",
+       "Ipodiaconul (subdiaconul): cel mai însemnat dintre clericii inferiori, pomenit întâi în secolul al III-lea (Sf. Ciprian, Tradiția Apostolică). Păzea ușile, veghea rânduiala, pregătea sfintele vase, îl ajuta pe arhiereu să se îmbrace și să-și spele mâinile și îi ajuta pe diaconi la altar. Uneori primea darurile credincioșilor și îngrijea mormintele martirilor și luminile bisericii.",
+       "Abuzuri: socotindu-se deopotrivă cu diaconii, ipodiaconii le luau din drepturi; canoanele 21, 22, 25 și 43 de la Laodiceea i-au chemat la rânduială.",
+       "Anagnostul (citețul, lectorul): ca vechime este înaintea ipodiaconului, pomenit de la sfârșitul secolului al II-lea. Citea la slujbă din Scriptură, afară de Evanghelie, păstrată diaconilor, și făcea și alte citiri: acte martirice, vieți de sfinți, epistole pastorale. Citea de pe amvon, o estradă ridicată în mijlocul naosului.",
+       "Alte sarcini ale citeților: în prigoane li s-a încredințat păstrarea cărților sfinte, slujire plină de primejdie. Mai târziu aprindeau lumânările, purtau sfeșnicele la procesiuni, îl însoțeau pe episcop cu cărțile; pe alocuri ajutau la cateheză.",
+       "Citeți vestiți: în secolele IV–V, mai toți clericii de seamă și-au început drumul ca anagnoști, ca Sf. Ioan Gură de Aur la Antiohia. Teodor Citețul, de la Sfânta Sofia (secolele V–VI), a rezumat istoriile bisericești ale lui Eusebiu, Sozomen și Teodoret și le-a continuat până la 518.",
+       "Psaltul (cântărețul): mai nou decât citețul și desprins din el; la început cânta tot citețul. Pe alocuri, în Răsărit, în secolele IV–V, au citit și au cântat și femei.",
+       "Rostul cântărețului: până în secolele VII–VIII, toți credincioșii cântau în biserică. Slujirea de cântăreț n-a fost făcută ca să-i înlocuiască, ci ca să-i învețe, să-i conducă și, la nevoie, să-i reprezinte.",
+       "Trei vârste ale cântării: responsorială, până spre sfârșitul secolului al IV-lea: cântărețul cântă psalmul de pe amvon, poporul răspunde cu un refren scurt. Antifonică, din secolul al IV-lea: poporul, în două cete, cântă versetele pe rând, condus de psalți. Psaltichia bizantină, din secolul al VIII-lea: cele opt glasuri, rânduite de Sf. Ioan Damaschin, cer cântăreți de meserie.",
+       "Exorciștii: pomeniți din secolul al III-lea. La început, exorcismul era o harismă și îl putea face oricine o avea; după dispariția harismaticilor, slujirea s-a dat prin hirotesie. Îi îngrijeau pe energumeni (cei munciți de duhuri necurate), o ceată aparte, cu rugăciuni și ectenii proprii.",
+       "Exorcismele Botezului: în secolele IV–V le rosteau exorciștii, care făceau și mare parte din pregătirea candidaților; abia după dispariția lor au trecut la preoți.",
+       "Acolutul: numai în Apus (la Roma și Cartagina din secolul al III-lea). Făcea ce făcea ipodiaconul la greci: purta vasele sfinte, ducea uneori Euharistia bolnavilor, păstra veșmintele, îngrijea candelele. La Roma, din secolul al VI-lea, acoluții au luat și slujirile cântăreților și ale exorciștilor.",
+       "Ușierii (ostiarii, portarii): pomeniți din secolul al IV-lea; urmași ai vechilor cursores, curierii care, în prigoane, vesteau locul și ceasul adunărilor și duceau veștile episcopilor. Îi despărțeau pe catehumeni și pe penitenți de credincioși, îi scoteau pe păgâni și închideau ușile după Liturghia catehumenilor. Lor le era adresată strigarea „Ușile, ușile…”.",
+       "La Roma, din secolul al VI-lea: ușierii sunt înlocuiți de mansionarii (sacristani), care, ca paraclisierii de azi, nu mai fac parte din cler.",
+       "Groparii (fossores, copiați): în vremea catacombelor erau o breaslă aparte: săpau galeriile, le întrețineau și le împodobeau, împărțeau locurile de îngropare și îngrijeau mormintele, mai ales ale martirilor. Mai târziu, Justinian a rânduit la Bizanț pe decani sau lecticarii, purtători de năsălie care îi îngropau fără plată pe săraci; aceștia nu erau clerici.",
+       "Câți erau: la Sfânta Sofia, Justinian a rânduit 90 de ipodiaconi, 110 citeți și 25 de cântăreți; Heraclie, la 612, 70 de ipodiaconi, 160 de citeți, 25 de cântăreți și 75 de ușieri. La Roma, sub papa Corneliu (secolul al III-lea): 44 de preoți, 7 diaconi, 7 ipodiaconi, 42 de acoluți și 50 de exorciști, citeți și portari.",
+       "De ce au dispărut: fiecare treaptă a pierit odată cu nevoia care o născuse: diaconițele odată cu generalizarea botezului copiilor, groparii odată cu catacombele, exorciștii odată cu catehumenatul. Sf. Simeon al Tesalonicului, la începutul secolului al XV-lea, constată dispariția lor treptată.",
+       "Eclesiarhul: din secolul al XIV-lea, la catedrale și mănăstiri, grija locașului și a bunei rânduieli a trecut asupra lui. Era ales dintre monahii clerici, avea ca ajutor un paraeclesiarh (de unde „paraclisier”) și veghea la împlinirea tipicului.",
+       "Azi, în Apus: s-au păstrat ușierii, lectorii, exorciștii și acoluții, cele patru ordines minores; ipodiaconul a fost urcat între treptele mari (ordines maiores).",
+       "Azi, în Ortodoxie: se păstrează două trepte date prin hirotesie: citețul și ipodiaconul. Ipodiaconi statornici mai sunt doar în mănăstiri și la catedrale; poartă stihar și orar încrucișat. Citeții și cântăreții hirotesiți poartă stihar.",
+       "Trepte de trecere: orice candidat primește, chiar înainte de hirotonia în diacon, hirotesia de citeț și apoi pe cea de ipodiacon. Cântăreții de la parohii, care fac și slujba citețului, și pe a psaltului, nu mai sunt de mult hirotesiți.",
+       "Paraclisierul: face azi slujirile mărunte (curățenia, candelele și lumânările, toaca și clopotele, aducerea celor de trebuință); la sate le fac cântăreții. I se mai spune palamar (în Bucovina și Ardeal), crâsnic, făt sau țârcovnic. Îndatoririle lui sunt scrise în Povățuirile de la sfârșitul Liturghierului, unde e numit eclesiarh.",
+       "Nume rămase în cărți: canonarhul, care conducea odinioară cântarea canoanelor; candilaptul, aprinzătorul de candele; eclesiarhul și paraclisiarhul."
+      ],
+      "termeni": [
+       [
+        "hirotesie",
+        "Punerea mâinilor prin care se rânduiesc clericii inferiori; nu este Taină, ca hirotonia."
+       ],
+       [
+        "ipodiacon",
+        "Cel mai însemnat cleric inferior; ajutorul diaconilor."
+       ],
+       [
+        "anagnost",
+        "Citeț; citea la slujbă din Scriptură, afară de Evanghelie."
+       ],
+       [
+        "psalt",
+        "Cântăreț; conducea cântarea poporului."
+       ],
+       [
+        "energumeni",
+        "Cei munciți de duhuri necurate, îngrijiți de exorciști."
+       ],
+       [
+        "cântare responsorială",
+        "Cântărețul cântă psalmul, poporul răspunde cu un refren."
+       ],
+       [
+        "cântare antifonică",
+        "Două cete cântă versetele pe rând."
+       ],
+       [
+        "ordines minores",
+        "Cele patru trepte mici păstrate la catolici: ușieri, lectori, exorciști, acoluți."
+       ],
+       [
+        "eclesiarh",
+        "Monahul care are în grijă locașul și împlinirea tipicului."
+       ]
+      ],
+      "intrebari": [
+       [
+        "De ce a apărut clerul inferior și cum era rânduit?",
+        "Fiindcă diaconii nu mai puteau împlini toate nevoile cultului; era rânduit prin hirotesie și înscris în lista clerului."
+       ],
+       [
+        "Ce făceau diaconițele la botez?",
+        "Catehizau femeile, le ajutau să intre în apă, le ungeau trupul și le aduceau episcopului pentru Mir și haina albă."
+       ],
+       [
+        "Ce trepte ale clerului inferior se păstrează azi în Ortodoxie și la catolici?",
+        "În Ortodoxie: citețul și ipodiaconul. La catolici: ușierii, lectorii, exorciștii și acoluții, iar ipodiaconul a trecut între treptele mari."
+       ],
+       [
+        "Care sunt cele trei vârste ale cântării bisericești?",
+        "Responsorială, antifonică și psaltichia bizantină cu cele opt glasuri."
+       ]
+      ],
+      "test": [
+       [
+        "Clerul inferior se rânduiește prin:",
+        [
+         "hirotonie",
+         "hirotesie",
+         "alegere"
+        ],
+        1
+       ],
+       [
+        "Acolutul se întâlnește numai în:",
+        [
+         "Biserica de Apus",
+         "Biserica de Răsărit",
+         "Bisericile necalcedoniene"
+        ],
+        0
+       ],
+       [
+        "Strigarea „Ușile, ușile…” era adresată:",
+        [
+         "citeților",
+         "ușierilor",
+         "exorciștilor"
+        ],
+        1
+       ],
+       [
+        "Diaconițele au dispărut în urma:",
+        [
+         "iconoclasmului",
+         "generalizării botezului copiilor",
+         "Marii Schisme"
+        ],
+        1
+       ],
+       [
+        "Cele opt glasuri au fost rânduite de:",
+        [
+         "Sf. Roman Melodul",
+         "Sf. Ioan Damaschin",
+         "Sf. Ioan Gură de Aur"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "11. Credincioșii laici în cult",
+      "intro": "„Amin” nu este un semn de punctuație. Este semnătura poporului pe rugăciunea preotului. O biserică în care oamenii doar privesc nu slujește Liturghia așa cum a fost gândită.",
+      "retine": "Clerul și credincioșii alcătuiesc împreună Biserica. Laicii sunt factori activi ai cultului, în temeiul preoției universale primite la Botez, care nu înlocuiește preoția sacramentală, ci lucrează împreună cu ea. Participarea deplină din primele veacuri a slăbit din secolele VIII–IX; azi se caută refacerea ei.",
+      "ob": [
+       "să arăți temeiul participării laicilor la cult",
+       "să descrii rolul lor la Liturghie, la Taine și la Laude",
+       "să explici de ce a slăbit participarea și cum se reface"
+      ],
+      "puncte": [
+       "Cler și popor, împreună: credincioșii laici sunt pleroma, plinirea trupului Bisericii. Nici clerul fără credincioși, nici credincioșii fără cler nu înseamnă Biserică deplină.",
+       "Factori activi, nu doar primitori: laicii nu se folosesc numai de harul împărtășit prin Taine și Ierurgii. Au dreptul și datoria de a lua parte activ la viața liturgică și săvârșesc ei înșiși unele acte secundare.",
+       "Preoția universală: uniți cu Hristos prin Botez, Mirungere și Împărtășire, credincioșii au parte într-un anumit fel de preoția Lui (I Petru 2, 5; Apocalipsa 20, 6). Aceasta nu înlătură harul deosebit al preoției date prin hirotonie, ci lucrează împreună cu el.",
+       "Participare pasivă și activă: pasivă, când credincioșii doar primesc roadele cultului; activă, când conlucrează la săvârșirea lui.",
+       "La Sfânta Liturghie: este cultul obștesc prin excelență (leitos, public; ergon, lucrare). Credincioșii iau parte la aducerea jertfei ca mădulare ale Bisericii, care jertfește și se jertfește prin preot. Nu sunt spectatori: preotul slujește în numele lor, iar cântăreții cântă în numele tuturor.",
+       "Prin răspunsuri: însăși alcătuirea Liturghiei cere poporul. Dialogul („Pace tuturor! – Și duhului tău!”) și pluralul rugăciunilor și al ecteniilor („Domnului să ne rugăm”, „Pe Tine Te lăudăm”) nu au înțeles fără cei de față.",
+       "Prin „Amin”: cu acest cuvânt credincioșii își dau încuviințarea la cele rostite de preot în taină, în numele lor.",
+       "Sf. Ioan Gură de Aur: la sfințirea Tainelor, preotul se roagă pentru popor și poporul pentru preot; nu mulțumește numai preotul, ci tot poporul. Abia după ce poporul răspunde „Cu vrednicie și cu dreptate…” începe preotul rugăciunea de mulțumire.",
+       "Prin daruri și prin împărtășire: credincioșii se aduc pe ei înșiși, suflet și trup, în prescurile și vinul aduse pentru Euharistie, și apoi se împărtășesc.",
+       "Participarea „obișnuită”: de roadele Liturghiei se folosesc toți cei pentru care se roagă preotul, de față sau nu. Teologii catolici o numesc participare habituală.",
+       "Acte pe care le pot face laicii: cele păstrate odinioară clericilor inferiori: aprinderea și purtarea lumânărilor și a sfeșnicelor, aprinderea cădelniței, aducerea celor de trebuință, citirea Apostolului și a Cazaniei, rostirea Crezului, paza rânduielii.",
+       "La Botez și la Cununie: laicii sunt nași, adică chezași, și împlinesc împreună cu slujitorii părți din rânduială: înconjurarea, punerea și schimbarea inelelor, punerea și luarea cununiilor. La nevoie, în lipsa clericilor, Botezul poate fi săvârșit, pe scurt, și de un laic.",
+       "La Hirotonie și la hirotesii: credincioșii întăresc alegerea cu strigarea „Vrednic este!” (Axios), amintire a rolului pe care îl avea odinioară poporul în alegerea clericilor.",
+       "La Mărturisire: penitentul conlucrează cu duhovnicul prin căință și voință de îndreptare, prin mărturisirea păcatelor, prin făgăduința de îndreptare și prin împlinirea canonului (epitimiei), condiții pentru dobândirea iertării.",
+       "La Maslu: bolnavul rostește la sfârșit: „Binecuvântați, sfinți părinți, și mă iertați pe mine, păcătosul!”.",
+       "La Laudele bisericești: credincioșii Îl preamăresc pe Dumnezeu împreună cu slujitorii și cântăreții sau numai prin ei. Vin mai mulți la slujbele de seară (Vecernie, Priveghere, Acatiste, Litie). La Denia din Vinerea Patimilor fac ei cea mai mare parte: cântă Prohodul și înconjoară biserica cu Sfântul Epitaf, cu lumini aprinse.",
+       "Acasă: cei mai râvnitori își fac rânduiala zilnică citind Psaltirea sau Ceaslovul (la catolici, Breviarul). De aceea acestea au fost cărțile de slujbă cele mai folosite de laici; manualul amintește versurile lui Goga despre mama care plânge pe Ceaslov.",
+       "Nicio slujbă fără laici: orice Taină cere nu doar un primitor, ci și alți laici care ajută la săvârșirea ei. Singura excepție este Mărturisirea, convorbire între duhovnic și penitent. Nici primitorul nu este cu totul pasiv: stă într-un raport personal cu Dumnezeu, pe care preotul îl înlesnește.",
+       "Clerul inferior, punte: treptele de hirotesie nu sunt cler în înțelesul deplin, ci laici rânduiți pentru slujiri secundare. Ei fac trecerea treptată de la ierarhie la popor, încât în cult hotarul dintre ele aproape nu se simte (Pr. Dumitru Stăniloae).",
+       "În primele șapte-opt veacuri: toți credincioșii veneau statornic la adunări; lipsa însemna rupere de Biserică, iar cea mai grea pedeapsă, excomunicarea, însemna tocmai scoaterea din adunare și oprirea de la împărtășire (canonul 80 Trulan; Tertulian).",
+       "De ce era atât de vie participarea: nu existau încă cântăreți care să stea între slujitori și popor, așa că slujba era un dialog neîntrerupt; catehezele mistagogice îi făceau pe credincioși conștienți de rolul lor; împărtășirea era generală și deasă, la Liturghia fiecărei sărbători, iar celor lipsă fără voie le-o duceau diaconii.",
+       "Regresul, din secolele VIII–IX, are mai multe pricini: slăbirea râvnei pentru împărtășirea deasă; lărgirea rolului cântăreților în paguba poporului; lungirea peste măsură a unor slujbe și cântări; slăbirea catehumenatului și a catehezei; păstrarea în cult a unor limbi neînțelese (greaca veche, latina, slavona); scăderile unor slujitori; în vremea modernă, duhul protestant și sectar.",
+       "Azi, în Apus: refacerea participării este ținta Mișcării liturgice. Hotărârea Conciliului II Vatican (1963) de a îngădui limbile naționale recunoaște dreptul credincioșilor de a-L lăuda pe Dumnezeu în limba lor.",
+       "Azi, în Biserica Ortodoxă Română: slavona a fost înlocuită de mult cu limba română. Participarea se promovează mai ales prin cântarea în comun a credincioșilor, sub conducerea cântăreților de strană.",
+       "Rodul: cu cât credincioșii vin mai des și iau parte mai activ, cu atât se folosesc mai deplin de harul cultului: sporesc în evlavie și în virtute."
+      ],
+      "termeni": [
+       [
+        "pleroma",
+        "Plinire (gr.); poporul credincios, care întregește trupul Bisericii."
+       ],
+       [
+        "preoție universală",
+        "Părtășia tuturor celor botezați la preoția lui Hristos."
+       ],
+       [
+        "preoție sacramentală",
+        "Preoția dată prin hirotonie."
+       ],
+       [
+        "participare activă",
+        "Conlucrarea credincioșilor la săvârșirea cultului."
+       ],
+       [
+        "Axios",
+        "„Vrednic este!”: încuviințarea poporului la hirotonie."
+       ],
+       [
+        "epitimie",
+        "Canonul de pocăință dat la spovedanie."
+       ],
+       [
+        "excomunicare",
+        "Scoaterea din adunarea de cult și oprirea de la împărtășire."
+       ],
+       [
+        "Mișcarea liturgică",
+        "Curentul apusean care urmărește refacerea participării credincioșilor la cult."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care este temeiul participării laicilor la cult?",
+        "Preoția universală, primită prin Botez, Mirungere și Împărtășire, care lucrează împreună cu preoția sacramentală."
+       ],
+       [
+        "Prin ce iau parte credincioșii la Liturghie?",
+        "Prin răspunsuri și „Amin”, prin darurile de pâine și vin, prin împărtășire și prin unele acte mărunte: lumânări, citirea Apostolului, rostirea Crezului."
+       ],
+       [
+        "Care este singura Taină la care nu ajută și alți laici?",
+        "Mărturisirea, convorbire între duhovnic și penitent."
+       ],
+       [
+        "De ce a slăbit participarea din secolele VIII–IX?",
+        "Împărtășire tot mai rară, rolul crescut al cântăreților, slujbe și cântări prea lungi, slăbirea catehezei, limbi liturgice neînțelese, scăderile unor slujitori și, mai târziu, duhul protestant și sectar."
+       ]
+      ],
+      "test": [
+       [
+        "„Vrednic este!” se strigă la:",
+        [
+         "Botez",
+         "Hirotonie",
+         "Maslu"
+        ],
+        1
+       ],
+       [
+        "Preoția universală se primește prin:",
+        [
+         "hirotonie",
+         "hirotesie",
+         "Botez"
+        ],
+        2
+       ],
+       [
+        "La Denia din Vinerea Patimilor, credincioșii:",
+        [
+         "cântă Prohodul și înconjoară biserica",
+         "rostesc anaforaua",
+         "citesc Evanghelia"
+        ],
+        0
+       ],
+       [
+        "Regresul participării laicilor începe în secolele:",
+        [
+         "II–III",
+         "IV–V",
+         "VIII–IX"
+        ],
+        2
+       ]
+      ]
      }
     ]
    }
@@ -6523,7 +6796,7 @@ window.PLATFORMA = {
    "grup": "Materia scrisă pe capitole",
    "puncte": [
     "Scrisă: Dogmatică, Morală, Istoria religiilor.",
-    "În lucru: Liturgică (scrise p. 23–153 din Braniște).",
+    "În lucru: Liturgică (scrise p. 23–178 din Braniște).",
     "De scris: Muzică (teoria glasurilor), Apologetică, Drept canonic, Pedagogie digitală.",
     "Nu se pot scrie până nu apar cursurile: Catehetică, Spiritualitate."
    ]
