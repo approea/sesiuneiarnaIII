@@ -4673,7 +4673,7 @@ window.PLATFORMA = {
    "lipseste": [
     "Capitolele de examen din Braniște",
     "Foundoulis, volumul 3",
-    "Modulele pentru restul temelor: clerul, calendarul și anul bisericesc"
+    "Modulele pentru restul temelor: rangurile clerului și clerul inferior, calendarul și anul bisericesc"
    ],
    "resurse": [
     {
@@ -4875,7 +4875,7 @@ window.PLATFORMA = {
     ]
    },
    "materie": {
-    "sursa": "Module scrise direct din Pr. Prof. Ene Braniște, „Liturgica generală”, volumul I, capitol cu capitol, în ordinea temelor de seminar. Deocamdată sunt scrise paginile 23–125: partea întâi și toată partea despre cult. Nu înlocuiesc manualul.",
+    "sursa": "Module scrise direct din Pr. Prof. Ene Braniște, „Liturgica generală”, volumul I, capitol cu capitol, în ordinea temelor de seminar. Deocamdată sunt scrise paginile 23–153: partea întâi, partea despre cult și primele două capitole despre cler. Nu înlocuiesc manualul.",
     "capitole": [
      {
       "titlu": "1. Liturgica, disciplină teologică",
@@ -5798,6 +5798,290 @@ window.PLATFORMA = {
         2
        ]
       ]
+     },
+     {
+      "titlu": "8. Clerul creștin în Biserica primară",
+      "intro": "Preoția ta nu vine dintr-o alegere a comunității și nici dintr-un neam. Vine, din mână în mână, de la Cina cea de Taină. Capitolul acesta urmărește lanțul: Hristos, apostolii, cei șaptezeci, episcopii, preoții, diaconii.",
+      "retine": "Preoția creștină este de instituire dumnezeiască: Hristos, Arhiereul veșnic, îi rânduiește preoți pe apostoli la Cină, iar aceștia transmit harul prin hirotonie. Cele trei trepte (episcop, preot, diacon) apar încă din Noul Testament și sunt limpezi la Sf. Clement Romanul și la Sf. Ignatie Teoforul.",
+      "ob": [
+       "să arăți originea dumnezeiască a preoției creștine",
+       "să explici numele și vechimea celor trei trepte",
+       "să spui cine erau profeții și didascalii și când dispar"
+      ],
+      "puncte": [
+       "Slujitori ai cultului în toate religiile: arhierei, preoți și leviți la iudei; magi la perși și caldeeni; lama la tibetani; ctiști și poliști la geto-daci; druizi la celți. Rostul lor de căpetenie a fost totdeauna legat de altarul de jertfă: preotul este mijlocitor între om și divinitate (Evrei 5, 1).",
+       "Preoția creștină, altfel decât celelalte: în religiile naturale, slujitorul era ales de comunitate (la vechii mexicani, la romani, la taoiști) sau moștenea slujirea din tată în fiu (la evrei). Preoția creștină este de instituire dumnezeiască și nu ține de un neam, de un trib sau de o clasă.",
+       "Hristos, Arhiereu veșnic: este „preot în veac, după rânduiala lui Melchisedec” (Psalmul 109, 4). Născut din seminția lui Iuda, nu are legătură cu preoția lui Aaron, păstrată seminției lui Levi. Sf. Pavel Îl arată ca împlinire a preoției vechi (Evrei 4–10).",
+       "Jertfa și preoția Lui: Și-a împlinit slujirea de Arhiereu mai ales prin jertfa de pe Cruce, unică și nerepetabilă. Preoția Lui este însă veșnic lucrătoare: în ceruri mijlocește pentru oameni (Evrei 7, 24–25), iar pe pământ se continuă în Biserică.",
+       "Liturgul prin excelență: Hristos este săvârșitorul de fapt al tuturor lucrărilor sfinte (minister principalis, spun teologii latini); preoții slujesc în numele Lui și al Bisericii.",
+       "Apostolii, primii preoți: la Cină, prin porunca „Aceasta să faceți spre pomenirea Mea” (Luca 22, 19), Mântuitorul îi rânduiește preoți ai Legii celei Noi. Le dă apoi puterea iertării păcatelor (Ioan 20, 23) și dreptul de a învăța și boteza (Matei 28, 19–20). Ei se numesc „iconomi ai tainelor lui Dumnezeu” (I Corinteni 4, 1).",
+       "Cincizecimea: „hirotonia” lor deplină, începutul slujirii preoțești în Biserică.",
+       "Ce săvârșesc apostolii: Euharistia și agapele, Botezul, punerea mâinilor peste cei botezați (Mirungerea de azi), hirotonia diaconilor, preoților și episcopilor, rugăciunea de obște, primirea mărturisirii. Tot ei dau reguli pentru Euharistie și agape, pentru Maslu și pentru adunările de rugăciune.",
+       "Transmiterea harului: prin punerea mâinilor, apostolii dau puterile lor altora, aleși întâi dintre cei 70 de ucenici. Aceștia sunt episcopii, preoții și diaconii: cele trei trepte ale ierarhiei, tagma preoțească.",
+       "„Presbiter”: la început, toți păstorii rânduiți de apostoli purtau acest nume, fiindcă erau aleși de preferință dintre cei mai în vârstă (gr. presbyteros, mai bătrân).",
+       "Nu simpli bătrâni: așa traduc Bibliile protestante, dar Faptele Apostolilor (14, 23) arată că presbiterii erau rânduiți prin hirotonie și rugăciune, după post. Erau persoane sfințite, cu har deosebit, iar prima lor slujire era cea liturgică.",
+       "Presbiteriul: împreună cu apostolii, presbiterii alcătuiau o ceată preoțească (I Timotei 4, 14), care slujea împreună cu ei la hirotonii. Slujirea lor liturgică se vede cel mai limpede la Iacov 5, 14–16: sunt chemați să se roage pentru bolnavi și să-i ungă cu untdelemn (Maslul).",
+       "„Episcop”: din gr. episkopos, supraveghetor. Apare de cinci ori în Noul Testament, la început în comunitățile din diaspora. Uneori îi numește și pe presbiteri (Fapte 20, 17 și 28; Tit 1, 5–7; I Petru 5, 1–2).",
+       "De ce se amestecă numele: fiindcă și episcopii, și preoții erau aleși de obicei dintre bătrâni și fiindcă primii episcopi își conduceau Bisericile ajutați de un colegiu de presbiteri, după obiceiul iudaic, ca Sf. Iacov la Ierusalim (Fapte 21, 18). Amestecul l-au observat și vechii tâlcuitori: Ambrosiaster, Fericitul Ieronim, Sf. Ioan Gură de Aur.",
+       "Deosebirea se vede totuși de timpuriu: nu toți episcopii erau bătrâni (Timotei, la Efes, era tânăr). Iar episcopii aveau drepturi mai mari: să hirotonească preoți (I Timotei 5, 22; Tit 1, 5), să răsplătească și să pedepsească, să vegheze asupra cultului și a învățăturii, să conducă Biserica. Uneori li se spunea, cinstitor, și apostoli.",
+       "Unitatea episcopatului: într-o Biserică putea fi un singur urmaș al apostolilor, dar mai mulți presbiteri. Sf. Ignatie Teoforul o apără la începutul secolului al II-lea: Biserica locală este obștea euharistică strânsă în jurul unui singur episcop și al unui singur altar.",
+       "Listele de episcopi: toți episcopii Bisericilor întemeiate de apostoli au fost hirotoniți de aceștia; de aceea cele mai vechi liste, ca a lui Hegesip, păstrată de Eusebiu al Cezareei, urcă până la apostoli.",
+       "Alte nume ale episcopului: păstor, întâistătător, conducător, cel ce stă în frunte; în latină antistes, praesidens, praepositus, pontifex.",
+       "Primii episcopi: Sf. Iacov, fratele Domnului, la Ierusalim, urmat de Simeon; Tit în Creta; Timotei la Efes. După tradiție, și alții dintre cei 70: Ioan Marcu la Alexandria, Anania la Damasc, Evodiu la Antiohia, Onisim la Efes, Sila la Corint, Epafrodit la Filipi, Arhip la Colose. După unii, și „îngerii” celor șapte Biserici din Apocalipsă (cap. 2–3) sunt episcopii lor.",
+       "La sfârșitul secolului I și începutul celui de-al II-lea: Ignatie la Antiohia, Policarp la Smirna, Anicet și Clement la Roma, Damas la Magnezia.",
+       "Hirotonia primilor episcopi: săvârșită de apostoli, fie de unul singur (II Timotei 1, 6), fie în sobor, de presbiteriu (I Timotei 4, 14), alcătuit după unii din Iacov, Petru și Ioan, „stâlpii” Bisericii (Galateni 2, 9).",
+       "„Preot”: după ce treapta de jos a primit numele de diacon, iar cea de sus pe cel de episcop, numele de presbiter (preot) a rămas treptei a doua. Preoții sunt socotiți urmași ai celor 70 de ucenici: ajutători și delegați ai episcopului, mereu în legătură cu el și în ascultare de el.",
+       "„Diacon”: din gr. diakonos, slujitor. Cei șapte din Fapte 6, 1–7: Ștefan, Filip, Prohor, Nicanor, Timon, Parmena și Nicolae, hirotoniți de apostoli pentru ajutorarea săracilor și pentru slujirea meselor, ca apostolii să se poată dedica propovăduirii.",
+       "Nu doar slujitori ai meselor: după Sf. Ignatie, diaconii sunt slujitori ai tainelor lui Hristos și ai Bisericii, nu ai mâncărilor și băuturilor. Condițiile cerute lor le dă Sf. Pavel (I Timotei 3, 8–12). Manualul notează și părerea că cei șapte, aleși dintre eleniști, n-au fost primii diaconi.",
+       "Cele trei trepte, împreună: Sf. Clement Romanul (Epistola către Corinteni, cap. 40) le înșiră în ordine, cu nume luate din Vechiul Testament: arhiereul are slujiri proprii, preoții loc propriu, leviții (diaconii) slujiri proprii, iar laicul, porunci pentru laici.",
+       "La Sf. Ignatie Teoforul: toți să urmeze pe episcop ca Hristos pe Tatăl, pe preoți ca pe apostoli, iar pe diaconi să-i respecte ca pe porunca lui Dumnezeu. El numește episcopi, preoți și diaconi anume: Onisim și diaconul Buru la Efes, Damas la Magnezia.",
+       "Constituțiile Apostolice (VIII, 28): episcopul binecuvântează, hirotesește, hirotonește, jertfește. Preotul binecuvântează și hirotesește, dar nu hirotonește. Diaconul nu binecuvântează, nu botează, nu aduce jertfa; împărtășește poporul ca slujitor al preoților.",
+       "Profeții și didascalii: în epoca apostolică și după ea, clerul și-a împărțit o vreme slujirea liturgică cu acești harismatici (I Corinteni 12, 28; Efeseni 4, 11). La Antiohia: Simon Niger, Lucius Cirineanul și Manain, care își pun mâinile peste Saul și Barnaba (Fapte 13, 1–4); prorocul Agav.",
+       "Cinstea lor: Didahia le îngăduie profeților să mulțumească la Euharistie „cât vor” și îi numește „arhiereii voștri”. Păstorul lui Herma îi pomenește pe didascali alături de apostoli, episcopi și diaconi.",
+       "Cine erau și când dispar: misionari călători, cu harisma profeției și a învățăturii, probabil și hirotoniți, nelegați statornic de o comunitate. Dispar pe la mijlocul secolului al II-lea. De atunci ierarhia le ia locul pretutindeni, ca un harismatism rânduit, de succesiune apostolică: prin hirotonie, fiecare treaptă primește un dar potrivit slujirii ei.",
+       "Hotarul față de alte materii: întemeierea și trebuința ierarhiei le tratează Dogmatica, Apologetica și Sectologia; drepturile canonice ale clerului, Dreptul bisericesc. Liturgica îi privește pe clerici numai ca slujitori ai cultului."
+      ],
+      "termeni": [
+       [
+        "presbiter",
+        "„Mai bătrân” (gr.); numele de început al tuturor păstorilor, rămas apoi treptei a doua, preotul."
+       ],
+       [
+        "episcop",
+        "„Supraveghetor” (gr.); urmașul apostolilor în fruntea unei Biserici locale."
+       ],
+       [
+        "diacon",
+        "„Slujitor” (gr.); treapta întâi a clerului."
+       ],
+       [
+        "presbiteriu",
+        "Ceata preoțească din jurul apostolilor sau al episcopului."
+       ],
+       [
+        "cei 70 de ucenici",
+        "Cercul din care apostolii au ales primii episcopi, preoți și diaconi."
+       ],
+       [
+        "profeți și didascali",
+        "Harismatici călători care au slujit alături de cler până la mijlocul secolului al II-lea."
+       ],
+       [
+        "Liturg",
+        "Săvârșitorul adevărat al cultului: Hristos."
+       ],
+       [
+        "după rânduiala lui Melchisedec",
+        "Preoția lui Hristos, nelegată de seminția lui Levi (Psalmul 109, 4)."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Prin ce se deosebește preoția creștină de a altor religii?",
+        "Nu vine prin alegerea comunității și nici prin moștenire, ci este instituită de Hristos și transmisă prin hirotonie; nu ține de un neam sau de o clasă."
+       ],
+       [
+        "De ce se amestecă la început numele de episcop și de presbiter?",
+        "Fiindcă și unii, și alții erau aleși dintre bătrâni și fiindcă episcopii conduceau împreună cu un colegiu de presbiteri."
+       ],
+       [
+        "Unde apar pentru prima dată cele trei trepte înșirate împreună?",
+        "La Sf. Clement Romanul, Epistola către Corinteni (cap. 40), apoi, cu numele de azi, la Sf. Ignatie Teoforul."
+       ],
+       [
+        "Ce spun Constituțiile Apostolice despre ce poate face fiecare treaptă?",
+        "Episcopul binecuvântează, hirotesește, hirotonește și jertfește; preotul binecuvântează și hirotesește, dar nu hirotonește; diaconul nu binecuvântează, nu botează și nu jertfește."
+       ]
+      ],
+      "test": [
+       [
+        "Hristos este preot după rânduiala lui:",
+        [
+         "Aaron",
+         "Melchisedec",
+         "Levi"
+        ],
+        1
+       ],
+       [
+        "Cuvântul „episcop” înseamnă la origine:",
+        [
+         "bătrân",
+         "slujitor",
+         "supraveghetor"
+        ],
+        2
+       ],
+       [
+        "Preoții sunt socotiți urmași ai:",
+        [
+         "celor 70 de ucenici",
+         "celor șapte diaconi",
+         "profeților"
+        ],
+        0
+       ],
+       [
+        "Profeții și didascalii dispar pe la:",
+        [
+         "sfârșitul secolului I",
+         "mijlocul secolului al II-lea",
+         "secolul al IV-lea"
+        ],
+        1
+       ],
+       [
+        "Unitatea episcopatului o apără, la începutul secolului al II-lea:",
+        [
+         "Sf. Ignatie Teoforul",
+         "Sf. Clement Romanul",
+         "Hegesip"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "9. Arhiereul, preotul și diaconul în cult",
+      "intro": "Trei trepte, trei măsuri ale aceluiași har. Arhiereul binecuvântează cu amândouă mâinile, preotul cu una, diaconul deloc. În gestul acesta mărunt stă toată rânduiala Bisericii.",
+      "retine": "Arhiereul are deplinătatea puterii sfințitoare și păstrează numai pentru sine sfințirea Marelui Mir, hirotonia și sfințirea bisericilor și a antimiselor. Preotul slujește cu delegație de la episcop și are un rol dublu: slujitor al lui Dumnezeu și delegat al obștii. Diaconul nu slujește niciodată singur; azi rolul lui de căpetenie sunt ecteniile.",
+      "ob": [
+       "să arăți ce poate săvârși fiecare treaptă",
+       "să numești lucrările păstrate numai arhiereului",
+       "să descrii slujirea diaconului în vechime și azi"
+      ],
+      "puncte": [
+       "Arhiereii, egali în har: liturgic, toți arhiereii au aceeași putere sacramentală, oricare le-ar fi rangul: vicari, episcopi eparhioți, arhiepiscopi, mitropoliți, exarhi, patriarhi.",
+       "Deplinătatea puterii: ca urmași ai apostolilor prin succesiunea neîntreruptă a hirotoniei, arhiereii pot săvârși toate lucrările sfinte și pot transmite această putere: întreagă arhiereilor, în parte preoților și diaconilor.",
+       "La început, episcopul slujea tot: când comunitățile erau puține și fiecare cetate își avea episcopul, el era în fruntea tuturor adunărilor și săvârșea Liturghia, Botezul și Mirungerea, Mărturisirea, sfințirea bisericilor, hirotoniile și hirotesiile. Sf. Ignatie: fără episcop nu este îngăduit nici a boteza, nici a face agapă.",
+       "Trecerea spre preoți: înmulțindu-se comunitățile, episcopii au trecut prin hirotonie o parte din slujirile lor asupra preoților, care lucrează în locul și în numele lor.",
+       "Ce a rămas numai arhiereului: sfințirea Sfântului și Marelui Mir, hirotonia clericilor și sfințirea bisericilor și a antimiselor. Doar sfințirea bisericilor o pot face, în vremea mai nouă, și unii preoți sau arhimandriți, cu delegație anume, de la caz la caz.",
+       "Protosul oricărei adunări: arhiereul este de drept întâistătătorul slujbei la care ia parte, fie că slujește, fie că nu. Îi sunt păstrate anumite formule de binecuvântare, ca „Pace tuturor!”, pe care le rostește și când doar asistă.",
+       "Pe cine închipuie: în slujbă, arhiereul Îl reprezintă pe Mântuitorul, Marele Arhiereu. De aceea slujește de obicei în sobor, cu preoți, diaconi și cler inferior. Poate sluji și singur, la nevoie: în călătorie, în vreme de război, în chilia sa.",
+       "Semnele arhiereului: binecuvântează cu amândouă mâinile, după pilda Mântuitorului (Luca 24, 50). Este pomenit la ectenii în eparhia lui, iar în alte eparhii numai acolo unde slujește sau asistă.",
+       "Supravegherea cultului: arhiereilor, fiecare în parte sau adunați în sinod, le aparține dreptul de a veghea asupra săvârșirii corecte a cultului și de a hotărî rânduiala slujbelor. Arhiereul este hirotonit de cel puțin doi arhierei.",
+       "Preotul, de la ajutător la înlocuitor statornic: la început, preoții erau simpli ajutători ai episcopilor. Din secolele II–III devin, cu delegația lor, înlocuitori permanenți, întâi în parohiile din orașe (la Roma, numite tituli), apoi în cele din afara lor.",
+       "De unde vine vrednicia preoțească: nimeni nu și-o ia singur (Evrei 5, 4). După Constituțiile Apostolice, ea se primește de la Dumnezeu, ca Melchisedec și Iov, sau de la arhiereu, ca Aaron de la Moise.",
+       "Ce poate săvârși preotul: în parohia sa, în temeiul hirotoniei și al delegației statornice de la episcop, toate slujbele de trebuință, afară de cele păstrate arhiereului.",
+       "Rolul dublu al preotului: este slujitor al lui Dumnezeu, continuator al preoției Mântuitorului, și totodată delegat al Bisericii, purtătorul de cuvânt al credincioșilor, fiindcă se roagă și în numele lor.",
+       "Verigă între cer și pământ: ca reprezentant al obștii, preotul aduce lui Dumnezeu darurile, închinarea și rugăciunile ei; ca vas al harului, dă credincioșilor ce vine de la Dumnezeu: harul, iertarea păcatelor, viața veșnică.",
+       "Semnul preotului: binecuvântează cu o singură mână, dreapta, ca unul care nu are deplinătatea puterii sacramentale.",
+       "Diaconul în vechime: slujirile lui s-au înmulțit în primele trei veacuri. Ajuta la toate slujbele; îngrijea vasele și odoarele; primea darurile credincioșilor, strângea pâinea și vinul în pastoforii și le aducea proestosului; dădea credincioșilor potirul; ducea Împărtășania bolnavilor, celor închiși și celor neputincioși.",
+       "Tot diaconii: ajutau la instruirea catehumenilor, rosteau ecteniile, citeau Evanghelia, predicau cu învoirea episcopului și păzeau rânduiala în biserică, înainte ca aceasta să treacă la ipodiaconi.",
+       "În unele părți: îngrijeau mormintele martirilor și notau actele martirice, îi îngropau pe săraci și pe străini și luau parte la penitența publică: primeau mărturisirea celor aflați pe moarte, fără a-i putea dezlega, și îi împărtășeau, când lipsea preotul.",
+       "Numărul diaconilor: la început șapte, după cei din Fapte; canonul 15 de la Neocezareea oprea depășirea lui. Canonul 16 Trulan a înlăturat oprirea. La Edesa erau 39 pe vremea Sinodului de la Calcedon; la Marea Biserică din Constantinopol, 100 sub Justinian și 150 sub Heraclie (612).",
+       "Diaconii Romei: pe la anul 520 erau 100, de mai multe feluri: regionarii (șapte, pentru săracii din cele șapte cartiere), martyrarii sau custodes martyrum (păzitorii mormintelor martirilor) și cardinalii (sfetnicii papei).",
+       "Abuzuri și îndreptări: însemnătatea crescândă a diaconilor a dus la abuzuri. Canoane ca 20 Laodiceea și 7 Trulan le amintesc că sunt mai mici decât preoții și supuși lor.",
+       "De ce s-au împuținat: au dispărut așezămintele vechi de care erau legate slujirile lor: agapele, disciplina arcană, catehumenatul, penitența publică, botezul adulților la date anume. Azi mai sunt diaconi doar la catedrale, la mănăstiri și la unele biserici din orașe.",
+       "Diaconul nu slujește niciodată singur: numai cu arhiereul sau cu preotul. La slujba în sobor îl ajută pe protos și împlinește, cu binecuvântarea lui, acte ca purtarea și citirea Evangheliei și purtarea sfântului disc la ieșirea cu Cinstitele Daruri.",
+       "Rolul lui de căpetenie azi, ecteniile: le rostește din naos, din mijlocul poporului, ca cel mai apropiat de mireni dintre slujitorii sfințiți; leagă naosul de altar. De aceea unii Părinți îi socotesc pe diaconi urmași ai vechilor harismatici cu darul rugăciunii.",
+       "Pe cine închipuie diaconii: pe sfinții îngeri, care slujesc în jurul tronului dumnezeiesc; orarul închipuie aripile lor.",
+       "La romano-catolici: dispariția ecteniilor a restrâns slujirea diaconului până la a face din diaconat doar o treaptă de trecere spre preoție, deși Pontificalul roman îi dă încă dreptul de a sluji la altar, de a boteza și de a predica. Conciliul II Vatican caută să-l refacă.",
+       "La protestanți: numele s-a păstrat, mai ales la luterani și calvini, dar „diaconul” (al doilea sau al treilea pastor) nu are nicio slujire liturgică; se ocupă de administrație și de asistența socială."
+      ],
+      "termeni": [
+       [
+        "arhierie",
+        "Treapta cea mai înaltă a clerului, cu deplinătatea puterii sfințitoare."
+       ],
+       [
+        "protos",
+        "Întâistătătorul unei slujbe."
+       ],
+       [
+        "antimis",
+        "Acoperământ sfințit de arhiereu, pe care se săvârșește Liturghia."
+       ],
+       [
+        "hirotesie",
+        "Rânduire într-o slujire sau într-un rang, deosebită de hirotonie."
+       ],
+       [
+        "sobor",
+        "Slujirea mai multor clerici împreună."
+       ],
+       [
+        "ectenie",
+        "Șir de cereri rostite de diacon, forma clasică a rugăciunii de obște."
+       ],
+       [
+        "pastoforii",
+        "Încăperi de lângă altar în care se păstrau darurile aduse de credincioși."
+       ],
+       [
+        "tituli",
+        "Numele parohiilor din orașul Roma, în vechime."
+       ],
+       [
+        "orar",
+        "Veșmântul diaconului, închipuind aripile îngerilor."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce lucrări sunt păstrate numai arhiereului?",
+        "Sfințirea Sfântului și Marelui Mir, hirotonia clericilor și sfințirea bisericilor și a antimiselor (sfințirea bisericilor poate fi delegată, de la caz la caz)."
+       ],
+       [
+        "În ce constă rolul dublu al preotului?",
+        "Este slujitor al lui Dumnezeu, continuator al preoției lui Hristos, și delegat al obștii, în numele căreia se roagă și căreia îi împărtășește harul."
+       ],
+       [
+        "De ce rostește diaconul ecteniile din naos?",
+        "Fiindcă este ultimul dintre slujitorii sfințiți și cel mai apropiat de mireni; face legătura dintre credincioși și preot, dintre naos și altar."
+       ],
+       [
+        "De ce au scăzut slujirile și numărul diaconilor?",
+        "Fiindcă au dispărut agapele, disciplina arcană, catehumenatul, penitența publică și botezul adulților la date fixe, de care erau legate."
+       ]
+      ],
+      "test": [
+       [
+        "Arhiereul binecuvântează:",
+        [
+         "cu o mână",
+         "cu amândouă mâinile",
+         "numai cu crucea"
+        ],
+        1
+       ],
+       [
+        "Diaconul poate sluji singur:",
+        [
+         "niciodată",
+         "numai la Vecernie",
+         "în lipsa preotului"
+        ],
+        0
+       ],
+       [
+        "Oprirea de a avea mai mult de șapte diaconi a fost înlăturată de:",
+        [
+         "canonul 15 Neocezareea",
+         "canonul 16 Trulan",
+         "canonul 20 Laodiceea"
+        ],
+        1
+       ],
+       [
+        "Orarul diaconului închipuie:",
+        [
+         "aripile îngerilor",
+         "jugul lui Hristos",
+         "funia cu care a fost legat Mântuitorul"
+        ],
+        0
+       ],
+       [
+        "Parohiile din orașul Roma se numeau:",
+        [
+         "tituli",
+         "martyria",
+         "pastoforii"
+        ],
+        0
+       ]
+      ]
      }
     ]
    }
@@ -6239,7 +6523,7 @@ window.PLATFORMA = {
    "grup": "Materia scrisă pe capitole",
    "puncte": [
     "Scrisă: Dogmatică, Morală, Istoria religiilor.",
-    "În lucru: Liturgică (scrise p. 23–125 din Braniște).",
+    "În lucru: Liturgică (scrise p. 23–153 din Braniște).",
     "De scris: Muzică (teoria glasurilor), Apologetică, Drept canonic, Pedagogie digitală.",
     "Nu se pot scrie până nu apar cursurile: Catehetică, Spiritualitate."
    ]
