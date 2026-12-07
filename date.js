@@ -6632,7 +6632,7 @@ window.PLATFORMA = {
     "Fișa model are trei rubrici: A. idei principale; B. un aspect care mi-a atras atenția; C. observații din seminar."
    ],
    "materie": {
-    "sursa": "Modulele 1–5, despre India, sunt alcătuite din rezumatul de test al lecturilor (Achimescu, „India. Religie și filosofie”; M. Itu; M. Handoca). Modulele 6–15, despre religia grecilor, sunt scrise direct din Pr. Nicolae Achimescu, „Religii ale lumii antice”, paginile anunțate pentru examen: 282–291, 294–309 și 318–334. Modulele 16–20 sunt scrise din „India. Religie și filosofie”, paginile 118–156 (lecturile temelor T8 și T9). Modulele 21–28 sunt scrise capitol cu capitol din aceeași carte, capitolul al II-lea, Vedismul și postvedismul, paginile 24–88. Modulele 29–37 sunt scrise din capitolul al III-lea, Hinduismul, paginile 89–217. Nu înlocuiesc cartea",
+    "sursa": "Modulele 1–5, despre India, sunt alcătuite din rezumatul de test al lecturilor (Achimescu, „India. Religie și filosofie”; M. Itu; M. Handoca). Modulele 6–15, despre religia grecilor, sunt scrise direct din Pr. Nicolae Achimescu, „Religii ale lumii antice”, paginile anunțate pentru examen: 282–291, 294–309 și 318–334. Modulele 16–20 sunt scrise din „India. Religie și filosofie”, paginile 118–156 (lecturile temelor T8 și T9). Modulele 21–28 sunt scrise capitol cu capitol din aceeași carte, capitolul al II-lea, Vedismul și postvedismul, paginile 24–88. Modulele 29–41 sunt scrise din capitolul al III-lea, Hinduismul, de la un capăt la altul, paginile 89–254. Nu înlocuiesc cartea",
     "capitole": [
      {
       "titlu": "1. Orientul și Occidentul",
@@ -11974,6 +11974,777 @@ window.PLATFORMA = {
          "o religie fără legătură cu bhakti",
          "o formă de bhakti, dar inferioară",
          "superior bhaktimargăi"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "38. Șaktism și tantrism",
+      "intro": "Partea hinduismului pe care hindușii sunt cel mai puțin dispuși să o pună la îndemâna străinilor, și care rămâne aproape de neajuns pentru rațiune, fiindcă nu se întemeiază pe intelect, ci pe o cunoaștere concretă, de natură senzorială. Modulul arată cum tantrismul e reacția extremă la Vedanta: unde aceea spiritualizează desăvârșit, tantrismul materializează desăvârșit calea de eliberare.",
+      "retine": "Dacă Yoga își propunea izolarea spiritului de trup, în tantrism se petrece exact contrariul: identificarea deplină cu senzualul, absolutizarea sexualului. În sistemul vedantin materia e marea iluzie, pe când în tantrism e marea împlinire, sensul existenței și mijlocul de unire cu Absolutul.",
+      "ob": [
+       "să arăți care e originea ideilor tantrice și ce temei filosofic au",
+       "să explici raportul Șiva-Șakti și rolul zeiței ca forță a universului",
+       "să dai deosebirea dintre șaktism și tantrism",
+       "să prezinți anatomia tantrică, nadi, cakra și kundalini, și unirea contrariilor"
+      ],
+      "puncte": [
+       "Ce a marcat evoluția hinduismului de după perioada epică: pe de o parte apariția unor noi forme de religiozitate și largul spectru sectar, pe de alta înrâuririle venite din partea unor culturi străine, cum ar fi cea islamică și cea creștină.",
+       "Ce loc are literatura șaktistă și tantristă: e foarte vastă, s-a tipărit relativ puțin din ea și cu atât mai puțin s-a tradus. E acea parte a hinduismului care rămâne înconjurată de mister și pe care hindușii sunt foarte puțin dispuși să o pună la îndemâna străinilor.",
+       "De ce rămâne de neajuns pentru rațiune: fiindcă șaktismul și tantrismul nu se întemeiază pe raționalitate și intelect, ci pe dobândirea unei cunoașteri absolut concrete, de natură senzorială.",
+       "Ce origine are literatura tantrică: încă necunoscută. Unii cercetători o socotesc rezultatul unor înrâuriri din Chaldeea, alții un import din Tibet.",
+       "Părerea cea mai plauzibilă: că Tantra nu sunt altceva decât evoluția în timp a unor idei tantrice existente de foarte multă vreme și necontenit în India: cultul zeițelor-mame și al unor forțe feminine, foarte puternice încă din perioada dravidiană, practici magice prezente deja în Atharvaveda, preocuparea mistico-reală față de trupul omenesc din Yoga, desăvârșirea unor mijloace mecanice ajutătoare pentru atingerea unor stări superioare.",
+       "Ce se accentuează deja în literatura puranică: rolul partenerului feminin al Ființei Supreme, ca un fel de contrapol al lui Vishnu sau Șiva, ca forță activă propriu-zisă și creatoare a universului.",
+       "Ce e tantrismul, în parte: reacția extremă la sistemul dualist vedantin. Carnalizarea, materializarea desăvârșită a căii de eliberare, ca o contrareacție la spiritualizarea desăvârșită propusă de Vedanta.",
+       "Unde stă temeiul lui filosofic: în filosofia Samkhya. Purusha și prakriti, cele două principii primordiale, sunt hotărâte vădit după sex, iar Upanișadele pun apariția lucrurilor pe seama unirii sexuale a lui Brahman cel împărțit în două ființe polare.",
+       "Ce e prakriti, principiul feminin: materia receptivă, fertilă, pricina sumbră primordială a tuturor ființelor, temeiul existenței lor, temeiul nelibertății, al înclinării spre decădere.",
+       "Când se atinge fondul doctrinei tantrice: când se face personificarea lui purusha în Șiva și a lui prakriti în Șakti.",
+       "Ce e zeița, devi: forța lui Șiva. Doar unit cu ea și prin ea Șiva devine activ. Ca principiu cosmic, ca „femeie”, ca „mamă” cosmică, Șakti e forța hotărâtoare a universului.",
+       "Unde e centrul cultului zeiței, numită de asemenea Kali sau Durga: de multe sute de ani în statul Bengal.",
+       "Cum arată cultul în forma lui superioară: nu se deosebește prea mult de bhakti închinat lui Vishnu, cu mențiunea că în locul unei ființe masculine e propusă o ființă feminină.",
+       "Cum arată în forma curentă și inferioară: șaktismul identifică divinul cu sexualul.",
+       "Cele trei căi puse față în față: în Upanișade, cel ce dorește să atingă Absolutul o face prin cunoaștere, jnana, prin strădanie duhovnicească și abstractizare; în literatura puranică prin bhakti, prin dăruire personală și devoțională unei Ființe divine personale; iar în șaktism prin atingerea principiului feminin, de cele mai multe ori nu ca forță duhovnicească sau abstractă, ci printr-o unire sexuală concretă.",
+       "Contrariul desăvârșit față de Yoga: dacă Yoga și sistemele colaterale își propuneau izolarea spiritului de trup, în vederea unei anume fericiri duhovnicești, în tantrism se petrece exact contrariul, identificarea deplină cu senzualul, absolutizarea sexualului.",
+       "Contrariul față de Vedanta: în sistemul vedantin materia e marea iluzie, pe când în tantrism e marea împlinire, sensul existenței și mijlocul de unire cu Absolutul.",
+       "Contrariul față de Upanișade: acolo finalitatea e pătrunderea în lumina infinită a cunoașterii imateriale, iar în literatura tantrică e pătrunderea în întunecimea adâncă a concretului, în sfera cauzelor primordiale instinctuale.",
+       "Ce se schimbă cu totul: pentru întreaga tradiție a cunoașterii, eliberarea atârnă exclusiv de spirit, în vreme ce în tantrism materia, prakriti, devine un fel de divinitate, căreia i se subordonează inclusiv Sinele Absolutului.",
+       "De ce nu se poate face o deosebire limpede între șaktism și tantrism: fiindcă între cele două curente sectare există multe asemănări și convergențe.",
+       "Care e totuși deosebirea principală: în șaktism, devi sau șakti e cinstită ca Ființa Supremă, pe când tantriștii nu sunt doar adepți ai acesteia, ci și ai filosofiilor Vedanta și Samkhya, ba chiar simpli agnostici.",
+       "A doua deosebire: șaktismul se găsește exclusiv în spațiul hinduist, în vreme ce tantrismul poate fi hinduist, budist sau jainist. Totuși, fiindcă cele două converg în foarte multe privințe, terminologia folosită nu cunoaște mari deosebiri.",
+       "De ce se preocupă precumpănitor literatura tantrică: de corpul omului; divinitățile și eliberarea omului se leagă foarte strâns cu trupul, iar o bună parte din anatomia tantrică își are temeiurile în literatura upanișadică.",
+       "Nadi, „căile de conducere” ale energiei șakti în trup: se afirmă că ar exista 35.000.000 de nadi, dintre care paisprezece ar juca un rol special.",
+       "Cakra: după psihologia tantrică, ar exista în trupul omului șase cakra în formă de lotus, adică anumite puncte nodale ale principalelor nadi. Se mai învață și despre cele cinci „straturi” ale trupului.",
+       "Unde stă probabil suportul acestei doctrine, de altfel foarte confuze: așa cum în Upanișade părțile trupului erau puse în legătură cu părțile spiritului, tot așa acum anumite stări, însușiri, virtuți, instincte și emoții sufletești, atribuite în amănunt diferitelor părți ale corpului, sunt localizate în anumite locuri ale trupului.",
+       "Ce reținere are manualul: va trebui lăsat cercetătorilor să hotărască dacă aceste împărțiri mitologice sau de psihologie ne pot descoperi adevăruri și o anume înțelepciune încă necunoscute.",
+       "De ce sunt convinși tantriștii: ei susțin convergențe concrete între microcosmos și macrocosmos, și sunt încredințați că prin accederea concretă pe adevărata lungime de undă în trup pot intra în atingere cu o sferă superioară, și anume în chip foarte concret.",
+       "Și prin ce altceva, în afară de sexualitate: prin mantre. Fiecare divinitate, deva, își are propria mantră, iar experimentatorul se află în slujba trupului eteric al acelei divinități.",
+       "Ce sunt silabele și tonurile: nicidecum arbitrare; ele sunt „tonul” realității percepute de cel înaintat în actul de inițiere, tonul prin care inițiatul intră în comuniune cu Realitatea supremă.",
+       "Care e finalitatea doctrinei tantrice, dincolo de orice: unirea celor două principii diametral opuse, Șiva și Șakti, în propriul trup.",
+       "Kundalini: se spune că Șakti doarme sub forma unui șarpe, dar poate fi trezită prin diferite tehnici yoghine.",
+       "Ce se petrece atunci: după trezire, ea se mută printr-un canal median, sușumna, străbate mai multe cakra și atinge nivelul creștetului capului, sahasrara, unde sălășluiește Șiva, cu care se unește.",
+       "Ce înseamnă aceasta, după Eliade: unirea cuplului divin în lăuntrul propriului trup duce, într-un fel, la „androginizarea” yoghinului și, prin asta, la unirea tuturor contrariilor.",
+       "Perechile de contrarii pe care le amintesc textele tantrice: unirea dintre ida și pingala, cele două filoane mistice care simbolizează Soarele și Luna; dintre cele două sufluri, prana și apana; dintre prajna, înțelepciunea, și upaya, mijlocul de a o atinge; dintre sunya, vidul, și karuna, compasiunea.",
+       "Unde ajunge yoghinul, tot după Eliade: datorită acestei împăcări a contrariilor la toate nivelurile vieții și conștiinței, el trăiește desființarea dualității, trece dincolo de lumea fenomenală și atinge starea necondiționată de libertate și transcendență."
+      ],
+      "extra": [
+       "Sursa: Nicolae Achimescu, India. Religie și filosofie, capitolul III, secțiunile 5 și 5.1, Hinduismul post-clasic. Șaktism-tantrism, paginile 218–223.",
+       "Dacă ți se cere să explici tantrismul într-o propoziție, folosește-l ca pe un contrariu, așa cum face și manualul: e aceeași structură ca la Yoga și Vedanta, dar întoarsă cu totul. Acolo materia e iluzie și trebuie părăsită, aici e împlinirea și calea; acolo scopul e izolarea spiritului de trup, aici identificarea cu senzualul. Nu e o aberație apărută de nicăieri, e reacția extremă la o spiritualizare dusă până la desființarea lumii.",
+       "Fii atent la un lucru când vorbești despre cakra și kundalini, fiindcă termenii au ajuns în Apus prin cărți de ocultism și de dezvoltare personală, golite de contextul lor. În tantrism ele nu sunt metafore pentru energii psihice: sunt puncte reale ale unei anatomii mistice, iar unirea lui Șiva cu Șakti în creștetul capului e unirea celor două principii cosmice în propriul trup, prin care yoghinul se androginizează. Așa trebuie prezentate la examen, cu termenii cărții, nu cu cei din literatura new age."
+      ],
+      "termeni": [
+       [
+        "Șakti",
+        "Forța lui Șiva, principiul feminin personificat; forța hotărâtoare a universului."
+       ],
+       [
+        "devi",
+        "„Zeița”; numită și Kali sau Durga, cu centrul cultului în Bengal."
+       ],
+       [
+        "nadi",
+        "Căile de conducere ale energiei în trup; 35.000.000, din care paisprezece însemnate."
+       ],
+       [
+        "cakra",
+        "Cele șase puncte nodale în formă de lotus din trupul omului."
+       ],
+       [
+        "kundalini",
+        "Șakti adormită sub forma unui șarpe, trezită prin tehnici yoghine."
+       ],
+       [
+        "sușumna",
+        "Canalul median prin care urcă kundalini."
+       ],
+       [
+        "sahasrara",
+        "Creștetul capului, unde sălășluiește Șiva și unde se face unirea."
+       ],
+       [
+        "ida și pingala",
+        "Cele două filoane mistice care simbolizează Soarele și Luna."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce origine și ce temei filosofic are tantrismul?",
+        "Originea literaturii tantrice e necunoscută: unii o socotesc venită din Chaldeea, alții un import din Tibet, dar cea mai plauzibilă părere e că Tantra sunt evoluția în timp a unor idei tantrice prezente de multă vreme în India: cultul zeițelor-mame și al forțelor feminine din perioada dravidiană, practicile magice din Atharvaveda, preocuparea pentru trupul omenesc din Yoga. Temeiul filosofic stă în Samkhya: purusha și prakriti sunt hotărâte după sex, iar Upanișadele pun apariția lucrurilor pe unirea sexuală a lui Brahman împărțit în două ființe polare. Prakriti e materia receptivă, fertilă, pricina sumbră primordială și temeiul nelibertății. Fondul doctrinei se atinge când purusha e personificat în Șiva și prakriti în Șakti. În parte, tantrismul e reacția extremă la dualismul vedantin: materializarea desăvârșită a căii, împotriva spiritualizării desăvârșite."
+       ],
+       [
+        "Care este raportul dintre Șiva și Șakti?",
+        "Zeița, devi, e forța lui Șiva: doar unit cu ea și prin ea Șiva devine activ, iar ca principiu cosmic, ca femeie și mamă cosmică, Șakti e forța hotărâtoare a universului. Centrul cultului zeiței, numită și Kali sau Durga, e de sute de ani în Bengal. În forma superioară, cultul șaktist nu se deosebește prea mult de bhakti închinat lui Vishnu, doar că în locul unei ființe masculine e propusă una feminină; în forma curentă și inferioară, șaktismul identifică divinul cu sexualul. Astfel, dacă în Upanișade Absolutul se atinge prin cunoaștere și în Purana prin bhakti, în șaktism se atinge prin atingerea principiului feminin, de cele mai multe ori printr-o unire sexuală concretă."
+       ],
+       [
+        "Care este deosebirea dintre șaktism și tantrism?",
+        "Nu se poate face o deosebire limpede, fiindcă între ele sunt multe asemănări și convergențe, iar terminologia nu diferă mult. Deosebirea principală e că în șaktism devi sau șakti e cinstită ca Ființă Supremă, pe când tantriștii nu sunt doar adepți ai ei, ci și ai filosofiilor Vedanta și Samkhya, ba chiar simpli agnostici. A doua deosebire: șaktismul se găsește exclusiv în spațiul hinduist, pe când tantrismul poate fi hinduist, budist sau jainist."
+       ],
+       [
+        "Ce este anatomia tantrică și cum are loc unirea contrariilor?",
+        "Literatura tantrică se ocupă precumpănitor de corpul omului, fiindcă divinitățile și eliberarea se leagă strâns cu trupul, iar o bună parte a anatomiei sale vine din Upanișade. Se învață despre cele cinci straturi ale trupului și despre nadi, căile de conducere ale energiei, 35.000.000, din care paisprezece însemnate, și despre șase cakra în formă de lotus, puncte nodale ale principalelor nadi. În ele sunt localizate stări, însușiri, virtuți, instincte și emoții, așa cum în Upanișade părțile trupului erau legate de cele ale spiritului. Finalitatea e unirea lui Șiva cu Șakti în propriul trup: Șakti doarme ca un șarpe, kundalini, e trezită prin tehnici yoghine, urcă prin canalul median, sușumna, străbate cakrele și ajunge la sahasrara, în creștet, unde se unește cu Șiva. După Eliade, aceasta duce la androginizarea yoghinului și la unirea tuturor contrariilor: ida și pingala, prana și apana, prajna și upaya, sunya și karuna."
+       ]
+      ],
+      "test": [
+       [
+        "În tantrism, materia este:",
+        [
+         "marea iluzie",
+         "marea împlinire și mijlocul de unire cu Absolutul",
+         "fără însemnătate"
+        ],
+        1
+       ],
+       [
+        "Temeiul filosofic al tantrismului se află în:",
+        [
+         "Vedanta",
+         "Samkhya",
+         "Nyaya"
+        ],
+        1
+       ],
+       [
+        "Kundalini este:",
+        [
+         "o mantră",
+         "Șakti adormită sub forma unui șarpe",
+         "un fel de jertfă"
+        ],
+        1
+       ],
+       [
+        "Unirea lui Șiva cu Șakti se face în:",
+        [
+         "inimă",
+         "sahasrara, creștetul capului",
+         "ombilic"
+        ],
+        1
+       ],
+       [
+        "Centrul cultului zeiței se află în:",
+        [
+         "Punjab",
+         "Bengal",
+         "Cașmir"
+        ],
+        1
+       ],
+       [
+        "Șaktismul se găsește:",
+        [
+         "și în budism și jainism",
+         "exclusiv în spațiul hinduist",
+         "numai în Tibet"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "39. Sectele vishnuiste și șivaiste",
+      "intro": "Aici hinduismul produce ceea ce seamănă cel mai mult cu o teologie: Ramanuja apără, cu armele logicii și cu exegeza textelor sacre, un Dumnezeu personal și nemurirea personală, împotriva monismului lui Șankara. Iar de la el pornesc două școli numite „calea maimuțelor” și „calea pisicilor”, după cum harul lucrează cu omul sau îl purta singur.",
+      "retine": "Ramanuja învață „non-dualitatea distinctă”, visisthadvaita: Brahman nu e o Existență fără atribute, ci are spirit și materie ca „structură”, ca „trup al lui Dumnezeu”. Lumea nu e nici pe departe iluzie, ci realitate; eul supraviețuiește stării de eliberare; omul nu devine identic cu Absolutul, ci ajunge la deplină comuniune personală cu El.",
+      "ob": [
+       "să dai deosebirile generale dintre sectele vishnuiste și cele șivaite",
+       "să prezinți pe Ramanuja și cele două școli ieșite din el",
+       "să dai pozițiile lui Madhva, Nimbarka și Vallabha",
+       "să prezinți ramaiții, krishnaiții și principalele școli șivaite"
+      ],
+      "puncte": [
+       "Care sunt cele mai cunoscute mișcări care aduc în prim-plan cinstirea unei singure divinități: vishnuismul și șivaismul. O mare parte dintre sectele hinduiste apărute în timp poartă vădit o amprentă vishnuistă sau șivaită.",
+       "Ce recunosc toate sectele: Vedele și literatura smriti. Cu toate acestea, există lucrări sectare speciale, Samhita, Agama și Tantra, care au o însemnătate deosebită, foarte concretă, pentru viața lor religioasă.",
+       "Cum se întemeiază o sectă: de regulă presupune o inițiativă personală. Sectele vishnuiste trimit la o perioadă istorică, în timp ce promotorii celor șivaite rămân mai departe anonimi sau legendari.",
+       "Cu ce sisteme se leagă: temeiul teoretic al celor mai multe e o doctrină venită din sistemele filosofice ortodoxe; sectele vishnuiste se simt foarte apropiate de Vedanta clasică, pe când cele șivaite păstrează o legătură specială cu Nyaya, Vaiseshika și Yoga.",
+       "Care e deosebirea de cult: factorul cel mai însemnat pentru evoluția sectelor vishnuiste e, fără îndoială, bhakti, pe când șivaiții pun un accent mult mai mic pe el. Cultul vishnuist e mult mai moderat: nu practică jertfele sângeroase, iar riturile tantrice joacă pentru el doar un rol secundar.",
+       "Bhagavata, „adoratorii lui Bhagavat”: adepți ai unei secte care îl adoră pe Vishnu în ipostaza de reîncarnare sub chipul lui Krishna. Scrierea lor sacră e mai întâi Bhagavata-Purana, din secolul al X-lea; urmează în general doctrina lui Șankara și invocă în cult cele cinci principale divinități hinduiste. Sunt pomeniți deja în izvoare din secolul al II-lea înainte de Hristos, deși nu e limpede dacă numele desemna atunci o sectă sau pe vishnuiți în general.",
+       "Pancaratra, cealaltă grupare veche, pomenită în Mahabharata: sistemul e prezentat în Pancaratra-Samhita, cu amănunte despre dharma, bhakti, mokșa, despre cultul statuilor și ceremonii, și are multe trăsături tantrice și șaktiste; perioada lui de glorie a fost între secolele VII și IX.",
+       "Doctrina vyuha, elementul lui de temelie: organizarea lumii n-ar fi altceva decât o emanație a Ființei, care trece în domeniul empiric prin lucrarea unei Energii, șakti, de esență feminină, înțeleasă mitologic ca soție a Ființei în manifestarea ei lumească. Iar Ființa, numită Vishnu sau Vasudeva, își multiplică manifestările, vyuha, sub mai multe forme.",
+       "Cum se face emanația: în trei etape. În a doua apar arhetipurile de „realități”, tattva, care corespund Spiritului și materiei primordiale din Samkhya, prakriti fiind aici „energia iluziei”, mayașakti; alături de ea apare „organizarea”, niyati, care așază lucrurile la locul lor în timp și spațiu. În a treia urmează particularizarea, materializarea și o emanație secundară sau „grosieră”.",
+       "Ce sunt sufletele, jiva, în acest sistem: porțiuni atomice din purusha, dar numai în măsura în care acesta lucrează în manifestarea sa universală; așezarea lor e hotărâtă de urmele fizice, vasana, ale actelor lor psihice individuale. La nimicirea cosmică se întorc în matca Ființei manifestate, cufundată atunci în somn, într-o ordine strict ierarhizată, iar dacă nu sunt eliberate prin cunoaștere, se vor reîncarna la reorganizarea lumii.",
+       "Cum vine eliberarea la ei: prin iubirea devoțională, bhakti, prin îndurarea Ființei supreme, însoțite de ritmuri și mai ales de formule, mantra, care se împărtășesc din esența formelor divine.",
+       "Ramanuja, din veacul al XI-lea: avea, ca și Șankara, o formație filosofică și o tenacitate dialectică asemenea lui, dar îi era superior în privința forței și adâncimii religioase.",
+       "Ce a făcut: deși la început fusese ucenicul unui maestru al doctrinei non-dualiste, a pledat împotriva „expedierii” credinței într-un Dumnezeu personal într-un anume imperiu al iluziei. Nemulțumit de monismul vedantin, s-a dăruit, sub înrâurirea credincioșilor-cântăreți tamili din secolele VII–X, mai degrabă învățăturii vishnuiste bhakti.",
+       "Pentru ce pledează: pentru un Dumnezeu personal și nemurirea personală, folosind armele logicii și exegeza scrierilor sacre. Lucrările lui principale sunt comentariile la Vedanta-sutra a lui Badarayana, intitulat Șribhasya, și la Bhagavadgita, plus lucrarea polemică Vedartha-samgraha.",
+       "Ce se spune despre Șribhasya: unii cercetători o socotesc una dintre lucrările duhovnicești cele mai remarcabile pe care le-a cunoscut India vreodată, în care se întâlnesc două concepții opuse, dar și complementare: mistica teofanistă a acelui Unul-Totul care trece dincolo de lume, de necunoscut, de nedefinit și în cele din urmă suprarațional, și concepția despre acel Absolut personal, rațional, iubitor, un Dumnezeu al inimii și al conștiinței.",
+       "Ce nu a putut face nici el: să se desprindă cu totul de conceptul monist despre Absolut. A preluat termenul pentru propria doctrină, dar l-a nuanțat ca învățătură despre „non-dualitatea distinctă”, visisthadvaita.",
+       "Ce înseamnă asta: Brahman-Absolutul e „non-dual”, advaita, dar nu în sensul unei Existențe absolute fără atribute, ci ca una caracterizată prin spirit și materie, amândouă alcătuind „structura” Absolutului, „trupul lui Dumnezeu”. În ce privește trupul său, Brahman se revarsă spre lume, dar în sine însuși trece dincolo de ea, rămâne deasupra ei.",
+       "Cele trei afirmații care îl despart de Șankara: lumea nu e nici pe departe iluzie, ci realitate; eul supraviețuiește stării de eliberare; omul nu devine identic cu Absolutul, ci ajunge la o stare de deplină comuniune personală cu El.",
+       "Cum definește bhakti: drept „atenția permanentă asupra Stăpânului”, care are ca premisă iubirea devoțională. Bhakti cuprinde dăruirea deplină, tyaga, lui Dumnezeu prin prapatti, „apropiere”, „devotament”.",
+       "Cum i se spunea: „Domnul asceților”, yatiraja, titlu dat de ucenici; învățătura lui s-a răspândit apoi în nordul și sudul Indiei.",
+       "Școala nordică, numită „calea maimuțelor”: eliberarea e posibilă doar prin conlucrarea omului cu harul divin, la fel cum puiul maimuței se agață de mama lui.",
+       "Școala sudică, numită „calea pisicilor”: omul se poate elibera exclusiv prin harul lui Dumnezeu, după cum puiul de pisică se lasă purtat în gura mamei sale. Școala nordică se orientează mai ales după textele sanscrite, cea sudică după textele tamile.",
+       "Cel mai mare ucenic al lui Ramanuja: tamilul Pillai, care primește titlul de onoare Locacarya, „doctor universal”. El a accentuat mai tare decât maestrul său imanența Absolutului în lume și a așezat devotamentul, prapatti, în punctul central al evlaviei mistice.",
+       "Madhva, din secolul al XIII-lea, probabil și el la început un adept al lui Șankara: se depărtează de monismul upanișadic și devine un fel de protagonist al filosofiei dualiste, dvaita, scoțând în relief contradicția dintre Dumnezeu și sufletele individuale. În toate comentariile lui își propune să înlăture conceptele moniste din acele lucrări.",
+       "Ce susține: Dumnezeu, sufletele individuale și materia se deosebesc categoric una de alta, iar Vishnu e „Dumnezeul atoateprezent”, care cârmuiește întreg procesul cosmic. El însuși hotărăște care suflet trebuie eliberat, iar doar cel care trăiește o viață evlavioasă, cinstindu-L, poate nădăjdui în ajutorul harului.",
+       "Cum vede el pe Brahman: nu lipsit de calități, așa cum spune Vedanta, și nici personalizat iluzoriu într-o realitate distinctă de Realitatea supremă. Dimpotrivă, Vishnu e înzestrat cu toate desăvârșirile, iar numele lui multiple exprimă pluralitatea desăvârșirilor sale.",
+       "Ce cere de la om: eliberarea atârnă de Absolut, dar pretinde necondiționat și o strădanie din partea omului: mai întâi înlăturarea patimilor, vairagya, apoi cinstirea, upasana, adică aplicarea a ceea ce prescriu textele sacre, după care meditația, dhyana, și contemplarea, samadhi, asupra unui singur punct, Dumnezeu.",
+       "Ce raport rămâne: credinciosul Îl contemplă ca martor, saksin, fără să se împărtășească din substanța Lui infinită și neistovită, dar având parte totuși de harul și de îndurarea Lui.",
+       "Nimbarka, din secolul al XII-lea, cu „monismul dualist”, dvaitadvaita: Dumnezeu și sufletele individuale alcătuiesc o unitate, în sensul că ele atârnă de Dumnezeu, dar nu sunt identice cu El. Sufletele Îi aparțin precum valurile țin de mare sau razele solare de soare.",
+       "Prin ce se deosebește de Ramanuja: sufletele nu sunt simple moduri, prakara, ale Ființei unice, fiindcă starea lor de distincție le dă o mai mare individualitate decât o socotea Ramanuja.",
+       "Vallabha, 1481–1533: celălalt teolog vishnuit. Lucrarea lui principală se intitulează Brahmasutra-Anubhasya, sau mai simplu Anubhasya, adică „Comentariul despre sufletul atomic”.",
+       "Ramaiții: mulți hinduși îl cinstesc pe Vishnu fără să aibă în vedere o anume reîncarnare, pe când alte grupări își îndreaptă rugăciunea asupra unei anumite întrupări, mai întâi de toate Rama și Krishna. Dar există și alte avataruri cu cult deosebit: Narasimha, „omul-leu”, își grupase o comunitate serioasă încă din secolele VI–VII și mai are adepți și astăzi, mai ales în sudul Indiei.",
+       "Cine se impune între ramaiți: teologul Ramananda, secolul al XV-lea, și poetul Tulsidas, 1532–1623. Ramananda are meritul de a fi primit în secta sa atât membri ai castelor inferioare, cât și oameni fără castă, iar cultul lui Rama s-a răspândit treptat în multe regiuni din nordul și centrul Indiei.",
+       "Ce a izbutit Tulsidas: prin poeziile sale a făcut milioane de indieni să ducă o viață evlavioasă, închinată iubirii lui Rama. Lucrarea lui cea mai însemnată e Ramayan, în care descrie viața lui Rama.",
+       "Krishnaiții: marii poeți din regiunea Maratha, Namdev, secolul al XIII-lea, și Tukaram, secolul al XVII-lea, îl cinstesc doar pe Krishna, dar deseori un rol esențial în cult îl joacă și Radha, iubita lui.",
+       "Caitanya, 1485–1533: accentuează mai întâi iubirea lăuntrică față de zeu, ca singurul mijloc de eliberare, și spune că adevărata iubire trebuie să îmbrace chiar forme pătimașe. Doar în stare de extaz mistic credinciosul se poate uni cu zeul și poate simți prezența lui în el; pentru el, Radha, care se dăruiește cu totul iubitului său Krishna, e simbolul dăruirii supreme lui Dumnezeu.",
+       "Radhavallabhi, secta întemeiată de Harivans, 1522–1587: în centrul cultului stă Radha, nu Krishna. Astfel elementul erotic din cultul lui Krishna-Radha, care se vrea doar un mijloc în realizarea unor experiențe mistico-religioase, devine punctul central în anumite cercuri sectare.",
+       "Pașupata, școala șivaită: nu are ca temei o direcție filosofică limpede, fiindcă unii merg pe linia Nyaya și Vaiseshika, iar alții pe linia Yoga. Informații despre doctrina ei se găsesc în Ganakarika a lui Bhasarvajna, secolul al X-lea.",
+       "Ce învață: o învățătură pluralistă. Șiva creează și cârmuiește lumea, dar nu e cauza ei materială. „Vitele”, pașu, adică sufletele individuale, atârnă absolut de zeu.",
+       "Ce sunt sufletele: prin însăși natura lor duhovnicești, individuale, veșnice. Sunt atinse de o impuritate „congenitală”, sahajamala, ea însăși veșnică, numită și „impuritate atomică”, anavamala, sau „individuală”.",
+       "Cum se eliberează de acest „păcat originar”: numai prin activitate, iar prin aceasta trebuie înțelese mai întâi actele omului, karman, dar și cultul și devoțiunea față de Șiva, atinsă prin formulele, mantra, și combinațiile condensate de foneme, bija, care le reprezintă.",
+       "Diksa, inițierea, și ea trebuincioasă: poate fi făcută oricui, fără deosebire de clasă socială sau castă, dar numai de un maestru dintr-o clasă superioară sau cel puțin egală.",
+       "Gradul cel mai înalt de inițiere, nirvanadiksa: înseamnă extincția, adică nimicirea legăturilor, pașa, care unesc sufletele cu lumea fenomenală. În acel moment inițiatul se eliberează de impuritatea congenitală și se unește cu Șiva, dar rămâne distinct de El.",
+       "Cum vine eliberarea cel mai simplu, după Bhasarvajna: prin meditație, prin recitarea unor mantre, dar și prin cântec, dans și curățirea cu ajutorul cenușii și al nisipului.",
+       "Kapalika și Kalamukha, comunități șivaite cu practici chiar mai exagerate: adepții se împodobesc cu oase, mănâncă bucate dezgustătoare, beau lichide din cranii omenești și locuiesc deseori pe locurile de ardere a trupurilor.",
+       "Școala din Cașmir, întemeiată după tradiție în secolul al IX-lea de Vasugupta: se întemeiază în principiu pe concepțiile șivaite din lucrările Agama, dar e puternic înrâurită de monismul vedantin.",
+       "Ce susține: unica realitate absolută e Ființa Supremă a naturii, din care face parte Energia, șakti. Lumea vine, printr-o vibrație, tocmai din această Energie, și anume ca o prefacere reală, nu iluzorie, fiindcă e o conștientizare existențială din partea Ființei Supreme, iar tot ce ține de Ea e real.",
+       "Cele treizeci și șase de realități fundamentale, tattva, analoage dar nu identice cu cele din literatura Agama nonmonistă: cea întâia e exclusiv duhovnicească, cinmatra, și e socotită un fel de „vid de dincolo de vid”, sunyatisunya, ceea ce arată că trece dincolo de orice calificativ și de însăși natura lipsită de obstacole a vidului cosmic. Prin asta se subliniază transcendența absolută a lui Șiva față de lumea pe care o creează intrând în vibrație cu energia sa.",
+       "Cine e agentul percepției: însuși Șiva, în felul în care fiecare dintre noi ne putem privi într-o oglindă oarecare.",
+       "Ce izbutesc sufletele: fiind din esența Absolutului, dar aflate în prinsoarea iluziei, vor izbuti totuși să-și dea seama că se pot elibera din acest imperiu al iluziei, ajungând la conștiința sinelui lor, distinct de aparența eului dată de vălul iluziei. Tehnica aceasta folosește serios Hathayoga.",
+       "Deosebirea față de budism, pe care unii cercetători au încercat să o estompeze: „vacuitatea”, sunya, a lui Nagarjuna, secolele II–III, e o vacuitate de ființă proprie, svabhava, o vacuitate ontologică a tuturor lucrurilor fenomenale, în timp ce „vidul” care caracterizează Ființa Supremă a șivaiților din Cașmir e o vacuitate de tot ce e fenomenal, un vid fenomenologic, nu un vid de ființă proprie a entității pe care o caracterizează.",
+       "Șaivasiddhanta, doctrina șivaiților din sudul Indiei: textele cele mai autorizate sunt lucrările șivaite Agama, însoțite de o literatură însemnată în limba tamililor, iar întâiul teolog care a sistematizat învățătura e Meykanda, secolul al XIII-lea.",
+       "Cele trei substanțe veșnice pe care le susține: Dumnezeu sau „Stăpânul”, pati; sufletele individuale, propriu-zis „vitele”, pașu; și „legăturile”, pașa, dintre sufletele individuale și actele personale, karman, și lumea materială.",
+       "Cum e numit Dumnezeu: „Transcendentul”, kadavul, și e nedespărțit de Energia Supremă, parașakti, prin prefacerile căreia lucrează.",
+       "Virașaiva sau lingayat, cealaltă școală șivaită amintită de manual, alături de cele dinainte."
+      ],
+      "extra": [
+       "Sursa: Nicolae Achimescu, India. Religie și filosofie, capitolul III, secțiunile 5.2–5.2.2, paginile 223–236.",
+       "Ramanuja e omul pe care trebuie să-l știi cel mai bine din tot capitolul despre secte, fiindcă e cel mai aproape de o teologie în sensul în care o înțelegem noi: Dumnezeu personal, lumea reală și nu iluzie, eul care supraviețuiește eliberării, și comuniune în loc de contopire. Dacă ți se cere un interlocutor hindus pentru teologia ortodoxă, el e acela, nu Șankara.",
+       "Cele două școli ieșite din el, „calea maimuțelor” și „calea pisicilor”, sunt cea mai bună paralelă din toată cartea pentru disputa apuseană despre har și libertate: puiul de maimuță se ține singur de mamă, deci harul conlucrează cu strădania omului, iar puiul de pisică e purtat în gură, deci harul lucrează singur. Prima seamănă cu sinergia, a doua cu predestinația. Spune însă și deosebirea: acolo nu e vorba de îndumnezeirea persoanei, iar harul lui Vishnu nu e energie necreată a unui Dumnezeu Treime.",
+       "Reține de la Pașupata termenul de impuritate congenitală, sahajamala, pe care manualul însuși îl pune între ghilimele ca „păcat originar”. Deosebirea e mare și trebuie spusă: acolo impuritatea e veșnică, atomică, parte din alcătuirea sufletului, iar la noi păcatul strămoșesc nu e o parte a firii, ci o stricăciune venită în fire, de aceea poate fi vindecată, și firea nu e rea."
+      ],
+      "termeni": [
+       [
+        "vyuha",
+        "Manifestările multiplicate ale Ființei, în sistemul Pancaratra."
+       ],
+       [
+        "visisthadvaita",
+        "„Non-dualitatea distinctă” a lui Ramanuja."
+       ],
+       [
+        "prapatti",
+        "„Apropierea”, devotamentul; dăruirea lui Dumnezeu."
+       ],
+       [
+        "yatiraja",
+        "„Domnul asceților”, titlul dat lui Ramanuja."
+       ],
+       [
+        "calea maimuțelor, calea pisicilor",
+        "Școala nordică, cu conlucrare, și cea sudică, doar cu harul."
+       ],
+       [
+        "dvaita",
+        "Dualismul lui Madhva."
+       ],
+       [
+        "dvaitadvaita",
+        "„Monismul dualist” al lui Nimbarka."
+       ],
+       [
+        "pașu, pati, pașa",
+        "„Vitele”, Stăpânul, legăturile; cele trei substanțe din Șaivasiddhanta."
+       ],
+       [
+        "sahajamala",
+        "Impuritatea congenitală, numită și anavamala, „atomică”."
+       ],
+       [
+        "nirvanadiksa",
+        "Gradul cel mai înalt de inițiere, nimicirea legăturilor cu lumea."
+       ],
+       [
+        "sunyatisunya",
+        "„Vidul de dincolo de vid”, întâia realitate la școala din Cașmir."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt deosebirile dintre sectele vishnuiste și cele șivaite?",
+        "Toate recunosc Vedele și smriti, dar au lucrări sectare proprii, Samhita, Agama și Tantra. Sectele vishnuiste trimit la o perioadă istorică și la un întemeietor, pe când promotorii celor șivaite rămân anonimi sau legendari. Vishnuiții se simt apropiați de Vedanta clasică, iar șivaiții de Nyaya, Vaiseshika și Yoga. Factorul cel mai însemnat pentru vishnuiți e bhakti, pe care șivaiții îl prețuiesc mult mai puțin. Iar cultul vishnuist e mult mai moderat: nu practică jertfele sângeroase, iar riturile tantrice au la ei doar rol secundar."
+       ],
+       [
+        "Prezintă pe Ramanuja.",
+        "A trăit în veacul al XI-lea, cu o formație filosofică asemenea lui Șankara, dar superior lui în forță și adâncime religioasă. Deși la început ucenic al unui maestru advaita, a pledat împotriva expedierii credinței într-un Dumnezeu personal în imperiul iluziei, și, înrâurit de credincioșii-cântăreți tamili, a trecut la bhakti vishnuist. A scris Șribhasya, comentariul la Vedanta-sutra, un comentariu la Bhagavadgita și lucrarea polemică Vedartha-samgraha. Doctrina lui e visisthadvaita, non-dualitatea distinctă: Brahman nu e Existență fără atribute, ci are spirit și materie ca structură, ca trup al lui Dumnezeu, revărsându-se spre lume prin trupul său și trecând dincolo de ea în sine însuși. Lumea e reală, nu iluzie; eul supraviețuiește eliberării; omul nu devine identic cu Absolutul, ci ajunge la comuniune personală. Bhakti e pentru el atenția permanentă asupra Stăpânului, cu dăruirea deplină prin prapatti."
+       ],
+       [
+        "Care sunt cele două școli ieșite din Ramanuja?",
+        "Școala nordică, numită „calea maimuțelor”, după care eliberarea e posibilă doar prin conlucrarea omului cu harul divin, așa cum puiul maimuței se agață singur de mama lui; și școala sudică, „calea pisicilor”, după care omul se eliberează exclusiv prin harul lui Dumnezeu, cum puiul de pisică e purtat în gura mamei. Cea nordică se orientează după textele sanscrite, cea sudică după cele tamile. Cel mai mare ucenic al lui, tamilul Pillai, numit Locacarya, „doctor universal”, a accentuat mai tare imanența Absolutului în lume și a așezat devotamentul, prapatti, în centrul evlaviei mistice."
+       ],
+       [
+        "Ce susțin Madhva, Nimbarka și Vallabha?",
+        "Madhva, secolul al XIII-lea, probabil și el la început adept al lui Șankara, se depărtează de monism și devine protagonist al dualismului, dvaita: Dumnezeu, sufletele individuale și materia se deosebesc categoric, Vishnu e Dumnezeul atoateprezent care hotărăște care suflet se eliberează, iar Brahman nu e lipsit de calități, fiindcă Vishnu are toate desăvârșirile. Eliberarea atârnă de Absolut, dar cere strădanie: înlăturarea patimilor, cinstirea, meditația și contemplarea; credinciosul Îl contemplă ca martor, fără să se împărtășească din substanța Lui, dar având parte de har. Nimbarka, secolul al XII-lea, învață „monismul dualist”, dvaitadvaita: sufletele atârnă de Dumnezeu, dar nu sunt identice cu El, ca valurile de mare sau razele de soare, și au mai mare individualitate decât la Ramanuja. Vallabha, 1481–1533, a scris Anubhasya, „Comentariul despre sufletul atomic”."
+       ],
+       [
+        "Prezintă principalele școli șivaite.",
+        "Pașupata nu are o direcție filosofică limpede, unii mergând pe Nyaya și Vaiseshika, alții pe Yoga, iar doctrina se află în Ganakarika a lui Bhasarvajna. Învață pluralist: Șiva creează și cârmuiește lumea, dar nu e cauza ei materială, iar sufletele, „vitele”, pașu, atârnă absolut de el și sunt atinse de o impuritate congenitală veșnică, sahajamala. Se eliberează prin activitate, cult, mantre și bija, și prin inițiere, diksa, deschisă oricărei caste, dar dată de un maestru de clasă egală sau superioară; cel mai înalt grad, nirvanadiksa, nimicește legăturile cu lumea, iar inițiatul se unește cu Șiva rămânând distinct. Kapalika și Kalamukha merg mai departe, cu oase, bucate dezgustătoare și lichide din cranii. Școala din Cașmir, a lui Vasugupta, e monistă: lumea vine din Energie printr-o vibrație, ca prefacere reală, iar întâia dintre cele treizeci și șase de tattva e un „vid de dincolo de vid”. Șaivasiddhanta, din sud, sistematizată de Meykanda, susține trei substanțe veșnice: pati, pașu și pașa."
+       ]
+      ],
+      "test": [
+       [
+        "Doctrina lui Ramanuja se numește:",
+        [
+         "advaita",
+         "visisthadvaita, non-dualitatea distinctă",
+         "dvaita"
+        ],
+        1
+       ],
+       [
+        "După „calea pisicilor”, omul se eliberează:",
+        [
+         "prin conlucrare cu harul",
+         "exclusiv prin harul lui Dumnezeu",
+         "prin cunoaștere"
+        ],
+        1
+       ],
+       [
+        "Madhva este protagonistul:",
+        [
+         "monismului",
+         "dualismului, dvaita",
+         "monismului dualist"
+        ],
+        1
+       ],
+       [
+        "În secta Radhavallabhi, în centrul cultului stă:",
+        [
+         "Krishna",
+         "Radha",
+         "Rama"
+        ],
+        1
+       ],
+       [
+        "La Pașupata, sufletele individuale se numesc:",
+        [
+         "pati",
+         "pașu, „vitele”",
+         "pașa"
+        ],
+        1
+       ],
+       [
+        "Școala din Cașmir a fost întemeiată, după tradiție, de:",
+        [
+         "Meykanda",
+         "Vasugupta",
+         "Bhasarvajna"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "40. Întâlnirea hinduismului cu islamul. Sikhismul",
+      "intro": "O religie născută dintr-un amestec: Nanak se ruga alături de hinduși și de musulmani, iar învățătura lui ține de la unii Numele divin invocat neîncetat, iar de la ceilalți predestinarea și iertarea păcatelor. Modulul arată cum a apărut sikhismul și cum s-a prefăcut, după uciderea unui guru, dintr-o comunitate a nonviolenței într-un ordin războinic.",
+      "retine": "Nanak nu spune nici Brahman, nici Allah: Dumnezeu e unic și impersonal, numit Akal Purakh, „Omul atemporal”, Ființa supremă nesupusă timpului, iar în El se împacă toate contrariile, fiind deodată transcendent și imanent, impersonal și personal, fără calități, nirguna, și totodată înzestrat cu calități, saguna.",
+      "ob": [
+       "să prezinți istoria stăpânirii musulmane în India și urmările ei religioase",
+       "să arăți ce a învățat Kabir și de ce e revendicat de amândouă părțile",
+       "să prezinți pe Nanak și pe succesorii lui, până la Govind Singh",
+       "să dai doctrina și cultul sikhist"
+      ],
+      "puncte": [
+       "Ce însemnătate a avut întâlnirea cu islamul: foarte mare pentru viața religioasă din India, fiindcă pe parcursul a mai mult de un mileniu regiuni mai mici sau mai mari s-au aflat sub stăpânire musulmană.",
+       "Cum a început: cu cucerirea regiunii Sindh, Mohamed Ibn Qasim a pus bazele întâiului imperiu musulman, în anul 712, iar în jurul anului 1000 numeroase regiuni au ajuns sub stăpânire musulmană.",
+       "Când a atins apogeul: în timpul împăratului Babur, care a întemeiat în Delhi, în anul 1526, imperiul marilor moguli; iar după moartea împăratului Aurangzeb, în 1707, îndelungata stăpânire islamică începe să decadă cu repeziciune.",
+       "Ce au însemnat acele vremuri pentru hinduși: vremuri grele. Mulți au fost supuși unor prigoane dure, o mare parte pierzându-și chiar viața, iar au fost nimicite multe temple și statui ale zeilor.",
+       "Cum s-a schimbat atitudinea: cel mai greu a fost la început, fiindcă treptat cuceritorii au luat o atitudine mai moderată față de supuși. Mulți conducători musulmani încep să arate un mare interes pentru literatura indiană și să promoveze la curțile lor funcționari hinduși.",
+       "Cât de departe a mers asta: împăratul Akbar, 1556–1605, a încercat chiar să pună bazele unei religii comune pentru toți supușii săi, deși planul lui n-a fost primit de o mare parte dintre ei.",
+       "Cum a lucrat înrâurirea în ambele sensuri: cultura islamică a clasei stăpânitoare a înrâurit serios viața duhovnicească și materială a hindușilor, dar s-au exercitat înrâuriri și dinspre hinduși spre musulmani.",
+       "De ce nu e asta surprinzător: fiindcă o mare parte dintre musulmanii indieni veneau din rândul hindușilor trecuți la islam; doar o mică parte veneau dintre musulmanii sosiți în India ca funcționari și soldați din țările arabe. Astfel mulți musulmani indieni au urmat să ia parte la sărbătorile hinduse și să respecte regulile de castă.",
+       "Cine a năzuit la unitatea celor două: atât înainte de Akbar, cât și după el, au existat lideri care năzuiau la unitatea hindușilor și a musulmanilor, iar cel mai însemnat dintre ei a fost Kabir, 1440–1518.",
+       "Ce se știe despre nașterea lui: a crescut și a fost educat probabil într-un mediu islamic. După o tradiție s-ar fi născut dintr-o mamă brahmană și ar fi fost adoptat de un țesător musulman; după alta, s-ar fi născut musulman și ar fi trecut la vishnuism la maturitate.",
+       "De ce e revendicat de amândouă părțile: fiindcă doctrina lui e un amestec hinduisto-islamic.",
+       "Ce nega și ce primea: nega autoritatea Vedelor, ca și pe cea a Coranului, primind existența unui Dumnezeu unic, Allah-Rama, însă fără a-l socoti pe Rama un avatar al lui Vishnu, așa cum face hinduismul clasic.",
+       "Ce nu primea deloc: orice formă de idolatrie, jertfele și asceza, recomandând în schimb meditația, iubirea de Dumnezeu și mai ales buna purtare morală. În viziunea lui, toți oamenii sunt chemați la Dumnezeu, fără deosebire de rasă sau castă, iar învățătura lui s-a răspândit repede, hrănind mesajul mai multor grupări religioase.",
+       "Ce înseamnă cuvântul sikh: în punjabi, din sanscrita sisya și pali sekha, înseamnă „discipol”, „elev”, și se referă la ucenicii lui Nanak și ai celor nouă succesori spirituali ai lui. „Sikhism”, termen folosit de englezi de pe la începutul secolului al XX-lea, desemnează totalitatea practicilor și învățăturilor celor zece guru sikh.",
+       "Cine a întemeiat sikhismul, cea mai însemnată dintre grupările ieșite din învățătura sincretică a lui Kabir: un lider religios din Punjab, Nanak, 1469–1538.",
+       "Ce fel de om era: avea din tinerețe o fire liniștită și contemplativă, iubea mult rugăciunea și nu era atras de vreo profesiune anume. Se ruga mai mereu în compania unor credincioși hinduiști și musulmani, lăudând pe Dumnezeu, iar când era singur citea cu multă plăcere din scrierile unor mistici, fie ei hinduși sau musulmani.",
+       "Ce a făcut de la douăzeci și șapte de ani: însoțit de un ucenic musulman, a părăsit viața de pater familias și a călătorit în multe părți ale Indiei, având putința să se întâlnească cu tot felul de maeștri duhovnicești și asceți, sannyasin.",
+       "Ce n-a devenit totuși: niciodată un sannyasin adevărat, în genul asceților hinduiști, jainiști sau budiști, deși în toate călătoriile sale obișnuia să poarte veșmintele unui ascet cerșetor, udasi.",
+       "Ce a hotărât al patrulea succesor al lui, guru Ram Das, 1534–1581: ca demnitatea de guru să devină ereditară, dând astfel comunității un conducător spiritual. El a zidit și sanctuarul central, întâiul templu sikhist, Harimandir, „templul lui Hari”, adică al lui Vishnu, „templul de aur” de la Amritsar, „izvorul nemuririi”.",
+       "Ce a dat comunității fiul său, guru Arjun, 1563–1606: „Nobila Carte”, Granth Sahib, o adevărată „Biblie” pentru mișcarea sikhistă, redactată în dialectele hindi și punjabi și cuprinzând scrierile lui Nanak, propriile sale poezii, cântări compuse de Kabir.",
+       "Ce s-a întâmplat cu el: a fost ucis de musulmani, devenind un martir al comunității sale.",
+       "Cotitura pe care a făcut-o fiul acestuia, guru Har Govind, 1595–1645: în ciuda nonviolenței atât de susținute de guru Nanak, a hotărât să-și răzbune tatăl ucis prin lupta armată împotriva musulmanilor.",
+       "Ce a lăsat moștenire, poate fără să-și dea seama: luând hotărârea de a-și răzbuna părintele prin luptă și prin nimicirea conducătorilor musulmani din India, Har Govind n-a făcut altceva decât să lase urmașilor și adepților de până astăzi acest spirit de agresivitate și intoleranță care caracterizează, de foarte multe ori, comunitatea sikhistă din India.",
+       "Cine a urmat pe aceeași cale: Govind Singh, 1666–1708, al zecelea și ultimul mare guru sikhist.",
+       "Khalasa, „cea pură”: Govind Singh i-a strâns pe toți sikhiștii într-o castă numită de el așa. Pentru a-și arăta egalitatea unii cu alții și spiritul lor războinic, toți membrii comunității au primit porecla de Singh, „leul”.",
+       "Ce a devenit această castă: mai târziu, un adevărat ordin militar și războinic, răzbunător și crud.",
+       "Ce despărțire a impus Govind Singh: una absolută a sikhiștilor, atât de musulmani, cât și de hinduși. A oprit citirea Vedelor, a „cărților de învățătură”, sastra, și a Coranului, vizitarea templelor hinduse și a moscheilor, ca și luarea parte la ceremonii hinduse sau purtarea vreunor însemne hinduse.",
+       "Ce a adăugat la Cartea Nobilă: „imnurile războinice”, ca un fel de „Granth Sahib al celui de-al zecelea rege”.",
+       "Cum e Dumnezeu în concepția lui Nanak: unic și impersonal, numit Akal Purakh, „Omul atemporal”, „Ființa supremă nesupusă timpului”, „Principiu absolut etern”.",
+       "Ce e totodată: acel Principiu în care se împacă toate contrariile: e deodată transcendent și imanent, impersonal și personal, un Dumnezeu „fără calități”, nirguna, dar totodată și „înzestrat cu calități”, saguna.",
+       "De ce e îndreptățită această exprimare antinomică, în viziunea lui Nanak: fiindcă nu cuprinde nicio contradicție în sine, de vreme ce, din rațiuni creatoare și pentru nașterea ființelor, Dumnezeu cel nemanifest și de nespus devine manifest și exprimabil, cel transcendent devine și trebuie să devină imanent, cel impersonal devine personal.",
+       "Cum e invocat Absolutul: în afară de numele hinduiste Hari, Rama și Govinda, mai e invocat și cu numele de Vahguru, „mare guru”, sau pur și simplu ca „părinte”, „mamă”, „frate” și „verișor”.",
+       "Cum e exprimată unirea mistică: atât prin formele de identitate, „eu sunt el”, cât și prin formele de imanență, „eu sunt al tău, tu ești al meu”.",
+       "Cum se amestecă cele două tradiții în doctrină: conceptul despre iluzie, maya, e așezat alături de învățătura islamică despre predestinare, fiindcă Dumnezeu e cel care predetermină destinul omului, nu legea karmică hindusă.",
+       "Alte două pilde la fel de limpezi: alături de învățătura despre eliberarea din ciclul reîncarnărilor stă învățătura despre iertarea păcatelor; iar în problema eshatologică se vede o întretăiere a ideii despre Brahma-nirvana cu imaginea islamică despre paradis.",
+       "Satinam, Adevărul absolut: în mistica sikhistă Realitatea absolută se identifică cu el. Dumnezeu e perceput și trăit în calitatea Sa de „Nume”, nam, de Logos primordial, de Sunet divin, sabad.",
+       "Când percepe misticul acest Sunet: doar în stare de puritate lăuntrică absolută și de contemplare desăvârșită, iar pentru a ajunge acolo trebuie să arate o deosebită iubire devoțională față de Dumnezeu, bhakti.",
+       "În ce se concretizează ea: în practica curentă a „chemării Numelui”, nam simaran, și a „receptării murmurate a Numelui”, nam japam.",
+       "Ce poate doar invocarea Numelui: numai ea îl poate ajuta pe credincios să se elibereze din ciclul samsaric, fiindcă riturile exterioare nu au această forță. Manualul observă că aici regăsim spiritul gândirii upanișadice, care înlocuiește mistica jertfelor brahmanice.",
+       "Ce a înlăturat deci sikhismul: o mare parte din ritualuri, păstrând doar un minim necesar: punerea numelui copilului, inițierea în ordinul khalasa, căsătoria și ceremoniile funerare.",
+       "Ce propune în plan moral: Nanak respinge ritualismul rigid și formalist, ca și filosofia practicată doar de dragul simplei speculații, și întemeiază sistemul langar, „bucătărie” sau „sala comunității”.",
+       "Ce presupune langar: servirea mesei în comun, cu scopul nimicirii mentalității inoculate de regimul castelor, după care oamenii n-ar fi egali, unii ar fi puri și alții impuri și, prin urmare, nu pot trăi împreună.",
+       "Gurdvara, locul unde se desfășoară cele mai multe dintre ritualurile însemnate: arhitectura lui are un stil mongol târziu, înrâurit însă de stilul hinduist, iar încă de la intrare spațiul se impune prin frumusețe și curățenie.",
+       "Ce nu se află înăuntru, spre deosebire de templele hinduse: statui ale vreunor divinități, idoli sau obiecte de cult. Singurul obiect de cult e „Nobila Carte”, Granth Sahib, cinstită de credincioși asemenea unei divinități.",
+       "Ce datorie zilnică are fiecare: cinstirea acestei cărți sfinte, prin ascultare sau citire, bărbat sau femeie. Când intră în gurdvara, după ce s-a descălțat și și-a spălat picioarele, credinciosul se închină în fața cărții, așezate în mijlocul marii săli, pe o strană acoperită cu o țesătură frumoasă.",
+       "Cealaltă datorie zilnică: rugăciunea stând în invocarea neîncetată a Numelui divin, nam simaran, nam japam. Trebuie să aibă loc cel puțin de trei ori pe zi: dimineața, în zori, seara, la apusul soarelui, și noaptea, înainte de culcare. Poate fi făcută individual, în familie, sau într-un cadru mai larg, în gurdvara.",
+       "Kajah prasad, „hrana sacră”: în centrul sistemului langar, activ și astăzi, stă pregătirea și împărțirea ei după rugăciune și cântările devoționale. E un amestec de grâu, zahăr și unt topit, pregătit într-un vas mare și împărțit tuturor practicanților.",
+       "Care e scopul acestei practici: întărirea legăturii de comunicare între credincioși, a simțământului de egalitate între ei, și ajutorarea celor săraci.",
+       "Ritul amrit, „nectar”, „ambrozie”: inițierea neofiților în ordinul militar și războinic khalasa, foarte deosebită de ritualurile inițiatice brahmanice sau hinduiste, și se săvârșește cu vârful sabiei.",
+       "Ce înseamnă cuvântul: desemnează atât ceremonialul în ansamblu, cât și apa îndulcită cu zahăr și agitată cu ajutorul unei săbii cu două tăișuri, apă din care vor bea neofitul și ceilalți participanți. La această inițiere au dreptul amândouă sexele.",
+       "Ce datorie primesc cei inițiați: de a nu-și mai tăia părul. Cei care își taie părul și își rad barba sunt socotiți de credincioșii mai conservatori drept „decăzuți”, patit. Bărbații își leagă părul în coc cu ajutorul unui turban alb sau colorat, iar femeile cu o eșarfă lungă.",
+       "Ce nu trebuie să părăsească niciodată: pumnalul, portul lui fiind îngăduit de Constituția indiană.",
+       "Cum a fost trecutul minorității sikhiste și probabil și viitorul: nu presărat totdeauna cu momente de liniște. Mai mereu au fost puși în situația de a se apăra, fie împotriva agresiunii mongolilor și a celei musulmane, fie împotriva majorității hinduiste.",
+       "Ce au făcut ca să-și apere identitatea: au apelat de multe ori inclusiv la forme și mijloace fără un caracter strict religios; între altele, și-au creat chiar propriile partide politice, mai ales atunci când a fost nevoie de asigurarea intereselor politico-religioase ale populației sikhiste majoritare din Punjab."
+      ],
+      "extra": [
+       "Sursa: Nicolae Achimescu, India. Religie și filosofie, capitolul III, secțiunile 6, 6.1 și 6.2, paginile 236–243.",
+       "Dacă ți se cere să arăți ce ia sikhismul de la fiecare parte, dă-o pe elemente, fiindcă așa se vede amestecul. De la hinduism: Numele divin, invocarea neîncetată, bhakti, eliberarea din samsara, numele Hari, Rama, Govinda, Brahma-nirvana. De la islam: Dumnezeul unic fără chip, oprirea idolilor, predestinarea în locul karmei, iertarea păcatelor, paradisul. Iar propriu lui: cartea cinstită ca o divinitate, masa luată în comun împotriva castelor, și ordinul războinic.",
+       "Mistica Numelui din sikhism, cu nam simaran și nam japam, e cea mai apropiată de rugăciunea lui Iisus dintre toate cele pe care le-ai întâlnit în această materie, mai apropiată chiar decât bhakti: tot un Nume, tot rostit neîncetat, tot de trei ori pe zi la ore hotărâte, tot cu curăție lăuntrică drept condiție, și tot socotit singurul mijloc de mântuire, fiindcă riturile exterioare nu au putere. Deosebirea rămâne aceeași: Numele acela nu e al unei Persoane întrupate, iar Dumnezeul lui Nanak e impersonal, oricât ar fi numit părinte sau mamă.",
+       "Observă și lecția istorică, pe care manualul o spune fără ocol: o comunitate întemeiată de un om al rugăciunii și al nonviolenței s-a prefăcut în ordin războinic după uciderea unui guru, iar hotărârea unui singur om, Har Govind, de a-și răzbuna tatăl, a lăsat moștenire până astăzi un spirit de agresivitate și intoleranță. E un exemplu de cum o religie poate fi schimbată din rădăcină de o singură decizie luată în durere."
+      ],
+      "termeni": [
+       [
+        "Kabir",
+        "1440–1518, promotorul amestecului hinduisto-islamic, cu Dumnezeul unic Allah-Rama."
+       ],
+       [
+        "sikh",
+        "„Discipol”, „elev”; ucenicii lui Nanak și ai celor nouă succesori."
+       ],
+       [
+        "udasi",
+        "Veșmintele ascetului cerșetor, purtate de Nanak în călătorii."
+       ],
+       [
+        "Harimandir",
+        "„Templul lui Hari”, templul de aur de la Amritsar, „izvorul nemuririi”."
+       ],
+       [
+        "Granth Sahib",
+        "„Nobila Carte”, dată de guru Arjun; singurul obiect de cult."
+       ],
+       [
+        "khalasa",
+        "„Cea pură”, casta în care Govind Singh a strâns pe toți sikhiștii."
+       ],
+       [
+        "Singh",
+        "„Leul”, porecla primită de toți membrii comunității."
+       ],
+       [
+        "Akal Purakh",
+        "„Omul atemporal”, Ființa supremă nesupusă timpului."
+       ],
+       [
+        "Satinam",
+        "Adevărul absolut, cu care se identifică Realitatea."
+       ],
+       [
+        "nam, sabad",
+        "Numele, Logosul primordial, și Sunetul divin."
+       ],
+       [
+        "nam simaran, nam japam",
+        "Chemarea Numelui și receptarea murmurată a Numelui."
+       ],
+       [
+        "langar",
+        "„Bucătăria”, sala comunității; masa luată în comun împotriva castelor."
+       ],
+       [
+        "gurdvara",
+        "Locul de cult sikhist."
+       ],
+       [
+        "kajah prasad",
+        "„Hrana sacră”: grâu, zahăr și unt topit, împărțită tuturor."
+       ],
+       [
+        "amrit",
+        "„Nectar”; ritul de inițiere săvârșit cu vârful sabiei."
+       ],
+       [
+        "patit",
+        "„Decăzuți”; cei care își taie părul și își rad barba."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce urmări a avut stăpânirea musulmană în India?",
+        "Mohamed Ibn Qasim pune bazele întâiului imperiu musulman în 712, cu cucerirea Sindhului; în jurul anului 1000 multe regiuni sunt sub stăpânire musulmană, iar apogeul vine cu Babur, care întemeiază în 1526 imperiul marilor moguli, decăderea începând după moartea lui Aurangzeb, în 1707. Pentru hinduși au fost vremuri grele: prigoane dure, mulți și-au pierdut viața, multe temple și statui au fost nimicite. Treptat însă cuceritorii au devenit mai moderați, mulți conducători s-au interesat de literatura indiană și au promovat funcționari hinduși, iar Akbar a încercat chiar o religie comună pentru toți supușii. Înrâurirea a mers în ambele sensuri, fiindcă o mare parte dintre musulmanii indieni veneau din hinduși convertiți și au urmat să ia parte la sărbătorile hinduse și să respecte castele."
+       ],
+       [
+        "Ce a învățat Kabir?",
+        "Kabir, 1440–1518, cel mai însemnat dintre cei care năzuiau la unitatea hindușilor și a musulmanilor, a fost crescut probabil în mediu islamic; după o tradiție s-a născut dintr-o mamă brahmană și a fost adoptat de un țesător musulman, după alta s-a născut musulman și a trecut la vishnuism. E revendicat de amândouă părțile, fiindcă doctrina lui e un amestec: nega autoritatea Vedelor și pe cea a Coranului, primind un Dumnezeu unic, Allah-Rama, dar fără să-l socotească pe Rama avatar al lui Vishnu. Nu primea idolatria, jertfele și asceza, și recomanda meditația, iubirea de Dumnezeu și buna purtare morală, socotind că toți oamenii sunt chemați la Dumnezeu fără deosebire de rasă sau castă."
+       ],
+       [
+        "Prezintă pe Nanak și pe succesorii lui.",
+        "Nanak, 1469–1538, lider religios din Punjab, avea din tinerețe fire liniștită și contemplativă, se ruga alături de hinduiști și musulmani și citea mistici din amândouă tradițiile; de la douăzeci și șapte de ani, însoțit de un ucenic musulman, a părăsit viața de familie și a străbătut India, purtând veșmintele unui ascet cerșetor, udasi, fără să devină însă un sannyasin adevărat. Al patrulea succesor, Ram Das, a făcut demnitatea de guru ereditară și a zidit templul de aur de la Amritsar. Fiul său, Arjun, a dat Granth Sahib și a fost ucis de musulmani, devenind martir. Fiul acestuia, Har Govind, în ciuda nonviolenței lui Nanak, și-a răzbunat tatăl prin luptă armată, lăsând moștenire până astăzi un spirit de agresivitate. Govind Singh, al zecelea și ultimul guru, i-a strâns pe toți în casta khalasa, cu porecla Singh, a oprit Vedele, sastrele și Coranul, și a adăugat imnurile războinice."
+       ],
+       [
+        "Care este doctrina sikhistă?",
+        "Dumnezeu e unic și impersonal, numit Akal Purakh, Omul atemporal, Ființa supremă nesupusă timpului, și e Principiul în care se împacă toate contrariile: deodată transcendent și imanent, impersonal și personal, nirguna și saguna, fiindcă din rațiuni creatoare cel nemanifest devine manifest. E invocat ca Hari, Rama, Govinda, dar și Vahguru, părinte, mamă, frate. Unirea e exprimată și prin identitate și prin imanență. Doctrina amestecă maya cu predestinarea islamică, eliberarea din reîncarnări cu iertarea păcatelor, Brahma-nirvana cu paradisul. Realitatea absolută e Satinam, Adevărul absolut, iar Dumnezeu e trăit ca Nume, nam, Logos primordial, Sunet divin, sabad, perceput doar în curăție deplină. De aici nam simaran și nam japam, singurele care eliberează, fiindcă riturile exterioare nu au putere; de aceea ritualurile au fost reduse la minimum. În plan moral, Nanak a întemeiat langar, masa luată în comun împotriva castelor."
+       ],
+       [
+        "Cum se desfășoară cultul sikhist?",
+        "Locul de cult e gurdvara, cu arhitectură mongolă târzie înrâurită de stilul hinduist, curată și frumoasă, în care nu se află statui, idoli sau obiecte de cult; singurul obiect de cult e Granth Sahib, cinstită asemenea unei divinități. Credinciosul, bărbat sau femeie, are datoria zilnică de a o asculta sau citi, iar la intrare se descalță, își spală picioarele și se închină în fața ei. A doua datorie e rugăciunea prin invocarea neîncetată a Numelui, de cel puțin trei ori pe zi: în zori, la apus și înainte de culcare. În sala langar se pregătește și se împarte „hrana sacră”, kajah prasad, un amestec de grâu, zahăr și unt topit, pentru întărirea legăturii și a egalității și pentru ajutorarea săracilor. Inițierea în khalasa e ritul amrit, săvârșit cu vârful sabiei, cu apă îndulcită agitată cu o sabie cu două tăișuri, deschis amândurora sexelor; cei inițiați nu-și mai taie părul, iar cei care îl taie sunt socotiți patit, decăzuți, și nu se despart niciodată de pumnal."
+       ]
+      ],
+      "test": [
+       [
+        "Imperiul marilor moguli a fost întemeiat în Delhi, în 1526, de:",
+        [
+         "Aurangzeb",
+         "Babur",
+         "Akbar"
+        ],
+        1
+       ],
+       [
+        "Kabir primea existența unui Dumnezeu unic numit:",
+        [
+         "Akal Purakh",
+         "Allah-Rama",
+         "Vahguru"
+        ],
+        1
+       ],
+       [
+        "Granth Sahib a fost dată comunității de:",
+        [
+         "Nanak",
+         "guru Arjun",
+         "Govind Singh"
+        ],
+        1
+       ],
+       [
+        "Akal Purakh înseamnă:",
+        [
+         "Marele guru",
+         "Omul atemporal, Ființa nesupusă timpului",
+         "Adevărul absolut"
+        ],
+        1
+       ],
+       [
+        "Sistemul langar presupune:",
+        [
+         "postul de trei zile",
+         "servirea mesei în comun, împotriva castelor",
+         "inițierea cu sabia"
+        ],
+        1
+       ],
+       [
+        "Ritul amrit este săvârșit:",
+        [
+         "prin ungere cu ulei",
+         "cu vârful sabiei",
+         "prin scufundare în Ganges"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "41. Sincretismul hinduisto-creștin. Mișcările reformatoare",
+      "intro": "Secolul al XIX-lea aduce în India o serie de mișcări care încearcă să împletească moștenirea hindusă cu creștinismul și cultura apuseană, dar și reacții naționaliste împotriva oricărei înrâuriri străine. Modulul le dă pe toate, de la Brahma-Samaj și Keshab Chandra Sen, numit „servitorul lui Iisus”, până la Radhakrishnan, și arată limpede unde teologia creștină nu poate merge cu ei.",
+      "retine": "Brahma-Samaj caută un hinduism reformat și apropiat de creștinism, Arya-Samaj respinge totul ce e străin și ajunge la naționalism agresiv, Ramakrishna-Mission e tolerantă și socotește toate religiile căi spre Dumnezeu, iar Radhakrishnan propune o „religie a spiritului”. Împotriva acesteia din urmă, manualul spune limpede: orice nivelare, minimalizare sau generalizare e păgubitoare, fiindcă nu corespunde identității de sine a religiilor și autenticității doctrinei lor.",
+      "ob": [
+       "să arăți cum a ajuns creștinismul în India și ce urmări a avut colonizarea",
+       "să prezinți Brahma-Samaj, cu Ram Mohan Roy, Tagore și Keshab Chandra Sen",
+       "să prezinți Arya-Samaj și deosebirea de Ramakrishna-Mission",
+       "să dai teza lui Radhakrishnan și răspunsul teologic la ea"
+      ],
+      "puncte": [
+       "Când a ajuns creștinismul în India: după tradiție, încă din întâiul secol după Hristos, propovăduit de Sfântul Apostol Toma; documente sigure privind o activitate misionară creștină există însă din secolul al II-lea.",
+       "Cine a deschis drumul coloniștilor: Vasco da Gama, venind în India în anul 1498. Anglia a fost întâiul stat colonizator, iar în 1850 administrația Indiei a fost supusă Coroanei regale britanice.",
+       "Ce a urmat: colonizarea a fost urmată de misionarii creștini, care au convertit mari părți ale populației. Comunități creștine organizate existau în India încă de pe prin secolul al VI-lea, dar nu se poate afirma cu certitudine în ce măsură au înrâurit hinduismul.",
+       "Ce au mai adus europenii: au început să sădească acolo propria civilizație apuseană, deși lucrul a izbutit cu precădere în cercurile intelectualilor hinduși, înrâurite mai ales de filosofia occidentală.",
+       "Ce apare în secolele XIX și XX: o serie de mișcări ai căror fondatori sau lideri au încercat să dea hinduismului un nou mod de viață, legând, într-o formă sau alta, propria moștenire duhovnicească cu creștinismul și cultura occidentală.",
+       "Cele trei feluri de reacții: în anumite cazuri înrâurirea occidentală a fost atât de puternică încât s-a încercat sincretizarea elementului autohton cu cel străin; în alte cazuri elementele occidentale au stârnit o reacție și o împotrivire energică din partea tradiției autohtone; iar au existat și mișcări care au încercat să modernizeze anumite noțiuni hinduse centrale, printr-un fel de aggiornamento sau chiar prin prefacerea lor totală. Pentru nenumărate alte mișcări, problemele sociale și naționalismul crescând au jucat un rol considerabil.",
+       "Brahma-Samaj: mișcare întemeiată în anul 1828, în Calcutta, de brahmanul bengalez Ram Mohan Roy, 1772–1833, propunându-și răspândirea unui hinduism reformat.",
+       "Ce susținea promotorul ei, care studiase creștinismul și alte religii: că adevărul veșnic ar fi prezent în toate religiile, dar cel mai limpede în vechile scrieri religioase din India, în măsura în care acestea sunt tâlcuite corect.",
+       "Ce a făcut practic: a protestat împotriva idolatriei și a avut o contribuție însemnată la promulgarea legii din 1829, care oprea arderea văduvelor alături de soții morți.",
+       "Ce a propus în cult: o anume imitare a slujbei creștine, în sensul adunării tuturor membrilor comunității în fiecare sâmbătă, pentru a lua parte la citirea unor texte vedice, la predici și la ascultarea unor cântări religioase.",
+       "Cine a preluat conducerea după moartea lui: Debendranath Tagore, 1817–1905. Doctrina lui se întemeiază pe Upanișade, cu mențiunea că a încercat prefacerea panteismului upanișadic într-un fel de monoteism creștin.",
+       "Ce se vede din rugăciunile lui: deși era încredințat că religia creștină n-ar putea da ceva nou pentru India, evlavia și spiritualitatea pe care le-a promovat sunt însemnate adânc de idei creștine.",
+       "Keshab Chandra Sen, 1838–1884, bengalezul care merge mai departe: vedea în Iisus Hristos desăvârșitorul religiei indiene.",
+       "Ce a făcut în 5 mai 1866: a ținut la Calcutta o cuvântare pe tema „Iisus Hristos, Europa și Asia”, în care a vorbit atât de frumos despre Iisus încât mulți au crezut că s-a convertit la creștinism.",
+       "Cum i se spunea: Jesudas, „servitorul lui Iisus”, iar în cercul său de prieteni indieni s-a sărbătorit Crăciunul prin post. Totuși, el n-a devenit niciodată creștin.",
+       "Ce se simte din secolul al XIX-lea, pe linia opusă: o împotrivire tot mai puternică față de orice înrâuriri străine asupra elementului autohton, ceea ce creează condiții prielnice pentru naționalismul indian.",
+       "Arya-Samaj, „comunitatea arienilor”: o comunitate religioasă monoteistă, care își întemeiază doctrina pe Vede, întemeiată în anul 1875, în Bombay, de Dayananda Sarasvati, 1824–1883.",
+       "Ce își propune fondatorul: înainte de toate revigorarea religiei și culturii vedice. În opinia lui, adevărul deplin se află doar în Vede, de aceea respinge nu numai religiile străine, cum ar fi creștinismul, islamul și sistemele indiene eterodoxe, ci chiar cultul statuilor și al templelor, care vine în contradicție cu doctrina vedică pură.",
+       "Ce a făcut bine: în plan social, mișcarea a desfășurat o bogată activitate pentru ameliorarea situației celor săraci.",
+       "Ce face rău: adepții folosesc chiar mijloace de constrângere morală și fizică pentru a-i face pe creștini și pe musulmani să se întoarcă la credințele autohtone. Trimit misionari și în străinătate.",
+       "Ce centre au creat: centre în care sunt educați copii de la patru ani în tradiția vedică; cel mai important dintre ele, cel din Kangri-Haridvar, a fost ridicat între timp la rangul de universitate.",
+       "De ce e contestată de cei mai mulți hinduși: din pricina agresivității sale și a tâlcuirii exagerate făcute Vedelor.",
+       "Ce pretinde Dayananda, și aici se vede exagerarea: că orice cultură își are originile în India, că umanitatea însăși își are rădăcinile în nordul Indiei, că arienii au cucerit întreaga lume și au descoperit America, și că toate marile culturi ale vechiului Orient sunt, în fond, culturi hinduse.",
+       "Cât de departe merge: în concepția lui, chiar progresul tehnic al Europei s-ar datora cuceritorilor hinduși din vechime, care au dus cu ei spre Europa secretele Vedelor, iar înțelegerea simbolisticii Vedelor e cheia înțelegerii modului în care poate fi stăpânită lumea.",
+       "Câți adepți are: raportat la numărul locuitorilor Indiei, relativ puțini; mulți au părăsit comunitatea, nemulțumiți, între altele, și de sărăcia mesajului intelectual al ei.",
+       "Cine i-a preluat spiritul: anumite partide politico-religioase hinduse, deosebit de fanatice, și diferite organizații paramilitare alcătuite din tineri, foarte active și deosebit de agresive împotriva creștinilor și musulmanilor. Membrii lor se socotesc mari reformatori ai societății hinduse, apărători și regeneratori ai culturii hinduse.",
+       "Suddhi, ceremonialul pe care l-au introdus: prin el creștinii și musulmanii pot fi reconvertiți la hinduism.",
+       "Care e unul dintre comandamentele principale ale Arya-Samaj: apărarea vacii, cultul ei, lucru care le dă prilejul de a se hărțui cu „mâncătorii de vaci”, adică creștinii și musulmanii.",
+       "Cum sunt ceremoniile lor, socotite de ei științifice: de fapt foarte simple. De pildă, jertfa lor stă în arderea de unt topit, cu scopul de a curăți aerul și de a aduce ploaie în vreme de secetă.",
+       "Ramakrishna-Mission: mișcarea întemeiată de cel care a fost socotit cel mai mare sfânt din India secolului al XIX-lea, cunoscut ca Ramakrishna, numele de ascet al lui Gadadhar Chattopadhyaya, 1836–1886.",
+       "Ce a fost el: preot la templul zeiței Kali și a trăit multă vreme ca eremit. Între altele, și-a însușit practica Yoga, doctrina Șaiva și advaita; a fost și ucenicul unui musulman, și a viețuit după normele și principiile vieții creștine.",
+       "Ce pretinde: având înclinații mistice, că ar fi avut stări vizionar-extatice și că ar fi dobândit vedenii atât ale lui Krishna, cât și ale lui Iisus.",
+       "La ce convingere a ajuns astfel: că toate religiile sunt adevărate și duc la comunicarea cu Dumnezeu. El mărturisește că în hinduism, islam și creștinism e vorba despre unul și același Dumnezeu spre care năzuim cu toții, dar pe căi diferite.",
+       "Cum e Dumnezeu pentru el: deodată impersonal și personal. Când nu e activ, e absolutul Brahman; iar când e activ, e Șakti, Energia primordială, „Mama sacră”, „iubita cerească” a zeului Șiva. Deosebirea dintre credincios și Absolut, ca și identitatea dintre cei doi, exprimată prin formula „eu sunt El”, sunt, de fapt, unul și același lucru.",
+       "Cine a preluat comunitatea după moartea lui: filosoful Narendranath Datta, cunoscut sub pseudonimul Swami Vivekananda, 1862–1902, o personalitate deosebită, formată în mediul universitar modern.",
+       "Ce a încercat: fascinat de gândirea lui Ramakrishna, să reprezinte filosofia școlii Vedanta prin adaptarea ei la trebuințele vieții contemporane lui.",
+       "Ce susține: că sufletele individuale sunt identice cu Absolutul, dar că pentru unirea cu Dumnezeu nu e neapărat nevoie de cunoaștere sau de meditație; unirea se poate face și prin activitatea zilnică, prin fapta bună, prin ajutorarea săracilor, a celor suferinzi și deznădăjduiți.",
+       "Cuvântul lui cel mai limpede: că ar fi zadarnic să se predice oamenilor vreo religie, dacă lucrul acesta nu e însoțit de încercarea de a înlătura sau de a ușura bolile și nevoile oamenilor. Astfel, multe spitale, clinici, școli și universități din India au fost sprijinite de Ramakrishna-Mission.",
+       "Prin ce se deosebește esențial de Brahma-Samaj și de Arya-Samaj: nu contestă cinstirea templelor și cultul statuilor zeilor hinduși, care jucau un rol atât de însemnat în viața marii majorități a credincioșilor.",
+       "Și de Arya-Samaj în chip deosebit: e foarte tolerantă față de celelalte religii, pe care le socotește căi deosebite de acces spre unirea cu Dumnezeu.",
+       "Ce își propune totuși: propagarea principiilor filosofiei vedantine, socotită de ea concepția de viață cea mai plauzibilă, superioară tuturor celorlalte concepții indiene sau străine.",
+       "Cum lucrează în afară: deși are nenumărate centre în America și în Europa, nu-și propune neapărat convertirea adepților altor religii la propria doctrină, dar subliniază că un creștin care își întemeiază viața și gândirea pe filosofia vedantină ar putea deveni un mai bun creștin.",
+       "Cine s-a asociat activității ei: Aurobindo Ghose, Sri Aurobindo, 1872–1950, care i-a dat însă un accent precumpănitor naționalist și mistic. Lucrările lui se bucură de multă prețuire în anumite cercuri de literați occidentali, simpatizanți ai filosofiei și spiritualității indiene.",
+       "Sarvepalli Radhakrishnan, 1888–1975, cea mai impresionantă figură a neohinduismului secolului al XX-lea: a fost președinte al Indiei între 1962 și 1967.",
+       "Ce formație avea: format în școlile misionare protestante, bine familiarizat cu literaturile filosofice și religioase orientale și occidentale, un excelent scriitor și orator.",
+       "Ce pare să întruchipeze: ceea ce își doreau mulți dintre contemporanii săi, adică un hinduism spiritualizat și lepădat de balastul împovărător al trecutului, o „religie a spiritului”, o „religie universală a viitorului”, care ar putea da răspunsuri ultime și definitive la toate întrebările.",
+       "Care e teza lui: că „experiența personală” a comuniunii cu Absolutul, cu Dumnezeu, e o trăsătură comună tuturor religiilor din toate timpurile.",
+       "Ce urmează din ea: orice „experiență spirituală” a Absolutului, fie că e trăită de un hindus, de un evreu, de un creștin sau de un musulman, e la fel de valabilă, pentru că e independentă de teologiile respective, care țin de împrejurările istorice și geografice în care au fost formulate.",
+       "Ce afirmă despre teologii: că orice teologie poate ajuta la cunoașterea adevărului, dar nu se poate identifica cu acesta; în fond, toate teologiile sunt și vor rămâne relative, și nu pot și nu trebuie să pretindă că au adevărul absolut.",
+       "Cum trebuie judecată apropierea religiilor, în răspunsul pe care îl dă manualul: încercarea reciprocă de apropiere nu trebuie tâlcuită, dincolo de intențiile uneori lăudabile ale acestui mare filosof și om de stat, în sensul lepădării de propria învățătură de credință, pentru a se ajunge la un sincretism religios sau la o așa-numită „religie universală”, cum propun diferiți gânditori din India sau reprezentanți ai teosofiei.",
+       "Unde se poate cădea de acord cu el, din perspectivă creștină: numai în sensul că toate religiile necreștine se află doar într-o stare de căutare a lui Dumnezeu, că fac anumite experiențe ale Transcendentului în timpul acestei căutări, și doar în măsura în care, în ciuda tuturor deosebirilor, arată și un anume grad de convergență atât în privința cunoașterii lui Dumnezeu Creatorul, după Romani 1, 19 și urm., cât și cu privire la legea morală naturală, după Romani 2, 14–15.",
+       "Ce nu trebuie făcut: după cum această concordanță nu trebuie simplificată, tot așa nici deosebirile nu trebuie nivelate. Experiența religioasă lăuntrică nu trebuie absolutizată în sensul că toate afirmațiile religioase articulate, toate „revelațiile” și mărturisirile de credință, toate Bisericile, riturile și fenomenele religioase ar fi identice în raport cu această experiență.",
+       "Încheierea: orice nivelare, minimalizare sau generalizare e păgubitoare, fiindcă nu corespunde identității de sine a religiilor și autenticității doctrinei lor.",
+       "Câți adepți are hinduismul astăzi: peste 900.000.000, și e una dintre marile religii ale lumii nu numai prin număr, ci și prin dinamismul său și marea capacitate de adaptare. În India are 83% dintr-o populație de aproape un miliard.",
+       "Unde se mai găsește: în țările de cultură indiană sau înrâurite de ea. În Sri Lanka, nord-estul țării e hindus; în Indonezia se păstrează în insula Bali, sub o formă specială; se găsește în Malaezia, Singapore, insulele Fiji, insula Mauritius, unde mai mult de jumătate din populație e de origine indiană și și-a păstrat religia; apoi în insula Reunion, în Madagascar, în Africa de Sud, în insulele Caraibe, precum Surinam și Trinidad.",
+       "Ce s-a schimbat după 1947: India și-a redobândit independența, iar după noua Constituție intrată în vigoare în 1950 a devenit stat laic. Politica și religia s-au despărțit, statului rămânându-i totuși datoria de a garanta cetățenilor libertatea religioasă.",
+       "De ce n-a fost declarat hinduismul religie de stat, deși majoritatea e hindusă: ar fi fost cu neputință de făcut. Ce direcție sau ce direcții hinduse ar fi trebuit să favorizeze statul? Hinduismul e și astăzi un complex de forme foarte variate de religiozitate, care leagă laolaltă mișcări reformatoare moderne, diferite secte și comunități religioase apărute în perioadele de început.",
+       "Ce au făcut vechile mișcări în ultimul secol: cele mai însemnate au desfășurat o activitate importantă pentru a câștiga noi adepți; e cazul școlilor lui Șankara, Ramanuja și Madhva, al Șaivasiddhanta și al Virașaiva.",
+       "Cum stă marea majoritate față de ele: cunoaște foarte puține lucruri despre sistemele teologice și filosofice. Cea mai mare parte a populației împărtășește noțiunile hinduse fundamentale, karma, samsara și mokșa, și cinstește principalele divinități ale panteonului, dar se simte atașată mai cu seamă de divinitățile locale și de acele ființe divine care joacă un rol foarte însemnat în viața practică, zilnică.",
+       "Concluzia pe care o trage manualul: se poate spune că nici mișcările reformatoare mai vechi, nici cele mai noi n-au înțeles prea bine să-și pună amprenta asupra marilor mase din punct de vedere religios.",
+       "Ce au izbutit totuși în domeniul social: mișcările moderne au contribuit la micșorarea rolului regimului castelor. Pentru mulți reformatori problemele sociale au jucat un rol foarte însemnat: unii își propuneau o ameliorare a restricțiilor legate de caste, alții chiar desființarea sistemului.",
+       "Ce s-a schimbat concret în acest veac: mulți dintre cei aflați în afara castelor au dobândit anumite înlesniri, de pildă anumite temple care odinioară le erau de neajuns se pot acum bucura de prezența lor. Membrii castelor inferioare sau cei fără castă sunt apărați prin Constituție, care garantează tuturor cetățenilor drepturi sociale, economice și politice, ca și egalitate în privința putinței de afirmare.",
+       "Ce va fi greu: nimicirea barierelor de castă va avea de urmat un curs greu, dar industrializarea treptată a Indiei cere acest proces."
+      ],
+      "extra": [
+       "Sursa: Nicolae Achimescu, India. Religie și filosofie, capitolul III, secțiunile 7, 7.1–7.4 și 8, paginile 244–254.",
+       "Răspunsul pe care manualul îl dă lui Radhakrishnan e cel mai bun model de cum se poartă o discuție cinstită cu o teză sincretistă, și merită învățat în forma lui exactă. Nu se respinge totul: se primește că religiile necreștine sunt într-o stare de căutare a lui Dumnezeu, că fac anumite experiențe ale Transcendentului, și că arată convergență în cunoașterea lui Dumnezeu Creatorul, Romani 1, 19, și în legea morală naturală, Romani 2, 14–15. Dar se refuză nivelarea: experiența religioasă lăuntrică nu poate fi absolutizată, astfel că toate revelațiile, mărturisirile, Bisericile și riturile ar fi identice față de ea. Formula de ținut minte: orice nivelare, minimalizare sau generalizare e păgubitoare, fiindcă nu corespunde identității de sine a religiilor.",
+       "Cazul lui Keshab Chandra Sen e de cea mai mare însemnătate pentru felul în care cineva poate vorbi despre Hristos în lumea indiană: a vorbit atât de frumos încât mulți au crezut că s-a convertit, era numit „servitorul lui Iisus”, prietenii lui țineau Crăciunul prin post, și totuși n-a devenit niciodată creștin. Hristos primit ca desăvârșitor al religiei indiene nu e Hristos mărturisit ca Dumnezeu întrupat; asta e deosebirea.",
+       "Cele trei mișcări se învață cel mai bine pe contrast. Brahma-Samaj: deschidere spre creștinism, protest împotriva idolatriei, slujbă săptămânală imitată după cea creștină, legea din 1829 împotriva arderii văduvelor. Arya-Samaj: închidere, doar Vedele, respingerea templelor și a statuilor, constrângere morală și fizică, ceremonialul suddhi de reconvertire, cultul vacii ca pretext de hărțuire, și pretenția absurdă că arienii au descoperit America. Ramakrishna-Mission: toleranță, păstrarea cultului statuilor, convingerea că toate religiile duc la același Dumnezeu, și o uriașă lucrare socială, spitale, clinici, școli."
+      ],
+      "termeni": [
+       [
+        "Brahma-Samaj",
+        "Mișcarea lui Ram Mohan Roy, 1828, Calcutta; hinduism reformat."
+       ],
+       [
+        "Jesudas",
+        "„Servitorul lui Iisus”; numele dat lui Keshab Chandra Sen."
+       ],
+       [
+        "Arya-Samaj",
+        "„Comunitatea arienilor”, 1875, Bombay, a lui Dayananda Sarasvati."
+       ],
+       [
+        "suddhi",
+        "Ceremonialul prin care creștinii și musulmanii sunt reconvertiți la hinduism."
+       ],
+       [
+        "Ramakrishna",
+        "Numele de ascet al lui Gadadhar Chattopadhyaya, preot la templul lui Kali."
+       ],
+       [
+        "Swami Vivekananda",
+        "Narendranath Datta, urmașul lui Ramakrishna, cu accent pe fapta bună."
+       ],
+       [
+        "Sri Aurobindo",
+        "Aurobindo Ghose, 1872–1950, cu accent naționalist și mistic."
+       ],
+       [
+        "Radhakrishnan",
+        "Filosof și președinte al Indiei, 1962–1967; „religia spiritului”."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Cum a ajuns creștinismul în India și ce urmări a avut colonizarea?",
+        "După tradiție, încă din întâiul secol, propovăduit de Sfântul Apostol Toma, deși documente sigure despre misiune există din secolul al II-lea, iar comunități organizate din secolul al VI-lea, fără să se poată spune cu certitudine cât au înrâurit hinduismul. În 1498 Vasco da Gama deschide drumul coloniștilor, Anglia e întâiul colonizator, iar în 1850 administrația e supusă Coroanei britanice. Colonizarea a fost urmată de misionari, care au convertit mari părți ale populației, iar europenii au sădit civilizația apuseană, mai ales în cercurile intelectualilor hinduși. În secolele XIX–XX apar mișcări care încearcă fie sincretizarea cu elementul străin, fie împotrivirea energică față de el, fie modernizarea unor noțiuni hinduse."
+       ],
+       [
+        "Prezintă Brahma-Samaj.",
+        "Întemeiată în 1828, la Calcutta, de brahmanul bengalez Ram Mohan Roy, 1772–1833, care studiase creștinismul și alte religii și susținea că adevărul veșnic e în toate religiile, dar cel mai limpede în vechile scrieri indiene, tâlcuite corect. A protestat împotriva idolatriei și a contribuit la legea din 1829 care oprea arderea văduvelor, și a propus o slujbă de sâmbătă, imitată după cea creștină, cu citiri vedice, predici și cântări. După el a condus Debendranath Tagore, 1817–1905, întemeiat pe Upanișade, dar încercând prefacerea panteismului upanișadic într-un fel de monoteism creștin, cu rugăciuni adânc însemnate de idei creștine. Keshab Chandra Sen, 1838–1884, vedea în Hristos desăvârșitorul religiei indiene; la 5 mai 1866 a ținut la Calcutta cuvântarea „Iisus Hristos, Europa și Asia”, atât de frumoasă încât mulți l-au crezut convertit, era numit Jesudas, iar prietenii lui țineau Crăciunul prin post, dar n-a devenit niciodată creștin."
+       ],
+       [
+        "Prezintă Arya-Samaj.",
+        "Comunitate religioasă monoteistă întemeiată pe Vede, înființată în 1875, la Bombay, de Dayananda Sarasvati, 1824–1883, care urmărea revigorarea religiei și culturii vedice, socotind că adevărul deplin e doar în Vede; de aceea respinge creștinismul, islamul, sistemele eterodoxe, dar și cultul statuilor și al templelor. În plan social a lucrat mult pentru cei săraci, dar adepții folosesc constrângere morală și fizică pentru a-i readuce pe creștini și musulmani, trimit misionari, și au creat centre de educație vedică de la patru ani, cel din Kangri-Haridvar devenind universitate. Cei mai mulți hinduși o contestă din pricina agresivității și a tâlcuirii exagerate a Vedelor: Dayananda pretinde că toată cultura vine din India, că arienii au cucerit lumea și au descoperit America, că progresul tehnic european se datorează secretelor Vedelor. Spiritul ei a fost preluat de partide fanatice și organizații paramilitare, cu ceremonialul suddhi de reconvertire și cu apărarea vacii drept comandament."
+       ],
+       [
+        "Prin ce se deosebește Ramakrishna-Mission?",
+        "Întemeiată de Ramakrishna, numele de ascet al lui Gadadhar Chattopadhyaya, 1836–1886, socotit cel mai mare sfânt al Indiei secolului al XIX-lea, preot la templul lui Kali și eremit, care a însușit Yoga, doctrina Șaiva și advaita, a fost ucenicul unui musulman și a viețuit după principiile vieții creștine, pretinzând vedenii atât ale lui Krishna, cât și ale lui Iisus. De aici convingerea că toate religiile sunt adevărate și duc la același Dumnezeu, pe căi diferite, iar Dumnezeu e deodată impersonal, Brahman, și personal, Șakti. Urmașul său, Swami Vivekananda, 1862–1902, susține că unirea se poate face și prin fapta bună și ajutorarea celor suferinzi, fiindcă e zadarnic să predici o religie fără să înlături bolile și nevoile oamenilor, de unde spitalele, clinicile și școlile sprijinite de mișcare. Se deosebește de Brahma-Samaj și de Arya-Samaj fiindcă nu contestă cultul templelor și al statuilor, și de a doua fiindcă e foarte tolerantă, deși își propune propagarea Vedantei ca cea mai plauzibilă concepție de viață."
+       ],
+       [
+        "Care este teza lui Radhakrishnan și ce răspuns i se dă?",
+        "Radhakrishnan, 1888–1975, președinte al Indiei între 1962 și 1967, format în școli misionare protestante, întruchipa un hinduism spiritualizat, o „religie a spiritului”, o „religie universală a viitorului”. Teza lui: experiența personală a comuniunii cu Absolutul e o trăsătură comună tuturor religiilor, iar orice experiență spirituală a Absolutului, la hindus, evreu, creștin sau musulman, e la fel de valabilă, fiind independentă de teologii, care țin de împrejurări istorice; orice teologie poate ajuta la cunoașterea adevărului, dar nu se identifică cu el, deci toate sunt relative. Răspunsul: apropierea nu trebuie tâlcuită ca lepădare de propria credință, pentru un sincretism sau o religie universală. Din perspectivă creștină se poate cădea de acord numai în sensul că religiile necreștine se află într-o stare de căutare a lui Dumnezeu, fac experiențe ale Transcendentului și arată convergență în cunoașterea lui Dumnezeu Creatorul, Romani 1, 19, și în legea morală naturală, Romani 2, 14–15. Dar deosebirile nu trebuie nivelate, iar orice nivelare, minimalizare sau generalizare e păgubitoare."
+       ]
+      ],
+      "test": [
+       [
+        "Brahma-Samaj a fost întemeiată în 1828 de:",
+        [
+         "Dayananda Sarasvati",
+         "Ram Mohan Roy",
+         "Ramakrishna"
+        ],
+        1
+       ],
+       [
+        "Keshab Chandra Sen era numit:",
+        [
+         "Swami",
+         "Jesudas, servitorul lui Iisus",
+         "Vahguru"
+        ],
+        1
+       ],
+       [
+        "Ceremonialul suddhi al Arya-Samaj servește la:",
+        [
+         "curățirea aerului",
+         "reconvertirea creștinilor și musulmanilor la hinduism",
+         "inițierea copiilor"
+        ],
+        1
+       ],
+       [
+        "Ramakrishna a fost preot la templul zeiței:",
+        [
+         "Lakshmi",
+         "Kali",
+         "Sarasvati"
+        ],
+        1
+       ],
+       [
+        "Swami Vivekananda susținea că unirea cu Dumnezeu se poate face și:",
+        [
+         "doar prin meditație",
+         "prin fapta bună și ajutorarea celor suferinzi",
+         "doar prin cunoaștere"
+        ],
+        1
+       ],
+       [
+        "Răspunsul manualului la teza lui Radhakrishnan este că:",
+        [
+         "toate religiile sunt identice",
+         "orice nivelare sau generalizare e păgubitoare",
+         "nicio convergență nu există"
         ],
         1
        ]
