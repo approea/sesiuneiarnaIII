@@ -100,7 +100,7 @@ window.PLATFORMA = {
     "Lista completă a textelor repartizate la seminar",
     "Capitolele din manual care intră la examen",
     "Forma examenului",
-    "Modulele pentru părțile a doua și a treia din manual (de la p. 105 încolo)"
+    "Modulele pentru restul manualului (de la p. 139 încolo: apologeții, Părinții, partea a treia)"
    ],
    "resurse": [
     {
@@ -113,7 +113,7 @@ window.PLATFORMA = {
     "Textele vin din apologeții de limbă greacă (colecția PSB, volumul 2). Exemplu de repartizare: Sf. Teofil al Antiohiei, „Către Autolic”, cartea a II-a, capitolele 1–10."
    ],
    "materie": {
-    "sursa": "Module scrise după „Apologetica ortodoxă”, volumul I, coordonat de Adrian Lemeni (Ed. Basilica), capitol cu capitol. Manualul este scris discursiv; aici sunt ideile lui, rezumate și puse în ordine, cu întrebările de la sfârșitul fiecărui capitol. Deocamdată: Introducerea și toată partea întâi (p. 17–101). Nu înlocuiește manualul.",
+    "sursa": "Module scrise după „Apologetica ortodoxă”, volumul I, coordonat de Adrian Lemeni (Ed. Basilica), capitol cu capitol. Manualul este scris discursiv; aici sunt ideile lui, rezumate și puse în ordine, cu întrebările de la sfârșitul fiecărui capitol. Deocamdată: Introducerea, toată partea întâi și primele două capitole din partea a doua (p. 17–137). Nu înlocuiește manualul.",
     "capitole": [
      {
       "titlu": "1. Ce este Apologetica ortodoxă",
@@ -795,6 +795,271 @@ window.PLATFORMA = {
          "Sf. Grigorie Palama"
         ],
         0
+       ]
+      ]
+     },
+     {
+      "titlu": "6. Începuturile apologiei: Hristos, Cincizecimea, Areopagul",
+      "intro": "În Areopag, cel mai învățat dintre apostoli stă în fața celor mai învățați oameni ai lumii și nu le spune că L-a văzut pe Cel înviat. De ce tace tocmai despre dovada lui cea mai tare? Răspunsul la această întrebare este toată metoda apologetică a Sf. Pavel.",
+      "retine": "Viața lui Hristos este cea dintâi apologie. Mântuitorul le făgăduiește mărturisitorilor „gură și înțelepciune” (Luca 21, 15), iar Mângâietorul (Paraclet înseamnă la origine avocat) îi învață ce să spună. Cincizecimea este îmbrăcarea cu putere de sus. În Areopag, Sf. Pavel pornește de la „dumnezeul necunoscut” și de la poeții grecilor, nu silește și mărturisește doar cât pot primi ascultătorii.",
+      "ob": [
+       "să spui ce făgăduiește Mântuitorul celor care Îl mărturisesc",
+       "să explici însemnătatea Cincizecimii pentru apologie",
+       "să arăți ce are deosebit apologia Sf. Pavel în Areopag"
+      ],
+      "puncte": [
+       "Chemarea la sfințenie: vocația omului este sfințenia (I Petru 1, 15), nu a unei elite, ci a oricărui om. Dumnezeu S-a făcut om pentru ca omul să se îndumnezeiască.",
+       "Istoria, o neîntreruptă chemare: la Noe, la Avraam, la poporul ales, prin proroci și, în chipul cel mai limpede, prin Hristos, Care este și Calea spre sfințenie.",
+       "Mărturisirea cere schimbarea vieții: după Sf. Maxim, împlinirea poruncilor începe cu lepădarea vieții păcătoase (metanoia). După Sf. Grigorie Sinaitul, cere înfrânare, trezvie, smerenie și îndelungă răbdare.",
+       "Viața lui Hristos, cea mai adâncă apologie: ea arată chipul în care omul este chemat să trăiască.",
+       "Făgăduința: ucenicii vor fi duși în sinagogi, în temnițe, la împărați și dregători, „și va fi vouă spre mărturie”. „Eu vă voi da gură și înțelepciune, căreia nu-i vor putea sta împotrivă toți potrivnicii voștri” (Luca 21, 12–15).",
+       "Ce preînchipuie aceasta: apologia creștină nu este convingere prin pricepere omenească, ci mărturie prin puterea harului. Cât timp va fi propovăduire, va fi și apărarea propovăduitorilor de către Hristos Însuși.",
+       "Îmbrăcarea cu putere de sus: Mântuitorul le cere ucenicilor să rămână în cetate până vor primi „făgăduința Tatălui” (Luca 24, 46–49).",
+       "Paracletul: cuvântul tradus prin Mângâietor înseamnă, la origine, avocat, asistent legal. Duhul Sfânt este avocatul ceresc al mărturisitorilor: „Duhul Sfânt vă va învăța chiar în ceasul acela ce trebuie să spuneți” (Luca 12, 11–12).",
+       "Cincizecimea: pogorârea Duhului în chip de limbi de foc peste obștea aflată în rugăciune; „veți lua putere… și Îmi veți fi Mie martori… până la marginea pământului” (Fapte 1, 8).",
+       "Mărturie către toate neamurile: sărbătoarea iudaică adunase oameni din tot imperiul (parți, mezi, elamiți și ceilalți, Fapte 2, 9–11). Duhul vorbește fiecăruia, peste hotarele de limbă și de cultură; unitatea credinței este lucrarea Lui.",
+       "Areopagul: forul cel mai înalt de dezbatere al Atenei, unde „toți nu-și petreceau timpul decât spunând sau ascultând ceva nou” (Fapte 17, 21). Era chipul gloriei culturii grecești.",
+       "Punctul de pornire: Sf. Pavel începe de la altarul „dumnezeului necunoscut” (Fapte 17, 23). Nu le afurisește rătăcirile idolatre, ci îi îndeamnă să facă pasul spre credință din lăuntrul căutării lor.",
+       "Poeții grecilor: citează doi autori recunoscuți de ascultători, Epimenide din Creta (secolul al VII-lea î.Hr.) și Aratus din Soli, în Cilicia (secolul al III-lea î.Hr.). Aimé Puech vede aici prima încercare de a recunoaște în filosofie un „creștinism latent”.",
+       "Rostul procedeului: creștinismul să nu pară o filosofie străină, irațională, venită de nicăieri.",
+       "Rezultatul: modest; puține convertiri. Întrebarea manualului: este oare creștinismul neputincios în dialogul cu știința și filosofia?",
+       "Pavel nu este „un nou Socrate”: unii cercetători (Marie-Françoise Baslez) îl așază în șirul intelectualilor neînțeleși. Manualul respinge: Pavel însuși spune că vorbește „nu în cuvinte învățate din înțelepciunea omenească, ci în cuvinte învățate de la Duhul Sfânt” (I Corinteni 2, 13).",
+       "De ce s-au poticnit atenienii: până la un punct, cuvântarea are repere cunoscute lor; apoi trece dincolo de categoriile minții. „Omul firesc nu primește cele ale Duhului lui Dumnezeu… fiindcă ele se judecă duhovnicește” (I Corinteni 2, 14).",
+       "Experiența care cere mărturisită: cine a trecut printr-o întâlnire hotărâtoare simte nevoia s-o spună, ca orbul din Ierihon, care merge după Hristos slăvind pe Dumnezeu (Luca 18, 43), sau ca surdul și gângavul vindecat.",
+       "Tăcerea lui Pavel: deși trecuse prin experiența drumului Damascului, în Areopag nu pomenește de ea, nici de întâlnirea cu Cel înviat, nici de profeții. Omenește, este de neînțeles.",
+       "Explicația: nu vrea să-i convertească cu orice preț, împotriva voii lor. Mărturisește Adevărul doar până la măsura în care ascultătorii sunt gata să-L primească. Convertirea cere harul lui Dumnezeu și cinstea celui care caută.",
+       "Lecția „eșecului”: puterea de raționament, pe care areopagiții puneau atâta preț, nu ajunge în fața celor duhovnicești, chiar când vorbește un om ca Pavel. Descoperirea lui Dumnezeu cere o „răstignire a inteligenței”, o înnoire a minții, ca să primească „gândul lui Hristos” (I Corinteni 2, 16).",
+       "Încheiere: Apologetica nu se va mulțumi niciodată să fie știință sau filosofie naturală. Conținutul ei adevărat este descoperirea lui Dumnezeu prin sfințirea și îmbisericirea culturii; este punte între necreat și creat."
+      ],
+      "extra": [
+       "Subiectele de la sfârșitul capitolului, din manual: 1. Ce promite Mântuitorul celor care Îl vor mărturisi în fața prigonitorilor? 2. Explicați în ce constă importanța momentului Cincizecimii pentru demersul apologetic. 3. Precizați în ce constă particularitatea apologiei Sf. Ap. Pavel în Areopag.",
+       "O greșeală de tipar în manual, la p. 112: „bărbați cucernici, din toate neamurile care sunt sub cer” este Fapte 2, 5, nu Ioan 2, 5."
+      ],
+      "termeni": [
+       [
+        "Paraclet",
+        "Mângâietor; la origine, avocat, asistent legal."
+       ],
+       [
+        "putere de sus",
+        "Harul Duhului Sfânt primit la Cincizecime."
+       ],
+       [
+        "Areopag",
+        "Forul cel mai înalt de dezbatere al Atenei."
+       ],
+       [
+        "dumnezeul necunoscut",
+        "Altarul atenian de la care pornește Sf. Pavel."
+       ],
+       [
+        "Epimenide și Aratus",
+        "Poeții greci citați de Sf. Pavel în Areopag."
+       ],
+       [
+        "metanoia",
+        "Schimbarea minții și a vieții; pocăință."
+       ],
+       [
+        "omul firesc",
+        "Omul care judecă numai cu puterile firii (I Corinteni 2, 14)."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce promite Mântuitorul celor care Îl vor mărturisi în fața prigonitorilor?",
+        "Că le va da „gură și înțelepciune” căreia potrivnicii nu-i vor putea sta împotrivă și că Duhul Sfânt îi va învăța în ceasul acela ce să spună."
+       ],
+       [
+        "În ce constă însemnătatea Cincizecimii pentru apologie?",
+        "Este îmbrăcarea apostolilor cu putere de sus: de atunci mărturia se face în Duhul Sfânt, către toate neamurile, peste hotarele de limbă și cultură."
+       ],
+       [
+        "Ce are deosebit apologia Sf. Pavel în Areopag?",
+        "Pornește de la căutarea ascultătorilor (dumnezeul necunoscut, poeții lor), nu îi osândește, nu silește și mărturisește doar cât sunt ei gata să primească."
+       ],
+       [
+        "De ce nu vorbește Pavel despre drumul Damascului?",
+        "Fiindcă nu vrea să convertească cu orice preț, împotriva voii ascultătorilor; convertirea este lucrarea harului pe temeiul căutării cinstite."
+       ]
+      ],
+      "test": [
+       [
+        "„Paraclet” înseamnă la origine:",
+        [
+         "profet",
+         "avocat",
+         "învățător"
+        ],
+        1
+       ],
+       [
+        "În Areopag, Sf. Pavel pornește de la:",
+        [
+         "drumul Damascului",
+         "altarul dumnezeului necunoscut",
+         "profețiile lui Isaia"
+        ],
+        1
+       ],
+       [
+        "Poeții citați de Sf. Pavel sunt:",
+        [
+         "Homer și Hesiod",
+         "Epimenide și Aratus",
+         "Pindar și Sofocle"
+        ],
+        1
+       ],
+       [
+        "„Omul firesc nu primește cele ale Duhului lui Dumnezeu” este din:",
+        [
+         "I Corinteni 2, 14",
+         "Romani 8, 26",
+         "Fapte 17, 23"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "7. Mărturisire și martiriu",
+      "intro": "Sanctus, schingiuit la Lyon, nu și-a spus nici numele, nici neamul, nici cetatea. La orice întrebare a răspuns în latinește două cuvinte: „Sunt creștin.” Manualul spune apăsat: Apologetica ortodoxă nu poate fi gândită fără martiri.",
+      "retine": "Martir înseamnă martor, cuvânt luat din limbajul judecății. Hristos este Martorul cel credincios și modelul oricărui mucenic. Martiriul este răstignire și înviere în Hristos, mărturie a Bisericii întregi, și se prelungește în martiriul zilnic al ascezei. În veacurile de prigoană, creștinii erau osândiți pentru nume.",
+      "ob": [
+       "să explici cuvintele „martir” și „martiriu”",
+       "să arăți de ce martiriul ține de conștiința apologetică a Bisericii",
+       "să dai mărturii din actele martirice și de la Părinți"
+      ],
+      "puncte": [
+       "Motto: „Hristos va fi preaslăvit în trupul meu, fie prin viață, fie prin moarte. Căci pentru mine viață este Hristos și moartea un câștig” (Filipeni 1, 20–21).",
+       "De ce azi: într-o lume însemnată de apostazie, relativism și sincretism, conștiința mărturisitoare trebuie regăsită. Mai ales în vremuri de apostazie, Biserica este chemată să-și cinstească martirii.",
+       "Iubirea vrăjmașilor: martirii se roagă pentru călăii lor, ca Mântuitorul pe Cruce și ca Sf. Ștefan. Prin aceasta creștinismul își arată obârșia dumnezeiască.",
+       "Libertatea martirului: fiecare a ales liber să-L mărturisească pe Hristos. Prin puterea Lui, biruiește cele mai temute puteri ale veacului (împărați, imperii, armate) și depășește determinismul istoriei.",
+       "Lumea de azi: rânduiala priorităților este răsturnată, iar năzuințele duhovnicești sunt concurate de ofertele de consum. Tocmai unde idealul este bunăstarea, mucenicia vorbește cel mai tare.",
+       "De la martiri la monahi: după încetarea prigoanelor, martirii au inspirat monahismul. De cea mai mare actualitate nu este martiriul sângeros, ci cel zilnic: a muri față de duhul lumii ca să înviezi în Hristos.",
+       "Nici neutralitate, nici indiferență: starea de jertfă nu le îngăduie; iar indiferența este mai rea decât neutralitatea.",
+       "Mărturie a Bisericii: mucenicia nu îl privește doar pe mucenic, ci toată obștea, trupul lui Hristos.",
+       "Martiriul ascezei: prelungirea tainică a martiriului sângeros: o viață dăruită lui Dumnezeu, pocăință neîntreruptă. „Să se lepede de sine, să-și ia crucea și să-Mi urmeze Mie” (Matei 16, 24–25).",
+       "Cuvântul „martir”: înseamnă martor și vine din limbajul judecății. La greci, era martorul care depunea de bunăvoie; martiriul era proba care dovedea ce s-a mărturisit.",
+       "În Vechiul Testament: înțelesul rămâne juridic. Dumnezeu Însuși este chemat ca martor, iar fiii lui Israel sunt martorii Dumnezeului celui viu în fața dumnezeilor mincinoși.",
+       "În Noul Testament: Hristos este Martorul cel credincios și adevărat. Mărturia este vestirea Evangheliei. Diaconul Ștefan, primul martir, mărturisește fără compromis și plătește cu viața; de atunci martiriul se leagă de jertfirea vieții (Fapte 22, 20).",
+       "Vederea slavei: Ștefan, plin de Duh Sfânt, vede cerurile deschise. Prezența lui Dumnezeu este lucrătoare în istorie, nu doar așteptată la sfârșit.",
+       "Hristos, modelul: nu imitare din afară, ci aceeași simțire cu El: „nu mai trăiesc eu, ci Hristos trăiește în mine” (Galateni 2, 20). Hristos pătimește împreună cu mucenicul, adeverind făgăduința: „Eu cu voi sunt în toate zilele” (Matei 28, 20).",
+       "Răstignire și înviere: jertfa martirilor este glasul credinței, al dragostei și al dorului după viața veșnică. „În toate acestea suntem mai mult decât biruitori” (Romani 8, 37).",
+       "Îndrăzneala: mărturisirea trece peste logica fricii. „Trebuie să ascultăm pe Dumnezeu mai mult decât pe oameni” (Fapte 5, 29).",
+       "Răspunderea noastră: după PS Sofian Brașoveanul, de mărturia pe care o dăm azi cu viața noastră atârnă biruința asupra noului păgânism; răspunsul îl dă fiecare cu viața lui.",
+       "Prigoanele, pe scurt: sub Nero, în anul 64, creștinii sunt învinuiți de incendierea Romei. Sub Traian, răspunsul către Pliniu: denunțurile anonime nu se primesc; dar pricina osândirii rămâne numele de creștin. Cel mai de seamă martir al vremii: Sf. Ignatie al Antiohiei, mucenicit la Roma.",
+       "Învinuirile păgânilor: Fronton, dascălul lui Marc Aureliu, le adună: închinarea la un cap de asin, uciderea și mâncarea unui copil, desfrâuri. Multe veneau din confundarea creștinilor cu montaniștii și gnosticii, ca la Celsus și la cinicul Crescens.",
+       "Apologeții secolului al II-lea: își asumă cultura vremii și răspund cu armele potrivnicilor: rațiunea și valorile morale adevărate.",
+       "Cetățeni ai cerului: martirii arată că, înainte de a fi cetățeni ai imperiului, creștinii sunt ai cerului. Hristos este Împăratul, nu Cezarul. Stăpânirea lumească este îngăduită de Dumnezeu, dar nu poate lua locul celor dumnezeiești.",
+       "Puterea care convertește: Sf. Iustin a fost câștigat de curajul martirilor în fața morții; Tertulian spune că răbdarea lor îi schimbă pe păgâni.",
+       "Epistola către Diognet, cap. V: creștinii locuiesc în patriile lor ca străini; se supun legilor, dar prin viața lor biruiesc legile; iubesc pe toți și sunt prigoniți; sunt săraci și îmbogățesc pe mulți.",
+       "Sf. Ignatie, către romani: le cere să nu-i împiedice mucenicia; moare de bunăvoie pentru Dumnezeu.",
+       "Sf. Iustin Martirul, la judecată: cel care ascunde adevărul de teama ascultătorilor este iubitor de slavă, nu de înțelepciune. Amintește cuvântul lui Socrate: omul nu trebuie cinstit înaintea adevărului.",
+       "Martirii din Lyon: Blandina își reînnoia puterile spunând „Sunt creștină și nimic rău nu se săvârșește de noi”; Sanctus răspundea la toate „Sunt creștin”.",
+       "Cei patruzeci de mucenici (9 martie 320, sub Liciniu): în testamentul lor, mărirea lumii este înșelătoare, înflorește puțin și se veștejește ca iarba.",
+       "Sf. Vasile cel Mare: în omilia la cei patruzeci de mucenici: „pe voi pământul nu v-a acoperit, ci cerul v-a primit”. În omilia la mucenicul Gordie: și-a curățit inima și a avut dascăl pe Duhul Adevărului.",
+       "„Oamenii toți sunt muritori, dar mucenicii puțini”: să nu așteptăm să ajungem morți, ci să ne mutăm de la viață la viață.",
+       "Sf. Ioan Gură de Aur: mucenicii conving mai mult decât predicatorii. Mucenicul nu are împotrivitor, fiindcă vorbește prin viața și faptele sale; la mormântul lui, oamenii plâng și se roagă fără să le predice nimeni."
+      ],
+      "extra": [
+       "Manualul dă, la 2.5, douăsprezece mărturii grupate pe teme: creștinii, popor nou; dorința neclintită pentru mucenicie; întâietatea Adevărului în căutarea filosofică; mărturisirea numelui de creștin; puterea smereniei; trecerea puterii și a plăcerii lumești; pierderea celor trecătoare; simplitatea cuvintelor; lepădarea de duhul veacului; trecerea la viața veșnică; dorul după mucenicie; puterea de viață a mucenicilor. Aici sunt numai cele pe care le-am avut în față; pentru text întreg, p. 131–137.",
+       "Subiectele de la sfârșitul capitolului nu le-am avut în față."
+      ],
+      "termeni": [
+       [
+        "martir",
+        "Martor (gr.); cel care mărturisește pe Hristos până la moarte."
+       ],
+       [
+        "martiriu",
+        "La origine, proba care dovedește mărturia; apoi, jertfa vieții pentru Hristos."
+       ],
+       [
+        "martiriul ascezei",
+        "Mărturisirea zilnică printr-o viață dăruită lui Dumnezeu."
+       ],
+       [
+        "apostazie",
+        "Lepădare de credință."
+       ],
+       [
+        "osândire pentru nume",
+        "Pedepsirea creștinilor nu pentru o faptă, ci pentru că se numeau creștini."
+       ],
+       [
+        "Epistola către Diognet",
+        "Scriere veche care descrie felul de viață al creștinilor în lume."
+       ],
+       [
+        "Fronton",
+        "Retor păgân care a adunat învinuirile aduse creștinilor."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce înseamnă „martir” și de unde vine cuvântul?",
+        "Înseamnă martor și vine din limbajul judecății; în creștinism a ajuns să-l numească pe cel care mărturisește pe Hristos cu prețul vieții, începând cu Sf. Ștefan."
+       ],
+       [
+        "De ce nu poate fi gândită Apologetica fără martiri?",
+        "Fiindcă ea cheamă la a fi martori ai lui Hristos cel răstignit și înviat, iar martirii întrupează această mărturie: vorbesc prin viață și moarte, nu prin argumente."
+       ],
+       [
+        "Ce este martiriul ascezei?",
+        "Prelungirea martiriului sângeros în viața de zi cu zi: lepădare de sine, pocăință neîntreruptă, moarte față de duhul lumii."
+       ],
+       [
+        "Ce învinuiri aduceau păgânii creștinilor?",
+        "Închinarea la un cap de asin, uciderea rituală a copiilor, desfrâuri și ateism; multe din confundarea cu montaniștii și gnosticii."
+       ]
+      ],
+      "test": [
+       [
+        "Cuvântul „martir” înseamnă:",
+        [
+         "jertfă",
+         "martor",
+         "biruitor"
+        ],
+        1
+       ],
+       [
+        "„Conving mai mult mucenicii decât predicatorii” spune:",
+        [
+         "Sf. Ioan Gură de Aur",
+         "Sf. Vasile cel Mare",
+         "Tertulian"
+        ],
+        0
+       ],
+       [
+        "La toate întrebările, Sanctus răspundea:",
+        [
+         "„Sunt creștin”",
+         "„Hristos a înviat”",
+         "numele cetății lui"
+        ],
+        0
+       ],
+       [
+        "Sub Traian, creștinii erau osândiți de obicei pentru:",
+        [
+         "o faptă dovedită",
+         "numele de creștin",
+         "neplata dărilor"
+        ],
+        1
+       ],
+       [
+        "Cei patruzeci de mucenici au pătimit sub:",
+        [
+         "Nero",
+         "Traian",
+         "Liciniu"
+        ],
+        2
        ]
       ]
      }
@@ -9408,7 +9673,7 @@ window.PLATFORMA = {
    "puncte": [
     "Scrisă: Dogmatică, Morală, Istoria religiilor, Liturgică (p. 23–206, 261–269, 417–471 și 571–603 din Braniște).",
     "Scrisă și Muzica: teoria glasurilor, după suportul de curs.",
-    "În lucru: Apologetică (scrisă partea întâi din manual, p. 17–101).",
+    "În lucru: Apologetică (scrise p. 17–137 din manual).",
     "De scris: Drept canonic, Pedagogie digitală.",
     "Nu se pot scrie până nu apar cursurile: Catehetică, Spiritualitate."
    ]
