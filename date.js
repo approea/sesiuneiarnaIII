@@ -6632,7 +6632,7 @@ window.PLATFORMA = {
     "Fișa model are trei rubrici: A. idei principale; B. un aspect care mi-a atras atenția; C. observații din seminar."
    ],
    "materie": {
-    "sursa": "Modulele 1–5, despre India, sunt alcătuite din rezumatul de test al lecturilor (Achimescu, „India. Religie și filosofie”; M. Itu; M. Handoca). Modulele 6–15, despre religia grecilor, sunt scrise direct din Pr. Nicolae Achimescu, „Religii ale lumii antice”, paginile anunțate pentru examen: 282–291, 294–309 și 318–334. Modulele 16–20 sunt scrise din „India. Religie și filosofie”, paginile 118–156 (lecturile temelor T8 și T9). Modulele 21–28 sunt scrise capitol cu capitol din aceeași carte, capitolul al II-lea, Vedismul și postvedismul, paginile 24–88. Nu înlocuiesc cartea",
+    "sursa": "Modulele 1–5, despre India, sunt alcătuite din rezumatul de test al lecturilor (Achimescu, „India. Religie și filosofie”; M. Itu; M. Handoca). Modulele 6–15, despre religia grecilor, sunt scrise direct din Pr. Nicolae Achimescu, „Religii ale lumii antice”, paginile anunțate pentru examen: 282–291, 294–309 și 318–334. Modulele 16–20 sunt scrise din „India. Religie și filosofie”, paginile 118–156 (lecturile temelor T8 și T9). Modulele 21–28 sunt scrise capitol cu capitol din aceeași carte, capitolul al II-lea, Vedismul și postvedismul, paginile 24–88. Modulele 29–32 sunt scrise din capitolul al III-lea, Hinduismul, paginile 89–117. Nu înlocuiesc cartea",
     "capitole": [
      {
       "titlu": "1. Orientul și Occidentul",
@@ -10229,6 +10229,741 @@ window.PLATFORMA = {
          "la inițiere"
         ],
         0
+       ]
+      ]
+     },
+     {
+      "titlu": "29. Ce este hinduismul. Complexul opozițiilor",
+      "intro": "Cuvântul „hinduism” a fost inventat în 1830 de un hindus care îl auzea pe englezi vorbind despre creștinism și protestantism, și l-a făcut prin imitare. Modulul explică de ce unii cercetători spun că termenul e înșelător, de ce nu poți întreba un hindus ce religie are fără să-l întrebi de fapt ce fel de viață duce, și cum s-a născut hinduismul din întâlnirea culturii ariene cu cea autohtonă.",
+      "retine": "Hinduismul nu e rezultatul unei evoluții a vedismului, ci rodul conviețuirii și al simbiozei dintre cultura ariană și cea autohtonă. Nu e o religie unitară, ci o structură foarte complexă, în care elementele mai vechi n-au fost desființate, ci supraviețuiesc alături de cele noi. De aceea s-a spus că ar fi un fel de complexio oppositorum, iar R. C. Zaehner a formulat scurt: „Hinduismul este -ismul hindușilor”, iar J. Gonda: „Hinduismul este ceea ce fac hinduiștii.”",
+      "ob": [
+       "să explici de ce trecerea de la vedism la hinduism nu e o evoluție",
+       "să arăți ce cuprinde hinduismul ca sinteză și de ce e numit complexio oppositorum",
+       "să spui de unde vine termenul „hinduism” și de ce e socotit înșelător",
+       "să explici de ce hinduismul e un sistem socio-religios și ce înseamnă dharma și varna-asrama-dharma"
+      ],
+      "puncte": [
+       "Numele: seria lungă de curente religioase care se profilează după perioada Vedelor e cunoscută sub numele de hinduism.",
+       "Afirmația care răstoarnă așteptarea: trecerea de la religia vedică la hinduism nu reprezintă nici pe departe rezultatul unei evoluții de mai târziu a vedismului.",
+       "De ce: religia vedică în sine nu ne dă o imagine corectă a realităților religioase în ansamblul lor din perioada vedică. Literatura vedică arată mai întâi religia clasei superioare ariene, dându-ne puține date despre religia claselor ariene inferioare și absolut nimic despre cea a populațiilor autohtone, cucerite de arieni.",
+       "Ce se găsește în hinduism din religia preariană, descoperit prin săpături arheologice: statui de zei, cinstirea zeiței lunii, a diferitelor animale sacre, a unor demoni cu chip de șarpe.",
+       "Ce se păstrează din vedism: miturile și concepțiile vedice supraviețuiesc, într-o formă sau alta, prin hinduism.",
+       "Concluzia: ambele culturi, cea ariană și cea autohtonă, au conviețuit laolaltă mai departe, înrâurindu-se una pe alta. Hinduismul nu e altceva decât rodul conviețuirii și simbioza acestor două culturi, e produsul vieții duhovnicești și materiale caracteristice amândurora.",
+       "Ce fel de structură e: hinduismul nu se prezintă ca o religie unitară, cu o fizionomie distinctă, ci ca o structură religioasă foarte complexă, alcătuită din diverse religii sau elemente religioase suprapuse. În acest complex elementele mai vechi n-au fost desființate, ci supraviețuiesc mai departe împreună cu elemente mai noi, într-o simbioză desăvârșită.",
+       "Ce a pătruns în el și se regăsește și astăzi laolaltă: religia preariană, religia indo-europeană, ritualismul brahmanic, mistica upanișadică, tehnica Yoga, elemente de doctrină jainistă și budistă. Practic, hinduismul însumează experiențe religioase adunate pe parcursul a aproximativ cinci milenii de viață religioasă.",
+       "Ce fel de sinteză e, în formularea manualului: o sinteză de elemente dintre cele mai felurite, grobiene și curățitoare, duhovnicești și fiziologice, filosofice și experimentale, care țin de înțelepciunea sacerdotală și de evlavia mirenilor, de mistică și profetism, de abstracția împinsă până la extrem sau de un fetișism grobian, de cunoașterea ezoterică sau de credințe religioase populare dintre cele mai vulgare.",
+       "Complexio oppositorum: s-a spus chiar că hinduismul ar fi un fel de complexio oppositorum, arătând asemănări structurale cu ceea ce înțelegem prin „catolicismul roman”.",
+       "Deosebirea față de acela, însă: hinduismul nu reprezintă o organizație religioasă unitară, ci o diversitate complexă de caste, secte, comunități monahale și personalități particulare. Comunitățile religioase distincte, numite sampradaya, „tradiție orală”, sau path, „calea mântuirii”, nu au nicidecum caracterul Bisericilor și confesiunilor creștine.",
+       "Ce se întâmplă cu zeii vedici: se regăsesc multe dintre ei în hinduism, dar însemnătatea lor în noul context e cu totul alta. Unii zei de odinioară, cu o însemnătate deosebită, sunt acum pur și simplu eclipsați de Vishnu și Șiva, în vedism Rudra, chiar dacă cei doi țineau în panteonul vedic un loc foarte modest.",
+       "Ce se schimbă în cult: statuile zeilor și templele vor juca în hinduism un rol foarte însemnat, iar relația credincioșilor cu zeii va deveni acum una mult mai personală și mai interiorizată. În plus, apar mari schimbări în spațiul ritualic, iar terminologia religioasă cunoaște și ea mutații dintre cele mai considerabile.",
+       "De unde vine cuvântul „hinduism”: înainte de secolul al XIX-lea termenul nici nu exista, atunci vorbindu-se doar de „religii și obiceiuri din India”.",
+       "Cine l-a inventat: la începutul secolului al XIX-lea, în 1830, un hindus de altminteri apropiat de islam și creștinism, Ram Mohan Roy (1772–1833), a recurs la inventarea acestui termen, pornind de la hindu, cuvânt care exista deja de multă vreme, fiind legat de fluviul Indus.",
+       "Cum l-a făcut: prin mimetism, după termenii pe care îi auzea în Calcutta în engleză, creștinism, protestantism, mahomedanism.",
+       "De ce e socotit înșelător: fiindcă, spun anumiți cercetători, nu se poate vorbi de un hinduism în sine, ci mai degrabă de hinduisme.",
+       "Deosebirea de fond față de alte religii: ceea ce se numește hinduism nu corespunde unui aspect separat al vieții sociale, așa cum se întâmplă în cazul altor religii. Hinduismul e prin esență un sistem socio-religios indisolubil.",
+       "Dharma, termenul sanscrit cel mai potrivit: fără să intre în conflict cu noțiunea de religie, are înțelesul de temei cosmic și social, de normă rânduitoare a vieții. Avem de-a face cu o lege imanentă naturii lucrurilor, care rânduiește ordinea socială și individuală.",
+       "Ce urmează de aici, și e cea mai bună formulare din secțiune: a pune unui hinduist întrebarea „Care este religia dumneavoastră?” înseamnă a-l întreba „Care vă este modul de viață?”",
+       "Varna-asrama-dharma: expresia care conturează mult mai bine conținutul religiei hinduiste, întrucât cuprinde laolaltă norme de morală generală, sadharana-dharma, dar și îndatoririle individuale care revin fiecăruia după apartenența sa la o clasă socială, după etapa pe care o trece în viață, după vârstă și sex.",
+       "Ce e hinduismul mai mult decât o religie: un fenomen concret, colectiv și personal totodată, care marchează viața individuală și socială în ansamblul ei. E pur și simplu un modus vivendi, un mod de a exista și de a fi în lume, fiindcă nu se reduce la un simplu mod de a concepe, de a gândi ceva, ci la experiența concretă, la practica în sine a ceea ce e conceput, la trăire, la viață.",
+       "Cele două formulări celebre pe care faptul acesta le-a provocat: R. C. Zaehner a spus despre hinduism „Hinduismul este -ismul hindușilor”, iar J. Gonda „Hinduismul este ceea ce fac hinduiștii”.",
+       "Ce urmează de aici: pentru hinduși comportamentul e mai de preț decât oricare concepte, oricare idei, ba chiar oricare credințe, fie ele chiar religioase. În opinia hinduiștilor, filosofiile și religiile apusene se reduc exclusiv la un amalgam de reprezentări și de credințe profesate în dauna comportamentului concret, a experienței directe.",
+       "Ce nu are hinduismul: spre deosebire de alte religii, nu are un întemeietor omenesc. Hindușii spun că el a existat totuși și va exista întotdeauna, iar aceasta e ceea ce numesc sanatana dharma, adică ordinea cârmuită și veșnică a lucrurilor."
+      ],
+      "extra": [
+       "Sursa: Nicolae Achimescu, India. Religie și filosofie, capitolul III, Hinduismul sau „complexul opozițiilor”, secțiunea 1, Ce este hinduismul?, paginile 89–92.",
+       "Dacă ți se cere să definești hinduismul, nu începe cu doctrina, fiindcă nu are una unitară. Începe cu dharma, ca mod de viață, și cu observația că întrebarea despre religie e, acolo, o întrebare despre felul de a trăi. Apoi dă cele trei trăsături: nu are întemeietor omenesc, nu a desființat nimic din ce a fost mai vechi, și nu e o organizație, ci o diversitate de caste, secte și personalități.",
+       "Apropierea de catolicismul roman, pe care manualul o preia de la Fr. Heiler, trebuie dată cu precizarea care o însoțește, altfel e greșită: asemănarea e doar structurală, de complexio oppositorum, adică de capacitate de a ține laolaltă contrarii, nu de organizare, fiindcă hinduismul nu are nici ierarhie unitară, nici mărturisire de credință, iar sampradaya și path nu sunt Biserici sau confesiuni."
+      ],
+      "termeni": [
+       [
+        "complexio oppositorum",
+        "Ținerea laolaltă a contrariilor; formula prin care s-a descris hinduismul."
+       ],
+       [
+        "sampradaya",
+        "„Tradiție orală”; nume al comunităților religioase distincte."
+       ],
+       [
+        "path",
+        "„Calea mântuirii”; alt nume al acelor comunități."
+       ],
+       [
+        "dharma",
+        "Temeiul cosmic și social, norma rânduitoare a vieții, legea imanentă naturii lucrurilor."
+       ],
+       [
+        "varna-asrama-dharma",
+        "Expresia care cuprinde morala generală și îndatoririle după castă, etapa vieții, vârstă și sex."
+       ],
+       [
+        "sadharana-dharma",
+        "Normele de morală generală."
+       ],
+       [
+        "sanatana dharma",
+        "Ordinea cârmuită și veșnică a lucrurilor; ce spun hindușii că e religia lor."
+       ]
+      ],
+      "intrebari": [
+       [
+        "De ce trecerea de la vedism la hinduism nu este o evoluție?",
+        "Fiindcă religia vedică nu dă o imagine corectă a realităților religioase din perioada vedică: literatura vedică arată religia clasei superioare ariene, dă puține date despre clasele ariene inferioare și absolut nimic despre populațiile autohtone cucerite. În hinduism se găsesc multe vestigii tipice pentru religia preariană, descoperite arheologic: statui de zei, cinstirea zeiței lunii, a animalelor sacre, a unor demoni cu chip de șarpe. Totodată miturile vedice supraviețuiesc. Cele două culturi au conviețuit înrâurindu-se, iar hinduismul e rodul acestei simbioze, nu o creștere a vedismului."
+       ],
+       [
+        "Ce cuprinde hinduismul și de ce e numit complexul opozițiilor?",
+        "Nu e o religie unitară, ci o structură complexă de religii și elemente suprapuse, în care cele vechi n-au fost desființate, ci supraviețuiesc lângă cele noi. În el se regăsesc laolaltă religia preariană, cea indo-europeană, ritualismul brahmanic, mistica upanișadică, tehnica Yoga, elemente jainiste și budiste, însumând cam cinci milenii de viață religioasă. E o sinteză de elemente grobiene și curățitoare, duhovnicești și fiziologice, filosofice și experimentale, de înțelepciune sacerdotală și evlavie populară, de mistică și profetism. De aceea s-a spus că e un complexio oppositorum, cu asemănări structurale cu catolicismul roman, dar fără a fi o organizație unitară: e o diversitate de caste, secte, comunități monahale și personalități, iar sampradaya și path nu sunt Biserici."
+       ],
+       [
+        "De unde vine termenul „hinduism” și de ce e socotit înșelător?",
+        "Înainte de secolul al XIX-lea termenul nu exista, vorbindu-se doar de religii și obiceiuri din India. În 1830 un hindus apropiat de islam și creștinism, Ram Mohan Roy, 1772–1833, l-a inventat pornind de la hindu, cuvânt legat de fluviul Indus, prin imitarea termenilor pe care îi auzea în engleză la Calcutta: creștinism, protestantism, mahomedanism. Unii cercetători spun însă că e înșelător, fiindcă nu se poate vorbi de un hinduism în sine, ci mai degrabă de hinduisme."
+       ],
+       [
+        "De ce este hinduismul un sistem socio-religios?",
+        "Fiindcă nu corespunde unui aspect separat al vieții sociale, ca alte religii, ci e prin esență indisolubil socio-religios. Termenul potrivit e dharma, cu înțelesul de temei cosmic și social, de normă rânduitoare, o lege imanentă naturii lucrurilor care rânduiește ordinea socială și individuală; de aceea a întreba un hinduist ce religie are înseamnă a-l întreba care îi e modul de viață. Mai exactă e expresia varna-asrama-dharma, care cuprinde morala generală, sadharana-dharma, și îndatoririle după castă, etapa vieții, vârstă și sex. Hinduismul e un modus vivendi, nu un mod de a gândi, de unde formulele: hinduismul este -ismul hindușilor (Zaehner) și hinduismul este ceea ce fac hinduiștii (Gonda). Nu are întemeietor omenesc, iar hindușii îl numesc sanatana dharma."
+       ]
+      ],
+      "test": [
+       [
+        "Termenul „hinduism” a fost inventat în 1830 de:",
+        [
+         "J. Gonda",
+         "Ram Mohan Roy",
+         "R. C. Zaehner"
+        ],
+        1
+       ],
+       [
+        "Hinduismul este, după manual:",
+        [
+         "o evoluție a vedismului",
+         "rodul simbiozei culturii ariene cu cea autohtonă",
+         "o reformă a budismului"
+        ],
+        1
+       ],
+       [
+        "Termenul sanscrit cel mai potrivit pentru religie este:",
+        [
+         "karma",
+         "dharma",
+         "mokșa"
+        ],
+        1
+       ],
+       [
+        "„Hinduismul este ceea ce fac hinduiștii” a spus:",
+        [
+         "J. Gonda",
+         "R. C. Zaehner",
+         "Mircea Eliade"
+        ],
+        0
+       ],
+       [
+        "Sanatana dharma înseamnă:",
+        [
+         "calea mântuirii",
+         "ordinea cârmuită și veșnică a lucrurilor",
+         "tradiția orală"
+        ],
+        1
+       ],
+       [
+        "În panteonul hinduist îi eclipsează pe ceilalți zei vedici:",
+        [
+         "Indra și Varuna",
+         "Vishnu și Șiva",
+         "Agni și Soma"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "30. Literatura sacră hinduistă",
+      "intro": "Vedele au rămas revelația, dar cartea de căpătâi a oricărui hindus e alta: Bhagavadgita, un capitol interpolat în Mahabharata, numită „Biblia hinduismului” sau „Evanghelia lui Krishna”. Modulul dă toată literatura sacră hinduistă, cu deosebirea dintre sruti și smriti și cu o observație care contează mult: scrierile smriti erau accesibile tuturor, femeilor și castei șudra inclusiv, pe când cele sruti erau rezervate exclusiv bărbaților din cele trei clase superioare ariene.",
+      "retine": "Smriti nu face altceva decât să completeze și să adâncească sruti, în aceeași manieră în care în creștinism Sfânta Tradiție completează și adâncește Sfânta Scriptură. Iar în hinduism, deși teoretic sruti rămâne cea mai însemnată, lucrările smriti capătă o pondere deosebită, fiindcă apar în prim-plan noi divinități și ritualuri.",
+      "ob": [
+       "să dai deosebirea dintre sruti și smriti și raportul de autoritate dintre ele",
+       "să prezinți Dharmasastra și Codul Legii lui Manu",
+       "să prezinți Mahabharata, Bhagavadgita și Ramayana",
+       "să prezinți literatura Purana, Agama și Tantra"
+      ],
+      "puncte": [
+       "Împărțirea tradiției indiene: literatura vedică se împarte în două categorii, sruti, „revelația”, și smriti, „tradiția”.",
+       "Ce cuprinde sruti: cele patru Samhita, adică cele patru Vede, Brahmana, Aranyaka și Upanișadele. Aceste scrieri sunt socotite și în hinduism revelație divină, având un caracter fundamental și autoritar.",
+       "Cum a crescut literatura upanișadică: s-a dezvoltat mai departe și după perioada vedică. Paisprezece dintre Upanișade sunt socotite și acum ca având origine vedică, însă cele mai recente dintre cele peste două sute de Upanișade postvedice sunt datate mult mai târziu.",
+       "Ce autoritate are smriti: aceeași autoritate ca și sruti, atât timp cât converg pe linie doctrinară cu literatura revelată.",
+       "Comparația pe care o face manualul anume: în fond, smriti nu face altceva decât să completeze și să adâncească sruti, în aceeași manieră în care în creștinism Sfânta Tradiție completează și adâncește Sfânta Scriptură.",
+       "Ce greutate capătă în practică: lucrările smriti, adică vasta literatură vedică a Sutrelor, jucau un rol foarte însemnat încă din perioada vedică. În hinduism, când apar în prim-plan noi divinități și ritualuri, lucrările smriti capătă o pondere deosebită, chiar dacă teoretic lucrările sruti sunt socotite cele mai însemnate.",
+       "Dharmasastra, de o însemnătate foarte mare pentru viața religioasă: nu sunt altceva decât o continuare directă a acelor Dharma-sutra, care se ocupă de probleme de drept religios și civil.",
+       "Cele mai însemnate lucrări Dharmasastra: Manavadharma-sastra sau Manusmriti, „Codul Legii lui Manu”, redactat probabil în secolul al II-lea după Hristos, și Yajnavalkyasmriti, apărută în jurul anului 300 după Hristos.",
+       "Ce probleme sunt tratate în ele: creația, reîncarnarea, îndatoririle religioase și sociale ale diferitelor clase sociale, îndatoririle regelui, probleme juridice și de politică. Prin structura lor, lucrările Dharmasastra amintesc de literatura vedică.",
+       "Celelalte lucrări smriti, cu un cu totul alt caracter: cele două mari epopei, Mahabharata și Ramayana, precum și literatura Purana, care reprezintă fără îndoială cele mai însemnate izvoare privind mitologia hinduistă.",
+       "De ce sunt atât de populare, și aici e amănuntul care contează cel mai mult: erau accesibile tuturor claselor sociale, femeilor și castei nearienilor inclusiv, cunoscută sub numele de șudra. Din acest punct de vedere, aceste scrieri se deosebesc net de scrierile sruti, rezervate exclusiv bărbaților din cele trei clase superioare ariene.",
+       "Ce au încercat teoreticienii: în ciuda marii deosebiri dintre concepțiile religioase prezentate în această literatură și cele din literatura vedică, teoreticienii diferitelor școli hinduiste au încercat cu insistență să coreleze și să scoată în evidență concordanțele dintre lucrările sruti și smriti.",
+       "Mahabharata: o epopee imensă de 200.000 de versuri, al cărei punct central e înfățișarea conflictului dintre două ramuri ale unuia și aceluiași neam, Kaurava și Pandava. În această prezentare au fost cuprinse și relatări diferite despre zei și eroi, iar multe dintre episoadele interpolate cuprind capitole cu un caracter instructiv.",
+       "Când a apărut: lucrarea gigantică a apărut pe parcursul unei foarte lungi perioade de timp, probabil între secolele IV înainte de Hristos și IV după Hristos.",
+       "Problema unei Ur-Mahabharata, pe care manualul o socotește ireală, de domeniul imaginarului: pornind de la perioada atât de lungă de elaborare și de la neconcordanțele geografice, unii cercetători, între care G. Dumézil și M. Biardeau, își pun problema reconstituirii epopeii originare. Argumentele: descrierile convenționale tratează superficial geografia, iar palmierul de vin, Borassus flabellifer, nu prea crește pe câmpiile din nordul Indiei, cu toate că acest copac e amintit de multe ori în epopee.",
+       "La ce concluzie se ajunge: dată fiind imposibilitatea acestui demers, cercetătorului nu-i rămâne altă soluție decât să se resemneze, fiindcă, oricare ar fi istoria proprie a acestor texte, e imposibil ca ea să fie vreodată reconstituită, și de altfel nici nu e sarcina cea mai însemnată a cercetătorului: într-un fel sau altul, cu prețul unor reinterpretări neîntrerupte, aceste texte continuă să dăinuiască în conștiința colectivă hindusă.",
+       "Bhagavadgita, „Cântecul Celui Prea Fericit”: conturată mai târziu ca lucrare de sine, e în fapt capitolul interpolat în cartea a VI-a din Mahabharata și e un poem filosofic.",
+       "Cum se înfățișează: ca o predică pe care vizitiul o adresează războinicului Arjuna în momentul premergător marii bătălii dintre clanul Kaurava și clanul Pandava. Textul e fundamental pentru hinduși, întrucât „vizitiul” îl reprezintă pe zeul Krishna însuși.",
+       "Ce propune: regrupând și organizând toate căile de mântuire cunoscute până atunci, Bhagavadgita propune una nouă, jertfa de sine prin împlinirea dezinteresată a ceea ce nașterea, vârsta și sexul impun în privința „legii proprii”, sva-dharma.",
+       "Ce face cu castele: trecând peste deosebirile dintre ele, asemenea budismului, ea propune oricărui hindus, de la rege la măturătorul de stradă, putința de a ajunge la statutul de „ascet în lume”, de a fi părtaș la opera divină și la „harul” divinității, prasada.",
+       "De aceea: Bhagavadgita a rămas până astăzi cartea de căpătâi a oricărui hindus, fiind socotită „Biblia hinduismului” sau „Evanghelia lui Krishna”.",
+       "Ramayana, cealaltă mare epopee hindusă: cuprinde vreo 48.000 de versuri, iar figura ei centrală e eroul divin Rama, care trebuie să biruiască în multe lupte și să se supună unor exerciții grele ca să izbutească să-și elibereze soția, Sita, răpită de regele demonilor, Ravana.",
+       "Unde e ținută captivă: în palatul lui Ravana de pe insula Lanka, identificată cu insula Ceylon, Sri Lanka de astăzi. Sprijinit de Sugriva, regele maimuțelor, și de armata lui, Rama izbutește să o elibereze.",
+       "Ce devin cei doi: Rama se consacră drept prototipul regelui ideal, simbol al curajului eroilor, al evlaviei și al nobleței; iar Sita va fi de acum înainte, pentru hinduși, prototipul soției ideale, care, în ciuda tuturor primejdiilor și amenințărilor, dovedește noblețe și credincioșie.",
+       "Datarea ei: în forma de astăzi epopeea e aproximativ din secolul al II-lea după Hristos, dar nucleul lucrării s-a conturat într-o perioadă mult mai îndelungată, întinzându-se probabil până în secolul al IV-lea înainte de Hristos; în ea au fost interpolate multe legende și episoade suplimentare.",
+       "Problema unei Ur-Ramayana: specialistul indian în preistorie H. D. Sankalia a cercetat îndelung epopeea și denunță în ea nu numai scenele neveridice, dar și ceea ce socotește a fi totala necunoaștere a geografiei Indiei de către autori. După el, dintr-o Ramayana originară cu geografie coerentă ar rezulta că Ceylonul nu e Ceylon, marea e doar un lac, iar podul aruncat de maimuțoiul Hanuman e o simplă podișcă între malul lacului și o insuliță locuită de o populație aborigenă închipuită, firește, ca maimuțe; principalul punct de sprijin al localizării ar fi că arborii epopeii cresc doar în partea de nord a podișului Deccan, foarte departe de Ceylon.",
+       "Literatura Purana: după tradiția indiană, a fost compusă de legendarul Vyasa, socotit de altfel și autorul Mahabharatei. Cu toate acestea, lucrările provin din cercuri literare diferite, apărând probabil între secolele IV și XIV după Hristos.",
+       "Câte sunt: listele tradiționale înșiră optsprezece Purana diferite, dar în realitate numărul lor e cu mult mai mare. Între cele mai vechi sunt Vishnu-Purana și Șiva-Purana, dar cea mai însemnată rămâne Bhagavata-Purana, din secolul al X-lea, pe care teologii vishnuiți o așază alături de Upanișade și de Bhagavadgita.",
+       "Ce cuprind: un material informativ foarte bogat, tratând o așa de mare varietate de probleme încât pot fi numite adevărate enciclopedii. Se ocupă de creație, de genealogia zeilor și a sfinților, de istoria diferitelor dinastii regale, și cuprind capitole dedicate unor doctrine filosofice și capitole privind probleme juridice, de cult, astrologie și magie.",
+       "Cât de mult se deosebesc între ele: foarte mult în privința concepțiilor religioase, în sensul că multe dintre ele au un caracter sectar, fiind manuale sacre ale diferitelor direcții religioase.",
+       "Agama și Tantra: o grupă de lucrări în care elementul sectar e mult mai apăsat prezent decât în Purana. Sunt privite exclusiv ca scrieri sacre închinate diferitelor direcții religioase, vishnuite, șivaite și șaktite, și cuprind rituri și ceremonii legate de cultul templelor și al statuilor, de ceremoniile de consacrare și de magie.",
+       "Ce se mai numără între izvoarele hinduiste: multe lucrări literare din perioada clasică, care tratează teme mitologice. În anumite cercuri se bucură de mare renume vasta poezie religioasă și imnurile, mai cu seamă din perioada Evului Mediu.",
+       "Gitagovinda lui Jayadeva, din secolul al XII-lea, remarcată anume: o colecție de cântări religioase care arată relația de iubire dintre zeul Krishna și soția sa Radha. Relația e înțeleasă simbolic ca o imagine a relației de iubire dintre oameni și zei.",
+       "În ce limbi e scrisă literatura sacră: toate lucrările amintite au fost scrise în sanscrită, dar mai există și o literatură religioasă foarte însemnată redactată în alte limbi indiene, între care tamil, hindi, bengali și marathi."
+      ],
+      "extra": [
+       "Sursa: Nicolae Achimescu, India. Religie și filosofie, capitolul III, secțiunea 2, Literatura sacră, paginile 92–97.",
+       "Comparația dintre sruti-smriti și Scriptură-Tradiție e făcută de manualul însuși, deci o poți folosi liniștit la examen. Dar adaugă și limita ei, ca să arăți că nu o iei mecanic: Sfânta Tradiție nu e un corpus de scrieri inferioare care completează Scriptura, ci însăși viața Bisericii în Duhul Sfânt, din care și Scriptura s-a născut. Iar la noi nu există o Scriptură rezervată unei clase, pe când sruti era rezervată exclusiv bărbaților din cele trei clase superioare ariene.",
+       "Observația despre accesibilitate e cheia pentru a înțelege de ce Bhagavadgita a biruit Vedele în viața religioasă: textul cel mai citit al hinduismului e cel pe care îl putea asculta oricine, inclusiv femeile și șudra, și care spune limpede că și măturătorul de stradă poate fi ascet în lume. E același mecanism care face ca în orice religie textul popular să cântărească mai mult decât cel canonic greu accesibil."
+      ],
+      "termeni": [
+       [
+        "sruti",
+        "„Revelația”: cele patru Vede, Brahmana, Aranyaka și Upanișadele."
+       ],
+       [
+        "smriti",
+        "„Tradiția”: Sutrele, Dharmasastra, epopeile, Purana."
+       ],
+       [
+        "Dharmasastra",
+        "Lucrări de drept religios și civil, continuare a Dharma-sutra."
+       ],
+       [
+        "Manusmriti",
+        "„Codul Legii lui Manu”, secolul al II-lea după Hristos."
+       ],
+       [
+        "Mahabharata",
+        "Epopeea de 200.000 de versuri despre conflictul Kaurava-Pandava."
+       ],
+       [
+        "Bhagavadgita",
+        "„Cântecul Celui Prea Fericit”, predica lui Krishna lui Arjuna; Biblia hinduismului."
+       ],
+       [
+        "sva-dharma",
+        "„Legea proprie”, ce impun nașterea, vârsta și sexul."
+       ],
+       [
+        "prasada",
+        "„Harul” divinității, la care poate ajunge orice hindus."
+       ],
+       [
+        "Ramayana",
+        "Epopeea de 48.000 de versuri despre Rama și Sita."
+       ],
+       [
+        "Purana",
+        "Enciclopedii mitologice, optsprezece în listele tradiționale."
+       ],
+       [
+        "Agama și Tantra",
+        "Scrieri sacre sectare, cu rituri de templu, consacrare și magie."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care este deosebirea dintre sruti și smriti?",
+        "Sruti, „revelația”, cuprinde cele patru Samhita, adică Vedele, Brahmana, Aranyaka și Upanișadele, socotite și în hinduism revelație divină, cu caracter fundamental și autoritar; dintre cele peste două sute de Upanișade, paisprezece sunt socotite de origine vedică. Smriti, „tradiția”, se bucură de aceeași autoritate, atât timp cât converge doctrinar cu literatura revelată, fiindcă nu face altceva decât să completeze și să adâncească sruti, cum în creștinism Sfânta Tradiție completează Sfânta Scriptură. Practic însă smriti capătă o pondere deosebită în hinduism, odată cu noile divinități și ritualuri. Și, hotărâtor: smriti era accesibilă tuturor, femeilor și castei șudra inclusiv, pe când sruti era rezervată exclusiv bărbaților din cele trei clase superioare ariene."
+       ],
+       [
+        "Ce sunt lucrările Dharmasastra?",
+        "O continuare directă a Dharma-sutra, care se ocupă de probleme de drept religios și civil, și sunt de o însemnătate foarte mare pentru viața religioasă. Cele mai importante sunt Manavadharma-sastra sau Manusmriti, Codul Legii lui Manu, redactat probabil în secolul al II-lea după Hristos, și Yajnavalkyasmriti, din jurul anului 300. În ele sunt tratate creația, reîncarnarea, îndatoririle religioase și sociale ale claselor, îndatoririle regelui, probleme juridice și de politică, iar prin structură amintesc de literatura vedică."
+       ],
+       [
+        "Prezintă Mahabharata și Bhagavadgita.",
+        "Mahabharata e o epopee de 200.000 de versuri, al cărei punct central e conflictul dintre două ramuri ale aceluiași neam, Kaurava și Pandava, cu relatări despre zei și eroi și episoade instructive interpolate; a apărut probabil între secolele IV înainte și IV după Hristos, iar încercarea de a reconstitui o Ur-Mahabharata e socotită ireală. Bhagavadgita, „Cântecul Celui Prea Fericit”, e capitolul interpolat în cartea a VI-a a epopeii, un poem filosofic înfățișat ca predica vizitiului către războinicul Arjuna înainte de marea bătălie; vizitiul e Krishna însuși. Ea propune o cale nouă: jertfa de sine prin împlinirea dezinteresată a sva-dharma, legea proprie dată de naștere, vârstă și sex, și, trecând peste caste, oferă oricui, de la rege la măturătorul de stradă, statutul de ascet în lume și harul, prasada. De aceea e numită Biblia hinduismului sau Evanghelia lui Krishna."
+       ],
+       [
+        "Prezintă Ramayana.",
+        "Epopee de vreo 48.000 de versuri, cu eroul divin Rama, care trebuie să biruiască multe lupte și exerciții grele ca să-și elibereze soția Sita, răpită de regele demonilor Ravana și ținută în palatul de pe insula Lanka, identificată cu Ceylon. Sprijinit de Sugriva, regele maimuțelor, și de armata lui, Rama izbutește. Astfel Rama devine prototipul regelui ideal, simbol al curajului, evlaviei și nobleței, iar Sita prototipul soției ideale, care dovedește noblețe și credincioșie în ciuda primejdiilor. În forma de astăzi e din secolul al II-lea după Hristos, dar nucleul merge probabil până în secolul al IV-lea înainte de Hristos."
+       ],
+       [
+        "Ce sunt Purana, Agama și Tantra?",
+        "Purana sunt atribuite de tradiție legendarului Vyasa, socotit și autorul Mahabharatei, dar provin din cercuri literare diferite și au apărut probabil între secolele IV și XIV. Listele tradiționale înșiră optsprezece, dar sunt mult mai multe; între cele mai vechi, Vishnu-Purana și Șiva-Purana, iar cea mai însemnată e Bhagavata-Purana din secolul al X-lea, pusă de teologii vishnuiți alături de Upanișade și de Bhagavadgita. Sunt adevărate enciclopedii: creația, genealogia zeilor și a sfinților, istoria dinastiilor, doctrine filosofice, probleme juridice, de cult, astrologie și magie, multe având caracter sectar. Agama și Tantra sunt o grupă în care elementul sectar e mai apăsat: scrieri sacre vishnuite, șivaite și șaktite, cu rituri de templu și de statui, ceremonii de consacrare și magie."
+       ]
+      ],
+      "test": [
+       [
+        "Bhagavadgita este, de fapt:",
+        [
+         "o Upanișadă",
+         "un capitol interpolat în Mahabharata",
+         "o Purana"
+        ],
+        1
+       ],
+       [
+        "Scrierile sruti erau rezervate:",
+        [
+         "tuturor",
+         "bărbaților din cele trei clase superioare ariene",
+         "brahmanilor"
+        ],
+        1
+       ],
+       [
+        "Vizitiul care îi vorbește lui Arjuna este:",
+        [
+         "Rama",
+         "Krishna",
+         "Vyasa"
+        ],
+        1
+       ],
+       [
+        "Soția lui Rama, prototipul soției ideale, este:",
+        [
+         "Radha",
+         "Sita",
+         "Sugriva"
+        ],
+        1
+       ],
+       [
+        "Cea mai însemnată dintre Purana este:",
+        [
+         "Vishnu-Purana",
+         "Bhagavata-Purana",
+         "Șiva-Purana"
+        ],
+        1
+       ],
+       [
+        "Gitagovinda lui Jayadeva cântă iubirea dintre:",
+        [
+         "Rama și Sita",
+         "Krishna și Radha",
+         "Arjuna și Krishna"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "31. Panteonul hinduist: divinitățile masculine",
+      "intro": "Zeii hinduismului nu sunt zeii Vedelor, deși le purtă numele. Varuna, Indra, Agni și Soma rămân, dar nu mai sunt figuri centrale, iar doi zei care în Vede aveau un rol inferior, Vishnu și Șiva, ajung cele mai proeminente figuri ale panteonului indian. Modulul dă triada Vishnu, Șiva și Brahma, cu cele zece avataruri ale lui Vishnu.",
+      "retine": "În hinduism zeii se aseamănă în multe privințe oamenilor: locuiesc pe muntele Meru și sunt mai puternici decât pământenii, dar nu-i pot apăra pe oameni de ciclul reîncarnărilor, fiindcă și ei se supun legii neîndurătoare a karmei. Când faptele lor bune s-au consumat, și ei trebuie să se reîncarneze după merite.",
+      "ob": [
+       "să arăți ce se schimbă în panteon și în relația zeu-om la trecerea de la vedism la hinduism",
+       "să prezinți pe Vishnu, cu funcțiile și însemnătatea lui socială",
+       "să dai cele zece avataruri ale lui Vishnu",
+       "să prezinți pe Șiva ca zeu al contrariilor și pe Brahma"
+      ],
+      "puncte": [
+       "Câți zei: numărul ființelor divine e extraordinar de mare. Mahabharata amintește de 33.333, de fapt o extindere a numărului de 33 de divinități vedice, la care se adaugă cei 88.000 de Gandharvas, spirite rele ale soților abia căsătoriți și implorate de aceștia să se depărteze de soțiile proaspăt căsătorite. Șivaiții din sudul Indiei numără chiar 1.100.000 de divinități și demoni.",
+       "Cum sunt închipuite: ca ființe divine juvenile, care se bucură doar de o nemurire, amrita, relativă, întinsă pe parcursul unei singure perioade cosmice.",
+       "Ce se păstrează din vedism: multe dintre divinitățile însemnate ale perioadei vedice, Varuna, Indra, Agni, Soma, dar acestea nu mai sunt nici pe departe figuri centrale. Excepție fac doar doi zei care în perioada Vedelor jucau un rol inferior, Vishnu și Șiva, care de această dată apar drept cele mai proeminente figuri ale panteonului indian.",
+       "Ce se schimbă în relația dintre zei și oameni: în hinduism zeii se aseamănă în multe privințe oamenilor. Cei ce își au sălașul pe legendarul munte Meru și duc o viață minunată în palatele lor cerești sunt mai puternici decât pământenii, dar nu au putința, de pildă, să-i apere pe oameni de ciclul reîncarnărilor.",
+       "De ce: inclusiv zeii trebuie să se supună legii neîndurătoare a karmei. Atunci când faptele lor bune s-au consumat, ei trebuie să se reîncarneze necondiționat după meritele lor. Uneori zeii atât de puternici trebuie să se întoarcă pe pământ, unde ca oameni îi vor sprijini pe adepții lor în lupta împotriva adversarilor și a forțelor malefice.",
+       "Ce loc are cultul: cinstirea templelor și a statuilor zeilor ține un loc central. Credinciosul hindus are putința de a intra zilnic în atingere cu zeul său, mai ales atunci când își înalță rugăciunea către el, în templu, în fața statuii aflate acolo.",
+       "Cât de variat e panteonul: alături de divinități masculine impunătoare apar nenumărate divinități feminine, ființe și forțe supranaturale, forme de zoolatrie, de fitolatrie, un cult precumpănitor al vacii sacre.",
+       "Vishnu, cea mai însemnată divinitate, deși în panteonul vedic avea un rol absolut minor: dacă în Rigveda apare ca ajutor al lui Indra, în hinduism el preia până la un anumit grad funcția lui Indra, apărând pe oameni și pe zei de demoni și de forțele malefice.",
+       "Ce devine prin lucrarea lui apărătoare: un fel de prototip pentru regele ceresc, aceeași ipostază în care odinioară, în perioada vedică, se găsea Indra. Funcția lui primordială face din el un fel de Atotțiitor, fiindcă e garantul ordinii universale. În literatura brahmanică e identificat, ca și Prajapati, cu sacrificiul, iar mai târziu chiar preia mai multe funcții ale lui Prajapati.",
+       "Ce simbolizează din punct de vedere social: armonia ideală a cuplului preot-sacrificant sau brahman-rege. Ca atare, arată atât supremația duhovnicească a brahmanilor, cât și ordinea cosmică, dharma, garant al stabilității sociale și al bunăstării.",
+       "Cum se vede asta în statui: simbioza puterii duhovnicești și a celei lumești și trecătoare în persoana zeului e arătată de statuetele împodobite ale lui Vishnu, în sudul Indiei, care îl înfățișează purtând, în afara atributelor sale tradiționale, scoica și discul, tiara și însemnele regatului.",
+       "Ce urmează de aici: Vishnu e precumpănitor o divinitate a castelor superioare ariene. E o divinitate „pură”, căreia adepții îi aduc în temple doar ofrande vegetale.",
+       "Vishnu ca Absolut: alteori e identificat cu Absolutul impersonal, cu principiul suprem numit Brahman. Pentru adepții lui e zeul universal: e sinele lăuntric al tuturor ființelor, e însăși cunoașterea în sine a celor ce cunosc, e începutul creației, actul și sfârșitul ei, esența oricărei vieți, și nimic nu poate apărea sau ființa în afara lui.",
+       "Cum e descris mai departe: e stăpânul tuturor ființelor și, deși rămâne pentru totdeauna nenăscut și nemuritor, se renaște necontenit prin propria forță de creație. E zeul care se creează pe sine însuși atunci când ordinea cosmică și individuală sunt nesocotite.",
+       "De ce renaște ciclic: pentru a apăra pe cei buni și a nimici pe cei răi, pentru a restaura ordinea juridică și cosmică încălcată. Atributul acesta e în bună potrivire cu trăsăturile lui din perioada vedică: e gata oricând să intervină ca, prin lucrarea lui rânduitoare, să apere forțele bune ale universului și să scape lumea de la autonimicire.",
+       "De ce se bucură astăzi de cea mai mare cinstire din partea a milioane de credincioși din toate părțile Indiei: în principal fiindcă multe divinități și ființe divine locale, cu un colorit foarte variat, s-au contopit sau au fost asimilate de această divinitate masculină.",
+       "Avatara, doctrina despre reîncarnările lui Vishnu, deosebit de însemnată pentru hinduism: se întemeiază pe faptul că Vishnu e, prin excelență, un zeu care veghează continuitatea lumii și bunăstarea ei, reactualizarea ordinii cosmice demonizate și uzate periodic.",
+       "De ce recurge la ele: ca să apere lumea și pe oameni, ca să nimicească procesul de degradare ciclică a tot ce există, Vishnu recurge de bunăvoie la asemenea avataruri, adică reîncarnări periodice sub chipul unor oameni sau animale.",
+       "Ce înseamnă pentru credincioși: avatarurile devin pentru adepții lui adevărate idealuri existențiale. Încercând să atingă idealul divin, credinciosul vishnuit se apropie mai mult de zeul său și devine cumva el însuși un fel de întrupare a zeului.",
+       "Câte sunt: există numeroase avataruri, dar cele mai însemnate sunt zece, așa cum apar în clasificările puranice.",
+       "Întâiul, ca „pește”, matsya: Vishnu îl scapă pe părintele primordial, Manu, în urma unei mari inundații.",
+       "Al doilea, ca „broască țestoasă”, kurma: vine în ajutorul zeilor ca să-și recupereze comorile divine pierdute în ocean în urma inundațiilor.",
+       "Al treilea, ca „porc mistreț”, varaha: izbutește să-l biruie pe demonul Hiranyaksha, care scufundase pământul pe fundul oceanului, și să-l aducă din nou la suprafață.",
+       "Al patrulea, ca „om-leu”, narasimha: ucide pe fratele demonului Hiranyaksha, care îi teroriza zi și noapte pe zei și pe oameni.",
+       "Al cincilea, ca „pitic”, vamana: recucerește întreaga lume, alcătuită din cer, pământ și lumea subterană, care fuseseră luate în stăpânire de demonul Bali în urma unor exerciții ascetice.",
+       "Al șaselea, ca fiu al brahmanului Jamadagni, parasurama: îi eliberează pe brahmani de sub jugul tiranic al regelui Kartavirya.",
+       "Al șaptelea și întâiul dintre cele mai însemnate, ca Rama: eroul marii epopei Ramayana, întrupat cu scopul de a elibera lumea de sub tutela monstruosului rege al demonilor, Ravana.",
+       "Cum se povestește nașterea lui în Ramayana: regele Dasaratha nu avea copii, de aceea a recurs la un fastuos sacrificiu al calului. Vishnu s-a arătat în focul jertfei și i-a dat regelui o cupă al cărei conținut regele avea să-l dea spre băut celor trei soții ale sale; întâia a primit jumătate, iar celelalte două restul. Astfel întâia regină l-a născut pe Rama, a doua a născut doi copii, iar ultima încă unul; ființa divină a lui Vishnu era în toți cei patru fii, dar mai ales în Rama, întâiul-născut.",
+       "De ce trebuia să se întrupeze ca om: la cererea zeilor, fiindcă puternicul rege al demonilor Ravana putea fi biruit doar de un om înzestrat cu puteri supranaturale.",
+       "Ce se vede din stratificarea textului: în părțile mai vechi din Ramayana Rama are atribute divine, dar abia în părțile mai târzii e înfățișat ca întrupare a lui Vishnu. Deci la început Rama nu era altceva decât un erou, un luptător ideal, ale cărui fapte de vitejie s-au contopit mai târziu cu diferite elemente mistice; în izvoarele de după, el apare ca un avatar desăvârșit al zeului.",
+       "Al optulea și cel mai însemnat dintre toate, Krishna, „cel negru”: figura lui se profilează de foarte timpuriu în literatura indiană. Într-una dintre cele mai vechi Upanișade se vorbește despre Krishna, fiul lui Devaki, iar literatura budistă face și ea referiri la un Krishna care seamănă într-un fel celui din hinduism.",
+       "Krishna în Mahabharata: apare ca principe al neamului Yadava, înrudit cu populația Pandava. Înaintea războiului dintre Kaurava și Pandava încearcă fără izbândă să împace părțile, iar pe parcursul războiului se dovedește un adevărat erou, vizitiu și îndrumător al lui Arjuna.",
+       "Sfârșitul lui: după război se întoarce în orașul său de scaun, Dvaraka, unde va fi întâmpinat cu multă împotrivire și va avea parte de multe nenorociri, între care uciderea propriului fiu, Pradyumna, în fața ochilor săi. Deznădăjduit peste măsură, zeul se retrage într-o pădure din apropierea capitalei, unde vânătorul Jaras, „bătrân”, trage asupra lui, luându-l drept un vânat oarecare; murind, ajunge în cer, unde e primit de zei.",
+       "Cum e prezentat în texte: câteva pasaje din Mahabharata îl arată ca propovăduitor religios și învățător, de pildă în Bhagavadgita, iar în alte locuri e identificat cu Vishnu. Abia în literatura puranică apare conturată figura lui clasică.",
+       "Krishna istoric: există multe indicii. E foarte probabil ca la început să fi fost un erou și războinic popular, din una dintre ramurile neamului din părțile nord-vestice ale Indiei.",
+       "Ce arată că e o împletire de două figuri: relatările despre copilăria lui Krishna în compania păstorilor și situațiile erotice legate de acele împrejurări par a avea o cu totul altă origine decât miturile despre eroul Krishna. S-ar putea presupune o simbioză între un zeu primordial al păstorilor sau al fertilității și zeul Krishna.",
+       "Ce au făcut poeții din asta: aventurile lui erotice i-au inspirat și i-au îmboldit la o literatură deosebit de romantică, iar în literatura religioasă iubirea lui Krishna față de păstoriță simbolizează dragostea divină față de oameni.",
+       "Al nouălea avatar, Buddha: reîncarnarea lui Vishnu ca Buddha arată vădit strădaniile teologilor vishnuiți de a asimila elemente eterodoxe în sistemul lor.",
+       "Cele două explicații date de cercetători: după cei mai mulți, scopul acestei reîncarnări a fost dorința lui Vishnu de a-i atrage pe oamenii răi spre contestarea Vedelor, a ordinii sociale brahmanice și a zeilor, lucru care ar fi dus la nimicirea acelor oameni; alți cercetători socotesc, dimpotrivă, că Vishnu s-a întrupat ca Buddha ca să stârpească practica jertfelor de animale, atât de dese în brahmanism și în hinduism și atât de contestate de budism.",
+       "Când s-au petrecut: cele mai multe în erele anterioare, iar cea sub chipul lui Buddha la începutul erei actuale, kali.",
+       "Al zecelea, Kalkin, care nu s-a petrecut încă: după concepția vishnuită, se va face la sfârșitul epocii Kali. Așa cum spune tradiția literară, zeul va apărea călare pe un cal alb, purtând în mână o sabie înflăcărată; venind pe pământ, îi va pedepsi pe cei răi și îi va răsplăti pe cei buni, iar venirea lui vestește începutul unei ere noi și mai bune decât cele de dinainte.",
+       "Observația pe care o face manualul: multe elemente din acest mit amintesc de Apocalipsa Sfântului Evanghelist Ioan, Apocalipsa 19, 11–15, nefiind exclusă chiar o înrâurire creștină în această privință.",
+       "Șiva, cel mai însemnat zeu alături de Vishnu: nu e decât o dezvoltare de mai târziu a atât de temutului zeu Rudra din perioada vedică. Șiva hinduist e polivalent față de Rudra, iar după ce cultul lui s-a răspândit în întreaga Indie, întâlnirea cu divinitățile locale și cu alte forme de cult a dus la această polivalență, multe divinități locale fiind asimilate de el.",
+       "De când e socotit principiu suprem: e sigur că au existat mișcări religioase încă de pe la începutul erei creștine care îl priveau așa. În Upanișadele mai vechi apare ca creator suprem, ca Eul universal, iar în părțile cele mai vechi din literatura epică ține în multe mituri o poziție deosebită, dar profilul lui nu era încă deplin conturat; aceasta se face abia în capitolele mai târzii din Mahabharata.",
+       "Cum s-a schimbat numele: în literatura vedică mai veche, Șiva, „cel prietenos”, „cel binevoitor”, era doar un predicat, nu un nume propriu. În perioada postvedică Șiva a devenit denumirea de predilecție pentru acest zeu, numele Rudra fiind folosit tot mai rar.",
+       "De ce „prietenos” nu-l descrie: atributul acesta reflectă doar în parte esența unui zeu atât de polivalent. În ființa lui, Șiva se conturează ca un zeu al contrariilor: e deodată demonic și divin, aducător de groază și blând, nimicește și totodată zidește, pricinuiește moarte și e totodată izvorul vieții.",
+       "Latura lui negativă: e înfățișat locuind în regiunile muntoase din nord, de neajuns din pricina junglei, iar locurile de bătălie și de ardere a trupurilor sunt locurile lui preferate. Fiii lui sunt mânia, teama și boala; el e Mahakala, adică timpul ca principiu distructiv, moartea personificată.",
+       "Cum e reprezentat: din pricina caracterului lui de zeu al nimicirii, în forme înspăimântătoare, cu trei ochi, cu trupul înfășurat de șerpi, cu cranii în jurul gâtului.",
+       "Cum se opune lui Vishnu, și aici e formularea cea mai fină a secțiunii: punct cu punct, nu doar precum răul binelui sau diabolicul divinului, ci așa cum principiul lipsei de măsură se opune măsurii. Dacă Vishnu naște ordine, curăție și armonie, Șiva apare ca un zeu sălbatic prin excelență, care dispretuiește orice deosebire și orice ierarhie socială.",
+       "Cealaltă față a lui: zeu al tuturor exceselor, e totodată ascetul aproape gol, mânjit cu cenușă, yoginul retras în pustietatea muntelui Kailasa ca să mediteze vreme de mii de ani.",
+       "Cine îl cinstește: atât oameni din castele inferioare, cât și din cele superioare, de pildă brahmanii din Cașmir; și e cinstit și de asceți, cărora le e model, atât prin asprimea ascezei lui, tapas, cât și prin dispretuirea totală a oricăror convenții sociale.",
+       "Brahma: o personificare a principiului impersonal Brahman, principiul suprem al existenței, Absolutul.",
+       "De ce a fost nevoie de el: noțiunea Brahman era accesibilă doar unui cerc restrâns de intelectuali, în vreme ce poporul de rând tânjea după ceva mai concret, pe înțelesul lui. De aceea s-a recurs la prefacerea acelui Brahman abstract din Upanișade într-un zeu personal, trecându-se asupra lui trăsăturile din miturile cosmogonice în centrul cărora se aflau Prajapati și Hiranyagarbha.",
+       "Ce s-a întâmplat cu el mai târziu: în hinduismul de mai târziu Brahma se mai bucură doar teoretic de vreo cinstire; nu mai e un zeu activ, cinstit de prea mulți credincioși, cum e cazul lui Vishnu și al lui Șiva. În perioada de început a hinduismului popularitatea lui era însă mult mai mare, iar prezența lui în literatura budistă arată că multe secole înainte de Hristos era foarte cunoscut în cercuri largi de credincioși.",
+       "Brahma în Mahabharata: apare ca creator, se naște dintr-un ou cosmic sau din apele primordiale și e identificat cu Prajapati. În părțile mai vechi apare uneori ca zeu suprem, iar în cele mai târzii se așază ierarhic după Vishnu.",
+       "Ce atribute are în lucrările epice: în afară de calitatea de creator, are misiunea de a rândui ordinea cosmică și e autorul noțiunilor atât de fundamentale precum legea, pedeapsa, moartea și nimicirea lumii. Nu locuiește împreună cu ceilalți zei, ci are propriul său cer.",
+       "Cum e privit: ca părinte atoateștiutor, sfătuitor și îndrumător al zeilor și demonilor aflați în primejdie. Literatura mai târzie îl socotește îndrumătorul suprem și un zeu creator, care recreează întreg universul la începutul fiecărei noi perioade cosmice, la rugămintea zeilor Vishnu și Șiva.",
+       "Indra în hinduism: în literatura postvedică e o figură des invocată, însă mai târziu își pierde mult din însemnătate. În literatura epică sarcina lui e să asigure ploaia, pentru fertilitatea pământului, curcubeul fiind arcul său; e călăuza zeilor și stăpânul cerurilor inferioare, patala."
+      ],
+      "extra": [
+       "Sursa: Nicolae Achimescu, India. Religie și filosofie, capitolul III, secțiunile 3 și 3.1, Divinități și semnificații. Divinități masculine, paginile 97–106.",
+       "Despre al zecelea avatar, Kalkin, manualul însuși observă asemănarea cu Apocalipsa 19, 11–15, călărețul pe cal alb, și nu exclude o înrâurire creștină. Dacă folosești observația la examen, formulează-o așa cum o formulează și cartea, ca posibilitate, nu ca fapt dovedit; și adaugă deosebirea: la Ioan, Cel ce vine pe cal alb e Cuvântul lui Dumnezeu, Cel ce a fost junghiat și a înviat o dată pentru totdeauna, nu a zecea întrupare dintr-un șir care se repetă la fiecare ciclu cosmic.",
+       "Reîncarnarea lui Vishnu ca Buddha e cel mai bun exemplu, din toată cartea, pentru felul în care hinduismul își asimilează adversarii în loc să-i combată: budismul nu e respins, e înghițit, făcut un avatar al propriului zeu. Reține și cele două explicații contrare date de cercetători, fiindcă arată cât de ambiguă e asimilarea.",
+       "Formula care merită învățată pe de rost, fiindcă e cea mai precisă deosebire dintre cei doi mari zei: Șiva se opune lui Vishnu nu ca răul binelui, ci așa cum principiul lipsei de măsură se opune măsurii."
+      ],
+      "termeni": [
+       [
+        "Meru",
+        "Muntele legendar pe care își au sălașul zeii."
+       ],
+       [
+        "avatara",
+        "Reîncarnările periodice ale lui Vishnu, sub chip de om sau de animal."
+       ],
+       [
+        "matsya, kurma, varaha, narasimha, vamana",
+        "Primele cinci avataruri: peștele, broasca țestoasă, mistrețul, omul-leu, piticul."
+       ],
+       [
+        "parasurama",
+        "Al șaselea avatar, fiul brahmanului Jamadagni."
+       ],
+       [
+        "Kalkin",
+        "Al zecelea avatar, încă neîmplinit: călărețul pe cal alb de la sfârșitul epocii Kali."
+       ],
+       [
+        "Mahakala",
+        "Nume al lui Șiva: timpul ca principiu distructiv, moartea personificată."
+       ],
+       [
+        "Kailasa",
+        "Muntele în pustietatea căruia Șiva meditează ca yogin, mii de ani."
+       ],
+       [
+        "patala",
+        "Cerurile inferioare, stăpânite de Indra."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce se schimbă în panteon la trecerea de la vedism la hinduism?",
+        "Numărul ființelor divine e uriaș, Mahabharata amintind 33.333, o extindere a celor 33 vedice, plus 88.000 de Gandharvas, iar șivaiții din sud numără 1.100.000 de divinități și demoni; toate sunt închipuite ca ființe juvenile, cu o nemurire relativă, întinsă pe o singură perioadă cosmică. Divinitățile vedice însemnate, Varuna, Indra, Agni, Soma, rămân, dar nu mai sunt centrale; excepție fac Vishnu și Șiva, cu rol inferior în Vede, acum cele mai proeminente. Se schimbă și relația cu oamenii: zeii se aseamănă oamenilor, sunt mai puternici, dar nu-i pot apăra de reîncarnare, fiindcă și ei se supun karmei și, consumându-și faptele bune, se reîncarnează după merite. Iar cinstirea templelor și a statuilor devine centrală."
+       ],
+       [
+        "Prezintă pe Vishnu.",
+        "În Rigveda e ajutor al lui Indra, în hinduism preia în parte funcția lui, apărând pe oameni și pe zei de demoni, devenind prototip al regelui ceresc și un fel de Atotțiitor, garant al ordinii universale; în literatura brahmanică e identificat, ca Prajapati, cu sacrificiul. Social, simbolizează armonia cuplului brahman-rege, arătând supremația duhovnicească a brahmanilor și ordinea cosmică, dharma, de unde statuetele din sudul Indiei care îl arată cu scoica și discul, dar și cu tiara și însemnele regatului; e divinitatea castelor superioare ariene, divinitate „pură”, căreia se aduc doar ofrande vegetale. Alteori e identificat cu Brahman: sinele lăuntric al tuturor ființelor, începutul, actul și sfârșitul creației. Renaște ciclic pentru a apăra pe cei buni și a restaura ordinea, iar cinstirea lui de milioane de credincioși se explică prin asimilarea multor divinități locale."
+       ],
+       [
+        "Care sunt cele zece avataruri ale lui Vishnu?",
+        "Peștele, matsya, care scapă pe Manu din potop; broasca țestoasă, kurma, care ajută zeii să-și scoată comorile din ocean; mistrețul, varaha, care biruie demonul Hiranyaksha și ridică pământul din adâncul oceanului; omul-leu, narasimha, care ucide fratele acelui demon; piticul, vamana, care recucerește cerul, pământul și lumea subterană de la demonul Bali; parasurama, fiul brahmanului Jamadagni, care eliberează brahmanii de tirania regelui Kartavirya; Rama, eroul Ramayanei, întrupat la cererea zeilor fiindcă Ravana putea fi biruit doar de un om cu puteri supranaturale; Krishna, cel mai însemnat; Buddha, prin care teologii vishnuiți asimilează elemente eterodoxe; și Kalkin, încă neîmplinit, călărețul pe cal alb cu sabie înflăcărată, care va veni la sfârșitul epocii Kali."
+       ],
+       [
+        "Prezintă pe Krishna.",
+        "Al optulea și cel mai însemnat avatar, „cel negru”. Apare timpuriu: într-una dintre cele mai vechi Upanișade, ca fiul lui Devaki, și în literatura budistă. În Mahabharata e principe al neamului Yadava, înrudit cu Pandava, încearcă zadarnic să împace părțile, apoi e erou, vizitiu și îndrumător al lui Arjuna. După război se întoarce la Dvaraka, unde are parte de împotrivire și de nenorociri, între care uciderea fiului său Pradyumna în fața ochilor; retras într-o pădure, e împușcat de vânătorul Jaras care îl ia drept vânat, și ajunge în cer. Unele pasaje îl arată ca învățător, altele îl identifică cu Vishnu, iar figura clasică apare abia în Purana. Probabil a fost la început un erou popular, iar povestirile despre copilăria lui între păstori și scenele erotice par a veni dintr-o simbioză cu un zeu al păstorilor sau al fertilității; în literatura religioasă iubirea lui pentru păstoriță simbolizează dragostea divină față de oameni."
+       ],
+       [
+        "Prezintă pe Șiva și pe Brahma.",
+        "Șiva nu e decât dezvoltarea de mai târziu a lui Rudra, dar polivalent, fiindcă a asimilat multe divinități locale; în literatura vedică „Șiva”, cel binevoitor, era doar un predicat, iar în perioada postvedică devine numele. E zeul contrariilor: deodată demonic și divin, aducător de groază și blând, nimicitor și ziditor, pricinuitor de moarte și izvor al vieții. Locuiește în munții de nord, iubește locurile de bătălie și de ardere a morților, are ca fii mânia, teama și boala, e Mahakala, moartea personificată, și e înfățișat cu trei ochi, înfășurat de șerpi, cu cranii la gât. Se opune lui Vishnu nu ca răul binelui, ci cum lipsa de măsură se opune măsurii, dispretuind orice ierarhie socială; dar e totodată ascetul gol, mânjit cu cenușă, yoginul de pe Kailasa. Brahma e personificarea lui Brahman, făcută pentru poporul de rând, identificat cu Prajapati, creator și rânduitor al ordinii cosmice, cu cerul său propriu, dar în hinduismul de mai târziu cinstit doar teoretic."
+       ]
+      ],
+      "test": [
+       [
+        "Numărul divinităților amintit în Mahabharata este:",
+        [
+         "33",
+         "33.333",
+         "1.100.000"
+        ],
+        1
+       ],
+       [
+        "Zeii hinduismului, față de karma:",
+        [
+         "sunt scutiți de ea",
+         "trebuie și ei să se supună ei",
+         "o stăpânesc"
+        ],
+        1
+       ],
+       [
+        "Al zecelea avatar al lui Vishnu, încă neîmplinit, este:",
+        [
+         "Buddha",
+         "Kalkin",
+         "Rama"
+        ],
+        1
+       ],
+       [
+        "Șiva este o dezvoltare a zeului vedic:",
+        [
+         "Varuna",
+         "Rudra",
+         "Indra"
+        ],
+        1
+       ],
+       [
+        "Mahakala, nume al lui Șiva, înseamnă:",
+        [
+         "cel binevoitor",
+         "timpul ca principiu distructiv, moartea personificată",
+         "stăpânul animalelor"
+        ],
+        1
+       ],
+       [
+        "Brahma a fost făcut zeu personal fiindcă:",
+        [
+         "Vishnu a cerut-o",
+         "noțiunea Brahman era accesibilă doar unui cerc restrâns",
+         "a biruit pe demoni"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "32. Divinitățile feminine, ființele supranaturale, cultul vacii",
+      "intro": "Modulul adună partea a doua a panteonului: zeițele, de la Lakshmi, zeița fericirii, până la Kali cea neagră, cu colierul de cranii și piciorul așezat pe trupul neînsuflețit al lui Șiva; apoi ființele supranaturale, Naga, Rakshasa, Preta, Yaksha; și cultul vacii, cu argumentele lui.",
+      "retine": "Cele trei trăsături ale lui Șiva se regăsesc și la soția sa: e deodată darnică și binevoitoare, nimicitoare și creatoare, izvor de viață. De aceea are două șiruri de nume: ca zeiță blândă, Parvati, Uma, Annapurna, Gauri, Ambika; ca zeiță înfricoșătoare, Durga, „cea greu accesibilă”, și Kali, „cea neagră”. Iar a ucide o vacă era socotit păcat de moarte, fiindcă fapta era asemenea uciderii unui brahman.",
+      "ob": [
+       "să dai principalele divinități feminine, cu soții și funcțiile lor",
+       "să prezinți cele două ipostaze ale soției lui Șiva și numele fiecăreia",
+       "să dai grupele de ființe supranaturale",
+       "să arăți argumentele cultului vacii și ce rupere aduce între hinduiști și musulmani"
+      ],
+      "puncte": [
+       "De unde vin: divinitățile feminine reprezintă variante ale „Zeiței-mame” din religia preariană a Indiei, avându-și originile în cultul marii Zeițe-mame din părțile sud-vestice ale Indiei.",
+       "Cum apar de obicei: în mitologia hinduistă ca soții ale diferitelor divinități masculine; doar câteva dintre ele pot fi privite ca divinități însemnate în adevăratul sens al cuvântului.",
+       "Lakshmi sau Șri: zeița fericirii și a frumuseții, soția lui Vishnu. Radha, soția și iubita preferată a lui Krishna, Rukmini, întâia regină a lui Krishna, și Sita, soția lui Rama, sunt socotite uneori reîncarnări ale lui Lakshmi; e firesc, fiindcă Lakshmi își însoțește partenerul pe parcursul tuturor reîncarnărilor lui.",
+       "Sarasvati, soția lui Brahma: patroana elocinței, a artelor și a științei. După tradiția indiană, ea a inventat limba sanscrită și alfabetul devanagari. Chiar în literatura vedică târzie zeița era identificată cu divinitatea Vac, „cuvânt”, „limbă”, iar ca ocrotitoare a învățaților, a artiștilor și a scriitorilor era foarte cinstită în acele cercuri.",
+       "Soția lui Șiva: e numită deseori, pur și simplu, Devi, „zeița”, sau Mahadevi, „marea zeiță”. E cinstită sub mai multe nume și e o zeiță polivalentă, ca și Șiva; multe zeițe din diferite regiuni ale Indiei, cu funcții foarte variate, s-au contopit cu Mahadevi.",
+       "Ce moștenește de la Șiva: cele trei trăsături principale ale lui sunt valabile și pentru ea, fiind deodată darnică și binevoitoare, nimicitoare și creatoare, izvor de viață.",
+       "Numele ei ca zeiță blândă și darnică: Parvati, „fiica muntelui”, Uma, Annapurna, „cea bogată în alimente”, Gauri sau Ambika, „mama”.",
+       "Numele ei ca zeiță înfricoșătoare și nimicitoare: Durga, „cea greu accesibilă”, sau Kali, „cea neagră”. În principal zeița e cinstită ca Durga sau Kali, iar adepții o cinstesc prin jertfe sângeroase îngrozitoare și ritualuri orgiastice.",
+       "Cum e reprezentată Kali: ca o luptătoare însetată de sânge, îmbrăcată în negru, purtând în jurul gâtului un colier de cranii și arme în feluritele și multele sale mâini. E subordonată partenerului său, Șiva, ba chiar e reprezentată având un picior așezat pe trupul neînsuflețit al acestuia.",
+       "Cum se arată totuși autonomia ei: în denumirile de Șakti, „putere”, și Jagaddhatri, „creatoarea lumii”.",
+       "Zeițele cu atribuții tămăduitoare: Șitala, zeița care vindecă variola, cea care vindecă ciuma, și Manasa, tămăduitoare împotriva mușcăturilor de șerpi veninoși.",
+       "Naga: dragoni închipuiți ca având jumătate chip omenesc și jumătate chip de șarpe, locuind în orașul subterestru Bhogavati, unde păzesc comori prețioase.",
+       "Vidyadhara: ființe asemenea oamenilor, care au însușiri magice, astfel că se pot muta în spațiu și își pot schimba chipul după cum voiesc.",
+       "Rakshasa: o grupă de demoni înfiorători, de cele mai multe ori vrăjmași oamenilor; răpesc femei, ucid și mănâncă oameni. Cel mai cunoscut dintre ei e Ravana, regele demonilor, biruit și ucis de Rama.",
+       "Asura: în vedism alcătuiau o grupă specială de zei, iar în hinduism sunt o ceată de demoni care, după ce au fost izgoniți de zei din cer, îi hărțuiesc necontenit pe aceștia.",
+       "Bhuta, „ființele”: spirite rele, care aduc nenorociri și boli.",
+       "Preta: îi reprezintă pe cei morți, mai precis fantomele lor, aflate într-un necontenit du-te-vino în jurul caselor rudelor rămase în viață, întrucât riturile închinate lor după moarte au fost nesocotite.",
+       "Yaksha: de regulă ființe blajine, cinstite anume de populația de la sate, pe care o apără de boli. Totuși pot avea și o atitudine vrăjmașă, îmbolnăvind oamenii sau prefăcând victimele în posedați. Mai ales partenerii lor feminini, Yakshini, sunt deosebit de primejdioși.",
+       "Gandharva: divinitățile masculine cunoscute încă din perioada vedică sunt acum spirite care îi reprezintă pe anumiți muzicanți cerești.",
+       "Apsaras: partenerele lor feminine, socotite ca având trăsături foarte frumoase. Aveau și rolul de a-i amăgi pe asceții aflați în meditație; de pildă Sakuntala, eroina celebră a piesei cu același nume, scrisă de Kalidasa, e fiica lui Menaka, o Apsara care tocmai l-a amăgit pe înțeleptul Visvamitra.",
+       "Ce cinstesc hindușii din elementele primordiale: pământul, pe care sunt așezați nou-născuții și cei morți; munții, dar mai întâi misterioșii munți Himalaya, fiindcă sunt socotiți o parte a miticului munte Meru, centrul lumii; stâncile, despre care se crede că ascund puteri minunate.",
+       "Pietrele prețioase: rubinul, perlele, smaraldul, topazul, safirul și hiacintul, toate puse în legătură cu diferitele planete.",
+       "Apele: apa fluviilor sacre, dar mai ales a Gangelui, lacurile, în chip deosebit lacul Manasasarovara din Himalaya.",
+       "Focul și luna: focul, care slujește la curățirea păcatelor și la arderea morților; luna, care îi ocrotește pe nou-născuți.",
+       "Fitolatria: hinduiștii cinstesc o serie de plante, socotite ca având viață și puteri de percepție; în credința lor, sufletele celor morți își pot găsi sălaș în ele pentru o vreme. Între arbori, deosebit de cinstiți sunt copacii banyan și betelul.",
+       "Zoolatria, de o largă popularitate: animalele sunt cinstite fiindcă, prin reîncarnare, nu sunt altceva decât sălașul sufletelor semenilor noștri morți.",
+       "Care sunt animalele sacre: cel mai cinstit e vaca sacră; altele sunt calul, care are puteri curățitoare, maimuța, tigrul, elefantul, gaița, păunul, vulturul, șarpele, a cărui ucidere aduce după sine infertilitate și oftalmie, broasca țestoasă și șopârla.",
+       "Ce presupune cultul vacii: oprirea de la mâncarea cărnii de vită, lucru care creează o rupere totală între hinduiștii și musulmanii din India, știut fiind că musulmanii mănâncă cu precădere carne de bovine și ovine.",
+       "Cât de largă e oprirea: ea privește toate speciile de bovine, go, nu doar pe cele pe care le vedem la pășune sau pe străzi, adică speciile de zebu cu pielea strălucitoare, cu o cocoașă proeminentă, folosite ca animale de povară; restricția îi privește și pe bivolii de culoare închisă.",
+       "De ce expresia „cultul vacii sacre” rămâne convențională și confuză: convențională, fiindcă noțiunea de „vacă” cuprinde atât taurul, cât și femela; confuză, fiindcă acest cult, care se întinde și asupra zebului cu pielea luminoasă, lasă pe dinafară bivolii, care, din pricina culorii lor negre, își atrag probabil un simbolism malefic.",
+       "Ce e astăzi: restricția privind carnea de bovine și cultul vacii rămân în India o temă discutabilă, interpretabilă, de igienă publică, supusă unor presiuni politice și cântărită după evoluția economiei naționale indiene.",
+       "Întâiul argument al hinduiștilor: populația ariană era o populație de păstori și războinică, iar în întreaga literatură vedică cirezile de bovine sunt pomenite des ca animale de jertfă și pradă de război.",
+       "Al doilea: vaca era prețuită de arieni nu doar economic, fiindcă dădea lapte și carne, ci și ritualic, fiind punctul central al jertfei vedice.",
+       "Omologarea care contează cel mai mult: sacralizarea vacii în perioada vedică e omologată cu sacralizarea brahmanului. Ca egală a lui Aditi, egală a Pământului, vaca își aduce propria contribuție, asemenea brahmanului și regelui, la rânduirea ordinii cosmice, religioase și sociale, dharma.",
+       "Ce urmează de aici: a apăra vaca brahmanului însemna a apăra ordinea cosmică. Atharvaveda: „Pentru ei, care o revendică, vaca este o ființă divină. A-i refuza vaca ce-i revine înseamnă a-l desconsidera pe brahman.” Și în alt loc: „Zeii, o rege, nu ți-au dat să mănânci această vacă. Ferește-te să mănânci vaca brahmanului, pentru că ea nu-i de mâncare.”",
+       "Nota care explică gravitatea: populația ariană din India preface „vaca” în simbolul Logosului vedic, vac, adică în brahman; tocmai de aceea a ucide o vacă era socotit păcat de moarte, fiindcă fapta era asemenea uciderii unui brahman.",
+       "Dar iată și faptul care surprinde: în perioada vedică jertfa animală era elementul principal al cultului. Prescripțiile cultuale vedice nu cunoșteau învățătura despre ahimsa, „nonviolența”, adică oprirea de a face silă până la jertfire oricăror ființe vii, animalele inclusiv, în credința că acelea ar fi reîncarnarea, după moarte, a unor oameni.",
+       "Ce urmează: în perioada vedică jertfa nu era socotită un act de ucidere, și era chiar îngăduit mâncatul cărnii animalului jertfit ritualic. De aceea nu surprinde deloc că în această perioadă vaca se afla între cele cinci victime recomandate pentru jertfă și că brahmanii slujitori sau cel ce săvârșea jertfa aveau voie să mănânce carnea animalului jertfit.",
+       "Cum se arată cultul vacii în hinduismul de astăzi, mai cu seamă în mediile tradiționaliste, ca și în perioada vedică: prin folosirea celor „cinci produse ale vacii”, panchagavya, adică laptele, laptele acru, untul, urina și balega; obiceiul e strâns legat de curățirea și de ispășirea păcatelor.",
+       "Balega, gomaya: servind și la spoirea pereților și a dușumelelor caselor, are efecte curățitoare, lucrând spre bine asupra locului unde a fost folosită.",
+       "Gramadevata: fiecare localitate de la sat își are propriul ei zeu. Mulți dintre acești zei locali s-au contopit în timp cu marile divinități ale panteonului hindus, iar acest proces de asimilare a contribuit foarte mult la o pluridimensionare a marilor zei, astfel că feluritele populații locale din India să-i poată primi fără prea mari greutăți.",
+       "Cele trei fețe religioase ale Indiei: din punct de vedere religios, India apare când politeistă, când „panteistă”, când chiar „monoteistă”.",
+       "Cum se justifică politeismul: prin varietatea deosebit de complexă a cultelor, puja, închinate nenumăratelor divinități, legate des de un spațiu și de un grup social anume, purtând nume locale, reprezentate antropomorfic și teriomorfic, identificate uneori chiar cu forțele naturii, fluviile, focul, soarele sau luna. Și prin predilecția spiritului religios tradițional de a însufleți arborii, izvoarele, apele lacurilor, munții, stâncile, casele, cu ființe sau forțe supranaturale nevăzute.",
+       "Ce e „panteismul” hindus: perceput mai întâi ca un sentiment al prezenței sau al difuziunii universale a divinității, vibhutva, prin ființe, astfel încât aceasta să le „emane” și să le „resoarbă” etapizat. E prezent apăsat nu doar în literatura upanișadică, ci și în literatura epică devoțională hinduistă.",
+       "Cum e Absolutul upanișadic: Ființă pură, asti, dar această Ființă subzistă într-o natură duală, dvaitibhava, adică ca ființă și ca devenire a ei. Așa se face că Absolutul plenar se prezintă deodată ca Absolut explicit și neexplicit, caracterizabil și necaracterizabil, divizibil și indivizibil, aparent și neaparent, manifest și nemanifest, muritor și nemuritor.",
+       "Cum se cunoaște: cel ce-l percepe sub aspectul său imanent, apara, îl cunoaște și sub aspectul său ultim, para, transcendent. El se așază deodată în lăuntru și în afară, dar fără vreo discontinuitate, anantaram; prin urmare Absolutul e o prezență totală, indivizibilă în lucrurile divizibile.",
+       "Cum e numit: se obișnuiește să fie numit în diverse chipuri, Agni, Indra, Șiva, Brahma, în sensul că „ei îl numesc multiplu, pe el, care, în realitate, este unul”.",
+       "Cât de limpede e panteismul popular: destul de confuz. În rândul credincioșilor de rând e perceput mai degrabă ca un sentiment, o simplă senzație, nu ca un concept, și s-ar putea formula mai lesne în termeni negativi: nestabilirea unei delimitări drastice între văzut și nevăzut, între însuflețit și neînsuflețit, între om și animal sau plantă, între conștiințele omenești înseși. Hinduismul percepe un unic elan vital.",
+       "Ce a păstrat totdeauna hinduismul filosofic: conștiința limpede a naturii exclusiv aparente a acestei împărțiri a Absolutului în diferite ființe, în Sinele divine inclusiv; fiindcă pentru filosofii hinduși, dacă o atare împărțire ar fi reală, ea ar nimici unitatea și transcendența divinității. De aceea în Upanișade se subliniază că Absolutul rămâne unul, deși se manifestă cu concursul a nenumărate divinități.",
+       "Dialogul care arată asta cel mai frumos, din Brihadaranyaka-Upanișad: întrebat de Vidagdha Sakalya câți zei există, Yajnavalkya răspunde mai întâi „trei sute și trei mii trei”, apoi, la fiecare reluare a întrebării, „treizeci și trei”, „șase”, „doi”, „unul și jumătate”, iar la urmă „unul”. Întrebat cine e zeul cel unic, răspunde: „Sufletul, prana. El este Brahman.”",
+       "Ce afirmă Vedanta, adept al unui monism prin excelență: pornește de la premisa că Brahman nu e nici o cauză primă, causa causarum, nici substrat ontologic al unui univers a cărui realitate se reduce la iluzia că ar exista ceva din prezența sa în jurul nostru. Brahman, Absolutul ca atare, e acel Unul nonparticipativ, cel care exclude cu totul lumea și conștiințele finite.",
+       "Concluzia care urmează: din această perspectivă, „panteismul” hinduist poate fi omologat, în fond, unui desăvârșit a-cosmism, diametral opus pancosmismului vehiculat de alte sisteme filosofice.",
+       "Ce fel de „monoteism” are hinduismul: hindusul își îndreaptă toată cinstirea, pe rând, spre diferiți zei, uitând vremelnic de toți ceilalți, deși panteonul e atât de bogat. Practic e vorba mai degrabă de o formă de henoteism, întrucât încă din perioada vedică divinități precum Indra, Varuna, Agni erau slăvite și cinstite, rând pe rând, ca divinitate supremă.",
+       "Cum se vede astăzi: mai ales la marile sărbători anuale sau la pelerinajele închinate vreunei divinități, credincioșii își arată toată cinstirea pentru o anume zeitate, trecând cu vederea pe celelalte. Unii cercetători numesc asta un fel de „monoteism alternativ”, absolut caracteristic mentalității și experienței hinduse de viață.",
+       "Ce recunoaște credinciosul prin asta: caracterul mereu parțial sau unilateral al înseși marilor zei hinduiști. Fiecare divinitate nu e în stare, în fond, să reprezinte decât unul dintre chipurile unei divinități infinit de bogate în conținut, fiind individualizată de însușirile sale, de felul propriu de a interveni în lume, de trăsăturile mitologiei sale.",
+       "Ce nu urmează din asta: precumpănirea vremelnică a unei divinități în dauna celorlalte nu presupune nici pe departe coborârea celorlalte la rangul de pseudo-divinități, de idoli sau demoni.",
+       "Curentul sincretist: încă din perioada hinduistă timpurie se conturează ideea că marii zei ai panteonului n-ar fi altceva decât aspecte diferite ale uneia și aceleiași divinități supreme. Divinitățile se identifică una cu alta, astfel că, de pildă, credincioșii se închină lui Șiva în credința că se închină de fapt lui Vishnu, iar Krishna e asimilat lui Șiva și invers.",
+       "Ce a rezultat: apariția învățăturilor despre Trimurti, „tripla formă”, și despre cultul Harihara.",
+       "Ce spune Trimurti: divinitatea supremă îmbracă trei forme, Brahma creatorul, Vishnu conservatorul și Șiva nimicitorul. Înaintea actului creației divinitatea supremă era unică și unitară, însă apoi se manifestă în cele trei forme.",
+       "Ce popularitate a avut: această învățătură nu s-a bucurat niciodată de prea mare popularitate în rândul credincioșilor.",
+       "Avertismentul limpede pe care îl dă manualul: nu trebuie insistat nicidecum asupra speculațiilor privind pretinse asemănări între această „triplă formă” a manifestării divine hinduse și Sfânta Treime din creștinism, în ciuda unor nefericite încercări de apropiere care au fost totuși făcute.",
+       "Ce urmare are Trimurti sub aspectul dinamicii: creație, conservare, nimicire, de unde o reprezentare bisexuată a divinității. În fond e vorba de un simbol al coexistenței în Brahman a unui aspect al transcendenței absolute, al concentrării „yogine” în sine însuși, și a unui al treilea aspect, îndreptat spre manifestare.",
+       "Imaginea care s-a născut de aici: viața divină ca un joc al iubirii între principiul masculin, de fapt Absolutul adunat în sine însuși, și un principiu feminin, al mișcării și al extensiunii în multiplicitate.",
+       "Formele acestei doctrine: androginul primitiv care se dedublează necontenit ca să se cunoască și să se iubească pe sine; divinitatea supremă reprezentată cu o jumătate masculină și una feminină, Harihara; noțiunea unei forțe sau energii feminine, șakti, asociată zeului suprem, căpătând astfel forma unui cuplu, Șiva și Parvati, Vishnu și Lakshmi, Rama și Sita."
+      ],
+      "extra": [
+       "Sursa: Nicolae Achimescu, India. Religie și filosofie, capitolul III, secțiunile 3.2–3.5, paginile 108–117.",
+       "Avertismentul despre Trimurti și Sfânta Treime e al manualului însuși și trebuie reținut ca atare: nu e o apropiere, e o nefericită încercare de apropiere. Dacă îți cade subiectul, spune de ce. Trimurti sunt trei forme sau funcții, creație, conservare, nimicire, pe care divinitatea supremă le îmbracă succesiv, după ce mai înainte era unică și unitară; Sfânta Treime e o Treime de Persoane deoființă, din veci, nu funcții ale unei monade care se desface, iar Persoanele nu se succedă și nu se schimbă între ele. În plus, învățătura despre Trimurti nici n-a fost populară în hinduism.",
+       "Observația cea mai fină a secțiunii, și care îți poate aduce punctul în plus: „panteismul” hinduist, dus până la capăt în Vedanta, se dovedește de fapt un a-cosmism, adică o desființare a lumii, diametral opus pancosmismului. Deci nu e vorba de un Dumnezeu care umple lumea, ci de o lume care nu există cu adevărat. Teologia ortodoxă nu e nici panteistă, nici a-cosmistă: lumea e reală, fiindcă e făcută, și e bună, dar nu e Dumnezeu.",
+       "Pentru cultul vacii, argumentul cel mai tare e cel ritualic, nu cel economic: vaca a fost prefăcută în simbolul Logosului vedic, vac, adică în brahman, iar de aceea uciderea ei a ajuns asemenea uciderii unui brahman. Și adaugă paradoxul: în perioada vedică însăși, vaca era între cele cinci victime de jertfă, iar brahmanii puteau mânca din carnea ei."
+      ],
+      "termeni": [
+       [
+        "Lakshmi sau Șri",
+        "Zeița fericirii și a frumuseții, soția lui Vishnu."
+       ],
+       [
+        "Sarasvati",
+        "Soția lui Brahma, patroana elocinței, artelor și științei; a inventat sanscrita."
+       ],
+       [
+        "Devi, Mahadevi",
+        "„Zeița”, „marea zeiță”; soția lui Șiva, polivalentă ca el."
+       ],
+       [
+        "Parvati, Uma, Annapurna, Gauri, Ambika",
+        "Numele zeiței în ipostaza blândă și darnică."
+       ],
+       [
+        "Durga, Kali",
+        "Numele ei în ipostaza înfricoșătoare: „cea greu accesibilă”, „cea neagră”."
+       ],
+       [
+        "Șakti, Jagaddhatri",
+        "„Putere”, „creatoarea lumii”; numele care arată autonomia zeiței."
+       ],
+       [
+        "Naga",
+        "Dragoni cu jumătate chip omenesc, păzitori de comori în Bhogavati."
+       ],
+       [
+        "Rakshasa",
+        "Demoni înfiorători, vrăjmași oamenilor; cel mai cunoscut, Ravana."
+       ],
+       [
+        "Yaksha",
+        "Ființe blajine de la sate, care apără de boli, dar pot și îmbolnăvi."
+       ],
+       [
+        "panchagavya",
+        "Cele cinci produse ale vacii: lapte, lapte acru, unt, urină și balegă."
+       ],
+       [
+        "gramadevata",
+        "Zeul propriu al fiecărei localități rurale."
+       ],
+       [
+        "puja",
+        "Cultul închinat unei divinități."
+       ],
+       [
+        "henoteism",
+        "Cinstirea, rând pe rând, a câte unei divinități ca supremă."
+       ],
+       [
+        "Trimurti",
+        "„Tripla formă”: Brahma creatorul, Vishnu conservatorul, Șiva nimicitorul."
+       ],
+       [
+        "Harihara",
+        "Divinitatea supremă cu o jumătate masculină și una feminină."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt principalele divinități feminine?",
+        "Toate sunt variante ale Zeiței-mame din religia preariană și apar de obicei ca soții ale zeilor. Lakshmi sau Șri e zeița fericirii și frumuseții, soția lui Vishnu, iar Radha, Rukmini și Sita sunt socotite uneori reîncarnări ale ei, fiindcă își însoțește partenerul prin toate reîncarnările. Sarasvati, soția lui Brahma, e patroana elocinței, artelor și științei, a inventat sanscrita și alfabetul devanagari și era identificată cu Vac, cuvântul. Soția lui Șiva e numită Devi sau Mahadevi, polivalentă ca el, cu multe zeițe locale contopite în ea. Mai sunt și zeițe tămăduitoare: Șitala pentru variolă, una pentru ciumă, Manasa pentru mușcături de șerpi."
+       ],
+       [
+        "Care sunt cele două ipostaze ale soției lui Șiva?",
+        "Cele trei trăsături ale lui Șiva îi sunt valabile și ei: e deodată darnică și binevoitoare, nimicitoare și creatoare, izvor de viață. Ca zeiță blândă se numește Parvati, „fiica muntelui”, Uma, Annapurna, „cea bogată în alimente”, Gauri sau Ambika, „mama”. Ca zeiță înfricoșătoare și nimicitoare se numește Durga, „cea greu accesibilă”, sau Kali, „cea neagră”, și e cinstită mai ales așa, prin jertfe sângeroase îngrozitoare și ritualuri orgiastice. Kali e reprezentată ca o luptătoare însetată de sânge, în negru, cu colier de cranii și arme în multele sale mâini, subordonată lui Șiva, ba chiar cu un picior pe trupul lui neînsuflețit; autonomia ei se arată în numele Șakti, putere, și Jagaddhatri, creatoarea lumii."
+       ],
+       [
+        "Care sunt ființele și forțele supranaturale?",
+        "Naga, dragoni cu jumătate chip omenesc și jumătate de șarpe, care păzesc comori în orașul subterestru Bhogavati. Vidyadhara, ființe asemenea oamenilor, dar cu însușiri magice, care se mută în spațiu și își schimbă chipul. Rakshasa, demoni înfiorători care răpesc femei, ucid și mănâncă oameni, cel mai cunoscut fiind Ravana. Asura, în vedism o grupă de zei, acum demoni izgoniți din cer care hărțuiesc zeii. Bhuta, spirite rele aducătoare de nenorociri și boli. Preta, fantomele morților cărora riturile le-au fost nesocotite. Yaksha, ființe blajine de la sate, apărătoare de boli, dar care pot și îmbolnăvi, cu partenerele Yakshini mai primejdioase. Gandharva, acum muzicanți cerești, cu partenerele Apsaras, foarte frumoase, care îi amăgesc pe asceți."
+       ],
+       [
+        "Care sunt argumentele cultului vacii?",
+        "Întâi, populația ariană era de păstori și războinică, iar în literatura vedică cirezile sunt pomenite des ca animale de jertfă și pradă. Apoi, vaca era prețuită nu doar economic, pentru lapte și carne, ci și ritualic, fiind punctul central al jertfei vedice. Cel mai greu cântărește însă omologarea sacralizării vacii cu sacralizarea brahmanului: ca egală a lui Aditi și a Pământului, vaca contribuie la rânduirea dharmei, iar a apăra vaca brahmanului însemna a apăra ordinea cosmică; vaca a devenit simbolul Logosului vedic, vac, adică al brahmanului, de aceea uciderea ei era păcat de moarte, asemenea uciderii unui brahman. Paradoxul rămâne însă că în perioada vedică vaca era între cele cinci victime de jertfă, iar carnea ei putea fi mâncată, fiindcă ahimsa nu era încă cunoscută. Oprirea de la carnea de vită creează astăzi o rupere totală între hinduiști și musulmanii din India."
+       ],
+       [
+        "Ce înseamnă politeism, panteism și monoteism alternativ în hinduism?",
+        "Politeismul se justifică prin varietatea cultelor, puja, închinate nenumăratelor divinități legate de un loc și un grup, și prin însuflețirea arborilor, izvoarelor, munților, caselor. Panteismul e sentimentul difuziunii universale a divinității, vibhutva, prin ființe pe care le emană și le resoarbe; Absolutul e Ființă pură, dar cu natură duală, deodată manifest și nemanifest, iar cine îl percepe imanent, apara, îl cunoaște și ultim, para. În popor e o senzație, nu un concept, exprimabilă negativ: fără delimitare între văzut și nevăzut, însuflețit și neînsuflețit, om și animal. Hinduismul filosofic a păstrat însă conștiința că împărțirea Absolutului e doar aparentă, iar Vedanta merge până la a face din panteism un a-cosmism. Monoteismul e de fapt henoteism, cinstirea pe rând a câte unui zeu ca suprem, un „monoteism alternativ”, prin care credinciosul recunoaște că fiecare zeu e doar un chip al unei divinități infinit de bogate, fără a-i coborî pe ceilalți la rang de idoli."
+       ]
+      ],
+      "test": [
+       [
+        "Soția lui Vishnu, zeița fericirii și frumuseții, este:",
+        [
+         "Sarasvati",
+         "Lakshmi",
+         "Parvati"
+        ],
+        1
+       ],
+       [
+        "Kali înseamnă:",
+        [
+         "cea greu accesibilă",
+         "cea neagră",
+         "mama"
+        ],
+        1
+       ],
+       [
+        "Fantomele morților cărora riturile le-au fost nesocotite se numesc:",
+        [
+         "Naga",
+         "Preta",
+         "Yaksha"
+        ],
+        1
+       ],
+       [
+        "Cele cinci produse ale vacii, panchagavya, cuprind:",
+        [
+         "doar laptele și untul",
+         "laptele, laptele acru, untul, urina și balega",
+         "laptele, carnea și pielea"
+        ],
+        1
+       ],
+       [
+        "Cinstirea pe rând a câte unei divinități ca supremă se numește:",
+        [
+         "politeism",
+         "henoteism",
+         "panteism"
+        ],
+        1
+       ],
+       [
+        "Despre Trimurti și Sfânta Treime, manualul spune că:",
+        [
+         "sunt asemănătoare",
+         "nu trebuie insistat asupra pretinselor asemănări",
+         "au aceeași origine"
+        ],
+        1
        ]
       ]
      }
