@@ -100,7 +100,7 @@ window.PLATFORMA = {
     "Lista completă a textelor repartizate la seminar",
     "Capitolele din manual care intră la examen",
     "Forma examenului",
-    "Modulele pentru restul manualului (de la p. 139 încolo: apologeții, Părinții, partea a treia)"
+    "Modulele pentru restul manualului: de la p. 182 încolo, adică Sf. Maxim, Sf. Grigorie Palama și toată partea a treia"
    ],
    "resurse": [
     {
