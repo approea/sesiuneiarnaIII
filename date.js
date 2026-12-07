@@ -13365,6 +13365,1172 @@ window.PLATFORMA = {
         0
        ]
       ]
+     },
+     {
+      "titlu": "17. Canonizarea sfinților",
+      "intro": "În Apus s-a pus întrebarea câte minuni trebuie să facă cineva ca să fie socotit sfânt. Floca o numește o nălucire deșartă, născută din credința că sfințenia s-ar putea drămui cu un etalon, și spune limpede: lucrarea Duhului nu se cuprinde nici în numere, nici în cuvinte. De aceea Biserica Ortodoxă nu și-a pus niciodată această întrebare.",
+      "retine": "Canonizarea este actul prin care Biserica recunoaște, declară și așază pe eroii dreptei credințe în canonul sfinților. Are caracter declarativ, nu constitutiv. Cele cinci semne ale sfințeniei: moartea martirică, suferința pentru credință, viața sfântă, minunile și lupta pentru dreapta credință; la temelia tuturor stă curăția credinței. La noi: 1955 pentru generalizări și canonizări noi, 1956 pentru Iosif cel Nou de la Partoș.",
+      "ob": [
+       "să dai definiția canonizării și să arăți ce caracter are actul",
+       "să numești cele cinci semne ale sfințeniei",
+       "să urmărești cum s-a mutat competența canonizării",
+       "să cunoști canonizările din Biserica Română"
+      ],
+      "puncte": [
+       "Definiția: actul prin care Biserica recunoaște, declară și așază pe eroii dreptei credințe adormiți în Domnul în rândul sfinților, adică în canonul sau catalogul sfinților, pe care Biserica îi venerează pe temeiul învățăturii ei dogmatice.",
+       "De când: din primele zile ale creștinismului se ținea evidența sfinților locali, se întocmeau liste, iar comunitățile își comunicau una altei cataloagele sfinților lor.",
+       "La ce slujeau listele: ca să li se facă pomenirea cu laudă și cinste și să li se înalțe rugăciuni, ca unor ajutători și mijlocitori ai darurilor dumnezeiești.",
+       "Cum se alcătuiau: ținându-se seamă de ziua morții lor, fie moarte martirică violentă, fie moarte în exil sau în închisoare, fie moarte obișnuită. Așa, zilele calendarului, din zile obișnuite, au început să devină zile ale sfinților.",
+       "Ce se mai însemna: pe scurt, faptele, minunile, suferințele, împrejurările morții și uneori chiar învățăturile sfinților.",
+       "Martirologiile: cataloagele în care erau înscriși la început numai martirii. Fiecare biserică avea martirologiul său în epoca prigoanelor; din cele locale s-au alcătuit apoi cele generale, ale Răsăritului și ale Apusului.",
+       "Alte amănunte însemnate în ele: dacă moaștele lor sunt întregi, dacă pe ele s-au ridicat altare sau biserici, dacă trupurile au rămas nestricate, dacă moaștele s-au descoperit mai târziu prin minuni, dacă au fost mutate dintr-un loc în altul, dacă păgânii le-au profanat mormintele ori au ars sau au aruncat în mare moaștele ca să nu le poată cinsti creștinii, dacă au cult local sau general.",
+       "Mai multe zile de pomenire: unora li se fac rugăciuni în mai multe zile ale anului, dintre care una e ziua morții, alta ziua aflării moaștelor, alta ziua mutării lor.",
+       "Natalitiae: de obicei se însemna ziua morții și aceea se serba în chip principal, fiind socotită ziua proslăvirii lor de către Domnul, ziua în care, murind pentru lume, se nășteau pentru ceruri. De aceea, în scrierile vechi, zilele morții martirilor se numesc natalitiae, adică zile de naștere.",
+       "Cum s-au prefăcut în calendare: crescând numărul sfinților, a trebuit să se reducă proporțiile martirologiilor; cuprinsul lor a fost rezumat tot mai mult, până când cele uzuale s-au prefăcut în adevărate calendare creștine, care au înlocuit cu totul, pentru Biserică, vechile calendare păgâne.",
+       "Întâiul și al doilea semn al sfințeniei: moartea martirică pentru dreapta credință; și suferința pentru credință care nu a atras moartea, ci exilul, închisoarea sau alte chinuri, suportate cu bărbăție eroică.",
+       "Al treilea semn: viața sfântă, viața curată, care prin asceză și prin binefacere împlinește cea mai înaltă trăire morală și religioasă, adică superlativul etic și religios.",
+       "Al patrulea semn: minunile. Viața trăită astfel atrage proslăvirea din partea lui Dumnezeu cu daruri mai presus de fire, cu putere de a face minuni, fie în viață, fie după moarte.",
+       "Al cincilea semn: lupta de apărare a dreptei credințe și lupta pentru biruința ei, deci lupta pentru Biserică, dusă de orice credincios cu toate puterile lui. Luptătorii pentru Biserică sunt luptători pentru Hristos.",
+       "Ce stă la temelia tuturor: toate aceste semne nu au fost socotite niciodată altfel decât ca rod al curăției și al tăriei credinței. Sunt faptele cele mai mari ale credinței, pârga ei cerească, împlinirea cea mai desăvârșită a ei.",
+       "De aceea: drept dovadă a sfințeniei trebuie socotită și curăția credinței, adică ortodoxia ei. Minunile, singure, nu alcătuiesc un semn al sfințeniei, ci sunt un accesoriu al semnelor principale.",
+       "Cine canoniza la început: până în vremea lui Constantin cel Mare, fiecare comunitate locală putea așeza între sfinți pe cine socotea vrednic, adică putea canoniza.",
+       "Cum s-a mutat competența: comunitățile locale canonizează din ce în ce mai rar, actul devine de competența episcopilor, al căror număr nu mai era atât de mare; apoi a sinodului provincial al episcopilor vecini; apoi a primaților, arhiepiscopilor și mitropoliților cu sinoadele lor; și în cele din urmă a patriarhilor cu sinoadele lor și a sinoadelor autocefale, situație în care ne aflăm astăzi.",
+       "Cum s-a îmbogățit procedeul: la început actul se mărginea la înscrierea noului sfânt în martirologiu, ceea ce atrăgea pomenirea lui la Liturghia din ziua morții. De la simpla pomenire s-a trecut la o cântare de laudă și rugăciuni anume, apoi la citirea vieții lui din martirologiu în cadrul slujbelor, apoi la alcătuirea slujbei lui.",
+       "Ce s-a adăugat cu organizarea sinodală: hotărârea sau actul sinodal de declarare și de așezare a eroilor credinței în rândul sfinților.",
+       "Intervenția puterii lumești: nu arareori împărații bizantini, țarii ruși și domnitorii popoarelor ortodoxe au intervenit, din proprie pornire sau chemați de Biserică, sprijinind generalizarea cultului unor sfinți ori ajutând autoritatea bisericească să înlăture greșeli.",
+       "Pildele: Leon Filosoful (886–911) a sprijinit oficial generalizarea cultului Sf. Atanasie cel Mare, Sf. Grigorie Teologul, Sf. Grigorie de Nyssa, Sf. Ioan Gură de Aur și Sf. Chiril al Alexandriei; Vasile Macedoneanul a făcut același lucru pentru cultul Sfinților Constantin și Elena. Mulți țari ai Rusiei, și mai ales Petru cel Mare, au ajutat Biserica să fie cât mai exigentă la canonizări.",
+       "Problema numărului de minuni: pusă în Apus, e socotită de Floca de esență scolastică, născută din nălucirile deșarte despre putința de a drămui sfințenia și de a fixa un minim etalon taumaturgic, uitând că darurile sunt deosebite și ca fire și ca grad, iar lucrarea Duhului nu se cuprinde nici în numere, nici în cuvinte. O astfel de problemă face sminteală în lume, de aceea Biserica Ortodoxă nu și-a pus-o și nici nu și-o poate pune.",
+       "Caracterul actului de canonizare: unii teologi au întrebat dacă e constitutiv sau declarativ, adică dacă actul îl face sfânt prin puterea Bisericii, sau doar recunoaște și declară sfințenia. Floca spune că și această problemă e de pură esență scolastică și purcede din ignoranța celor care și-au pus-o, fiindcă presupune socotirea canonizării ca o a opta taină a Bisericii, prin care s-ar împărtăși cuiva darul sfințeniei.",
+       "Ce împlinește canonizarea, pe cele trei linii ale misiunii Bisericii: misiunea învățătorească, păstrând, adâncind și răspândind dreapta credință în cultul sfinților; misiunea sfințitoare, sporind izvoarele de har prin arătarea puterii sfinților; și misiunea conducătoare, îndrumând viața creștinilor pe căile arătate de sfinți.",
+       "Cele două condiții de fond pentru canonizare: ortodoxia neîndoielnică a credinței celui în cauză, păstrată până la moarte, fie în toată viața, fie din clipa în care a primit credința ortodoxă; și proslăvirea lui de către Domnul prin cel puțin unul dintre daruri, adică puterea de a suferi moartea martirică, puterea de a înfrunta orice primejdii sau chinuri până la moarte, ori puterea de a-și închina eroic viața celei mai desăvârșite trăiri morale.",
+       "Actele formale pregătitoare: instituirea, de către întâistătătorul sau sinodul unei Biserici autocefale, a comisiei de studiu și cercetare pentru constatarea condițiilor de fond; întocmirea și prezentarea raportului comisiei către Sfântul Sinod; aprobarea raportului; hotărârea de a se proceda la canonizarea solemnă.",
+       "Urmarea actelor pregătitoare: întocmirea vieții și a slujbei sfântului și aprobarea lor de Sinod, putându-se dispune până atunci săvârșirea slujbei unui mucenic, cuvios sau ierarh; înfățișarea icoanei și aprobarea ei, act care se poate amâna; fixarea tipicului și a zilei; și întocmirea actului sinodal scris.",
+       "Ce cuprinde actul sinodal: motivarea canonizării; hotărârea de așezare în canonul sfinților; instituirea cultului public, general sau local; fixarea zilei de sărbătoare; trecerea lui în calendarul bisericesc, adică în sinaxar, și a slujbei lui în cărțile de ritual; și orânduirea ca anumite biserici să-i aibă hramul.",
+       "Din tipicul canonizării solemne: citirea vieții sfântului și cântarea canonului sau a slujbei, cu panegiricul îndătinat; purtarea în procesiune a moaștelor sau a icoanei în jurul catedralei, cântându-i-se laudele; așezarea raclei sau, în lipsa ei, numai a icoanei, la locul cuvenit în biserică.",
+       "O observație a manualului: tipicul canonizării solemne nu a fost fixat definitiv în nicio Biserică autocefală și a variat de la o canonizare la alta; rămâne la aprecierea fiecărui Sfânt Sinod să-l amplifice sau să-l reducă.",
+       "Actele de după canonizare: publicarea oficială a actului sinodal; comunicarea lui tuturor Bisericilor ortodoxe autocefale; publicarea oficială a vieții și a slujbei; înscrierea oficială a sărbătorii în calendar și a slujbei în cărțile de ritual; aplicarea hotărârii privitoare la hramuri; și răspândirea icoanei în popor.",
+       "Sfinții naționali: nu sunt totdeauna sfinți ai întregii Biserici autocefale; în general se socotesc sfinții unei Biserici autocefale locale, iar numărul lor variază. Sunt cinstiți cu deosebire fiindcă sunt din neamul din care se trag credincioșii.",
+       "Deosebirea de procedură la ei: unii au cult organizat și recunoscut de Biserică, și atunci trebuie doar să li se facă oficial canonizarea; pentru ceilalți trebuie săvârșite toate formele actului.",
+       "Vechimea actelor de canonizare: urme sau frânturi se păstrează din veacurile II și III, mai complete din veacul V, atât în Răsărit cât și în Apus. După anul 1000 se găsesc mai multe în Apus, iar în Răsărit acte complete între 1327 și 1927.",
+       "Canonizări în Biserica Rusă: 1903 Serafim de Sarov; 1909 Ana Cașinsca; 1911 Ioasaf de Belgorod; 1913 Ermoghen, patriarhul Moscovei; 1914 Pitirim de Tambov; 1917 Sofronie de Irkutsk și Ioasaf de Astrahan; iar în 1988 un grup întreg, printre care cneazul Dimitrie Donskoi, Cuviosul Andrei Rubliov, Cuviosul Maxim Grecul, ierarhul Macarie al Moscovei, Cuviosul Paisie Velicicovschi, Fericita Xenia din Petersburg și ierarhul Teofan Zăvorâtul.",
+       "În Patriarhia Constantinopolului: 1921 Grigorie V, patriarhul Constantinopolului; 1955 Nicodim Aghioritul. În Biserica Sârbă: 1927 Ștefan Lazarevici, despot sârb.",
+       "În Biserica Română, cea mai veche: 1517, Nifon, patriarh al Constantinopolului, apoi mitropolit al Ungrovlahiei.",
+       "1955, generalizarea cultului unor sfinți deja canonizați: Cuvioasa Parascheva, Mucenița Filofteia, Grigorie Decapolitul, Dimitrie cel Nou Basarabov, Nicodim cel Sfințit și Ioan Valahul.",
+       "1955, canonizări noi: Ilie Iorest și Sava Brancovici, mitropoliți ai Ardealului; Visarion Sarai; Sofronie de la Cioara; Oprea Nicolae; și Calinic de la Cernica și Râmnic.",
+       "1956: Iosif cel Nou de la Partoș, în Banat.",
+       "Cum s-a pregătit: începând de la 28 februarie 1950, prin hotărâri și lucrări sinodale, s-au pregătit atât noile canonizări de sfinți români, cât și extinderea cultului celor deja canonizați; actele s-au săvârșit solemn în toamna anului 1955 și apoi în toamna anului 1956.",
+       "În Apus, la început: canonizarea s-a făcut vreme îndelungată aproape în același fel ca în Răsărit, adică prin evlavia populară, creându-se în chip spontan cultul pentru unul sau altul dintre martiri, apoi prin hotărâri ale episcopilor și ale sinoadelor. Nu se cunosc hotărâri prin care papii să fi impus cultul general al vreunui sfânt până târziu, în veacul al XII-lea.",
+       "Cotitura din 1170: papa Alexandru III a hotărât ca de atunci înainte niciun episcop să nu mai statornicească vreun cult local al vreunui sfânt, acest drept fiind rezervat Scaunului roman.",
+       "Cea mai veche folosire a cuvântului: canonisatio, adică canonizare, apare în Apus în acest veac, în anii 1119 și 1124, când un episcop Uldaric din Constanța, în Germania, a canonizat pe episcopul Conrad.",
+       "1634: cu toată rânduiala lui Alexandru III, canonizări locale de către episcopi s-au mai făcut până în acest an, când papa Urban VIII a luat măsura ca nici cultul local, nici cel general al vreunui sfânt să nu fie primit altfel decât prin hotărârea Scaunului roman. De atunci canonizarea devine în Apus un act de competența exclusivă a papilor.",
+       "Cele două procese apusene: procesul de beatificare și procesul de canonizare propriu-zis."
+      ],
+      "extra": [
+       "Paginile din manual: pp. 175–190.",
+       "Datele românești de ținut minte: 1517 Nifon; 28 februarie 1950 începutul lucrărilor sinodale; toamna 1955 generalizările și canonizările noi; toamna 1956 Iosif cel Nou de la Partoș.",
+       "Cele două întrebări pe care Floca le respinge ca scolastice, numărul minunilor și caracterul constitutiv al actului, sunt bune de dat ca pildă de deosebire între felul ortodox și cel apusean de a gândi canonizarea."
+      ],
+      "termeni": [
+       [
+        "canonizare",
+        "Actul prin care Biserica recunoaște, declară și așază pe cineva în canonul sfinților."
+       ],
+       [
+        "canon al sfinților",
+        "Catalogul sfinților pe care Biserica îi venerează."
+       ],
+       [
+        "natalitiae",
+        "Zile de naștere; numele dat în scrierile vechi zilelor morții martirilor."
+       ],
+       [
+        "act declarativ",
+        "Act care doar recunoaște o stare existentă; așa este canonizarea în Ortodoxie."
+       ],
+       [
+        "act constitutiv",
+        "Act care creează el însuși starea; Floca respinge această înțelegere a canonizării."
+       ],
+       [
+        "etalon taumaturgic",
+        "Măsură a numărului de minuni; socotită de Floca o nălucire scolastică."
+       ],
+       [
+        "panegiric",
+        "Cuvântul de laudă rostit la prăznuirea unui sfânt."
+       ],
+       [
+        "beatificare",
+        "Prima treaptă a procesului apusean de canonizare."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce este canonizarea și ce caracter are actul?",
+        "Actul prin care Biserica recunoaște, declară și așază pe eroii dreptei credințe în canonul sfinților. Are caracter declarativ, nu constitutiv: Floca respinge întrebarea despre caracterul constitutiv ca scolastică, fiindcă ar presupune socotirea canonizării ca a opta taină, prin care s-ar da cuiva darul sfințeniei."
+       ],
+       [
+        "Care sunt cele cinci semne ale sfințeniei?",
+        "Moartea martirică pentru dreapta credință; suferința pentru credință care nu a atras moartea, ci exilul sau chinurile; viața sfântă, prin asceză și binefacere; minunile, în viață sau după moarte; și lupta pentru apărarea și biruința dreptei credințe. La temelia tuturor stă curăția credinței, adică ortodoxia ei; minunile singure nu sunt un semn, ci un accesoriu."
+       ],
+       [
+        "Cum s-a mutat competența canonizării?",
+        "De la fiecare comunitate locală, până la Constantin cel Mare, la episcopi, apoi la sinodul provincial al episcopilor vecini, apoi la primați, arhiepiscopi și mitropoliți cu sinoadele lor, și în cele din urmă la patriarhi cu sinoadele lor și la sinoadele autocefale, cum este astăzi."
+       ],
+       [
+        "Care sunt canonizările din Biserica Română?",
+        "1517 Nifon, patriarh al Constantinopolului și mitropolit al Ungrovlahiei. În toamna lui 1955, generalizarea cultului Cuvioasei Parascheva, Muceniței Filofteia, lui Grigorie Decapolitul, Dimitrie cel Nou Basarabov, Nicodim cel Sfințit și Ioan Valahul; și canonizarea nouă a lui Ilie Iorest, Sava Brancovici, Visarion Sarai, Sofronie de la Cioara, Oprea Nicolae și Calinic de la Cernica. În 1956, Iosif cel Nou de la Partoș."
+       ]
+      ],
+      "test": [
+       [
+        "Canonizarea are, în Ortodoxie, caracter:",
+        [
+         "constitutiv",
+         "declarativ",
+         "sacramental"
+        ],
+        1
+       ],
+       [
+        "Zilele morții martirilor se numeau în scrierile vechi:",
+        [
+         "natalitiae",
+         "memoriae",
+         "depositiones"
+        ],
+        0
+       ],
+       [
+        "Minunile, singure, sunt socotite de Floca:",
+        [
+         "semnul de căpătâi al sfințeniei",
+         "un accesoriu al semnelor principale",
+         "fără însemnătate"
+        ],
+        1
+       ],
+       [
+        "Canonizările noi de sfinți români s-au săvârșit solemn în:",
+        [
+         "1950",
+         "1955",
+         "1956"
+        ],
+        1
+       ],
+       [
+        "Iosif cel Nou de la Partoș a fost canonizat în:",
+        [
+         "1955",
+         "1956",
+         "1517"
+        ],
+        1
+       ],
+       [
+        "Papa care a rezervat Scaunului roman canonizarea, în 1634, este:",
+        [
+         "Alexandru III",
+         "Urban VIII",
+         "Grigorie XIII"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "18. Activitatea jurisdicțională și puterea legiuitoare",
+      "intro": "Sinoadele ecumenice nu s-au mai întrunit după cel de la Niceea, al șaptelea. Dar puterea legiuitoare a Bisericii nu a încetat, spune Floca, fiindcă Biserica nu are o revelație juridică încheiată într-un canon de scrieri, iar colecțiile de canoane nu au fost făcute ca să oprească orice legiferare viitoare.",
+      "retine": "Jurisdicția are în Biserică trei sensuri: dreptul general de a deține toată puterea bisericească; dreptul special la a treia ramură, cea conducătoare; și, în sensul cel mai îngust, puterea judecătorească. Puterea jurisdicțională se împarte în legiuitoare, judecătorească și executivă. Autoritatea legiuitoare cea mai înaltă e Sinodul ecumenic.",
+      "ob": [
+       "să dai cele trei sensuri ale jurisdicției în Biserică",
+       "să arăți cele două etape prin care Biserica și-a însușit normele de drept",
+       "să explici de ce canoanele se numesc „sfinte canoane”",
+       "să înșiri organele legiuitoare în ordinea competenței"
+      ],
+      "puncte": [
+       "De unde vine dreptul bisericesc: Biserica și-a însușit cele dintâi norme de drept din viața de stat, adică din dreptul roman, luând totodată și terminologia juridică a dreptului profan. Abia mai târziu și-a elaborat norme proprii și o terminologie specifică.",
+       "Înțelesul originar al cuvântului: a spune ceea ce este drept, a stabili sau a rosti dreptul. Deci putere jurisdicțională înseamnă puterea de a stabili sau de a rosti dreptul.",
+       "Dar nu ca scop în sine: stabilirea dreptului nu se face ca scop în sine, ci ca mijloc de exercitare a puterii, prin care se urmărește crearea și păstrarea unei stări de echilibru în relațiile sociale, adică ordinea juridică.",
+       "Definiția de lucru: prin putere jurisdicțională se înțelege puterea de conducere sau de cârmuire a unei societăți organizate, prin folosirea normelor de drept.",
+       "Autoritatea: organele învestite cu puterea de conducere se numesc autorități; cuvântul are înțelesul originar al cuvântului autor, adică factor care are însușirea de a săvârși o lucrare. Lucrarea autorității este conducerea.",
+       "De ce orice act de conducere e un act de jurisdicție: fiindcă toate organele se constituie după reguli de drept și trebuie să folosească puterea tot după reguli de drept; deci orice act de aplicare a puterii este implicit un act prin care se stabilește, se rostește și se aplică dreptul.",
+       "Deosebirea față de viața de stat: în Biserică nu există o delimitare atât de precisă și la toate nivelurile a funcțiunilor. Sinoadele au în genere o jurisdicție generală, adică dețin și exercită deopotrivă puterea legiuitoare, judecătorească și executivă, la nivelul cel mai înalt.",
+       "Totuși: sinoadele creează ele însele organe sau instituții specializate pentru funcțiuni pe care nu le mai pot cuprinde. Tot așa, episcopul are o putere jurisdicțională generală, dar nu le poate exercita pe toate trei, de aceea este ajutat de organe cu jurisdicții limitate.",
+       "Cele trei sensuri în care se folosesc în Biserică termenul jurisdicție și expresia putere jurisdicțională: dreptul general de a deține și de a exercita întreaga putere bisericească, în limitele ordinii juridice a Bisericii, deci și cea învățătorească, și cea sfințitoare, și cea de cârmuire.",
+       "Al doilea sens: dreptul special de a deține și de a exercita, în aceleași limite, a treia ramură a puterii bisericești, adică pe cea conducătoare.",
+       "Al treilea sens, cel mai îngust: lucrarea judecătorească, adică puterea judecătorească sau judiciară. S-a ajuns aici fiindcă actele prin care se deosebește ce este drept de ce este nedrept, adică potrivnic legii, sunt actele de judecată.",
+       "Subdiviziunile puterii jurisdicționale: puterea sau funcțiunea legiuitoare; puterea sau funcțiunea judecătorească; puterea sau funcțiunea executivă.",
+       "Ce presupune fiecare: legiuitoarea, existența organelor învestite și a legilor; judecătoreasca, existența legilor și a supunerii obișnuite față de ele, dar și a unor cazuri de încălcare, în care devine trebuitoare judecarea și pedepsirea prin sancțiuni; executiva, deopotrivă supunerea constantă și unele acte de nesupunere, în care trebuie duse la îndeplinire hotărârile.",
+       "Rostul sancțiunilor: să apere de tulburare echilibrul sau starea de ordine juridică a societății, creată prin legile de drept și prin aplicarea lor.",
+       "Cele două categorii de lucrări ale executivului bisericesc: actele de aplicare curentă a legilor la realitățile vieții bisericești, pe toată scara aparatului de conducere; și actele de ducere la îndeplinire a hotărârilor instanțelor judecătorești ale Bisericii.",
+       "O precizare de nuanță: autoritatea legiuitoare a Bisericii nu se întemeiază numai pe puterea jurisdicțională, ci pe puterea bisericească în deplinătatea ei; de aceea legile pe care le dă sunt expresia întregii puteri bisericești, nu doar a unei porțiuni din ea.",
+       "Întâia etapă a însușirii normelor de drept: durează până la anul 313, sau chiar până la începutul veacului al IV-lea, când Biserica n-a avut libertatea unei legiferări formale statornice. Atât însușirea normelor de stat, cât și elaborarea celor proprii s-au făcut pe calea obiceiului, adică a folosirii practice și a statornicirii ca legi nescrise. Numai în chip excepțional s-au întocmit legi scrise.",
+       "A doua etapă: începe cu primii ani ai veacului al IV-lea și se caracterizează printr-o legiferare după toate rânduielile formale, prin care Biserica și-a însușit numeroase principii și norme din dreptul de stat, dându-le un veșmânt bisericesc, și totodată și-a elaborat norme proprii.",
+       "Întâia caracteristică a legiferării bisericești vechi: toată legiferarea Bisericii a fost supusă aprobării autorității de stat și nu era socotită desăvârșită fără această aprobare.",
+       "A doua: toate legile date de autoritatea bisericească în epoca clasică s-au numit canoane, ca să se deosebească de legile de stat, cărora li s-a zis simplu legi sau nomi.",
+       "A treia, de ce se numesc „sfinte canoane”: atât din pricina caracterului lor de legi bisericești, cât și pentru că, prin dubla lor sancționare, din partea autorității bisericești și a celei de stat, au fost socotite legi sacre, față de legile simple de stat, care prin firea și rostul lor aveau caracter de legi profane.",
+       "A patra: legiferarea veche emană atât de la autoritatea bisericească, cât și de la cea de stat, care a dublat lucrarea legiuitoare a Bisericii; așa s-a statornicit practic, pentru o vreme destul de lungă, principiul dublei competențe legiuitoare pentru viața bisericească.",
+       "Autoritatea legiuitoare cea mai înaltă: Sinodul ecumenic, cu competență universală în toate chestiunile și pentru toată Biserica.",
+       "A doua: sinodul general al Bisericii, întrunit fără caracter ecumenic, ci numai ca sinod panortodox, ori sub alte numiri, cum sunt congres panortodox, consfătuire panortodoxă sau interortodoxă, conferință panortodoxă, comisie interortodoxă.",
+       "A treia: sinoadele endemice, mai ales cele care s-au întrunit sub acest nume ca un fel de permanență a Sinodului ecumenic, iar mai târziu a sinodului panortodox, la Patriarhia din Constantinopol.",
+       "A patra: sinoadele locale, și anume două feluri. Cele din epoca clasică a legiferării, cărora Sinoadele ecumenice le-au dat canoanelor putere general-obligatorie în Biserică (can. 2, IV ec.); și sinoadele locale de astăzi, adică sinoadele plenare ale Bisericilor autocefale și autonome.",
+       "Competența sinoadelor locale de azi: limitată atât teritorial, cât și ca problematică, prin rânduielile tradiționale care impun și asigură păstrarea unității dogmatice, cultice și canonice a întregii Biserici.",
+       "Alte organe cu putere legiuitoare limitată: diverse organe sinodale sau colegiale din organele centrale și regionale de conducere, care pot întocmi și adopta regulamente, instrucțiuni și decizii obligatorii pentru unitățile în care funcționează, și numai în chestiunile de competența lor. Poartă numiri ca comisii, consilii, adunări, obști, comitete.",
+       "În Biserica noastră, după legiuirile în vigoare: adunările eparhiale și adunările parohiale; Consiliul Național Bisericesc, consiliile eparhiale și consiliile parohiale; iar pentru mănăstiri, soboarele mănăstirești și consiliile sau sfaturile mănăstirești.",
+       "Atribuții asemănătoare au: întâistătătorii, în cadrul prerogativelor recunoscute, apoi episcopii și mitropoliții, fiecare putând întocmi instrucțiuni și da decizii obligatorii pentru cei din subordine.",
+       "Privilegiul stavropighial: patriarhul ecumenic și ceilalți patriarhi au stabilit adesea regulamente speciale pentru organizarea așezămintelor stavropighiale, fie mănăstiri, fie biserici de enorie.",
+       "Un punct de principiu: puterea legiuitoare a Bisericii și organele care o dețin sunt exact aceleași pe care Biserica le-a avut totdeauna, fiindcă Biserica a rămas aceeași și și-a păstrat neîmpuținate toate mijloacele cu care a fost înzestrată.",
+       "Întinderea competenței de fond: așa cum odinioară Biserica a folosit legislația canonică pentru chestiuni de natură juridică evidentă, dar și pentru chestiuni religioase, morale și cultice, tot așa și astăzi autoritatea legiuitoare poate da hotărâri în toate chestiunile care privesc viața Bisericii și lucrarea ei mântuitoare, legate de exercitarea întreitei sale puteri.",
+       "Codificarea: canonul 2 al Sinodului VI ecumenic alcătuiește un cod al cărui cuprins se vede din textul canonului însuși; canonul 1 al Sinodului VII ecumenic nu face decât să continue acea codificare, completată apoi numai prin canoanele sinoadelor locale de la Constantinopol din 861 și 879.",
+       "Celelalte colecții: nomocanoanele, în frunte cu Nomocanonul lui Fotie, și toate pravilele românești, slave și grecești.",
+       "Problema cea mai delicată: trierea sau selecționarea legiuirilor bisericești a căror valoare canonică este neîndoielnică, și aprecierea caracterului canonic al legiuirilor care continuă să apară, adică aprecierea lor după criteriul canonicității.",
+       "Argumentul lui Floca despre legiferarea de azi: Biserica nu dispune de o revelație juridică fixată într-un canon de scrieri canonice, iar legislația ei nu e încheiată, în sensul că nu s-ar mai putea adăuga nimic la vechile colecții.",
+       "De ce s-au făcut colecțiile: strângerea hotărârilor în colecții s-a datorat unor cauze felurite, iar stabilirea cuprinsului unei colecții oficiale unor sinoade (IV, VI, VII) întrunite ocazional, ca să lămurească unele controverse sau să curme unele nereguli, dar în niciun caz cu scopul anume de a înzestra Biserica cu un cod și de a opri orice legiferare viitoare.",
+       "Concluzia: deși Sinoadele ecumenice nu s-au mai întrunit după al șaptelea, puterea legislativă a Bisericii nu a încetat; Biserica poate oricând legifera și elabora norme canonice de aceeași valoare cu canoanele. Biserica n-a rămas fără cârmuire, iar puterea legislativă este numai o parte a acesteia."
+      ],
+      "extra": [
+       "Paginile din manual: pp. 204–216.",
+       "Cele trei sensuri ale jurisdicției se cer la examen în ordine, de la cel mai larg la cel mai îngust; al treilea, puterea judecătorească, e cel folosit cel mai des în vorbirea curentă.",
+       "Argumentul că puterea legiuitoare nu a încetat după Sinodul VII e poziția lui Floca și e bine de dat cu motivarea lui: colecțiile nu au fost făcute ca să oprească legiferarea."
+      ],
+      "termeni": [
+       [
+        "jurisdicție",
+        "A rosti dreptul; în Biserică, puterea de conducere prin folosirea normelor de drept."
+       ],
+       [
+        "autoritate",
+        "Organul învestit cu puterea de conducere; de la același cuvânt ca autor."
+       ],
+       [
+        "canon",
+        "Legea bisericească din epoca clasică, deosebită de legea de stat, numită nomos."
+       ],
+       [
+        "sfinte canoane",
+        "Numele dat canoanelor, pentru caracterul lor bisericesc și pentru dubla sancționare."
+       ],
+       [
+        "sinod endemic",
+        "Sinodul ierarhilor aflați la Constantinopol, un fel de permanență a Sinodului ecumenic."
+       ],
+       [
+        "stavropighie",
+        "Așezământ scos de sub jurisdicția locală și trecut direct sub patriarh."
+       ],
+       [
+        "nomocanon",
+        "Colecție care cuprinde deopotrivă canoane și legi de stat."
+       ],
+       [
+        "canonicitate",
+        "Criteriul după care se judecă dacă o legiuire bisericească e cu adevărat canonică."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt cele trei sensuri ale jurisdicției în Biserică?",
+        "Dreptul general de a deține și exercita întreaga putere bisericească, deci și cea învățătorească, și cea sfințitoare, și cea de cârmuire; dreptul special la a treia ramură, cea conducătoare; și, în sensul cel mai îngust, lucrarea sau puterea judecătorească."
+       ],
+       [
+        "Care sunt cele două etape ale însușirii normelor de drept?",
+        "Până la 313, când Biserica nu putea legifera formal și normele s-au însușit prin obicei, ca legi nescrise, cu rare excepții scrise. Din veacul al IV-lea, o legiferare după toate rânduielile formale, prin care Biserica a îmbisericit norme de stat și a elaborat norme proprii."
+       ],
+       [
+        "De ce se numesc „sfinte canoane”?",
+        "Atât pentru caracterul lor de legi bisericești, cât și pentru că, fiind sancționate deopotrivă de autoritatea bisericească și de cea de stat, au fost socotite legi sacre, față de legile simple de stat, care aveau caracter profan."
+       ],
+       [
+        "Care sunt organele legiuitoare, în ordinea competenței?",
+        "Sinodul ecumenic, cu competență universală; sinodul general panortodox, sub felurite numiri; sinoadele endemice; sinoadele locale, adică cele din epoca clasică și sinoadele plenare ale Bisericilor autocefale și autonome; apoi organele colegiale cu competență limitată, și ierarhii, cu instrucțiuni și decizii pentru subordonați."
+       ]
+      ],
+      "test": [
+       [
+        "Puterea jurisdicțională se împarte în:",
+        [
+         "legiuitoare, judecătorească, executivă",
+         "învățătorească, sfințitoare, conducătoare",
+         "centrală, regională, locală"
+        ],
+        0
+       ],
+       [
+        "Legile bisericești din epoca clasică se numesc:",
+        [
+         "nomi",
+         "canoane",
+         "pravile"
+        ],
+        1
+       ],
+       [
+        "Autoritatea legiuitoare cea mai înaltă în Biserică este:",
+        [
+         "sinodul panortodox",
+         "Sinodul ecumenic",
+         "sinodul endemic"
+        ],
+        1
+       ],
+       [
+        "Codificarea canoanelor e cuprinsă în:",
+        [
+         "can. 2 al Sinodului VI ecumenic",
+         "can. 1 apostolic",
+         "Nomocanonul lui Fotie"
+        ],
+        0
+       ],
+       [
+        "După Floca, puterea legislativă a Bisericii, după Sinodul VII:",
+        [
+         "a încetat",
+         "nu a încetat",
+         "a trecut la patriarhul ecumenic"
+        ],
+        1
+       ],
+       [
+        "Dubla competență legiuitoare pentru viața bisericească însemna:",
+        [
+         "autoritatea bisericească și cea de stat",
+         "sinodul și episcopul",
+         "canoanele și obiceiul"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "19. Judecata bisericească și instanțele ei",
+      "intro": "În Biserică orice abatere se cântărește mai întâi ca păcat și abia în al doilea rând ca încălcare a legii. De aici vine deosebirea de orice altă justiție: chiar instanțele cele mai formale rămân, în primul rând, instanțe duhovnicești. Iar deasupra tuturor stă aceea de la care nu se poate face nici apel, nici recurs: duhovnicul.",
+      "retine": "Judecata bisericească s-a născut din povața Mântuitorului de la Matei 18, 15–17, prin judecata frățească și încercarea de împăcare. Deosebirea dintre judecata duhovnicească și cea juridică formală apare abia în veacul al IV-lea, după Edictul de la Milan. Prima instanță formală e cea episcopală, creată de Constantin cel Mare în anul 320. La noi, pentru clerici, trei consistorii; pentru ierarhi, Sfântul Sinod.",
+      "ob": [
+       "să arăți din ce s-a născut judecata bisericească",
+       "să explici ce deosebește justiția bisericească de cea nebisericească",
+       "să înșiri instanțele bisericești formale",
+       "să cunoști instanțele din Biserica Ortodoxă Română"
+      ],
+      "puncte": [
+       "De ce e nevoie de judecată: pe lângă strădania întregii obști de a respecta normele de conduită, s-au creat organe anume care se ocupă de îndrumarea și supravegherea membrilor și de judecarea și sancționarea celor care încalcă rânduielile.",
+       "Cine îndrumă și supraveghează: toate organele de conducere din Biserică, începând de la cel mai mic slujitor și sfârșind cu cea mai înaltă autoritate ierarhică sau sinodală. Doar unora dintre ele li s-a încredințat și judecarea și pedepsirea.",
+       "Cu ce scop: apărarea ordinii juridico-canonice trebuitoare vieții Bisericii și îndreptarea celor care o tulbură.",
+       "Punctul care deosebește justiția bisericească de orice alta: în Biserică fiecare abatere de la normele de conduită, oricum s-ar numi ele, religioase, morale sau juridice, se prețuiește mai întâi sub aspectul ei de păcat, și abia în al doilea rând, când e cazul, sub acela de încălcare formală a legii.",
+       "Al doilea element al specificului: prin justiția bisericească se urmărește sprijinirea lucrării esențiale a Bisericii, adică mântuirea credincioșilor, după principiul că Biserica nu vrea moartea păcătosului.",
+       "Mărturia Sf. Pavel despre lipsa unei rânduieli la început: le cere corintenilor să găsească între ei un chip de a-și curma neînțelegerile, ca să nu ajungă la judecățile lumești. Nu trimite la vreo rânduială precisă, nu amintește vreuna pe care le-ar fi dat, ci îi mustră că nu au găsit ei înșiși un chip de a se înțelege: nu este oare între voi niciunul înțelept care să poată judeca între frații săi (I Corinteni 6, 5).",
+       "Rânduiala generală pe care o dăduse Mântuitorul: dacă greșește fratele tău, ceartă-l între tine și el; dacă te ascultă, ai câștigat pe fratele tău; dacă nu, mai ia cu tine unul sau doi, ca din mărturia lor să se lămurească toată pricina; dacă nici așa nu ascultă, spune-l Bisericii; iar dacă nu ascultă nici de Biserică, să-ți fie ca un păgân și vameș (Matei 18, 15–17).",
+       "Ce s-a născut din ea: judecata frățească și încercarea de împăcare, în care cei aflați în pricină se judecau unul pe altul, căutând să se lămurească și să stingă neînțelegerea.",
+       "A doua treaptă: părintele duhovnicesc proceda el însuși la împăcarea celor împricinați, rostind o judecată duhovnicească; dacă se împăcau, supunându-se, pricina se stingea, fiecare liniștindu-se prin îndrumările sau epitimiile duhovnicului.",
+       "A treia treaptă: dacă nu se împăcau, ori dacă duhovnicul însuși șovăia să se pronunțe singur, chiar fiind episcop, și voia să chibzuiască împreună cu ceilalți slujitori, împricinații erau chemați înaintea slujitorilor Bisericii, care alcătuiau laolaltă o instanță ce funcționa în chip firesc prin veacurile II–III.",
+       "Instanța cea mai înaltă de atunci: întreaga obște sau Biserică locală, care alcătuia cea mai înaltă instanță de judecată pentru creștinii dintr-o comunitate.",
+       "Cum se dădea hotărârea: nu arbitrar sau unilateral de episcop ori de vreun preot, nici numai de slujitori constituiți în instanță aparte, ci, în adunarea obștească, prin consimțământul sau votul tuturor membrilor Bisericii locale.",
+       "Unde se găsesc mărturii despre aceste instanțe duhovnicești: în scrierile lui Tertulian, ale Sf. Ciprian și chiar în Constituțiile Apostolice. Toate atestă că la început nu era deosebire între judecata duhovnicească și cea juridică formală; o astfel de deosebire nici nu se putea face în spiritul autentic al justiției bisericești.",
+       "Când apare deosebirea: abia în veacul al IV-lea, după ce prin Edictul de la Milan (313) creștinismul a dobândit libertate și oarecare sprijin din partea statului, prin scutiri și privilegii.",
+       "Întâia instanță formală: instanța episcopală, creată chiar de Constantin cel Mare în anul 320, printr-o lege reînnoită mai târziu. E cea mai însemnată și a ținut de-a lungul întregii epoci romane și bizantine.",
+       "Instanțele superioare mixte: prezidate de patriarhul Constantinopolului, cu competență mixtă, bisericească și nebisericească, civilă și penală, pentru cauze deosebite. Au fost cele mai înalte instanțe centrale ale statului bizantin, numai împăratul având dreptul de a le casa hotărârile și de a judeca unele cauze ca instanță supremă de competență nelimitată, atât în treburile de stat, cât și în cele bisericești.",
+       "Până când se amintesc: până târziu în epoca bizantină, în vremea patriarhului Nicolae Misticul, în anii 921–923, și în veacurile următoare.",
+       "Urmașele lor la noi: așa-numitele divanuri domnești, bine cunoscute în istoria Țărilor Române.",
+       "Instanțele strict bisericești, apărute tot în veacul al IV-lea: instanța episcopală în alcătuirea ei veche; apoi, în ordinea apariției și a însemnătății, până la instanța exarhală, adică scaunul central al diecezei sau al exarhatului, ca sinod exarhal deplin ori restrâns, prevăzută de can. 6, II ec. și 9 și 17, IV ec.; și instanța patriarhală, prevăzută de aceleași canoane.",
+       "Instanțele cu caracter excepțional: instanța reprezentată de sinodul ecumenic, cu însemnătate deosebită mai ales la scaunul din Constantinopol și la cel din Roma; instanța sinodală a Bisericilor autocefale, păstrată până astăzi; instanțele excepționale ale judecătorilor aleși dintre episcopi sau dintre alte fețe bisericești (can. 14 Antiohia).",
+       "Privilegiul de judecător ales: canoanele de la Sardica (3, 4 și 5) amintesc pe episcopul Romei, Iuliu, căruia îi asigură privilegiul de judecător mai înalt al pricinilor bisericești, în calitate de judecător ales, adică lăsat la libera alegere a celor aflați în litigiu.",
+       "Instanțele pentru monahi: s-au organizat cu vremea instanțe superioare celor episcopale, pe la centrele mitropolitane, exarhale sau patriarhale, și pe lângă autoritatea centrală a Bisericilor autocefale și autonome.",
+       "După ce norme se judecă: mai întâi după normele religioase, morale și juridice ale Bisericii, și nu arareori și după normele dreptului roman, apoi ale celui bizantin, din care s-au împrumutat atât principii și norme judiciare, cât și regulile de procedură.",
+       "Punctul de care nu se poate trece: oricâte și oricât de însemnate ar fi instanțele formale, ele au rămas în primul rând instanțe duhovnicești, neputând să-și sustragă lucrarea de la prețuirea fiecărei abateri sub aspectul ei de păcat.",
+       "Instanța cea mai de sus: a rămas cea duhovnicească, reprezentată de episcopi și de presbiteri, de la a cărei hotărâre nu se poate face nici apel, nici recurs; funcționează după normele prevăzute pentru administrarea Tainei Pocăinței.",
+       "De ce nu există apel acolo: fie că e reprezentată de episcop, fie de presbiter, instanța duhovnicească e de același nivel. Nu se poate face apel de la preot la episcop, nici de la episcop la sinod, nici de la preot la sinod, fiindcă orice duhovnic, indiferent de treapta lui, leagă și dezleagă cu putere egală, nesupusă cenzurii, nici măcar a Sinodului.",
+       "Numărul de instanțe spre care s-a tins: trei ca minimum, patru ca maximum.",
+       "Ordinea lor: instanța protopopească, instanța eparhială, instanța mitropolitană și instanța centrală de tip exarhal, patriarhal sau de alt tip, după caracteristicile fiecărei Biserici autocefale.",
+       "În Biserica Ortodoxă Română, pentru clerici: trei niveluri, numite consistorii. Consistoriul protopopesc, consistoriul eparhial și consistoriul central bisericesc.",
+       "Pe ce se întemeiază: pe sfintele canoane, pe Statutul de organizare și funcționare al Bisericii Ortodoxe Române (art. 145–158), pe Regulamentul de procedură a instanțelor disciplinare și de judecată pentru preoții de mir, ieromonahi și cântăreți, și pe Regulamentul pentru organizarea vieții monahale.",
+       "Pentru monahi: instanțele se numesc consilii de disciplină și funcționează în baza Regulamentului pentru organizarea vieții monahale.",
+       "Pentru ierarhi: instanța de judecată este Sfântul Sinod.",
+       "Organul individual: chiriarhul locului este organul individual de disciplină.",
+       "O temă pe care Floca o pune în legătură cu codificarea: obiceiul de drept, care a avut cândva o însemnătate deosebită în Biserică și care rareori își mai găsește astăzi aplicare. El spune că trebuie neapărat codificat vechiul obicei de drept bisericesc, fiindcă despre formarea unui obicei nou nu se mai poate vorbi în condițiile schimbărilor rapide de astăzi.",
+       "Marginea libertății de a legifera: Biserica și-a păstrat întreaga putere legiuitoare și nu cunoaște nicio îngrădire a ei decât aceea pe care o hotărăște singură. Libertatea ei nu poate fi mărginită decât de învățătura de credință și de normele morale care decurg din ea, nu de vreo normă juridică.",
+       "De ce se păstrează totuși norme fără aplicare: multe dintre normele fără aplicare la viața Bisericii de azi sunt păstrate în codul canonic ca modele ale vechii legislații, iar unele pot servi la stabilirea de norme noi, prin analogie."
+      ],
+      "extra": [
+       "Paginile din manual: pp. 228–237, cu nota despre obicei de la p. 228.",
+       "Punctul cel mai cerut la examen: că în Biserică abaterea se judecă întâi ca păcat, și că instanța duhovnicească e deasupra tuturor, fără apel și fără recurs.",
+       "Pentru lucrarea de laborator, articolele 145–158 din Statut sunt exact locul unde stau instanțele de judecată."
+      ],
+      "termeni": [
+       [
+        "judecată frățească",
+        "Împăcarea celor în pricină între ei, născută din povața de la Matei 18, 15–17."
+       ],
+       [
+        "instanță duhovnicească",
+        "Judecata episcopului sau a preotului în scaunul mărturisirii; fără apel și fără recurs."
+       ],
+       [
+        "instanță episcopală",
+        "Prima instanță bisericească formală, creată de Constantin cel Mare în 320."
+       ],
+       [
+        "divan domnesc",
+        "Urmașa instanțelor centrale bizantine în Țările Române."
+       ],
+       [
+        "judecător ales",
+        "Ierarh lăsat la libera alegere a părților aflate în pricină (can. 14 Antiohia; 3–5 Sardica)."
+       ],
+       [
+        "consistoriu",
+        "Instanța de judecată pentru clerici în Biserica Ortodoxă Română."
+       ],
+       [
+        "consiliu de disciplină",
+        "Instanța de judecată pentru monahi."
+       ],
+       [
+        "chiriarh",
+        "Episcopul cârmuitor; organul individual de disciplină în eparhie."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Din ce s-a născut judecata bisericească?",
+        "Din povața Mântuitorului de la Matei 18, 15–17, prin judecata frățească și încercarea de împăcare; apoi prin judecata duhovnicului, apoi prin instanța slujitorilor Bisericii și, cea mai înaltă, adunarea obștii locale, care hotăra prin consimțământul tuturor."
+       ],
+       [
+        "Ce deosebește justiția bisericească de cea nebisericească?",
+        "Că în Biserică orice abatere se prețuiește mai întâi sub aspectul ei de păcat și abia apoi ca încălcare a legii; și că ea urmărește sprijinirea mântuirii credincioșilor, după principiul că Biserica nu vrea moartea păcătosului. De aceea și instanțele formale rămân în primul rând duhovnicești."
+       ],
+       [
+        "Care sunt instanțele bisericești formale?",
+        "Instanța episcopală, creată în 320; apoi cele dezvoltate odată cu organizarea Bisericii, până la instanța exarhală și cea patriarhală (can. 6, II ec.; 9, 17, IV ec.). Cu caracter excepțional: sinodul ecumenic, instanța sinodală a Bisericilor autocefale, judecătorii aleși, și unele căpetenii cu privilegiu personal."
+       ],
+       [
+        "Care sunt instanțele din Biserica Ortodoxă Română?",
+        "Pentru clerici, trei consistorii: protopopesc, eparhial și central bisericesc. Pentru monahi, consiliile de disciplină. Pentru ierarhi, Sfântul Sinod. Chiriarhul locului este organul individual de disciplină."
+       ]
+      ],
+      "test": [
+       [
+        "În Biserică, orice abatere se judecă mai întâi ca:",
+        [
+         "încălcare a legii",
+         "păcat",
+         "contravenție"
+        ],
+        1
+       ],
+       [
+        "Prima instanță bisericească formală a fost creată de Constantin cel Mare în anul:",
+        [
+         "313",
+         "320",
+         "325"
+        ],
+        1
+       ],
+       [
+        "De la hotărârea instanței duhovnicești:",
+        [
+         "se poate face apel la episcop",
+         "nu se poate face nici apel, nici recurs",
+         "se poate face recurs la sinod"
+        ],
+        1
+       ],
+       [
+        "Instanțele de judecată pentru clerici la noi se numesc:",
+        [
+         "consistorii",
+         "consilii de disciplină",
+         "dicasterii"
+        ],
+        0
+       ],
+       [
+        "Instanța de judecată pentru ierarhi este:",
+        [
+         "consistoriul central",
+         "Sfântul Sinod",
+         "chiriarhul"
+        ],
+        1
+       ],
+       [
+        "Privilegiul de judecător ales e amintit, pentru episcopul Iuliu al Romei, în canoanele de la:",
+        [
+         "Sardica",
+         "Antiohia",
+         "Cartagina"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "20. Abateri, delicte și pedepse bisericești",
+      "intro": "Canoanele nu cuprind, spune Floca, nici măcar o urmă de sistematizare a faptelor ilicite și a pedepselor. În mod obișnuit, delictele se împart doar după cele două categorii de făptuitori, laici și clerici. Dar în Biserică sunt trei stări, nu două, și de aici încolo începe munca de ordonare pe care o face manualul.",
+      "retine": "Terminologia e împrumutată din dreptul profan: infracțiune înseamnă rupere a legii, delict înseamnă părăsire a ei, contravenție înseamnă venire împotriva ei. Pedepsele pentru laici urcă de la oprirea de la Împărtășanie la excomunicare și la anatemă; pentru clerici, de la depunerea din treaptă la caterisire, apoi excomunicare și anatemă. Caterisirea e de două feluri.",
+      "ob": [
+       "să deosebești infracțiunea, delictul, contravenția și abaterea",
+       "să împarți delictele bisericești după stări și după ramurile puterii",
+       "să înșiri pedepsele pentru laici și pentru clerici, în ordinea greutății",
+       "să cunoști pedepsele pe care le dă chiriarhul direct și procedura de judecată"
+      ],
+      "puncte": [
+       "De ce trebuie măsuri: autoritatea bisericească e îndreptățită să ia măsurile cele mai potrivite pentru îndreptarea celor care săvârșesc abateri, pentru ferirea celorlalți credincioși de înrâuririle negative, și pentru apărarea bunei rânduieli statornicite prin normele canonice.",
+       "Dubla calificare a abaterii: orice abatere săvârșită de un membru al Bisericii primește întâi o calificare religioasă-morală și abia în al doilea rând una juridică. De aceea toate abaterile, oricum s-ar numi, sunt socotite în esența lor păcate, iar greutatea lor se prețuiește după greutatea păcatelor pe care le arată.",
+       "Infracțiunea: înseamnă înfrângere sau rupere a legii; de la latinescul infractio, din verbul infrango, care înseamnă rup. În practică se raportează la legile penale.",
+       "Delictul: înseamnă părăsire sau ocolire, adică lăsarea legii la o parte; de la latinescul delictum, din verbul deliquo, care înseamnă părăsesc, abandonez. Doctrina juridică a păstrat termenul pentru abaterile de natură civilă, fără caracter penal.",
+       "Contravenția: înseamnă umblare sau venire împotriva legii; din verbul contravenire, a veni în contra. Se folosește pentru încălcarea legii administrative.",
+       "Abaterea: termenul rezervat pentru încălcarea dispozițiilor disciplinare.",
+       "Observația critică a lui Floca: legiuirile bisericești nu cuprind măcar o urmă de sistematizare a faptelor ilicite și a pedepselor bisericești după criterii precise.",
+       "Cum se împart de obicei: în canoane și în doctrina canonică, faptele ilicite se numesc delicte bisericești și se împart numai după cele două categorii de făptuitori, laici și clerici; de aceea și pedepsele sunt grupate în pedepse pentru laici și pedepse pentru clerici.",
+       "Ce lipsește din această împărțire: în Biserică există trei categorii de membri, adică trei stări, laică, clericală și monahală; firesc ar fi să se țină seamă și de faptele ilicite specifice stării monahale.",
+       "Delicte ale laicilor, câteva din cele arătate de manual: perjurul (can. 25 ap.; 10, 17, 29, 64 Sf. Vasile cel Mare); și cele împotriva îndatoririlor bisericești, adică neîmplinirea îndatoririi de a primi unele Taine, de a participa la slujbe, de a susține biserica, ori îndeletnicirea cu treburi nedemne de calitatea de creștin.",
+       "Circumstanța agravantă: ori de câte ori asemenea abateri sunt săvârșite de un cleric sau de un monah, ele dobândesc o greutate mai mare decât la simpli laici; calitatea clericală sau monahală e, limpede, o împrejurare care agravează atât fapta, cât și pedeapsa.",
+       "Delictele proprii stării clericale: cele pe care numai clericii le pot săvârși, prin încălcarea normelor privitoare la cele trei categorii de lucrări pe care sunt datori să le săvârșească. Se împart și ele în trei.",
+       "Întâia categorie, în legătură cu puterea învățătorească: propovăduirea în afara unității în care clericul are competență, refuzul de a propovădui dreapta credință.",
+       "A doua, în legătură cu puterea sfințitoare: săvârșirea de acte sfinte împotriva rânduielilor prescrise, sau refuzul de a le săvârși, divulgarea secretului mărturisirii, neglijarea îndatoririlor sacerdotale.",
+       "Abaterile sancționate, din lista manualului: neglijența sau neascultarea în îndeplinirea datoriilor bisericești; căutarea de certuri și provocarea de neînțelegeri în Biserică, ori impunerea cu sila a plății serviciilor religioase; executarea unor hotărâri înainte de aprobarea organelor superioare; săvârșirea celor sfinte în altă parohie fără aprobarea chiriarhului sau fără consimțământul preotului locului; părăsirea parohiei sau șederea îndelungată în afara ei fără știrea episcopului; incorectitudini în afaceri oficiale; faptele mai puțin grave împotriva ordinii și bunei cuviințe.",
+       "Delictele disciplinare, din aceeași listă: săvârșirea cu de la sine putere a lucrărilor sfinte de un preot sau diacon suspendat ori depus legal; părăsirea cu de la sine putere a locului de slujire; neglijarea ritualului prescris; violarea secretului mărturisirii; îndeletnicirea cu afaceri potrivnice chemării preoțești; perjurul; sacrilegiul sau ierosilia; blasfemia; calomnierea și acuzarea neîntemeiată a oricărui cleric, a căpeteniilor Bisericii sau a instituțiilor ei; adulterul; beția; curvia; jocul de noroc; apostazia; erezia; schisma; simonia; neglijarea îndatoririlor impuse de Statut și de Regulamente.",
+       "Întâia pedeapsă pentru laici: epitimia care stă în oprirea vremelnică de la Împărtășanie. Se numește și afurisire sau excomunicare, dar numai în înțelesul acestei opriri vremelnice, de unde și cuvântul excomunicare, adică scoatere de la împărtășire.",
+       "Cum se poate agrava: prin oprirea de a participa la slujbe și prin lipsirea de administrarea vreunei Taine sau ierurgii în timpul cât durează oprirea; o astfel de epitimie se numește uneori interdict.",
+       "Excomunicarea în sens propriu: îndepărtarea din Biserică prin lipsirea de calitatea de membru și, implicit, de orice drept legat de această calitate.",
+       "Anatema: numită și blestem sau afurisenie, stă în supunerea celui excomunicat la cea mai grea pedeapsă bisericească ce se poate închipui, echivalentă cu pedeapsa capitală, și se aplică prin rostirea unui blestem asupra celui vinovat de cele mai grele abateri, în care stăruie cu îndărătnicie.",
+       "O precizare istorică: în Biserica veche anatema însemna și simpla excomunicare, adică lepădare (can. 18 Ancira).",
+       "La clerici, ordinea e alta: nici excomunicarea propriu-zisă, nici anatema nu se pot aplica înainte ca cei în cauză să fi fost supuși pedepsei care îi lipsește de starea clericală, adică caterisirii.",
+       "Caterisirea: lipsirea de starea clericală sau preoțească; se mai numește și coborârea în rândul laicilor. Este de două feluri: caterisirea pentru orice fel de abatere, afară de hula împotriva Duhului Sfânt, apostazie și schismă; și caterisirea pentru una din aceste trei abateri capitale.",
+       "Depunerea din treaptă: pedeapsă prevăzută de canoane pentru clerici, fără pierderea calității de cleric.",
+       "Ordinea greutății la clerici: depunerea din treaptă, apoi caterisirea, apoi excomunicarea în sensul de excludere din Biserică, și în cele din urmă anatema.",
+       "Afurisirea la clerici: are înțelesul de pedeapsă care precedă caterisirea (can. 5 ap.; 12, 13, VI ec.).",
+       "Pedepse pentru monahi: felurite epitimii aparte, scrise în pravilele călugărești, care merg până la excluderea din cinul monahal. Pentru monahii care fac parte din cler se aplică pedepsele pentru cler, dar cu o nuanță de greutate mai mare, starea monahală fiind în acest caz o circumstanță agravantă.",
+       "Deosebirea din Regulamentul de procedură al Bisericii Ortodoxe Române: între pedepsele aplicate numai de chiriarh și cele aplicate de chiriarh și de instanțele disciplinare și de judecată; acestea din urmă se împart, după greutatea cazului, în pedepse vremelnice și pedepse disciplinare.",
+       "Pedepsele pe care chiriarhul le dă direct și fără drept de recurs, pe baza unei anchete regulamentare sau a unui raport al organelor din subordine: avertismentul și dojana arhierească; pierderea oficiului de paroh; oprirea de a săvârși anumite lucrări sfinte până la 90 de zile într-un an; oprirea totală de la săvârșirea lucrărilor sfinte până la 30 de zile.",
+       "Cine aplică pedepsele: instanțele de judecată, începând cu instanța duhovnicească și sfârșind cu sinodul ecumenic.",
+       "Procedura: cu excepția instanței duhovnicești, instanțele bisericești urmează o procedură asemănătoare cu aceea a instanțelor de stat, din practica cărora și-au însușit-o; elementele ei nu sunt însă aceleași în toate Bisericile locale.",
+       "Actele procedurale, în ordine: ancheta sau instrucția; introducerea acțiunii, din oficiu sau la cererea celor interesați; fixarea termenului și citarea părților; dezbaterea publică, cu administrarea probelor și asigurarea dreptului de apărare; deliberarea și pronunțarea; producerea hotărârii motivate, cu asigurarea dreptului de apel sau de recurs la cel puțin două sau trei instanțe superioare; judecarea recursului; revizuirea și casarea hotărârii.",
+       "Ce se împrumută din legile statului, prin analogie: felurile de probe care pot fi administrate, mai ales martorii, despre care există de altfel numeroase norme canonice; termenele de judecată, de apel și de recurs; procedura de revizuire sau de casare; și prescripțiile.",
+       "Ridicarea pedepselor: toate pedepsele, inclusiv anatema, pot fi ridicate în cazul celor care se pocăiesc și cer împăcarea cu Biserica.",
+       "Cine rămâne în afară: cei care trec din această viață fără a se pocăi și fără a cere să fie dezlegați. Pentru unii ca aceștia nu sunt îngăduite nici rugăciunile care se fac pentru iertarea păcatelor celor nedezlegați. Cei care mor în stare de anatemă sau de excomunicare nu pot avea înmormântare creștină, iar clericii care mor caterisiți sunt înmormântați ca simpli mireni.",
+       "Cele cinci trepte ale penitenței la reprimire: în Biserica veche cei excomunicați treceau prin cinci trepte până la reprimirea deplină, dar toate aceste rânduieli au devenit de mult caduce.",
+       "Cine poate ridica pedepsele: instanțele însele sau organele superioare învestite cu puterea de a reforma, a casa sau a revizui hotărârile. Pedepsele duhovnicești însă nu pot fi ridicate sau schimbate decât de cei care le-au aplicat, ori de urmașii lor canonici în funcțiune.",
+       "Pe nivele: în fiecare eparhie, schimbarea și ridicarea pedepselor stabilite de instanțe este un drept exclusiv al episcopului eparhiot; în unitățile mai mari și în toate Bisericile autocefale, dreptul revine numai sinodului plenar."
+      ],
+      "extra": [
+       "Paginile din manual: pp. 238–247.",
+       "Cele patru cuvinte se țin minte prin etimologie: infracțiune = rup legea, delict = părăsesc legea, contravenție = vin împotriva legii, abatere = calc o dispoziție disciplinară.",
+       "Scara pedepselor la clerici, în ordine: depunere din treaptă, caterisire, excomunicare, anatemă. La laici: oprire de la Împărtășanie, excomunicare, anatemă."
+      ],
+      "termeni": [
+       [
+        "infracțiune",
+        "Rupere a legii; de la infrango, rup. Se raportează la legile penale."
+       ],
+       [
+        "delict",
+        "Părăsire sau ocolire a legii; de la deliquo, abandonez."
+       ],
+       [
+        "contravenție",
+        "Venire împotriva legii; de la contravenire."
+       ],
+       [
+        "interdict",
+        "Epitimie agravată, cu oprirea de la slujbe și de la Taine, pe durata opririi de la Împărtășanie."
+       ],
+       [
+        "caterisire",
+        "Lipsirea de starea clericală; se mai numește coborârea în rândul laicilor."
+       ],
+       [
+        "depunere din treaptă",
+        "Pedeapsă care scoate din treaptă fără a lua calitatea de cleric."
+       ],
+       [
+        "ierosilie",
+        "Sacrilegiul, adică furtul sau pângărirea celor sfinte."
+       ],
+       [
+        "simonie",
+        "Vânzarea sau cumpărarea celor sfinte, mai ales a hirotoniei."
+       ],
+       [
+        "perjur",
+        "Jurământul strâmb; delict pomenit și pentru laici și pentru clerici."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Cum se deosebesc infracțiunea, delictul, contravenția și abaterea?",
+        "Infracțiunea e ruperea legii, de la infrango, și se raportează la legile penale; delictul e părăsirea sau ocolirea legii, de la deliquo, folosit pentru abateri civile; contravenția e venirea împotriva legii, pentru încălcarea legii administrative; abaterea, pentru încălcarea dispozițiilor disciplinare."
+       ],
+       [
+        "Cum se împart delictele bisericești?",
+        "De obicei numai după cei doi feluri de făptuitori, laici și clerici, deși în Biserică sunt trei stări, cu cea monahală. Cele proprii clericilor se împart după cele trei ramuri ale puterii: în legătură cu puterea învățătorească, cu cea sfințitoare și cu cea conducătoare. Calitatea clericală sau monahală este circumstanță agravantă."
+       ],
+       [
+        "Care sunt pedepsele, în ordinea greutății?",
+        "Pentru laici: oprirea vremelnică de la Împărtășanie, numită și afurisire, care se poate agrava până la interdict; excomunicarea în sens propriu, adică scoaterea din Biserică; anatema. Pentru clerici: depunerea din treaptă, caterisirea, excomunicarea, anatema; afurisirea precedă caterisirea."
+       ],
+       [
+        "Ce pedepse dă chiriarhul direct și cum arată procedura?",
+        "Fără drept de recurs: avertismentul și dojana arhierească, pierderea oficiului de paroh, oprirea de a săvârși anumite lucrări sfinte până la 90 de zile într-un an, oprirea totală până la 30 de zile. Procedura urmează pe cea de stat: anchetă, acțiune, citare, dezbatere cu probe și apărare, deliberare, hotărâre motivată cu drept de apel, recurs, revizuire și casare."
+       ]
+      ],
+      "test": [
+       [
+        "Cuvântul delict vine de la un verb care înseamnă:",
+        [
+         "rup",
+         "părăsesc",
+         "vin împotrivă"
+        ],
+        1
+       ],
+       [
+        "Caterisirea se mai numește:",
+        [
+         "coborârea în rândul laicilor",
+         "depunere din treaptă",
+         "interdict"
+        ],
+        0
+       ],
+       [
+        "La clerici, excomunicarea și anatema se pot aplica numai după:",
+        [
+         "avertisment",
+         "caterisire",
+         "depunere din treaptă"
+        ],
+        1
+       ],
+       [
+        "Oprirea totală de la lucrările sfinte pe care o poate da direct chiriarhul este de până la:",
+        [
+         "30 de zile",
+         "90 de zile",
+         "un an"
+        ],
+        0
+       ],
+       [
+        "Anatema, în cazul celui care se pocăiește:",
+        [
+         "nu poate fi ridicată",
+         "poate fi ridicată",
+         "se preschimbă în caterisire"
+        ],
+        1
+       ],
+       [
+        "În eparhie, ridicarea pedepselor date de instanțe e dreptul exclusiv al:",
+        [
+         "episcopului eparhiot",
+         "sinodului plenar",
+         "consistoriului central"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "21. Puterea executivă și administrația bisericească",
+      "intro": "Deosebirea dintre executivul statului și cel al Bisericii stă într-un singur lucru: în Biserică lipsește cu desăvârșire orice folosire a forței sau a constrângerii fizice pentru aducerea la îndeplinire a legii. Tocmai lipsa acestui element putea pune sub semnul întrebării dacă e vorba de o putere executivă; Floca arată că este.",
+      "retine": "Actele puterii executive de stat sunt de trei feluri: aplicare administrativă a legilor, aplicare a hotărârilor judecătorești, și folosirea forței; în Biserică lipsește a treia. Împărțirea bisericească urmează împărțirea politică a statului (can. 17, IV ec.; 38, VI ec.). Episcopul se judecă de 12 episcopi, presbiterul de 7, diaconul de 4.",
+      "ob": [
+       "să arăți ce deosebește executivul bisericesc de cel de stat",
+       "să dai regula despre împărțirea unităților bisericești după cea politică",
+       "să numești cele patru acte ale instituirii în funcțiune a clerului",
+       "să cunoști numărul de episcopi care judecă fiecare treaptă"
+      ],
+      "puncte": [
+       "Cele trei subdiviziuni ale puterii conducătoare: puterea legislativă sau legiuitoare; puterea judecătorească sau judiciară; puterea executivă, numită și puterea împlinitoare a Bisericii.",
+       "Unde apare greutatea: la primele două nu e nicio greutate de înțelegere, pe când la cea executivă se întâmpină greutăți legate de specificul ei în viața Bisericii.",
+       "Întâia greutate: deosebirea de conținut față de puterea executivă a statului. În cuprinsul acesteia intră și acte care stau în folosirea forței organizate pentru ducerea la îndeplinire a legii; în cuprinsul celei bisericești lipsește cu desăvârșire orice act de folosire a forței sau a constrângerii fizice.",
+       "Cele trei categorii de acte ale executivului de stat: acte de aplicare pe cale administrativă a dispozițiilor din legi și hotărâri cu caracter normativ; acte de aplicare a hotărârilor judecătorești; și acte de folosire a forței fizice organizate, a mijloacelor coercitive, ca să se impună respectul legilor.",
+       "Ce rămâne în Biserică: aducerea la îndeplinire a imperativelor legii, adică aplicarea legilor, după rânduieli care țin seamă de natura și de misiunea Bisericii. Specificul ei e tocmai nefolosirea forței organizate, pe care statul o folosește în chip curent.",
+       "Cele trei feluri de acte executive bisericești: acte de administrație instituțională, numite și acte de administrație curentă sau comună; acte de administrație economică; și acte de aplicare a hotărârilor instanțelor judiciare proprii.",
+       "Întâia categorie a actelor curente: acelea prin care se creează și se modifică unitățile centrale, teritoriale și locale ale Bisericii, fiindcă în cadrul lor se desfășoară tot restul activității bisericești.",
+       "Canonul 17 al Sinodului IV ecumenic: parohiile de la sate sau de la țară să rămână nestrămutate la episcopii care le dețin, mai ales dacă le-au administrat fără împotrivire vreme de treizeci de ani; iar dacă vreo cetate s-a înnoit prin puterea împărătească sau se va înnoi, atunci și împărțirea parohiilor bisericești să urmeze alcătuirilor civile și de stat.",
+       "Canonul 38 Trulan: păstrează și întărește hotărârea de la Calcedon, spunând că, dacă vreo cetate s-a înnoit prin puterea împărătească sau s-ar înnoi, împărțirii politice și de stat să-i urmeze și rânduiala treburilor bisericești.",
+       "Sinoadele autocefale ca organe executive: față de sinoadele ecumenice și de cele panortodoxe, sinoadele Bisericilor autocefale sunt de fapt organe sinodale executive, ceea ce nu le răpește caracterul de organe deliberative pentru unitățile în fruntea cărora se află. Sunt datoare să ducă la îndeplinire hotărârile organelor sinodale superioare.",
+       "Unde e greu de deosebit legislativul de executiv: tocmai la actele prin care se creează, se delimitează, se organizează și se modifică unitățile bisericești; la constituirea organelor sinodale de orice nivel, afară de cele ecumenice sau panortodoxe; la convocarea și întrunirea lor; la desfășurarea lucrărilor; la aducerea hotărârilor; și la alegerea și instituirea slujitorilor.",
+       "Alcătuirea organelor sinodale: de-a lungul istoriei au avut fie o alcătuire strict clericală, iar mai pe urmă strict arhierească, fie una mixtă, cuprinzând, pe lângă clericii de toate treptele, și reprezentanți ai credincioșilor. Amândouă s-au păstrat până astăzi în toată Ortodoxia.",
+       "La noi, organele strict arhierești: Sfântul Sinod plenar, Sinodul permanent și Sinodul mitropolitan.",
+       "La noi, organele mixte: Adunarea Națională Bisericească, Adunarea eparhială și Adunarea parohială.",
+       "Canonul 37 apostolic: sinodul episcopilor să se țină de două ori pe an și să cerceteze laolaltă dogmele dreptei credințe și să hotărască în privința controverselor bisericești; anume o dată în a patra săptămână a Cincizecimii, iar a doua oară în a douăsprezecea zi a lunii octombrie.",
+       "Întărirea de la Sinodul IV: potrivit canoanelor sfinților părinți, episcopii din fiecare eparhie să se întrunească de două ori pe an la un loc, unde ar socoti episcopul mitropoliei, iar cei care nu vin fără motiv întemeiat să se mustre frățește.",
+       "Canonul 8 Trulan, pogorământul: fiindcă din pricina năvălirilor barbarilor și din alte pricini este cu neputință ca întâistătătorii să țină sinod de două ori pe an, se hotărăște ca în fiecare eparhie să se țină sinod în orice caz o dată pe an, de la sărbătoarea Sfintelor Paști până la sfârșitul lunii octombrie, în localitatea pe care o va socoti episcopul mitropoliei. Iar episcopii care nu se întrunesc, fiind sănătoși și slobozi de orice treabă de neocolit, să se certe frățește.",
+       "Canonul 18 Cartagina: obligativitatea convocării sinodului în fiecare an pentru pricinile bisericești însemnate, la care cei care țin primele scaune ale eparhiilor să trimită din sinoadele lor episcopi reprezentanți, pe doi sau pe câți vor alege, ca sinodul întrunit să poată avea deplină autoritate. Iar canonul 73 Cartagina precizează ziua.",
+       "Canonul de la Laodiceea despre purtarea la sinod: nu se cuvine ca episcopii, chemați fiind la sinod, să bârfească, ci să meargă și să învețe, sau să se învețe, pentru îndreptarea Bisericii și a celorlalți.",
+       "Cele patru acte ale instituirii în funcțiune a clerului: alegerea propriu-zisă, prin voința întregului corp al credincioșilor și al slujitorilor din localitate sau din unitatea mai mare; examinarea sau verificarea celui ales, adică cercetarea canonică, spre a se vedea dacă e potrivit; hirotonia în treapta pentru care s-a făcut alegerea; și introducerea în funcțiune.",
+       "Ce s-a adăugat la treptele episcopale: așa-numita învestitură.",
+       "Cine le săvârșește: în cazul treptelor episcopale, diversele tipuri de sinoade împreună cu întâistătătorii marilor unități; în cazul altor clerici, numai ierarhii competenți.",
+       "Norme canonice despre cler: ispitirea canonică (can. 2 ap.); clerul să țină pravilele și la mutare și la purtare (can. 15 ap.; 2, I ec.; 17, VI ec.); orice cleric să fie sub jurisdicția unui episcop (can. 15, 16, I ec.; 6, 8, 10, IV ec.); să fie verificați cei care, venind dintre eretici, vor să devină clerici (can. 8, I ec.; 7, II ec.; 95, VI ec.; 7 Laod.; 1, 47 Sf. Vasile cel Mare; 12 Teofil al Alexandriei).",
+       "Ce consacră obiceiul: alegerea tuturor treptelor clerului prin conlucrarea, pe scară mai largă sau mai restrânsă, a tuturor membrilor unităților bisericești la desemnarea persoanelor potrivite.",
+       "La noi, unde stau rânduielile: în Statutul de organizare și funcționare al Bisericii Ortodoxe Române, capitolul despre recrutarea personalului bisericesc, secția despre numirea clerului din parohii și alegerea clerului superior, articolele 119–132, și în Regulamentul pentru numirea și transferarea clerului din parohii.",
+       "O pildă din acele norme: cântăreții bisericești se recrutează dintre absolvenții școlilor de cântăreți și se numesc, sau se confirmă în caz de alegere, de episcop, la propunerea consiliului eparhial.",
+       "Învestitura în Apus: a fost la un moment dat pricină de neînțelegeri grele între autoritatea bisericească și cea de stat, fiindcă ierarhii ajunseseră nu numai dregători cu atribuții bisericești, ci și dregători cu atribuții civile și politice, ca seniori feudali, cu drepturi uneori mai mari decât ale baronilor și principilor.",
+       "Actele de creare a așezămintelor: ale școlilor teologice și ale mănăstirilor, inclusiv ale stavropighiilor, sunt tot acte de administrație instituțională.",
+       "Canoanele despre mănăstiri: nimeni nu poate întemeia mănăstire fără binecuvântarea episcopului competent (can. 4, IV ec.; 17, VII ec.; 1, I–II); mănăstirile stau sub strictă supraveghere a episcopului eparhiot (can. 4 și 8, IV ec.); episcopul care zidește mănăstire în paguba episcopiei să fie supus certării cuvenite (can. 7, I–II).",
+       "Numărul de judecători pentru fiecare treaptă: episcopul să se judece de doisprezece episcopi, presbiterul de șapte, iar diaconul de patru (can. 74 ap.; can. 5, I ec.; can. 9, IV ec.; can. 20 Antiohia; can. 2, 12, 14 Cartagina).",
+       "Cine s-a ocupat anume de asta: părinții de la sinodul din Cartagina, pentru instituirea instanțelor de judecare a episcopilor africani și a celor apuseni (can. 8, 10, 12, 19, 23, 28, 105 Cartagina).",
+       "Dispensele: o categorie aparte de acte de administrație instituțională, adică actele prin care se ridică obligativitatea legilor în anumite cazuri, privitoare la vârsta matrimonială, la gradele de înrudire, la timpul oprit pentru nuntă, la administrarea Botezului și a Cununiei în afara bisericii.",
+       "De ce Biserica folosește și mijloace materiale: pare la prima vedere lucrul cel mai străin de natura și de misiunea ei, dar mijloacele economice țin, înainte de toate, de natura omului, fiind un factor de neocolit, de care nimeni nu se poate lipsi.",
+       "Ce este un bun economic: orice mijloc material în stare să împlinească o trebuință firească sau legitimă a indivizilor ori a grupurilor sociale.",
+       "De unde vine cuvântul avere: de la habere, a avea, adică a avea în sensul de a stăpâni și de a dispune de un bun. Bunurile economice ajunse în stăpânire dobândesc nu numai o poziție și un rost deosebit, prin destinația care li se dă, ci și acest nume.",
+       "Temeiul proprietății, la Floca: ce determină dreptul de proprietate și întinderea lui e realitatea concretă a vieții omenești, care se arată în două înfățișări deopotrivă firești și legitime, cea individuală și cea socială sau de grup; fiecare are în legile firii un temei îndestulător.",
+       "Urmarea: trebuințele indivizilor sunt firesc mai puține decât ale colectivităților, de aceea indivizii sunt îndreptățiți să dețină cantități mai mici de mijloace economice decât grupurile.",
+       "Monahii: cei care au depus votul sărăciei de bunăvoie nu au îngăduința de a avea avere proprie (can. 6, I–II).",
+       "De ce lucrarea instanțelor are și caracter administrativ: fiindcă prin ea se stabilește și se împarte necontenit dreptatea, care e unul dintre pilonii așezămintelor obștești și un mijloc auxiliar de cea mai mare însemnătate pentru toată lucrarea Bisericii."
+      ],
+      "extra": [
+       "Paginile din manual: pp. 247–266.",
+       "Numerele de judecători sunt un punct clasic de examen: 12 pentru episcop, 7 pentru presbiter, 4 pentru diacon.",
+       "Canonul 17 al Sinodului IV și canonul 38 Trulan dau regula că împărțirea bisericească urmează împărțirea politică; e temeiul canonic al oricărei reorganizări de eparhii."
+      ],
+      "termeni": [
+       [
+        "putere împlinitoare",
+        "Alt nume al puterii executive a Bisericii."
+       ],
+       [
+        "administrație instituțională",
+        "Actele curente prin care se creează și se conduc unitățile și organele Bisericii."
+       ],
+       [
+        "învestitură",
+        "Actul adăugat la instituirea în treptele episcopale."
+       ],
+       [
+        "cercetare canonică",
+        "Verificarea celui ales, înaintea hirotoniei; se numește și ispitire canonică."
+       ],
+       [
+        "stavropighie",
+        "Mănăstire sau biserică scoasă de sub jurisdicția locală."
+       ],
+       [
+        "dispensă",
+        "Act prin care se ridică obligativitatea unei legi într-un caz anume."
+       ],
+       [
+        "avere",
+        "Bun economic ajuns în stăpânire; de la habere, a avea."
+       ],
+       [
+        "mijloace coercitive",
+        "Forța fizică organizată; lipsește din executivul bisericesc."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce deosebește executivul bisericesc de cel de stat?",
+        "Că din cuprinsul celui bisericesc lipsește cu desăvârșire orice act de folosire a forței sau a constrângerii fizice. Din cele trei categorii de acte ale executivului de stat, aplicarea administrativă a legilor, aplicarea hotărârilor judecătorești și folosirea forței, în Biserică lipsește a treia."
+       ],
+       [
+        "Ce spune regula despre împărțirea unităților bisericești?",
+        "Că împărțirea bisericească urmează împărțirea politică și de stat: dacă o cetate s-a înnoit prin puterea împărătească, și rânduiala treburilor bisericești îi urmează (can. 17, IV ec.; întărit prin can. 38, VI ec.). Parohiile de la sate rămân la episcopii care le-au deținut fără împotrivire treizeci de ani."
+       ],
+       [
+        "Care sunt cele patru acte ale instituirii în funcțiune a clerului?",
+        "Alegerea propriu-zisă, prin voința corpului credincioșilor și slujitorilor; cercetarea canonică a celui ales; hirotonia în treapta pentru care s-a făcut alegerea; și introducerea în funcțiune. La treptele episcopale s-a adăugat învestitura."
+       ],
+       [
+        "Câți episcopi judecă fiecare treaptă?",
+        "Episcopul se judecă de doisprezece episcopi, presbiterul de șapte, diaconul de patru (can. 74 ap.; 5, I ec.; 9, IV ec.; 20 Antiohia; 2, 12, 14 Cartagina)."
+       ]
+      ],
+      "test": [
+       [
+        "Din executivul bisericesc lipsește:",
+        [
+         "aplicarea administrativă a legilor",
+         "folosirea forței organizate",
+         "aplicarea hotărârilor judecătorești"
+        ],
+        1
+       ],
+       [
+        "Canonul care cere ca împărțirea bisericească să urmeze pe cea politică este:",
+        [
+         "17, IV ec.",
+         "37 apostolic",
+         "8 Trulan"
+        ],
+        0
+       ],
+       [
+        "Canonul 8 Trulan cere sinod eparhial:",
+        [
+         "de două ori pe an",
+         "o dată pe an",
+         "o dată la trei ani"
+        ],
+        1
+       ],
+       [
+        "Presbiterul se judecă de:",
+        [
+         "patru episcopi",
+         "șapte episcopi",
+         "doisprezece episcopi"
+        ],
+        1
+       ],
+       [
+        "Mănăstirea nu poate fi întemeiată fără:",
+        [
+         "binecuvântarea episcopului competent",
+         "hotărâre sinodală",
+         "aprobarea statului"
+        ],
+        0
+       ],
+       [
+        "Cuvântul avere vine de la:",
+        [
+         "habere",
+         "avere",
+         "possessio"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "22. Raporturile Bisericii cu Statul",
+      "intro": "Nici în Scriptură, nici în Tradiție, nici în canoane nu se găsește o învățătură despre stat. Scriptura vorbește numai despre stăpânire și despre atitudinea credincioșilor față de ea. Deci Biserica nu are, în această privință, o axiomă dogmatică, ci se călăuzește după principii care decurg din situarea și lucrarea ei în timp.",
+      "retine": "Biserica nu are o doctrină despre stat. Poziția ei, teoretică și practică, e de recunoaștere, respectare și sprijinire a puterii de stat, ca putere rânduită de Dumnezeu, și îi obligă pe membrii ei la aceeași atitudine, nu din frică, ci din conștiință. În primele trei veacuri starea legală a Bisericii a rămas aceea de asociație interzisă.",
+      "ob": [
+       "să arăți de ce Biserica nu are o învățătură despre stat și pe ce se sprijină poziția ei",
+       "să numești factorii pozitivi, religioși și laici, ai acestor raporturi",
+       "să numești factorii negativi, de o parte și de alta",
+       "să arăți care era starea legală a Bisericii în primele trei veacuri"
+      ],
+      "puncte": [
+       "Punctul de plecare: nici credincioșii, nici Biserica nu pot lucra pentru mântuire dezlegați de realitatea materială a vieții, de pământ și de timp. De sub categoria timpului nu se poate sustrage nimeni; Biserica însăși, ca obște omenească religioasă, s-a născut în timp.",
+       "De ce: pentru împlinirea misiunii sale Biserica lucrează prin oameni, iar aceștia nu există decât în condițiile vremii. Biserica nu cârmuiește și nu schimbă vremurile, ci se află ea însăși înăuntrul lor.",
+       "Ce urmează: nu se poate opri la o anumită înfățișare a vremii, nici ține vremurile în loc, ci se așază mereu în curgerea timpului și în condițiile lui, primind realitățile pe care le scoate la iveală dezvoltarea istorică.",
+       "Lipsa unei doctrine: așa cum Biserica nu și-a formulat o teză de credință despre o anumită vreme, tot așa nu și-a fixat o învățătură nici despre stat, nici despre raporturile sale cu el. Nu are o axiomă dogmatică, ci se călăuzește numai după unele principii care decurg din situarea și lucrarea ei în timp.",
+       "Dovada: nici în Sfânta Scriptură, nici în Sfânta Tradiție, nici în Sfintele Canoane nu se găsește vreo învățătură despre stat. În Scriptură nu se vorbește de stat, ci numai de stăpânirea pe care statul o reprezintă și de atitudinea pe care trebuie să o aibă credincioșii și Biserica față de ea.",
+       "Locurile scripturistice: Matei 22, 21; Luca 20, 25; Romani 13, 1–5; I Petru 2, 13–14 și 17; I Timotei 2, 1–2; Ioan 19, 11. Din ele rezultă că nu se vorbește de raporturile Bisericii ca instituție cu statul, ci de atitudinea creștinilor față de Cezar și față de stăpânire.",
+       "Argumentul lui Floca: nu poate exista o normă pentru atitudinea creștinilor față de stat și alta pentru raporturile Bisericii, ca totalitatea creștinilor, cu statul; deci îndrumările Scripturii privesc deopotrivă pe amândouă.",
+       "Pilda sclaviei: Biserica a primit-o ca stare de fapt, tocmai pentru a se supune unei rânduieli a stăpânirii, adică statului roman sclavagist de atunci (can. 82 ap.).",
+       "Rugăciunile pentru stăpânire: credincioșii și slujitorii, încă de la început, înălțau la adunările de cult rugăciuni pentru împărăție, adică pentru conducătorii statului; formele străvechi ale acestor rugăciuni s-au păstrat până astăzi.",
+       "Loialitatea: urmând îndrumările canoanelor, conducerea Bisericii și credincioșii ei s-au menținut pe o poziție de loialitate nedezmințită față de stat, chiar și în cele mai grele încercări ale prigoanelor.",
+       "Concluzia: Biserica s-a așezat, și teoretic și practic, pe poziția recunoașterii, respectării și sprijinirii puterii de stat, ca putere rânduită de Dumnezeu, obligând pe toți membrii ei la aceeași atitudine, însă nu de frică, ci din conștiință și în chip loial; iar pentru cei care s-ar fi abătut, a prevăzut pedepse.",
+       "Întâiul factor pozitiv religios: superioritatea adevărului de credință creștin, cu urmările lui practice asupra vieții și a stărilor de conștiință.",
+       "Superioritatea moralei creștine: s-a afirmat prin accentuarea demnității deosebite a oamenilor, ca fii ai lui Dumnezeu și ca frați între ei, ființi egale nu numai prin frăție, ci și prin aceea că sunt purtători ai aceluiași chip al lui Dumnezeu și părtași deopotrivă la mântuire.",
+       "Mesajul care s-a adăugat: că toți oamenii, așa cum au fost mântuiți deopotrivă și chemați deopotrivă la împărăția cerurilor, sunt chemați deopotrivă și la o viețuire pe acest pământ potrivită calității lor de ființe egale.",
+       "Ce îi dădea Bisericii putere: aceste pârghii noi îi dădeau o putere deosebită de a impresiona și de a angaja pe oameni, și totodată o suplețe și o putere neobișnuită de adaptare la realitățile vieții sociale și de stat.",
+       "Dar și reversul: aceleași însușiri pot fi o piedică în calea dezvoltării vieții sociale, în cazul în care își pierd suplețea și se îndreaptă spre un hieratism rigid și static.",
+       "Întâiul factor laic: suveranitatea de stat.",
+       "Al doilea factor laic: orânduirea socială a statului, adică starea de organizare a relațiilor sociale. Floca îl socotește factorul esențial, fiindcă el hotărăște tipul de raporturi care se pot statornici între Biserică și stat, precum și normele, conținutul și caracterul lor.",
+       "Al treilea factor laic: cultura laică, adică factorul cultural. În atitudinea lui s-a constatat totdeauna o conștiință a autonomiei valorilor culturale față de cele religioase, manifestată felurit ca intensitate.",
+       "Legitimitatea acestei autonomii: în concepția de viață a oamenilor intră firesc o seamă de elemente care sunt creații autonome ale spiritului omenesc, născute sub lucrarea cauzelor cuprinse în revelația naturală, fără intervenția celor ale revelației supranaturale.",
+       "Cum a răspuns Biserica la cei trei factori: le-a dat de la început respectul cuvenit și o atitudine pozitivă de prețuire, urmând cuvântul Mântuitorului de a da Cezarului cele ce sunt ale Cezarului.",
+       "Ce a ferit: Biserica nu a provocat autoritatea de stat, dar nici nu a căutat să se apropie de ea, și cu atât mai puțin nu a încercat să i se substituie sau să o concureze.",
+       "Întâiul factor religios negativ: sprijinul dat de autoritatea de stat politeismului.",
+       "Al doilea: interesul propriu al cultelor păgâne, care, în fața înaintării creștinismului, își vedeau amenințate pozițiile prin pierderea credincioșilor.",
+       "Cum au lucrat cultele păgâne: mai întâi prin denigrări, cu învinuiri neîntemeiate și scandaloase; apoi prin instigări directe; iar în cele din urmă prin plângeri adresate statului, dregătorilor și împăratului, prin care denunțau creștinismul ca dușman al neamului omenesc, iar pe creștini îi declarau atei, deci dușmani ai statului și întâi de toate ai cultului împăratului.",
+       "Factorii negativi veniți dinspre creștini: unii, cuprinși de o fervoare care i-a aruncat în dezechilibru, așteptau cu atâta nerăbdare a doua venire a Domnului încât nesocoteau orice rânduială, bisericească sau de stat, și tăgăduiau rostul oricărei autorități și al oricăror legi.",
+       "Celelalte rătăciri: unii au declarat autoritatea de stat încarnare a lui Antihrist; alții au arătat fie rigorism extrem, fie libertinism, încercând să se slobozească de orice stăpânire lumească.",
+       "Urmarea: asemenea elemente au dus la măsuri legitime de apărare din partea statului, iar Biserica a trebuit să ducă o luptă necontenită ca să dovedească statului că nu se identifică cu ele și nu le favorizează, ci le osândește. Nu arareori nu a izbutit și a avut de suferit, fiind tratată cu măsurile destinate acelor rătăciți. Grupurile care profesau asemenea păreri au fost osândite ca eretice.",
+       "Canoanele care privesc atitudinea față de stăpânire și de starea socială: 82 apostolic; 4, IV ec.; 85, VI ec.; 3 Gangra; 64 și 82 Cartagina; 40, 42, 49, 53 Sf. Vasile cel Mare.",
+       "De ce reacția romană a fost negativă: partea poporului roman care era forța conducătoare, legată prin interese de orânduirea socială și de aspirația de a stăpâni nu numai în Orbis Romanum, ci și în Orbis Terrarum, nu putea să aplaude pacea între toți oamenii și între toate popoarele de pe poziții egale, fiindcă nu primea decât pax romana, adică pacea dictată, nu una convenită.",
+       "Ce li s-a părut și mai greu de primit: amenințarea pe care creștinismul o aducea lumii romane prin chipul practic de organizare a obștii creștine, diametral opus rânduielilor de temelie ale orânduirii sclavagiste.",
+       "Al doilea factor laic negativ: faptul că, în permanență, creștinismul era socotit sectă iudaică, adică o forță religioasă care cuprinsese masele nemulțumite din imperiu, aliat prezumtiv și chiar direct al dușmanilor din afară ai statului roman.",
+       "Prima măsură de represiune: a împăratului Claudiu, în anii 55–56, într-o formă destul de blândă față de urmașii săi, poruncind ca toți evreii să fie izgoniți din Roma pentru gâlcevile pe care le făceau, amenințând liniștea publică. Măsura i-a privit deopotrivă pe creștinii dintre evrei și s-a întins și la alte centre.",
+       "Raporturile din primele trei veacuri: din partea creștinilor, loialitate și supunere, cu împlinirea îndatoririlor față de stat; din partea statului, măsuri represive sau de prigonire, alternând la răstimpuri foarte mari cu unele măsuri de toleranță.",
+       "Starea legală: aceea de asociație interzisă.",
+       "Cei doi factori care rămân de urmărit peste tot: factorul religios și moral, privit ca un cuprins de idei care hotărăște concepția creștină despre viață; și factorul laic sau profan, numit orânduire socială, care hotărăște felul profan de a gândi și de a lucra.",
+       "O notă despre epoca bizantină: împăratul Justinian apare, prin lucrarea lui în privința Scripturii, în ipostaza de pontifex maximus al Bisericii."
+      ],
+      "extra": [
+       "Paginile din manual: pp. 279–307.",
+       "Punctul cel mai cerut: că Biserica nu are o învățătură despre stat, ci numai principii, și că poziția ei este de loialitate din conștiință, nu din frică.",
+       "Capitolul e discursiv; dacă vrei un răspuns scurt la examen, dă cei trei factori pozitivi de fiecare parte și cei doi negativi, apoi starea de asociație interzisă."
+      ],
+      "termeni": [
+       [
+        "asociație interzisă",
+        "Starea legală a Bisericii în Imperiul Roman până la Edictul de la Milan."
+       ],
+       [
+        "pax romana",
+        "Pacea dictată de romani, nu convenită între egali."
+       ],
+       [
+        "Orbis Romanum",
+        "Lumea romană, față de Orbis Terrarum, lumea întreagă."
+       ],
+       [
+        "cultul împăratului",
+        "Închinarea adusă împăratului; refuzul ei era socotit ateism și dușmănie față de stat."
+       ],
+       [
+        "hieratism",
+        "Rigiditate sacrală; la Floca, primejdia ca Biserica să-și piardă suplețea."
+       ],
+       [
+        "revelație naturală",
+        "Descoperirea lui Dumnezeu prin făptură și prin rațiunea omenească."
+       ],
+       [
+        "pontifex maximus",
+        "Mare preot; titlu folosit de Floca despre ipostaza lui Justinian."
+       ]
+      ],
+      "intrebari": [
+       [
+        "De ce Biserica nu are o învățătură despre stat?",
+        "Fiindcă nici în Scriptură, nici în Tradiție, nici în canoane nu se găsește una. Scriptura vorbește doar de stăpânire și de atitudinea credincioșilor față de ea. Deci Biserica nu are o axiomă dogmatică, ci principii care decurg din situarea și lucrarea ei în timp."
+       ],
+       [
+        "Care sunt factorii pozitivi ai acestor raporturi?",
+        "Din partea Bisericii, superioritatea adevărului de credință, a moralei și a legilor ei. Din partea statului, suveranitatea de stat, orânduirea socială, socotită de Floca factorul esențial, și cultura laică, cu conștiința autonomiei valorilor culturale."
+       ],
+       [
+        "Care sunt factorii negativi?",
+        "Din partea statului, sprijinul dat politeismului și interesul propriu al cultelor păgâne, cu denigrări, instigări și plângeri la împărat; plus socotirea creștinismului ca sectă iudaică și aliat al dușmanilor. Din partea unor creștini, nerăbdarea paruziei, socotirea statului ca Antihrist, rigorismul extrem și libertinismul, osândite ca eretice."
+       ],
+       [
+        "Care era starea legală a Bisericii în primele trei veacuri?",
+        "Aceea de asociație interzisă. Din partea creștinilor erau loialitate și supunere, din partea statului măsuri represive, alternând la răstimpuri mari cu unele măsuri de toleranță."
+       ]
+      ],
+      "test": [
+       [
+        "O învățătură despre stat se găsește:",
+        [
+         "în canoane",
+         "în Sfânta Tradiție",
+         "nicăieri în izvoarele Bisericii"
+        ],
+        2
+       ],
+       [
+        "Factorul laic socotit esențial de Floca este:",
+        [
+         "suveranitatea de stat",
+         "orânduirea socială",
+         "cultura laică"
+        ],
+        1
+       ],
+       [
+        "Starea legală a Bisericii în primele trei veacuri era:",
+        [
+         "religie tolerată",
+         "asociație interzisă",
+         "religie licită"
+        ],
+        1
+       ],
+       [
+        "Prima măsură de represiune e a împăratului:",
+        [
+         "Nero",
+         "Claudiu",
+         "Domițian"
+        ],
+        1
+       ],
+       [
+        "Creștinii se rugau pentru stăpânire:",
+        [
+         "numai după Edictul de la Milan",
+         "de la început, la adunările de cult",
+         "numai în vremea lui Constantin"
+        ],
+        1
+       ],
+       [
+        "Atitudinea de loialitate față de stat e cerută, după Floca:",
+        [
+         "de frică",
+         "din conștiință",
+         "numai formal"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "23. Autocefalia, autonomia și diaspora",
+      "intro": "Unii teologi susțin că singurul temei al unei Biserici autocefale ar fi etnicitatea, alții că numai un Sinod ecumenic ar putea da autocefalia, iar alții pledează pentru unitatea Ortodoxiei în jurul unui tron suprem cu drepturi jurisdicționale deplin. Floca le respinge pe toate trei și dă, cu canonistul Liviu Stan, rânduiala celor trei condiții: autocefalia să fie cerută, conferită și recunoscută în chip canonic.",
+      "retine": "Cele trei condiții ale autocefaliei: să fie cerută canonic, de un grup de ierarhi care să poată forma un sinod de cel puțin patru episcopi; să fie conferită canonic, de sinodul Bisericii autocefale competente; să fie recunoscută canonic, de toate Bisericile autocefale. Autonomia cere doar doi sau trei episcopi și nu are nevoie de consimțământul celorlalte Biserici. Între căpeteniile Bisericilor autocefale nu e nicio deosebire de grad sau de drepturi, afară de cea onorifică.",
+      "ob": [
+       "să numești cele cinci feluri de temeiuri ale autocefaliei",
+       "să dai cele trei condiții ale constituirii canonice a unei Biserici autocefale",
+       "să arăți ce deosebește autonomia de autocefalie",
+       "să cunoști problema diasporei, a Athosului și a calendarului"
+      ],
+      "puncte": [
+       "Ce ține unitatea Ortodoxiei în diversitate: aceeași învățătură dogmatică, aceleași rânduieli cultice și aceeași legislație canonică, lăsând putința manifestării religioase potrivit specificului local impus de etnicitate, cultură și spațiu geografic.",
+       "Mijloacele de păstrare a bunelor raporturi: pe lângă cele rânduite, Bisericii îi rămâne dreptul de a folosi și alte căi, ca schimburile de reviste, cărți, studenți, profesori și specialiști.",
+       "Cele trei teze pe care manualul le socotește îndepărtări de canonicitatea tradiției: că fărâmițarea Ortodoxiei în Biserici particulare ar fi o stare de decădere și că unitatea ar cere un tron suprem cu drepturi jurisdicționale deplin, adică al Patriarhiei Ecumenice; că singurul temei al unei Biserici autocefale ar fi etnicitatea sau naționalitatea; și că singura autoritate îndreptățită să dea autocefalia ar fi Sinodul ecumenic, iar autocefaliile de după epoca sinoadelor ecumenice ar trebui supuse examinării unui sinod ecumenic.",
+       "De ce s-a pus problema: din actele prin care unele Biserici s-au proclamat autocefale în ultima vreme, din starea neclară dintre autonomie și autocefalie în care se găseau unele Biserici, și din încurcăturile din rețeaua jurisdicțională a Bisericilor din diaspora.",
+       "Cum s-a ajuns la autocefalie în istorie: prin intervenția puterii de stat, prin hotărârea Bisericilor autocefale, ori prin consimțământul tacit sau expres al tuturor Bisericilor autocefale.",
+       "Cele cinci feluri de temeiuri: naturale sau firești, istorice, doctrinare, dogmatice și canonice.",
+       "Temeiurile naturale: Biserica își modelează unitățile după aceleași legi firești după care se organizează orice obște omenească. Sprijinul firesc al autocefaliei se arată fie ca o năzuință naturală spre independență și libertate, fie sub forma unor condiții naturale, geografice, etnografice, economice, culturale, naționale și politice, fie ca împrejurări de forță majoră.",
+       "Temeiurile istorice: izvorăsc din practica, istoria și tradiția bisericească. Urmând mereu aceleași rânduieli recunoscute, practica constituirii unităților autocefale a devenit constantă, iar tradiția a dobândit un temei legal sprijinit pe fapte istorice și pe practică îndelungată.",
+       "Temeiurile dogmatice: izvorăsc din potrivirea rânduielilor de organizare cu anumite adevăruri dogmatice, care sunt principiile de temelie ale organizării oricărei unități bisericești, între care pe primul loc stau principiul ierarhic și cel sinodal.",
+       "Temeiurile canonice: stau în textul canoanelor 34, 35 și 37 apostolice, care arată chipul în care s-au organizat unitățile bisericești.",
+       "Ce rezultă din canoane: că au existat unele autocefalii înainte de sinoadele ecumenice, iar altele s-au creat prin lucrarea directă a acestora, sinoadele ecumenice fiind cea mai înaltă autoritate, care a creat și a schimbat drepturile la autocefalie, după caz.",
+       "Ce nu rezultă, după canonistul Liviu Stan: nu se poate trage concluzia că numai sinodul ecumenic ar fi în drept să confere autocefalia, și încă în chip deplin și definitiv, cum susțin unii teologi.",
+       "Întâia condiție, autocefalia să fie cerută canonic: unitatea bisericească aflată firesc într-o subordonare ierarhică nu are îngăduința să se desprindă în chip schismatic sau eretic, ci numai păzind rânduiala supunerii, adică cerând întemeiat ierarhiei superioare să-i încuviințeze așezarea ca unitate neatârnată.",
+       "Cine poate cere: îndreptățirea nu revine unui singur ierarh, ci numai unui grup de ierarhi care să poată alcătui un sinod format din cel puțin patru episcopi.",
+       "A doua condiție, autocefalia să fie conferită canonic: adică să fie aprobată de sinodul Bisericii autocefale competente.",
+       "A treia condiție, autocefalia să fie recunoscută canonic: adică să fie recunoscută de toate Bisericile autocefale existente, și să se obțină consimțământul puterii de stat în cazul în care aceasta arată interes.",
+       "O precizare de principiu: și atunci când autocefalia e proclamată de Biserica mamă, aceasta săvârșește actul în numele Bisericii Ecumenice, fiindcă prin el exercită o putere pe care o deține în chip solidar cu întreaga Biserică.",
+       "Drepturile unei Biserici autocefale în puterea învățătorească: să alcătuiască și să răspândească în cuprinsul ei cărți cu conținut doctrinar, să organizeze învățământul teologic.",
+       "În puterea sacramentală: să hirotonească clerici, să prețuiască validitatea tainelor, să stabilească rânduieli tipiconale, să sfințească Sfântul și Marele Mir, să canonizeze sfinți, să instituie sărbători.",
+       "În puterea jurisdicțională: să dea hotărâri sinodale cu valoare de legi, să organizeze Biserica administrativ-teritorial, să aleagă ierarhi și să-i instituie în funcție, să judece pe membrii ei clerici și mireni, să-și exercite jurisdicția asupra diasporei, să stabilească raporturi cu alte Biserici și cu statul.",
+       "Egalitatea: între căpeteniile Bisericilor autocefale nu există nicio deosebire de grad și de drepturi, și nici între sinoadele lor. Singura deosebire primită este cea onorifică, stabilită după vechi norme canonice.",
+       "Drepturile în raporturile ecumenice: să-și spună părerea în orice problemă; să hotărască împreună cu celelalte asupra întrunirii unui Sinod ecumenic; să fie convocată la el; să aprobe sau să respingă conferirea autocefaliei altor Biserici; să confere autocefalia cu consimțământul celorlalte.",
+       "O nuanță însemnată: autocefalia trebuie respectată în Ortodoxie ca o instituție canonico-juridică de bază, dar nu trebuie privită ca o formă esențială de organizare, în sensul că fără ea nu ar putea exista Ortodoxia.",
+       "De ce: Biserica are putințe nesfârșite de a-și crea forme noi de organizare, ținând seamă de cadrul în care e chemată să lucreze. Nu e exclusă nici putința de a se organiza ca o Biserică atât de unitară încât să dispară orice unitate autocefală din Ortodoxia ecumenică.",
+       "Despre temeiul etnic: baza etnică națională nu e o bază obligatorie, nici singura bază firească a unei Biserici autocefale. Ea s-a afirmat cu tărie deosebită într-o anumită epocă istorică și trebuie prețuită întâi în acel context.",
+       "Ce nu se exclude: ca baze pentru unități autocefale pot fi luate și cadrul geografic, și cadrul politic statal, și cadrul statal polinațional, și orice alte forme în care se va organiza viața omenească.",
+       "Cele două categorii de Biserici autocefale de azi: cele care au în frunte patriarhi, și cele care au căpetenii de alt rang.",
+       "Ce așteaptă manualul de la viitorul Sfânt și Mare Sinod: să stabilească limpede care Biserici sunt autocefale, ordinea lor ierarhică și formalitățile de îndeplinit la constituirea unei Biserici autocefale.",
+       "Actele procedurii de constituire: cererea de proclamare din partea unității interesate, motivată canonic, arătând că împlinește condițiile; Tomosul de recunoaștere a autocefaliei din partea sinodului Bisericii-mame; acceptul scris al Bisericilor autocefale, ca răspuns la înștiințare, și intrarea în comuniune cu noua unitate; și acordul statelor interesate.",
+       "Ce înseamnă autonomia: starea de independență sau de neatârnare nedeplină, un fel de semi-autocefalie.",
+       "De ce s-au iscat neînțelegeri: fiindcă termenul de autonomie a fost folosit în înțelesuri felurite și nu totdeauna deosebit de cel de autocefalie, mai ales în legătură cu unitățile din diaspora.",
+       "Condițiile autonomiei: unitatea care o vrea trebuie să o ceară de la Biserica autocefală de care depinde; să aibă cel puțin doi sau trei episcopi, ca să poată alcătui un sinod propriu; să dovedească statornicie în păstrarea învățăturii dogmatice și a rânduielilor canonice și de cult.",
+       "Cine o dă: sinodul Bisericii autocefale competente, nu primul ei ierarh, potrivit principiului ierarhic și celui sinodal.",
+       "Deosebirea de autocefalie: nu se cere consimțământul celorlalte Biserici autocefale; faptul împlinit se poate aduce la cunoștința lor numai spre informare.",
+       "Cum se dă: prin act oficial sau tomos emis de sinodul Bisericii autocefale, în care e nevoie să se arate limitele autonomiei, adică îngrădirile sau îndatoririle prin care Biserica autonomă rămâne legată de cea autocefală, sub a cărei jurisdicție parțială continuă să fie.",
+       "Diaspora: procesul firesc de formare a unităților diasporale a dus la faptul că azi fiecare Biserică locală autocefală sau autonomă are sub jurisdicția sa unități formate în afara teritoriului statului în care e organizată.",
+       "Pretenția Patriarhiei de Constantinopol: unii patriarhi au susținut că au drept exclusiv de jurisdicție asupra întregii diaspore, pe temeiul unui privilegiu jurisdicțional care le-ar reveni din unele canoane, și în special din canonul 28 al Sinodului IV ecumenic.",
+       "Reacția: întâistătătorii Bisericilor autocefale și autonome lezați au trimis scrisori de protest, contestând temeiul canonic al acțiunilor patriarhilor din Constantinopol, și îndeosebi ale lui Meletie Metaxakis. O atitudine ferm potrivnică, dar canonică, au luat și Bisericile de limbă greacă, lezate la fel de grav.",
+       "Urmarea: protestele și alăturarea altor Biserici la cauza celor lezați au dus Patriarhia de Constantinopol să renunțe la anumite acte, restabilindu-se ordinea canonică.",
+       "Rânduiala pe care Floca o socotește cea dreaptă: fiecare unitate bisericească din diaspora să rămână sub jurisdicția Bisericii-mame până la maturitatea ei, când va putea, dacă e cazul, să ceară autonomia sau autocefalia. Rânduiala este arătată tocmai în canoanele invocate de cei care susțin primatul de jurisdicție: 2, II ec.; 8, III ec.; 28, IV ec.",
+       "Athosul: ca vechi așezământ monahal, reprezintă de fapt unitatea ecumenică a Ortodoxiei, fiindcă teritoriul lui a fost din vechime proprietatea obștii monahale atonite, alcătuită din reprezentanți ai tuturor popoarelor ortodoxe.",
+       "Cum s-a guvernat: s-a bucurat totdeauna de autonomie bisericească și politică, alcătuindu-se ca o confederație sau republică monahală ortodoxă ecumenică, organizată după regulile Sf. Atanasie Atonitul, după obiceiurile locale, apoi după tipicoane, hrisoave imperiale, sigilii patriarhale, decrete ale sultanilor, canonisme, și după hotărârile conducerii proprii.",
+       "Ce s-a tulburat: rânduielile străvechi au fost tulburate de măsurile restrictive luate treptat de statul elen și de Patriarhia Ecumenică, prin care s-a anulat caracterul ortodox ecumenic al Sfântului Munte, prefăcându-l într-o obște monahală exclusiv grecească.",
+       "Ce s-a restabilit: în ultimul timp, relațiile frățești dintre conducerile Bisericilor locale și vieţuitorii lor. Biserica Ortodoxă Română, începând cu 1975, și-a reluat firul tradiției de a trimite vieţuitori din țară.",
+       "Calendarul, hotărârea Conferinței de la Moscova din 1948: ca sărbătorirea Sfintelor Paști să se fixeze după stilul vechi, adică după calendarul iulian, în conformitate cu Pascalia Alexandrină; iar sărbătorile fixe după calendarul în uz al fiecărei Biserici autocefale.",
+       "Îndatorirea care decurge: clericii și simplii credincioși sunt datori să urmeze stilul acelei Biserici locale în granițele căreia locuiesc, primindu-l ca pe unul din obiceiurile ei.",
+       "Ce face Biserica Ortodoxă Română: aplică, în privința calendarului, hotărârile Consfătuirii de la Moscova. O reglementare unitară se așteaptă de la viitorul Sfânt și Mare Sinod.",
+       "Raporturile Bisericii Ortodoxe Române: a întreținut și întreține raporturi frățești cu toate Bisericile Ortodoxe autocefale și autonome, afirmate prin dorința comună de a sluji unitatea ecumenică a Ortodoxiei."
+      ],
+      "extra": [
+       "Paginile din manual: pp. 308–330.",
+       "Numerele de ținut minte: patru episcopi pentru autocefalie, doi sau trei pentru autonomie. Și cele trei verbe: cerută, conferită, recunoscută.",
+       "Capitolul acesta e cel mai folositor pentru un student care se gândește la diaspora: rânduiala pe care o dă Floca e că unitatea din diaspora rămâne sub Biserica-mamă până la maturitate."
+      ],
+      "termeni": [
+       [
+        "autocefalie",
+        "Neatârnarea deplină a unei Biserici, cu toate drepturile de conducere proprie."
+       ],
+       [
+        "autonomie",
+        "Neatârnare nedeplină, un fel de semi-autocefalie, sub jurisdicția parțială a Bisericii-mame."
+       ],
+       [
+        "tomos",
+        "Actul sinodal solemn prin care se recunoaște autocefalia sau se dă autonomia."
+       ],
+       [
+        "diasporă",
+        "Unitățile bisericești formate în afara teritoriului statului în care e organizată Biserica."
+       ],
+       [
+        "principiul ierarhic",
+        "Temeiul dogmatic al organizării, alături de cel sinodal."
+       ],
+       [
+        "Pascalia Alexandrină",
+        "Rânduiala alexandrină de calculare a datei Paștilor."
+       ],
+       [
+        "canonism",
+        "Așezământ de rânduieli proprii ale Athosului."
+       ],
+       [
+        "Biserică-mamă",
+        "Biserica autocefală din care se desprinde o nouă unitate."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt cele cinci feluri de temeiuri ale autocefaliei?",
+        "Naturale sau firești (năzuința spre independență, condiții geografice, etnografice, economice, culturale, naționale, politice, forță majoră); istorice, din practica și tradiția bisericească; doctrinare; dogmatice, cu principiul ierarhic și cel sinodal pe primul loc; și canonice, în canoanele 34, 35 și 37 apostolice."
+       ],
+       [
+        "Care sunt cele trei condiții ale constituirii canonice a unei Biserici autocefale?",
+        "Să fie cerută canonic, fără desprindere schismatică, de un grup de ierarhi care să poată forma un sinod de cel puțin patru episcopi; să fie conferită canonic, adică aprobată de sinodul Bisericii autocefale competente; și să fie recunoscută canonic, de toate Bisericile autocefale, cu consimțământul statului dacă acesta arată interes."
+       ],
+       [
+        "Ce deosebește autonomia de autocefalie?",
+        "Autonomia e neatârnare nedeplină, un fel de semi-autocefalie. Cere doar doi sau trei episcopi, se dă de sinodul Bisericii autocefale prin tomos, cu arătarea limitelor, și nu are nevoie de consimțământul celorlalte Biserici autocefale, ci doar de informarea lor."
+       ],
+       [
+        "Cum stă problema diasporei, a Athosului și a calendarului?",
+        "Patriarhii de Constantinopol au pretins jurisdicție exclusivă asupra diasporei, pe canonul 28 al Sinodului IV; protestele celorlalte Biserici au dus la renunțare. Rânduiala dreaptă e că unitatea din diaspora rămâne sub Biserica-mamă până la maturitate. Athosul, ca republică monahală ecumenică, a fost prefăcut treptat în obște exclusiv grecească. La calendar se aplică hotărârea de la Moscova, 1948: Paștile după stilul vechi, cu Pascalia Alexandrină, sărbătorile fixe după calendarul fiecărei Biserici."
+       ]
+      ],
+      "test": [
+       [
+        "Pentru a cere autocefalia se cere un sinod de cel puțin:",
+        [
+         "doi episcopi",
+         "patru episcopi",
+         "șapte episcopi"
+        ],
+        1
+       ],
+       [
+        "Pentru autonomie se cer cel puțin:",
+        [
+         "doi sau trei episcopi",
+         "patru episcopi",
+         "un episcop"
+        ],
+        0
+       ],
+       [
+        "Consimțământul tuturor Bisericilor autocefale e nevoie:",
+        [
+         "la autonomie",
+         "la autocefalie",
+         "la amândouă"
+        ],
+        1
+       ],
+       [
+        "Între căpeteniile Bisericilor autocefale deosebirea primită este:",
+        [
+         "de grad",
+         "de drepturi",
+         "numai onorifică"
+        ],
+        2
+       ],
+       [
+        "Canonul invocat pentru jurisdicția asupra diasporei este:",
+        [
+         "28, IV ec.",
+         "34 apostolic",
+         "8, III ec."
+        ],
+        0
+       ],
+       [
+        "Hotărârea despre calendar de la Moscova este din anul:",
+        [
+         "1924",
+         "1948",
+         "1975"
+        ],
+        1
+       ]
+      ]
      }
     ]
    }
