@@ -3732,6 +3732,587 @@ window.PLATFORMA = {
         1
        ]
       ]
+     },
+     {
+      "titlu": "24. Renașterea: cultura imaginarului, magia și alchimia",
+      "intro": "Asimilarea Renașterii cu triumful rațiunii eliberate de obscurantismul medieval e un clișeu consacrat al istoriografiei pozitiviste din secolul al XIX-lea, care lucrează și astăzi. Teza manualului e cu totul alta, și o ia de la Will Erich Peuckert: Renașterea e o renaștere a științelor oculte și nu, cum se spune zilnic în școli, resurecția filologiei clasice și a unui vocabular uitat. Miza luptei ei pasionale a fost de a da viață științelor moarte ori căzute în uitare din pricina raționalismului scolastic.",
+      "retine": "Renașterea nu e cadrul de desacralizare a creștinismului, de prefacere a lui în umanism secular, ci creuzetul unor tendințe hermetice care îl îndepărtează pe om de conștiința apartenenței la viața Bisericii, cultivând o conștiință sensibilă la experiențele inițiatice oferite de universul ezoteric. Deci nu desacralizare, ci coexistență a trăirii creștine cu practicarea crescândă a magiei și a ezoterismului.",
+      "ob": [
+       "să arăți semnificația Renașterii și de ce unii istorici o scot din împărțirea obișnuită a istoriei",
+       "să compari umanismul păgân antic cu umanismul renascentist",
+       "să arăți reciprocitatea dintre Renaștere și cultura imaginarului",
+       "să arăți înrâuririle magiei și alchimiei în gândirea Renașterii"
+      ],
+      "puncte": [
+       "Împărțirea obișnuită: Antichitatea până în secolul al V-lea, marcat de căderea Imperiului Roman de Apus; Evul Mediu între secolele V–XVI; iar modernitatea de la secolul al XVII-lea. Unii istorici pledează însă ca Renașterea să fie lăsată în afara acestei categorizări, socotind că nu e nici începutul modernității, nici o simplă parte a perioadei medievale; începând cu anii 1960, Denis Hay a susținut și a argumentat această poziție.",
+       "Unde apare: în Europa Occidentală, întâi în Italia, mai ales la Florența și Veneția. În istoria artei, perioada anilor 1420, când pictorul Masaccio, sculptorul Donatello și arhitectul Brunelleschi lucrau toți la Florența, e socotită începutul Renașterii.",
+       "Cine sunt exponenții Renașterii timpurii, după mai mulți istorici ai artei: pictorul Giotto, 1266–1377, poetul Petrarca, 1304–1374, și prozatorul Boccaccio, 1313–1375. Iar perioada anilor 1490, vremea de creație a lui Rafael, Leonardo da Vinci și Michelangelo, e socotită ca aparținând Renașterii medii.",
+       "Precizarea de metodă: deși Renașterea a fost definită ca mișcare de promovare a unui umanism întemeiat pe recuperarea păgânismului antic, aceasta e doar un aspect al universului extrem de complex și felurit al gândirii renascentiste.",
+       "Poziția lui Jacob Burckhardt, din Cultura Renașterii în Italia, 1860: critică gândirea medievală, arătând că Renașterea e o ruptură față de Evul Mediu, și vorbește de omul renascentist ca fiind substanțial deosebit de omul medieval. Manualul observă că tâlcuirea lui e cea care a încurajat dezvoltarea unor prejudecăți față de tradiția Evului Mediu.",
+       "Ce arată cercetările mai noi: o continuitate între universul mental al Evului Mediu și cel al Renașterii, odată eliberate de presiunea anumitor prejudecăți ideologice.",
+       "Teza lui Burckhardt și răspunsul manualului: el susține că Renașterea a descătușat forțele creatoare ale omului, dând șansa afirmării personalității în toate domeniile. Dar, la o evaluare mai atentă, e vorba de omul întors spre Antichitate și natură, preocupat de căutarea perfecțiunilor naturale, un om mai puțin adâncit în interioritatea și unitatea vieții duhovnicești specifice Evului Mediu.",
+       "Cum numește manualul mutația: deplasarea dinspre centrul vieții duhovnicești, marcate de autoritatea Tradiției Bisericii, spre periferie, fie prin deturnarea conștiinței eclesiale prin practici ezoterice și oculte, fie prin tendințe incipiente de secularizare; o trecere de la profunzimea interiorității la fascinația exteriorității.",
+       "Ce a fost de fapt Renașterea: nu un eveniment al păgânismului antic, ci o perioadă complexă de interferență între umanismul clasic păgân și valorile creștine, exprimând totodată drama unei dedublări, neputința de a exprima, într-o istorie marcată de creștinism, formele unor perfecțiuni înțelese exclusiv naturalist.",
+       "Argumentul de fond: odată cu Întruparea Fiului lui Dumnezeu, cu deschiderea istoriei către veșnicie și cu pecetluirea istoriei de către Dumnezeu-Omul, utopia realizării unor forme desăvârșite exclusiv în plan imanent e o dureroasă amăgire.",
+       "Cum o spune Nikolai Berdiaev, în Sensul istoriei: Renașterea dezvăluie imposibilitatea desăvârșirii clasice a formelor și a limpezimii clasice, în perioada creștină a istoriei. Pentru spiritul creștin, pentru care s-au deschis cerurile și s-au lărgit granițele lumii, pentru care viața nu poate fi ferecată în chip imanent, nu e cu putință realizarea formelor perfecte în această lume, care în momentul ei culminant au fost atinse de vechea lume elină, făuritoarea imaginii Edenului pământesc.",
+       "Contradicția internă a umanismului renascentist: se întrevede în numeroasele eșecuri care arată că orice formă de umanism care-și revendică autonomia degenerează în forme antiumaniste.",
+       "Ce urmează din Întrupare: după înomenirea Fiului lui Dumnezeu în istoria concretă, orice tendință de a oculta ori de a face abstracție de această taină, orice demers de a restaura o realitate specifică istoriei anterioare Întrupării e un eșec. Omul nu se poate constitui într-un reper autosuficient pentru sine și pentru lume.",
+       "Ce au încercat umaniștii: să împace înțelepciunea păgână a Antichității cu credința creștină, însă în acest demers chipul de a înțelege și de a asuma conștiința eclesială a fost atins în chip însemnat.",
+       "Precizarea care îi deosebește de astăzi: deși umanismul renascentist nu avea explicit accentele ideologice ale umanismului secularist de astăzi, a contribuit însemnat la renunțarea la centralitatea lui Hristos, Dumnezeu-Omul, pentru a pune în centru omul autonom, ca unică măsură a realității.",
+       "Cei doi martori lucizi ai ambiguității: Machiavelli, 1469–1527, exprimă în Principele o anumită incompatibilitate între modul creștin de a fi și conducerea politică a treburilor publice; iar Savonarola, 1452–1498, tot la Florența, denunță incompatibilitatea dintre clasicismul păgân și creștinism.",
+       "Precizarea despre Savonarola: nu e un incult, un opozant principial față de cultură, ci doar afirmă tranșant poziția unei atitudini ireconciliabile între Antichitatea păgână și creștinism.",
+       "Cel care a profitat de ambiguitate: Michelangelo e unul dintre autorii Renașterii care și-au câștigat faima tocmai prin interferența dintre motivele păgâne și cele creștine, fie în celebrele sculpturi ale lui Moise și David, fie în pictura Capelei Sixtine.",
+       "Cum o formulează Robert Hole, în Renașterea în Italia: în centrul Renașterii se află un conflict major, pe care mulți contemporani l-au ascuns în loc să-l rezolve. Machiavelli l-a denunțat fără remușcări și Savonarola a fost perfect conștient de el, dar Michelangelo și-a construit gloria chiar pe ambiguitățile create de el.",
+       "Ce sperau umaniștii: că înțelepciunea lumii antice s-ar putea combina cu intuiția duhovnicească a creștinismului pentru a oferi o nouă înțelegere a lumii și a societății.",
+       "Teza despre cultura imaginarului: cultura Renașterii e una a imaginarului. Prin neoplatonismul său, Marsilio Ficino, 1433–1499, promovează o gândire structurată prin acțiunea fantasmelor, folosindu-se imaginația omenească.",
+       "Ce face arta memoriei: acordă o întâietate imaginii, fantasmei, față de cuvânt. Există o dimensiune utilitară a ei, însă e dezvoltată și o mnemotehnică în continuitate cu arta memoriei a lui Raymundus Lullus, 1232–1315, prin care se exprimă o viziune asupra lumii; în această perspectivă se caută contemplarea realităților inteligibile care structurează lumea sensibilă.",
+       "Preocuparea lui Ficino pentru hieroglife: ele aveau autoritatea unei tradiții vechi, exprimând misterele divine din religia egipteană mai degrabă prin imagini decât prin cuvinte. Scrierea Hieroglyphica e publicată în greacă, în 1505, la Florența, apoi tradusă și publicată în latină, în 1515.",
+       "Ce credea Ficino: că inițierea în mistere produce o revelație fantastică dezvăluită ochiului duhovnicesc, cel care prin contemplație și-a exersat imaginația.",
+       "Cine continuă: Giovanni Pico della Mirandola, 1463–1494, și Giordano Bruno, 1548–1600. Pico va folosi și imagini ale simbolismului din Kabbala, iar Bruno e prin excelență reprezentantul culturii fantasticului și a imaginarului, în lucrările Sigillus sigillorum, 1583, și Asclepius, referitoare la statuile din Egipt.",
+       "Ce face cultura imaginarului: fascinează, seducând și manipulând. Bruno spune: fascinația se produce în virtutea unui spirit lucitor și subtil, generat de inimă din sângele cel mai pur, care, trimis sub formă de raze prin ochii deschiși, rănește lucrul privit, atingând inima și mergând să contamineze trupul și spiritul altcuiva.",
+       "Ce face Ficino prin identificarea magiei cu erosul: pune bazele unor tehnici de manipulare a fantasmelor, iar urmările acelei identificări, precum și ale desăvârșirii tehnicilor, au fost duse la extrem de Bruno. Ficino arată că forța magiei se întemeiază pe eros: lucrarea magiei e de a apropia lucrurile unele de altele, iar erosul are un rol hotărâtor în această operație.",
+       "Lucrarea De vinculis in genere, adică Despre legături în general: Giordano Bruno prezintă acolo chipul de manipulare a fantasmelor, folosindu-se de imaginație. Ioan Petru Culianu compară această operă cu Principele lui Machiavelli: în primul caz e manipulare psihologică prin instrumentalizarea imaginației cu ajutorul fantasmelor, în al doilea, manipulare politică.",
+       "Ce presupune manipularea, la Bruno: cunoașterea și instrumentalizarea legăturilor, vincula, celor mai potrivite. Prin astfel de legături, atât subiecții, cât și masele pot fi prinse în mreje nesesizabile în primă instanță, iar apoi înrâurite în sensul dorit de manipulator.",
+       "Observația care contează pentru felul în care citim Renașterea: această cultură a imaginarului nu consolidează un raționalism abstract, autonom față de simbolismul magic, ci, dimpotrivă, întărește o gândire permisivă în cultivarea și instrumentalizarea fantasmelor, inclusiv în scopuri de manipulare a conștiinței personale și colective.",
+       "Teza lui Culianu, pe care manualul o va relua în volumul al doilea: magicianul din De vinculis e prototipul impersonalelor sisteme media de astăzi, cu un rol persuasiv în manipularea globală din societatea de astăzi.",
+       "Cum descrie Culianu operația: magicianul lui Bruno e cu totul conștient de faptul că, spre a-și atașa masele, ca și spre a-și atașa un individ, trebuie să țină seama de toată complexitatea așteptărilor subiecților, trebuie să creeze iluzia totală de a da unicuique suum, adică fiecăruia al său.",
+       "De ce e greu: manipularea bruniană cere o cunoaștere perfectă a subiectului și a dorințelor sale, fără de care nu poate exista legătură, vinculum. De aceea Bruno însuși recunoaște că e o operație extrem de grea, care nu poate fi împlinită decât prin desfășurarea unor facultăți de inteligență, de perspicacitate și de intuiție la înălțimea sarcinii, fiindcă iluzia trebuie să fie perfectă pentru a mulțumi din plin multiplele așteptări.",
+       "Regula care iese din asta: cu cât manipulatorul are mai multe cunoștințe despre cei pe care trebuie să-i lege, cu atât șansa de a reuși crește, pentru că va ști să aleagă mijlocul prin care să creeze un vinculum.",
+       "Legătura legăturilor, vinculum vinculorum: Bruno o asociază cu erosul, fantezia și credința, toate având loc în cadrul imaginarului. Mai întâi trebuie dominată și instrumentalizată imaginația, pentru a se ajunge la o instrumentalizare dorită în planul realității concrete. El socotește că erosul e cea mai mare putere din lume și că instrumentalizarea ei prin legătură se face prin mijlocirea fanteziei.",
+       "Ce afirmă viziunea raționalist-pozitivistă, tributară mitului progresului: că Renașterea e o etapă superioară Evului Mediu, intermediind intrarea în scenă a modernității, și e tâlcuită ca o mișcare de eliberare a rațiunii de sub tutela Tradiției religioase. Manualul numește acest tip de tâlcuire deopotrivă ideologic și superficial.",
+       "Ce nu se poate ocoli: Renașterea nu poate fi înțeleasă fără a fi legată de tiparele mentale și culturale care au dominat imaginarul și realitatea ei. Științe ale Renașterii ca alchimia, astrologia, medicina în spiritul lui Paracelsus și, în general, hermetismul ezoteric sunt coordonate de referință ale culturii ei.",
+       "Cuvântul lui Will Erich Peuckert: Renașterea e o renaștere a științelor oculte și nu, cum se spune zilnic în școli, resurecția filologiei clasice și a unui vocabular uitat. Departe de a fi așa ceva, miza luptei sale pasionale a fost de a da viață științelor moarte ori căzute în uitare din pricina raționalismului scolastic. A înțelege cuvintele Reformă și Renaștere plecând de la filologie și poate de la tehnica artistică și a nega toate forțele nevăzute care izbucnesc sub aparențe înseamnă să lipsim aceste cuvinte de înțelesul lor lăuntric.",
+       "Ce rămâne dominant totuși: o anumită percepție ideologică prin care umanismul renascentist e asumat ca o realitate care anticipează spiritul modernității, exprimând splendoarea și strălucirea spiritului omenesc eliberat de chingile constrângătoare ale Tradiției Bisericii.",
+       "Răspunsul eclesial: profesarea unui umanism neutru față de reperele autentice ale vieții Bisericii e o utopie; umanismul autonom și dezrădăcinat din experiența Bisericii va devia mai devreme ori mai târziu într-un antiumanism, fiind o desfigurare a tainei divino-umanității lui Hristos și expresia unui orgoliu de tip luciferic.",
+       "Deosebirea față de păgânismul de dinainte de Hristos, care e miezul capitolului: în cazul păgânismului postcreștin există pretenția cultivării unei identități creștine, motiv pentru care el poate dobândi accente anticreștine.",
+       "Concluzia care urmează: nu avem de-a face cu o desacralizare a creștinismului, ci cu o coexistență a trăirii creștine cu practicarea crescândă a magiei și a ezoterismului specifice ethosului păgân, dar asumate ca tendințe para- ori antieclesiale.",
+       "Ce presupune, de fapt, exaltarea condiției umane în Renaștere: nu în primul rând un primat al rațiunii autonome față de experiența religioasă, așa cum s-a statornicit o anumită înțelegere, ci preeminența unor elemente de tip magic și ocult specifice unei tradiții ezoterice păgâne.",
+       "Ce se substituie: logica omului, ca măsură a tuturor lucrurilor, înlocuiește concepția prin care Dumnezeul Om e asumat ca măsură a fiecărei existențe în parte și totodată a întregii lumi.",
+       "Ce animă mințile epocii: dorința demiurgică de a accede inițiatic la puterea cunoașterii existente în Revelația primordială, în căutarea secretelor originii acelei Revelații. Nu întâmplător, Renașterea înlocuiește aristotelismul scolastic cu un platonism de filieră neoplatonică, cu puternice accente magice și gnostice.",
+       "Cum s-a petrecut concret: Marsilio Ficino înființează Academia platoniciană la Florența în secolul al XV-lea. Cosimo de Medici i-a cerut traducerea în latină a unor dialoguri ale lui Platon și a unor lucrări ale lui Plotin, iar în 1460 a cumpărat manuscrisul care avea să se numească Corpus hermeticum, cerându-i lui Ficino să-l traducă îndată în latină.",
+       "Ordinea care spune totul: Ficino, înainte să înceapă traducerile propriu-zise din Platon, a terminat traducerea Corpusului hermetic, în 1463, acesta fiind și primul text grecesc tradus și publicat de el; iar traducerea va înrâuri hotărâtor tâlcuirea și înțelegerea textelor platonice și neoplatonice traduse ulterior.",
+       "Ce credeau amândoi: atât Cosimo de Medici, 1389–1464, cât și Ficino erau convinși că acest Corpus hermetic aparținea egipteanului Hermes Trismegistul și cuprindea cea mai veche revelație, care, credeau ei, îi influențase pe Moise, pe Pitagora, pe Platon și pe magii persani.",
+       "Cele două armonii pe care le afirmă Ficino: pe de o parte armonia dintre hermetism și magia hermetică, iar pe de altă parte armonia dintre acestea și creștinism. Pe aceeași linie se plasează Pico della Mirandola, când spunea că magia și Kabbala confirmă dumnezeirea lui Hristos.",
+       "Un amănunt care arată cât de departe mersese: papa Alexandru al VI-lea valorizează și el tradiția hermetică și ocultă, punând să se picteze imagini și simboluri egiptene la Vatican.",
+       "Ce arată interesul pentru magie și hermetism: aspirația omului Renașterii către o Revelație primordială, dar și expresiile unei adânci nemulțumiri față de teologia scolastică.",
+       "Ce se întâmplă atunci: experiența eclesială care răspundea nevoilor adânci ale sufletului religios ajunge să fie deturnată, înlocuită de o mulțime de practici mistice și magice care țin de ocultism. În mijlocul acestui curent, Giordano Bruno e un adevărat apostol al magiei și al cunoașterii hermetice.",
+       "Unde a dus căutarea unei revelații premozaice: a zguduit creștinătatea apuseană, dând naștere în cele din urmă unor ideologii naturaliste și pozitiviste. Curentele consecvente cu abordările lui Ficino, Pico și Bruno privind tezaurul hermetic au dus la dezvoltarea filosofiilor naturaliste și la desprinderea științelor matematice și fizice, în perspectiva cărora creștinismul nu era unica religie revelată.",
+       "Ce e, de aceea, interesant de cercetat: continuitatea de tip magic dintre știința modernă și cultura imaginarului din Renaștere.",
+       "Ce îi preocupa pe intelectuali: misterele egiptene, corespondențele dintre tradiția hermetică și creștinism, promovând o gândire sincretică care invocă tot mai rar conștiința eclesială; iar orgoliul dat de sentimentul solitudinii rezultat din înțelegerea sensurilor ezoterice ascunse în Evanghelie e căutat tot mai febril.",
+       "Observația care răstoarnă imaginea obișnuită: reprezentanți de seamă ai umanismului renascentist, deși sunt percepuți ca exponenți ai rațiunii, sunt de fapt promotori ai magiei hermetice, anume Pico della Mirandola și Giordano Bruno.",
+       "Pilda pe care Mircea Eliade o dă, și care e cea mai limpede: dacă Giordano Bruno a primit cu atâta entuziasm doctrina lui Copernic, aceasta se explică prin faptul că el socotea heliocentrismul ca având o semnificație religioasă și magică.",
+       "Cum se vedea Bruno față de Copernic: se simțea superior lui, căci în vreme ce acesta își înțelegea propria teorie doar ca matematician, Bruno putea să tâlcuiască schema copernicană ca pe o hieroglifă a misterelor divine. El urmărea alt țel: îl identificase pe Hermes cu religia egipteană, socotită cea mai veche, și de aceea își întemeia universalismul religios pe rolul magiei egiptene.",
+       "Ce arată Culianu despre statutul magiei: în Renaștere magia e știința acelei epoci, corespunzând termenului de știință definit de Karl Popper.",
+       "Ce afirmă neoplatonismul renascentist: existența unui spirit intermediar între suflet și trup, un corp pneumatic prin care sufletul e învelit în coborârea sa prin sferele planetare până la trupul material.",
+       "De aici cele două magii: magia renascentistă, întemeiată pe existența acelui spirit, a fost numită spirituală și a fost ilustrată de Ficino în lucrarea De vita coelitus comparanda, adică Despre dobândirea vieții cerești, publicată în 1489; iar magia spirituală a lui Ficino e distinctă de magia demonică exprimată de abatele Trithemius din Würzburg, 1462–1515.",
+       "Legătura dintre hermetism și alchimie: o lucrare celebră în domeniul alchimiei, tradusă în latină, e Tabula Smaragdina, atribuită lui Hermes Trismegistul. Alchimiștii din Vestul Europei valorifică demersul inițiatic specific alchimiei păgâne din Antichitate.",
+       "Ce contează de fapt în alchimie: nu atât transformarea magică a metalelor și, în general, a materialelor, ci înnoirea lăuntrică. În alchimia mistică se cere transformarea din pietre moarte în pietre filosofale vii, iar piatra filosofală e peste tot, dar rămâne ascunsă celor profani și se dezvăluie doar celor inițiați.",
+       "Ce s-a transferat prin alchimia arabă: concepția despre efectele terapeutice ale pietrei filosofale, inclusiv mirajul exercitat de elixirul vieții, prin care bolile sunt vindecate și tinerețea fără bătrânețe devine cu putință.",
+       "Ce pregăteau hermetiștii și alchimiștii: cu asiduitate, lucrarea de înnoire, de transformare radicală a lumii, a religiei și culturii europene. Însă nu era vorba de o restaurare a umanismului păgân antic, ci de un demers eclectic și sincretic de păgânizare a referințelor creștine.",
+       "De ce e acest demers mai primejdios: fiindcă uneori, fără să fie înlăturate referințele creștine, ba chiar în numele creștinismului, sunt propagate idei străine și potrivnice duhului Tradiției Bisericii. Creștinismul eclesial e înlocuit de un ezoterism prezentat ca adevăratul vector al religiei creștine.",
+       "Punctul cel mai grav, în cuvântul lui Mircea Eliade: certitudinea că alchimia e capabilă să secondeze opera Naturii a primit o semnificație hristologică. Alchimiștii afirmau că, așa cum Hristos a răscumpărat omenirea prin moartea și învierea Sa, tot așa opus alchymicum poate să asigure răscumpărarea Naturii, iar Piatra Filosofală e identificată cu Hristos.",
+       "Ce continua această convingere: nostalgia unei renovatio radicale, nostalgie care bântuia creștinismul apusean de la Gioacchino da Fiore încoace.",
+       "Cum se erodează conștiința eclesială în Renaștere: prin cultivarea unui elitism al intelighenției care promovează spiritul inițiatic al tradiției hermetice; iar alchimia ilustrează sugestiv această stare de spirit, reunind elemente ezoterice specifice gândirii gnostice.",
+       "Cele două premise de temelie ale alchimiei: unitatea și transmutarea materiei. Piatra filosofală se află pretutindeni, și totuși e foarte greu de găsit; doar celor inițiați în mistere care participă la pătimirea, moartea și reînvierea unui zeu, după tiparele misterelor de inițiere din Antichitate, le e rezervată putința găsirii ei.",
+       "Ce se întâmplă cu Pătimirile și Învierea: sunt tâlcuite prin simbolismul specific alchimiei, iar conștiința inițiatică e întărită prin angajarea experienței morții și a reînvierii, însă nu în Tainele Bisericii. Mistagogia liturgică din experiența eclesială e înlocuită de ritualurile de inițiere în ezoterismul ocult.",
+       "Concluzia: Renașterea nu e cadrul de desacralizare a creștinismului, de prefacere a lui în umanism secular, ci creuzetul unor tendințe hermetice care îl îndepărtează pe om de conștiința apartenenței la viața Bisericii, cultivând o conștiință sensibilă la experiențele inițiatice oferite de universul ezoteric."
+      ],
+      "extra": [
+       "Paginile din manual: 281–292.",
+       "Cele trei întrebări de la finalul capitolului: compararea umanismului păgân antic cu cel renascentist; reciprocitatea dintre Renaștere și cultura imaginarului; și înrâuririle alchimiei și magiei.",
+       "Pentru întâia întrebare, cheia e deosebirea pe care manualul o face: în păgânismul de dinainte de Hristos nu exista pretenția unei identități creștine, pe când în cel postcreștin există, motiv pentru care el poate dobândi accente anticreștine. Deci nu desacralizare, ci coexistență."
+      ],
+      "termeni": [
+       [
+        "Corpus hermeticum",
+        "Manuscrisul cumpărat de Cosimo în 1460 și tradus de Ficino în 1463, înaintea lui Platon."
+       ],
+       [
+        "cultura imaginarului",
+        "Gândirea structurată prin acțiunea fantasmelor, cu întâietatea imaginii față de cuvânt."
+       ],
+       [
+        "vinculum",
+        "Legătura prin care manipulatorul leagă subiectul; de aici De vinculis in genere."
+       ],
+       [
+        "vinculum vinculorum",
+        "Legătura legăturilor, asociată de Bruno cu erosul, fantezia și credința."
+       ],
+       [
+        "magie spirituală",
+        "Magia lui Ficino, întemeiată pe spiritul intermediar între suflet și trup; distinctă de magia demonică."
+       ],
+       [
+        "Tabula Smaragdina",
+        "Lucrarea de alchimie atribuită lui Hermes Trismegistul."
+       ],
+       [
+        "opus alchymicum",
+        "Lucrarea alchimică, socotită capabilă să răscumpere Natura; de aici identificarea Pietrei cu Hristos."
+       ],
+       [
+        "renovatio",
+        "Nostalgia unei înnoiri radicale, care bântuia Apusul de la Gioacchino da Fiore încoace."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care e semnificația Renașterii și de ce unii o scot din împărțirea istoriei?",
+        "Unii istorici, de la Denis Hay încoace, socotesc că nu e nici începutul modernității, nici o simplă parte a Evului Mediu, deci e o perioadă distinctă. A apărut în Italia, la Florența și Veneția, cu începutul în anii 1420, la Masaccio, Donatello și Brunelleschi; exponenții timpurii sunt Giotto, Petrarca și Boccaccio, iar Renașterea medie e vremea lui Rafael, Leonardo și Michelangelo. Nu a fost un eveniment al păgânismului antic, ci o perioadă de interferență între umanismul clasic păgân și valorile creștine, cu drama unei dedublări."
+       ],
+       [
+        "Cum se compară umanismul păgân antic cu cel renascentist?",
+        "Deosebirea esențială: în păgânismul de dinainte de Hristos nu exista pretenția unei identități creștine, pe când în cel postcreștin există, motiv pentru care poate dobândi accente anticreștine. De aceea Renașterea nu e o desacralizare a creștinismului, ci o coexistență a trăirii creștine cu magia și ezoterismul, asumate ca tendințe para- ori antieclesiale. Iar, după Berdiaev, odată cu Întruparea, realizarea formelor perfecte exclusiv în plan imanent e cu neputință, deci orice umanism care-și revendică autonomia degenerează în antiumanism."
+       ],
+       [
+        "Care e reciprocitatea dintre Renaștere și cultura imaginarului?",
+        "Ficino promovează o gândire structurată prin acțiunea fantasmelor, cu întâietatea imaginii față de cuvânt, cercetând hieroglifele ca purtătoare ale misterelor divine, și, prin identificarea magiei cu erosul, pune bazele unor tehnici de manipulare a fantasmelor. Pico adaugă simbolismul Kabbalei, iar Bruno duce totul la extrem în De vinculis in genere, arătând cum se leagă subiectul ori masele prin vincula, cu iluzia totală de a da fiecăruia al său. Culianu compară lucrarea cu Principele și spune că magicianul lui Bruno e prototipul sistemelor media de astăzi."
+       ],
+       [
+        "Ce înrâuriri au magia și alchimia în gândirea Renașterii?",
+        "Peuckert spune că Renașterea e o renaștere a științelor oculte. Ficino traduce Corpus hermeticum înaintea lui Platon, în 1463, crezând că e cea mai veche revelație, și afirmă armonia dintre hermetism, magie și creștinism; Pico spune că magia și Kabbala confirmă dumnezeirea lui Hristos; papa Alexandru al VI-lea pune să se picteze simboluri egiptene la Vatican. Bruno primește heliocentrismul pentru semnificația lui magică, socotindu-se superior lui Copernic. Iar în alchimie, după Eliade, opus alchymicum primește semnificație hristologică, iar Piatra Filosofală e identificată cu Hristos."
+       ]
+      ],
+      "test": [
+       [
+        "Ficino a tradus Corpus hermeticum:",
+        [
+         "după dialogurile lui Platon",
+         "înaintea traducerilor din Platon, în 1463",
+         "nu l-a tradus"
+        ],
+        1
+       ],
+       [
+        "După Peuckert, Renașterea este:",
+        [
+         "resurecția filologiei clasice",
+         "o renaștere a științelor oculte",
+         "începutul modernității"
+        ],
+        1
+       ],
+       [
+        "Lucrarea lui Bruno despre manipularea fantasmelor se numește:",
+        [
+         "Sigillus sigillorum",
+         "De vinculis in genere",
+         "Asclepius"
+        ],
+        1
+       ],
+       [
+        "Bruno se socotea superior lui Copernic fiindcă:",
+        [
+         "avea calcule mai bune",
+         "tâlcuia schema copernicană ca hieroglifă a misterelor divine",
+         "respingea heliocentrismul"
+        ],
+        1
+       ],
+       [
+        "Piatra Filosofală a fost, în alchimia Renașterii:",
+        [
+         "un simplu metal",
+         "identificată cu Hristos",
+         "respinsă de Biserică"
+        ],
+        1
+       ],
+       [
+        "Renașterea este, după manual:",
+        [
+         "o desacralizare a creștinismului",
+         "creuzetul unor tendințe hermetice care îl îndepărtează de viața Bisericii",
+         "o simplă etapă a Evului Mediu"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "25. Spiritul iconoclast ca factor structurant al științei moderne",
+      "intro": "Teza cea mai surprinzătoare a capitolului e că știința modernă e doar o parte a științei medievale, singura care a supraviețuit timpului, însă partea rudimentară, cel mai puțin elaborată, forma care a avut, la acea vreme, cea mai puțină considerație dintre toate înțelesurile și practicile din creuzetul științelor Renașterii. Imaginea pe care Ioan Petru Culianu o folosește pentru ea e musca apteră: în condiții normale, o astfel de muscă nu are șanse să supraviețuiască.",
+      "retine": "Fractura adevărată din istoria ideilor nu e între Evul Mediu și Renaștere, ci între Evul Mediu și Renaștere laolaltă, unde domină cultura imaginarului, și modernitate, în care se materializează spiritul iconoclast al Reformei și al Contrareformei. Nu e o evoluție a spiritului medieval și renascentist în cel modern, ci o mutație. Iar modernitatea, în formula lui Culianu, e un apendice secularizat al Reformei.",
+      "ob": [
+       "să arăți relația dintre științele medievale, cele renascentiste și știința modernă",
+       "să analizezi legătura dintre spiritul modernității și Reformă",
+       "să arăți legătura dintre spiritul iconoclast și știința modernă",
+       "să dai evaluarea eclesială a celor două extreme, paradigma magică și cenzura imaginarului"
+      ],
+      "puncte": [
+       "Întâia constatare care provoacă reprezentările obișnuite: știința modernă e tributară științelor din trecut, preluând multe dintre considerațiile și abordările dezvoltate de gândirea Evului Mediu. Această legătură dovedește, ceea ce de obicei nu se acceptă, că preocupările filosofice și științifice ale perioadei scolastice nu sunt nicidecum acoperite de umbra obscurantismului religiei creștine.",
+       "A doua constatare, mai surprinzătoare: multe indicii duc spre ideea că știința modernă e doar o parte a științei medievale, singura care a supraviețuit, însă partea rudimentară, cel mai puțin elaborată, forma care a avut cea mai puțină considerație dintre toate înțelesurile și practicile din creuzetul științelor Renașterii.",
+       "Ce urmează din asta: știința modernă se dovedește un fel de produs secundar, accidental, care apare fără să fie neapărat urmărit și dorit, în contextul interacțiunilor complexe ale unor factori ideologici din perioada Renașterii.",
+       "Imaginea muștei aptere, a lui Culianu: în condiții normale, o astfel de muscă nu are șanse să supraviețuiască. Asemenea, știința căreia astăzi îi spunem modernă, cu aspectele ei cantitative, nu e rezultatul unui demers rațional de desprindere a cunoașterii de contextul marcat de magie și ezoterism, ci un rest care a supraviețuit din Renașterea dominată de științele hermetice.",
+       "Paradoxul: acest rest rămas din formele eclectice de înțelegere și practică a științelor nu doar că a supraviețuit în timp, dar s-a și impus în chip indiscutabil în fața celorlalte științe calitative din perioada medievală și din Renaștere.",
+       "Textul lui Culianu: o muscă apteră e, prin definiție, o muscă bolnavă, această mutație trebuind să-i suprime facultatea de a supraviețui. Și totuși, într-o anumită nișă ecologică, numai aceste mutații, aceste produse aberante ale naturii au șansa de a se prezerva. Exact așa s-a întâmplat cu spiritul științific modern, cu spiritul experimental ce renunță la marile postulate pentru a nu clădi decât raționamente inductive.",
+       "Cum se încheie imaginea: spiritul științific s-a născut ca o muscă apteră care, în marile vârtejuri ale istoriei din secolul al XVI-lea, a avut norocul de a trece neobservată și de a nu fi eliminată de neîndurătoarea selecție naturală.",
+       "Ce rol a avut Biserica, într-o observație care răstoarnă imaginea obișnuită: un rol însemnat l-a avut chiar înrâurirea autorității papale, susținută de curia romană, prin declanșarea unei ofensive puternice împotriva științelor oculte. Deci, dacă urmăm argumentația lui Culianu, Biserica a jucat un rol însemnat în crearea unui context care să defavorizeze practicile oculte.",
+       "Papa Inocențiu al VIII-lea: a fost un adversar puternic al magiei, astrologiei și Kabbalei. Se socotește că bula sa Summis desiderantes affectibus, din 5 decembrie 1484, după conjuncția de la 25 noiembrie, de la care astrologia prevestea o înnoire a lumii, a fost semnalul pentru intensificarea vânătorii de vrăjitoare din Europa Occidentală.",
+       "Ce socotesc unii analiști: că persecutarea marginalilor și instaurarea unui regim de teroare prin Inchiziție aveau ca miză mai însemnată descurajarea unor mișcări de mase mai largi, sub înrâurirea tendințelor milenariste care încurajau așteptările unei reînnoiri a lumii.",
+       "De ce anul 1484 e un reper: Culianu arată că el, anul următor nașterii lui Luther, e începutul materializării unei schimbări majore în planul mentalității, prin faptul că atât apropiata Reformă, cât și Contrareforma vor realiza involuntar o alianță prin care se va promova o cenzură a culturii imaginarului care a dominat Renașterea.",
+       "Cum trebuie analizată Reforma: nu doar din perspectiva factorilor explicit religioși, politici ori sociali, ci și din perspectiva cenzurii manifestate față de întreaga cultură a imaginarului.",
+       "Cum se materializează spiritul iconoclast al Reformei: nu doar printr-o teologie în care autoritatea lui sola Scriptura devine criteriu hotărâtor, ci și printr-o anumită raportare la cuvânt, golit de semnificația sa iconică. Socotind cultura fantasticului din Renaștere ca fiind una idolatră și păgână, Reforma a impus o cenzură drastică asupra imaginarului renascentist.",
+       "Alianța involuntară: deși în plan exterior acțiunile Contrareformei vizează o ofensivă împotriva Reformei, amândouă se întâlnesc în același spirit prin care se încearcă abolirea culturii imaginarului. Miza disputei nu a fost lupta dintre protestanți și catolici, ci alianța lor involuntară în destructurarea culturii și spiritului Renașterii.",
+       "Ce urmează: spiritul iconoclast al Reformei structurează matricea spiritului modernității și a științei moderne, iar acest spirit a fost consolidat de Contrareformă. Astfel, spiritul modernității apare ca o expresie a spiritului iconoclast.",
+       "Textul lui Culianu, cu cele trei planuri: civilizația occidentală modernă reprezintă în întregul ei produsul Reformei, al unei Reforme care, golită de conținutul ei religios, i-a păstrat totuși formele. Pe plan teoretic, marea cenzură a imaginarului duce la apariția științei exacte și a tehnologiei moderne. Pe plan practic, rezultatul ei e apariția instituțiilor moderne. Pe plan psihosocial, apariția tuturor nevrozelor noastre cronice, datorate orientării prea unilaterale a civilizației reformate, refuzului ei principial al imaginarului.",
+       "Cu cine polemizează: cu mulți interpreți ai istoriei științei și culturii care cred în progresul cumulativ. Pentru el, paradigma magică a Renașterii a fost superioară științei cantitative și reducționiste a modernității care i-a supraviețuit.",
+       "Ce susțin cei care văd o biruință a modernității: că avantajele științei și civilizației moderne merită tributul plătit prin diluarea culturii imaginarului din Renaștere. Culianu e de cu totul altă părere.",
+       "Unde pune el fractura: pentru Culianu există o continuitate între Evul Mediu și Renaștere, fractura apărând odată cu spiritul Reformei. Fractura adevărată din istoria ideilor și a mentalităților e între Evul Mediu și Renaștere, pe de o parte, unde dominantă e cultura imaginarului, și modernitate, pe de altă parte, în care se materializează spiritul iconoclast al Reformei și al Contrareformei.",
+       "Formula care contează: nu există o evoluție a spiritului medieval și renascentist care se transformă, care crește în cel modern, ci o mutație. Sub un anumit unghi, s-ar putea vorbi chiar de o involuție, de o degenerare, nu de un progres în plan calitativ.",
+       "Ce pierde știința modernă: față de felul de a face știință din Renaștere, pierde dimensiunea hermeneutică și simbolică a faptului de știință și a lumii cercetate. Se dovedește neinteresantă și nesemnificativă față de științele Renașterii, tocmai pentru că cele vechi exprimau o viziune asupra lumii.",
+       "Dar și de ce tocmai asta a fost șansa ei: tocmai prin absența imaginarului simbolic din preocupările ei, prin această tăcere hermeneutică, ce evită formularea unei imagini despre lume, știința modernă s-a putut dezvolta, în condițiile cenzurii imaginarului impuse de Reformă și Contrareformă.",
+       "Precizarea pe care manualul o face, ca să nu se înțeleagă greșit: nu e o pledoarie pentru superioritatea Renașterii față de Reformă, ci faptul că nu ar trebui promovată cu autosuficiență, și adesea cu ignoranță, superioritatea absolută a Reformei și a modernității față de Renaștere și Evul Mediu. Pur și simplu, Reforma e distinctă față de Renaștere, tot așa cum modernitatea e distinctă față de Tradiție.",
+       "Ce spune Sorin Antohi în postfață: modernitatea e un apendice secularizat al Reformei, deci nu suntem urmașii spirituali ai lui Leonardo; iar Contrareforma, în sensul unei reforme pe care în principiu o combătea, s-a alăturat marii cenzuri a imaginarului, înlesnind victoria spiritului modern.",
+       "Cum caracterizează acel spirit: o epocă puritană în plan moral, evoluționistă în plan filosofic, contestatară în plan ideologic, reformistă în plan politic, scientistă și tehnicistă în plan practic.",
+       "Ce adaugă despre succesul științei moderne: a fost datorat unui factor extern, Reforma, de natură ideologică, și a fost imprevizibil, oricât ar încerca unii istorici să ne convingă de contrariu; spiritul modern nu a fost generat de transformări de ordin economic, politic, social ori tehnologic.",
+       "Formula cea mai tăioasă: problema Reformei nu era să dea omenirii o știință mai performantă ori mai raționalistă, ci să anihileze un dușman ideologic redutabil, paradigma magică.",
+       "Ce confirmă biruința principiului sola Scriptura: o mutație petrecută în modernitate, anume înlocuirea gândurilor întemeiate pe imagini cu gânduri centrate pe cuvinte.",
+       "Ce era imaginea în lumea tradițională: o prezență vie, care putea să redea mai bine ceea ce era legat de lume, iar în planul cunoașterii imaginea juca un rol central. Reforma mută accentul pe cuvânt, și mai ales pe cuvântul scris, iar autoritatea e dată cuvântului scris.",
+       "Un amănunt care confirmă: nu întâmplător tipografiile și edițiile cu index al cărților se dezvoltă întâi în lumea protestantă. S-ar putea spune că sola Scriptura devine un principiu de temelie al modernității.",
+       "Ce afectează spiritul iconoclast, din perspectivă eclesială: dimensiunea iconică a teologiei, gândirea și spiritualitatea centrate pe evenimentul Întrupării, dar și mistagogia liturgică, explicit legată de experiența eclesială.",
+       "Ce e Tradiția Bisericii: în chip fundamental iconică, structurând gestul de închinare în Duh și Adevăr. În cuprinsul acestei înțelegeri, cuvântul nu exclude imaginea, ci o transfigurează în icoană, fiindcă Logosul, adică Cuvântul, e Același cu Cel Ce Se dăruiește în Sfintele Taine.",
+       "Afirmația pe care manualul o face despre identitatea disciplinei: o apologetică ortodoxă e în chip fundamental iconică, în sensul că mărturisește puterea de viață a Adevărului întrupat, a Cuvântului Icoanei hristice, Chip al Dumnezeului celui Viu, Adevăr exprimat în cuvintele Scripturii, dar Care e mai presus de cuvintele verbale ori scrise.",
+       "Cele două extreme pe care perspectiva eclesială le depășește: spiritul gnostic-hermetic al paradigmei magice, prețuit de Culianu, și spiritul reducționist al modernității materializate prin știința cantitativă încrezătoare în experiment și rațiune analitică.",
+       "Ce a făcut cenzura imaginarului: a sărăcit iremediabil gândirea și viața, înlăturând dimensiunea simbolică din actul cunoașterii. De aceea schimbarea adâncă a modului de a gândi și de a fi, adusă de modernitate, nu poate fi compensată de binefacerile civilizației moderne.",
+       "Dar și riscul celălalt, pe care manualul îl semnalează: e nevoie de conștientizarea riscului de a promova un reviriment de tip magico-gnostic legitimat de cultura imaginarului din Renaștere, tot așa cum e nevoie de reflecții lucide privind foloasele și lipsurile duhovnicești din lumea dominată de științele moderne.",
+       "Ce face experiența duhovnicească și eclesială cu imaginația: nu o abolește prin cenzură radicală, ci o transfigurează; imaginea devine icoană. Contemplarea în chip iconic, prin viața Bisericii, îl reconfigurează pe cel angajat în mistagogia liturgică, și astfel e recuperată structura iconică a rațiunii și a întregii creații, afirmată de Tradiția patristică, așa cum o dezvoltă Sfântul Maxim Mărturisitorul.",
+       "Cele două direcții din istoria științei: cei care arată continuitatea dintre științele Evului Mediu și ale Renașterii, pe de o parte, și știința modernă, de cealaltă, cu Pierre Duhem și Marshall Clagett ca reprezentativi; și cei care subliniază discontinuitatea, categorie în care intră Paolo Rossi, specialist în istoria și filosofia științei.",
+       "Poziția lui Rossi: deși asumă sintagma de revoluție științifică, se delimitează de pozițiile ideologizate consacrate de tendințele scientiste. Arată că Discursul preliminar la Enciclopedia iluministă ori începutul Discursului asupra științelor și artelor al lui Rousseau, care definesc Evul Mediu ca o recădere în barbarie, sunt tâlcuiri forțate, și că cercetările serioase au respins mitul Evului Mediu ca perioadă de barbarie și obscurantism.",
+       "Ce recunoaște totuși: o coexistență a magiei, alchimiei și a ceea ce se înțelege astăzi prin știință modernă, insistând asupra deosebirilor dintre înțelesurile științei pentru cei din modernitate și pentru cei de astăzi; și, deși pledează pentru o fractură, arată un amestec între noua știință și științele hermetice.",
+       "Pilda lui Roger Bacon, din secolul al XIII-lea: exprima o viziune privind scientia experimentalis care era în mare măsură hermetică, fiind de fapt inaccesibilă profanilor; e reluată mențiunea lui Aristotel după care secretele adânci ale medicinei, astrologiei, alchimiei și magiei au fost transmise doar unor discipoli apropiați.",
+       "Cele două feluri de știință, în acea viziune: una manifestă și alta ascunsă. Cea ascunsă e știința adâncă, exprimată mereu printr-un limbaj aluziv, cu o semantică echivocă, înțeleasă doar de cei inițiați; cea manifestă e doar fațeta superficială a realității cercetate.",
+       "Ce se înființează apoi: Academiile științifice, prin care se încurajează dezvoltarea unei științe cu un limbaj limpede, precis, lipsit de ambiguități semantice.",
+       "Dar ce rămâne: chiar în primele nuclee ale Academiilor continuă să fie prezentă expresia aceluiași spirit elitist, doar că se încearcă o laicizare a inițierilor specifice științelor oculte. Deosebirea de abordare: adevărul exprimat nu mai ține de autoritatea persoanei, ci de evidențele date de experimente empirice și de forța demonstrațiilor din teoriile științifice.",
+       "Cât de departe merge amestecul: Copernic susține sistemul heliocentric invocându-l, între alții, și pe Hermes Trismegistul; Francis Bacon e înrâurit de alchimie; Kepler și Tycho Brahe, cu toate că obțin rezultate însemnate în astronomie, sunt legați și de astrologie; iar chiar Descartes și Leibniz, cunoscuți ca filosofi ai modernității, au avut preocupări serioase în domeniul științelor hermetice.",
+       "Primele societăți științifice: Accademia dei Lincei, înființată în 1603, în care Galileo Galilei devine membru în 1611. Scopul Academiilor era să promoveze o cunoaștere autonomă față de autoritatea Tradiției Bisericii și să implementeze rezultatele cunoașterii științifice în societate.",
+       "Celelalte: Societatea Regală din Londra, înființată în 1661–1662, aprobată oficial de regele Carol al II-lea, apoi academii asemănătoare la Paris, Berlin și Bologna, dezvoltându-se o rețea de societăți științifice prin care e încurajată munca de cercetare în colectiv.",
+       "Ce era știința într-o societate tradițională: se integra într-un demers general de căutare a Adevărului, purta amprenta sacralității și afirma existența unei simbolistici intrinsece lumii, creația având un fundament, valoare și înțelesuri duhovnicești.",
+       "Cum privea lumea: nu oferea o reprezentare secvențială, fragmentară a realității, ci cuprindea natura în întregul ei; fenomenele fizice nu erau izolate și studiate doar în sine, și exclusiv cauzal, ci erau puse în legătură cu o perspectivă de ansamblu asupra naturii.",
+       "Ce schimbă știința modernă: trecerea de la concepția integratoare a gândirii tradiționale la o abordare fragmentată, în care fenomenul fizic e descompus într-o mulțime de secvențe. Spiritul analitic și discursiv al gânditorului modern desface tabloul realității, fărâmițând fenomenele fizice și determinând apariția specializărilor.",
+       "Ce îngustează segmentarea: orizontul de pătrundere și de înțelegere a realității, cercetătorul fiind constrâns de domeniu și de mulțimea amănuntelor să rămână credincios ariei de lucru în care era expert.",
+       "Ce devine știința modernă: tehnicistă, asimilând lumea cu un mecanism. Cunoașterea e tot mai mult asociată cu abilitatea de a identifica felul în care e construit mecanismul, cauza care îl pune în mișcare și felul cum funcționează.",
+       "Ce adaugă individualismul: mentalitatea modernă valorizează tot mai mult principiul individualismului, iar rezultatele științei moderne potențează și mai mult orgoliul omenesc. În multe situații savanții sunt antrenați în dispute privind paternitatea descoperirilor, fiind atrași de aura originalității ori a celebrității, de unde deosebirea de mai târziu dintre descoperirea a ceva ce există deja și invenție.",
+       "Deosebirea față de lumea tradițională: niciun gânditor nu încerca să-și revendice proprietatea asupra unei idei; dimpotrivă, în vechime, dacă se urmărea impunerea unei teorii individualiste, rezultatul era contrar, fiindcă forța de pătrundere a unei idei nu venea de la autorul ei.",
+       "Cum se leagă asta cu teologia ortodoxă: adevărul e o expresie a comuniunii. Știința modernă căuta să producă adevăruri, prin observații individuale, prin eforturi care să rețină ceea ce e verificabil experimental, în timp ce știința înțeleasă tradițional socotea că Adevărul e transcendent lumii noastre și că nouă nu ne rămâne decât să-l recunoaștem și să ne împărtășim de el.",
+       "Ce nu mai creditează știința modernă: intuiția, recunoscută în științele tradiționale; dar folosește tot mai mult calculul și măsurătorile, raționamentul logic și experimentul repetabil. Astfel centrul de greutate se deplasează de la calitativ către cantitativ.",
+       "Ce susține modernitatea prin pierderea viziunii simbolice: că nu e cu putință o dezvoltare a științei decât prin folosința măsurătorilor și a calculelor; iar tocmai aceste criterii cantitative vor favoriza apariția și dezvoltarea unor abordări de tip pragmatist și utilitarist."
+      ],
+      "extra": [
+       "Paginile din manual: 294–304.",
+       "Cele trei întrebări de la finalul capitolului: relația dintre științele medievale, cele renascentiste și știința modernă; legătura dintre spiritul modernității și Reformă; și legătura dintre spiritul iconoclast și știința modernă.",
+       "Teza lui Culianu, pe care manualul o preia dar o și nuanțează, e cea mai citabilă: modernitatea e un apendice secularizat al Reformei, iar problema Reformei nu era să dea omenirii o știință mai performantă, ci să anihileze un dușman ideologic redutabil, paradigma magică. Dar manualul adaugă limpede că perspectiva eclesială depășește amândouă extremele, adică și paradigma magică prețuită de Culianu, și reducționismul modern."
+      ],
+      "termeni": [
+       [
+        "musca apteră",
+        "Imaginea lui Culianu pentru știința modernă: un rest care a supraviețuit printr-o mutație, nu un progres."
+       ],
+       [
+        "sola Scriptura",
+        "Principiul protestant care, după Culianu, devine un principiu de temelie al modernității."
+       ],
+       [
+        "spirit iconoclast",
+        "Cenzura imaginarului, comună Reformei și Contrareformei, care structurează modernitatea."
+       ],
+       [
+        "paradigma magică",
+        "Cultura imaginarului din Renaștere, pe care Reforma a căutat să o anihileze."
+       ],
+       [
+        "tăcere hermeneutică",
+        "Evitarea, de către știința modernă, a formulării unei imagini despre lume."
+       ],
+       [
+        "scientia experimentalis",
+        "Viziunea lui Roger Bacon, în mare măsură hermetică și inaccesibilă profanilor."
+       ],
+       [
+        "Accademia dei Lincei",
+        "Prima societate științifică, 1603; Galilei membru din 1611."
+       ],
+       [
+        "structura iconică a rațiunii",
+        "Viziunea patristică, dezvoltată de Sfântul Maxim, prin care imaginea devine icoană."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care e relația dintre științele medievale, renascentiste și știința modernă?",
+        "Știința modernă e tributară științelor din trecut, preluând mult din gândirea Evului Mediu, ceea ce dovedește că preocupările perioadei scolastice nu erau acoperite de obscurantism. Mai mult, ea e doar o parte a științei medievale, singura supraviețuitoare, dar partea rudimentară și cel mai puțin prețuită atunci; de aici imaginea muștei aptere, care a trecut neobservată în vârtejurile secolului al XVI-lea și nu a fost eliminată de selecția naturală."
+       ],
+       [
+        "Care e legătura dintre spiritul modernității și Reformă?",
+        "Reforma, socotind cultura imaginarului idolatră și păgână, a impus o cenzură drastică asupra ei, iar Contrareforma, deși o combătea, s-a alăturat aceleiași cenzuri, într-o alianță involuntară. Spiritul iconoclast astfel născut structurează matricea modernității: pe plan teoretic a dus la știința exactă și la tehnologie, pe plan practic la instituțiile moderne, pe plan psihosocial la nevrozele cronice. De aceea modernitatea e un apendice secularizat al Reformei, iar problema Reformei nu era o știință mai performantă, ci anihilarea paradigmei magice."
+       ],
+       [
+        "Care e legătura dintre spiritul iconoclast și știința modernă?",
+        "Biruința principiului sola Scriptura confirmă înlocuirea gândurilor întemeiate pe imagini cu gânduri centrate pe cuvinte, iar nu întâmplător tipografiile se dezvoltă întâi în lumea protestantă. Știința modernă pierde dimensiunea hermeneutică și simbolică, dar tocmai prin această tăcere hermeneutică, care evită formularea unei imagini despre lume, a putut să se dezvolte în condițiile cenzurii. Deci nu o evoluție, ci o mutație, iar sub un anumit unghi o involuție în plan calitativ."
+       ],
+       [
+        "Care e evaluarea eclesială a celor două extreme?",
+        "Perspectiva eclesială le depășește pe amândouă: și spiritul gnostic-hermetic al paradigmei magice, prețuit de Culianu, și spiritul reducționist al modernității cantitative. Cenzura imaginarului a sărăcit iremediabil gândirea, înlăturând dimensiunea simbolică din cunoaștere, și binefacerile civilizației moderne nu compensează asta; dar există și riscul unui reviriment magico-gnostic. Soluția: experiența eclesială nu abolește imaginația prin cenzură, ci o transfigurează, iar imaginea devine icoană, prin care se recuperează structura iconică a rațiunii și a întregii creații."
+       ]
+      ],
+      "test": [
+       [
+        "Imaginea muștei aptere, pentru știința modernă, este a lui:",
+        [
+         "Paolo Rossi",
+         "Ioan Petru Culianu",
+         "Pierre Duhem"
+        ],
+        1
+       ],
+       [
+        "Bula Summis desiderantes affectibus, din 1484, este a papei:",
+        [
+         "Alexandru al VI-lea",
+         "Inocențiu al VIII-lea",
+         "Leon al XIII-lea"
+        ],
+        1
+       ],
+       [
+        "Fractura adevărată din istoria ideilor este, după Culianu, între:",
+        [
+         "Evul Mediu și Renaștere",
+         "Renaștere și Evul Mediu laolaltă, și modernitate",
+         "Antichitate și Evul Mediu"
+        ],
+        1
+       ],
+       [
+        "Modernitatea este, în formula lui Culianu:",
+        [
+         "un progres cumulativ",
+         "un apendice secularizat al Reformei",
+         "o continuare a Renașterii"
+        ],
+        1
+       ],
+       [
+        "Prima societate științifică a fost:",
+        [
+         "Societatea Regală din Londra",
+         "Accademia dei Lincei, 1603",
+         "Academia platoniciană din Florența"
+        ],
+        1
+       ],
+       [
+        "În experiența eclesială, imaginația este:",
+        [
+         "abolită prin cenzură",
+         "transfigurată, iar imaginea devine icoană",
+         "indiferentă"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "26. Știință și modernitate. Concluziile manualului",
+      "intro": "Prejudecata fondatoare a modernității e iluzia modernilor că ei și-au inventat propria tradiție, că sunt primii și că sunt izbăviți de trecut. Bernard din Chartres a lansat metafora piticilor cocoțați pe umerii unor uriași, în care modernii erau piticii, iar anticii uriașii. Francis Bacon o inversează, socotind că anticii sunt cei tineri; iar Descartes spune de-a dreptul: noi suntem cei vechi.",
+      "retine": "Modernitatea propriu-zisă e revoluționară prin faptul că se socotește modernă în conținutul ei, nu prin comparare cu altă paradigmă a lumii, și se socotește superioară doar prin simplul fapt că e modernă, adică ulterioară. Iar miezul ei e autonomizarea naturalului de supranatural și conferirea unei autorități prioritare cunoașterii naturale, care se explică fără a face apel la Dumnezeu.",
+      "ob": [
+       "să arăți rolul lui Galilei în promovarea științei moderne și legătura lui cu modelul copernican",
+       "să arăți relația dintre ficțiune și știința modernă",
+       "să dai principiile constitutive ale modernității și cele cinci etape ale raportului natural-supranatural",
+       "să dai concluziile manualului despre identitatea Apologeticii ortodoxe"
+      ],
+      "puncte": [
+       "Preistoria heliocentrismului: după afirmațiile lui Arhimede, Aristarh din Samos, 310–230 înainte de Hristos, ar fi susținut heliocentrismul, însă scrierea propriu-zisă nu s-a păstrat. Modelul geocentrismului, pomenit în textele lui Aristotel și Hipparch, e dezvoltat de Ptolemeu.",
+       "Copernic: își publică teoria heliocentrică abia în anul morții sale, 1543, în lucrarea De revolutionibus orbium coelestium, Despre revoluțiile sferelor cerești; iar în 1540 matematicianul austriac Rheticus expune modelul heliocentric dezvoltat, dar nepublicat de Copernic.",
+       "Tycho Brahe: în 1572 observă în constelația Casiopeea o nouă stea, pe care o numește novă; în 1580, Frederik al II-lea al Danemarcei dispune zidirea primului observator astronomic veritabil, pentru a i-l oferi; iar până în 1602 observă și catalogează 777 de stele.",
+       "Giordano Bruno: în 1584 face publică presupunerea că stelele sunt grupate în sisteme stelare și că Universul e infinit, în lucrarea Dell'infinito universo e mondi.",
+       "Kepler: în 1592 devine asistent al lui Tycho Brahe, iar în 1600 publică Mysterium cosmographicum, în care afirmă că sfera fiecărei planete e înscrisă ori circumscrisă unuia dintre cele cinci corpuri regulate ale lui Platon, pomenite în Timaios și descrise de Euclid: cubul, tetraedrul, octoedrul, icosaedrul și dodecaedrul.",
+       "Formarea lui Galilei: născut în 1564, se înscrie în 1581 pentru studii de medicină, apoi renunță la medicină în favoarea artelor și, în final, alege matematica. Preocupat de metoda lui Arhimede din fizică, proiectează în 1586 o balanță hidrostatică și publică La bilancetta, iar prin sprijinul Marelui Duce Ferdinando e numit în 1589 lector de matematici la Pisa.",
+       "Ce studiază: metodic, mișcările corpurilor, oscilația pendulului, rezistența solidelor, reușind să combine matematicile, fizica și interesul pentru tehnică, inclusiv când a predat matematica la Padova.",
+       "Între 1609 și 1619: Kepler emite ideea că planetele se învârt pe orbite eliptice, în Astronomia nova, și formulează cele trei legi privind periodicitatea traiectoriilor eliptice. În acei ani se socotește că modelul cosmologiei aristotelice intră în declin, iar heliocentrismul e dovedit tot mai mult de observațiile și calculele lui Kepler și Galilei.",
+       "De ce Galilei se mută la Padova, între 1592 și 1610: caută ocrotirea Republicii Venețiene, pentru mai multă libertate în exprimarea ideilor. Universitatea din Padova fusese fondată în 1222 de profesorii și studenții plecați de la Bologna căutând o mai mare libertate academică față de Biserica Romano-Catolică, cu motto-ul Universa universis patavina libertas, adică libertatea padovană e universală pentru toți.",
+       "Descoperirea din 1610: Galilei descrie fazele lui Venus, descoperire care scoate la iveală o altă incompatibilitate cu sistemul lui Ptolemeu și care putea primi o explicație bună doar în cadrul heliocentrismului.",
+       "Anul 1616: fiind deja o figură respectată, Galilei e atenționat de Bellarmin cum să se poarte față de heliocentrismul lui Copernic; în același an, De revolutionibus e trecută în Index Librorum Prohibitorum, de unde va fi ștearsă în 1835. Iar Kepler îl apără pe Copernic într-o lucrare din 1619, Rezumat al astronomiei lui Copernic, trecută și ea în Index.",
+       "Ce marchează deceniul 1609–1619: abandonarea sistemului ptolemeic și adoptarea, în lumea științifică, după mai bine de un secol, a modelului copernican.",
+       "Mutația ascunsă în această izbândă: folosirea telescopului tinde să devină principala cale de verificare a modelelor explicative, metoda cea mai sigură de testare a ipotezelor; dar, totodată, această cercetare metodică a cerului duce la învestirea unei noi autorități în lumea cunoașterii, autoritatea observațiilor empirice date de instrumentele tehnice, care aveau să devină, mai târziu, singurele repere recunoscute pentru certificarea adevărului.",
+       "De ce Galilei folosea observațiile empirice: în strădania de a dovedi adevărul despre heliocentrism, nu avea alte dovezi decât cele pe care le putea verifica; de aceea argumentează astfel că toate planetele sunt corpuri opace și că se rotesc în jurul Soarelui.",
+       "Ce a produs reușita lui: cu timpul, mutații adânci în întreaga arhitectură cerească și în modul de înțelegere a raportului dintre om și lume, generând în cele din urmă o nouă fizică, o nouă astronomie și o nouă filosofie a naturii și a vieții.",
+       "Momentul 1611: Galilei se transferă la Florența, cu titlul de filosof și matematician principal al Marelui Duce. Deși a fost îndemnat la prudență, încearcă să-și impună noile opinii, susținând că Biserica, în lipsa unor demonstrații contrare, trebuia să asume adevărurile dovedite prin calcul și observație privind natura.",
+       "Întâia precizare pe care manualul o face: la fel ca Kepler și ca urmașul lui, Isaac Newton, Galilei nu încearcă să nege existența lui Dumnezeu; dimpotrivă, pomenește adesea în lucrările sale ideea că Dumnezeu e creatorul lumii și că ordinea și armonia constatate de experiment sunt dovezi ale înțelepciunii operei Sale.",
+       "A doua precizare, care e cheia capitolului: tensiunea dintre modelul geocentric susținut de teologia scolastică și modelul heliocentric dovedit prin calcul nu ar fi existat dacă abordarea teologiei medievale nu ar fi căutat subordonarea silită, autoritaristă a strădaniilor și opiniilor savanților. Pe de altă parte, nici cei ce explorau cerul nu aveau o bună înțelegere privind situarea propriei cercetări în raport cu planul duhovnicesc al vieții.",
+       "De ce în Răsărit nu există situații de felul acesta: mai întâi pentru că strădania de înțelegere a raționalității lumii e o cale de descoperire a lui Dumnezeu, Cel Care Se face cunoscut prin creație.",
+       "Cum o formulează Sfântul Vasile cel Mare, în Omilii la Hexaemeron: când Moise a spus, întru început a făcut Dumnezeu cerul și pământul, a trecut sub tăcere apa, aerul, focul și toate acelea care se nasc din aceste elemente; dar istoria facerii lumii le-a lăsat la o parte, pentru a deprinde mintea noastră cu cercetarea; i-a dat puține date, ca să mediteze asupra celor care nu s-au spus.",
+       "Al doilea motiv: așa cum s-a văzut la Sfântul Maxim, întreaga creație e înțeleasă ca Scriptură, văzută ca o scriitură cu lucruri sensibile, care mărturisește despre Dumnezeu.",
+       "Al treilea: strădania de cunoaștere nu rămâne nerelevantă în planul duhovnicesc; Sfântul Maxim leagă toate preocupările de cunoaștere a lumii de-a dreptul de pregătirea pentru contemplarea lui Dumnezeu, punând condiția ca drumul să fie însoțit de lucrarea de despătimire.",
+       "Ce loc își găsește aici Apologetica ortodoxă: trebuie să evite subordonarea discursului filosofic ori științific celui teologic și să orienteze, să inspire dimensiunea edificatoare, respectând ceea ce știința poate să obțină prin strădanie omenească și oferind totodată lumina înțelesurilor duhovnicești.",
+       "Poziția cardinalului Bellarmin, iezuitul numit cardinal de papa Clement al VIII-lea în 1598, cel mai cult reprezentant al Bisericii Romano-Catolice din acea perioadă: prezintă nuanțat deosebirea dintre ipoteză și realitate, invitându-l pe Galilei la prudență.",
+       "Ce arată totuși: că Biserica nu poate intra în logica impunerii unei ipoteze ori a unei teorii științifice, oricare ar fi, și că menirea Bisericii e deosebită de cea a cercetării științifice; de aceea îl îndeamnă pe Galilei să renunțe la pretenția ca ipoteza avansată de omul de știință să fie impusă Bisericii.",
+       "Ce a declanșat osândirea: în 1623 Galilei publică Il Saggiatore, prin care atacă agresiv pozițiile iezuiților, arătând că lumea e o carte a naturii, cu date măsurabile și cantitative. Implicațiile lucrării și atitudinea ironică, provocatoare, manifestată constant de Galilei au dus la osândirea lui de către Inchiziție, în 1633.",
+       "Sfârșitul vieții: a trăit în vila sa de la Arcetri, în apropiere de Florența; în 1634 i-a murit fiica preferată, măicuța Maria Celeste, iar din 1637 s-a confruntat cu o orbire progresivă, devenind tot mai trist și melancolic.",
+       "Mărturisirea lui, din scrisoarea către prietenul Diodati: acea lume, acel univers pe care eu, cu minunatele mele observații și cu clare demonstrații, îl sporisem de o sută și de o mie de ori mai mult decât pe acela văzut în chip obișnuit de înțelepții din toate secolele, acum pentru mine s-a micșorat și s-a restrâns încât nu e mai mare decât spațiul ocupat de persoana mea.",
+       "Cum citește manualul acest text: nu doar singurătatea resimțită de Galilei, odinioară celebru și în putere, scrutând cerul, acum bolnav și părăsit, incapabil să vadă chiar lucrurile apropiate; ci, într-un exercițiu simbolic, și egocentrismul savantului, atins de conștiința descoperirilor sale, care îl izolaseră, plasându-l în afara lumii sale, la răspântia dintre epoci.",
+       "Ce recunoaște Galilei din Scriptură: autoritatea ei doar în privința adevărurilor privitoare la mântuire; de aici, cercetarea naturii va cere tot mai puțin autoritatea Revelației, iar în secolele următoare sciziunea dintre natural și supranatural se va accentua, exprimând o diluare a simbolismului religios.",
+       "Ce e, de fapt, omul de știință al acestor secole: nu un astronom, ci un fizician care încearcă să explice tainele universului în chip fizicalist. Iar autoritatea afirmațiilor lui nu decurge exclusiv din argumentele prezentate, ci în bună măsură și din observațiile întemeiate pe instrumentul tehnic.",
+       "Un amănunt care contează: lui Galilei i-au fost prezentate în repetate rânduri contraargumente științifice formulate de unii astronomi iezuiți, însă el nu le-a primit pentru că nu aveau un fundament dovedit empiric.",
+       "Observația cea mai tăioasă a manualului: câtă vreme teologia scolastică a înlocuit mărturisirea în Duh și în Adevăr cu dovezi științifice și calcul, a intrat de bunăvoie într-un teritoriu de dezbatere unde izbânda aparține celui ce măsoară și stăpânește mai mult observația și calculul.",
+       "Ce trecere se produce în acele secole: lentă, dar neîntreruptă, de la calitativ la cantitativ, de la simbolic la fizic, de la edificare interioară la cunoaștere exterioară, prin ipoteze dovedite și certitudini demonstrate.",
+       "Ce devine artefactul: dintr-un ochi mai mare, capabil să lărgească registrul de sensibilitate al organelor noastre de simț pentru a vedea mai mult și mai bine creația lui Dumnezeu, devine miezul noutății științei moderne, sursa unică a deosebirii de perspectivă dintre lumea științifică și reprezentanții Bisericii, fiindcă tinde să fie instaurat ca singurul criteriu al adevărului.",
+       "Formula care rezumă mutația: plecând de la deosebirea, dusă uneori până la separare, dintre natural și supranatural, transferată acum în plan epistemologic prin separarea dintre rațiune și credință, faimoasa cercetare a modului în care merge cerul ține locul manierei în care se merge la cer.",
+       "Cum a devenit Galilei un simbol: judecat într-un chip poate lipsit de nuanțe, potrivit clișeelor ideologice, el devine un simbol al eroului științei martirizat de o Biserică acuzată de obscurantism.",
+       "Ce s-a petrecut de fapt: o mutație adâncă, inițiată de Galilei și continuată de mulți alții, în maniera de cercetare a naturii, adică trecerea treptată de la un univers calitativ-simbolic la unul fizicalist, însoțită de iluzia că taina lumii a fost amplificată printr-o știință cantitativă.",
+       "Teza lui Isabelle Stengers: apariția științei moderne e rezultatul puterii ficțiunii. În Dialog despre cele două principale sisteme ale lumii, Sagredo, un personaj fictiv imaginat de Galilei, devine purtătorul lui de cuvânt, în vreme ce cel instruit e reprezentat de Salviati, iar cel ignorant întruchipat de Simplicius.",
+       "Cum definește Stengers puterea ficțiunii: puterea limbajului de a inventa niște argumente raționale care adaptează faptele, care creează iluzia necesității, care produc aparenta supunere a lumii la definiții elaborate în abstract.",
+       "Ce adaugă: în această perspectivă, puterea ficțiunii e cea care constituie nu numai terenul de inventare a științelor moderne, dar și ceea ce ele însele vor ajuta să se stabilizeze pentru ca tot ele să se poată detașa mai bine de acestea; iar acolo unde se va produce noul uz al rațiunii prin care se identifică singularitatea științelor moderne, ea va implica și va afirma incapacitatea rațiunii de a învinge prin forțele sale puterea ficțiunii.",
+       "Ce reduce la tăcere pe adversarii lui Sagredo: nu o argumentație, ci un artefact, anume planul înclinat. Autorul se retrage și dispozitivul experimental e cel care vorbește, impunând modelul explicativ al lui Galilei: un montaj artificial exprimă puterea ficțiunii științei moderne.",
+       "De ce Bruno Latour spune că, în contextul acestei polemici, reprezentarea științifică ține mai mult de politică decât de epistemologie: fiindcă știința galileiană se impune prin acest artefact care exprimă o nouă viziune asupra lumii și care folosește în locul realității artefacte.",
+       "Al doilea element al metodei, pe lângă artefact: instrumentarul matematic. Galilei, Descartes și Newton vor contribui la o schimbare majoră de optică, iar atenția lumii științifice va fi orientată mai ales către ceea ce e matematizabil în realitate.",
+       "Ce se pierde odată cu geometria analitică: până la impunerea mentalității moderne, geometria exprima mai limpede armonia și coerența existente în natură. Odată cu geometria analitică a lui Descartes, ea câștigă o legătură nouă cu lumea numerelor, însă începe să piardă treptat o dimensiune adâncă, aceea de structură și cale de introspecție a realității.",
+       "Ce făcea geometria mai înainte: prin ea lumea era învăluită în simboluri, arătând unele sensuri adânci ale existenței și dând o semnificație aparte creației. Pilda lui Platon din Timaios, cu reprezentarea spațiului prin materie, și afirmația lui Kepler despre corpurile regulate arată cum geometria era legată de realitate: fizica devine geometrie.",
+       "Ce marchează trecerea de la geometrie la algebră: o mutație de la calitate la cantitate, de la implicit la explicit. Algebra caută să dezvăluie esența fenomenelor fizice prin formule matematice și cantități numerice, scoțând în față numărul; iar matematizarea adevărului, ca abordare ce revendică unilateral pretenția de certitudine, exprimă ruptura dintre gândirea științifică tradițională și cea modernă.",
+       "Ce adaugă manualul, cu nădejde: secolul al XXI-lea va aduce în prim-plan noi preocupări filosofice, care vor scoate la iveală înțelesuri metafizice remarcabile ascunse atât în matematica numerelor, cât și în structura fizică a lucrurilor, dezvăluind aspecte relevante pentru dimensiunea duhovnicească a existenței tocmai în ceea ce s-a crezut a fi materie și cantitate lipsite de adâncime.",
+       "Prejudecata fondatoare a modernității: iluzia modernilor că ei și-au inventat propria tradiție, că sunt primii și că sunt izbăviți de trecut.",
+       "Metafora și inversarea ei: Bernard din Chartres, mort după anul 1124, a lansat metafora piticilor cocoțați pe umerii unor uriași, în care modernii erau piticii, iar uriașii cei din Antichitate. Francis Bacon o inversează, socotind că anticii sunt cei tineri, iar vremurile moderne cu adevărat cele vechi; iar Descartes spunea: noi suntem cei vechi.",
+       "Ce deosebește modernitatea propriu-zisă: mulți dintre cei din Evul Mediu se socoteau moderni față de cei din Antichitate, deci o modernitate obținută prin relație cu altă epocă. Modernitatea propriu-zisă e revoluționară prin faptul că se socotește modernă în conținutul ei, nu prin comparare, și se socotește superioară doar prin simplul fapt că e modernă, adică ulterioară celorlalte concepții.",
+       "Care e miezul modernității: autonomizarea naturalului de supranatural și conferirea unei autorități prioritare cunoașterii naturale, care se explică fără a face apel la Dumnezeu. Explorările științifice și reflecția filosofică din contextul universitar ieșit de sub auspiciile eclesiale înlocuiesc treptat pe Dumnezeu cu natura însăși, în explicarea fenomenelor lumii.",
+       "Ce substituie rațiunea tehnică: rațiunea scolastică, prin care era promovată o cunoaștere a ființei lumii, care rămâne departe de rezoluția aparatelor de măsură și a raționamentelor matematice. Această cunoaștere ființială, specifică Tradiției Antichității și Evului Mediu, e înlocuită în modernitate prin cunoașterea tehnică și explorarea aspectelor obiective.",
+       "Cele cinci etape ale raportului natural-supranatural, sintetizate de Horia-Roman Patapievici în Omul recent. Întâia: gânditorii pun totul pe seama lui Dumnezeu. A doua: se crede că lucrurile naturale nu sunt decât simboluri ale realităților supranaturale.",
+       "A treia: separarea naturalului de supranatural, socotindu-se că există două metode de investigație specifice și legitime pentru cele două domenii. A patra: recunoașterea unei singure metode de investigare, cea naturală, admițându-se totuși că există și o lume supranaturală.",
+       "A cincea: se constată că există o singură formă de cunoaștere, cea științifică, și că e absurd să se creadă că mai există și un alt domeniu de existență. Supranaturalul nici nu mai poate fi gândit, ca atare el încetează să mai poată exista.",
+       "Autonomia lumii, unul dintre principiile constitutive ale modernității: o lume înțeleasă ca independentă de Dumnezeu, cu legi naturale fără vreo legătură cu El, care pot explica fenomenele lumii fizice, conturând o lume în care guvernează principiul absenței lui Dumnezeu din cosmos și din istorie.",
+       "Unde duce credința că lumea e un sistem închis cu o ontologie autosuficientă: la ideea că Dumnezeu e o ipoteză de lucru, invocată doar atunci când nu există o explicație rezonabilă pentru rațiunea naturală autonomă.",
+       "Ce adaugă mitul progresului: iluzia că odată cu timpul ignoranța va fi depășită, deci că într-o bună zi s-ar putea ajunge la situația în care Dumnezeu va deveni o ipoteză de care lumea nu mai are nevoie.",
+       "Cum se explică trecerea de la o societate ancorată în Tradiție la una modernă: mai ales prin schimbarea imaginarului. Sunt antrenate în aceste schimbări înțelesurile privitoare la cunoaștere și la raporturile omului cu lumea, felul în care e înțeles efortul de cunoaștere, faptul de știință, raportarea la creația tehnică, dar și modul în care sunt înțelese viața și credința.",
+       "Concluzia întâi a manualului, despre obiectul disciplinei: departe de a se mulțumi cu un simplu demers de filosofie a religiilor, destinat să argumenteze existența lui Dumnezeu, autorii văd în Apologetica ortodoxă toată plinătatea acelui demers de teologhisire propriu unei teologii a apologiilor Bisericii.",
+       "La ce e chemată disciplina: să exprime experiența de ordin apologetic a Bisericii din toate timpurile, iar aparatul critic propriu cercetării științifice trebuie să îngăduie transmiterea duhovnicească a acestei experiențe pentru nevoile de azi ale Bisericii; astfel ar putea contribui la formarea duhovnicească a apologetului chemat să dea mărturie despre nădejdea noastră (I Petru 3, 15).",
+       "Ce e fundamentul: experiența eclesială a Adevărului întrupat, Hristos, întru Duhul Sfânt, e fundamentul apologeticii ortodoxe, și acest fundament trebuie să transpară prin disciplina Apologetică către studentul teolog.",
+       "Ce evidențiază partea a doua: permanența filonului apologetic în istoria Bisericii, cu îndemnul fundamental primit din însăși viața Mântuitorului, model de apologie a vieții creștine pentru toate veacurile.",
+       "Cum se hrănește mărturia apologetică: îmbrăcarea cu putere de Sus (Luca 24, 49), petrecută la Cincizecime, e continuu reînnoită pentru membrii Bisericii din fiecare epocă prin taina Sfintei Liturghii, Cincizecime repetată care aduce neîncetat suflarea Duhului Sfânt; de aceea mărturia nu aparține exclusiv unei epoci, ci vieții fără întrerupere a Bisericii.",
+       "Metoda apologetică a Părinților alexandrini și capadocieni, cum o rezumă concluziile: selectare, denunțare, asumare și integrare cu discernământ a valorilor filosofiei antice într-o viziune unitară fundamentată revelațional-eclesial.",
+       "Ce a adus fiecare Părinte, în bilanțul autorilor: Sfântul Ioan Gură de Aur i-a ajutat să se situeze eclesial în raportul dintre rațiune și credință; iar prin lucrările Sfinților Ioan Damaschin, Maxim Mărturisitorul și Grigorie Palama au aflat temeiuri pentru o valorizare duhovnicească a cunoașterii științifice și filosofice, prin situarea potrivită a rațiunii față de experiența vie a credinței și de împlinirea poruncilor.",
+       "Principiul care încheie partea a doua: folosirea unor cunoștințe din diferite domenii care să înlesnească o punte de dialog între cultura omului și datele Revelației nu e numai îngăduită, ci chiar încurajată, atâta vreme cât se face cu respectarea onestă a competențelor proprii fiecărui domeniu de cunoaștere; istoric, aceasta e chiar o vocație a Apologeticii.",
+       "Precizarea care urmează îndată: toate aceste cunoștințe nu sunt însă decât hainele noi ale unuia și aceluiași demers duhovnicesc prin care, căutându-se inspirația de Sus, se răspunde potrivit duhovnicește la frământările concrete ale omului din orice timp istoric.",
+       "De ce a fost nevoie de partea a treia: constatarea insuficienței fundamentării pe izvoarele patristice a Apologeticii i-a dus la decriptarea cauzelor istorice ale deturnării Apologeticii eclesiale în contextul secularizării și al utopiilor generate de rațiunea autonomă.",
+       "Concluzia de temelie pentru disciplină: în contextul depășirii scolasticii prin modernitate, accentul pus pe rațiunea autonomă face ca, în fața exercițiului acestei rațiuni, singurul răspuns rezonabil pe care îl poate da apologetic Biserica să fie unul rațional-duhovnicesc, deci teo-logic, și nu doar simplu logic.",
+       "Ce va cuprinde volumul al doilea: mutațiile majore din fizica secolului al XX-lea; cosmologia științifică actuală ca interfață între teologie și știință; evoluționismul și implicațiile sale; implicațiile cercetărilor din neuroștiințele actuale; anumite situații-limită din științe; mutațiile recente privind viața personală și comunitară, economizarea ei, și implicațiile culturii virtuale în contextul sistemului tehnologizat actual.",
+       "Îndemnul cu care se încheie manualul: de a construi împreună un demers apologetic fundamentat duhovnicește, pe baze patristice, prin care cunoștințele și tendințele lumii actuale nu numai că nu vor reuși să periferizeze trăirea duhovnicească, dar vor putea contribui la întâlnirea unora din semenii noștri, izolați și suferinzi în închisorile ideologice și conceptuale tributare modernității ori postmodernității deconstructiviste, cu Adevărul Hristos."
+      ],
+      "extra": [
+       "Paginile din manual: 306–322, cu concluziile de la 320–322. Acesta e capitolul de pe urmă al volumului întâi.",
+       "Cele trei întrebări de la finalul capitolului: rolul lui Galilei în promovarea științei moderne; legătura lui cu modelul copernican; și relația dintre ficțiune și știința modernă.",
+       "Dacă îți cere identitatea Apologeticii ortodoxe într-o singură frază, ia-o din concluzii: în fața exercițiului rațiunii autonome, singurul răspuns rezonabil pe care îl poate da apologetic Biserica e unul rațional-duhovnicesc, deci teo-logic, și nu doar simplu logic.",
+       "Cei patru autori ai manualului: Adrian Lemeni, Pr. Răzvan Andrei Ionescu, Diac. Adrian Sorin Mihalache și Cristinel Ioja. Diaconul Mihalache e cel care îți ține cursul de Dogmatică la Iași."
+      ],
+      "termeni": [
+       [
+        "Index Librorum Prohibitorum",
+        "Lista cărților oprite; De revolutionibus a fost trecută în 1616 și ștearsă în 1835."
+       ],
+       [
+        "puterea ficțiunii",
+        "Puterea limbajului de a inventa argumente care creează iluzia necesității; teza lui Stengers."
+       ],
+       [
+        "Sagredo, Salviati, Simplicius",
+        "Cele trei personaje ale Dialogului: purtătorul de cuvânt, cel instruit, cel ignorant."
+       ],
+       [
+        "artefact",
+        "Dispozitivul tehnic devenit criteriu al adevărului; planul înclinat la Galilei."
+       ],
+       [
+        "matematizarea adevărului",
+        "Pretenția unilaterală de certitudine prin formule; ruptura dintre știința tradițională și modernă."
+       ],
+       [
+        "autonomia lumii",
+        "Principiul constitutiv al modernității: lumea ca sistem închis, cu ontologie autosuficientă."
+       ],
+       [
+        "mitul progresului",
+        "Iluzia că odată cu timpul ignoranța va fi depășită."
+       ],
+       [
+        "teo-logic",
+        "Răspunsul rațional-duhovnicesc al Bisericii, deosebit de cel simplu logic."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care e rolul lui Galilei și legătura lui cu modelul copernican?",
+        "Deceniul 1609–1619 marchează abandonarea sistemului ptolemeic și adoptarea modelului copernican, iar Galilei contribuie prin fazele lui Venus, din 1610, incompatibile cu Ptolemeu. Dar mutația adâncă e alta: telescopul devine calea de verificare, deci se învestește o nouă autoritate, a observațiilor empirice date de instrumentele tehnice, care vor deveni mai târziu singurele repere pentru certificarea adevărului. Galilei nu neagă existența lui Dumnezeu, ca nici Kepler sau Newton, dar recunoaște autoritatea Scripturii doar în privința mântuirii."
+       ],
+       [
+        "Care e relația dintre ficțiune și știința modernă?",
+        "După Stengers, puterea ficțiunii e puterea limbajului de a inventa argumente raționale care adaptează faptele și creează iluzia necesității. În Dialog, Sagredo e purtătorul de cuvânt fictiv al lui Galilei, iar ce reduce la tăcere pe adversari nu e o argumentație, ci un artefact, planul înclinat: autorul se retrage și dispozitivul vorbește. De aceea Latour spune că reprezentarea științifică ține aici mai mult de politică decât de epistemologie."
+       ],
+       [
+        "Care sunt principiile modernității și etapele raportului natural-supranatural?",
+        "Prejudecata fondatoare e iluzia că modernii și-au inventat propria tradiție; modernitatea se socotește superioară doar prin faptul că e ulterioară. Miezul: autonomizarea naturalului de supranatural și autoritatea prioritară a cunoașterii naturale. Principiile: autonomia lumii, ca sistem închis cu ontologie autosuficientă, și absolutizarea obiectivității științei. Cele cinci etape, după Patapievici: totul pe seama lui Dumnezeu; lucrurile naturale ca simboluri ale celor supranaturale; separarea celor două domenii cu două metode; o singură metodă, dar două lumi; o singură formă de cunoaștere, iar supranaturalul nici nu mai poate fi gândit."
+       ],
+       [
+        "Care sunt concluziile manualului?",
+        "Că Apologetica nu e un demers de filosofie a religiilor destinat să argumenteze existența lui Dumnezeu, ci plinătatea unei teologii a apologiilor Bisericii, având ca fundament experiența eclesială a Adevărului întrupat. Că mărturia apologetică se hrănește din Cincizecimea repetată a Liturghiei, deci nu aparține unei epoci, ci vieții neîntrerupte a Bisericii. Că folosirea cunoștințelor din alte domenii e chiar o vocație a Apologeticii, cu respectarea competențelor fiecăruia, dar ele sunt doar hainele noi ale aceluiași demers duhovnicesc. Și că, în fața rațiunii autonome, singurul răspuns rezonabil e unul rațional-duhovnicesc, teo-logic, nu doar simplu logic."
+       ]
+      ],
+      "test": [
+       [
+        "Galilei a descris fazele lui Venus în:",
+        [
+         "1584",
+         "1610",
+         "1633"
+        ],
+        1
+       ],
+       [
+        "De revolutionibus a fost ștearsă din Index în:",
+        [
+         "1633",
+         "1835",
+         "1700"
+        ],
+        1
+       ],
+       [
+        "Purtătorul de cuvânt fictiv al lui Galilei în Dialog este:",
+        [
+         "Salviati",
+         "Sagredo",
+         "Simplicius"
+        ],
+        1
+       ],
+       [
+        "Ce reduce la tăcere pe adversarii lui Sagredo este:",
+        [
+         "un argument",
+         "un artefact, planul înclinat",
+         "o citare din Scriptură"
+        ],
+        1
+       ],
+       [
+        "Metafora piticilor cocoțați pe umerii uriașilor a fost lansată de:",
+        [
+         "Francis Bacon",
+         "Bernard din Chartres",
+         "Descartes"
+        ],
+        1
+       ],
+       [
+        "Răspunsul apologetic al Bisericii în fața rațiunii autonome este, după manual:",
+        [
+         "simplu logic",
+         "rațional-duhovnicesc, deci teo-logic",
+         "exclusiv mistic"
+        ],
+        1
+       ]
+      ]
      }
     ]
    }
