@@ -10746,7 +10746,963 @@ window.PLATFORMA = {
      "leg": "f:1nENcj661MMLM20EzQxD7R78Hhb5tAVR6",
      "fel": "pdf"
     }
-   ]
+   ],
+   "materie": {
+    "sursa": "Module scrise după „Drept canonic ortodox. Legislație și administrație bisericească”, vol. II, de Arhid. prof. dr. Ioan N. Floca (Ed. Institutului Biblic, 1990), capitol cu capitol, și după Statutul pentru organizarea și funcționarea Bisericii Ortodoxe Române (text adnotat, 2022). Nu înlocuiesc manualul și nici cursul Pr. conf. dr. Emilian-Iustinian Roman.",
+    "capitole": [
+     {
+      "titlu": "1. Activitate, administrație și jurisdicție bisericească",
+      "intro": "Un episcop poate fi oprit să-și exercite drepturile fără să-i fie luată puterea. De aici pornește tot dreptul canonic: puterea vine din hirotonie și nu se poate lua, jurisdicția e dreptul de a o folosi și se poate îngrădi. Cine amestecă cele două ajunge, spune Floca, la o blasfemie.",
+      "retine": "Administrația bisericească este aplicarea mijloacelor puterii bisericești la realitățile vieții Bisericii. Jurisdicția este însușirea unui organ de a deține puterea în anumite limite și dreptul de a o folosi. Actele de administrație se împart după cele trei ramuri ale puterii: învățătorească, sfințitoare și jurisdicțională.",
+      "ob": [
+       "să definești activitatea, administrația și jurisdicția bisericească",
+       "să arăți cele patru înțelesuri ale cuvântului jurisdicție",
+       "să explici de ce puterea nu se confundă cu jurisdicția",
+       "să împarți actele de administrație după ramurile puterii"
+      ],
+      "puncte": [
+       "Activitate, în general: un ansamblu de lucrări sau acțiuni, o manifestare a unei puteri, sau ansamblul mijloacelor prin care se duce la îndeplinire un scop.",
+       "Activitatea organelor de conducere: lucrările cu caracter social pe care le săvârșesc aceste organe, folosind puterea sau mijloacele cu care au fost înzestrate, ca să atingă scopul organizației.",
+       "Funcțiuni: când organele care dețin puterea săvârșesc lucrări constante cu caracter social, acele lucrări se numesc funcțiuni.",
+       "Administrare, în sens larg: ansamblul activității de aplicare a puterii bisericești, adică a mijloacelor pe care le folosește Biserica pentru a-și împlini misiunea, prin acte de organizare și de conducere.",
+       "Administrare, în sens restrâns: modul în care se aplică puterea sfințitoare la realitățile vieții bisericești, adică felul în care se săvârșesc lucrările sfinte. De aici expresia „administrarea Sfintelor Taine”.",
+       "Iconomii tainelor: slujitorii cărora le sunt încredințate Tainele sunt numiți iconomi, adică administratori sau chivernisitori ai unor mijloace ce li s-au încredințat.",
+       "Administrare, în sensul cel mai îngust: funcționarea aparatului bisericesc.",
+       "Organe individuale și organe sinodale: puterea bisericească e încredințată unor organe individuale, dar și unor organe colegiale sau sinodale, care o dețin într-o formă superioară și o exercită într-un cadru mai larg. Jurisdicția organelor sinodale e mult mai mare decât a celor individuale.",
+       "Competența: actele de aplicare a puterii nu pot fi săvârșite decât de organele competente, adică de cele care au primit puterea bisericească. Cine nu o deține și s-ar ridica în organ de conducere nu lucrează valid.",
+       "Ce intră în administrație: și administrația economică, adică gospodărirea sau chivernisirea bunurilor materiale. Privită de această latură, toată administrația poate fi numită lucrare de gospodărire a Bisericii.",
+       "Împărțirea actelor de administrație, după ramurile puterii: acte de administrare a puterii învățătorești, a puterii sfințitoare și a puterii conducătoare sau jurisdicționale.",
+       "Împărțirea după natura lor: acte cu caracter spiritual-religios și cultural (învățătoreasca și sfințitoarea); acte prin care se creează, se pune în mișcare și se conduce aparatul bisericesc, numite și acte de administrație curentă; acte de administrare a justiției; acte de administrație economică.",
+       "Veșmântul juridic: fiindcă toată viața și lucrarea Bisericii a primit o îmbrăcare juridică, întreaga administrație bisericească este dublată de o lucrare juridică. De aici i se mai zice administrației și jurisdicție bisericească, adică lucrare prin care se aplică dreptul la viața Bisericii.",
+       "Etimologia: jurisdictio, de la jus (drept) și dictio (rostire, în sens de stabilire). Înțelesul originar este actul prin care se rostește dreptul, adică prin care se stabilește sau se creează dreptul.",
+       "Al doilea înțeles: aplicarea dreptului ca mijloc, adică folosirea, potrivit legii, a tuturor celor trei ramuri ale puterii bisericești.",
+       "Al treilea înțeles, cel mai îngust: rostirea dreptului în justiție. În acest sens se vorbește de trepte ale jurisdicției sau de categorii de instanțe așezate ierarhic, de unde sistemul celor două, trei sau patru jurisdicții, după numărul tipurilor de instanțe bisericești.",
+       "Al patrulea înțeles: faptul de a deține o anumită putere și dreptul de a o exercita în limite hotărâte. În acest sens se spune „putere jurisdicțională”, care în Biserică nu înseamnă toată puterea bisericească, ci numai puterea conducătoare sau pastorală, adică actele legislative, de judecată și de administrație.",
+       "Concluzia lui Floca: prin administrație se exprimă lucrarea săvârșită prin aplicarea mijloacelor puterii la realitățile vieții bisericești; prin jurisdicție, însușirea unui organ de conducere de a deține puterea în anumite limite și dreptul de a o folosi.",
+       "Urmarea practică: actele de administrare le pot săvârși numai organele care au jurisdicția corespunzătoare, adică acelea care dețin puterea bisericească într-o măsură sau alta.",
+       "Jurisdicția nu e un lucru deosebit de putere: este proporțională cu puterea bisericească și nu poate exista decât împreună cu ea, ca însușire a ei. Deosebirea e doar formală, de reglementare juridică a puterii, nu de fond.",
+       "Pilda episcopului: unui episcop i se poate lua jurisdicția, oprindu-l să-și exercite drepturile, dar nu i se ia puterea, care se întemeiază pe starea lui harică. Starea harică nu se poate lua; se poate opri numai folosirea ei.",
+       "Cum se poate pierde totuși: prin căderea în erezie, care duce la pierderea stării harice, sau prin renunțare, adică demisie ori părăsirea slujirii episcopale.",
+       "Gramata și singhelia: pentru ca drepturile și îndatoririle fiecărui organ individual să fie limpezi, s-a introdus un act deosebit de cel al hirotoniei, prin care se conferă jurisdicția. Pentru treapta episcopală se numește gramată sau scrisoare, pentru presbiterat singhelie sau carte de preoție.",
+       "Dovada că jurisdicția nu se dă prin act: niciunui sinod sau organ colectiv de conducere nu i se conferă jurisdicția printr-un act de tipul gramatei sau al singheliei, deși jurisdicția lui e mult mai mare decât a organelor individuale.",
+       "De ce e greșită părerea contrară: a pretinde că o putere dată printr-un act dumnezeiesc se completează printr-un act omenesc, care i-ar condiționa existența și lucrarea, e potrivnic naturii sacre a puterii bisericești. A pretinde că jurisdicția se poate hotărî independent de starea harică este, scrie Floca, chiar o blasfemie.",
+       "Proba cea mai simplă: un presbiter nu poate primi niciodată jurisdicție sau putere episcopală, și un diacon nu poate primi niciodată putere presbiterală ori episcopală, oricâte acte s-ar face.",
+       "Principalele acte ale puterii învățătorești: păstrarea învățăturii de credință, precizarea ei după nevoile de însușire și de adâncire, și deosebirea ei de rătăciri. Se fac prin organizarea activității didactice și prin scrieri de afirmare pozitivă sau apologetică a credinței.",
+       "Principalele acte ale puterii sfințitoare: săvârșirea Sfintelor Taine și a ierurgiilor, și celelalte acte legate de organizarea cultului și de buna lui desfășurare.",
+       "Principalele acte ale puterii jurisdicționale: cele prin care se împlinesc trei funcțiuni, legislativă, judecătorească și executivă. În funcțiunea executivă intră, în Biserică, și administrația economică, adică chivernisirea bunurilor materiale."
+      ],
+      "extra": [
+       "Paginile din manual: pp. 5–11.",
+       "Această împărțire a actelor, spune Floca, se referă numai la cele mai însemnate și mai caracteristice și poate fi înfățișată și altfel.",
+       "Pentru examen, cel mai sigur de ținut minte e deosebirea putere–jurisdicție, cu pilda episcopului oprit de la slujire, fiindcă pe ea se sprijină tot ce urmează despre pedepse și despre competență."
+      ],
+      "termeni": [
+       [
+        "administrație bisericească",
+        "Aplicarea mijloacelor puterii bisericești la realitățile vieții Bisericii."
+       ],
+       [
+        "jurisdicție",
+        "Însușirea unui organ de a deține puterea bisericească în anumite limite și dreptul de a o folosi."
+       ],
+       [
+        "putere jurisdicțională",
+        "Partea conducătoare sau pastorală a puterii bisericești: legiferare, judecată, administrație."
+       ],
+       [
+        "iconom al tainelor",
+        "Slujitorul căruia i se încredințează lucrarea Tainelor, ca unui chivernisitor."
+       ],
+       [
+        "gramată",
+        "Actul prin care se conferă jurisdicția unui episcop."
+       ],
+       [
+        "singhelie",
+        "Actul prin care se conferă jurisdicția unui preot; se numește și carte de preoție."
+       ],
+       [
+        "organ sinodal",
+        "Organ colegial de conducere, cu jurisdicție mai largă decât a organelor individuale."
+       ],
+       [
+        "stare harică",
+        "Starea dobândită prin hirotonie, care nu se poate lua, ci doar oprită de la lucrare."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce este administrația bisericească și ce este jurisdicția?",
+        "Administrația e lucrarea prin care se aplică mijloacele puterii bisericești la realitățile vieții Bisericii. Jurisdicția e însușirea unui organ de conducere de a deține puterea în anumite limite și dreptul de a o folosi."
+       ],
+       [
+        "Care sunt înțelesurile cuvântului jurisdicție?",
+        "Rostirea dreptului, adică stabilirea lui; aplicarea dreptului ca mijloc, prin toate cele trei ramuri ale puterii; rostirea dreptului în justiție, de unde treptele de instanțe; și deținerea unei puteri cu dreptul de a o exercita în limite hotărâte."
+       ],
+       [
+        "De ce nu se confundă puterea cu jurisdicția?",
+        "Fiindcă puterea vine din hirotonie și se întemeiază pe starea harică, care nu se poate lua, iar jurisdicția e doar dreptul de a o folosi și poate fi îngrădită. Unui episcop i se poate opri lucrarea fără să-i fie luată puterea."
+       ],
+       [
+        "Cum se împart actele de administrație bisericească?",
+        "După cele trei ramuri ale puterii: de administrare a puterii învățătorești, a celei sfințitoare și a celei conducătoare sau jurisdicționale, aceasta din urmă cu funcțiunile legislativă, judecătorească și executivă."
+       ]
+      ],
+      "test": [
+       [
+        "Actul prin care se conferă jurisdicția unui episcop se numește:",
+        [
+         "singhelie",
+         "gramată",
+         "carte de preoție"
+        ],
+        1
+       ],
+       [
+        "Puterea bisericească se dobândește prin:",
+        [
+         "hirotonie",
+         "gramată",
+         "hotărâre sinodală"
+        ],
+        0
+       ],
+       [
+        "Jurisdicția organelor sinodale, față de cea a organelor individuale, este:",
+        [
+         "mai mică",
+         "mult mai mare",
+         "egală"
+        ],
+        1
+       ],
+       [
+        "Administrația economică intră în funcțiunea:",
+        [
+         "legislativă",
+         "judecătorească",
+         "executivă"
+        ],
+        2
+       ],
+       [
+        "Starea harică a unui episcop se pierde prin:",
+        [
+         "oprirea de la slujire",
+         "căderea în erezie",
+         "mutarea în altă eparhie"
+        ],
+        1
+       ],
+       [
+        "Cuvântul jurisdicție vine de la:",
+        [
+         "jus și dictio",
+         "jus și dicere",
+         "juris și actio"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "2. Activitatea învățătorească",
+      "intro": "Canonul 19 al Sinodului Trulan le cere întâistătătorilor să predice în toate zilele, dar le pune și un hotar: să nu treacă peste ce au arătat Părinții, și mai bine să se laude cu acelea decât să-și spună propriile păreri. Puterea învățătorească a Bisericii are de păstrat, de răspândit, de adâncit și de apărat un adevăr pe care nu l-a făcut ea.",
+      "retine": "Puterea învățătorească se exercită prin patru feluri de lucrări: păstrarea adevărului revelat, lucrarea misionară, precizarea și adâncirea adevărurilor de credință, și apărarea lor. Organele prin care se păstrează nealterat adevărul sunt Biserica în întregimea ei, consensul ei tacit sau expres, și Sinoadele ecumenice.",
+      "ob": [
+       "să numești cele patru lucrări ale puterii învățătorești",
+       "să arăți prin ce organe se păstrează nealterat adevărul revelat",
+       "să cunoști rânduielile canonice despre predică și cateheză",
+       "să urmărești istoria învățământului teologic, cu școlile de la început"
+      ],
+      "puncte": [
+       "Cum a început: la început toată suflarea creștină a propovăduit, cei mai mulți chiar acolo unde se aflau, fiindcă numărul credincioșilor era mic. Abia după ce s-au alcătuit comunități mai numeroase, vestitorii Evangheliei au început să se deplaseze în alte locuri.",
+       "Cei aflați mereu în călătorie: unii dintre Apostoli, unii ucenici ai lor și harismaticii. Tradiția a păstrat știrea despre călătoria misionară a Sf. Ap. Toma până în India, și aceea că Apostolii au hotărât, după Înălțare, să călătorească până la marginile pământului (Fapte 1, 8).",
+       "Cele patru feluri de harismatici, adică de slujitori harismatici ai cuvântului: unii numiți și ei apostoli, fără a fi dintre cei doisprezece sau dintre cei șaptezeci; alții numiți evangheliști; alții profeți; alții învățători sau didascali.",
+       "Personalul ajutător: numiri foarte felurite, cu o lucrare care nu poate fi descrisă decât ca misionară în general. Fac excepție presbiterele, diaconițele și văduvele, grupuri de persoane dedicate slujirii Bisericii, care săvârșeau și o lucrare misionară statornică.",
+       "Femeile în această lucrare: n-au lipsit nici dintre propovăduitorii harismatici, de vreme ce între aceștia se pomenește și o proorocită, semn că nu erau scoase nici de la o astfel de slujire, nici de la lucrarea misionară obștească.",
+       "Legătura cu succesiunea apostolică: puterea învățătorească, împreună cu celelalte două ramuri, face parte din mijloacele cu care Apostolii au înzestrat Biserica atunci când au creat preoția de instituire divină. Toată puterea bisericească e condiționată de preoție, și misiunea preoției e condiționată de putere.",
+       "Cele două părți ale succesiunii apostolice: preoția de instituire divină cu puterea bisericească, pe de o parte; credința în adevărul revelat și puterea de a-l păstra nealterat, care aparține Bisericii în întregimea ei, pe de alta.",
+       "Cele patru lucrări ale puterii învățătorești: păstrarea adevărului revelat; lucrarea misionară, adică răspândirea învățăturii creștine; precizarea și adâncirea adevărurilor de credință; apărarea lor.",
+       "Cele șase feluri de acte prin care se păstrează adevărul: păstrarea nealterată de către întreaga Biserică; fixarea lui în scris de către scriitorii inspirați; întocmirea primelor mărturisiri sau simboluri de credință; expunerile mai amănunțite, sub formă de catehisme sau cărți simbolice; întocmirea textelor cultului; folosirea artei, mai ales a cântării și a picturii.",
+       "Întâiul temei: păstrarea nealterată e încredințată mai întâi Bisericii în întregimea ei, fiindcă numai ea, în toată alcătuirea ei, are asistența Duhului Sfânt și deci însușirea infailibilității.",
+       "Formula Sf. Vincențiu de Lerin: să ținem ceea ce s-a crezut totdeauna, pretutindeni și de către toți. Elementele ei se găsesc deja la Tertulian și la Sf. Ciprian al Cartaginei.",
+       "Expresia cea mai nouă a consensului: Enciclica patriarhilor orientali de la 1848, care în primul paragraf statornicește că învățătura Bisericii trebuie păstrată curată, cum a fost lăsată de Mântuitorul, dată mai departe de Apostoli, de Părinți și de sinoade.",
+       "Sfânta Tradiție: cea mai caracteristică întruchipare a consensului Bisericii, și anume tradiția în care intră adevărurile de credință, nu orice lucru păstrat tradițional. Prin ea s-a stabilit însuși canonul Sfintei Scripturi, deosebindu-se scrierile cu adevărat inspirate. În acest sens larg, însuși textul Scripturii poate fi socotit parte a Tradiției.",
+       "Organele păstrării nealterate, pe scurt: Biserica în întregimea ei; consensul ei tacit sau expres; Sinoadele ecumenice, prin rostirea lor infailibilă, ca organe ale infailibilității Bisericii.",
+       "Fixarea în scris: s-a săvârșit prin inspirație divină, adică prin descoperirea adevărurilor din partea Mântuitorului și prin asistența Duhului Sfânt dată celor aleși. Acest mijloc nu s-a mai transmis nimănui după scriitorii Scripturii și lucrarea lor nu se mai continuă în Biserică, dar rodul ei a rămas în tezaurul Bisericii.",
+       "Simbolurile de credință: cele scurte au fost atribuite fie Apostolilor, fie altor slujitori mai deosebiți, cum e Sf. Atanasie cel Mare. Dar simbolul de căpătâi a fost alcătuit de Sinodul I de la Niceea (325) și de cel de la Constantinopol (381), fiecare dând o parte a Crezului de astăzi.",
+       "Mărturisirile de credință primite prin consensul Bisericii: cea adoptată de sinodul panortodox de la Iași, din 1642; cea a lui Dositei, patriarhul Ierusalimului, primită la sinodul panortodox de la Ierusalim, din 1672; cea a lui Mitrofan Critopulos, din 1685; și, măcar în parte, Scrisoarea patriarhilor orientali din 1848.",
+       "Catehismele mai însemnate: Catehismul Mare al mitropolitului Filaret al Moscovei (†1867); la noi, Cartea de învățătură creștină ortodoxă, tipărită cu binecuvântarea patriarhului Justinian, București, 1952.",
+       "Păstrarea prin cult: textele rânduielilor cultice rostesc, în formă poetică, învățătura Bisericii, iar prin repetare se fac cunoscute, însușite și apărate de credincioși. De aceea în cult nu pot intra decât texte aprobate de autoritatea superioară, adică de Sinodul ecumenic sau de sinodul plenar al unei Biserici particulare.",
+       "Cărțile care se păstrează în forma lor autorizată: Liturghierul și celelalte cărți de ritual, Molitfelnicul, Mineiele, Penticostarul, Octoihul și celelalte.",
+       "Misiunea, cele două câmpuri: misiune externă, printre necreștini, fie că trăiesc laolaltă cu creștinii, fie la depărtare; și misiune internă, printre credincioșii Bisericii, pentru înviorarea credinței și întărirea legăturii lor cu Biserica.",
+       "Laici care au încreștinat popoare: Sf. Grigore Luminătorul la armeni; Sf. Frumențiu și Edesiu la etiopieni; Sfânta Nunia, o femeie, la georgieni, numiți și gruzini sau iviri.",
+       "Apostolatul laic: pentru lucrarea misionară s-au înființat asociații sau societăți religioase din clerici și laici; se pot constitui oricând asociații de simpli credincioși, iar persoane laice cu râvnă pot fi antrenate în ceea ce se numește apostolat laic.",
+       "Cele patru acte prin care se precizează și se adâncesc adevărurile de credință: hotărârile sinoadelor, mai ales ale celor ecumenice; predica; cateheza; organizarea școlilor de învățământ religios și teologic.",
+       "Temeiul canonic al predicii: episcopii și preoții, dar și diaconii, sunt datori să-i învețe pe credincioși dreapta credință, mai ales duminica. Canonul 19 Trulan cere întâistătătorilor să învețe în toate zilele, și mai ales duminica, tot clerul și poporul, culegând judecățile adevărului din Scriptură, fără să treacă peste hotarele puse de Părinți.",
+       "Partea cea mai greu de ținut minte din canonul 19: dacă s-ar isca o neînțelegere asupra celor scrise, ele să nu fie tâlcuite altfel decât au arătat luminătorii și învățătorii Bisericii, și mai bine să se laude cu acelea decât să-și rostească propriile păreri, ca nu cumva, fiind neînvățați, să greșească.",
+       "Pedepse pentru nepăsare: episcopul sau preotul care nu-și învață clerul și poporul dreapta credință să se afurisească, iar stăruind în nepăsare și lenevie, să se caterisească. Părinții de la Cartagina sancționează episcopii care își neglijează credincioșii (can. 71, 121, 123 Cart.; 19, VI ec.).",
+       "Canonul 2 al Sinodului I ecumenic: osândește obiceiul de a boteza îndată pe cei veniți de curând de la păgânism, catehizați puțin, și de a-i ridica pe loc la episcopat sau presbiterat. Celui care se catehizează îi trebuie timp, iar după botez mai multă cercare.",
+       "Locul predicii în slujbă: prin veacurile III și IV, canonul 19 de la Laodiceea cere ca ea să fie rostită chiar la începutul Liturghiei, după citirea apostolului și a evangheliei.",
+       "Predica în altă unitate bisericească: e oprită fără știrea și învoirea celui care o conduce. Episcopului care încalcă rânduiala i se prevede „încetarea din episcopie”, adică suspendarea sau depunerea, iar în cazuri grele caterisirea (can. 35 ap.; 2, 11 Sard.; 20, VI ec.).",
+       "Laicii și predica: pot fi angajați la propovăduire cei cu însușirile trebuitoare, dar numai cu aprobarea clerului sau a episcopului. Mirenilor le este oprit să predice sau să învețe în public sub pedeapsa afurisirii pe patruzeci de zile (can. 64, VI ec.). Principiul general e cel al canonului 26 de la Laodiceea: lucrarea omiletică o pot săvârși numai persoanele autorizate de episcop.",
+       "Hotărârea Sfântului Sinod din 1950 despre predică: să se predice regulat duminica și la sărbători, după Evanghelie și la sfârșitul Liturghiei; omilie exegetică pe pericopa zilei, cu respectarea regulilor erminautice, sau omilie tematică încadrată în ciclul de predici, ori citirea cazaniei zilei.",
+       "Cateheza, de unde s-a născut: cele mai multe rânduieli au ieșit din nevoile legate de catehumeni, adică de cei pregătiți pentru Botez. Pentru uniformitate, lucrarea a fost încredințată numai persoanelor pe care le desemna episcopul (can. 26 Laod.), între care și diaconițe, și a existat și o categorie anume de slujitori numiți cateheți.",
+       "Pe cine se catehizează: preotul e dator să catehizeze credincioșii de toate vârstele, tineri și vârstnici, de amândouă sexele (can. 10, VII ec.), și de asemenea pe ereticii care urmează a fi primiți în Biserică (can. 7, II ec.).",
+       "O deosebire care se cere știută: vechile școli teologice numite „școli catehetice”, adică cele vestite din Alexandria, Antiohia sau Cezareea Palestinei, nu au nicio legătură cu această formă a puterii învățătorești: erau școli superioare, nu școli de nivel elementar-catehetic.",
+       "Cateheza la noi: îndatorire specială a clericilor, prevăzută în Statut, organizată prin hotărârea Sfântului Sinod din 5 octombrie 1950, care fixează timpul, locul și modul catehizării, întărită în 1983 cu programă de învățământ religios catehetic.",
+       "Cum s-au născut școlile teologice: din activitatea didascalilor. Apariția lor se datorează inițiativei unor filosofi păgâni care, primind creștinismul, au continuat lucrarea didascalică.",
+       "Școlile din veacul al II-lea, născute din pricina atacurilor filosofilor păgâni (Cels, Lucian de Samosata, Porfiriu): ale lui Iustin Martirul la Roma, ale lui Tațian, ale lui Atenagora la Atena, ale lui Teodot la Roma, ale lui Epigonius, Clement și Sabelius la Roma, ale lui Praxeas în Asia Mică, la Roma și la Cartagina.",
+       "Școala din Alexandria: întemeiată sau cel puțin reorganizată de Panten (180–200), foarte înfloritoare sub Clement și Origen. Școala din Cezareea Palestinei este opera lui Origen (203–231), întemeiată după alungarea lui din Alexandria (232).",
+       "Alte începuturi: la Edesa, în Mesopotamia, predase în veacurile II–III gnosticul Bardesanes, iar mai târziu Lucian de Antiohia a audiat acolo expuneri exegetice. Pentru școlile din Cezareea Capadociei, Ierusalim, Skitopolis, Constantinopol, Pamfilia și Nisibi nu există dovezi îndestulătoare.",
+       "Edictul de la Milan (313, Constantin și Liciniu): punând capăt prigoanelor, dă Bisericii libertatea de manifestare și, cu ea, putința de a-și organiza felurite forme de învățământ religios și teologic.",
+       "Primele școli teologice românești: au funcționat pe lângă episcopii și mănăstiri, unde se cultiva știința de carte și se formau candidații la preoție. Școlile medii și superioare apar târziu: Academia Mihăileană în veacul al XVII-lea, apoi seminariile și facultățile de teologie din Iași (1860) și București (1864). În Ardeal: Făgăraș (1657), Blaj (1754), Sibiu (1787 și 1811), Arad (1822).",
+       "Învățământul teologic al Bisericii Ortodoxe Române, la data manualului: trei niveluri, școli de cântăreți, seminarii teologice și institute teologice de grad universitar, organizate pe baza Statutului, a Regulamentului învățământului teologic și a Regulamentului internatelor teologice."
+      ],
+      "extra": [
+       "Paginile din manual: pp. 12–28.",
+       "Floca scrie în 1990, de aceea vorbește de „institute teologice de grad universitar”. Azi sunt facultăți de teologie în universități de stat, cum e cea de la Iași.",
+       "Canonul 19 Trulan e cel mai citat canon despre predică; merită știut pe puncte, nu pe de rost."
+      ],
+      "termeni": [
+       [
+        "putere învățătorească",
+        "Ramura puterii bisericești prin care se păstrează, se vestește, se adâncește și se apără învățătura de credință."
+       ],
+       [
+        "harismatici",
+        "Slujitori ai cuvântului din vremea apostolică: apostoli (în sens larg), evangheliști, profeți și didascali."
+       ],
+       [
+        "didascal",
+        "Învățător; din lucrarea didascalilor s-au născut școlile teologice."
+       ],
+       [
+        "catehumen",
+        "Cel care se pregătește pentru Botez."
+       ],
+       [
+        "infailibilitate",
+        "Nerătăcirea Bisericii în păstrarea adevărului revelat, prin asistența Duhului Sfânt."
+       ],
+       [
+        "carte simbolică",
+        "Mărturisire de credință primită prin consensul Bisericii."
+       ],
+       [
+        "afurisire",
+        "Oprire de la împărtășire sau, la clerici, suspendare din slujbă, nu excomunicare."
+       ],
+       [
+        "caterisire",
+        "Scoaterea din cler, pedeapsa cea mai grea pentru un cleric."
+       ],
+       [
+        "misiune internă",
+        "Lucrarea printre credincioșii Bisericii, pentru înviorarea credinței lor."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt cele patru lucrări ale puterii învățătorești?",
+        "Păstrarea adevărului revelat, lucrarea misionară de răspândire a învățăturii, precizarea și adâncirea adevărurilor de credință, și apărarea lor."
+       ],
+       [
+        "Prin ce organe se păstrează nealterat adevărul revelat?",
+        "Prin Biserica în întregimea ei, singura care are asistența Duhului Sfânt și deci infailibilitatea; prin consensul ei tacit sau expres; și prin Sinoadele ecumenice, ca organe ale acestei infailibilități."
+       ],
+       [
+        "Ce cere canonul 19 Trulan despre predică?",
+        "Ca întâistătătorii să învețe în toate zilele, și mai ales duminica, tot clerul și poporul, culegând judecățile adevărului din Scriptură, fără să treacă peste hotarele puse de Părinți, iar la neînțelegeri să urmeze tâlcuirea învățătorilor Bisericii, nu părerile lor."
+       ],
+       [
+        "Cum s-au născut școlile teologice?",
+        "Din lucrarea didascalilor, prin inițiativa unor filosofi păgâni care, primind creștinismul, au deschis școli, mai ales ca răspuns la atacurile filosofilor păgâni. Cea mai cunoscută e cea din Alexandria, reorganizată de Panten și înfloritoare sub Clement și Origen."
+       ]
+      ],
+      "test": [
+       [
+        "Canonul care rânduiește predica în toate zilele, și mai ales duminica, este:",
+        [
+         "19 Trulan",
+         "26 Laodiceea",
+         "35 apostolic"
+        ],
+        0
+       ],
+       [
+        "Mirenilor le este oprit să predice în public sub pedeapsa:",
+        [
+         "caterisirii",
+         "afurisirii pe patruzeci de zile",
+         "depunerii"
+        ],
+        1
+       ],
+       [
+        "Școala din Alexandria a fost reorganizată de:",
+        [
+         "Origen",
+         "Panten",
+         "Clement"
+        ],
+        1
+       ],
+       [
+        "Formula „ceea ce s-a crezut totdeauna, pretutindeni și de toți” este a:",
+        [
+         "Sf. Vincențiu de Lerin",
+         "Sf. Ciprian",
+         "lui Tertulian"
+        ],
+        0
+       ],
+       [
+        "Simbolul de credință de astăzi a fost alcătuit la Sinoadele:",
+        [
+         "Niceea 325 și Constantinopol 381",
+         "Niceea 325 și Efes 431",
+         "Efes 431 și Calcedon 451"
+        ],
+        0
+       ],
+       [
+        "Mărturisirea de credință primită la sinodul panortodox de la Iași este din anul:",
+        [
+         "1642",
+         "1672",
+         "1685"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "3. Administrarea Botezului și a Mirungerii",
+      "intro": "Un botez făcut de o femeie laică, într-o primejdie, este valid. Unul făcut de un episcop eretic, nu. Canoanele nu judecă după treapta celui care botează, ci după ce este Botezul: intrarea în Biserică, pe care numai Biserica o poate da.",
+      "retine": "Normele despre Botez se împart în patru: despre săvârșitor, despre primitor, despre săvârșirea însăși și despre efecte. Botezul valid nu se repetă, sub pedeapsa caterisirii. Botezul ereticilor nu se primește, iar cel botezat de ei se botează, fiindcă nu se repetă un botez care de fapt n-a avut loc. Mirungerea o săvârșesc numai episcopul și preotul.",
+      "ob": [
+       "să arăți cine poate săvârși Botezul și cu ce deosebire de calitate harică",
+       "să explici de ce cel botezat de eretici se botează și de ce asta nu e o repetare",
+       "să spui care sunt efectele Botezului și de ce harul nu se moștenește",
+       "să arăți ce efect juridic are Mirungerea și pentru cine"
+      ],
+      "puncte": [
+       "Locul Botezului în ordinea puterii sfințitoare: este cel dintâi act prin care se aplică această putere, și se aplică nu unui membru al Bisericii, ci unei persoane care încă nu face parte din ea. Prin asta seamănă cu lucrarea misionară, cea dintâi lucrare a puterii învățătorești.",
+       "Ce se vede din asta: mijloacele puterii bisericești nu se aplică numai la realități din viața Bisericii, ci și la realități din afara ei.",
+       "Cele patru categorii de norme despre Botez: despre cei care au dreptul să-l săvârșească; despre cei care îl pot primi; despre săvârșirea lui; despre efectele lui.",
+       "Săvârșitorul obișnuit: episcopul și preotul, ajutați nu doar prin prezență, ci prin împreună-lucrare harică, de diacon.",
+       "Săvârșitorul în caz de nevoie: dacă nu se poate un episcop sau un preot, Botezul poate fi săvârșit de un diacon, ori chiar de un laic, bărbat sau femeie, de un monah sau de o monahie, cu condiția să fie ei înșiși botezați valid și să nu fie eretici (can. 46–50 ap.; 44–45 Sf. Nichifor Mărturisitorul).",
+       "Deosebirea de calitate harică: episcopul și preotul au calitatea harică deplină de a săvârși Botezul; toți ceilalți au o calitate harică nedeplină, care totuși îi îndreptățește la aceasta în caz de nevoie.",
+       "De ce e valid: un botez săvârșit din nevoie de alt creștin decât episcop sau preot se socotește valid prin iconomie, adică pe temeiul socotinței tradiționale primite de întreaga Biserică.",
+       "Cei cu botez nesigur: copiii care nu pot mărturisi dacă au fost botezați și adulții care nu au siguranța unui botez valid se botează cu o formulă deosebită, prin care se face rezerva că Taina se săvârșește numai dacă primitorul nu a fost botezat valid (can. 72 Cart.; 84, VI ec.).",
+       "Cele două feluri de eretici, din acest punct de vedere: unii primiseră Botezul valid și deveniseră membri ai Bisericii, apoi au căzut în erezie; alții n-au primit niciodată Botezul Bisericii, ci numai unul săvârșit de eretici, adică un botez formal, care nu i-a făcut părtași harului.",
+       "Cum se primesc cei din prima categorie: nu se rebotează. Li se cere numai să se lepede de erezie, dând anatemei împreună cu Biserica toată rătăcirea, să mărturisească în scris credința Bisericii, și apoi sunt unși cu Sfântul Mir (can. 7, II ec.; 95, VI ec.).",
+       "Cum se primesc cei din a doua categorie: botezul lor nu se primește, sub pedeapsa caterisirii pentru cel care l-ar primi, iar ei se botează. Aici nu se repetă botezul, ci se săvârșește în chip valid asupra cuiva care de fapt nu fusese botezat.",
+       "Canoanele care o spun: episcopul sau presbiterul care va primi botezul ori jertfa ereticilor să se caterisească (can. 46 ap.); cel care va boteza din nou pe cel botezat după adevăr, sau nu va boteza pe cel spurcat de necinstitorii de Dumnezeu, să se caterisească (can. 47 ap.); cei botezați de eretici nu pot fi nici credincioși, nici clerici (can. 68 ap.).",
+       "Canonul 1 al Sf. Vasile cel Mare: arată că botezul acelora nu este adevăratul Botez al Bisericii și că se cuvine ca cel care l-ar fi primit, venind la Biserică, să se boteze; dar adaugă că, dacă aceasta ar fi piedică pentru buna rânduială obștească, să se urmeze obiceiul și Părinților, ungându-se cei veniți și așa apropiindu-se de Taine.",
+       "O oprire limpede: canoanele interzic botezarea celor morți (can. 18 Cart.).",
+       "Formula și modul: se urmează întocmai porunca Domnului, de a boteza în numele Tatălui și al Fiului și al Sfântului Duh (Matei 28, 19), prin trei afundări (can. 50 ap.; 7, II ec.; 91 Sf. Vasile cel Mare).",
+       "Nerepetarea: o dată săvârșit valid, Botezul nu se mai repetă, sub pedeapsa caterisirii (can. 47 ap.; 48 Cart.).",
+       "Locul: biserica. Săvârșirea în altă parte se poate face numai cu aprobarea episcopului, altfel se prevede caterisirea (can. 31 și 59, VI ec.; 12, I–II).",
+       "Rânduiala ritualului, după canonul 91 al Sf. Vasile cel Mare: mai întâi binecuvântarea apei, a untdelemnului și a celui care vine la botez; apoi lepădarea de satana; apoi ungerea cu untdelemn; și la sfârșit Botezul propriu-zis, prin trei afundări, cu rostirea formulei.",
+       "Efectul de temelie: cel botezat devine membru al Bisericii, dobândind ceea ce s-ar putea numi cetățenia bisericească, deci devine subiect de drepturi și de îndatoriri. Numai în această calitate poate primi celelalte Taine.",
+       "Harul nu se moștenește: ca la orice Taină, inclusiv Hirotonia, harul dobândit prin Botez este individual și produce efecte strict limitate la persoana care îl primește. Nu se transmite ereditar.",
+       "De ce: mântuirea săvârșită de Domnul are caracter general sau obiectiv, dar nu poate fi însușită decât de fiecare persoană în chip individual, iar lucrarea de însușire începe prin Botez, adică prin ștergerea păcatului strămoșesc. De aceea urmașii celui botezat se nasc și ei cu acest păcat.",
+       "Clinicii: cei botezați în boală, numiți clinici, sunt opriți de a deveni clerici (can. 80 ap.; 2, I ec.; 12 Neocez.; 3 Laod.; 10 Sard.).",
+       "Săvârșitorii Mirungerii: numai episcopul și preotul. Niciun alt membru al clerului și niciun laic nu are dreptul să o administreze.",
+       "Ce s-a schimbat în Apus: ungerea cu Sfântul Mir a fost rezervată numai episcopului, preotul putând-o săvârși doar cu autorizația lui, în caz de nevoie. Protestanții nu o socotesc Taină: confirmațiunea e la ei o ceremonie cu scop pedagogic, săvârșită la 14 ani, după o instruire religioasă.",
+       "Vârsta: în Biserica de Răsărit nu există altă rânduială decât că se poate administra la orice vârstă, iar din Biserica veche s-a statornicit practica de a o da îndată după Botez. În Apus se dă de obicei la 14 ani, dar nu sub 7 ani.",
+       "Locul: același în care se săvârșește Botezul, adică biserica în mod obișnuit, și în chip excepțional orice loc în care se poate boteza.",
+       "Sfințirea Marelui Mir: canonul 6 Cartagina o rezervă episcopului, dar obiceiul a schimbat rânduiala, dreptul fiind astăzi al întâistătătorilor Bisericilor autocefale sau al unor ierarhi cărora li s-a recunoscut ca privilegiu. O vreme patriarhul ecumenic a încercat să-l rezerve pentru toată Biserica Ortodoxă.",
+       "Repetarea Mirungerii: la cei care revin de la erezie, ungerea cu Sfântul Mir se repetă, și asta nu e oprit, ci chiar poruncit de canoane în asemenea cazuri (can. 7, II ec.; 95, VI ec.; 7 Laod.; 1 Sf. Vasile cel Mare). Aceștia dau mai întâi „libel”, adică o declarație scrisă că mărturisesc credința Bisericii.",
+       "Efectul juridic al Mirungerii: nu se produce pentru cei cărora li se dă îndată după Botez, ci numai pentru cei care revin de la erezii mai puțin grave. Aceia își pierduseră calitatea de membri ai Bisericii, iar prin ungere o redobândesc. Deci efectul juridic este redobândirea calității de membru.",
+       "Părerea greșită născută din asta: că pentru a fi membru deplin al Bisericii nu ajunge Botezul, ci e neapărat nevoie și de Mirungere. Mirungerea întărește pe cel botezat, dar nu e o Taină care completează Botezul: oricine a primit Botezul este cu adevărat membru deplin, cu toate drepturile, nu membru nedeplin sau minor."
+      ],
+      "extra": [
+       "Paginile din manual: pp. 29–36.",
+       "Deosebirea pe care examinatorii o cer cel mai des: la cei botezați valid și căzuți în erezie, lepădare de erezie plus Mirungere; la cei botezați de eretici, Botez, fiindcă acela nu era botez.",
+       "„Clinic” nu înseamnă bolnav în general, ci cel botezat pe patul de boală; de aici oprirea de la cler."
+      ],
+      "termeni": [
+       [
+        "iconomie",
+        "Pogorământul prin care Biserica primește ca valid un act săvârșit în afara rânduielii obișnuite, pentru folosul mântuirii."
+       ],
+       [
+        "calitate harică deplină",
+        "Puterea episcopului și a preotului de a săvârși Taina după rânduiala obișnuită."
+       ],
+       [
+        "clinic",
+        "Cel botezat în stare de boală grea; e oprit de a intra în cler."
+       ],
+       [
+        "libel",
+        "Declarația scrisă prin care cel venit de la erezie mărturisește credința Bisericii."
+       ],
+       [
+        "cetățenie bisericească",
+        "Calitatea de membru al Bisericii, cu drepturi și îndatoriri, dobândită prin Botez."
+       ],
+       [
+        "Marele Mir",
+        "Mirul sfințit de întâistătătorul Bisericii autocefale, folosit la Mirungere."
+       ],
+       [
+        "confirmațiune",
+        "Numele apusean al ungerii de după Botez; la protestanți, o simplă ceremonie."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Cine poate săvârși Botezul?",
+        "În mod obișnuit episcopul și preotul, cu calitate harică deplină, ajutați de diacon. În caz de nevoie îl poate săvârși un diacon, un laic bărbat sau femeie, un monah sau o monahie, dacă sunt botezați valid și nu sunt eretici; aceștia au o calitate harică nedeplină, iar botezul lor e valid prin iconomie."
+       ],
+       [
+        "De ce cel botezat de eretici se botează, și de ce asta nu e o repetare?",
+        "Fiindcă botezul ereticilor e numai formal și nu l-a făcut părtaș harului, deci nu a fost botez. Nu se repetă nimic: Taina se săvârșește valid pentru întâia dată. Cine ar primi botezul ereticilor se caterisește (can. 46, 47, 68 ap.)."
+       ],
+       [
+        "Care sunt efectele Botezului și de ce harul nu se moștenește?",
+        "Cel botezat devine membru deplin al Bisericii, cu drepturi și îndatoriri, și poate primi celelalte Taine. Harul e individual și nu se transmite ereditar, fiindcă mântuirea obiectivă se însușește de fiecare în chip personal, iar Botezul șterge păcatul strămoșesc numai pentru cel care îl primește."
+       ],
+       [
+        "Ce efect juridic are Mirungerea și pentru cine?",
+        "Numai pentru cei care revin la Biserică de la erezii mai puțin grave: ei își redobândesc prin ungere calitatea de membru al Bisericii. Pentru cei unși îndată după Botez nu are efect juridic, fiindcă Botezul i-a făcut deja membri deplini."
+       ]
+      ],
+      "test": [
+       [
+        "Botezul săvârșit de un laic în caz de nevoie este:",
+        [
+         "nevalid",
+         "valid prin iconomie",
+         "valid numai dacă îl confirmă episcopul"
+        ],
+        1
+       ],
+       [
+        "Cel botezat valid și căzut în erezie, revenind, se primește prin:",
+        [
+         "botez",
+         "lepădare de erezie și Mirungere",
+         "numai mărturisire orală"
+        ],
+        1
+       ],
+       [
+        "Botezul se săvârșește prin:",
+        [
+         "o afundare",
+         "trei afundări",
+         "stropire"
+        ],
+        1
+       ],
+       [
+        "Mirungerea poate fi săvârșită de:",
+        [
+         "episcop și preot",
+         "și de diacon",
+         "și de laic, în caz de nevoie"
+        ],
+        0
+       ],
+       [
+        "Sfințirea Marelui Mir aparține azi:",
+        [
+         "oricărui episcop",
+         "întâistătătorilor Bisericilor autocefale",
+         "numai patriarhului ecumenic"
+        ],
+        1
+       ],
+       [
+        "Cei botezați în boală, numiți clinici, sunt opriți:",
+        [
+         "de la împărtășire",
+         "de a intra în cler",
+         "de la Mirungere"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "4. Administrarea Euharistiei și a Maslului",
+      "intro": "Canonul 8 apostolic cere ca slujitorul care nu se împărtășește la Liturghia pe care o săvârșește să spună de ce, altfel să se afurisească, pentru că a produs bănuială asupra celui care a slujit. Canonul 9 cere același lucru de la credincioși, de câte ori sunt la Liturghie. Între aceste două canoane și practica de azi stă toată istoria disciplinei penitențiale.",
+      "retine": "Euharistia o săvârșesc numai episcopii și preoții, niciodată diaconii. O primesc creștinii botezați valid, cu dezlegare de păcate și cu ajunare. Excomunicarea înseamnă, la temelia cuvântului, oprirea de la împărtășire. Efecte juridice Euharistia are numai în două cazuri: la primirea ereticilor și la reprimirea celui excomunicat.",
+      "ob": [
+       "să spui cine săvârșește și cine primește Euharistia",
+       "să cunoști canoanele 8 și 9 apostolice despre împărtășirea deasă",
+       "să explici ce înseamnă excomunicare și de ce privește intercomuniunea",
+       "să arăți rânduiala Maslului și de ce numărul preoților nu are temei dogmatic"
+      ],
+      "puncte": [
+       "Săvârșitorii Euharistiei: episcopii și presbiterii, în niciun caz diaconii, și cu atât mai puțin credincioșii laici sau monahii.",
+       "Primitorii: numai creștinii botezați valid, care au primit dezlegare de păcate prin Taina Mărturisirii.",
+       "Excepția din Biserica veche: unii catehumeni aflați în primejdie de moarte sau în boală grea puteau primi Sfânta Împărtășanie (can. 13, I ec.; 6 Ancira; 7 Cartagina; 73 Sf. Vasile cel Mare; 2 și 3 Sf. Grigorie de Nyssa; 9 Sf. Nichifor Mărturisitorul).",
+       "Cine e dator să se împărtășească mai des: slujitorii Tainei, adică în primul rând preotul și diaconul, și toți ceilalți membri ai clerului. Au datoria de a se împărtăși la fiecare Liturghie.",
+       "Canonul 8 apostolic: dacă un episcop, presbiter, diacon sau oricare din catalogul ierarhicesc nu se împărtășește la săvârșirea Sfintei Jertfe, să spună pricina; de va fi binecuvântată, să aibă iertare, iar de nu o va spune, să se afurisească, ca unul care a demoralizat credincioșii și a produs bănuială asupra celui care a slujit.",
+       "Ce urmează din canonul 8: se poate sluji fără a te împărtăși, dacă există un motiv întemeiat, dar motivul trebuie spus.",
+       "Canonul 9 apostolic: ceilalți creștini au îndatorirea de a se împărtăși de câte ori sunt la Liturghie, înțelegându-se că numai dacă împlinesc condițiile morale și religioase.",
+       "Avertismentul Sf. Pavel: cel care se împărtășește cu nevrednicie își mănâncă și își bea osândă, nesocotind trupul Domnului (I Corinteni 11, 29).",
+       "Disputa veche și nouă: pe tema împărtășirii dese sau rare s-au iscat numeroase discuții, reaprinse în zilele noastre de rătăcirea unora care pretindeau că împărtășirea deasă, chiar zilnică, se poate practica independent de vrednicia celui care se împărtășește.",
+       "Răspunsul Sf. Ioan Gură de Aur: lucrul de căpătâi nu e să cauți împărtășirea la sărbători, ci cei care doresc să se împărtășească după toată rânduiala să-și curețe conștiința și apoi să se împărtășească.",
+       "Regula care iese din toate acestea: starea de har pe care o dă Împărtășania nu se dobândește decât primind-o cu vrednicie; altfel se agonisește osândă. De aceea toți cei care vor să se împărtășească trebuie să se pregătească.",
+       "Pregătirea, pe trepte: slujitorii care săvârșesc Sfânta Jertfă să ajuneze (can. 29, VI ec.; 41 Cart.); credincioșii să-și mărturisească păcatele, să dobândească dezlegare de la duhovnic și apoi să ajuneze (can. 16 Timotei al Alexandriei).",
+       "Excepțiile: numai în caz de neputință sau de forță majoră. Celor bolnavi și în primejdie de moarte li se poate da Împărtășania chiar și după ce au gustat mâncare (can. 9 Sf. Nichifor Mărturisitorul), și chiar dacă n-au dobândit dezlegare, ba chiar dacă s-ar afla sub epitimie (can. 13, I ec.; 6 Ancira; 7 Cart.; 73 Sf. Vasile cel Mare; 2 și 5 Sf. Grigorie de Nyssa; 25 Ioan Postitorul).",
+       "De unde vine rânduiala mărturisirii înainte de împărtășire: din disciplina cerută de penitență. Erau supuși ei cei care săvârșeau păcate ce atrăgeau fie oprirea de la Împărtășanie, ca nevrednici de harul ei, fie scoaterea din rândurile credincioșilor, care însemna implicit și oprirea de la Împărtășanie.",
+       "Etimologia excomunicării: oprirea de la Împărtășanie pentru un timp se numea excomunicare, adică tocmai oprire de la communicatio sau communio, de la Cuminecătură.",
+       "Semnul apartenenței: ceea ce arată că cei care mărturisesc aceeași credință aparțin cu adevărat Trupului tainic al Domnului este împărtășirea din același potir. Unde asta nu e cu putință, înseamnă că între creștinii respectivi e o dezbinare atât de mare încât nu pot fi făcuți părtași aceleiași cuminecături.",
+       "De aici, chestiunea intercomuniunii: pentru a fi cu putință, ar trebui ajuns la raporturi în care niciunul dintre creștini să nu fie socotit dintre cei opriți de la Împărtășanie sau dintre penitenți. Iar la asta nu se poate ajunge decât prin apropiere și unire pe temeiul unei mărturisiri comune de credință, care să cuprindă primirea și practicarea Sfintelor Taine prin lucrarea preoției de instituire divină.",
+       "Ce îngăduie totuși iconomia: așa cum s-a îngăduit, în chip excepțional, ca Împărtășania să se dea catehumenilor, adică unor nebotezați care mărturiseau credința creștină, și unora dintre ereticii care reveneau, tot așa, pentru a nu închide nimănui ușa mântuirii, ea s-ar putea da și creștinilor de alte confesiuni în caz de primejdie de moarte, dacă nu există putința de a primi îngrijirea religioasă a slujitorilor confesiunii lor, și numai dacă ei înșiși o cer.",
+       "Cele două efecte juridice ale Împărtășaniei: când e semnul împăcării și al reprimirii complete în Biserică a unor eretici (can. 95, VI ec.), caz în care dă redobândirea calității de membru; și când un excomunicat este reprimit după împlinirea penitenței și așezat prin ea în starea lui de mai înainte.",
+       "Prin analogie: și un creștin de altă confesiune, primind Împărtășania în caz de nevoie de la un preot ortodox, este primit prin însuși acest fapt între membrii Bisericii Ortodoxe, într-o situație asemănătoare fie cu a celor care revin de la erezie, fie cu a celor reprimiți după excomunicare.",
+       "Săvârșitorii Maslului: episcopii și preoții. Primitorii: credincioșii bolnavi.",
+       "Rânduiala celor șapte preoți: e o rânduială practică tradițională, ca slujba să fie săvârșită de șapte preoți. Nu există nicio normă asemănătoare despre numărul episcopilor care ar trebui să ia parte.",
+       "Îngăduința: cu timpul s-a ajuns ca, în caz de nevoie presantă, Maslul să poată fi săvârșit și numai de doi sau trei preoți.",
+       "De ce numărul nu are temei dogmatic: rânduiala are numai caracter ceremonial. Nu există nicio urmă de învățătură a Bisericii după care preotul n-ar primi prin hirotonie calitatea harică de a săvârși singur șase din cele șapte Taine."
+      ],
+      "extra": [
+       "Paginile din manual: pp. 36–41.",
+       "Canoanele 8 și 9 apostolice sunt temeiul clasic al împărtășirii dese; Floca le pune însă totdeauna împreună cu cerința vredniciei, și așa trebuie date și la examen.",
+       "Floca scrie că în caz de primejdie de moarte un preot ortodox poate împărtăși orice alt credincios creștin care cere; e o poziție de iconomie a manualului, nu o rânduială generală."
+      ],
+      "termeni": [
+       [
+        "excomunicare",
+        "Oprirea de la Împărtășanie; de la communio, cuminecătură."
+       ],
+       [
+        "epitimie",
+        "Canon de pocăință dat de duhovnic, care poate cuprinde și oprirea de la împărtășire."
+       ],
+       [
+        "intercomuniune",
+        "Împărtășirea laolaltă a creștinilor de confesiuni deosebite."
+       ],
+       [
+        "penitent",
+        "Cel aflat sub canon de pocăință, oprit de la împărtășire."
+       ],
+       [
+        "catalog ierarhicesc",
+        "Lista slujitorilor din cler, așa cum o numesc canoanele."
+       ],
+       [
+        "Maslu",
+        "Taina ungerii bolnavilor, săvârșită de șapte preoți după rânduiala tradițională."
+       ],
+       [
+        "preoție de instituire divină",
+        "Preoția dată de Apostoli prin hirotonie, deosebită de slujirile nesacramentale."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Cine săvârșește și cine primește Euharistia?",
+        "O săvârșesc numai episcopii și preoții, niciodată diaconii, laicii sau monahii. O primesc creștinii botezați valid, cu dezlegare de păcate; în Biserica veche se îngăduia și unor catehumeni în primejdie de moarte."
+       ],
+       [
+        "Ce cer canoanele 8 și 9 apostolice?",
+        "Canonul 8 cere slujitorului care nu se împărtășește la Liturghia pe care o săvârșește să spună pricina, altfel să se afurisească, fiindcă a produs bănuială asupra celui care a slujit. Canonul 9 cere credincioșilor să se împărtășească de câte ori sunt la Liturghie, dacă împlinesc condițiile."
+       ],
+       [
+        "Ce înseamnă excomunicare și ce legătură are cu intercomuniunea?",
+        "Înseamnă oprirea de la communio, adică de la Împărtășanie. Fiindcă semnul apartenenței la Trupul Domnului e împărtășirea din același potir, acolo unde ea nu e cu putință creștinii se află în situația celor opriți sau a penitenților; de aceea intercomuniunea ar cere mai întâi unirea în credință."
+       ],
+       [
+        "Ce rânduială are Maslul și ce temei are numărul preoților?",
+        "Îl săvârșesc episcopii și preoții, pentru credincioșii bolnavi, după tradiție cu șapte preoți, iar în nevoie presantă cu doi sau trei. Numărul are numai caracter ceremonial, fără temei dogmatic: preotul primește prin hirotonie puterea de a săvârși singur șase din cele șapte Taine."
+       ]
+      ],
+      "test": [
+       [
+        "Euharistia poate fi săvârșită de:",
+        [
+         "episcopi și preoți",
+         "și de diaconi",
+         "și de monahi"
+        ],
+        0
+       ],
+       [
+        "Canonul care cere slujitorului să spună de ce nu se împărtășește este:",
+        [
+         "8 apostolic",
+         "9 apostolic",
+         "29 Trulan"
+        ],
+        0
+       ],
+       [
+        "Cuvântul excomunicare vine de la:",
+        [
+         "communio, împărtășanie",
+         "excommunis, scoatere din obște",
+         "communitas, comunitate"
+        ],
+        0
+       ],
+       [
+        "Maslul se săvârșește după tradiție de:",
+        [
+         "trei preoți",
+         "șapte preoți",
+         "un preot și un diacon"
+        ],
+        1
+       ],
+       [
+        "Preotul primește prin hirotonie puterea de a săvârși singur:",
+        [
+         "toate cele șapte Taine",
+         "șase din cele șapte Taine",
+         "cinci Taine"
+        ],
+        1
+       ],
+       [
+        "Împărtășania are efect juridic la:",
+        [
+         "orice împărtășire",
+         "primirea ereticilor și reprimirea excomunicatului",
+         "numai la Paști"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "5. Administrarea Pocăinței",
+      "intro": "Ce leagă sau dezleagă un duhovnic nu poate schimba nici un alt judecător bisericesc din treaptă mai înaltă, nici măcar un sinod ecumenic. Preotul e, în scaunul mărturisirii, judecătorul religios cel mai înalt, de la care nu există nici apel, nici recurs. De aici vine toată greutatea acestei Taine.",
+      "retine": "Pocăința este, pentru Floca, Taina cea mai însemnată pentru zidirea duhovnicească a credincioșilor. O săvârșesc episcopii și preoții hirotoniți valid. Duhovnicia nu e o Taină, ci o hirotesie, adică ridicarea unei opreliști. Epitimiile nu sunt răzbunătoare, ci vindecătoare, iar canoanele dau maximul de pedeapsă, nu măsura obligatorie.",
+      "ob": [
+       "să arăți de ce duhovnicul nu are deasupra lui nicio instanță",
+       "să explici ce este duhovnicia și de ce nu e o Taină",
+       "să arăți ce caracter au epitimiile și cum se măsoară",
+       "să numești cele patru trepte ale penitenței"
+      ],
+      "puncte": [
+       "De ce e cea mai însemnată: prin ea duhovnicul poate cunoaște necontenit starea morală a credincioșilor și legătura lor cu credința, și poate chibzui mijloacele de îndreptare, ținând un echilibru moral și religios în obștea pe care o conduce.",
+       "Poziția preotului: prin nicio altă Taină nu e așezat atât de limpede în locul de părinte al întregii familii care e parohia, și prin niciuna nu i se pun îndatoriri mai directe și mai multe.",
+       "Judecătorul fără instanță deasupra: preotul este, prin această Taină, primul judecător al credincioșilor săi și totodată judecătorul religios cel mai înalt, de la care nu se poate face nici apel, nici recurs. Ce leagă sau dezleagă el nu poate schimba nici alt judecător bisericesc din treaptă mai înaltă, nici măcar un sinod ecumenic.",
+       "Urmarea: episcopul nu poate interveni ca să micșoreze sau să înăsprească o epitimie dată de alt duhovnic, fie presbiter, fie arhiereu.",
+       "Ce spun atunci canoanele care-i dau episcopului dreptul de a mări sau micșora epitimiile: se referă numai la epitimiile pe care le-a dat el însuși, nu la cele date de alți duhovnici (can. 12, I ec.; 16, IV ec.; 102, VI ec.; 2, 5, 7 Ancira; 43 Cartagina; 2, 54, 74, 84, 85 Sf. Vasile cel Mare; 4, 5, 7 Sf. Grigorie de Nyssa; 3 Sf. Atanasie cel Mare; 3 Ioan Postitorul).",
+       "Săvârșitorii: episcopii și presbiterii hirotoniți valid; deci nu episcopii sau presbiterii eretici.",
+       "Temeiul scripturistic: puterea a fost dată Apostolilor de Mântuitorul însuși. Câte veți lega pe pământ vor fi legate și în cer, și câte veți dezlega vor fi dezlegate (Matei 18, 18); și, mai limpede, luați Duh Sfânt, cărora le veți ierta păcatele, iertate vor fi (Ioan 20, 22–23).",
+       "Transmiterea: Apostolii au dat aceeași putere episcopilor și preoților pe care i-au instituit. Prin ea aceștia au devenit judecătorii statornici și cei mai apropiați ai purtării religioase și morale a credincioșilor, într-o poziție asemănătoare cu a judecătorilor poporului din Vechiul Testament.",
+       "De ce nu toți preoții spovedesc îndată: s-a introdus rânduiala de a nu li se îngădui tuturor administrarea Pocăinței îndată după hirotonie, ci numai după un timp, pentru formarea și maturizarea celor prea tineri.",
+       "Ce înseamnă asta exact: starea harică o aveau din hirotonie, dar fiindcă Taina cere cunoștințe, însușiri și experiență deosebite, preoții socotiți nepotriviți au fost și sunt și azi opriți de la săvârșirea ei.",
+       "Duhovnicia: când episcopul socotește că preotul oprit a ajuns la maturitatea trebuitoare, i se ridică oprirea prin o ierurgie anume, numită „duhovnicia” sau „facerea duhovnicului”.",
+       "De ce duhovnicia nu e o Taină: nu se dă prin ea un har care ar completa pe cel primit la hirotonia în presbiter, ci numai dezlegarea și împuternicirea legală, adică binecuvântarea de a săvârși Taina de la care fusese oprit. Nu e nici o nouă hirotonie, nici o completare a ei: este numai o hirotesie.",
+       "De ce la episcopi nu există o asemenea rânduială: fiindcă la instituirea în treapta de episcop s-a păzit totdeauna condiția de vârstă, statornicită cu timpul la cel puțin 30 de ani. La acea vârstă slujitorul era socotit deplin matur, deci nu mai era nevoie de o oprire vremelnică.",
+       "Primitorii: toți membrii Bisericii cu deplinătatea drepturilor, adică și clericii, și laicii, și monahii care nu sunt excluși din Biserică, deci toți cei care nu sunt opriți de la Împărtășanie.",
+       "Când se administrează: ori de câte ori o cer credincioșii, sau când socotește duhovnicul că este cazul. Pentru a se împărtăși cu vrednicie, credincioșii sunt datori să primească mai înainte această Taină.",
+       "Forma cea mai veche: mărturisirea publică. Credincioșii se înfățișau, din propriul îndemn, înaintea obștii, fiind de față episcopul și ceilalți slujitori, sau preotul, dacă obștea era mai mică, și își mărturiseau păcatele înaintea tuturor.",
+       "Cum se hotăra: episcopul sau preotul, ceilalți clerici și obștea credincioșilor cântăreau greutatea păcatelor mărturisite și hotărau laolaltă dacă urma dezlegare sau epitimii. În al doilea caz, dezlegarea nu venea decât după împlinirea epitimiilor.",
+       "Simetria publicului: fiindcă epitimiile se dădeau în fața obștii și cu încuviințarea ei, tot așa se făcea și ridicarea sau scurtarea lor, constatarea împlinirii și reprimirea în Biserică.",
+       "Cine a îngrădit mărturisirea publică: arhiepiscopul Nectarie al Constantinopolului, pe la sfârșitul veacului al IV-lea, în jurul anului 390, ca să se ferească scandalurile publice iscate de mărturisirea unor păcate mai grele în fața întregii Biserici.",
+       "Cum s-a generalizat: noua rânduială nu s-a impus îndată; mărturisirea publică a mers o vreme alături de cea secretă, cum arată canoanele 43 și 81 ale sinodului de la Cartagina, din 419. Pe la sfârșitul veacului al V-lea mărturisirea secretă s-a impus ca rânduială generală.",
+       "Secretul mărturisirii: îndatorirea duhovnicului de a nu da în vileag păcatele și nici epitimiile e prevăzută întâi în canonul 37 al Sf. Vasile cel Mare, apoi în canonul 132 al sinodului de la Cartagina (419), și e reluată la începutul veacului al IX-lea prin canonul 28 al Sf. Nichifor Mărturisitorul.",
+       "Caracterul epitimiilor: nu vindicativ, ci de îndreptare, adică vindecător. Nu se urmărește răzbunarea legii sau repararea jignirii aduse legiuitorului, ci îndreptarea celui păcătos, vindecarea lui de deprinderea de a păcătui și de urmările păcatului, după cuvântul că Dumnezeu nu voiește moartea păcătosului.",
+       "Cum se citesc canoanele penitențiale: ele dau maximul de pedeapsă care se poate aplica, nu o măsură care se aplică automat. Cuantumul este lăsat la aprecierea duhovnicului.",
+       "Sf. Vasile cel Mare despre măsură: vindecarea să se hotărască nu după timpul penitenței, ci după chipul pocăinței (can. 2); se cer cercetate roadele pocăinței, fiindcă nu după timp se judecă unele ca acestea, ci după felul pocăinței (can. 84); iar vindecarea cea mai adevărată este îndreptarea de păcate, și în aplicarea epitimiilor să nu se țină nimeni de literă, ci să se procedeze atât după lege, cât și după obicei (can. 3).",
+       "Sf. Ioan Gură de Aur despre intenție: epitimia să nu se dea simplu, după cantitatea păcatului, ci să se aibă în vedere și intenția celor care păcătuiesc, ca nu cumva, vrând să cârpești ce s-a rupt, să faci crăpătura mai mare.",
+       "Principiul general al Părinților: prin aplicarea epitimiilor nu trebuie să i se ia penitentului nădejdea îndreptării și deci a mântuirii, adică să se ferească aruncarea lui în deznădejde. Pe acest temei, Sinodul VI ecumenic dă regula prin ultimul său canon, 102.",
+       "Pravila cea Mică, o formulă de ținut minte: se cade ca duhovnicul să fie măiestru ca un vraci (Glava 18).",
+       "Cele patru trepte ale penitenței, pentru cei excluși care voiau să fie reprimiți, asemănătoare cu treptele catehumenatului: plângerea, ascultarea, prosternarea și starea împreună. Sunt arătate de Sf. Grigorie Taumaturgul și de Sf. Vasile cel Mare (can. 11 Grig. Taum.; 75 Vas. c. M.).",
+       "Cine aprecia îndreptarea: episcopul, care avea și dreptul de a-i reprimi pe cei excluși. Dreptul l-au exercitat și presbiterii, dar de la o vreme s-a restrâns la cazurile în care nu se poate ajunge la episcop, și mai ales când penitentul e pe moarte și cere să fie reprimit și cuminecat (can. 6, 7, 43 Cart.).",
+       "De ce totuși presbiterul poate: fiindcă are aceeași calitate harică, în virtutea căreia poate lega și dezlega cu aceeași tărie ca episcopul.",
+       "Dezlegările obștești de la Paști: nu au caracterul dezlegării din Taina Pocăinței, ci sunt numai rugăciuni pentru iertarea păcatelor celor care n-au avut putința să se mărturisească. Nu se confundă cu o administrare obștească a Tainei, care cere mărturisire individuală și dezlegare individuală, pe răspunderea duhovnicului.",
+       "Legările din viața mănăstirească: duhovnicii folosesc legări și dezlegări fără caracter de Taină, ca simple îndatoriri religioase și morale pentru îndreptarea vieții, impuse și ridicate prin autoritatea duhovnicului.",
+       "Dezlegările de blesteme: cele din molitfelnice, pentru legăturile pe care unii credincioși și le pun cu jurământ, nu au nici ele decât caracterul unor rugăciuni.",
+       "Indulgențele: Floca le socotește o practică greșită și cu totul fără temei, apărută în Apus, prin care s-ar da dezlegări parțiale sau plenare de către un pretins „episcopus episcoporum”, care nici nu există, nici nu are o astfel de putere. Puterea de a lega și dezlega o au în mod egal toți episcopii și toți presbiterii, și nu o pot exercita decât în scaunul mărturisirii, nu global.",
+       "Efectele legării, pe două trepte: simpla oprire de la Împărtășanie pentru un timp sau până la îndreptare; și excluderea sau excomunicarea din Biserică, a cărei greutate poate merge până la anatemă.",
+       "Ce aduce anatema: cei în cauză sunt lipsiți cu totul de orice drept în Biserică. După unele legi de stat vechi erau supuși și la pedepse grele, ca deportarea, exilul, chiar munca silnică, iar în Apus anatema atrăgea uneori chiar pedeapsa capitală aplicată de stat.",
+       "Paralela cu dreptul roman: efectele epitimiilor se pot asemui cu „diminutio capitis”, lovirea de nedemnitate, de trei trepte. Minima seamănă cu oprirea de la cele sfinte, media cu excomunicarea, maxima cu anatema.",
+       "Singura margine a libertății duhovnicului de a dezlega: cuvintele Domnului, care arată că hula împotriva Duhului Sfânt nu se iartă nici în veacul acesta, nici în cel viitor. Așadar dezlegarea se poate obține și în caz de anatemă, dacă nu a fost dată pentru hulă împotriva Duhului Sfânt și dacă cel în cauză dovedește pocăință adevărată și îndreptare.",
+       "Maslul, o notă de legătură: se poate repeta, ca Mirungerea și Împărtășania, dar, spre deosebire de toate celelalte Taine de până aici, nu produce nici măcar în chip excepțional vreun efect juridic."
+      ],
+      "extra": [
+       "Paginile din manual: pp. 41–49.",
+       "Deosebirea duhovnicie–hirotonie e un punct clasic de examen: duhovnicia e hirotesie, adică ridicarea unei opreliști, nu har nou.",
+       "Cele patru trepte ale penitenței se țin minte în ordine: plângerea, ascultarea, prosternarea, starea împreună. Ultima înseamnă a sta la Liturghie cu credincioșii, fără a se împărtăși."
+      ],
+      "termeni": [
+       [
+        "epitimie",
+        "Pedeapsă duhovnicească dată de duhovnic, cu caracter vindecător, nu răzbunător."
+       ],
+       [
+        "duhovnicie",
+        "Hirotesia prin care episcopul ridică preotului oprirea de a spovedi."
+       ],
+       [
+        "hirotesie",
+        "Punerea mâinilor care nu dă har de Taină, ci o rânduială sau o împuternicire."
+       ],
+       [
+        "anatemă",
+        "Cea mai grea epitimie: despărțirea deplină de Biserică."
+       ],
+       [
+        "penitent",
+        "Cel aflat sub canon de pocăință, trecând prin treptele reprimirii."
+       ],
+       [
+        "mărturisire publică",
+        "Forma cea mai veche a Pocăinței, înaintea obștii; îngrădită de Nectarie pe la 390."
+       ],
+       [
+        "diminutio capitis",
+        "În dreptul roman, lovirea de nedemnitate, de trei trepte; paralelă folosită de Floca."
+       ],
+       [
+        "indulgență",
+        "Dezlegare parțială sau plenară de păcate practicată în Apus; Floca o socotește fără temei."
+       ]
+      ],
+      "intrebari": [
+       [
+        "De ce duhovnicul nu are deasupra lui nicio instanță?",
+        "Fiindcă prin Taina Pocăinței e judecătorul religios cel mai înalt, de la care nu se poate face apel sau recurs: ce leagă sau dezleagă el nu poate fi schimbat nici de un ierarh superior, nici de un sinod ecumenic. Episcopul poate schimba numai epitimiile date de el însuși."
+       ],
+       [
+        "Ce este duhovnicia și de ce nu e o Taină?",
+        "Este ierurgia prin care episcopul ridică preotului oprirea de a spovedi. Nu dă har nou, ci numai dezlegarea și împuternicirea legală; nu e nici hirotonie, nici completare a ei, ci o hirotesie."
+       ],
+       [
+        "Ce caracter au epitimiile și cum se măsoară?",
+        "Nu vindicativ, ci vindecător: țintesc îndreptarea păcătosului. Canoanele dau maximul de pedeapsă, nu o măsură automată, iar cuantumul rămâne la aprecierea duhovnicului, care, după Sf. Vasile, judecă după chipul pocăinței, nu după timp."
+       ],
+       [
+        "Care sunt cele patru trepte ale penitenței?",
+        "Plângerea, ascultarea, prosternarea și starea împreună, arătate de Sf. Grigorie Taumaturgul și de Sf. Vasile cel Mare, asemănătoare cu treptele catehumenatului."
+       ]
+      ],
+      "test": [
+       [
+        "Duhovnicia este:",
+        [
+         "o Taină",
+         "o hirotesie",
+         "o a doua hirotonie"
+        ],
+        1
+       ],
+       [
+        "Mărturisirea publică a fost îngrădită de:",
+        [
+         "Nectarie al Constantinopolului",
+         "Sf. Vasile cel Mare",
+         "Sinodul de la Cartagina"
+        ],
+        0
+       ],
+       [
+        "Canoanele penitențiale dau:",
+        [
+         "măsura obligatorie a pedepsei",
+         "maximul de pedeapsă",
+         "numai îndrumări orientative"
+        ],
+        1
+       ],
+       [
+        "Cele patru trepte ale penitenței sunt:",
+        [
+         "plângerea, ascultarea, prosternarea, starea împreună",
+         "plângerea, postul, rugăciunea, milostenia",
+         "oprirea, excomunicarea, anatema, reprimirea"
+        ],
+        0
+       ],
+       [
+        "Secretul mărturisirii e prevăzut întâi în:",
+        [
+         "can. 37 al Sf. Vasile cel Mare",
+         "can. 102 Trulan",
+         "can. 28 Sf. Nichifor"
+        ],
+        0
+       ],
+       [
+        "Singura margine a puterii de a dezlega este:",
+        [
+         "anatema",
+         "hula împotriva Duhului Sfânt",
+         "excomunicarea definitivă"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "6. Administrarea Hirotoniei: săvârșitorul, primitorii, condițiile",
+      "intro": "Un episcop caterisit poate hirotoni valid. Pare neverosimil, dar urmează din ce s-a spus la început: caterisirea nu înseamnă luarea harului. Singura excepție e caterisirea pentru erezie, și nici atunci din pricina pedepsei, ci pentru că cel căzut în erezie căzuse deja din har, mai înainte de hotărâre.",
+      "retine": "Hirotonia o săvârșește numai episcopul eparhiot sau arhiereul delegat de el; pentru treapta de episcop se cer doi sau trei episcopi, mai târziu trei în frunte cu mitropolitul. Primitori pot fi numai creștinii bărbați, botezați valid, care împlinesc condiții religioase, morale, intelectuale, fizice și sociale. Deasupra tuturor stă vocația, care nu e scrisă în legi. Hirotonia absolută, adică fără destinație, este oprită de canonul 6 al Sinodului IV ecumenic.",
+      "ob": [
+       "să arăți cine poate săvârși hirotonia și câți episcopi se cer pentru treapta episcopală",
+       "să explici de ce un episcop caterisit poate hirotoni valid",
+       "să enumeri cele cinci categorii de condiții pentru intrarea în cler, cu vârstele",
+       "să explici ce este hirotonia absolută și de ce e oprită"
+      ],
+      "puncte": [
+       "Săvârșitorul: numai episcopul eparhiot, sau arhiereul delegat ori autorizat de el.",
+       "Hotarele: episcopul să se îngrijească numai de cele ce privesc eparhia sa (can. 35 ap.) și să nu îndrăznească hirotonii în afara hotarelor eparhiei, cu pedepse pentru încălcare.",
+       "Pentru treapta de episcop: deși, după starea harică și după învățătura dogmatică, orice episcop poate hirotoni valid un alt episcop, pentru disciplină și bună rânduială s-a rânduit ca hirotonia întru episcop să nu se săvârșească decât în prezența a doi sau trei episcopi (can. 1 ap.), iar mai târziu a trei episcopi, în frunte cu mitropolitul (can. 4, I ec.; can. 1, sinodul din 394 de la Constantinopol).",
+       "De ce: ca să se ferească orice abuz și ca transmiterea succesiunii apostolice prin șirul neîntrerupt al hirotoniilor episcopale să fie cât mai neîndoielnică.",
+       "Cum s-a deplasat dreptul: pe măsură ce organizarea Bisericii a crescut, dreptul de hirotonie a mitropoliților a trecut la eparhii diecezelor, apoi al unora dintre exarhi la patriarhi, iar în unele cazuri patriarhii au cerut dreptul de a hirotoni pe toți episcopii și chiar pe toți arhiereii simpli din patriarhie, cum e cazul la Constantinopol.",
+       "Problema delicată: hirotoniile săvârșite de episcopi depuși, caterisiți sau chiar dați anatemei. Floca spune că neînțelegerile se nasc din ignorarea punctului esențial, adică al stării harice.",
+       "Răspunsul: sub orice pedeapsă s-ar afla un episcop, dacă nu și-a pierdut starea harică poate săvârși valid toate Tainele, inclusiv hirotonia, fiindcă nici caterisirea, nici măcar anatema nu înseamnă luarea harului, atunci când nu se dau pentru erezie.",
+       "Cazul ereziei: dacă pedeapsa se dă pentru erezie, prin însăși rostirea ei se face numai constatarea că cel căzut în erezie a căzut și din har de la data căderii, nu de la data pedepsei. Hotărârea are atunci caracter de act constatator.",
+       "Primitorii: toți creștinii bărbați botezați valid care împlinesc condițiile statornicite de Biserică.",
+       "Condiția care face cât o categorie întreagă: vocația, adică chemarea firească spre slujirea preoțească. Nu e prevăzută în legile bisericești, dar pe ea s-a pus totdeauna temei, cerându-se ca slujitorii să aibă tragere de inimă, ca să se poată dedica fără rezerve.",
+       "Cele cinci categorii de condiții: religioase, morale, intelectuale sau de pregătire, fizice și sociale.",
+       "Condițiile religioase: Botezul valid și dreapta credință. Între ele se numără și cerința de a fi de parte bărbătească, fiindcă această condiție fizică a devenit și religioasă, femeile nefiind primite la hirotonie, deși nu sunt oprite de la hirotesie și de la treptele care se dau prin hirotesie.",
+       "Încă o condiție religioasă: ca toți membrii familiei celui ce urmează a fi hirotonit să fie dreptcredincioși, iar nu eretici sau schismatici (can. 36 Cart.).",
+       "Condiția treptelor în ordine: a apărut din veacul al IV-lea, la sinodul din Sardica (can. 10, anul 343), a trecut printr-o etapă nouă la Sinodul Trulan (can. 6, anul 692) și s-a încheiat cu sinodul local de la Constantinopol din 861 (can. 17). Nu era cunoscută în Biserica veche, fiindcă s-a practicat vreme îndelungată hirotonia directă în oricare treaptă.",
+       "Dovada că noua rânduială nu se generalizase: însuși canonul 6 Trulan, care spune că cei ce vor să se căsătorească o pot face înainte de hirotonia întru ipodiacon, diacon sau presbiter. Deci cineva putea fi încă hirotonit de-a dreptul presbiter; altfel, primind mai întâi diaconia, nu s-ar mai fi putut căsători.",
+       "Condițiile intelectuale: au variat după starea culturală a lumii și după nevoile Bisericii. S-a cerut totdeauna ca slujitorii să aibă o pregătire la nivelul vremii, și mai ales o pregătire teologică pe măsura culturii epocii.",
+       "Canoanele de căpătâi aici: 58 apostolic și 2 al Sinodului VII ecumenic, care nu lasă îndoială asupra grijii pentru episcopi cu o cultură teologică și profană potrivită.",
+       "De ce ținea și statul la asta: fiindcă episcopii dobândiseră de la Constantin cel Mare și atribuții de judecători în unele chestiuni nebisericești, ajungând cu timpul chiar demnitari de stat. De aceea Justinian dispune ca episcopii să fie instruiți.",
+       "Verificarea: candidații sunt examinați de episcop sau de comisii prezidate de ierarhi, cum e la noi examenul de capacitate, și numai dacă sunt găsiți potriviți sunt primiți la hirotonie. Pentru treapta episcopală există ispitirea canonică, o examinare care cuprinde și o verificare minimă a pregătirii celui ales.",
+       "Condițiile fizice: sănătatea, integritatea corporală și vârsta. Prin integritate corporală nu se înțelege lipsa oricărui defect, ci lipsa acelor neajunsuri care împiedică slujirea; de aceea canoanele cer ca slujitorul să nu fie orb, șchiop sau cu alte defecte fizice văzute (can. 78, 79 ap.).",
+       "Vârsta pentru episcop, cum s-a coborât: Constituțiile Apostolice (II, 1) stabileau 50 de ani; s-a redus prin obicei și prin legislația lui Justinian la 40, apoi la 35 și în cele din urmă la 30 de ani (can. 4 Neocez.; 14, VI ec.).",
+       "Celelalte vârste din canoane: 30 de ani pentru presbiter (can. 11 Neocez.; 14, VI ec.), 25 pentru diacon (can. 16 Cart.; 14, VI ec.), 20 pentru ipodiacon (can. 15, VI ec.).",
+       "Analogia cu majoratul: s-a adoptat în practică principiul că, așa cum există un majorat pentru funcțiile publice, trebuie un majorat și pentru slujbele bisericești. Astfel vârsta pentru diacon și presbiter a fost coborâtă la 21 sau între 21 și 23 de ani, după legile statului.",
+       "Excepția care a rămas: vârsta pentru treapta episcopală s-a păstrat la cel puțin 30 de ani, prin analogie cu vârsta sau majoratul senatorial de odinioară.",
+       "Condițiile sociale, în vechime: starea de libertate socială, adică de om liber, nu sclav, și starea civilă. Prima a încetat să mai fie o condiție o dată cu dispariția sclaviei.",
+       "Ce s-a adăugat cu timpul: cetățenia și împlinirea unor îndatoriri sociale sau scutirea formală de ele, între care pe primul loc stă, până astăzi, serviciul militar.",
+       "Ce cuprindea cercetarea stării civile: mai întâi dacă e născut din căsătorie, adică fiu legitim sau nelegitim; apoi dacă e căsătorit, văduv, divorțat, ori de mai multe ori căsătorit, și, dacă nu e căsătorit, dacă vrea sau nu să se căsătorească.",
+       "De ce ține Biserica la cetățenie și la serviciul militar: din loialitate față de stat și pentru întărirea conștiinței cetățenești a slujitorilor, în măsura în care statul însuși socotește că trebuie împlinite.",
+       "Concluzia lui Floca despre toate condițiile: prin ele se urmărește selecția cea mai potrivită pentru misiunea Bisericii. Se caută o sănătate religioasă, o sănătate morală, o pregătire intelectuală, o maturitate fizică și o sănătate socială.",
+       "Cine încuviințează hirotonia: fiecare episcop, în cazul preoților și diaconilor; sinodul competent, în cazul celor din treapta episcopală.",
+       "Destinația hirotoniei: s-a rânduit ca fiecare hirotonie să se săvârșească pentru o localitate, o biserică sau o comunitate anume, în care cel hirotonit era dator să slujească până la sfârșitul vieții.",
+       "De ce nu era așa la început: slujitorii erau adesea nevoiți să părăsească locul și să slujească în altă parte, fie din pricina prigoanelor, fie din nevoi misionare. Dacă obligația ar fi existat de la început și s-ar fi aplicat rigid, nici n-ar fi fost cu putință lucrarea misionară a clericilor.",
+       "Oprirea mutărilor: după ce s-a introdus obligația de a rămâne, au venit norme care opresc transferarea clericilor dintr-o localitate în alta (can. 14, 15 ap.; 15, I ec.; 20, IV ec.; 21 Antiohia; 16 Sard.), îngăduind-o numai pentru interese superioare bisericești și cu încuviințarea autorității superioare.",
+       "Hirotonia absolută: canonul 6 al Sinodului IV ecumenic oprește orice hirotonie fără destinație, numită în canon „hirotonie absolută”. De aceea formula hirotoniei trebuie să cuprindă arătarea locului sau a slujbei pe care o va îndeplini cel hirotonit.",
+       "Locul și timpul hirotoniei: numai în sfântul altar și la vremi hotărâte în cursul Liturghiei; se începe cu hirotonia întru episcop, la începutul Liturghiei, apoi cea întru presbiter, iar cea întru diacon spre sfârșit.",
+       "Rostul acestei ordini: ca să se ferească hirotonirea cuiva în toate cele trei trepte la o singură Liturghie. Nerespectarea atrage sancțiuni, dar în caz de nevoie ordinea se poate și inversa.",
+       "Mai multe hirotonii la aceeași Liturghie: se pot săvârși, în fiecare treaptă, fiecare la timpul ei.",
+       "Cele două efecte juridice de temelie ale hirotoniei: se creează starea clericală, ca o categorie socială aparte în alcătuirea Bisericii; și se dă deopotrivă starea harică a preoției și puterea bisericească a fiecărei trepte, a cărei exercitare e reglementată prin numeroase norme."
+      ],
+      "extra": [
+       "Paginile din manual: pp. 49–57.",
+       "Punctul cu episcopul caterisit care hirotonește valid e cel mai delicat din capitol; se ține minte prin regula că pedeapsa nu ia harul, afară de erezie, unde doar constată o cădere deja întâmplată.",
+       "Vârstele de ținut minte în ordine: 30 episcop, 30 presbiter (coborât practic la 21–23), 25 diacon, 20 ipodiacon."
+      ],
+      "termeni": [
+       [
+        "episcop eparhiot",
+        "Episcopul cârmuitor al unei eparhii, singurul care hirotonește în ea."
+       ],
+       [
+        "hirotonie absolută",
+        "Hirotonie fără destinație, adică fără arătarea locului slujirii; oprită de can. 6, IV ec."
+       ],
+       [
+        "ispitire canonică",
+        "Examinarea celui ales pentru treapta episcopală, cu verificarea pregătirii."
+       ],
+       [
+        "vocație",
+        "Chemarea firească spre preoție; nescrisă în legi, dar socotită condiția cea mai însemnată."
+       ],
+       [
+        "integritate corporală",
+        "Lipsa acelor neajunsuri fizice care ar împiedica slujirea, nu lipsa oricărui defect."
+       ],
+       [
+        "examen de capacitate",
+        "Examinarea candidaților la preoție în Biserica Ortodoxă Română."
+       ],
+       [
+        "act constatator",
+        "Hotărârea care nu produce o stare, ci doar constată una deja existentă."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Cine săvârșește hirotonia și câți episcopi se cer pentru treapta episcopală?",
+        "Numai episcopul eparhiot sau arhiereul delegat de el. Pentru treapta de episcop se cer doi sau trei episcopi (can. 1 ap.), iar mai târziu trei, în frunte cu mitropolitul (can. 4, I ec.), ca să fie neîndoielnică transmiterea succesiunii apostolice."
+       ],
+       [
+        "De ce poate hirotoni valid un episcop caterisit?",
+        "Fiindcă pedeapsa nu ia starea harică: nici caterisirea, nici anatema nu înseamnă luarea harului, câtă vreme nu se dau pentru erezie. La erezie, hotărârea doar constată că el căzuse din har de la data căderii, nu de la data pedepsei."
+       ],
+       [
+        "Care sunt condițiile pentru intrarea în cler?",
+        "Religioase (botez valid, dreapta credință, parte bărbătească, familie dreptcredincioasă), morale, intelectuale, fizice (sănătate, integritate corporală, vârstă: 30 pentru episcop și presbiter, 25 diacon, 20 ipodiacon) și sociale (cetățenie, serviciu militar, stare civilă). Deasupra tuturor stă vocația, care nu e scrisă în legi."
+       ],
+       [
+        "Ce este hirotonia absolută și de ce e oprită?",
+        "Hirotonia fără destinație, adică fără arătarea bisericii sau comunității pentru care se face. E oprită de canonul 6 al Sinodului IV ecumenic, fiindcă hirotonia se dă pentru o slujire anume, iar clericul e dator să rămână acolo."
+       ]
+      ],
+      "test": [
+       [
+        "Hirotonia întru episcop se săvârșește, după can. 4 al Sinodului I, de:",
+        [
+         "un episcop",
+         "trei episcopi în frunte cu mitropolitul",
+         "întreg sinodul"
+        ],
+        1
+       ],
+       [
+        "Un episcop caterisit pentru fapte, nu pentru erezie, hirotonește:",
+        [
+         "nevalid",
+         "valid, fiindcă nu a pierdut harul",
+         "valid numai cu dezlegare patriarhală"
+        ],
+        1
+       ],
+       [
+        "Hirotonia absolută este oprită de:",
+        [
+         "can. 6, IV ec.",
+         "can. 1 apostolic",
+         "can. 17 Constantinopol 861"
+        ],
+        0
+       ],
+       [
+        "Vârsta minimă pentru treapta de diacon, după canoane, este:",
+        [
+         "20 de ani",
+         "25 de ani",
+         "30 de ani"
+        ],
+        1
+       ],
+       [
+        "Constituțiile Apostolice cereau pentru episcop vârsta de:",
+        [
+         "30 de ani",
+         "40 de ani",
+         "50 de ani"
+        ],
+        2
+       ],
+       [
+        "Condiția socotită de Floca mai importantă decât toate, deși nescrisă în legi, este:",
+        [
+         "vocația",
+         "pregătirea teologică",
+         "cetățenia"
+        ],
+        0
+       ]
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "mof",
