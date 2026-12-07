@@ -3112,6 +3112,626 @@ window.PLATFORMA = {
         1
        ]
       ]
+     },
+     {
+      "titlu": "21. Contextul apariției gândirii scolastice",
+      "intro": "Până nu demult au fost dominante pozițiile care explicau apariția Evului Mediu prin evenimente violente, ca o trecere bruscă: căderea Romei și destrămarea Imperiului Roman ar fi destructurat lumea antică. În ultimul timp, cercetători de renume arată că a avut loc, de fapt, o tranziție de lungă durată, cu mai mulți factori, iar perioada secolelor IV–VIII e socotită începutul Evului Mediu, fără să fie efectiv lumea medievală; unii preferă să o numească Antichitate târzie.",
+      "retine": "Cel care a schimbat raportul dintre rațiune și autoritate e Eriugena: adevărata filosofie este adevărata religie, așa după cum adevărata religie este adevărata filosofie; autoritatea rezultă din dreapta rațiune, iar nu rațiunea din autoritate; orice autoritate ale cărei afirmații nu sunt aprobate de rațiune nu are nicio valoare. De aici urmează autonomizarea rațiunii față de experiența eclesială și dobândirea de către ea a unei autorități normative în cunoaștere.",
+      "ob": [
+       "să dai cei șase autori care au schimbat mentalitatea în perioada de tranziție și aportul fiecăruia",
+       "să arăți tendințele prescolastice, de la Alcuin la John din Salisbury",
+       "să arăți ce s-a schimbat în jurul anului 1000 și ce a însemnat pacea lui Dumnezeu",
+       "să arăți implicațiile cavalerismului în viața și gândirea Evului Mediu"
+      ],
+      "puncte": [
+       "Fericitul Augustin, 354–430: prin Confesiuni și Cetatea lui Dumnezeu a avut o înrâurire considerabilă asupra gândirii Evului Mediu. Cetatea lui Dumnezeu, scrisă după cucerirea Romei de goții lui Alaric în 410, a înrâurit hotărâtor mentalitatea următoarelor veacuri.",
+       "Ce s-a prăbușit atunci: odată cu căderea Romei, socotită cetatea de neînvins a Imperiului, se prăbușește în plan simbolic o lume întreagă structurată pe simbolismul civilizației romane.",
+       "Ce schimbare de viziune a arătat Augustin: o trecere de la preocupările privind realizările și ordinea acestei lumi trecătoare către o orientare pe cetatea lui Dumnezeu, veșnică, folosind timpul istoriei pentru dobândirea împărăției cerești.",
+       "Ce s-a creionat însă prin aceasta: o perspectivă oarecum pesimistă asupra istoriei lumii, cultivându-se o discrepanță între eshaton și istorie, oglindită în deosebirea radicală dintre cetatea omenească și cetatea lui Dumnezeu.",
+       "Boethius, 480–524: dintr-o familie de aristocrați romani, l-a slujit pe regele got Teodoric, dar, acuzat de complicitate într-o conspirație, a fost întemnițat și a murit în închisoare. El a valorificat filosofia lui Aristotel, insistând asupra cultivării rațiunii și arătând rațiunea ca realitate definitorie a persoanei.",
+       "Ce îi datorează Evul Mediu, în formularea lui Jacques Le Goff: tot ce s-a știut despre Aristotel până pe la mijlocul secolului al XII-lea, adică Logica vetus, vechea logică, și, în doze asimilabile, categoriile conceptuale și verbale care vor fi cel dintâi fond al scolasticii.",
+       "Pilda pe care Le Goff o dă: definiția persoanei, naturae rationabilis individua substantia, adică substanța individualizată a naturii raționale. Iar Abélard va spune despre el că a zidit credința noastră și a lui astfel încât să nu poată fi înfrântă.",
+       "Cassiodor, 490–580: a avut întâi un rol politic, apoi s-a retras într-o mănăstire din Calabria. S-a implicat și a încurajat traducerea unor lucrări grecești, susținând activitatea intelectuală în mănăstiri. În Institutiones divinarum et saecularium litterarum dă o sinteză concentrată a diferitelor științe, pentru a încuraja munca de studiu a monahilor.",
+       "Isidor din Sevilia, 570–636: arhiepiscop al Seviliei, socotit de contemporani mare învățat, cunoscut ca un remarcabil enciclopedist al Evului Mediu. A avut aspirația de a aduna și de a prezenta în formă succintă cunoștințele din cultura și științele profane.",
+       "Beda, 673–736: continuă activitatea călugărilor care au mărturisit Evanghelia în Anglia. Opera lui a avut un caracter enciclopedic și a fost intens folosită în Evul Mediu.",
+       "Grigorie cel Mare, 540–604: a avut un rol însemnat în misiunea Bisericii în tranziția de la mentalitățile antice la gândirea Evului Mediu. A apărat Biserica de invaziile longobarzilor, s-a implicat în evanghelizarea Angliei, a avut o intensă activitate culturală și pastorală, publicând Liber regulae pastoralis, și a dat un rol însemnat școlilor, urmărind, pe lângă elementele culturii clasice, și valorificarea aspectelor creștinismului.",
+       "Ce a urmărit Carol cel Mare, dincolo de politică: nu doar ambiția de a face un imperiu rival Imperiului Bizantin, ci să genereze o nouă identitate culturală, deosebită de perspectiva religioasă și culturală a Răsăritului. A încurajat o dezvoltare culturală care în chip deliberat trebuia să se distanțeze de cultura religioasă și teologia Răsăritului.",
+       "Alcuin, 735–804: magistru al școlii episcopale din York, cel mai mare învățat al timpului din Occident, chemat de Carol cel Mare. A avut un rol însemnat în plan cultural și în organizarea școlilor din Imperiul carolingian, promovând spiritul de studiu al învățaților irlandezi.",
+       "Ce a făcut cu teologia: a intensificat studiul filosofiei și a legat teologia mai degrabă cu filosofia antică decât cu scrierile Sfinților Părinți.",
+       "Cele șapte arte liberale pe care le-a organizat, după modelul școlilor antice: trivium, în latinește cele trei căi, adică gramatica, logica și retorica, cu rol de pregătire; și quadrium, adică geometria, aritmetica, astronomia și muzica, cele ce urmau grupului trivium. În logica promovată de el s-au dezvoltat elemente ale gândirii lui Boethius și Cassiodor.",
+       "John Scotus Eriugena, 810–877: manifestă o sete copleșitoare pentru cunoaștere, inclusiv a problemelor socotite complicate și delicate, și o puternică dorință de a împărtăși și altora rezultatele cercetărilor sale. E unul dintre foarte puținii învățați din acea vreme care cunoaște bine limba greacă, ocupându-se și de traduceri. Originar din Irlanda, a fost chemat de Carol cel Pleșuv la curtea sa.",
+       "Cât de însemnat a fost: gânditorii scolastici au făcut referire în chip constant la Eriugena, fie ca să întărească anumite idei, fie ca să-și exprime dezacordul; oricum, nu au făcut abstracție de gândirea învățatului irlandez.",
+       "Ce face el cu filosofia: îi dă o însemnătate majoră, asumând-o ca un mod de viață și înțelegând-o ca o căutare a lui Dumnezeu. Manualul spune că ajunge să identifice filosofia cu experiența religioasă, și leagă studiul teologiei de dialectică, pretinzând că aceasta are un rol major în adâncirea și înțelegerea adevărurilor teologice.",
+       "Lucrările lui: De divina praedestinatione, osândită ca eretică de două Concilii, și De divisione naturae, osândită după mai bine de trei secole de papa Honorius al II-lea.",
+       "Textul lui care schimbă raportul dintre rațiune și autoritate: adevărata filosofie este adevărata religie, așa după cum adevărata religie este adevărata filosofie. Autoritatea rezultă din dreapta rațiune, iar nu rațiunea din autoritate. Orice autoritate ale cărei afirmații nu sunt aprobate de rațiune nu are nicio valoare; în timp ce rațiunea dreaptă nu are nevoie să fie apărată de garanția niciunei autorități.",
+       "Și adaosul: mulți au credință, dar foarte puțini, și numai docții, fac apel la rațiune. Rațiunea e mai activă, în timp ce credința e mai lentă.",
+       "Gerbert d'Aurillac: magistru al școlii episcopale din Reims, care va ajunge papă cu numele de Silvestru al II-lea. S-a implicat asiduu în studierea științelor, socotind că dialectica e absolut necesară pentru studiul textelor biblice și al teologiei.",
+       "Cât de departe merge: susținea că dialectica ar trebui să aibă întâietate în comentarea și explicitarea textelor biblice față de scrierile patristice. Pledează convingător pentru încrederea în rațiune, în puterea de cunoaștere a științelor, deschizând drumul spre gândirea scolastică.",
+       "Ce se întâmplă cu dialectica: nu va mai însemna doar analiza unor idei și putința de a elabora demonstrații prin argumente raționale, ci va cuprinde și elemente de metafizică, fiind tot mai strâns legată de problemele teologice.",
+       "Ce se consolidează treptat: o atitudine mentală după care rațiunea exersată discursiv are rolul central în actul cunoașterii, inclusiv în ceea ce privește realitățile teologice. Pe de o parte se conturează o autonomizare tot mai mare a rațiunii față de experiența eclesială, iar pe de altă parte această rațiune autonomă va dobândi o autoritate normativă în domeniul cunoașterii.",
+       "Anselm de Canterbury, 1033–1109: a studiat rolul relației dintre rațiune și credință. Recunoaște primatul credinței, dar credința e pregătită și desăvârșită prin rațiune, și ajută la înțelegerea rațională, fiind angajată constant în căutarea ei. Formula: crede ut intelligas. A dezvoltat argumentul ontologic al existenței lui Dumnezeu în Proslogion.",
+       "Școala din Chartres, în secolul al XII-lea: Bernard de Chartres și Guillaume de Conches sunt primii reprezentanți, înrâuriți de platonism. Acolo va fi încurajată speculația filosofică dezvoltată independent de autoritatea teologiei.",
+       "John din Salisbury, 1115–1180, cel care ilustrează cel mai limpede tendința: a studiat la Chartres și la Paris, a fost consilier al papei Adrian al IV-lea, secretar al lui Thomas Becket și a devenit episcop de Chartres.",
+       "Ce susține: valorifică îndoiala din filosofia antică în actul cunoașterii, arătând că adevărul poate fi primit numai dacă e înțeles rațional. Dialectica e însemnată, dar nu trebuie folosită în sine, ci valorificată în studiul filosofiei și al teologiei.",
+       "Încoronarea lui Carol cel Mare: în ziua de Crăciun a anului 800, la Roma, de papa Leon al III-lea, cu o semnificație simbolică. Imperiul Carolingian se dorește o alternativă imperială în materie de politică, de gândire culturală și religioasă la Imperiul Bizantin.",
+       "Ce se urmărea mai adânc: nu doar deosebiri în domeniul social, politic ori cultural, ci și o perspectivă religioasă care în chip intenționat se dorește eliberată de sub tutela gândirii eclesiale specifice Bisericii răsăritene.",
+       "Ce a produs alianța dintre franci și papalitate: ierarhii și preoții, aleși din aristocrația francilor, se vor purta mai mult ca niște seniori ori conducători militari, fiind înstrăinați de ceea ce presupune ethosul eclesial. Intenția papalității de a-i folosi pe suveranii franci ca putere seculară împotriva longobarzilor se va întoarce împotriva identității eclesiale a Bisericii, iar înrâurirea francilor va eroda în timp conștiința eclesială.",
+       "Ce proiect au dezvoltat Carol cel Mare, 768–814, și fiul său Ludovic cel Pios, 814–840: printr-o alianță cu ierarhii, un proiect de societate în care virtuțile creștine să fie valorificate în sens civilizator. De aici decurge misiunea civilizatoare a conducătorilor, atât politici, cât și eclesiastici: aristocrația să fie formată la curtea imperială, iar preoții de ierarhi.",
+       "Ce s-a pierdut prin asta: există o acțiune convergentă a Statului și a Bisericii, astfel încât misiunea Bisericii își diluează conștiința eclesială, fiindu-i lezate vocația și identitatea înrădăcinate în mesajul și duhul Evangheliei. S-a dezvoltat o puternică structură eclesiastică, dar episcopii franci se manifestă ca fiind tot mai înstrăinați de duhul Bisericii și de menirea ei sfințitoare.",
+       "Continuarea prin Otto I: încoronat rege la Aix-la-Chapelle în 936 și împărat la Roma în 962 de papa Ioan al XII-lea. Din motive diplomatice, pentru ameliorarea relațiilor cu Imperiul Bizantin, a obținut pentru fiul său mâna prințesei bizantine Teofana.",
+       "Titulatura noului imperiu și ce exprima: Sfântul Imperiu Roman de Națiune Germană. Pe de o parte se urmărea afirmarea continuității Imperiului Roman, pe de altă parte era scos în față rolul însemnat al neamurilor germanice.",
+       "Otto al III-lea, încoronat la Roma în 983: a primit o educație impresionantă la Roma, de la Adalbert din Praga, socotit sfânt în Apus, și de la Gerbert d'Aurillac, arhiepiscop de Reims. Gerbert era un erudit excepțional, format în Catalonia, cu interferențe cu lumea culturală arabă și cunoștințe remarcabile de aritmetică, geometrie, muzică și astronomie, și a devenit papă în 999, sub numele de Silvestru al II-lea.",
+       "Ce au pus la cale împăratul și papa: un proiect ambițios de întărire a creștinătății occidentale, având în vedere includerea în el atât a ungurilor, cât și a slavilor. În jurul anului 1000 sunt încreștinați ungurii și scandinavii, iar croații intrau sub autoritatea francilor încă din secolul al IX-lea.",
+       "Izvorul pentru mentalitatea anului 1000: cronicile scrise de călugărul Raoul Glaber, circa 985 – circa 1046, cuprinse în cinci cărți de Istorii despre perioada 985–1046.",
+       "Ce însoțeau spaimele anului 1000: așteptarea înfrigurată a celei de-a doua veniri. La un mileniu de istorie după Întruparea Fiului lui Dumnezeu, omenirea e concentrată pe semnele prevestitoare ale revenirii Mântuitorului, trecând prin angoasa disoluției unei lumi.",
+       "Schimbarea de paradigmă în spiritualitate: se trece de la o spiritualitate centrată pe ritualism, specifică epocii carolingiene, la o spiritualitate a acțiunii, în care cultul sfintelor moaște și pelerinajele au un rol însemnat.",
+       "Legătura pe care Glaber o arată: una misterioasă între sentimentul așteptării celei de-a doua veniri și intensificarea însemnată a pelerinajelor făcute de occidentali către Ierusalim ori Compostela, unde, după unele mărturii, s-ar fi descoperit mormântul Sfântului Apostol Iacov, martirizat la Ierusalim.",
+       "Formula care rezumă mutația: deziluzia așteptării eshatologice neîmplinite e convertită într-o furibundă investire în istorie cu scopul de a o schimba. Omul de la începutul celui de-al doilea mileniu încearcă să devină făuritorul propriului destin. Eshatonul e istoricizat, Ierusalimul ceresc nu mai e așteptat, ci se începe o pregătire pentru cucerirea Ierusalimului terestru.",
+       "Ce se diluează: dimensiunea interioară a pelerinajului. Dacă în spiritualitatea eclesială ancorată în experiența Bisericii, prin pocăință și rugăciune, credinciosul străbate întâi de toate un traseu de înnoire duhovnicească, pelerinajul de la începutul mileniului al II-lea e unul istoricizat, în care atenția e îndreptată asupra modificărilor de ordin exterior. În această atmosferă se pregătește mentalitatea cruciadelor.",
+       "Observația lui Georges Duby, în Anul 1000: ce înseamnă de fapt anul o mie de la Întrupare și de la Răscumpărare? Începutul unei schimbări majore, trecerea de la o religie ritualică și liturgică, cea a lui Carol cel Mare, dar și cea de la Cluny, la o religie activă care se întrupează, cea a pelerinilor ce se îndreaptă spre Roma, spre mănăstirea Sfântului Iacov ori spre Sfântul Mormânt și, nu peste multă vreme, cea a cruciaților.",
+       "Ordinul de la Cluny, 910–1150: mănăstirea a fost înființată de ducele Guillaume cel Pios, fiind trecută de-a dreptul sub autoritatea papei, iar monahii fiind dezlegați de ascultarea față de alți ierarhi, chiar față de episcopul titular al regiunii.",
+       "Ce s-a dezvoltat de aici: o vastă rețea de abații dependente de mănăstirea-mamă de la Cluny, al cărei abate depindea de-a dreptul de papă. Odon din Tours, stareț în anii 927–942, și Mayeul, stareț în anii 948–994, au fost reprezentativi prin reformele promovate, prin care s-au legat liturghia, spiritul de asceză și dimensiunea misionară.",
+       "Ce face rețeaua: întărește pe de o parte autoritatea papală în teritoriu, iar pe de altă parte promovează un creștinism în care sunt împletite relațiile dintre seniori și călugări, dintre puterea lumească și viața monastică. Tocmai de aceea călugării acestui ordin au fost numiți seniorii de la Cluny.",
+       "Un amănunt de critică a izvorului, pe care manualul îl semnalează: cronicile lui Glaber sunt scrise în 1030, deci după ce profețiile apocaliptice despre anul 1000 se dovediseră greșite.",
+       "Ce arată mai mulți istorici: atitudinea milenaristă și promovarea sfârșitului lumii, care generaseră spaimele anului 1000, fuseseră cultivate mai mult de oameni simpli. Glaber, călugăr învățat al rețelei clunisiene, avusese un rol mai degrabă în combaterea acestor tâlcuiri deformate, arătând că, între 1000 și 1033, creștinismul se consolidează.",
+       "Cum se vede întărirea creștinismului: prin încreștinarea slavilor, scandinavilor și ungurilor, precum și prin zidirea a numeroase biserici, dalbele biserici din Franța, evocate de Glaber.",
+       "Ce a generat pacea lui Dumnezeu: polemicile din jurul anului 1000, convulsiile sociale și situațiile cumplite create de foametea din anii 1031–1033. Violențele sociale și războaiele private între seniori au motivat o angajare din partea reprezentanților Bisericii și a oamenilor simpli pentru instituționalizarea păcii ori a răgazului lui Dumnezeu, prin care au fost cu putință numeroase armistiții.",
+       "Ce arată Dominique Barthélemy: în jurul anului 1095 se atinge punctul culminant al instituțiilor legate de pacea lui Dumnezeu; iar insuficienta relativizare a sintagmei va supraestima rolul ei, prefăcând-o într-o matrice pentru anumite modificări însemnate din secolul al XII-lea.",
+       "Legăturile pe care le arată: între pacea lui Dumnezeu și cruciadă, comunele urbane, pacea regelui și cavaleria. Și precizează că, pentru a înțelege potrivit modificările din contextul anului 1000, trebuie depășite prejudecățile care pot bloca un demers onest de cercetare, inclusiv atitudinea vădit anticlericală dezvoltată mai ales în istoriografia secolului al XIX-lea.",
+       "Renașterea din secolele XII–XIII: perioada de înflorire a scolasticii, când se elaborează marile tratate scolastice, se dezvoltă universitățile și încep construcțiile marilor catedrale care vor marca topografia și istoria Europei. Rolul ei a fost remarcat întâi, în 1927, de istoricul american Charles Haskins.",
+       "Ce arată Jacques Le Goff despre aceste secole: se poate vorbi de o feminizare a creștinismului și de dobândirea unui aspect dolorist. Și tot atunci vor fi redefinite două realități însemnate, natura și rațiunea, cu urmări deosebite pentru istoria europeană occidentală.",
+       "Cum se dezvoltă cultul marial: rugăciunea Ave Maria dobândește un statut deopotrivă cu rugăciunea domnească Tatăl nostru; cultul e însoțit de imagini mariale valorificate în iconografie, miniaturi, sculpturi, broderii; iar cele mai multe biserici sunt închinate Fecioarei Maria, de pildă catedrala din Paris, închinată întâi Sfântului Ștefan, devine Notre-Dame de Paris.",
+       "Ce a adus cultivarea exagerată a pietății mariale: întărirea aspectului dolorist al creștinismului. Pieta, în care Maria e înfățișată ținându-și în brațe fiul, pe Hristos mort, devine o emblemă a reprezentării creștinismului.",
+       "Mutarea centrului de greutate: începe să se întărească perceperea unui creștinism în care centralitatea nu mai e deținută de Hristos cel biruitor, Care prin Înviere a învins moartea, ci de Hristos cel Care pătimește, suferind pentru păcatele lumii.",
+       "Ce se prezintă atunci: o anatomie a patimilor, cu accentul pe omenescul suferințelor, ceea ce alimentează perceperea Patimilor într-un chip oarecum detașat de Înviere. Se accentuează deci o deosebire de perspectivă față de tradiția eclesială a Bisericii de Răsărit, unde accentul cade pe biruința asupra morții și pe slava și lumina Învierii.",
+       "Cum se redefinesc natura și rațiunea: prin prisma influențelor din lucrările lui Aristotel traduse în latină pe filieră arabă. După recucerirea Peninsulei Iberice de către creștini, prin traducerile făcute, învățații evrei și arabi contribuie la redescoperirea lui Aristotel de către occidentali.",
+       "Ce generează: umanismul creștin din secolele XII–XIII se întemeiază pe spiritul aristotelic, iar redefinirea naturii și a rațiunii are un rol însemnat în cosmologie și cunoaștere, generând o perspectivă teologică întemeiată pe încrederea în puterea de înțelegere a rațiunii autonome, detașate de experiența duhovnicească și eclesială. Pilda: Anselm redefinește rațiunea prin propunerea unei credințe angajate în căutarea înțelegerii, fidens quaerens intellectum.",
+       "Reînnoirea dreptului scris, cu rol aparte: până atunci, în societatea feudală dreptul cutumiar era determinant, preluând multe elemente din jurisprudența romană. De la sfârșitul secolului al XI-lea se constată o intensificare a preocupărilor pentru studiul științelor juridice, iar Bologna e socotită o cetate a spiritului juridic.",
+       "Ce a determinat interesul: reforma gregoriană a determinat un interes sporit pentru cercetările juridice, fiind trebuitoare teoretizări ample.",
+       "Ce a adus în gândire: analiza logică și dezvoltarea unor pledoarii întemeiate pe raționamente argumentate metodic și nuanțat au contribuit la răspândirea unei gândiri întemeiate pe argumente raționale, capabilă să fie exprimată printr-o metodă limpede și sistematică. Mai mulți seniori simt nevoia de a se înconjura de juriști profesioniști, iar educația juridică formează o gândire modelată după canoanele logicii formale.",
+       "Ideea cavalerismului: idealul cavaleresc e foarte prezent în planul mentalităților colective în societatea medievală a perioadei scolastice. Spiritul turnirurilor structurate prin coduri ale onoarei, în care noblețea și orgoliul se manifestă reciproc, poate fi regăsit în amfiteatrele universităților, în marile dezbateri: un spirit asemănător prin care, în numele unui ideal, se caută afirmarea proprie și învingerea interlocutorului.",
+       "Cum descrie Georges Duby acest spirit, în Vremea catedralelor: magiștri și studenți se înfruntau în competiții ale spiritului din care nu totdeauna ieșeau triumfători cei dintâi. Școala părea astfel un fel de arenă, locul bravurilor verbale, la fel de înflăcărate ca și bravurile de pe câmpul de luptă și care, ca acestea, îi pregăteau pe combatanți să cucerească lumea. Tânărul Abélard strălucea în aceste turniruri; ca un cavaler eroic, prin victoriile sale a câștigat glorie, bani, dragostea femeilor.",
+       "Simbolismul religios în consacrările cavalerești: reciprocitatea dintre inițierea cavalerească și ideile religioase se vede în descrierea băii cavalerești a lui Rienzo; iar poetul spaniol Juan Miguel compară consacrarea cavalerească cu o sfântă taină, asemănând-o cu botezul ori căsătoria.",
+       "Trecerea de la miles Christi la miles sancti Petri: denumirea de miles Christi îi numea pe cei care își luau asupră-și martiriul în cheie duhovnicească; în secolul al XI-lea, papa Grigorie al VII-lea elaborează un concept nou, miles sancti Petri, iar trecerea de la unul la altul oglindește schimbarea de perspectivă și de atitudine.",
+       "Ce urmează: clericii încep să susțină ordinele cavalerești angajate în ocrotirea preoțimii, a pelerinilor spre Locurile Sfinte și a celor neajutorați, iar învestitura cavalerească, la început o ceremonie laică, dobândește un tot mai apăsat simbolism religios.",
+       "Ce marchează Reconquista și cruciadele: modificarea de mentalitate, prin trecerea de la concentrarea pe experiența duhovnicească și eclesială, ca mijloace de dobândire a Ierusalimului ceresc, la lupta militară pentru cucerirea Ierusalimului terestru.",
+       "De unde pornesc: Reconquista își are punctul de plecare în propaganda de la Cluny în apărarea pelerinilor către Santiago de Compostela; iar papa Urban al II-lea, singurul suveran pontif dat de Cluny, e cel care va milita pentru ideea de cruciadă în vederea cuceririi Ierusalimului.",
+       "Cum se vede schimbarea în Cântecul lui Roland: ca personaj istoric, Roland e nepotul lui Carol cel Mare, trimis să lupte în Pirinei, și a murit în secolul al VIII-lea în trecătoarea Roncevaux, într-o ambuscadă. Nașterea tradiției epice în secolul al XI-lea îl asumă ca o paradigmă a martiriului.",
+       "Ce face eroul înainte de a muri: închină un imn spadei sale Durandal, arătându-se astfel un slujitor credincios al unui Dumnezeu războinic; manualul observă că e mai degrabă prezentă receptarea Dumnezeului răzbunător al Vechiului Testament. Cerul se deschide și sufletul eroului e purtat de îngeri către paradis. În Cântecul lui Roland pot fi aflați germenii codului etic cavaleresc.",
+       "Concluzia manualului despre cavalerism: deși s-a încercat trecerea de la estetic la etic, e vădită o anumită amăgire, întrucât principala articulație a gândirii, acțiunii și conduitei cavalerești rămâne legată fundamental de trufie.",
+       "Cum o formulează Johan Huizinga, în Amurgul Evului Mediu: ca ideal de viață frumoasă, concepția cavalerească are un caracter foarte special; în esență e un ideal estetic, clădit din fantezie pestriță și din emoție înălțătoare, dar vrea să fie un ideal etic, fiindcă gândirea medievală nu putea acorda unui ideal de viață decât un loc nobil, punându-l în legătură cu evlavia și cu virtutea. În această funcție etică însă, cavalerismul înșală tot timpul așteptările: e tras în jos de originea lui legată de păcat, căci miezul idealului rămâne trufia, înălțată până la frumusețe."
+      ],
+      "extra": [
+       "Paginile din manual: 231–244. E întâiul capitol al părții a treia.",
+       "Cele trei întrebări de la finalul capitolului: momentele semnificative ale contextului istoric în care apare scolastica; implicațiile modificărilor de mentalitate din jurul anului 1000; și implicațiile cavalerismului.",
+       "Pentru anul 1000, formula care rezumă tot: deziluzia așteptării eshatologice neîmplinite e convertită într-o furibundă investire în istorie, eshatonul e istoricizat, iar Ierusalimul ceresc nu mai e așteptat, ci se pregătește cucerirea Ierusalimului terestru."
+      ],
+      "termeni": [
+       [
+        "Antichitate târzie",
+        "Numele dat de unii cercetători perioadei secolelor IV–VIII, ca tranziție."
+       ],
+       [
+        "Logica vetus",
+        "Vechea logică; tot ce s-a știut despre Aristotel până la mijlocul secolului al XII-lea, prin Boethius."
+       ],
+       [
+        "trivium și quadrium",
+        "Cele șapte arte liberale: gramatică, logică, retorică; geometrie, aritmetică, astronomie, muzică."
+       ],
+       [
+        "crede ut intelligas",
+        "Formula lui Anselm pentru reciprocitatea dintre credință și înțelegere."
+       ],
+       [
+        "fidens quaerens intellectum",
+        "Credința angajată în căutarea înțelegerii; redefinirea rațiunii la Anselm."
+       ],
+       [
+        "pacea lui Dumnezeu",
+        "Instituționalizarea armistițiilor, cu punctul culminant în jurul anului 1095."
+       ],
+       [
+        "seniorii de la Cluny",
+        "Numele dat călugărilor ordinului, din pricina împletirii puterii lumești cu viața monastică."
+       ],
+       [
+        "miles sancti Petri",
+        "Conceptul nou al papei Grigorie al VII-lea, în locul lui miles Christi."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt autorii perioadei de tranziție și aportul fiecăruia?",
+        "Fericitul Augustin, cu Confesiuni și Cetatea lui Dumnezeu, care a dus la o perspectivă oarecum pesimistă asupra istoriei și la o discrepanță între eshaton și istorie. Boethius, prin care Evul Mediu a știut tot ce a știut despre Aristotel până la mijlocul secolului al XII-lea. Cassiodor, cu Institutiones, care a susținut studiul în mănăstiri. Isidor din Sevilia, enciclopedistul. Beda, cu operă enciclopedică. Și Grigorie cel Mare, cu Liber regulae pastoralis și cu rolul dat școlilor."
+       ],
+       [
+        "Care sunt tendințele prescolastice?",
+        "Alcuin, chemat de Carol cel Mare, care a legat teologia mai degrabă cu filosofia antică decât cu Părinții și a organizat trivium și quadrium. Eriugena, care identifică filosofia cu experiența religioasă și pune autoritatea sub rațiune. Gerbert d'Aurillac, viitorul papă Silvestru al II-lea, care dă dialecticii întâietate față de scrierile patristice. Anselm de Canterbury, cu crede ut intelligas și cu argumentul ontologic. Școala din Chartres, cu speculația independentă de autoritatea teologiei. Și John din Salisbury, care valorifică îndoiala antică, arătând că adevărul poate fi primit numai dacă e înțeles rațional."
+       ],
+       [
+        "Ce s-a schimbat în jurul anului 1000?",
+        "S-a trecut de la o spiritualitate centrată pe ritualism la una a acțiunii, cu cultul moaștelor și pelerinajele. Deziluzia așteptării eshatologice neîmplinite s-a prefăcut în investire în istorie: eshatonul e istoricizat, iar în locul așteptării Ierusalimului ceresc se pregătește cucerirea celui terestru, de unde mentalitatea cruciadelor. Pacea lui Dumnezeu, născută din violențele sociale și foametea din 1031–1033, a atins punctul culminant în jurul anului 1095 și se leagă de cruciadă, de comunele urbane, de pacea regelui și de cavalerie."
+       ],
+       [
+        "Care sunt implicațiile cavalerismului?",
+        "Spiritul turnirurilor, cu codurile onoarei, se regăsește în dezbaterile universitare, unde în numele unui ideal se caută afirmarea proprie și învingerea interlocutorului; Duby aseamănă școala cu o arenă. Învestitura, la început laică, capătă simbolism religios, iar Juan Miguel o compară cu o sfântă taină. Trecerea de la miles Christi la miles sancti Petri arată mutarea martiriului din cheie duhovnicească în cea militară, iar Cântecul lui Roland dă germenii codului etic cavaleresc. Concluzia lui Huizinga: idealul e estetic, vrea să fie etic, dar miezul rămâne trufia, înălțată până la frumusețe."
+       ]
+      ],
+      "test": [
+       [
+        "Cetatea lui Dumnezeu a fost scrisă după cucerirea Romei din anul:",
+        [
+         "330",
+         "410",
+         "476"
+        ],
+        1
+       ],
+       [
+        "Prin Boethius, Evul Mediu a cunoscut din Aristotel:",
+        [
+         "Metafizica",
+         "Logica vetus",
+         "Politica"
+        ],
+        1
+       ],
+       [
+        "Formula „autoritatea rezultă din dreapta rațiune” este a lui:",
+        [
+         "Anselm",
+         "Eriugena",
+         "Alcuin"
+        ],
+        1
+       ],
+       [
+        "Pacea lui Dumnezeu atinge punctul culminant în jurul anului:",
+        [
+         "1000",
+         "1095",
+         "1215"
+        ],
+        1
+       ],
+       [
+        "Conceptul miles sancti Petri este elaborat de:",
+        [
+         "Urban al II-lea",
+         "Grigorie al VII-lea",
+         "Silvestru al II-lea"
+        ],
+        1
+       ],
+       [
+        "Miezul idealului cavaleresc rămâne, după Huizinga:",
+        [
+         "evlavia",
+         "trufia, înălțată până la frumusețe",
+         "dreptatea"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "22. Exigențele și implicațiile gândirii scolastice",
+      "intro": "Stilul gotic e o artă a verticalității și a ascensiunii: reflectă efortul omului de a cuceri cerul, de a se înălța prin forțe proprii către paradis. Manualul pune această observație alături de cea despre cruciadă, și arată că e același lucru în două planuri: stilul gotic depășește reprezentarea după care Dumnezeu e Cel Care are inițiativa, coborând spre lume, și subliniază asaltul omului de cucerire a cerului. Slava tainică împărtășită în experiența smerită a luminii necreate e prefăcută într-o glorie văzută prin monumentalitatea copleșitoare a luminii create.",
+      "retine": "Abélard inversează formula profesorului său de teologie, Anselm de Canterbury, din credo ut intelligam, cred ca să înțeleg, în intelligo ut credam, înțeleg ca să cred. Iar Albert cel Mare e primul gânditor al Evului Mediu care a susținut cu tărie că filosofia trebuie să se emancipeze de sub tutela teologiei, să devină autonomă față de gândirea teologică, și să nu mai rămână o ancilla theologiae, adică slujnică a teologiei.",
+      "ob": [
+       "să arăți legătura dintre stilul gotic și gândirea scolastică",
+       "să dai pozițiile lui Abélard, Albert cel Mare și Toma de Aquino",
+       "să observi influențele tradiției păgâne în scolastică",
+       "să arăți de ce o critică reducționistă a scolasticii e la fel de greșită ca însușirea ei necritică"
+      ],
+      "puncte": [
+       "Când încep catedralele gotice: în secolele XII–XIII, perioada unei Renașteri în cadrul Evului Mediu, o epocă de dezvoltare a orașelor, a universităților și a gândirii scolastice, numită sugestiv de Georges Duby vremea catedralelor. Stilul gotic al catedralelor începute între 1130 și 1280 nu e doar un nou chip al artei bisericești, ci exprimă spiritul noii gândiri consolidate în perioada scolastică.",
+       "Unde se află originea stilului: la Suger, abatele mănăstirii Saint-Denis, unde e biserica necropolă a regilor Franței din vremea lui Dagobert; acolo sunt îngropați Carol Martel, Pepin cel Scurt, Carol cel Pleșuv, Hugo Capet și urmașii săi.",
+       "Cine era Suger: călugăr prieten din copilărie cu regele, ajungând astfel la o impresionantă influență politică. A folosit bogăția mănăstirii pentru a crește fastul cultului.",
+       "Ce a urmărit: cu intenția de a spori autoritatea regelui, mai ales față de împăratul Imperiului Romano-german, a recuperat și a valorificat moștenirea carolingiană, și în artă, aducând mai multe obiecte de la Aachen și din regiunea Meuse. Biserica de la Saint-Denis trebuia să strălucească mai mult decât toate celelalte, așa cum regele era deasupra seniorilor.",
+       "Pe ce se întemeiază teologic: inspirat de lucrările Sfântului Dionisie, abatele Suger construiește o imagine ierarhică a universului văzut și nevăzut, în care centralitatea e dată de faptul că Dumnezeu e lumină, iar fiecare făptură se poate împărtăși diferențiat de această lumină, după propria capacitate.",
+       "Ce exprimă stilul gotic: artă a verticalității, a ascensiunii, reflectă efortul omului de a cuceri cerul, de a se înălța prin forțe proprii către paradis.",
+       "Paralela pe care manualul o face: așa cum în plan istoric așteptările înșelate despre a doua venire au fost convertite într-o focalizare spre făurirea Ierusalimului ceresc în această lume, așa și în planul artei bisericești stilul gotic depășește reprezentarea după care Dumnezeu e Cel Care are inițiativa, coborând spre lume, și subliniază asaltul omului de cucerire a cerului.",
+       "Formula care rezumă mutația: slava tainică împărtășită în experiența smerită a luminii necreate e prefăcută într-o glorie văzută prin monumentalitatea copleșitoare a luminii create.",
+       "Cum descrie Duby noua artă: lumina inundă întreaga lume, o așază în ordine și coeziune și, dat fiind că orice obiect o reflectă într-o măsură mai mare ori mai mică, această iluminare produce, printr-un lanț continuu de reflectări, o mișcare intensă dinspre adâncimile întunericului, o mișcare de reflecție îndreptată spre sursa de lumină.",
+       "Ce urmează din asta: actul luminos al creației instituie, prin el însuși, o ascensiune progresivă, din treaptă în treaptă, spre Ființa nevăzută și inefabilă de la care purcede totul. Această concepție e cheia înțelegerii noii arte, al cărei model e biserica abațială a lui Suger: o artă a strălucirii și a iluminării progresive.",
+       "Cum s-a prefăcut școala: pentru o bună vreme, școlile din jurul mănăstirilor au fost focare de cultură și de educație, iar învățământul se dezvolta în strânsă legătură cu viața mănăstirii, concentrată pe meditație și contemplarea adevărului.",
+       "Ce s-a schimbat la începutul mileniului al doilea: în contextul dezvoltării orașelor și al apariției catedralelor, școala episcopală se consolidează în jurul catedralei, iar în ea e promovat un stil nou, mai deschis către lume.",
+       "Cum trăiesc profesorii și elevii: nu mai trăiesc în izolare ca în mănăstiri, ci iau parte activ la viața orașului. Școlile rămân sub autoritatea Bisericii, însă treptat are loc dezvoltarea unui învățământ care se detașează de spiritul tradiției eclesiale. Astfel de școli s-au dezvoltat la Laon și Chartres.",
+       "Cine deținea supremația: când s-a închis șantierul la biserica Saint-Denis, Parisul deținea supremația școlilor episcopale, prin școala de la Notre Dame, extrem de căutată de învățăcei din toate regiunile Europei din pricina faimei lui Abélard, precursor al scolasticii.",
+       "Ce se regăsește în școli: spiritul de aventură și de onoare al cavalerismului și spiritul de inițiativă al negustorilor.",
+       "Ce propune Abélard: dialectica drept disciplină reprezentativă în studiul teologiei, anticipând ceea ce urma să se accentueze în gândirea scolastică.",
+       "Cum descrie Duby dialectica: artă a raționamentului, exercițiu pentru ceea ce este ratio, dialectica pune pe prim-plan între facultățile clericului rațiunea, reflexul divinității pe care ființa sa îl proiectează. Toți profesorii și toți discipolii lor socotesc inteligența drept arma cea mai eficientă, cea care poate duce spre adevărate izbânzi și îți îngăduie să pătrunzi încetul cu încetul tainele lui Dumnezeu.",
+       "Metoda, în patru pași, pe care Abélard o experimentează și o impune: expunerea textelor pe rând, cercetate cu inteligență, tâlcuite și într-un sens, și în celălalt; punerea lor sub semnul întrebării; discutarea lor; concluzia finală, adică preceptele.",
+       "Legătura dintre catedrală și tratat: catedralele gotice, asemuite prin monumentalitatea lor cu tratatele de teologie din scolastică, sunt expresii ale spiritului rațional manifestat cu minuțiozitate în amănunte.",
+       "Ce se preia de la arabi: pe lângă înrâurirea filosofică generată de lucrările lui Aristotel traduse din arabă, se constată și preluarea unor cunoștințe de matematică de la gânditorii arabi. Logica universului explicabilă fizic și matematic se oglindește în structura rațională a catedralei gotice, iar sculptura trebuie să întrupeze o ordine modelabilă matematic.",
+       "Momentul Thierry de Chartres: pentru întâia dată în explicarea universului, în tâlcuirea referatului biblic al Facerii, renunță la simbolismul religios, adoptând o gândire fizicistă. Explică armonia universului prin patru elemente fizice, iar geometrul poate să exprime prin deducții matematice ordinea fizică a universului.",
+       "Ce se folosește la Chartres și la Saint-Denis: elemente de geometrie și aritmetică, aspecte din lucrările traduse ale lui Euclid și Ptolemeu; iar la biserica Saint-Denis se folosesc în premieră instrumente ale geometriei și aritmeticii.",
+       "Legătura dintre șantier și universitate: pe șantierele de la Paris, Chartres, Amiens, Reims se folosesc și se desăvârșesc cunoștințe deprinse în școlile episcopale și în universități, iar cei implicați în construirea catedralelor se simt solidari cu universitățile.",
+       "Robert Grosseteste: cunoștea astronomia lui Ptolemeu și comentariile gânditorilor arabi la Aristotel, și a valorificat aceste cunoștințe pentru a dezvolta o teologie a luminii întrupată în estetica noului stil gotic, arătând că lumina fizică e ceea ce e mai frumos și mai bun din realitatea naturală. Albert cel Mare sublinia că frumosul e o strălucire a formei.",
+       "Lucrarea lui: Tratat despre linii, unghiuri, figuri, reflecții și refracții ale razelor, care e o nouă geometrie, cea a epurelor, adică proiectarea liniilor în diferite planuri. Rigoarea formelor arhitecturii gotice vine din valorificarea cunoștințelor științifice dobândite în studiile universitare.",
+       "Ce înțelege Erwin Panofsky prin legătura dintre teologia scolastică și arhitectura gotică: nu doctrine explicite ale scolasticii care au înrâurit de-a dreptul arhitectura, ci un modus operandi, un mod de a fi direcționat de teologia scolastică, care generează un mod de a face.",
+       "Ce face teologia scolastică, prin felul ei analitic de a aborda Revelația și prin obsesia de a-L demonstra pe Dumnezeu: recurge la tot felul de tehnici, de pildă împărțirea pe capitole a lucrării și ordonarea operei după un plan logic ce derivă o idee din alta, încercând să epuizeze rațional Revelația; iar prin acest efort raționalist e vizată o elucidare a tainelor Revelației, urmărindu-se crearea unor simetrii artificiale.",
+       "Pierre Abélard, 1079–1142: a dominat gândirea primei jumătăți a secolului al XII-lea. Personalitate puternică, cu o inteligență sclipitoare, dificil și impulsiv ca temperament, fascinând și seducând deopotrivă auditoriul. Discipolii s-au atașat de el, urmându-l peste tot, iar în viața lui particulară rămâne celebră relația pasională cu Héloise.",
+       "Formarea și cariera: descindea dintr-o familie nobilă, a studiat la Chartres și Paris, predând apoi dialectica și teologia la Melun, Corbeil și Paris, cu un succes impresionant, ceea ce i-a adus atât faimă, cât și invidii dușmănoase.",
+       "Poziția lui în disputa universaliilor: criticând deopotrivă nominalismul exclusivist al lui Roscelin și realismul exagerat al lui Guillaume de Champeaux, susține o variantă a nominalismului, afirmând că universalul nu e o realitate, dar nici un simplu nume, ci un discurs; limbajul alcătuit din cuvinte convenționale exprimă conceptul.",
+       "Inversarea pe care o face: în relația dintre autoritate și rațiune prevalează rațiunea; el inversează expresia profesorului său de teologie, Anselm de Canterbury, din credo ut intelligam în intelligo ut credam.",
+       "Ce susține în Dialectica: adevărata știință e logica, iar cunoașterea autentică trebuie să fie exprimată printr-un discurs rațional, supus exigențelor logicii formale.",
+       "Lucrarea cu rol hotărâtor în metodologia scolastică, Sic et non, adică Pentru și contra: cuprinde o felurime de texte grupate în ceea ce presupune o contradicție aparentă; alăturarea contradicțiilor și accentuarea lor în chip voit urma să stimuleze cititorul în găsirea și demonstrarea soluției corecte.",
+       "Ce stă la baza metodologiei scolastice: acest mod de cercetare prin prezentarea a două teze ireconciliabile asupra aceleiași probleme, prin punerea de întrebări, cultivându-se sistematic îndoiala pentru a ajunge la adevăr prin rațiune.",
+       "Elementul ezoteric la Abélard: folosește din tradiția antică și aspecte ale unei gândiri ezoterice specifice lui Hermes Trismegistul. De pildă, când arată că Treimea a fost anticipată în Antichitate prin triada Dumnezeu-nous-sufletul lumii, se inspiră din platonism și din gândirea ocultă a lui Hermes.",
+       "Ce nu face cu filosofia: recunoscând valoarea demonstrativă a filosofiei în sine, nu o înțelege ca un instrument apologetic pus în slujirea adevărurilor de credință, ci e mai degrabă încrezător precum anticii în philosophia perennis.",
+       "Ce urmărește de fapt: socotit el însuși continuator al lui Socrate, Platon și Aristotel, nu are de gând neapărat să structureze o filosofie creștină, ci își concentrează efortul spre eliberarea filosofiei față de autoritatea teologiei.",
+       "Cât de departe merge: e încrezător în știința sacră a Antichității care determină un mod filosofic de a fi, și aproape că arată echivalența dintre modul de viață al filosofilor păgâni și experiența celor angajați pe calea credinței creștine.",
+       "Textul care o spune: modul de viață al filosofilor păgâni, ca și învățăturile lor, exprimă foarte puternic, într-adevăr, perfecțiunea evanghelică și apostolică; ele nu diferă de religia creștină cu nimic sau doar cu foarte puțin.",
+       "Ce pune în mișcare: nu credea doar în putința investigării adevărurilor de credință prin dialectică, ci și în argumentarea și dovedirea acestor adevăruri prin argumente raționale. Rațiunea autonomă detașată de autoritatea experienței eclesiale devine temei al teologhisirii.",
+       "Ce se naște de aici: bazele unei apologetici scolastice structurate prin argumente raționale pentru demonstrarea adevărurilor de credință, inclusiv pentru dovedirea existenței lui Dumnezeu, având ca temei rațiunea autonomă dezrădăcinată din experiența harului ca putere de viață dumnezeiască în Tradiția Bisericii.",
+       "Cum se raportează la Tradiție: nu contestă de-a dreptul legitimitatea și autoritatea ei, însă socotește că printr-o tâlcuire precară a ei sunt generate contradicții interne, pe care le arată în Sic et non, și susține că prin dialectică, folosindu-se rațiunea, e salvată autoritatea Tradiției, depășindu-se contradicțiile ei interne.",
+       "Cum își îndreptățește metoda: îndrăzneala lui de a folosi dialectica e fără precedent, invocându-L în sprijinul metodei sale chiar pe Domnul Hristos, Care punea întrebări preoților templului.",
+       "Unde ajunge: pentru Abélard teologia e redusă la dialectică, întrucât adevărurile de credință pot fi înțelese de intelect și explicitate prin rațiunea analitică, prin concepte și demonstrații.",
+       "Ce arată în Logica ingredientibus: că logica e atât un instrument al filosofiei, cât și o știință distinctă care poate identifica și investiga adevăruri independent de Revelație; și că logica asumată ca știință determină o metodă de studiu valabilă în toate domeniile. E vorba de o știință a discursului în care arta de a face argumente și demonstrații se îmbină cu atenția predilectă pentru un discurs care să fascineze intelectual.",
+       "Albert cel Mare, 1206–1280, supranumit Magnus de contemporani: a impresionat prin cultura lui enciclopedică. A studiat la Bologna, Padova, Köln și Paris, a intrat în ordinul dominican și a predat la Paris, Köln, Freiburg, Regensburg, Strasbourg. A scris un număr mare de opere de teologie, filosofie morală, logică și filosofia naturii.",
+       "Ce loc are: o însemnătate considerabilă în dezvoltarea învățământului scolastic, fiind citat de numeroși autori scolastici alături de Aristotel, Avicenna și Averroes.",
+       "Teza lui: e cel care a afirmat cu îndrăzneală și în chip constant puterea deplină a rațiunii în cunoaștere și faptul că filosofia trebuie să aibă o identitate de sine stătătoare față de teologie, nemairămânând doar o ancilla theologiae. E primul gânditor al Evului Mediu care a susținut cu tărie că filosofia trebuie să se emancipeze de sub tutela teologiei.",
+       "Latura ocultă: dialectica, asumată ca știință a științelor și artă a artelor, a fost promovată cu măiestrie de el, manifestând o magie a seducției prin rațiune; rațiunea era folosită inclusiv pentru a formula unele experiențe de tip magic, iar manualul observă că denumirea de Magnus amintește de apelativul Trismegistul dat lui Hermes pentru abilitățile sale în plan ocult și ezoteric.",
+       "Ce dorea: să citească tot ce era la îndemână în vremea sa, precum era interesat să citească în cartea naturii, cercetând cu atenție fenomenele lumii; iar spiritul lui enciclopedic l-a dus la încercarea de unificare a tuturor cunoștințelor, dincolo de domeniile specifice.",
+       "Pe cine a înrâurit: dezvoltă o magie a rațiunii, înrâurind apariția misticii speculative, adică Meister Eckhart și Jacob Böhme. Amprenta neoplatonică păgână e vădită în mistica Unului, iar el crede într-o spiritualizare progresivă prin care poate reuni totul într-o mistică speculativă, care e expresia unei abordări în spirit gnostic.",
+       "Cum o numește Ghislain Lafont: e vorba de o raționalitate înglobantă, în măsura în care spiritul omenesc e în chip esențial apt să facă acest parcurs. Acest model de raționalitate înglobantă l-am întâlnit încă de la începutul Evului Mediu timpuriu, odată cu opera lui Eriugena; el e atotprezent la Albert, preocupat să adune orice disciplină și orice element al realului în ceea ce am putea numi o alchimie spirituală totală.",
+       "Toma de Aquino, 1225–1274, supranumit prințul filosofiei scolastice: promovează un sistem conceptual bine articulat și unitar, cu înrâurirea cea mai mare în teologia scolastică și cu un impact considerabil până astăzi. A fost fiul contelui Landolfo din Aquino, nobil german la curtea împăratului Frederic al II-lea, cu un temperament echilibrat, foarte tenace și cu spirit metodic.",
+       "Cele două lucrări de temelie: Summa contra gentiles e o apologetică rațională elaborată la cererea superiorului general al Ordinului dominicanilor, în care e folosită exclusiv rațiunea în vederea convertirii musulmanilor din Spania la creștinism. Summa theologiae e un monumental tratat de teologie, însumând 630 de probleme abordate în peste 10.000 de întrebări.",
+       "Împărțirea lui: lumea naturală poate fi cunoscută prin simțuri și rațiune, pe când lumea supranaturală cere credința. Face deosebirea dintre esență și existență în cazul lucrurilor create, pe când la Dumnezeu esența e unificată cu existența.",
+       "Cele cinci facultăți ale sufletului, după el: vegetativă, senzitivă, apetitivă, locomotoare și intelectuală. Intelectul e cea mai nobilă facultate a sufletului, iar înțelepciunea e văzută ca cea mai înaltă dintre virtuți, dând fericirea adevărată.",
+       "Ce produce tehnica rațiunii discursive, deși logica era socotită știința cea mai înaltă și a generat o metodologie riguroasă: pe de o parte ariditate, formalism și lipsă de originalitate și de intuiție, iar pe de altă parte se amestecă cu un filon de tip păgân din Antichitate.",
+       "Pilda acelui amestec: averroismul latin, ilustrat prin Siger de Brabant și Boethius din Dacia, Dacia fiind denumirea Danemarcei din acea perioadă. Manualul precizează că acest sincretism bizar dintre logică și magie, dintre rațiune și păgânism, rămâne o ipoteză care trebuie cercetată mai adânc.",
+       "Ce spune istoricul D. Knowles: e sigur că în cazul averroismului latin s-a profesat un aristotelicism integral și că a existat un aport considerabil al gândirii naturaliste și cvasipăgâne atât la profesori, cât și la studenți. Mai ales tâlcuirea tomistă a psihologiei aristoteliene era socotită riscantă din punctul de vedere al învățăturii creștine, iar când în 1277 Tempier a osândit mai multe propoziții aristotelice, câteva dintre ele au fost imputate lui Toma de Aquino.",
+       "Ce îl deosebește pe Toma de alți scolastici: e atent să nu reducă gândirea sa la o filosofie autonomă față de Revelație. Cultivând cu o dăruire excepțională vocațiile ordinului dominican, izbutește o sinteză strălucită între contemplația specifică monahismului și activitatea din învățământ, și a dovedit o adevărată harismă de profesor.",
+       "Ce îl preocupă: unitatea științei sacre. Deși există o felurime apreciabilă în studiul lui Dumnezeu și al creației, el caută perspectiva unitară a științei divine, iar filosofia e folosită în măsura în care e folositoare prezentării și explicitării perspectivei teologice.",
+       "Ierarhia științelor la el: orice știință e subordonată celei din care își ia principiile. Teologia e în vârf, dar există o cunoaștere superioară teologiei, care e rezervată vederii fericite.",
+       "Raportul dintre rațiune și credință: rațiunea înaintează în cunoaștere sub călăuzirea credinței și poate adânci adevăruri ale Revelației, chiar pe cele mai presus de rațiune, fără a face apel neapărat la autoritatea credinței.",
+       "Precizarea care contează: deși există o dinamică și o întrepătrundere între rațiune și credință, în actul cunoașterii nu se poate vorbi de o coexistență simultană a lor. Toma arată că un lucru care a fost demonstrat rațional nu mai cere credința; ea e implicată doar când rațiunea se dovedește neputincioasă în fața realității supuse cunoașterii.",
+       "Ce spune Etienne Gilson despre tomism ca filosofie: filosofia tomistă e un ansamblu de adevăruri riguros demonstrabile, și ea se poate justifica în chip exact ca filosofie numai prin rațiune. Când Sfântul Toma vorbește ca filosof, sunt avute în vedere doar demonstrațiile lui, iar între teologie, care-și situează principiile în articolele de credință, și filosofie, care cere doar rațiunii ceea ce ne poate face cunoscut despre Dumnezeu, există o deosebire de gen.",
+       "Cum numește Toma teologia: doctrină sfântă, și arată că e o știință care-L are ca Subiect pe Dumnezeu. În ea e folosită rațiunea, dar nu pentru dovedirea adevărurilor primite prin credință, întrucât aceasta ar contribui la scăderea meritului credinței.",
+       "Cum se termină receptarea lui în Apus: trecut în rândul sfinților în 1323; la Conciliul din Trento, 1545–1563, Summa theologiae a fost depusă pe altarul catedralei din acel oraș alături de Sfânta Scriptură; în 1879 și 1921, opera lui e declarată de Vatican filosofia oficială a Bisericii Romano-catolice.",
+       "Cele două documente: în 1879, în enciclica Aeterni Patris, papa Leon al XIII-lea proclamă perenitatea tomismului și îi îndeamnă pe filosofii catolici să se inspire din gândirea lui Toma; iar în 1963, papa Pius al VI-lea afirmă că învățătura tomistă nu e o comoară doar a ordinului dominican și nici măcar doar a Bisericii Romano-catolice, ci a întregii lumi.",
+       "Ce prejudicii aduce abordarea supraetajată a filosofiei și a credinței, adoptată oficial la Conciliul I Vatican sub înrâurirea gândirii tomiste: atingeri la ce înseamnă experiența vie a credinței Evangheliei.",
+       "Ce arată Colin Brown: când o filosofie are o intruziune consistentă în explicitarea adevărului de credință, un prim prejudiciu e amestecul derutant care rezultă din combinarea unor elemente din tradiții diferite. În cazul lui Toma, elementele de identitate creștină sunt mai lesne de recunoscut, dar la alți scolastici reformularea credinței creștine după tiparele unei filosofii păgâne deformează creștinismul, făcându-l să nu mai semene cu cel al Noului Testament.",
+       "Avertizarea pe care manualul o dă împotriva criticii facile: o evaluare critică a gândirii scolastice din perspectiva tradiției eclesiale nu înseamnă nici refuz fără discernământ al tuturor realizărilor scolastice, nici excluderea rațiunii și a reflecției critice privind actul credinței.",
+       "Ce nu se susține: însușirea abordărilor și achizițiilor acestei epoci, cu formele ei de înțelegere și exprimare a adevărului de credință, din pricina raportului dezechilibrat dintre credință și rațiune, a încrederii în puterile judecăților omenești în fața tainelor dumnezeiești, și a accentului pe eforturile omului care poate urca spre Dumnezeu, în dauna înțelegerii lui Dumnezeu ca prezență personală, iubitoare, Care Se dăruiește omului înduhovnicit.",
+       "Dar nici celălalt extrem: o insuficientă cercetare a contextului și a implicațiilor gândirii scolastice poate duce la un pietism autosuficient, în care rațiunea și exersarea ei în reflecția teologică ar putea fi înțelese drept piedici în trăirea autentică a tainelor teologice.",
+       "De ce și aceasta e greșită: e reducționistă, facilă și comodă prin implicațiile ei, întrucât întărește clișee într-o manieră simplificatoare, încurajând o gândire lipsită de nuanțe, nepotrivită cercetării teologice. Mai mult, se poate ajunge la o ipocrizie atunci când, în numele vieții duhovnicești, scolastica e osândită în bloc, fără nuanțe, fără luciditate, fără informații privind contextul și specificul ei.",
+       "Criteriul pe care manualul îl pune: e riscantă o critică reducționistă și superficială, lipsită de echivalența jertfei în planul vieții efective în raport cu ceea ce se critică. Nu se poate forma o convingere veridică în dezbatere atâta timp cât nu e asumat și trăit ceea ce e afirmat drept convingere; nu se poate împlini mărturisirea adevărului excluzând spiritul de jertfă, deoarece măsura vieții autentice e dată de starea de jertfă.",
+       "O observație despre vremea noastră: într-o societate în care devine tot mai greu să parcurgi atent un text și să dezvolți o reflecție critică respectând exigențele logicii formale, într-o lume în care lipsa preciziei și cultivarea sincretismului devin ceva obișnuit, exercițiul scolastic de a parcurge și a comenta câteva pagini din lucrările unor redutabili scolastici pare să devină o probă greu de trecut.",
+       "Cum e prezentat distorsionat Evul Mediu, din considerente ideologice: ca dominat de Inchiziție, de ruguri pe care sunt arși eroii unei științe eliberatoare, osândiți de o Biserică obscurantistă, de vrăjitorie, ciumă, ca un stadiu rudimentar al civilizației. O cercetare atentă și onestă, eliberată de chingile unui anumit tip de corectitudine politică, va arăta însă că lucrurile nu au stat astfel.",
+       "Cine a eliberat filosofia medievală de prejudecăți: Victor Cousin, Maurice De Wulf, Martin Grabmann, Etienne Gilson, Paul Vignaux și Jacques Maritain. Iar manualul precizează că, în principal, critica ideologizată a filosofiei medievale se dezvoltă în spațiul francez, sub înrâurirea ideologiei Revoluției franceze.",
+       "Teza lui Gilson: tocmai îndepărtarea de filonul identității creștine a contribuit la mortificarea gândirii scolastice, iar în momentul în care aceasta a devenit o polemică sterilă între raționalisme formalizate excesiv și lipsite de dimensiunea filosofiei sapiențiale, s-a ajuns la dezintegrarea ei. Diluarea ori renegarea aspectului creștin îngăduie destructurarea eșafodajului scolastic.",
+       "O precizare a lui Gilson care privește de-a dreptul apologetica: dacă filosofia e redusă la un caracter pur instrumental, menit să înlesnească primirea și asimilarea învățăturilor de credință, ea e prefăcută în apologetică.",
+       "Poziția lui Adolf von Harnack: a contribuit la răspândirea tezei că nu există filosofie creștină, susținând că în creștinismul primar nu era dezvoltată niciun fel de speculație filosofică, și acuzându-i chiar pe Părinți de elenizarea creștinismului.",
+       "Deosebirea pe care manualul o face aici: una e asimilarea creștinismului cu filosofia, oricare ar fi ea, evident o poziție falsă, și altceva e respingerea oricărui aspect speculativ dinăuntrul trăirii credinței creștine.",
+       "Ce arată Gilson despre creativitatea gândirii medievale: plecând de la preluarea textelor filosofiei antice, ajunge la o nouă tâlcuire a ei, valorificând teologia creștină. Identitatea creștină produce o infidelitate față de filosofia antică, dar care se dovedește creatoare în gândirea scolastică.",
+       "Poziția lui Vignaux, succesorul lui Gilson: recunoaște rolul creștinismului în dezvoltarea gândirii medievale, dar arată că denumirea de filosofie creștină susținută de Gilson e una nefilosofică.",
+       "Poziția lui Alain de Libera, care se distanțează de maestrul său Vignaux: arată continuitatea în Evul Mediu a modului de viață ancorat în filosofia antică și înrâurirea hotărâtoare a gândirii arabo-musulmane în impunerea aristotelicismului etic drept alternativă de ansamblu la reprezentarea creștină a relației dintre rațiune și credință.",
+       "Teza lui, opusă lui Gilson: originalitatea filosofiei medievale constă nu în transformarea filosofiei antice prin tâlcuire creștină, ci în faptul că îngăduie continuitatea filosofiei antice și a moștenirii păgâne într-un chip deosebit de forma efectivă întrupată în Antichitate. Contextul gândirii scolastice e, pentru el, creuzetul catalizator al reînvierilor tradițiilor din Antichitatea păgână.",
+       "Ce presupune averroismul latin, după el: nu doar un mod deosebit de gândire față de creștinism, ci și un mod de viață distinct, unul prin care idealul filosofiei și înțelepciunii antice reapare și se afirmă înăuntrul creștinismului.",
+       "Ce a produs osândirea lui Tempier din 1277: osândirea tezelor specifice averroismului latin, profesat în Facultatea de Artă a Universității din Paris, favorizează răspândirea acestuia în afara spațiului universitar. De Libera analizează efectele deprofesionalizării filosofiei, ale ieșirii ei din spațiul academic în planul mai larg al cetății, cu un rol însemnat în configurarea profilului intelectualului medieval, care se emancipează prin modul său de viață de reperele afirmate de Biserică; și îi identifică pe Dante și Meister Eckhart ca exponenți ai acestui tip."
+      ],
+      "extra": [
+       "Paginile din manual: 245–260.",
+       "Cele trei întrebări de la finalul capitolului: legătura dintre stilul gotic și gândirea scolastică; influențele tradiției păgâne în scolastică; și aspectele pozitive ale gândirii scolastice și medievale în contextul mentalității de astăzi.",
+       "Pentru a treia întrebare, cheia e în avertizarea manualului: osândirea în bloc a scolasticii e la fel de reducționistă ca însușirea ei necritică, iar criteriul e că o critică fără echivalența jertfei în planul vieții efective nu e o critică, fiindcă măsura vieții autentice e dată de starea de jertfă."
+      ],
+      "termeni": [
+       [
+        "vremea catedralelor",
+        "Numele dat de Georges Duby secolelor XII–XIII."
+       ],
+       [
+        "Sic et non",
+        "Lucrarea lui Abélard care alătură voit contradicții, la baza metodologiei scolastice."
+       ],
+       [
+        "intelligo ut credam",
+        "Inversarea lui Abélard: înțeleg ca să cred, în locul lui credo ut intelligam."
+       ],
+       [
+        "ancilla theologiae",
+        "Slujnică a teologiei; statutul filosofiei pe care Albert cel Mare îl respinge."
+       ],
+       [
+        "philosophia perennis",
+        "Filosofia veșnică; încrederea anticilor în care Abélard se înscrie."
+       ],
+       [
+        "averroism latin",
+        "Aristotelicismul integral al lui Siger de Brabant și Boethius din Dacia, osândit de Tempier în 1277."
+       ],
+       [
+        "modus operandi",
+        "Modul de a fi direcționat de teologia scolastică, din care vine un mod de a face; teza lui Panofsky."
+       ],
+       [
+        "geometria epurelor",
+        "Proiectarea liniilor în diferite planuri, din Tratatul lui Robert Grosseteste."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care e legătura dintre stilul gotic și gândirea scolastică?",
+        "Panofsky nu vorbește de doctrine care au înrâurit arhitectura, ci de un modus operandi, un mod de a fi direcționat de teologia scolastică, din care vine un mod de a face: felul analitic de a aborda Revelația și obsesia de a-L demonstra pe Dumnezeu duc la împărțirea pe capitole, la ordonarea după un plan logic și la crearea unor simetrii artificiale. Iar stilul gotic, artă a verticalității și a ascensiunii, exprimă asaltul omului de cucerire a cerului, prefăcând slava tainică a luminii necreate în glorie văzută prin monumentalitatea luminii create."
+       ],
+       [
+        "Care sunt pozițiile lui Abélard, Albert cel Mare și Toma de Aquino?",
+        "Abélard inversează credo ut intelligam în intelligo ut credam, susține că adevărata știință e logica, reduce teologia la dialectică și urmărește eliberarea filosofiei de autoritatea teologiei, afirmând chiar că modul de viață al filosofilor păgâni nu diferă de religia creștină cu nimic sau doar cu foarte puțin. Albert cel Mare e primul care susține cu tărie că filosofia trebuie să se emancipeze de sub tutela teologiei, nemaifiind ancilla theologiae. Toma e atent să nu reducă gândirea la o filosofie autonomă față de Revelație, pune teologia în vârful științelor și arată că rațiunea înaintează sub călăuzirea credinței, dar și că un lucru demonstrat rațional nu mai cere credința."
+       ],
+       [
+        "Ce influențe păgâne se văd în scolastică?",
+        "La Abélard, gândirea ezoterică a lui Hermes Trismegistul, de pildă când anticipează Treimea prin triada Dumnezeu-nous-sufletul lumii, și încrederea în philosophia perennis. La Albert cel Mare, folosirea rațiunii pentru experiențe de tip magic, amprenta neoplatonică în mistica Unului, și o raționalitate înglobantă pe care Lafont o numește alchimie spirituală totală; prin el apare mistica speculativă a lui Meister Eckhart și Jacob Böhme. Și averroismul latin al lui Siger de Brabant și Boethius din Dacia, cu aport considerabil al gândirii naturaliste și cvasipăgâne, osândit de Tempier în 1277."
+       ],
+       [
+        "De ce o critică reducționistă a scolasticii e greșită?",
+        "Fiindcă duce la un pietism autosuficient, în care rațiunea și reflecția teologică ar fi piedici în trăirea tainelor, poziție la fel de reducționistă și comodă, care întărește clișee și încurajează o gândire fără nuanțe; iar osândirea în bloc, fără luciditate și fără informații despre context, ajunge la ipocrizie. Criteriul manualului: e riscantă o critică lipsită de echivalența jertfei în planul vieții efective față de ceea ce se critică, fiindcă măsura vieții autentice e dată de starea de jertfă."
+       ]
+      ],
+      "test": [
+       [
+        "Originea stilului gotic se află la:",
+        [
+         "Abélard",
+         "abatele Suger de la Saint-Denis",
+         "Robert Grosseteste"
+        ],
+        1
+       ],
+       [
+        "Abélard inversează formula lui Anselm în:",
+        [
+         "credo ut intelligam",
+         "intelligo ut credam",
+         "fides quaerens intellectum"
+        ],
+        1
+       ],
+       [
+        "Primul care a susținut că filosofia trebuie să se emancipeze de teologie este:",
+        [
+         "Abélard",
+         "Albert cel Mare",
+         "Toma de Aquino"
+        ],
+        1
+       ],
+       [
+        "Summa contra gentiles a fost scrisă pentru:",
+        [
+         "studenții de la Paris",
+         "convertirea musulmanilor din Spania",
+         "osândirea averroismului"
+        ],
+        1
+       ],
+       [
+        "Averroismul latin a fost osândit de Tempier în:",
+        [
+         "1227",
+         "1277",
+         "1323"
+        ],
+        1
+       ],
+       [
+        "Teza lui Panofsky privește:",
+        [
+         "doctrine care au înrâurit arhitectura",
+         "un modus operandi care generează un mod de a face",
+         "o simplă coincidență de epocă"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "23. Critica argumentelor raționale pentru dovedirea existenței lui Dumnezeu",
+      "intro": "Teza cea mai tare a capitolului nu e despre argumente, ci despre originea scolasticii: drama intelectuală a Occidentului nu s-a născut din întâlnirea credinței creștine cu rațiunea greco-latină, ci din interiorizarea contradicțiilor raționalismului religios arab. Forma culturală numită scolastică, spune Alain de Libera, a fost împrumutată de la arabi. Iar de aici manualul trage o observație care schimbă felul în care citești toată partea a treia: originea raționalității socotite atu emblematic al Occidentului se află într-un alt model decât cel occidental.",
+      "retine": "Contradicția pe care o implică aceste argumente constă în faptul că ele își propun să dovedească existența lui Dumnezeu pe baza absenței Sale din creație. Am putea spune că unul dintre păcatele gândirii scolastice constă în confuzia pe care o face între transcendența lui Dumnezeu și absența Sa din creația văzută, după cuvântul Pr. Dumitru Popescu.",
+      "ob": [
+       "să arăți legătura dintre filosofia și științele arabe și gândirea scolastică",
+       "să arăți ce transformări a suferit teologia studiată în universități și care e metoda scolastică",
+       "să critici cele patru argumente raționale din perspectiva apologeticii eclesiale",
+       "să dai deosebirea dintre apologetica scolastică și cea eclesială"
+      ],
+      "puncte": [
+       "De unde vin universitățile: apariția lor e legată de dezvoltarea orașelor, iar, cum spunea istoricul Roberto Lopez, orașul medieval era o stare de spirit. Intensificarea interacțiunilor omenești, a relațiilor comerciale și efervescența mediului urban au alcătuit cadrul de dezvoltare al învățământului.",
+       "Cum se numeau la început: la sfârșitul secolului al XII-lea, școlile erau numite studium generale, vizând deopotrivă un statut superior și un învățământ enciclopedic. Dezvoltându-se în tendința generală de coagulare a meseriilor, s-au grupat în corporații, iar pentru corporația școlilor a fost luat termenul de universitate, care apare întâi la Paris în 1221.",
+       "Cele două modele, după Jacques Le Goff: modelul parizian, în care universitatea cuprinde atât profesorii, cât și studenții; și modelul bolognez, unde, juridic, universitatea era alcătuită doar din studenți. În modernitate și astăzi s-a transmis modelul parizian.",
+       "Momentul de dispută: osândirea din 1270 și 1277 de către episcopul Parisului, Etienne Tempier, a unor învățături promovate de profesorii universitari, anume afirmații în care filosofia lui Aristotel, tâlcuită prin învățatul arab Averroes, duce la teoria dublului adevăr: adevărul credinței, specific Revelației, și adevărul rațiunii, care poate fi predat chiar dacă e potrivnic adevărului credinței.",
+       "Cine rămâne figura marcantă: Aristotel, mai ales la Paris, încât se poate spune că și gândirea scolastică e structurată de tâlcuirea în cheie creștină a filosofiei lui. Logica lui a fost tradusă mai devreme, însă traducerea în latină din arabă a lucrărilor de metafizică, etică și politică se face în secolele XII–XIII.",
+       "Cum s-a lucrat la traduceri: după recucerirea Spaniei de creștini, s-au format echipe de traducători creștini, evrei convertiți și arabi. Activitatea a început la Vich, Barcelona și Segovia, iar în secolul al XII-lea s-a concentrat la Toledo, unde arhiepiscopul Raymond și arhidiaconul său Dominicus Gundissalinus, un evreu convertit, s-au ostenit să-i implice pe evrei și arabi în traducerea textelor în latină.",
+       "Celelalte centre: începând cu 1130, Palermo devine un centru de traduceri, urmat de Veneția, Roma, Pisa. E tradusă o mulțime de opere din domeniul științelor naturale, logicii, filosofiei și retoricii.",
+       "Momentul Organon: în anii 1125–1150 e tradus, prin arabi, tratatul de logică Organon al lui Aristotel.",
+       "Cele două perioade ale logicii medievale: logica veche, logica vetus, care cuprinde tradiția de la Boethius, circa 480–525, până la Abélard, 1079–1142; și noua logică, logica nova, de la a doua jumătate a secolului al XII-lea până la Renaștere.",
+       "Ce reflectă diviziunea: mai întâi accesul la textele despre logică scrise în Antichitate. Înainte de Abélard, logicienii medievali cunoșteau mai ales Categorii și Despre interpretare ale lui Aristotel și introducerea lui Porfir la Categorii.",
+       "Ce a adus traducerea Organonului: culegerea scrierilor despre logică ale lui Aristotel, care cuprinde, pe lângă cele pomenite, Analitica primă, Analitica secundă, Topica și Respingerile sofistice, pune în circulație largă teoria silogismului, dezvoltată în Analitica primă.",
+       "Schimbarea de statut a logicii, care e cheia capitolului: după felul în care a fost folosită, logica tradițională era în strânsă legătură cu realitatea pe care o exprima; principiul identității și cel al terțului exclus erau privite drept principii care arată însușirile realității. În Organonul lui Aristotel situația se schimbă: logica se distanțează întrucâtva de realitate și, în ciuda unor legături cu ontologia, e plasată într-un plan lingvistic, căpătând statutul de disciplină autonomă.",
+       "Ce se traduce la sfârșitul secolului al XII-lea: marile opere de psihologie, fizică și metafizică ale lui Aristotel, plus o mulțime de enciclopedii și comentarii. Dominicus Gundissalinus și Ioannes din Spania, tot un evreu convertit, coordonează procesul și dau o versiune latină a enciclopediei lui Avicenna.",
+       "Cât de însemnat e textul lui Avicenna: textul tradus la Toledo e prima lucrare filosofică însemnată în limba latină folosită în Occident, iar gândirea scolastică a secolului al XIII-lea are drept cauză și faptul că, în secolul precedent, lucrarea lui Avicenna fusese valorificată în plan filosofic.",
+       "Scrisorile lui Manfred Lancia: fiul împăratului Frederic, cel care a încurajat traducerea și achiziționarea cărților la Neapole, redactează Scrisori către Universitatea din Paris, prin care insistă asupra necesității preluării și valorificării culturii și științelor arabe.",
+       "Teza lui Alain de Libera: tensiunea dintre filosofie și teologie, dintre rațiune și credință nu apare în Occident întâi în gândirea scolastică, ci în gândirea arabă, unde are loc întâlnirea dintre monoteismul religios și filosofia antică tâlcuită de gânditorii arabi.",
+       "Ce urmează din ea: spiritul științific și scolastic al Occidentului derivă din felurimea științelor arabe, din tâlcuirile filosofice ale învățaților arabi care cunoșteau moștenirea filosofiei antice. Deci originea gândirii și raționalității de tip scolastic, socotite atuuri emblematice ale Occidentului, se află într-un alt model decât cel occidental, anume lumea arabo-musulmană.",
+       "Textul lui, care trebuie reținut: dacă problema raportului dintre filosofie și religie și-a găsit cea dintâi expresie în lumea arabo-musulmană, modelul crizei sau al dramei scolastice folosit pentru a gândi specificitatea Evului Mediu latin se dovedește în realitate un model de import. În lumea musulmană s-a efectuat cea dintâi confruntare dintre elenism și monoteism sau, cum se mai spune, dintre rațiune și credință.",
+       "Cum se încheie: drama intelectuală a Occidentului nu s-a născut din întâlnirea credinței creștine cu rațiunea greco-latină, ci din interiorizarea contradicțiilor raționalismului religios arab, din soluțiile date de gânditorii din Islam la problema relațiilor dintre filosofia elenistă și religia musulmană. Altfel spus, forma culturală numită scolastică, substantivul, iar nu formalismul rațiunii scolastice, epitetul, a fost împrumutată de la arabi.",
+       "Imaginea pe care de Libera o folosește: o cruciadă a rațiunii folosită în sens politic și misionar. Dacă există o confruntare militară între creștini și musulmani, se poate vorbi și de o confruntare în plan intelectual, atâta timp cât cultura și științele arabe joacă rolul calului troian, fiind dușmanul dinăuntrul universității.",
+       "Paradoxul pe care manualul îl formulează: musulmanul asimilat cu păgânul, receptat ca inamic exterior al Occidentului, lucrează, în perioada scolastică, din interior, modelând și structurând gândirea occidentală prin înrâurirea intelectuală din universități.",
+       "Raymundus Lullus, el însuși creștin arab: încearcă o misiune pe terenul rațiunii, în contextul interferenței credinței creștine cu religia islamică. Arta lui e o expresie a rațiunii naturale, el fiind convins că logica acestei rațiuni e revelată de Dumnezeu.",
+       "Momentul 1255: lucrările lui Aristotel intră oficial în universitatea din Paris, iar studierea lor împreună cu cercetarea filosofiei lui Averroes preface teologia, afirmată în perioada patristică drept experiență de viață înrădăcinată în Tradiția Bisericii, în știință dialectică.",
+       "Ce se substituie atunci: tradiția creștină occidentală inspirată de Fericitul Augustin e înlocuită de un sistem aristotelician pecetluit de tâlcuirile averroiste.",
+       "Ce se naște din emanciparea rațiunii: o conștiință de sine a rațiunii autonome, distinctă de autoritatea Tradiției eclesiale. Profesorul scolastic se deosebește de magistrul Tradiției, dezvoltându-și o conștiință profesională distinctă și autonomă față de puterea de viață a Tradiției și de autoritatea instituțiilor eclesiastice.",
+       "Precizarea lui de Libera despre dublul adevăr: când profesorul parizian Boethius din Dacia a fost socotit reprezentant al teoriei dublului adevăr, el pleda de fapt pentru unicitatea adevărului, exprimat într-un chip relativ atât de teologie, cât și de filosofie, amândouă având competențe specifice. Mai degrabă episcopul Tempier, în osândirile din 1277, întemeiază și teoretizează premisele dublului adevăr, folosind ca pretext textele filosofilor socotiți averroiști.",
+       "Ce e de fapt în joc: nu două adevăruri, unul teologic și altul filosofic, ci un alt adevăr, distinct de Adevărul mărturisit de credința Bisericii.",
+       "Ce arată nevoia de filosofie: nu doar dorința ca ea să fie valorificată în contextul credinței creștine, ci și putința unei alternative propuse ca mod de viață distinct de experiența duhovnicească și de viața eclesială.",
+       "Pilda lui Manfred, 1232–1266, regele Siciliei: recunoscând că filosofia renăscuse în mijlocul creștinismului intelectualizat promovat de Universitatea din Paris, trimite în 1260 o scrisoare-manifest către profesorii de arte, pe care îi numește sugestiv filosofi, anunțându-i că le va trimite traduceri din greacă și arabă pentru răspândirea luminilor filosofiei. Le scrie că prin mijlocirea cuvântului sunt readuși la viață filosofii antici și gloria lor.",
+       "Cum era organizat învățământul: se predau disciplinele trivium-ului, adică gramatica, retorica și dialectica, și ale quadrivium-ului, adică aritmetica, geometria, astronomia și muzica. Acestea erau propedeutice, urmând apoi specializarea: dreptul și medicina, iar deasupra tuturor teologia.",
+       "Primele universități și privilegiile: prima a fost înființată la Bologna, cu privilegii acordate de Frederic Barbarossa din 1154. Magiștrii și studenții din Paris au primit privilegii din 1174 de la papa Celestin al III-lea, iar din 1200 de la regele Franței, Filip August.",
+       "Bula Parens scientiarum, dată de papa Grigore al IX-lea în 1231: face un elogiu al instituției universitare și al teologiei academice, care devine o știință. Manualul comentează: prin accentuarea reducționistă a teologiei ca știință, gândirea scolastică se înstrăinează de conștiința eclesială întemeiată în experiența de viață sfințitoare a Tradiției patristice.",
+       "Celelalte universități: la începutul secolului al XIII-lea se înființează cele din Oxford, Cambridge și Montpellier, apoi cele din Neapole, Salamanca, Lisabona. Universitățile au intensificat dimensiunea itinerantă a profesorilor și studenților, peregrinatio academica, iar succesul lor a fost garantat prin faptul că diplomele erau recunoscute dincolo de granițele politice. Cea mai prețuită era diploma în teologie.",
+       "Producția enciclopedică: Hugues de Saint Victor poate fi socotit cel care a inițiat-o; în Didascalion el amestecă informații profane cu cele religioase. În enciclopedii ca De philosophia mundi a lui Guillaume de Conches, 1090–1154, sau De naturis rerum a lui Alexander Neckam, 1157–1217, se constată o tot mai mare emancipare a gândirii scolastice de sub tutela eclesială.",
+       "De ce Anselm e socotit părintele scolasticii: fiindcă socotește dialectica disciplina de bază în adâncirea reflecției și cercetării teologice. El consacră formula fidens quaerens intellectum, credința caută înțelegerea, din capitolul I al Proslogionului.",
+       "Textul lui: eu încerc, Doamne, să mă cufund în tainele Tale, pentru că inteligența mea nu este pe măsura lor, dar doresc să înțeleg puțin din adevărul Tău, în care inima mea crede și pe care îl iubește. Nu încerc să înțeleg pentru a crede, ci cred pentru a Te putea înțelege.",
+       "Ce se întâmplă prin aceasta: credința e pusă în slujba înțelegerii, iar astfel se pun bazele unei gândiri prin care credința, detașată de plinătatea experienței eclesiale, e subordonată căutării unei înțelegeri explicitate prin categoriile rațiunii autonome.",
+       "Cei patru pași ai metodei scolastice: întâi se stabilesc ipotezele problemei, adesea construită artificial, având ca resort o simplă curiozitate intelectuală, iar formularea întrebării e cuprinsă în etapa quaestio; apoi aceasta era dezbătută între profesor și studenți, disputatio; iar la sfârșit profesorul propunea soluția, determinatio.",
+       "Cum se măsura prestigiul: în anumite momente erau organizate dezbateri în care profesorii răspundeau unor întrebări puse de studenți, iar prestigiul profesorului se realiza după capacitatea lui de a răspunde și de a argumenta răspunsul propus.",
+       "Ce se substituie prin această metodă: logica eclesială e înlocuită de exersarea logicii rațiunii autonome. Experiența eclesială a Adevărului, asumată ca criteriu emblematic pentru apologetica eclesială, e înlocuită de încrederea într-un adevăr propus și construit prin puterea raționamentelor.",
+       "Ce înseamnă triumful în dezbaterea scolastică: impunerea adevărului propus de cel care convinsese mai bine prin argumentație. Nu se are în vedere mărturisirea Adevărului eclesial, ci impunerea propriului adevăr, folosindu-se mijloacele dialecticii; iar convingerea împărtășită prin experiența Adevărului în viața Bisericii e înlocuită cu fascinația prin care scolasticul își cucerește publicul.",
+       "Instrumentele: Sentințele, Libri Quatuor Sententiarum, ale lui Petru Lombardul, folosite intens în perioada scolastică și devenite un fel de manual de referință pentru facultățile de teologie. Alain de Libera arată că prin abordarea comentariului se constată o eliberare progresivă a filosofiei de sub tutela Tradiției.",
+       "Unde își găsește punctul culminant gândirea scolastică: în tratatele numite summae. Summa întrupează gândirea exersată magistral, prin care e materializată într-o perspectivă cuprinzătoare și unitară o reflecție întemeiată pe rațiune.",
+       "Legătura cu Descartes: scolastica medievală și încrederea puternică în rațiune anticipează filosofia modernă întemeiată de Descartes, în care cugetarea se dezvoltă pornind de la îndoială, construindu-se o idee limpede asupra realității studiate.",
+       "Ce se întâmplă cu Adevărul: nu mai e nici certitudinea împărtășită în plinătatea eclesială, nici rezultatul unei căutări raționale care să se încheie cu certitudinea descoperirii, ci va avea ca motor îndoiala.",
+       "Deosebirea pe care manualul o trage din asta: apologetica eclesială, în care apologetul e un martor al Adevărului, e înlocuită cu apologetica scolastică, unde scolasticul devine un fel de avocat, prezentând adevărul ca rezultat al unei pledoarii structurate prin argumente raționale, și apoi ca destinație îndepărtată, cu putință de atins doar pe drumul lung și chinuitor al descoperirii Adevărului prin experiența îndoielii.",
+       "Ce spune Jacques Le Goff despre îndoiala lui Abélard: Abélard, cel mai mare precursor al scolasticilor în secolul al XII-lea, a subliniat o lecție de temelie primită de la Aristotel, anume că prima cheie a înțelepciunii e cercetarea continuă; Aristotel a spus că nu e nefolositor să ne îndoim de ceva, fiindcă cine se îndoiește e îmboldit să caute, iar cine caută află adevărul.",
+       "Unde duce: oricare ar fi obiectul discuției, demonstrația rațională are mai multă greutate decât autoritatea. Îndoiala lui Abélard, care va fi îndoiala scolasticilor, ocupă astfel un loc de prim rang în noile forme ale spiritului critic elaborate de greci și care, până în zilele noastre, definesc un spirit critic european pe care Gramsci, în secolul XX, l-a întrupat în persoana intelectualului critic.",
+       "Ce se credea despre rațiune: că prin folosința rațiunii se poate depăși experiența empirică, iar prin intelect se poate ajunge la intuiția raționalității dumnezeiești a lucrurilor, ajungându-se în cele din urmă la sapientia, știința adevărată.",
+       "Cum a fost înrâurită teologia scolastică de dreptul medieval: în acea gândire e valorificată rațiunea analogică; studiul dreptului și jurisprudența, ca domenii ale specialiștilor, generează tipare de gândire în care instrumentalizarea rațiunii analogice îngăduie folosirea unor cuvinte și concepte cu semnificații juridice în alte domenii, inclusiv în teologie.",
+       "Ce s-a atins prin asta: structura eclesială a rațiunii și locul ei în planul existenței omenești. Avem de-a face cu o rațiune înțeleasă drept instrument prin care pot fi analizate și demonstrate anumite lucruri, ceea ce înseamnă o diluare a dimensiunii iconice a rațiunii, a simbolismului ei religios, detașarea rațiunii de Arhetipul ei, Rațiunea supremă întrupată în Persoana lui Iisus Hristos.",
+       "Ce a produs: false premise în relația dintre rațiune și credință, ducând la false probleme, cercetate cu asiduitate și producând răspunsuri irelevante din punctul de vedere al Tradiției. Abordarea reducționistă a rațiunii a dat naștere unor contradicții artificiale, iar autonomizarea rațiunii și cultivarea predilectă a rațiunii discursive au prefăcut adevărul în concept.",
+       "Cum s-a denaturat conștiința apologetică: prin trecerea de la experiența eclesială a Adevărului la demonstrarea rațională a adevărului, redus de această dată la dimensiunile unui concept.",
+       "Ce face, prin contrast, apologetica Părinților: valorifică unitar credința și rațiunea articulate la experiența de viață a Bisericii, mărturisind comuniunea Sfintei Treimi și puterea de viață sfințitoare a Duhului, împărtășite în Trupul tainic al lui Hristos. Apologetica patristică, deopotrivă rațională, duhovnicească și eclesială, e mărturisitoare a Vieții în Duh și Adevăr, în timp ce apologetica scolastică propune mai degrabă un adevăr al credinței rezultat dintr-o argumentație rațională, indicând o credință rezonabilă, legitimată prin exercițiul rațiunii autonome.",
+       "Verdictul manualului: asimilarea de-a lungul timpului a apologeticii cu prezentarea, analizarea și contextualizarea argumentelor raționale pentru dovedirea existenței lui Dumnezeu a fost deopotrivă trădarea identității eclesiale a apologeticii și denaturarea reducționistă a rațiunii.",
+       "Contradicția de fond, în cuvântul Pr. Dumitru Popescu: contradicția pe care o implică aceste argumente constă în faptul că ele își propun să dovedească existența lui Dumnezeu pe baza absenței Sale din creație. Am putea spune că unul dintre păcatele gândirii scolastice constă în confuzia pe care o face între transcendența lui Dumnezeu și absența Sa din creația văzută.",
+       "Argumentul ontologic, ce îl deosebește: folosește metoda deductivă, încercând să dovedească existența lui Dumnezeu pornind de la ideea de Dumnezeu din mintea omului, pe când argumentele istoric, cosmologic și teleologic folosesc mintea inductiv, pornind de la realități ale lumii naturale.",
+       "Contextul lui: Anselm de Canterbury a avut un rol hotărâtor în promovarea lui, iar argumentația a fost dezvoltată în controversa cu călugărul Gaunilo de la mănăstirea Marmontier. La baza controversei stă celebra ceartă a universaliilor, privind relația dintre idei și lucruri.",
+       "Cele trei variante ale certei universaliilor: realismul extrem, după care ideile sunt anterioare lucrurilor, universalia ante res, de influență platonică; realismul moderat, după care ideile și lucrurile sunt intrinsec relaționate, universalia in rebus, de influență aristotelică; și nominalismul, după care ideile sunt simple abstracții deduse din lucruri, universalia post res.",
+       "De unde vin aceste controverse, după manual: s-au dezvoltat pornind de la neînțelegerea relației adânci de reciprocitate dintre Logos și raționalitatea lumii.",
+       "Critica lui Anselm: punea accentul pe experiența lăuntrică, pe o rațiune mai degrabă psihologizată, certitudinea existenței lui Dumnezeu fiind validată prin exercițiul speculativ al unei rațiuni dezlegate din relația ei ființială cu Logosul Hristos. Apriorismul lui subiectiv duce la o logică speculativă constrângătoare, iar experiența eclesială e trecută în plan secund, fiind redusă la metafizică, adică Dumnezeu e asociat cu o Idee.",
+       "Obiecția lui Gaunilo: existența reală nu poate fi dedusă din existența mintală, cu analogia legendarei insule Atlantida.",
+       "Ce spune manualul despre toată disputa: din perspectiva teologiei întemeiate eclesial e una artificială, întemeiată pe noțiunea de idee abstractă; taina persoanei și experiența harului trăite în viața Bisericii sunt abandonate în aceste dispute clădite prin raționamente abstracte și detașate de viață. Ideea apriorică de Dumnezeu din mintea omului e rezultatul unei gândiri autonome față de experiența eclesială.",
+       "Argumentul cosmologic: își propune să dovedească existența lui Dumnezeu pornind de la caracterul contingent al lumii, care postulează existența unei cauze absolute. Principiul cauzalității e valorificat în argumentare, Dumnezeu fiind identificat cu cauza absolută, necondiționată, iar principiul rațiunii suficiente afirmă că Dumnezeu e cauza supremă a lumii contingente.",
+       "De unde vine: e cunoscut din Antichitate, fiind prezent în diferite forme la Anaxagoras, Platon, Aristotel, Cicero, Seneca. Iar Scriptura și unii Părinți arată că prin lume, prin revelația naturală, se poate ajunge la Dumnezeu.",
+       "Cele trei legi pe care se întemeiază: legea cauzalității, care afirmă necesitatea unei cauze absolute; legea contingenței, care, pornind de la contingența lumii, afirmă necesitatea unei realități necondiționate, identificată drept cauza primă; și legea mișcării, care, sub înrâurirea filosofiei aristotelice, opune nemișcarea lui Dumnezeu mișcării lumii, Dumnezeu fiind identificat cu un motor care mișcă lumea, dar care e nemișcat în sine.",
+       "Critica lui: omite taina relației personale trăite în experiența de comuniune dintre Dumnezeu și om, și trimite la o legătură exterioară între Dumnezeu și lume. Reciprocitatea internă dintre Logos, rațiunea omenească și raționalitatea lumii nu e arătată prin el. În Răsărit autonomia lui e depășită printr-o viziune teonomă a cosmologiei, aflată în strânsă legătură cu Taina Bisericii.",
+       "Argumentul teleologic: se întemeiază pe legea finalității, existența lui Dumnezeu fiind dedusă din ordinea, finalitatea și armonia din lume. Critica: în această manieră, adevărul de credință se sprijină doar pe constatările făcute în planul lumii sensibile, iar Hristos nu e asumat ca Logos Creator și Proniator al lumii, propunându-se o ordine și o finalitate centrate pe o gândire autonomă și structurate înăuntrul unei realități imanente.",
+       "Ce mărturisește, în schimb, teologia ortodoxă: atât Arhetipul, cât și Telosul întregii creații e Iisus Hristos, Dumnezeu-Omul; toate sunt și se împlinesc prin El, iar înnoirea creației, transfigurarea ei și împlinirea eshatologică se realizează prin Persoana Lui.",
+       "Argumentul moral: urmărește să valorifice legea morală și conștiința morală. Considerații despre legi morale sunt prezente în Antichitatea greacă și latină, la Zenon și Cicero, iar Sfântul Pavel recunoaște aceste preocupări care nu țin de un loc geografic și de o cultură anume, tocmai pentru că legea morală e înscrisă în inima omului (Romani 2, 14).",
+       "Deosebirea dintre cele două: legea morală are caracter impersonal și obiectiv, în timp ce conștiința morală are caracter personal și subiectiv, iar prin conștiința morală e cunoscută și împlinită legea morală de către om. Existența legii morale naturale e un dat aprioric, un dar întipărit în om de Dumnezeu, iar Immanuel Kant, 1724–1804, va insista asupra acestei realități.",
+       "Critica lui: teologia ortodoxă nu respinge aceste considerații, însă subliniază constant că experiența eclesială nu se reduce la morală, iar trăirea religioasă nu se epuizează în coduri etice. Morala autonomă rămâne străină de comuniunea trăită personal și comunitar înăuntrul comunității euharistice; viața întru Hristos cuprinde și depășește morala, care fără dimensiunea experiențială a credinței vii poate sfârși ca adeziune la o morală naturalistă.",
+       "Concluzia generală: din perspectiva apologeticii ortodoxe, întemeiate patristic și eclesial, argumentele raționale pentru dovedirea existenței lui Dumnezeu sunt străine de duhul și gândirea Părinților, păstrate în Tradiția Bisericii. Ele sunt rodul afirmării unei autonomii a lumii naturale și mai ales a rațiunii omenești.",
+       "Caracterul lor antropocentric: ele pornesc de la om și încearcă să ajungă, prin puterile rațiunii lui, la Dumnezeu, iar prin asta își dezvăluie caracterul antropocentric. Construite astfel, argumentele destinate să dovedească existența lui Dumnezeu operează, de fapt, o distanțare de El.",
+       "Ce nu mai fac: nu mai asumă Revelația ca realitate vie, în care Dumnezeu ni Se descoperă, și nu mai văd în reciprocitatea dintre Dumnezeu și om faptul că El e Cel Care are inițiativa coborârii în planul vieții și al înțelegerii noastre.",
+       "Cele patru premise pe care se sprijină: separarea dintre natural și supranatural; separarea dintre rațiune și credință; autonomizarea rațiunii; și omiterea experienței eclesiale ca criteriu de mărturisire a lui Iisus Hristos ca Adevăr absolut al lumii.",
+       "Ce face, în schimb, o apologetică eclesială: valorifică atât rațiunea, cât și experiența duhovnicesc-eclesială. Sfântul Maxim Mărturisitorul exprimă emblematic viziunea teologiei ortodoxe când formulează deosebirea dintre cunoașterea prin raționament, care e relativă, și cunoașterea adevărată, care presupune experiența Celui cunoscut, despre care spune că e mai presus de raționament; de aceea numește experiența drept cunoștința trăită care apare după încetarea oricărui raționament.",
+       "Deosebirea care se dovedește hotărâtoare: între nous, adică minte, și dianoia, adică cuget sau rațiune. Afirmând deopotrivă caracterul rațional și duhovnicesc al apologeticii eclesiale, această deosebire se poate valorifica într-o perspectivă unitară, încât apologetica ortodoxă poate cuprinde deopotrivă experiența mai presus de concept și de rațiune, subliniată atât de mult de Părinți, și articularea rațională a unui răspuns eclesial privind relația dintre teologie, filosofie și știință în diferite epoci."
+      ],
+      "extra": [
+       "Paginile din manual: 262–279. E capitolul-cheie al părții a treia și, probabil, al întregului manual pentru identitatea Apologeticii ortodoxe.",
+       "Cele trei întrebări de la finalul capitolului: legătura dintre filosofia și științele arabe și gândirea scolastică; transformările teologiei studiate în universități; și deosebirile dintre apologetica scolastică și cea eclesială, pornind de la argumentele raționale.",
+       "Două observații pe care le poți face tu însuți. Manualul numește nominalismul idee de influență protestantă, deși nominalismul e cu secole mai vechi decât Reforma, deci e, probabil, o greșeală de redactare. Și, al doilea, teza lui de Libera despre originea arabă a scolasticii e dată ca certitudine, dar manualul însuși numește ipoteză sincretismul dintre logică și magie, deci cele două afirmații nu stau pe același grad de siguranță."
+      ],
+      "termeni": [
+       [
+        "studium generale",
+        "Numele școlilor la sfârșitul secolului al XII-lea; termenul universitate apare la Paris în 1221."
+       ],
+       [
+        "logica vetus și logica nova",
+        "De la Boethius la Abélard; și de la a doua jumătate a secolului al XII-lea până la Renaștere."
+       ],
+       [
+        "Organon",
+        "Culegerea scrierilor de logică ale lui Aristotel, tradusă prin arabi în 1125–1150."
+       ],
+       [
+        "teoria dublului adevăr",
+        "Adevărul credinței și adevărul rațiunii, chiar potrivnic lui; teoretizată de fapt de Tempier în 1277."
+       ],
+       [
+        "quaestio, disputatio, determinatio",
+        "Cei trei pași ai metodei scolastice: întrebarea, dezbaterea, soluția profesorului."
+       ],
+       [
+        "summa",
+        "Tratatul în care gândirea scolastică își găsește punctul culminant."
+       ],
+       [
+        "universalia ante, in, post res",
+        "Cele trei poziții din cearta universaliilor: realism extrem, realism moderat, nominalism."
+       ],
+       [
+        "nous și dianoia",
+        "Mintea și cugetul; deosebirea hotărâtoare prin care apologetica ortodoxă unește rațional și duhovnicesc."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care e legătura dintre filosofia și științele arabe și gândirea scolastică?",
+        "Traducerile din arabă, făcute de echipe de creștini, evrei convertiți și arabi la Toledo, Palermo, Veneția, au adus Organonul, metafizica, etica, politica lui Aristotel, enciclopedia lui Avicenna și comentariile lui Averroes. Alain de Libera susține că tensiunea dintre rațiune și credință nu apare întâi în Occident, ci în gândirea arabă, deci modelul dramei scolastice e un model de import: forma culturală numită scolastică a fost împrumutată de la arabi. De aici imaginea calului troian: musulmanul, socotit inamic exterior, lucrează din interiorul universității."
+       ],
+       [
+        "Ce transformări a suferit teologia studiată în universități?",
+        "Prin bula Parens scientiarum din 1231, teologia academică devine o știință, iar prin accentuarea reducționistă a acestui statut gândirea scolastică se înstrăinează de conștiința eclesială. Din 1255, odată cu intrarea oficială a lui Aristotel la Paris și cu cercetarea lui Averroes, teologia, afirmată patristic drept experiență de viață, devine știință dialectică. Metoda quaestio-disputatio-determinatio înlocuiește logica eclesială cu logica rațiunii autonome, iar triumful înseamnă impunerea propriului adevăr, nu mărturisirea Adevărului eclesial."
+       ],
+       [
+        "Care sunt criticile celor patru argumente?",
+        "Ontologic: ideea apriorică de Dumnezeu e rodul unei rațiuni dezlegate de relația ființială cu Logosul, iar experiența eclesială e redusă la metafizică, Dumnezeu fiind asociat cu o Idee. Cosmologic: omite taina relației personale și trimite la o legătură exterioară între Dumnezeu și lume, fără reciprocitatea dintre Logos, rațiune și raționalitatea lumii. Teleologic: sprijină adevărul de credință doar pe lumea sensibilă, fără a-L asuma pe Hristos ca Logos Creator și Proniator, deși El e Arhetipul și Telosul creației. Moral: experiența eclesială nu se reduce la morală, iar morala autonomă rămâne străină de comuniunea euharistică."
+       ],
+       [
+        "Ce deosebește apologetica scolastică de cea eclesială?",
+        "În cea eclesială, apologetul e un martor al Adevărului, iar credința și rațiunea sunt valorificate unitar, articulate la experiența de viață a Bisericii. În cea scolastică, scolasticul devine un fel de avocat, prezentând adevărul ca rezultat al unei pledoarii raționale, și apoi ca destinație îndepărtată, de atins pe drumul îndoielii. Argumentele pornesc de la om spre Dumnezeu, pe cele patru premise ale separării dintre natural și supranatural, dintre rațiune și credință, ale autonomizării rațiunii și ale omiterii experienței eclesiale; iar contradicția lor e că vor să dovedească existența lui Dumnezeu pe baza absenței Sale din creație."
+       ]
+      ],
+      "test": [
+       [
+        "Termenul universitate apare prima dată la Paris în:",
+        [
+         "1154",
+         "1221",
+         "1277"
+        ],
+        1
+       ],
+       [
+        "Forma culturală numită scolastică a fost, după Alain de Libera:",
+        [
+         "o creație occidentală",
+         "împrumutată de la arabi",
+         "o moștenire bizantină"
+        ],
+        1
+       ],
+       [
+        "Cei trei pași ai metodei scolastice sunt:",
+        [
+         "lectio, meditatio, oratio",
+         "quaestio, disputatio, determinatio",
+         "thesis, antithesis, synthesis"
+        ],
+        1
+       ],
+       [
+        "Argumentul ontologic folosește metoda:",
+        [
+         "inductivă",
+         "deductivă",
+         "analogică"
+        ],
+        1
+       ],
+       [
+        "Contradicția argumentelor raționale, după Pr. Dumitru Popescu, e că:",
+        [
+         "folosesc logica aristotelică",
+         "dovedesc existența lui Dumnezeu pe baza absenței Sale din creație",
+         "nu sunt destul de riguroase"
+        ],
+        1
+       ],
+       [
+        "Deosebirea hotărâtoare pentru apologetica ortodoxă este între:",
+        [
+         "ființă și energii",
+         "nous și dianoia",
+         "catafatic și apofatic"
+        ],
+        1
+       ]
+      ]
      }
     ]
    }
