@@ -1065,29 +1065,49 @@ window.PLATFORMA = {
      },
      {
       "titlu": "8. Apologeții de limbă greacă și latină",
-      "intro": "În veacul al doilea, a fi creștin era în sine o vină. Apologeții nu scriu ca să câștige o dispută de idei, ci ca să ceară un lucru simplu: să fie judecați pentru fapte, nu pentru nume.",
-      "retine": "Apologia nu este un gen literar, ci un demers care ia felurite forme: dialog, epistolă, cuvânt către împărat, tratat. Temele revin: critica idolatriei, răspunsul la învinuirile de desfrâu și antropofagie, răspunsul la învinuirea de noutate. Apărarea lui Pr. Ioan G. Coman: apologiile au de obicei două părți, una care respinge și una care expune.",
+      "intro": "În veacul al doilea, a fi creștin era în sine o vină. Apologeții nu scriu ca să câștige o dispută de idei, ci ca să ceară un lucru simplu: să fie judecați pentru fapte, nu pentru nume. Iar miza lor nu era o teorie, ci viețile oamenilor.",
+      "retine": "Apologia nu este un gen literar: ia forma dialogului, a epistolei, a discursului către împărat sau a tratatului. Ce o unește este finalitatea, adică apărarea creștinilor, și termenul generic pus în circulație de Eusebiu. Temele revin: critica idolatriei, răspunsul la învinuirile de desfrâu și antropofagie, răspunsul la învinuirea de noutate.",
       "ob": [
-       "să numeri principalii apologeți de limbă greacă",
+       "să numeri apologeții de limbă greacă și latină",
        "să spui ce forme ia apologia și de ce nu e un gen literar",
-       "să arăți care sunt cele trei teme care revin în apologii"
+       "să arăți care sunt cele trei contribuții primite de la apologetica iudaică",
+       "să explici în ce trei direcții au dat apologeții un impuls creștinismului"
       ],
       "puncte": [
-       "Contextul: prigoanele nu sunt neîntrerupte, dar numele de creștin rămâne pricină de osândire. Apologiile sunt scrise în această situație, cel mai adesea către împărați sau către oameni culți.",
-       "Nu un gen literar: după Bernard Pouderon, apologia nu are o formă fixă. Ia chipul dialogului (Sf. Iustin cu iudeul Trifon), al epistolei, al cuvântului către împărat sau al tratatului.",
-       "Două părți: Pr. Ioan G. Coman arată că apologiile au de obicei o parte care respinge învinuirile și o parte care expune învățătura creștină.",
-       "Apologeții de limbă greacă: Quadratus și Aristide, cei dintâi; Sf. Iustin Martirul; Meliton de Sardes; Tațian Sirianul; Sf. Teofil al Antiohiei; Atenagora Atenianul; Hermias.",
-       "Cele trei teme care revin: critica idolatriei și a miturilor; respingerea învinuirilor de incest și de ucidere rituală; răspunsul la învinuirea că învățătura creștină ar fi nouă, deci fără vechime și fără temei.",
-       "Învinuirea de noutate: era cea mai grea într-o lume care prețuia vechimea. De aceea apologeții arată, prin cronologie, că Moise este mai vechi decât filosofii greci.",
-       "Gnosticii: dădeau teme apologetice bine articulate filosofic, ceea ce îi silea pe apologeți să cunoască bine filosofia antică și să-și limpezească propriile formulări (p. 147).",
-       "Un vocabular care se naște: din această înfruntare se închegă încetul cu încetul un vocabular teologic și, în sens larg, o cultură creștină (p. 147).",
-       "Elenizarea creștinismului sau încreștinarea elenismului: manualul pune întrebarea ca pe o provocare din care creștinismul nu iese înfrânt (p. 147).",
-       "Metoda, nu răspunsurile: după Pr. Dumitru Popescu, nu răspunsurile date atunci de Părinți trebuie apărate azi, ci metoda lor de a pune și de a dezlega problemele (p. 146).",
-       "Dialogul teologie–cultură: cele două sunt partenere, fără să se confunde și fără să se despartă. Ce dă consistență culturii nu este rațiunea omenească singură, ci rațiunea divino-umană (p. 146)."
+       "Contextul: prigoanele Imperiului Roman împotriva celor care Îl mărturiseau pe Hristos. Interzicerea se făcea sub acuzații aspre și nedrepte, născute dintr-o neadecvare la realitate, falsificatoare și semănătoare de confuzie.",
+       "Cele trei scopuri ale apologiilor: îndreptățirea credinței în fața autorităților păgâne; apărarea de atacurile iudeilor și ale filosofilor; întărirea în credință prin lămurirea problemelor pastorale, morale și dogmatice ale vremii.",
+       "Miza: salvarea vieților omenești, amenințate prin dezinformare și răstălmăcire. Apologeții se expuneau cu prețul vieții lor pentru câștigarea vieții aproapelui și, prin aceasta, pentru apărarea trupului lui Hristos, Biserica.",
+       "Creștinismul a fost dintru început un scandal, pe trei fronturi deodată: pentru iudei, trădare a credinței Patriarhilor; pentru romani, ateism, adică respingerea cultului zeilor și al împăratului, deci subminare a legii; pentru greci, o credință care mărturisea un singur Dumnezeu și un Logos întrupat într-o lume pe care ei o socoteau stricăcioasă.",
+       "Apologetica de început: mărturiile Sf. Ap. Petru (Fapte 2–3) și ale Sf. Arhid. Ștefan (Fapte 7), îndată după Cincizecime, arată grija evreilor încreștinați de a dovedi că în Hristos s-au împlinit profețiile mesianice. Mai târziu, Sf. Pavel înaintea regelui Agripa (Fapte 26, 2).",
+       "Termenul în Noul Testament: șase din cele șapte locuri în care apare cuvântul „apologie” sunt în scrierile pauline. Al șaptelea este al Sf. Ap. Petru și este socotit în teologia apuseană temeiul de căpătâi al apologeticii: să fiți gata totdeauna să răspundeți oricui vă cere socoteală despre nădejdea voastră, dar cu blândețe și cu frică (I Petru 3, 15–16).",
+       "Nu avocați: mărturia apologeților nu era ca a unor avocați care știu tehnicile de pledoarie, ci o mărturisire existențială, în care omul și harul lucrau împreună.",
+       "Veacul I și veacul II: în primul veac apare o literatură creștină de răspuns la nevoile dinăuntrul comunităților, având ca model epistolele pauline. În al doilea, creștinismul, până atunci mai mult trecut cu vederea, devine țintă a atacurilor filosofiei păgâne, cu învinuiri de practici decăzute și de ateism.",
+       "Apologeții de limbă latină: Tertulian și Minuciu Felix.",
+       "Apologeții de limbă greacă: Quadratus, Aristide, Ariston de Pella, Sf. Iustin Martirul și Filosoful, Miltiade, Apolinarie, Meliton de Sardes, Tațian Asirianul, Teofil al Antiohiei, Atenagora Atenianul, Hermias (după Pr. Ioan G. Coman, Patrologie, pp. 41–56).",
+       "Pregătirea lor, egală cu a potrivnicilor: Aristide era filosof, după mărturia Fericitului Ieronim; Sf. Iustin trecuse prin stoici, peripateticieni, pitagoreici și platonicieni, convertindu-se prin citirea profeților; Miltiade fusese retor; Tațian, sofist, s-a convertit la Roma sub înrâurirea Sf. Iustin; Hermias excela în dezvăluirea contradicțiilor din filosofia epocii; Tertulian avea studii de filosofie, literatură, retorică, medicină și drept și fusese avocat și orator; Lactanțiu punea în slujbă elocința.",
+       "Două părți: după Pr. Ioan G. Coman, scrierile lor cuprindeau o parte de combatere a acuzațiilor, a filosofiei și a politeismului decăzut, și o parte de apărare a adevărurilor de credință, care vor fi strânse mai târziu în Simbolul niceo-constantinopolitan.",
+       "Nu un gen literar: Bernard Pouderon arată că formele sunt prea felurite ca să poată fi strânse într-un gen. Observația stă în picioare și azi: lexicul de termeni literari definește apologia ca apărare orală sau scrisă a unei persoane, a unei colectivități, a unei instituții sau a unei filosofii, fără să o socotească gen.",
+       "Formele, cu pilde: dialogul (Sf. Iustin, Dialogul cu iudeul Trifon); darea de seamă a unei convorbiri (Teofil al Antiohiei, Ad Autolycum); scrisoarea sau epistola (Ad Diognetum); scrisoarea deschisă (Tertulian, Apologeticum); discursul adresat în scris împăratului (Aristide, Iustin, Atenagora, Meliton); discursul oficial (Tațian, Ad Graecos); tratatul adresat unei categorii (Atenagora, De resurrectione, către gnostici).",
+       "Libellum: în sens juridic, Apologia lui Iustin este un discurs judiciar de tip pro gente, numit de autorul însuși libellum, adică o cerere sau o petiție adresată oficial împăratului, al cărei răspuns avea putere de hotărâre legală.",
+       "Primul principiu unificator, termenul: Eusebiu este cel dintâi care folosește cuvântul generic „apologie” în Istoria bisericească, pentru majoritatea acestor scrieri. Tradiția manuscrisă a păstrat titlul de apologie doar la două dintre ele, ale lui Aristide și ale lui Iustin, iar Pouderon crede că e o adăugire târzie.",
+       "Al doilea principiu unificator, finalitatea: a apăra creștinii, a pleda pentru ei, a „lua apărarea” (expresie folosită de Sf. Iustin în Apologia II, 15, 5 împotriva învinuirii de antropofagie rituală), termen luat din aria judiciară. În retorica antică, apologia nu era un gen, ci o parte dintr-un discurs judiciar.",
+       "Un nou Socrate: Apologia lui Iustin stă în paralel cu Apologia lui Socrate a lui Platon. Iustin încearcă limpede să-i înfățișeze pe creștini ca pe un nou Socrate, învinuit pentru filosofia lui.",
+       "Izvoarele iudaice: Filon Alexandrinul și Iosif Flavius le stăteau la îndemână apologeților, cu explicarea iudaismului față de religiile vecine și a gândirii grecești față de tradiția iudaică.",
+       "Cele trei contribuții primite de la apologetica iudaică: răspunsul la învinuirea de ateism, cu prezentarea monoteismului și polemica antipoliteistă; răspunsul la învinuirile de incest și moarte rituală, cu mărturia morală creștină; răspunsul la învinuirea de noutate, cu argumentul vechimii.",
+       "Noutatea asumată: unii apologeți nu fug de ea, ci o afirmă îndrăzneț, precum Clement în Stromata VI, 5, 41 și Aristide în Apologia 16, 5.",
+       "Trei direcții de impuls: dialogul cu filosofia, respingerea ereziilor și elaborarea dogmelor. Chiar dacă scrierile lor n-au avut urmări politice imediate, acesta a fost câștigul dinăuntrul creștinismului.",
+       "Cum îi numește manualul: primii intelectuali ai creștinismului; fondatori ai teologiei creștine, a căror inteligență duhovnicească o inaugurează pe a noastră; cei dintâi constructori de punți, pontifex, între creștinism și filosofie, punți care lucrează în amândouă sensurile.",
+       "Premergători ai Părinților: se ostenesc deja în respingerea ereziilor, mai ales gnostice, lămurind cu uneltele conceptuale ale vremii lor înțelesurile credinței.",
+       "Metoda, nu răspunsurile: după Pr. Dumitru Popescu, nu răspunsurile date atunci de Părinți trebuie apărate azi, ci metoda lor de a pune și de a dezlega problemele. Apologetica ține mai curând de duh, adică de un fel de a viețui.",
+       "Dialogul teologie–cultură: cele două sunt partenere, fără să se confunde și fără să se despartă. Ce dă consistență culturii nu este rațiunea omenească singură, de unde și ambivalența culturii, ci rațiunea divino-umană.",
+       "Gnosticii: dădeau teme apologetice bine articulate filosofic, ceea ce îi silea pe apologeți să cunoască bine filosofia antică și să-și limpezească propriile formulări, folosind Vechiul Testament și învățătura cea nouă a lui Hristos.",
+       "Ce se naște din înfruntare: un vocabular teologic și, în sens larg, o cultură creștină. Apologetica Bisericii primare ia parte întâi la încreștinarea legislației Imperiului, iar apoi la încreștinarea culturii."
       ],
       "extra": [
-       "Manualul atribuie Epistola către Diognet Sfântului Teofil al Antiohiei. Autorul ei este necunoscut; atribuirea nu este primită de cercetarea de astăzi. Dacă o pomenești la examen, spune că autorul e necunoscut.",
-       "Capitolul se întinde la pp. 139–156; aici sunt ideile de căpătâi, nu textul întreg."
+       "Subiectele de la sfârșitul capitolului, din manual (p. 155): 1. Căror acuzații le răspund primii apologeți? 2. Ce forme literare au îmbrăcat primele apologii creștine? 3. Ce caracterizează apologia primilor creștini în ceea ce privește problematica utilizării rațiunii?",
+       "Manualul atribuie Ad Diognetum Sfântului Teofil al Antiohiei. Autorul ei este necunoscut, iar atribuirea nu este primită de cercetarea de astăzi. Dacă o pomenești la examen, spune că autorul e necunoscut.",
+       "Capitolul 3 se întinde la pp. 139–156.",
+       "Pentru lucrarea ta despre Către Autolic: manualul încadrează această scriere la forma dării de seamă a unei convorbiri, adică un derivat al dialogului. E un amănunt care se potrivește exact cu capitolul 1 al cărții a doua."
       ],
       "termeni": [
        [
@@ -1095,8 +1115,12 @@ window.PLATFORMA = {
         "Apărare; la creștini, scriere care apără credința în fața unei învinuiri sau a unei judecăți."
        ],
        [
-        "apologet",
-        "Autorul unei apologii."
+        "libellum",
+        "Cerere sau petiție adresată oficial împăratului, al cărei răspuns avea putere de lege."
+       ],
+       [
+        "pro gente",
+        "Discurs judiciar ținut în apărarea unui neam sau a unui grup."
        ],
        [
         "osândire pentru nume",
@@ -1104,33 +1128,41 @@ window.PLATFORMA = {
        ],
        [
         "antropofagie",
-        "Mâncare de carne de om; una dintre învinuirile aduse creștinilor, din răstălmăcirea Euharistiei."
+        "Mâncare de carne de om; învinuire adusă creștinilor din răstălmăcirea Euharistiei."
        ],
        [
-        "gnosticism",
-        "Curent care făgăduia mântuirea printr-o cunoaștere tainică, rezervată unora."
+        "argumentul vechimii",
+        "Dovedirea faptului că învățătura creștină e mai veche decât filosofia greacă, prin Moise."
        ],
        [
-        "elenism",
-        "Cultura greacă răspândită în lumea mediteraneană după Alexandru cel Mare."
+        "pontifex",
+        "Constructor de punți; numele dat de manual apologeților, pentru rolul lor între credință și filosofie."
+       ],
+       [
+        "kerygma",
+        "Vestirea, propovăduirea de căpătâi a credinței."
        ]
       ],
       "intrebari": [
        [
-        "De ce spune Pouderon că apologia nu este un gen literar?",
-        "Fiindcă nu are o formă fixă: apare ca dialog, ca epistolă, ca discurs către împărat sau ca tratat. Ce o definește este scopul, nu forma."
+        "Căror acuzații le răspund primii apologeți?",
+        "Ateismului, adică respingerii cultului zeilor și al împăratului; învinuirilor de desfrâu, incest și antropofagie rituală; și învinuirii că învățătura creștină ar fi nouă, deci fără vechime și fără temei."
        ],
        [
-        "Care sunt cele două părți ale unei apologii, după Pr. Coman?",
-        "Una care respinge învinuirile aduse creștinilor și una care expune pozitiv învățătura creștină."
+        "Ce forme literare au îmbrăcat primele apologii?",
+        "Dialogul, darea de seamă a unei convorbiri, epistola, scrisoarea deschisă, discursul adresat împăratului, discursul oficial și tratatul către o categorie anume. De aceea Pouderon spune că apologia nu e un gen literar."
        ],
        [
-        "Care sunt cele trei teme care revin la apologeți?",
-        "Critica idolatriei, respingerea învinuirilor de desfrâu și antropofagie, și răspunsul la învinuirea că învățătura creștină ar fi nouă."
+        "Ce caracterizează apologia primilor creștini în privința rațiunii?",
+        "Că folosește uneltele gândirii grecești ca să se facă înțeleasă de un public care nu primea argumentul din Scripturi, păstrând totuși caracterul apofatic al credinței: teologia lor ține deopotrivă de rațiune și de credință."
        ],
        [
-        "Ce trebuie apărat astăzi din Părinți, după Pr. Dumitru Popescu?",
-        "Nu răspunsurile date de ei la vremea lor, ci metoda lor de a aborda și de a dezlega problemele."
+        "Care sunt cele trei contribuții primite de la apologetica iudaică?",
+        "Răspunsul la ateism cu prezentarea monoteismului; răspunsul la incest și moarte rituală cu mărturia morală; răspunsul la noutate cu argumentul vechimii."
+       ],
+       [
+        "În ce trei direcții au dat apologeții un impuls creștinismului?",
+        "Dialogul cu filosofia, respingerea ereziilor și elaborarea dogmelor."
        ]
       ],
       "test": [
@@ -1144,67 +1176,98 @@ window.PLATFORMA = {
         1
        ],
        [
-        "Învinuirea cea mai grea într-o lume care prețuia vechimea era:",
+        "Cel dintâi care folosește termenul generic „apologie” este:",
         [
-         "ateismul",
-         "noutatea credinței",
-         "neplata dărilor"
-        ],
-        1
-       ],
-       [
-        "Epistola către Diognet este atribuită în manual lui:",
-        [
-         "Teofil al Antiohiei",
-         "Atenagora",
-         "Hermias"
+         "Eusebiu",
+         "Ieronim",
+         "Pouderon"
         ],
         0
        ],
        [
-        "Ce dă consistență culturii, după Pr. Dumitru Popescu:",
+        "Ad Autolycum este încadrată în manual la forma:",
         [
-         "rațiunea omenească singură",
-         "rațiunea divino-umană",
-         "tradiția"
+         "discurs către împărat",
+         "darea de seamă a unei convorbiri",
+         "tratat"
         ],
         1
+       ],
+       [
+        "Apologia lui Iustin este, în sens juridic, un:",
+        [
+         "libellum",
+         "edict",
+         "rescript"
+        ],
+        0
+       ],
+       [
+        "Al șaptelea loc nou-testamentar cu termenul „apologie” aparține:",
+        [
+         "Sf. Ap. Pavel",
+         "Sf. Ap. Petru",
+         "Sf. Ap. Ioan"
+        ],
+        1
+       ],
+       [
+        "Apologeții de limbă latină pomeniți sunt:",
+        [
+         "Tertulian și Minuciu Felix",
+         "Hermias și Tațian",
+         "Aristide și Quadratus"
+        ],
+        0
        ]
       ]
      },
      {
       "titlu": "9. Sfântul Iustin Martirul și Filosoful",
-      "intro": "Un filosof de meserie trece prin patru școli și nu se oprește la niciuna. Se oprește abia la creștinism, pe care ajunge să-l socotească singura filosofie sigură. De aici începe o întreagă tradiție: teologul care se prezintă lumii ca filosof.",
-      "retine": "Sf. Iustin (cca 100 – cca 165), născut la Flavia Neapolis în Samaria, trece prin școala stoică, peripatetică, pitagoreică și platoniciană. Este cel dintâi din șirul teologilor care se înfățișează ca filosofi. Tot el folosește cei dintâi termeni negativi despre Dumnezeu, spunând că este nenăscut, dar adaugă îndată că Dumnezeu nu este de necunoscut, fiindcă Întruparea Îl face văzut.",
+      "intro": "Un filosof de meserie trece prin patru școli și nu se oprește la niciuna. Se oprește abia la creștinism, pe care ajunge să-l socotească singura filosofie sigură. Dar nu leapădă haina de filosof nici după botez, iar din asta se naște o idee uriașă: că Dumnezeu a lucrat și în afara poporului ales.",
+      "retine": "Sf. Iustin (cca 100 – cca 165) este cel dintâi teolog care se înfățișează ca filosof. Spune că adevărul creștin nu atârnă de adevărurile filosofice, dar poate fi aflat pornind de la ele. Pune cultura greacă, alături de cea iudaică, între treptele prin care Dumnezeu a pregătit omenirea pentru Întrupare. Apologetica lui culminează în ideea de Logos și este, după B. Seeberg, o teologie a istoriei.",
       "ob": [
-       "să spui prin ce școli filosofice a trecut Sf. Iustin și de ce",
-       "să arăți ce aduce nou în vorbirea despre Dumnezeu",
-       "să explici ce înseamnă că apologetica lui este o teologie a istoriei"
+       "să spui prin ce școli filosofice a trecut și de ce le-a părăsit",
+       "să arăți cum leagă adevărul creștin de cel filosofic",
+       "să explici ce înseamnă sămânța Logosului și de ce e o idee nouă",
+       "să arăți ce aduce nou în vorbirea despre Dumnezeu"
       ],
       "puncte": [
+       "Cum îl numesc cercetătorii: André Wartelle îl socotește cel mai nobil reprezentant al literaturii creștine vechi. Charles Munier arată că scrierile lui dovedesc o bună școală filosofică, ce îi îngăduie să stea de vorbă cu elita învățată a vremii.",
        "Viața: născut la Flavia Neapolis, pe vremuri Sihem, în Samaria, pe la anul 100; mucenicit pe la 165.",
        "Drumul prin școli: stoică, peripatetică, pitagoreică, platoniciană. De fiecare dată părăsește o școală fiindcă a găsit alta care răspunde mai bine căutării lui.",
        "Oprirea: ajunge să socotească creștinismul singura filosofie sigură și folositoare, alcătuită cu ajutorul lui Dumnezeu.",
-       "Cel dintâi: este cel dintâi teolog care alege să se înfățișeze pe sine ca filosof. Charles Munier arată că scrierile lui dovedesc o bună școală filosofică, ce îi îngăduie să vorbească de la egal cu elita vremii.",
-       "Apologia: argumentul cel mai de preț este împlinirea profețiilor, care arată că Iisus Hristos nu este un simplu om. În partea a treia susține că tot ce este bun în filosofia greacă a fost luat din cărțile lui Moise, mai vechi decât toți autorii greci.",
+       "Cel dintâi: este cel dintâi din șirul teologilor care aleg să se înfățișeze ca filosofi și care își apără astfel dreptul de a fi parteneri de vorbă ai filosofilor păgâni și ai autorităților.",
+       "Raportul cu filosofia: adevărul creștin nu este condiționat în niciun moment de adevărurile filosofice, dar poate fi descoperit pornind de la cunoștințele aduse de ele.",
+       "Slăbiciunea speculațiilor: la toți filosofii se par a fi semințe de adevăr, dar li se poate reproșa că atunci când se contrazic nu folosesc o cugetare riguroasă (Apologia I, 44, 10). Iar faptul că se contrazic în puncte esențiale arată că n-au nici știință nesmintită, nici cunoaștere de netăgăduit (Apologia II, 13, 3).",
+       "Argumentul de căpătâi din Apologia I: profețiile Vechiului Testament sunt împlinite, ceea ce arată că Iisus Hristos nu este un simplu om.",
+       "Argumentul vechimii: în partea a treia a Apologiei spune că tot ce este bun în filosofia greacă a fost luat din cărțile lui Moise, mult mai vechi decât toți autorii greci.",
        "Dialogul cu iudeul Trifon: arată că tradiția Vechiului Testament se continuă în creștinism. Legea Veche, cu circumcizia și sabatul, trebuie citită duhovnicește, având în centru pe Hristos.",
        "Tipos-urile: întâmplări din Vechiul Testament sunt citite ca preînchipuiri ale Întrupării și ale lucrării Fiului.",
        "Biserica, Noul Israel: moștenitoarea celor încredințate de Dumnezeu poporului ales.",
-       "Front comun cu filosofia: Sf. Iustin arată că filosofia și creștinismul stau împreună împotriva politeismului, dar că, față de toate filosofiile vremii, creștinismul este mai presus.",
-       "Teologia negativă: îi aparține folosirea termenilor negativi care arată că Dumnezeu este mai presus de tot ce este în lume. Spune că Dumnezeu este nenăscut, ceea ce arată că niciun nume nu I se potrivește pe deplin.",
-       "Dar nu de necunoscut: totuși Îi revin numiri ca „tată”, „făcător” sau „domn”, luate din lucrările Lui. Iar Întruparea Îl face văzut, deci Dumnezeu nu rămâne neștiut.",
-       "Teologia istoriei: apologetica lui Iustin culminează în ideea de Logos, iar B. Seeberg o numește tocmai o teologie a istoriei.",
+       "Nu leapădă haina filosofului: rămâne într-o școală de filosofie chiar și după ce se face creștin, și încearcă să-i convingă pe filosofii păgâni pornind tocmai de la asemănările dintre cele două drumuri.",
+       "Sămânța Logosului: nu se sfiește să spună că Hristos a fost cunoscut în parte și de Socrate (Apologia II, 10), iar stoicii, ca și profeții, au vorbit cu dreptate după puterea seminței Logosului din ei (Apologia II, 13).",
+       "Front comun cu filosofia: arată că filosofia și creștinismul stau împreună împotriva politeismului, dar că, față de toate filosofiile vremii, creștinismul este mai presus.",
+       "Teologia negativă: îi aparține folosirea termenilor negativi care arată că Dumnezeu e mai presus de tot ce este în lume. Spune că Dumnezeu este nenăscut, ceea ce arată nepotrivirea oricărui nume cu El.",
+       "Dar nu de necunoscut: totuși Îi revin numiri ca „tată”, „creator” sau „domn”, luate din lucrările Lui (Apologia II, 6). Iar Întruparea Îl face văzut (Apologia I, 63), deci Dumnezeu nu rămâne neștiut.",
+       "Ideea cea mare: Iustin îndrăznește să așeze cultura și filosofia grecească între treptele de pregătire istorică pe care Dumnezeu Însuși le lucrează pentru om. Prin Socrate, prin Platon și prin toată învățătura despre Logos, tradiția greacă stă alături de cea iudaică.",
+       "De ce e nou: pentru întâia oară în istorie, creștinismul prețuiește experiențele culturale ale omenirii dincolo de granițele poporului ales, arătând că Dumnezeu a lucrat și în soarta altor neamuri ca să pregătească Nașterea lui Hristos.",
+       "Teologia istoriei: apologetica lui Iustin, care culminează în ideea de Logos, este tocmai o teologie a istoriei (B. Seeberg).",
        "Împreună cu Atenagora și Tațian: la acești dintâi apologeți se naște o apologetică deschisă spre gândirea filosofică și științifică.",
-       "Nu respingere, ci îmbrățișare: apologeții nu vor să nimicească tradiția greacă și iudaică, ci sunt încredințați că în creștinism căutările grecilor și așteptările poporului ales sunt împlinite."
+       "Nu respingere, ci îmbrățișare: apologeții nu vor să nimicească tradiția greacă și iudaică, ci sunt încredințați că în creștinism căutările grecilor și așteptările poporului ales sunt împlinite. De aici, rolul nu doar pregătitor, ci și de trepte zidítoare pe care creștinismul le scoate la iveală din amândouă."
       ],
       "extra": [
        "Paginile din manual: 3.3, pp. 148–151.",
-       "Trimiterile din manual la Apologia I și a II-a (1, 14; 2, 6; 1, 63) merită verificate în ediția românească înainte de a fi scrise în lucrare."
+       "Expresia „sămânța Logosului” (logos spermatikos) este una dintre cele mai folosite idei ale Sf. Iustin în teologia de azi; manualul o dă prin Apologia II, 13."
       ],
       "termeni": [
        [
+        "logos spermatikos",
+        "Sămânța Logosului: raza de adevăr aflată în orice om și în orice cultură, venită de la Cuvântul lui Dumnezeu."
+       ],
+       [
         "teologie negativă",
-        "Vorbirea despre Dumnezeu prin tăgăduiri, arătând ce nu este, fiindcă El este mai presus de orice nume."
+        "Vorbirea despre Dumnezeu prin tăgăduiri, arătând ce nu este, fiindcă El e mai presus de orice nume."
        ],
        [
         "nenăscut",
@@ -1219,30 +1282,30 @@ window.PLATFORMA = {
         "Biserica, văzută ca moștenitoare a făgăduințelor date poporului ales."
        ],
        [
-        "Logos",
-        "Cuvântul lui Dumnezeu; la apologeți, Rațiunea care luminează pe tot omul."
-       ],
-       [
         "propedeutic",
         "Pregătitor; care deschide drumul spre altceva."
+       ],
+       [
+        "teologia istoriei",
+        "Privirea care vede în toată istoria o pregătire lucrată de Dumnezeu pentru Întrupare."
        ]
       ],
       "intrebari": [
        [
         "Prin ce școli a trecut Sf. Iustin și de ce le-a părăsit?",
-        "Stoică, peripatetică, pitagoreică și platoniciană. Pe fiecare a părăsit-o descoperind alta care răspundea mai bine căutării lui, până a ajuns la creștinism."
+        "Stoică, peripatetică, pitagoreică și platoniciană. Pe fiecare a părăsit-o descoperind alta care răspundea mai bine căutării lui, până a ajuns la creștinism, pe care l-a socotit singura filosofie sigură."
        ],
        [
-        "De ce este numit cel dintâi teolog-filosof?",
-        "Fiindcă este cel dintâi care se înfățișează lumii ca filosof și socotește creștinismul singura filosofie sigură, nu o respingere a filosofiei."
+        "Cum leagă adevărul creștin de cel filosofic?",
+        "Spune că adevărul creștin nu e condiționat de adevărurile filosofice, dar poate fi descoperit pornind de la ele; iar contradicțiile filosofilor arată că nu au o știință nesmintită."
        ],
        [
-        "Cum împacă Sf. Iustin transcendența lui Dumnezeu cu putința de a-L cunoaște?",
-        "Spune că Dumnezeu este nenăscut și mai presus de orice nume, dar adaugă că Îi revin numiri luate din lucrările Lui și că Întruparea Îl face văzut."
+        "Ce înseamnă sămânța Logosului și de ce e o idee nouă?",
+        "Că o rază din Cuvântul lui Dumnezeu lucrează în orice om; de aceea Socrate și stoicii au putut spune lucruri adevărate. E nou fiindcă pentru întâia oară creștinismul prețuiește cultura din afara poporului ales ca pregătire pentru Hristos."
        ],
        [
-        "Ce înseamnă că apologetica lui este o teologie a istoriei?",
-        "Fiindcă se adună în jurul Logosului, Care lucrează în toată istoria, pregătind prin filosofie și prin Lege venirea lui Hristos."
+        "Cum împacă transcendența lui Dumnezeu cu putința de a-L cunoaște?",
+        "Spune că Dumnezeu e nenăscut și mai presus de orice nume, dar adaugă că Îi revin numiri luate din lucrările Lui și că Întruparea Îl face văzut."
        ]
       ],
       "test": [
@@ -1256,22 +1319,22 @@ window.PLATFORMA = {
         1
        ],
        [
-        "Argumentul cel mai de preț din Apologia sa este:",
+        "„Cel mai nobil exponent al literaturii creștine vechi” îl numește:",
         [
-         "împlinirea profețiilor",
-         "vechimea Bisericii",
-         "numărul creștinilor"
+         "André Wartelle",
+         "Charles Munier",
+         "Bernard Pouderon"
         ],
         0
        ],
        [
-        "Sf. Iustin spune că Dumnezeu este:",
+        "Sf. Iustin spune că Hristos a fost cunoscut în parte și de:",
         [
-         "nenăscut",
-         "nemișcat",
-         "nemărginit în timp"
+         "Platon",
+         "Socrate",
+         "Heraclit"
         ],
-        0
+        1
        ],
        [
         "Apologetica lui Iustin culminează în conceptul de:",
@@ -1283,46 +1346,78 @@ window.PLATFORMA = {
         1
        ],
        [
-        "Dialogul cu iudeul Trifon arată că:",
+        "„Apologetica lui Iustin este exact teologia istoriei” spune:",
         [
-         "Legea Veche a fost desființată",
-         "tradiția Vechiului Testament se continuă în creștinism",
-         "profețiile nu s-au împlinit"
+         "B. Seeberg",
+         "J. Pelikan",
+         "G. Florovsky"
         ],
-        1
+        0
+       ],
+       [
+        "Sf. Iustin spune că Dumnezeu este:",
+        [
+         "nenăscut",
+         "nemișcat",
+         "nemărginit în timp"
+        ],
+        0
        ]
       ]
      },
      {
       "titlu": "10. De la un creștinism elenizat la încreștinarea elenismului",
-      "intro": "Cum Îl faci pe Dumnezeul cel de neapropiat apropiat minții, folosind uneltele minții? Apologeții au fost siliți să vorbească despre credință cu instrumentele culturii păgâne, fără să piardă taina.",
-      "retine": "Apologeții se adresau unui public care nu primea argumentul din Scripturi, dar era deschis la potrivirea dintre învățătură și rațiune. De aceea au folosit uneltele gândirii grecești, păstrând caracterul apofatic al credinței. După ce creștinismul ajunge religie îngăduită, accentul se mută de la apărarea vieților la apărarea învățăturii.",
+      "intro": "Cum Îl faci pe Dumnezeul cel de neapropiat apropiat minții, folosind uneltele minții? Apologeții au fost siliți să vorbească despre credință cu instrumentele culturii păgâne, fără să piardă taina. Iar cel mai îndrăzneț dintre ei, Atenagora, a dovedit unicitatea lui Dumnezeu pe cale pur rațională.",
+      "retine": "Apologeții se adresau unui public care nu primea argumentul din Scripturi, dar era deschis la potrivirea dintre învățătură și rațiune. Stoicismul și platonismul le-au fost deopotrivă cele mai primejdioase rivale și cele mai bune aliate. Nu au preluat sisteme filosofice, ci concepte, cărora le-au dat un sens nou.",
       "ob": [
        "să explici de ce au folosit apologeții filosofia greacă",
-       "să arăți ce se schimbă după Sf. Constantin cel Mare",
-       "să înțelegi de ce unii apologeți vorbesc aspru despre filosofie"
+       "să arăți cum argumentează Atenagora unicitatea lui Dumnezeu",
+       "să spui ce a fost preluat de la greci, după Meyendorff",
+       "să arăți ce se schimbă după Sf. Constantin cel Mare"
       ],
       "puncte": [
-       "Întrebarea de la care pornește capitolul: cum să faci cunoscut un Dumnezeu mai presus de minte, folosind mijloacele minții, unor oameni care nu recunosc autoritatea Evangheliei (p. 152).",
+       "Întrebarea de la care pornește capitolul: cum să faci cunoscut un Dumnezeu mai presus de minte, folosind mijloacele minții, unor oameni care nu recunosc autoritatea Evangheliei.",
        "Răspunsul: apologeții folosesc instrumente de gândire venite din cultura păgână, păstrând totodată caracterul apofatic al celor pe care le mărturisesc.",
-       "Bernard Pouderon: teologia lor ține deopotrivă de rațiune și de credință, ca două căi care se întregesc spre un singur adevăr. Explicația este dublă: cei mai mulți fuseseră formați în filosofia greacă, iar publicul lor era puțin primitor la argumentul din Scripturi.",
-       "Sf. Iustin, iarăși: pare a fi cel dintâi care dă creștinismului o înfățișare rațională și nu se teme să pună teologia față în față cu știința vremii, fie filosofie, fie medicină.",
-       "După recunoașterea dreptului de a exista: demersul se mută spre afirmarea identității de învățătură față de celelalte religii și filosofii.",
-       "Curente noi în jur: cultul împăratului, ca legătură între provinciile Imperiului; cultele orientale, purtătoare de o religiozitate nouă care, într-o măsură, pregătește primirea creștinismului; și mișcarea filosofilor, care aduceau o morală și o spiritualitate nouă.",
+       "Bernard Pouderon: teologia lor ține deopotrivă de rațiune și de credință, ca două căi care se întregesc spre un singur adevăr. Explicația este dublă: cei mai mulți fuseseră formați în filosofia greacă, iar publicul lor era puțin primitor la argumentul din Scripturi, dar deschis la potrivirea dintre învățătură și rațiune.",
+       "Sf. Iustin: pare a fi cel dintâi teolog al Bisericii care a căutat o înfățișare rațională a tainei creștine.",
+       "Atenagora: se avântă într-o argumentare pur rațională a unicității lui Dumnezeu, întemeiată pe ducerea la absurd a unor ipoteze puse una după alta, și sprijinită pe mărturia profeților, pe care păgânii o puteau primi măcar în numele vechimii.",
+       "Uneltele lui Atenagora: folosește concepte filosofice ca necreat, nenăscut, impasibil, de necuprins, de neapropiat, care împlineau cerințele intelectuale ale vremii. Nu se teme să pună teologia față în față cu știința vremii, fie filosofie, fie medicină.",
+       "Curente noi în jur: cultul împăratului, ca legătură între provinciile Imperiului; cultele orientale, purtătoare de o religiozitate nouă care, într-o măsură, pregătește primirea creștinismului; și mișcarea filosofilor, care aduceau o morală și o spiritualitate nouă, una de obârșie stoică, alta împrumutând din platonism și stoicism.",
+       "Rivale și aliate deodată: stoicismul și platonismul, care susțineau un Dumnezeu unic mai presus de zeii panteonului, ajunseseră cele mai primejdioase concurente ale creștinismului la elita cultivată. Dar i-au fost și aliate, dându-i cadrul de gândire de care avea nevoie: Porticul, Academia și, mai puțin, cenaclurile pitagoreice erau, în felul lor, pregătiri pentru creștinism.",
+       "Dezbateri intelectuale: apologiile se prefăceau în adevărate dezbateri între creștini și păgâni, în care creștinii împrumutau armele de la potrivnici. De aceea educația apologeților a cântărit atât de greu.",
        "Rodul întâlnirii: formulări conceptuale care au îngăduit afirmarea credinței pe înțelesul vremii, și precizări dogmatice care au ținut piept gnosticismului.",
-       "Apologiile nu sunt tratate: Pouderon spune că nu sunt nici tratate de teologie, nici opere dogmatice propriu-zise. Dar încărcătura lor teologică este bogată, iar autorii sunt deopotrivă martori și lucrători ai formulării dogmei în veacul al doilea.",
+       "Apologiile nu sunt tratate: Pouderon spune că nu sunt nici tratate de teologie, nici opere dogmatice propriu-zise. Dar încărcătura lor teologică e bogată, iar autorii sunt deopotrivă martori prețioși și lucrători ai formulării dogmei în veacul al doilea.",
+       "Ce s-a preluat, după John Meyendorff: nu porțiuni din sistemele filosofiei grecești, ci concepte elaborate, cu înțelesuri rafinate de discursul filosofic, concepte care au primit apoi un sens nou în slujba Adevărului descoperit.",
+       "De ce era de așteptat ca unele concepții grecești să fie respinse: George Florovsky arată că între filosofia greacă și Sfânta Scriptură sunt deosebiri de temelie la teme ca facerea lumii sau libertatea omului.",
        "Selecție, nu primire oarbă: cultura, filosofia și știința au fost cântărite cu discernământ și primite doar acolo unde se împăcau cu mărturisirea Dumnezeului creștin.",
-       "Schimbarea de după Sf. Constantin cel Mare: prigoana din partea statului încetează, iar lupta se mută în planul învățăturii, adesea în dispută cu filosofiile care îi răstălmăceau conținutul.",
-       "Miza nu mai este viața biologică: ci cea duhovnicească, iar ținta este mântuirea. De aici se înțeleg și cuvintele aspre ale unor apologeți, care vedeau în fiecare erezie urmarea unei influențe filosofice."
+       "Schimbarea de după Sf. Constantin cel Mare: prigoana din partea statului încetează, iar lupta se mută în planul învățăturii, adesea în dispută cu filosofiile care îi răstălmăceau conținutul prin însușiri frauduloase de idei.",
+       "Miza nu mai este viața biologică: ci cea duhovnicească, iar ținta este mântuirea. De aici se înțeleg și cuvintele aspre ale unor apologeți, care vedeau în fiecare erezie urmarea unei influențe filosofice.",
+       "De aceea, în veacurile următoare, filosofia va părea multora „mama tuturor ereziilor”."
       ],
       "extra": [
        "Paginile din manual: 3.4, pp. 152–156.",
-       "Bibliografia capitolului trimite la Ierom. Rafail Noica, Cultura Duhului, și la două volume ale lui Bernard Pouderon."
+       "Bibliografia capitolului: Sfânta Scriptură; Justin, Apologie pour les chrétiens, Sources Chrétiennes 507; Pr. Ioan G. Coman, Patrologie; Ierom. Rafail Noica, Cultura Duhului; Bernard Pouderon, D'Athènes à Alexandrie; Pouderon și Doré, Les apologistes chrétiens et la culture grecque."
       ],
       "termeni": [
        [
         "apofatic",
-        "Care mărturisește că Dumnezeu este mai presus de orice cuvânt și de orice înțelegere."
+        "Care mărturisește că Dumnezeu e mai presus de orice cuvânt și de orice înțelegere."
+       ],
+       [
+        "reducere la absurd",
+        "Dovedirea unei teze prin arătarea faptului că teza contrară duce la o nepotrivire."
+       ],
+       [
+        "impasibil",
+        "Care nu pătimește, nu se schimbă prin suferință."
+       ],
+       [
+        "Porticul",
+        "Școala stoică, numită după porticul în care se aduna."
+       ],
+       [
+        "Academia",
+        "Școala lui Platon."
        ],
        [
         "religie licită",
@@ -1331,18 +1426,6 @@ window.PLATFORMA = {
        [
         "cult imperial",
         "Închinarea adusă împăratului, folosită ca legătură între provinciile Imperiului."
-       ],
-       [
-        "culte orientale",
-        "Religii venite din Răsărit, răspândite în Imperiu în primele veacuri."
-       ],
-       [
-        "identitate doctrinară",
-        "Limpezirea propriei învățături față de altele."
-       ],
-       [
-        "centrifug",
-        "Care trage în afară, depărtând de centru."
        ]
       ],
       "intrebari": [
@@ -1351,91 +1434,110 @@ window.PLATFORMA = {
         "Fiindcă se adresau unor oameni care nu primeau argumentul din Scripturi, dar erau deschiși la potrivirea dintre învățătură și rațiune; iar ei înșiși fuseseră formați în acea filosofie."
        ],
        [
-        "Ce se schimbă în apologetică după Sf. Constantin cel Mare?",
-        "Încetând prigoana din partea statului, accentul se mută de la apărarea vieților la afirmarea și apărarea identității de credință, în dispută cu filosofiile vremii."
+        "Cum argumentează Atenagora unicitatea lui Dumnezeu?",
+        "Pe cale pur rațională, ducând la absurd ipoteze puse una după alta, și sprijinindu-se pe mărturia profeților, primită de păgâni măcar în numele vechimii."
        ],
        [
-        "Sunt apologiile tratate de teologie?",
-        "Nu, spune Pouderon; dar încărcătura lor teologică este bogată, iar autorii sunt martori și lucrători ai formulării dogmei în veacul al doilea."
+        "Ce a preluat creștinismul de la filosofia greacă, după Meyendorff?",
+        "Nu porțiuni din sistemele filosofice, ci concepte elaborate, rafinate de discursul filosofic, care au primit apoi un sens nou în slujba Revelației."
        ],
        [
-        "Cum trebuie înțelese cuvintele aspre ale unor apologeți despre filosofie?",
-        "Din contextul lor: miza era mântuirea, iar ei vedeau în fiecare erezie urmarea unei influențe filosofice asupra credinței."
+        "Ce se schimbă după Sf. Constantin cel Mare?",
+        "Încetând prigoana statului, accentul se mută de la apărarea vieților la afirmarea identității de credință, în dispută cu filosofiile care o răstălmăceau."
        ]
       ],
       "test": [
        [
-        "Caracterul apofatic înseamnă că Dumnezeu este:",
+        "Argumentarea pur rațională a unicității lui Dumnezeu îi aparține lui:",
         [
-         "necunoscut cu totul",
-         "mai presus de orice cuvânt și înțelegere",
-         "cunoscut numai prin rațiune"
+         "Atenagora",
+         "Tațian",
+         "Hermias"
+        ],
+        0
+       ],
+       [
+        "Stoicismul și platonismul au fost, după Pouderon:",
+        [
+         "doar rivale",
+         "deopotrivă rivale și aliate",
+         "fără însemnătate"
         ],
         1
        ],
        [
-        "După Pouderon, publicul apologeților era sensibil mai ales la:",
+        "După Meyendorff, creștinismul a preluat de la greci:",
         [
-         "argumentul din Scripturi",
-         "potrivirea dintre învățătură și rațiune",
-         "minuni"
+         "sisteme filosofice întregi",
+         "concepte care au primit un sens nou",
+         "numai vocabularul liturgic"
         ],
         1
        ],
        [
-        "După recunoașterea creștinismului, apologetica se mută spre:",
+        "Deosebirile de temelie dintre filosofia greacă și Scriptură le semnalează:",
         [
-         "apărarea vieților",
-         "afirmarea identității de învățătură",
-         "scrieri către împărați"
+         "Georges Florovsky",
+         "John Meyendorff",
+         "Jaroslav Pelikan"
         ],
-        1
+        0
        ],
        [
-        "Cultura antică a fost primită de Părinți:",
+        "În veacurile următoare, filosofia va părea multora:",
         [
-         "în întregime",
-         "cu discernământ, prin selecție",
-         "deloc"
+         "mama tuturor ereziilor",
+         "slujnica teologiei",
+         "o pregătire a Evangheliei"
         ],
-        1
+        0
        ]
       ]
      },
      {
       "titlu": "11. Clement Alexandrinul",
-      "intro": "„Pe Dumnezeu Îl caut, nu operele lui Dumnezeu.” Cu această întoarcere a privirii, Clement arată ce este greșit în toată idolatria: confundarea făpturii cu Făcătorul.",
-      "retine": "Clement, urmaș al lui Panten la școala din Alexandria, scrie trilogia Logosului: Protrepticul, Pedagogul și Stromatele. Nu critică întreaga tradiție greacă, ci recunoaște la Platon crâmpeie de adevăr despre Logos. Împarte manifestările idolatre în șapte feluri, toate având la temelie aceeași confuzie între făptură și Făcător.",
+      "intro": "„Pe Dumnezeu Îl caut, nu operele lui Dumnezeu.” Cu această întoarcere a privirii, Clement arată ce e greșit în toată idolatria: confundarea făpturii cu Făcătorul. Sf. Maxim Mărturisitorul îl va numi cel cu adevărat filosof între filosofi.",
+      "retine": "Clement (cca 150–217), născut la Alexandria din părinți păgâni, ucenic și urmaș al lui Panten la școala de acolo, scrie trilogia Logosului: Protrepticul, Pedagogul și Stromatele. Împarte idolatria în șapte feluri, toate având la temelie confuzia dintre făptură și Făcător. Pentru el, credința este premisa cunoașterii, iar adevăratul gnostic este martirul.",
       "ob": [
        "să numești cele trei lucrări ale trilogiei Logosului și ce face fiecare",
-       "să explici care este temeiul comun al tuturor formelor de idolatrie, după Clement",
-       "să spui cine este adevăratul gnostic, după Clement"
+       "să enumeri cele șapte feluri de idolatrie",
+       "să explici de ce nu e contrast între credință și gnoză",
+       "să arăți ce filosofi combate și pentru ce"
       ],
       "puncte": [
-       "Viața și locul: urmaș al lui Panten la cârma școlii din Alexandria; caută Adevărul folosind dialectica filosofică pentru a arăta temeinicia învățăturii creștine.",
+       "Viața: născut pe la 150 la Alexandria, dintr-o familie de păgâni. Se convertește, ajunge ucenic al lui Panten și apoi urmaș al acestuia la cârma școlii din Alexandria. Moare pe la 217.",
        "Trilogia Logosului: Protrepticul, Pedagogul, Stromatele. Un efort de a deosebi gândirea creștină de filosofiile, cosmogoniile și curentele gnostice, maniheice și platonice ale veacului al doilea.",
-       "Protrepticul: are o amplă desfășurare apologetică, apropiată de a lui Atenagora. Arată cum descoperirea prin Logosul Întrupat împlinește multe din înțelesurile tradiției iudaice și ale culturii grecești.",
-       "Icoana lui Orfeu: precum Orfeu îmblânzea fiarele cu cântecul său, așa Hristos Întrupat îmblânzește pe oameni cu cuvintele Sale, spre mântuirea neamului omenesc.",
-       "Pedagogul: omul este ca un copil călăuzit spre desăvârșire de Hristos-Logosul. Împotriva gnosticilor, care disprețuiau starea de copil, Clement aduce locurile biblice care dau pe copii drept pildă de curăție.",
-       "Împotriva gnosticilor și marcioniților: aceștia spuneau că bunătatea lui Dumnezeu și dreptatea Lui nu stau împreună; Clement arată că stau.",
-       "Logos și rațiune omenească: folosind înțelesurile multiple ale cuvântului logos, Clement leagă Logosul de rațiunea omului; prin rațiune, omul trebuie călăuzit de Logos spre o viață morală.",
-       "Morala creștină și societatea: împotriva celor care socoteau că creștinii nu se îngrijesc de viața cetății, arată că morala creștină este temeiul unei morale potrivite societății.",
-       "Adevăratul gnostic: este martirul, cel slobod de patimi, cu pregătire în științele profane și împodobit cu toate virtuțile.",
-       "Grecii și poporul ales: Dumnezeu S-a descoperit și grecilor, dar în parte și nedeplin; poporului ales i S-a descoperit deplin, prin profeți.",
-       "Științele profane: urmând lui Filon și mai ales Sf. Iustin și lui Atenagora, Clement le socotește unelte potrivite pentru scoaterea la lumină a adevărului credinței.",
-       "Cele șapte feluri de idolatrie: toate pornesc din confundarea făpturii cu Făcătorul. Cel dintâi este idolatrizarea cerului și a stelelor, al doilea a lumii plantelor, și așa mai departe.",
-       "Împotriva panteismului: critică pe Heraclit, care punea focul la temelia lumii, și pe Empedocle, cu cele patru elemente. Le numește sisteme ateiste, fiindcă se închină materiei, nu Dumnezeului celui adevărat.",
-       "Întoarcerea privirii: scrie că Îl caută pe Domnul vânturilor și pe Făcătorul lumii, nu lucrurile făcute de El (Cuvânt de îndemn către elini).",
-       "Rodul: Clement schimbă felul în care mulți învățați ai vremii priveau noua credință, arătând că gnoza creștină nu este ceva simplu, ci temei de cunoaștere."
+       "Genul Protrepticului: cuvânt de îndemn, gen inaugurat probabil de Aristotel și folosit apoi de Cleante, Posidonius sau Cicero, și chiar în medicină. Rostul lui era să-l convingă pe cititor să treacă la o anumită școală de gândire; Clement îl mută asupra adevărului creștin.",
+       "Icoana lui Orfeu: precum Orfeu îmblânzea fiarele cu cântecul său, așa Hristos Întrupat îmblânzește pe oameni cu cuvintele Sale, spre mântuirea neamului omenesc (capitolul I).",
+       "Protrepticul, capitolele 3–5: critică cultul politeist, pe care îl pune pe seama demonilor, astrologia, miturile și jertfele omenești.",
+       "Protrepticul, capitolele 7–9: arată că filosofii și poeții greci, mai ales Platon, au desluşit unele lucruri despre Dumnezeu, dar că descoperirea cea mai vrednică de crezare o găsim la profeții Vechiului Testament. În urma ei, Dumnezeu cheamă pe oameni la adevăr prin cuvintele Logosului Însuși.",
+       "Pedagogul, capitolele 1–3: omul e ca un copil călăuzit spre desăvârșire de Hristos-Logosul.",
+       "Pedagogul, capitolele 5–6: împotriva gnosticilor, care disprețuiau starea de copil, Clement aduce locurile biblice care dau pe copii drept pildă de curăție.",
+       "Pedagogul, capitolele 7–13: împotriva gnosticilor și marcioniților, care spuneau că bunătatea lui Dumnezeu și dreptatea Lui nu stau împreună. Folosind înțelesurile multiple ale cuvântului logos, leagă Logosul de rațiunea omului, care trebuie călăuzită spre o viață morală.",
+       "Morala creștină și societatea: împotriva celor care socoteau că creștinii nu se îngrijesc de viața cetății, arată că morala creștină este, prin virtuțile și temeiurile ei dumnezeiești, temelia unei morale potrivite societății.",
+       "Stromata 1: filosofia greacă are frânturi însemnate despre Adevăr; trebuie deosebită filosofia, ca strădanie pregătitoare, de practica sofistică. Moise e mai vechi decât grecii, lucru dovedit și prin calcule cronologice, de unde se explică de ce grecii, inspirându-se din Scriptură, au ajuns să mărturisească despre Logos. Înțeleptul filosofiei antice se apropie de chipul omului credincios.",
+       "Stromata 2: credința este premisă a cunoașterii, un imbold care duce la cultivarea virtuților; virtuțile duc la iubire și la gnoză, iar adevărata cunoaștere este contemplația mistică.",
+       "Stromata 4 și 6: adevăratul gnostic este martirul, cel slobozit de patimi, cu pregătire în științele profane și împodobit cu toate virtuțile.",
+       "Stromata 5 și 6: Dumnezeu S-a descoperit și grecilor, dar în parte și nedeplin; poporului ales i S-a descoperit deplin, prin profeți.",
+       "Stromata 7: urmând lui Filon și mai ales Sf. Iustin și lui Atenagora, Clement socotește toate științele profane unelte potrivite pentru scoaterea la lumină a adevărului credinței.",
+       "Asemănarea cu Dumnezeu se face prin despătimire, lucru remarcat și de filosofii greci. Tema va fi reluată de toată tradiția mistică, rafinată de Sf. Dionisie Areopagitul, Sf. Maxim Mărturisitorul și Sf. Grigorie Palama.",
+       "Cum îl numește Sf. Maxim Mărturisitorul: „cel cu adevărat filosof între filosofi”.",
+       "Credință și gnoză: gnosticul e mai aproape de Dumnezeu, pe o treaptă mai înaltă decât cel care doar crede, fără un parcurs al cunoașterii Scripturii. Dar, subliniază Clement, între credință și gnoză nu este contrast, iar asta a ajutat la o înțelegere mai limpede a credinței de către filosofii timpului.",
+       "Cele șapte feluri de idolatrie, toate având la temelie confuzia dintre făptură și Făcător: idolatrizarea cerului și a stelelor; a regnului vegetal; a schimbărilor soartei, adică a răzbunării sau a stării binevoitoare; a patimilor; a ideilor omenești; cei doisprezece zei din teogonia lui Hesiod și din teologhisirea lui Homer; și idolatrizarea binefacerilor dumnezeiești revărsate peste oameni.",
+       "Filosofii combătuți: Thales din Milet, care punea apa la începutul tuturor; Anaximene și Diogene din Apolonia, care puneau aerul; Parmenide Eleatul, cu universul veșnic întemeiat pe apă și foc; Hipasus Metapontinul și Heraclit Efeseanul, care puneau focul; Empedocle Acragantinul, cu cele patru elemente aflate și în armonie, și în dezacord.",
+       "De ce le numește ateiste: fiindcă aceste sisteme panteiste se închină materiei, nu Dumnezeului celui adevărat.",
+       "Întoarcerea privirii: scrie că Îl dorește cu ardoare pe Domnul vânturilor, pe Domnul focului, pe Făcătorul lumii, și încheie spunând că pe Dumnezeu Îl caută, nu lucrurile făcute de El.",
+       "Ce face metoda lui: dărâmă lumea antică, dar în același timp descifrează în izvoarele filosofiei descoperiri pregătitoare despre Logos. Astfel filosofia greacă renaște în cadrele învățăturii Logosului întrupat.",
+       "Încheierea: arată lumii păgâne că Dumnezeul Bisericii este măsura adevărului tuturor existențelor. Iar în Pedagogul accentuează sensul înalt al viețuirii creștine, în relația Tată–fiu, Pedagog–ucenic."
       ],
       "extra": [
        "Paginile din manual: 4.1.1, pp. 157–163.",
-       "Manualul enumeră cele șapte categorii de idolatrie; aici sunt date numai primele, cât am avut în față. Pentru lista întreagă, vezi p. 162."
+       "Cei care socoteau cultura elină rea și de neîmpăcat cu credința sunt numiți la p. 158: Tațian, Hermias, Epifanie de Salamina, Teodoret de Cyr, Ipolit al Romei și Tertulian. Cei care au nuanțat: Sf. Iustin, Origen, Clement, Sf. Atanasie, Capadocienii, Sf. Maxim Mărturisitorul și Sf. Ioan Damaschin."
       ],
       "termeni": [
        [
         "Protreptic",
-        "Cuvânt de îndemn; scriere care cheamă la o viață nouă."
+        "Cuvânt de îndemn; gen care cheamă cititorul să treacă la o anumită școală de gândire."
        ],
        [
         "Pedagog",
@@ -1456,24 +1558,28 @@ window.PLATFORMA = {
        [
         "despătimire",
         "Curățirea de patimi, ca treaptă a cunoașterii lui Dumnezeu."
+       ],
+       [
+        "contemplație mistică",
+        "Vederea duhovnicească a lui Dumnezeu, treapta cea mai înaltă a cunoașterii."
        ]
       ],
       "intrebari": [
        [
         "Care este trilogia Logosului și ce face fiecare parte?",
-        "Protrepticul cheamă la credință, Pedagogul crește sufletul prin Hristos-Logosul, iar Stromatele adună învățătura mai adâncă a gnozei creștine."
+        "Protrepticul cheamă la credință și critică idolatria, Pedagogul crește sufletul prin Hristos-Logosul, iar Stromatele adună învățătura mai adâncă a gnozei creștine."
        ],
        [
-        "Ce stă la temelia tuturor formelor de idolatrie, după Clement?",
-        "Confundarea făpturii cu Făcătorul: oamenii se închină cerului, stelelor, plantelor sau elementelor, adică unor lucruri făcute."
+        "Care sunt cele șapte feluri de idolatrie?",
+        "Idolatrizarea cerului și a stelelor, a plantelor, a schimbărilor soartei, a patimilor, a ideilor omenești, cei doisprezece zei de la Hesiod și Homer, și idolatrizarea binefacerilor dumnezeiești."
        ],
        [
-        "Cine este adevăratul gnostic?",
-        "Martirul: cel slobozit de patimi, pregătit și în științele profane, împodobit cu toate virtuțile."
+        "De ce nu e contrast între credință și gnoză?",
+        "Fiindcă credința este premisa cunoașterii și imboldul spre virtuți, iar virtuțile duc la iubire și la gnoză; gnoza nu se opune credinței, ci crește din ea."
        ],
        [
-        "Respinge Clement întreaga filosofie greacă?",
-        "Nu. Recunoaște la Platon și în alte locuri crâmpeie de adevăr despre Logos; critică mai ales religiile politeiste și riturile potrivnice Logosului."
+        "Ce filosofi combate Clement și pentru ce?",
+        "Pe Thales, Anaximene, Diogene din Apolonia, Parmenide, Hipasus, Heraclit și Empedocle, fiindcă pun la temelia lumii un element material; le numește sisteme ateiste, întrucât se închină materiei."
        ]
       ],
       "test": [
@@ -1496,25 +1602,34 @@ window.PLATFORMA = {
         1
        ],
        [
-        "Sistemele lui Heraclit și Empedocle sunt numite de Clement:",
+        "„Cel cu adevărat filosof între filosofi” îl numește pe Clement:",
         [
-         "ateiste",
-         "propedeutice",
-         "profetice"
+         "Sf. Maxim Mărturisitorul",
+         "Sf. Vasile cel Mare",
+         "Origen"
         ],
         0
        ],
        [
-        "În Protreptic, Hristos este asemănat, prin puterea cuvântului Său, cu:",
+        "Thales din Milet punea la începutul lucrurilor:",
         [
-         "Orfeu",
-         "Prometeu",
-         "Hercule"
+         "focul",
+         "apa",
+         "aerul"
+        ],
+        1
+       ],
+       [
+        "Genul Protrepticului a fost inaugurat probabil de:",
+        [
+         "Aristotel",
+         "Platon",
+         "Cicero"
         ],
         0
        ],
        [
-        "Temeiul idolatriei este:",
+        "Temeiul tuturor formelor de idolatrie este:",
         [
          "neștiința de carte",
          "confundarea făpturii cu Făcătorul",
@@ -1526,32 +1641,44 @@ window.PLATFORMA = {
      },
      {
       "titlu": "12. Origen",
-      "intro": "Cea mai bună apologie a creștinismului dinaintea Sinodului de la Niceea este scrisă de un om care va fi caterisit și exilat. Origen răspunde lui Celsus folosind armele stoicilor și ale platonicienilor împotriva epicureilor.",
-      "retine": "Contra lui Celsus este socotită cea mai bună apologie dinaintea anului 325. Origen afirmă relativitatea cunoașterii omenești și așază faptele rațiunii pe temelia credinței. Deosebește apologia pe două fronturi: împotriva ereziilor și împotriva filosofiei. Centrul apologiei lui este Logosul, Hristos.",
+      "intro": "Cea mai bună apologie a creștinismului dinaintea Sinodului de la Niceea e scrisă de un om caterisit și exilat. Origen răspunde unui filosof epicureu folosind armele stoicilor și ale platonicienilor, și tot el cade în greșeli din care se vede ce se întâmplă când filosofia nu mai e unealtă, ci temelie.",
+      "retine": "Contra lui Celsus, răspuns dat unei critici scrise pe la 170 de filosoful epicureu Cels, e socotită cea mai bună apologie dinaintea anului 325. Origen deosebește înțelepciunea dumnezeiască de cea omenească, dar arată și că ele au nevoie una de alta. Apologia lui merge pe două fronturi: împotriva ereziilor și împotriva filosofiei. Centrul ei este Logosul, Hristos.",
       "ob": [
-       "să spui ce este Contra lui Celsus și de ce este însemnată",
-       "să arăți cum leagă Origen credința de rațiune",
-       "să cunoști și ce i se reproșează lui Origen"
+       "să spui ce este Contra lui Celsus și de ce e însemnată",
+       "să arăți cum deosebește Origen cele două înțelepciuni",
+       "să explici de ce martorii oculari schimbă totul",
+       "să cunoști și greșelile lui, și de unde vin"
       ],
       "puncte": [
-       "Viața: hirotonit preot de episcopii Teoctist al Cezareei și Alexandru al Ierusalimului; caterisit și exilat de episcopul Dimitrie al Alexandriei; pătimește sub împăratul Deciu și moare la Tyr, în anul 254.",
-       "Opera: unul dintre cei mai roditori scriitori răsăriteni; asimilează toată cultura antică, făcând deopotrivă teologie și filosofie. Întinderea operei lui se compară cu a Fericitului Augustin și a Sf. Ioan Gură de Aur.",
-       "Cum s-a păstrat: prin biblioteca din Cezareea Palestinei, întemeiată de Pamfil; prin traducerile lui Ieronim și Rufin; și prin Filocalia alcătuită din texte ale lui Origen de Sf. Vasile cel Mare și Sf. Grigorie de Nazianz.",
-       "Legătura cu Clement: îi continuă învățătura, deși nu are aceeași prețuire pentru filosofie.",
-       "Contra lui Celsus: apără mesianitatea lui Hristos, autenticitatea Evangheliilor și arată mărginirile și contradicțiile păgânismului. Este socotită cea mai bună apologie dinaintea Sinodului de la Niceea.",
+       "Viața: născut pe la 185 la Alexandria, din părinți creștini; elev al școlii de acolo, condusă de Panten și de Clement, ajunge și el mai târziu la conducerea ei. Audiază și cursurile filosofului neoplatonic Amoniu Sacca.",
+       "Necazurile: hirotonit preot de episcopii Teoctist al Cezareei și Alexandru al Ierusalimului, este caterisit și exilat de episcopul Dimitrie al Alexandriei. Pătimește sub împăratul Deciu și moare la Tyr, în 254.",
+       "Opera: unul dintre cei mai roditori și mai adânci scriitori răsăriteni; asimilează toată cultura antică, făcând deopotrivă teologie și filosofie. Întinderea operei lui se compară cu a Fericitului Augustin și a Sf. Ioan Gură de Aur.",
+       "Cum s-a păstrat: prin biblioteca din Cezareea Palestinei, întemeiată de Pamfil; prin traducerile lui Ieronim și Rufin; și prin Filocalia alcătuită din textele lui de Sf. Vasile cel Mare și Sf. Grigorie de Nazianz.",
+       "Ambivalența: unii cercetători, ca Claudio Moreschini, vorbesc de două personalități, un Origen creștin și unul neoplatonician.",
+       "Legătura cu Clement: îi continuă învățătura, deși nu are aceeași prețuire pentru filosofie; totuși e în mare parte înrâurit de ea.",
+       "Metoda alegorică: o asumă sistematic la tâlcuirea textelor sfinte, mai ales vechi-testamentare, tocmai ca să ocolească tâlcuirile literale ale ereticilor.",
+       "Celsus: filosof epicureu care, într-o scriere de pe la 170, critică aspru creștinismul, tăgăduind mesianitatea și dumnezeirea lui Iisus Hristos.",
+       "Contra lui Celsus: Origen dovedește mesianitatea lui Hristos, autenticitatea Evangheliilor și arată mărginirile și contradicțiile păgânismului. Este socotită cea mai bună apologie dinaintea Sinodului de la Niceea (325).",
        "Arme împrumutate: folosește argumentele școlilor stoice și platonice împotriva celei epicureice, căreia îi aparținea Celsus.",
-       "Credința și rațiunea: cel care nu are numai credință, ci cercetează și cu rațiunea, aduce el însuși argumentele de care s-a încredințat. Iar de vreme ce toate faptele omenești atârnă de o încredere, se cade să credem mai mult în Dumnezeu decât în raționamente.",
-       "Hristos și eroii păgâni: comparându-L cu Hercule, Asclepios sau Dionysos, Origen pune în cumpănă sfințenia vieții fiecăruia și vrednicia celor care au scris despre ei. Despre Hristos au scris martori oculari, care și-au adeverit mărturia prin suferințe.",
+       "Credința și rațiunea: cel care nu are numai credință, ci cercetează și cu rațiunea, aduce el însuși argumentele de care s-a încredințat. Iar de vreme ce toate faptele omenești atârnă de o încredere, se cade să credem mai mult în Dumnezeu decât în raționamente (Contra lui Celsus, I, 11).",
+       "Cele două înțelepciuni: cea omenească, numită de Scriptură înțelepciune a lumii acesteia, care e nebunie la Dumnezeu; și cea dumnezeiască, cu totul deosebită, dăruită prin har. Înțelepciunea omenească nu e decât un exercițiu al sufletului, iar ținta ei este cea dumnezeiască.",
+       "Trei trepte: pornind de la I Corinteni 12, 8–9, Origen deosebește înțelepciunea, cunoașterea și credința.",
+       "Cum stau împreună: niciun om nedeprins cu înțelepciunea omenească nu e în stare s-o înțeleagă pe cea dumnezeiască; dar orice înțelepciune care se mărginește la om este nebunie în fața celei dumnezeiești (Comentariul la Luca, VI, 13–14).",
+       "Hristos și eroii păgâni: comparându-L cu Hercule, Asclepios sau Dionysos, Origen pune în cumpănă sfințenia vieții fiecăruia și vrednicia celor care au scris despre ei.",
+       "Martorii oculari: despre Hristos n-au scris legende, ci martori care au dovedit prin fapte și prin tot felul lor de viață că s-au încredințat de adevărul celor văzute, adeverindu-și istorisirea prin suferințele îndurate (Contra lui Celsus, III).",
        "Viața ca apologie neîncetată: la sfinți este potrivire între viață, mărturisire și apologie; apostolii, martirii și mărturisitorii sunt cu toții martori ai Adevărului.",
        "Despre principii: cea mai timpurie lucrare dogmatică, în care încearcă să împace creștinismul cu filosofia; îndreptată și împotriva lui Marcion, Valentin și Vasilide.",
        "Două fronturi: apologia lui merge deopotrivă împotriva ereziilor și împotriva filosofiei, de care totuși gândirea lui este înrâurită.",
-       "Ce i se reproșează: socotește creatura lucrare a firii dumnezeiești, care este bună, iar nu a voii dumnezeiești; de aici învățătura lui despre existența dintotdeauna a lumii. Manualul pune aceasta pe seama eșecului sintezei dintre cosmologia biblică și presupozițiile platonismului.",
-       "Ce rămâne: rolul Sfintei Scripturi în apologie și metoda alegorică de tâlcuire, pentru înțelesul duhovnicesc al textelor.",
-       "Ce ne învață metoda lui: ne pune în gardă asupra locului pe care trebuie să-l aibă filosofia în apologetică și arată cum poate fi ea asimilată."
+       "Și știința vremii: are multe considerații despre științele timpului, mai ales despre astronomie. Împărtășește multe din concepțiile științei eleniste, îndeosebi în cosmologie, dar critică doctrinele peripatetică, platonică, stoică și gnostică.",
+       "Numirile lui Dumnezeu: pornind de la neputința de a-I cunoaște ființa, Origen arată că Îl cunoaștem din lucrările Sale și din măreția lumii. Îl numește Părintele lumii întregi și însăși rațiunea de a fi a lumii întregi (Despre principii, I, 1, 6).",
+       "Greșelile și de unde vin: din dorința de a-și argumenta sistemul cosmologic cu mijloacele unei gândiri străine de Revelație, Origen face erori care îi schimbă antropologia și hristologia. N-a reușit să deosebească planul ființei de cel al lumii, ajungând la ideea că totul este actualizat veșnic.",
+       "Rădăcina greșelii: eșecul sintezei dintre cosmologia biblică și presupozițiile metafizice ale platonismului. Socotește creatura lucrare a firii dumnezeiești, care e bună, iar nu a voii dumnezeiești, de unde ideea existenței dintotdeauna a lumii.",
+       "Ce rămâne bun: rolul Sfintei Scripturi în apologie și metoda alegorică pentru înțelesul duhovnicesc al textelor.",
+       "Ce ne învață: metoda lui ne pune în gardă asupra locului pe care trebuie să-l aibă filosofia în apologetică și arată totodată cum poate fi ea asimilată."
       ],
       "extra": [
        "Paginile din manual: 4.1.2, pp. 163–167.",
-       "Claudio Moreschini vorbește despre o ambivalență a personalității lui Origen: unul creștin și altul neoplatonician."
+       "Greșelile lui Origen sunt pilda cea mai limpede din manual pentru ce se întâmplă când filosofia nu mai e unealtă, ci devine temelie a teologiei. Merită spus așa la examen."
       ],
       "termeni": [
        [
@@ -1568,11 +1695,15 @@ window.PLATFORMA = {
        ],
        [
         "epicureism",
-        "Școala filosofică a lui Epicur, care tăgăduia purtarea de grijă a zeilor."
+        "Școala lui Epicur, care tăgăduia purtarea de grijă a zeilor."
        ],
        [
         "Filocalia lui Origen",
         "Culegere din scrierile lui, alcătuită de Sf. Vasile cel Mare și Sf. Grigorie de Nazianz."
+       ],
+       [
+        "Amoniu Sacca",
+        "Filosof neoplatonic ale cărui cursuri le-a audiat Origen."
        ],
        [
         "ex nihilo",
@@ -1581,40 +1712,40 @@ window.PLATFORMA = {
       ],
       "intrebari": [
        [
-        "Ce este Contra lui Celsus și de ce este însemnată?",
-        "Apologia prin care Origen apără mesianitatea lui Hristos și autenticitatea Evangheliilor; este socotită cea mai bună apologie a creștinismului dinaintea Sinodului de la Niceea."
+        "Ce este Contra lui Celsus și de ce e însemnată?",
+        "Răspunsul dat criticii scrise pe la 170 de filosoful epicureu Cels; dovedește mesianitatea lui Hristos și autenticitatea Evangheliilor și e socotită cea mai bună apologie dinaintea Sinodului de la Niceea."
        ],
        [
-        "Cum leagă Origen credința de rațiune?",
-        "Spune că rațiunea cercetează, dar se întemeiază pe credință; de vreme ce toate faptele omenești atârnă de o încredere, se cade să credem mai mult în Dumnezeu decât în raționamente."
+        "Cum deosebește Origen cele două înțelepciuni?",
+        "Cea omenească e un exercițiu al sufletului și nebunie în fața celei dumnezeiești; cea dumnezeiască e dăruită prin har. Totuși, cine nu s-a deprins cu cea omenească nu o poate înțelege pe cea dumnezeiască."
        ],
        [
-        "Prin ce se deosebesc Evangheliile de poveștile despre eroii păgâni, după Origen?",
-        "Prin aceea că au fost scrise de martori oculari, care și-au adeverit mărturia prin felul vieții lor și prin suferințele îndurate."
+        "De ce schimbă totul faptul că Evangheliile au martori oculari?",
+        "Fiindcă cei care au scris nu povestesc legende, ci au dovedit prin viața și prin suferințele lor că s-au încredințat de adevărul celor văzute."
        ],
        [
-        "Ce i se reproșează lui Origen?",
-        "Că socotește creatura lucrare a firii dumnezeiești, nu a voii Sale, de unde urmează învățătura greșită despre existența dintotdeauna a lumii."
+        "Care sunt greșelile lui și de unde vin?",
+        "A socotit creatura lucrare a firii dumnezeiești, nu a voii Sale, de unde ideea existenței dintotdeauna a lumii. Vin din eșecul sintezei dintre cosmologia biblică și presupozițiile platonismului."
        ]
       ],
       "test": [
        [
-        "Contra lui Celsus este socotită cea mai bună apologie dinaintea:",
+        "Celsus era filosof:",
         [
-         "Sinodului de la Niceea",
-         "Sinodului de la Efes",
-         "Edictului de la Milan"
-        ],
-        0
-       ],
-       [
-        "Celsus aparținea școlii:",
-        [
-         "stoice",
-         "epicureice",
-         "platonice"
+         "stoic",
+         "epicureu",
+         "platonic"
         ],
         1
+       ],
+       [
+        "Origen a audiat cursurile filosofului:",
+        [
+         "Amoniu Sacca",
+         "Plotin",
+         "Porfiriu"
+        ],
+        0
        ],
        [
         "Filocalia din textele lui Origen a fost alcătuită de:",
@@ -1626,6 +1757,24 @@ window.PLATFORMA = {
         0
        ],
        [
+        "Origen folosește metoda alegorică pentru a evita:",
+        [
+         "tâlcuirile literale ale ereticilor",
+         "limba greacă",
+         "disputa cu filosofii"
+        ],
+        0
+       ],
+       [
+        "Greșeala lui vine din eșecul sintezei dintre cosmologia biblică și:",
+        [
+         "stoicism",
+         "platonism",
+         "gnosticism"
+        ],
+        1
+       ],
+       [
         "Origen moare la Tyr, în anul:",
         [
          "251",
@@ -1633,48 +1782,52 @@ window.PLATFORMA = {
          "258"
         ],
         1
-       ],
-       [
-        "Centrul apologiei lui Origen este:",
-        [
-         "Scriptura",
-         "Logosul, Hristos",
-         "Biserica"
-        ],
-        1
        ]
       ]
      },
      {
       "titlu": "13. Sfântul Atanasie cel Mare",
-      "intro": "Un singur cuvânt luat de la eretici și din filosofia antică, deofiinţă, ajunge punte între conținutul Revelației și mijloacele omenești de a o rosti. Aici se vede, mai limpede ca oriunde, principiul selecției.",
-      "retine": "Opera apologetică a Sf. Atanasie (295–373) este adunată în Cuvânt împotriva elinilor și Despre întruparea Cuvântului. Prin termenul ὁμοούσιος, deofiinţă, el preia o unealtă a potrivnicilor și o umple cu conținut revelațional, răspunzând arienilor și ferind credința de panteism.",
+      "intro": "Un singur cuvânt luat de la eretici și din filosofia antică, deofiinţă, ajunge punte între conținutul Revelației și mijloacele omenești de a o rosti. Dar lucrul cel mai adânc pe care îl face Sf. Atanasie e altul: pune hotarul dintre creat și necreat, iar din el se naște toată teologia de după.",
+      "retine": "Sf. Atanasie (295–373) face deosebirea de temelie între creat și necreat, și de aici între teologie și iconomie, susținând participarea creației la Dumnezeu prin energiile necreate. Prin ὁμοούσιος preia o unealtă a potrivnicilor și o umple cu conținut revelațional. Din 46 de ani de episcopat, peste 16 i-a petrecut în exil.",
       "ob": [
-       "să numești cele două lucrări apologetice ale Sf. Atanasie și ce face fiecare",
-       "să explici ce înseamnă principiul selecției, pe pilda termenului deofiinţă",
-       "să spui ce cosmologii critică Sf. Atanasie și de ce"
+       "să explici deosebirea dintre creat și necreat și ce urmează din ea",
+       "să arăți ce susținea Arie și ce îi răspunde Sf. Atanasie",
+       "să spui ce cosmologii critică și de ce",
+       "să explici principiul selecției pe pilda termenului deofiinţă"
       ],
       "puncte": [
-       "Contextul: după încetarea prigoanelor, scrierile sunt mai întinse și mai adânci, cu deschideri mai largi față de filosofia și științele vremii.",
-       "Cele două lucrări apologetice: Cuvânt împotriva elinilor, în care combate politeismul și arată însemnătatea monoteismului; și Despre întruparea Cuvântului, scrisă înaintea Sinodului I Ecumenic, în care accentuează întruparea, moartea și învierea lui Hristos, răspunzând și obiecțiilor iudeilor.",
+       "Viața: născut la Alexandria în 295; petrece o vreme în pustiul Tebaidei cu Sf. Antonie cel Mare; diacon în Alexandria, ia parte la Sinodul I Ecumenic de la Niceea (325). În 328 e ales patriarh al Alexandriei. Pentru lupta cu arianismul e de cinci ori exilat: din 46 de ani de episcopat, peste 16 i-a petrecut în surghiun.",
+       "Contextul nou: din veacul al IV-lea, creștinismul devine religie îngăduită, iar scrierile capătă mai multă consistență și deschideri mai largi față de filosofia și științele vremii.",
+       "Cele două lucrări apologetice: Cuvânt împotriva elinilor, în care combate politeismul și arată însemnătatea monoteismului; și Despre întruparea Cuvântului, scrisă înaintea Sinodului I, în care accentuează întruparea, moartea și învierea lui Hristos, răspunzând și obiecțiilor iudeilor.",
        "Lucrări dogmatice cu tăiș apologetic: Contra arienilor, unde dovedește din Scriptură și Tradiție dumnezeirea lui Hristos, combătând pe Arie, Sabelie, Pavel de Samosata și Marcel de Ancira.",
-       "Epistolele către Serapion: împotriva arienilor și mai ales a celor care tăgăduiau dumnezeirea Duhului Sfânt.",
-       "Alte scrieri: Epistola despre sinoade, Epistola către Epictet, epistolele hristologice, Apologie către împăratul Constanțiu, Apologie despre fuga sa, Apologia contra arienilor.",
+       "Epistolele către Serapion din Thmuis: împotriva arienilor și mai ales a celor care tăgăduiau dumnezeirea Duhului Sfânt.",
+       "Alte scrieri: Epistola despre sinoade, Epistola către Epictet, epistolele hristologice către episcopul Adelfiu și filosoful Maximus, Apologie către împăratul Constanțiu, Apologie despre fuga sa, Apologia contra arienilor.",
+       "Deosebirea de temelie: Sf. Atanasie face distincția între creat și necreat, iar de aici între teologie și iconomie. Astfel se susține participarea creației la Dumnezeu prin energiile necreate.",
+       "De ce era nevoie de ea: teologia dinainte de Niceea avea în centru iconomia, adică lucrarea Treimii în creație. Părinții Sinodului I se ostenesc să traseze hotarele între creat și necreat, între Treime și cosmos, fără să izoleze Treimea de lume, dar și fără să o confunde cu ea.",
+       "Întinderea apologiei lui: privea nu doar cosmologia, ci și hristologia, și de aici mântuirea.",
        "Specificul gândirii lui: întemeierea biblică a învățăturii despre Treime și a cosmologiei creștine, spre deosebire de cercurile care voiau să sprijine dogma trinitară pe noțiuni ale filosofiei grecești și ajungeau astfel la panteism.",
-       "Termenul deofiinţă: ὁμοούσιος ferește de panteism și se impune în Simbolul de credință niceo-constantinopolitan.",
-       "Sabelianism și arianism: cel dintâi tăgăduia deosebirea Persoanelor, cel de-al doilea despărțea Persoanele până la anularea egalității după ființă.",
-       "Logosul, nu un mijlocitor: prin dogma de la Niceea, Logosul nu mai este un simplu mijlocitor între Dumnezeu și lume, ca în platonism, ci Rațiunea tuturor, Rațiunea personală care face lumea din nimic, din iubire.",
-       "Trei cosmologii criticate: cea epicureică, după care toate s-au făcut de la sine, fără purtare de grijă; cea platoniciană, după care Dumnezeu a făcut toate dintr-o materie mai înainte existentă și veșnică; și cea gnostică a lui Marcion, care punea un alt făcător decât Tatăl Domnului nostru Iisus Hristos.",
-       "Unitate și felurime: spre deosebire de cosmologiile păgâne, unde elementele lumii stau în luptă sau în amestec, în învățătura creștină ele se află prin Logos într-o unitate și o felurime deplină.",
-       "Dovada care se vede: Sf. Atanasie trimite la fecioarele și tinerii care păzesc curăția, ca dovadă a virtuții, și la ceata martirilor, ca dovadă a credinței în nemurire.",
-       "Viața Sf. Antonie: Sfântul Antonie arată înaintea înțelepților elini, care voiau să biruiască propovăduirea Crucii cu silogismele filosofiei, că în cunoașterea lui Dumnezeu credința rămâne cea dintâi.",
-       "Mintea și cartea: la întrebarea care este mai întâi, mintea sau cartea, ei răspund că mintea a născocit cartea; iar Antonie le spune că cel cu mintea sănătoasă nu are nevoie de carte.",
-       "Ce urmează de aici: cunoașterea rațională este mai prejos de cea prin credință, dar nu se cuvine nesocotită; unită cu credința, poate da roade. Credința o ia înaintea argumentării.",
-       "Principiul selecției: Sf. Atanasie ia un termen folosit de eretici, cu rădăcini în filosofia antică, și îl preface în punte între Revelație și mijloacele omenești de a o rosti."
+       "Termenul deofiinţă: ὁμοούσιος ferește de panteism și se impune în Simbolul de credință niceo-constantinopolitan. Sf. Atanasie preia terminologia filosofică și o împlinește cu conținut revelațional, tocmai ca Revelația să fie înțeleasă de oamenii vremii.",
+       "Sabelianismul: tăgăduia deosebirea Persoanelor, spunând că Dumnezeu S-a descoperit ca Ziditor sub chipul Tatălui, iar la Întrupare același Dumnezeu ar fi luat o altă persoană, a Fiului.",
+       "Arianismul: despărțea Persoanele până la anularea egalității după ființă. Arie susținea că Fiul este după ființă o creatură, dar că prin El Dumnezeu a făcut toate, chiar și timpul; că Dumnezeu L-a creat pe Fiul tocmai pentru facerea lumii, Fiul primind puterea creatoare a Tatălui și ajungând astfel Fiu adoptiv.",
+       "Urmarea gravă: la Arie, învățătura despre Logos, care în Scriptură ține de mântuire, se preface într-o speculație despre lume, iar viața Fiului lui Dumnezeu ajunge după cosmos.",
+       "Legătura cu Timaios: pentru cei mai mulți Părinți ai veacului al IV-lea, ce lega cosmologia crezului niceean de cea platonică din Timaios era tocmai învățătura despre Logos. Dar prin cuvintele din Simbol, că toate s-au făcut prin Unul Domn Iisus Hristos, cele două cosmologii se despart de temelie (Jaroslav Pelikan).",
+       "Lumea, din iubire: împotriva oricărei erezii care spunea că Dumnezeu a făcut lumea din nevoie, Sf. Atanasie arată că lumea este lucrarea iubirii și bunătății Lui personale, iar răscumpărarea prin Logosul întrupat este tot expresia acestei iubiri.",
+       "Logosul, nu un mijlocitor: prin dogma de la Niceea, Logosul nu mai e un simplu mijlocitor între Dumnezeu și lume, ca în platonism, ci Rațiunea tuturor, Rațiunea personală care face lumea din nimic, din iubire.",
+       "Trei cosmologii criticate: cea epicureică, după care toate s-au făcut de la sine, din întâmplare, fără nicio purtare de grijă; cea platoniciană, după care Dumnezeu a făcut toate dintr-o materie mai înainte existentă și veșnică; și cea gnostică a lui Marcion, care punea un alt făcător decât Tatăl Domnului nostru Iisus Hristos.",
+       "Unitate și felurime: în cosmologiile păgâne elementele lumii stau în luptă sau în amestec; în învățătura creștină de după Niceea ele se află prin Logos într-o unitate și o felurime deplină. O cosmologie fără Logos este a-logică, adică fără sens, fiindcă elementele lumii sunt unite în Logos fără să se amestece și rămân deosebite fără să se despartă.",
+       "Și împotriva origenismului: disputa Sf. Atanasie a limpezit credința nu numai față de arianism, neoplatonism și gnosticism, ci și față de gândirea origenistă, care, deși se împotrivea arianismului, era pătrunsă de elemente panteiste.",
+       "Dovada din viață: înțelepții și filosofii antichității, scriind atâtea, n-au izbutit să convingă pe nimeni despre nemurire și despre viața în virtute; Hristos, prin cuvinte simple și prin oameni neînvățați la vorbă, a făcut mulți oameni să disprețuiască moartea.",
+       "Ce se poate vedea: dovada virtuții în fecioarele lui Hristos și în tinerii care păzesc curăția, iar credința în nemurire, în ceata atât de mare a martirilor (Despre întruparea Cuvântului, XLVII–XLVIII).",
+       "Sf. Antonie și înțelepții elini: aceștia voiau să biruiască propovăduirea Crucii cu silogismele filosofiei. Antonie îi întreabă ce e mai întâi, lucrarea credinței sau dovedirea rațională, iar ei răspund că lucrarea credinței.",
+       "Răspunsul lui Antonie: credința se naște din simțirea sufletului, iar argumentarea rațională din meșteșugul celor ce construiesc; cei care au lucrarea credinței nu au nevoie de dovedire rațională. Ceea ce noi înțelegem prin credință, voi încercați să dovediți prin judecăți.",
+       "Mintea și cartea: la întrebarea ce e mai întâi, mintea sau cartea, ei răspund că mintea a născocit cartea; iar Antonie le spune că cel cu mintea sănătoasă nu are nevoie de carte.",
+       "Ce urmează de aici: cunoașterea rațională e mai prejos de cea prin credință și chiar neîndestulătoare, dar nu se cuvine nesocotită; unită cu credința, dă roade și face unitatea actului cunoașterii. Credința o ia înaintea argumentării.",
+       "O a treia cunoaștere: Sf. Antonie deosebește cunoașterea rațională, mai prejos decât credința, de cunoașterea rodită din cugetarea diavolească, care este neraţională și strâmbă.",
+       "Principiul selecției: Sf. Atanasie ia un termen folosit de eretici și cu rădăcini adânci în filosofia antică și îl preface în punte între Revelație și mijloacele omenești de a o rosti. Prin aceasta nu dă numai un răspuns arienilor, ci arată un principiu despre raportul dintre teologie și cultura lumii."
       ],
       "extra": [
        "Paginile din manual: 4.1.3, pp. 167–173.",
-       "Sf. Antonie deosebește cunoașterea rațională, mai prejos decât credința, de cunoașterea rodită din cugetarea diavolească, care este neraţională și strâmbă (Viața Sf. Antonie, LXXVI, LXXIX, LXXXI)."
+       "Deosebirea creat–necreat, cu urmarea ei, participarea prin energiile necreate, este cea mai adâncă moștenire a Sf. Atanasie și pregătește direct disputa de mai târziu dintre Sf. Grigorie Palama și Varlaam."
       ],
       "termeni": [
        [
@@ -1682,20 +1835,24 @@ window.PLATFORMA = {
         "Deofiinţă: de aceeași ființă cu Tatăl."
        ],
        [
+        "creat și necreat",
+        "Hotarul dintre Dumnezeu, Care nu e făcut, și tot ce e făcut de El."
+       ],
+       [
+        "teologie și iconomie",
+        "Teologia privește viața lăuntrică a Treimii; iconomia, lucrarea Ei în lume."
+       ],
+       [
+        "energii necreate",
+        "Lucrările lui Dumnezeu prin care făptura se împărtășește de El, fără să-I atingă ființa."
+       ],
+       [
         "arianism",
-        "Erezia lui Arie, care tăgăduia deoființimea Fiului cu Tatăl."
+        "Erezia lui Arie, care socotea Fiul creatură și Fiu adoptiv."
        ],
        [
         "sabelianism",
         "Erezia care tăgăduia deosebirea Persoanelor treimice."
-       ],
-       [
-        "modalism",
-        "Învățătura după care Persoanele ar fi doar moduri de arătare ale aceluiași Dumnezeu."
-       ],
-       [
-        "subordinaționism",
-        "Învățătura care pune Fiul și Duhul mai prejos de Tatăl."
        ],
        [
         "principiul selecției",
@@ -1704,20 +1861,20 @@ window.PLATFORMA = {
       ],
       "intrebari": [
        [
-        "Care sunt cele două lucrări apologetice ale Sf. Atanasie?",
-        "Cuvânt împotriva elinilor, împotriva politeismului, și Despre întruparea Cuvântului, despre întruparea, moartea și învierea lui Hristos."
+        "Ce înseamnă deosebirea dintre creat și necreat și ce urmează din ea?",
+        "Că între Dumnezeu și lume este un hotar de ființă; de aici deosebirea dintre teologie și iconomie și învățătura că făptura se împărtășește de Dumnezeu prin energiile Lui necreate, nu prin ființă."
        ],
        [
-        "Ce înseamnă principiul selecției, pe pilda termenului deofiinţă?",
-        "Că teologia poate lua o unealtă a culturii sau chiar a potrivnicilor și o poate umple cu conținut revelațional; așa a făcut Sf. Atanasie cu ὁμοούσιος."
+        "Ce susținea Arie și ce îi răspunde Sf. Atanasie?",
+        "Arie spunea că Fiul e după ființă creatură, făcut tocmai pentru facerea lumii, deci Fiu adoptiv. Sf. Atanasie răspunde prin ὁμοούσιος, deofiinţă, arătând că Fiul este de aceeași ființă cu Tatăl."
        ],
        [
-        "Ce cosmologii critică Sf. Atanasie?",
-        "Cea epicureică, în care toate se fac de la sine; cea platoniciană, cu o materie veșnică mai înainte existentă; și cea gnostică a lui Marcion, cu un alt făcător decât Tatăl."
+        "Ce cosmologii critică și de ce?",
+        "Cea epicureică, fiindcă scoate purtarea de grijă; cea platoniciană, fiindcă pune o materie veșnică mai înainte existentă; și cea gnostică a lui Marcion, fiindcă pune un alt făcător decât Tatăl."
        ],
        [
         "Ce arată întâmplarea cu Sf. Antonie și înțelepții elini?",
-        "Că în cunoașterea lui Dumnezeu credința o ia înaintea argumentării raționale, fără ca prin aceasta cunoașterea rațională să fie nesocotită."
+        "Că lucrarea credinței vine înaintea dovedirii raționale, fiindcă se naște din simțirea sufletului, pe când argumentarea vine din meșteșug; fără ca prin asta cunoașterea rațională să fie nesocotită."
        ]
       ],
       "test": [
@@ -1731,38 +1888,47 @@ window.PLATFORMA = {
         1
        ],
        [
-        "Despre întruparea Cuvântului a fost scrisă:",
+        "Deosebirea de temelie făcută de Sf. Atanasie este între:",
         [
-         "înainte de Sinodul I Ecumenic",
-         "după Sinodul II Ecumenic",
-         "în exil, la Roma"
+         "suflet și trup",
+         "creat și necreat",
+         "credință și rațiune"
+        ],
+        1
+       ],
+       [
+        "Din 46 de ani de episcopat, Sf. Atanasie a fost exilat:",
+        [
+         "de două ori",
+         "de cinci ori",
+         "niciodată"
+        ],
+        1
+       ],
+       [
+        "După Arie, Fiul a fost creat ca să:",
+        [
+         "mântuiască lumea",
+         "facă lumea",
+         "judece lumea"
+        ],
+        1
+       ],
+       [
+        "În Viața Sf. Antonie, credința se naște din:",
+        [
+         "simțirea sufletului",
+         "citirea cărților",
+         "argumentare"
         ],
         0
        ],
        [
-        "Cosmologia care spune că toate s-au făcut de la sine este:",
+        "O cosmologie fără Logos este, după manual:",
         [
-         "platoniciană",
-         "epicureică",
-         "gnostică"
-        ],
-        1
-       ],
-       [
-        "În Viața Sf. Antonie, la întrebarea ce este mai întâi, răspunsul este:",
-        [
-         "cartea",
-         "mintea",
-         "credința"
-        ],
-        1
-       ],
-       [
-        "Sf. Atanasie a trăit între anii:",
-        [
-         "295–373",
-         "330–379",
-         "335–394"
+         "a-logică, fără sens",
+         "incompletă, dar folositoare",
+         "platonică"
         ],
         0
        ]
@@ -1770,33 +1936,43 @@ window.PLATFORMA = {
      },
      {
       "titlu": "14. Sfântul Vasile cel Mare",
-      "intro": "„Ideile celui de-al doilea au surpat ideile celui dintâi.” Sf. Vasile nu se ia la întrecere cu filosofii despre facerea lumii; arată întâi că ei nu se înțeleg între ei, apoi îi lasă să se lupte singuri.",
-      "retine": "Omiliile la Hexaemeron sunt locul de căpătâi al apologeticii Sf. Vasile (330–379). El combate școlile ioniană și atomistă, care puneau la începutul lumii elemente neraționale, și urmează învățăturii biblice despre creația din nimic, tăgăduind o materie mai înainte existentă și deopotrivă de veche cu Dumnezeu. Metoda lui: întindere, precizie și putere.",
+      "intro": "„Ideile celui de-al doilea au surpat ideile celui dintâi.” Sf. Vasile nu se ia la întrecere cu filosofii despre facerea lumii; arată întâi că ei nu se înțeleg între ei, apoi îi lasă să se lupte singuri. Iar tinerilor le dă o regulă care a rămas: să culeagă din scrierile păgâne ca albina din flori.",
+      "retine": "Omiliile la Hexaemeron sunt locul de căpătâi al apologeticii Sf. Vasile (330–379), iar Omilia Către tineri dă regula selecției. Lumea este pentru el „o școală și un loc de învățătură a sufletelor omenești”. Combate școlile ioniană și atomistă și urmează învățăturii biblice despre creația din nimic. Metoda lui: întindere, precizie și putere.",
       "ob": [
-       "să spui care sunt lucrările apologetice de căpătâi ale Sf. Vasile",
+       "să spui care sunt lucrările apologetice de căpătâi și ce face fiecare",
+       "să explici regula albinei din Omilia Către tineri",
        "să arăți ce le reproșează cosmologiilor grecești",
-       "să descrii metoda lui apologetică în trei cuvinte"
+       "să explici de ce pune hotar minții în cercetarea ființei lucrurilor"
       ],
       "puncte": [
-       "Viața: născut în Cezareea Capadociei, învață la Cezareea Palestinei, la Constantinopol cu retorul Libaniu, și la Atena, unde se împrietenește cu Sf. Grigorie de Nazianz. Botezat de episcopul Dianiu; călătorește în Egipt, Palestina și Mesopotamia.",
+       "Viața: născut în Cezareea Capadociei, învață la Cezareea Palestinei, la Constantinopol cu retorul Libaniu, și la Atena, unde se împrietenește cu Sf. Grigorie de Nazianz. Botezat de episcopul Dianiu; călătorește în Egipt, Palestina și Mesopotamia ca să cunoască viața monahală; ajunge preot și episcop al Cezareei Capadociei.",
+       "Lupta și fapta: se luptă cu arianismul și cu pnevmatomahii, dezvoltând totodată o bogată lucrare filantropică și scriind reguli pentru viața monahală.",
+       "Lucrările de căpătâi: Contra lui Eunomie și Despre Sfântul Duh.",
+       "Omilia Către tineri: pune în valoare discernământul prin care tinerii pot alege din scrierile păgâne, ca albina din flori, ceea ce este bun și de folos, potrivit cu Revelația. Este formularea cea mai limpede a principiului selecției.",
        "Două feluri de tâlcuire: în Omilii la Psalmi folosește metoda alegorică; în Omiliile la Hexaemeron stăpânește înțelesul literal al Scripturii.",
-       "Epistolele: și în ele se găsesc numeroase aspecte apologetice.",
-       "Punctul de plecare al Hexaemeronului: denunțarea celor care aveau o înțelegere autonomă despre lume, și afirmarea adevărului că lumea este făcută de Dumnezeu.",
+       "Epistolele: și în ele, pe teme felurite, se găsesc numeroase aspecte apologetice.",
+       "Punctul de plecare al Hexaemeronului: denunțarea celor care aveau o înțelegere autonomă despre lume, și afirmarea adevărului că lumea e făcută de Dumnezeu, adevăr care se poate pătrunde doar prin vederea duhovnicească, ascetic-contemplativă a Bisericii.",
        "Nu de pe poziții raționaliste: apologia creației nu se face cu argumentele și miturile filosofiei antice, ci printr-o asumare ascetic-contemplativă, legată de cele descoperite lui Moise și scrise în Scriptură.",
-       "Lipsa consensului: Sf. Vasile arată relativitatea concepțiilor cosmologice grecești, fiindcă niciuna nu a rămas neclintită, ci ideile celui de-al doilea le-au surpat pe ale celui dintâi.",
-       "De unde vine aceasta: din subiectivismul fiecărei concepții; filosofii nu au pus la temelia lumii o cauză rațională, ci părerile lor și urmările neștiinței lor dintâi despre Dumnezeu.",
+       "Temeiul cunoașterii: nu principiile răzlețe, contradictorii și părtinitoare desprinse dintr-o cugetare omenească asupra lumii, ci principiile unitare și desăvârșite ale Revelației lui Dumnezeu în istorie.",
+       "Rostul apologiei lui: ca omul să descopere din cele create pe cele necreate. Lumea este „o școală și un loc de învățătură a sufletelor omenești” și un loc unde se poate învăța cunoașterea lui Dumnezeu, fiind prin cele văzute o călăuză a minții spre contemplarea celor nevăzute (Hexaemeron, I, 6).",
+       "„Pânză de păianjen”: așa numește Sf. Vasile concepțiile materialist-autonome ale filosofiei, care nu puneau la temelia creației pe Dumnezeul viu și personal.",
+       "Lipsa consensului: arată relativitatea concepțiilor cosmologice grecești, fiindcă niciuna nu a rămas neclintită, ci ideile celui de-al doilea le-au surpat pe ale celui dintâi, filosofii combătându-se unii pe alții.",
+       "De unde vine aceasta: din subiectivismul fiecărei concepții; filosofii nu au pus la temelia lumii o cauză rațională, ci părerile lor și urmările neștiinței lor dintâi despre Dumnezeu (Hexaemeron, I, 7).",
        "Ce combate: concepțiile eleniste ale școlilor ioniană și atomistă, care puneau la începutul lumii elemente neraționale.",
        "Ce afirmă: creația din nimic, și neputința unei materii mai înainte existente și deopotrivă de veche cu Dumnezeu.",
-       "Nu desființează știința: metoda lui nu anulează osteneala filosofilor și a celor care se îndeletniceau cu astronomia, ci combate pe cei care, cunoscând lumea, nu urcă de la ea la Făcător.",
-       "Credința mai tare decât argumentele: dacă nu le socotești adevărate cele spuse, simpla credință să-ți fie mai puternică decât argumentele logice (Omilii la Hexaemeron, I, 10).",
-       "Lăsați-i să se lupte între ei: Sf. Vasile spune că, de ar încerca să vorbească despre toate câte spun învățații, ar cădea și el în aceeași pălăvrăgeală; mai bine să dea crezare lui Moise și să slăvească pe Făcătorul celor făcute cu înțelepciune.",
-       "Creația nu este autonomă: este locul prezenței Făcătorului, iar omul, văzând-o, este chemat să-și aducă aminte de măreția Lui. În cunoașterea creației trebuie nu numai rațiune, ci și credință și o asumare doxologică.",
-       "Metoda, în trei cuvinte: întindere tematică (cosmologie, gnoseologie), precizie în aflarea slăbiciunilor argumentative ale filosofilor, și putere în expunerea învățăturii Bisericii.",
-       "Terminologia primită cu discernământ: cuvintele aristotelice, platonice sau stoice despre ființă și ipostas sunt luate în chip selectiv și umplute cu conținut revelațional. Prin aceasta răspunde arianismului, macedonianismului și lui Eunomie."
+       "Nu desființează știința: nu anulează osteneala filosofilor și a astronomilor, ci îi combate pe cei care, cunoscând atâtea despre univers, o singură știință din toate n-au descoperit, știința de a înțelege pe Dumnezeu, Ziditorul universului.",
+       "Hotar minții: de aceea spune că „cercetarea ființei fiecărei existențe” nu folosește la zidirea Bisericii, și îndeamnă ca minții să i se pună hotar în curiozitatea ei, fiindcă omul tot nu va pătrunde înțelesul ultim al lucrurilor. În loc de asta, e chemat să dobândească „gândul binecredincios”, prin care mărturisește că toate se țin prin puterea Ziditorului (Hexaemeron, I, 8–9).",
+       "Totuși nu disprețuiește fizica vremii: pornind de la rezultatele ei, fără să le absolutizeze, trece la contemplarea Ziditorului din făpturi. Dacă ți se pare adevărat ceva din cele spuse, mută-ți admirația spre Dumnezeu, Care le-a rânduit așa; iar dacă nu le socotești adevărate, simpla ta credință să-ți fie mai puternică decât argumentele logice (Hexaemeron, I, 10).",
+       "Lăsați-i să se lupte între ei: dacă ar încerca să vorbească despre tot ce spun învățații, ar cădea și el în aceeași pălăvrăgeală; mai bine să dea crezare lui Moise și să slăvească pe Marele Meșter al celor făcute cu înțelepciune (Hexaemeron, I, 11).",
+       "Creația nu e autonomă: este locul prezenței Ziditorului, iar omul, văzând-o, e chemat să-și amintească de măreția Lui. În cunoașterea ei trebuie nu numai rațiune, ci și credință și o asumare doxologică.",
+       "Împotriva lui Eunomie: luptă tocmai ca să ferească taina Întrupării Cuvântului de schema intelectuală a filosofiei antice. Fără să anuleze puterile rațiunii, mărturisește neputința de a atinge ființa lui Dumnezeu și nevoia unei cunoașteri trăite, care nu se epuizează niciodată.",
+       "Metoda, în trei cuvinte: întindere tematică, de la cosmologie la cunoaștere; precizie în aflarea slăbiciunilor argumentative ale filosofilor; și putere în expunerea, în duhul Tradiției, a învățăturii Bisericii.",
+       "Terminologia primită cu discernământ: cuvintele aristotelice, platonice sau stoice despre ființă și ipostas sunt luate selectiv și umplute cu conținut creștin. Prin aceasta răspunde arianismului, macedonianismului și lui Eunomie.",
+       "Cum îl prețuiește manualul: opera Sf. Vasile e poate cea mai bună construcție apologetică a creștinismului primelor veacuri și rămâne un model pentru apologetica de astăzi, cu rădăcini eclesial-liturgice și comunitare."
       ],
       "extra": [
        "Paginile din manual: 4.2.1, pp. 173–177.",
-       "Poziția apologetică a Părinților este dublă: critică manifestările decăzute ale lumii idolatre și, totodată, primește valorile ei bune, așezându-le într-o vedere unitară după Revelație (p. 177)."
+       "Omilia Către tineri, cu pilda albinei, e textul pe care îl poți cita cel mai bine dacă te întreabă cineva cum trebuie să se poarte un creștin cu cultura lumii."
       ],
       "termeni": [
        [
@@ -1816,41 +1992,54 @@ window.PLATFORMA = {
         "Învățătura după care lumea se alcătuiește din atomi, prin mișcare întâmplătoare."
        ],
        [
-        "teonom",
-        "Care își are rânduiala de la Dumnezeu."
+        "pnevmatomahi",
+        "Cei care luptau împotriva dumnezeirii Duhului Sfânt."
        ],
        [
-        "gnoseologie",
-        "Învățătura despre cunoaștere."
+        "gândul binecredincios",
+        "Cugetul care mărturisește că toate se țin prin puterea Ziditorului."
+       ],
+       [
+        "ipostas",
+        "Persoană; termen filosofic umplut de Părinți cu înțeles creștin."
        ]
       ],
       "intrebari": [
        [
-        "Care este lucrarea apologetică de căpătâi a Sf. Vasile?",
-        "Omiliile la Hexaemeron, unde apără adevărul creației de către Dumnezeu împotriva celor care socoteau lumea autonomă."
+        "Care sunt lucrările apologetice de căpătâi ale Sf. Vasile?",
+        "Omiliile la Hexaemeron, pentru apărarea adevărului creației; Contra lui Eunomie și Despre Sfântul Duh, pentru învățătura de credință; și Omilia Către tineri, pentru raportul cu cultura păgână."
        ],
        [
-        "Ce le reproșează Sf. Vasile cosmologiilor grecești?",
-        "Că nu se înțeleg între ele și se surpă una pe alta, fiindcă nu au pus la temelia lumii o cauză rațională, ci părerile lor pornite din neștiința despre Dumnezeu."
+        "Ce spune regula albinei din Omilia Către tineri?",
+        "Că tinerii pot alege din scrierile păgâne, ca albina din flori, numai ceea ce este bun și de folos, potrivit cu Revelația, lăsând restul."
        ],
        [
-        "Desființează Sf. Vasile știința vremii?",
-        "Nu. Nu anulează osteneala filosofilor și a astronomilor, ci îi combate pe cei care, cunoscând lumea, nu se ridică de la ea la Făcătorul ei."
+        "Ce le reproșează cosmologiilor grecești?",
+        "Că nu se înțeleg între ele și se surpă una pe alta, fiindcă nu au pus la temelia lumii o cauză rațională, ci părerile lor pornite din neștiința despre Dumnezeu; le numește pânză de păianjen."
        ],
        [
-        "Cum se poate descrie metoda lui apologetică?",
-        "Prin întindere tematică, precizie în aflarea slăbiciunilor argumentative și putere în expunerea învățăturii Bisericii."
+        "De ce pune hotar minții în cercetarea ființei lucrurilor?",
+        "Fiindcă omul tot nu va pătrunde înțelesul lor ultim, iar o astfel de cercetare nu folosește la zidirea Bisericii; în locul ei cere gândul binecredincios, că toate se țin prin puterea Ziditorului."
        ]
       ],
       "test": [
        [
-        "Omiliile la Hexaemeron folosesc mai ales:",
+        "Pilda albinei care culege din flori este din:",
         [
-         "metoda alegorică",
-         "înțelesul literal",
-         "metoda tipologică"
+         "Omilia Către tineri",
+         "Omiliile la Hexaemeron",
+         "Despre Sfântul Duh"
         ],
-        1
+        0
+       ],
+       [
+        "Concepțiile materialist-autonome sunt numite de Sf. Vasile:",
+        [
+         "pânză de păianjen",
+         "basme învechite",
+         "pălăvrăgeală"
+        ],
+        0
        ],
        [
         "Sf. Vasile combate școlile:",
@@ -1862,22 +2051,22 @@ window.PLATFORMA = {
         0
        ],
        [
-        "Sf. Vasile a învățat la Atena împreună cu:",
+        "Lumea este, după Sf. Vasile:",
         [
-         "Sf. Grigorie de Nyssa",
-         "Sf. Grigorie de Nazianz",
-         "Sf. Ioan Gură de Aur"
+         "o entitate autonomă",
+         "o școală a sufletelor omenești",
+         "o umbră a lumii ideilor"
         ],
         1
        ],
        [
-        "Creația este, după Sf. Vasile:",
+        "Cu Eunomie se luptă ca să ferească de filosofie:",
         [
-         "o entitate autonomă",
-         "locul prezenței Făcătorului",
-         "o umbră a lumii ideilor"
+         "taina Întrupării Cuvântului",
+         "rânduiala monahală",
+         "textul Scripturii"
         ],
-        1
+        0
        ],
        [
         "Sf. Vasile cel Mare a trăit între anii:",
@@ -1892,35 +2081,45 @@ window.PLATFORMA = {
      },
      {
       "titlu": "15. Sfinții Grigorie de Nazianz și Grigorie de Nyssa",
-      "intro": "„Credința este împlinirea rațiunii noastre.” Sf. Grigorie de Nazianz nu alungă rațiunea, dar arată ce se întâmplă când o rațiune neînduhovnicită e pusă să măsoare taina: slăbiciunea ei pare slăbiciune a tainei.",
-      "retine": "Sf. Grigorie de Nazianz (329–390) cere lepădarea cosmologiilor grecești și primirea unei cosmologii teonome, cu un Dumnezeu viu și personal. Sf. Grigorie de Nyssa (335–394) arată că nu există o singură metodă de a învăța pe toți: fiecare om trebuie întâmpinat după locul din care vine.",
+      "intro": "„Credința este împlinirea rațiunii noastre.” Sf. Grigorie de Nazianz nu alungă rațiunea, dar arată ce se întâmplă când o rațiune neînduhovnicită e pusă să măsoare taina: slăbiciunea ei pare slăbiciune a tainei. Iar fratele Sf. Vasile adaugă regula cea mai folositoare pentru un apologet: felul bolii arată și felul vindecării.",
+      "retine": "Sf. Grigorie de Nazianz (329–390) cere lepădarea cosmologiilor grecești și primirea uneia teonome, cu un Dumnezeu viu și personal. Sf. Grigorie de Nyssa (335–394) arată că nu există o singură metodă de a învăța pe toți: fiecare om se întâmpină după ideile din care vine. Prin capadocieni, principiul selecției devine calea împărătească a apologeticii răsăritene.",
       "ob": [
-       "să arăți cum leagă Sf. Grigorie de Nazianz credința de rațiune",
-       "să spui ce cere el contemporanilor săi să lepede",
-       "să explici principiul metodic al Sf. Grigorie de Nyssa"
+       "să spui ce cere Sf. Grigorie de Nazianz să se lepede și ce pune în loc",
+       "să explici cum leagă credința de rațiune",
+       "să explici principiul metodic al Sf. Grigorie de Nyssa",
+       "să arăți ce înseamnă a cunoaște prin aceea că nu cunoști"
       ],
       "puncte": [
-       "Sf. Grigorie de Nazianz, viața: născut la Arianz; tatăl său, Grigorie, era episcop de Nazianz, trecut la creștinism prin osteneala mamei sale, Nona.",
-       "Opera: apără învățătura despre Sfânta Treime împotriva eunomienilor și macedonienilor. Cuvântările tratează probleme dogmatice, apologetice, morale și personale; poeziile au cuprins dogmatic, moral sau istoric și sunt scrise ca alternativă la poeziile păgâne.",
-       "Cele cinci cuvântări teologice: aici se vede limpede atitudinea lui apologetică, prin care pune cosmologia teonomă în contrast cu cele grecești.",
-       "Ce cere să se lepede: tăcerea lui Pitagora, grăunțele orfice, mândria lui „El a zis”, ideile lui Platon, trecerile sufletelor în alte trupuri și amintirile lor.",
-       "Ce pune în loc: o cosmologie cu un Dumnezeu viu, personal, Care poate fi cunoscut prin trăire și rămâne totodată mai presus de cunoaștere.",
-       "Buna rânduială a lumii: cele văzute ne ajută să-L cunoaștem pe Dumnezeu și ne sunt călăuză spre vederea celor mai presus de vedere, dar nu trebuie să ne păgubească de Dumnezeu prin măreția lor (Cele cinci cuvântări teologice, II, 13).",
-       "Împotriva idolatrizării creației: această poziție este îndreptată deopotrivă împotriva celor care se închinau creației și a celor care o socoteau autonomă.",
-       "Primejdia rațiunii neînduhovnicite: când prețuim mai mult puterea rațiunii și părăsim credința, rațiunea se arată biruită de puterea realității, fiindcă e sprijinită de unealta slabă a înțelegerii noastre.",
-       "Urmarea: slăbiciunea rațiunii ajunge să pară slăbiciune a tainei; iar subțirimea raționamentului scoate la iveală „kenoza crucii” (I Corinteni 1, 17). Credința este împlinirea rațiunii noastre.",
-       "Sf. Grigorie de Nyssa, viața: frate cu Sf. Vasile cel Mare, născut în Cezareea Capadociei; retor, căsătorit, iar după moartea soției se retrage la mănăstirea Iris din Pont. Ales episcop de Nyssa în 371, împotriva voii sale; pierde scaunul în 376 prin uneltiri ariene; ia parte la Sinodul al II-lea Ecumenic (381).",
+       "Sf. Grigorie de Nazianz, viața: născut la Arianz; tatăl său, Grigorie, episcop de Nazianz, trecut la creștinism prin osteneala mamei sale, Nona. Studiază la Cezareea Capadociei, Cezareea Palestinei, Alexandria și Atena, unde se împrietenește cu Sf. Vasile. Hirotonit preot de tatăl său, vine la Constantinopol chemat de comunitatea de acolo, ajunge patriarh și ia parte la Sinodul al II-lea Ecumenic (381). Din pricina tulburărilor pentru scaunul patriarhal, se retrage ca episcop la Nazianz.",
+       "Opera: Cele cinci cuvântări teologice, rostite în biserica Anastasia din Constantinopol, apără învățătura despre Sfânta Treime împotriva eunomienilor și macedonienilor. Poeziile au cuprins dogmatic, moral sau istoric și sunt scrise mai ales ca alternativă la poeziile păgâne. Unele epistole combat apolinarismul.",
+       "Ce cere să se lepede: tăcerea lui Pitagora și grăunțele orfice; mândria exprimată prin „El a zis”; ideile lui Platon, trecerile sufletelor în alte trupuri și amintirile lor; ateismul lui Epicur, atomii și plăcerea nevrednică de un filosof; purtarea de grijă meschină și meșteșugită a lui Aristotel, cu sufletele muritoare; încruntarea mândră a stoicilor, lăcomia și hoinăreala cinicilor; și aiurelile despre zei, jertfe, idoli, magie și puterea aștrilor (Cele cinci cuvântări teologice, I, 10).",
+       "Ce pune în loc: îi cheamă să filosofeze despre lume, despre materie, despre suflet, despre firile raționale ale celor bune și rele, despre înviere, despre judecată, despre răsplată și despre patimile lui Hristos.",
+       "Cosmologia teonomă: în centrul ei stă un Dumnezeu viu, personal, Care poate fi trăit și rămâne totodată mai presus de cunoaștere.",
+       "Deosebirea Ziditor–făptură: o accentuează, ca și Sf. Vasile și Sf. Atanasie, chemând pe om să vadă în creație lucrarea Ziditorului și să urce de la măreția și rânduiala ei la credința în Dumnezeu.",
+       "Împotriva celor două rătăciri: această poziție e îndreptată deopotrivă împotriva celor care se închinau creației și a celor care o socoteau autonomă.",
+       "Buna rânduială a celor văzute ne ajută doar să-L cunoaștem pe Dumnezeu și ne e călăuză spre vederea celor mai presus de vedere, dar nu trebuie să ne păgubească de Dumnezeu prin măreția lor (Cuvântarea II, 13).",
+       "Primejdia rațiunii neînduhovnicite: când prețuim mai mult puterea rațiunii, părăsind credința și nesocotind autoritatea Duhului, rațiunea se arată biruită de puterea realității, fiindcă e sprijinită de unealta slabă a înțelegerii noastre.",
+       "Urmarea: slăbiciunea rațiunii ajunge să pară slăbiciune a tainei; iar subțirimea raționamentului scoate la iveală „kenoza crucii” (I Corinteni 1, 17). Căci credința este împlinirea rațiunii noastre (Cuvântarea III, 21).",
+       "Ce urmează de aici: rațiunea își află împlinirea în credință. Luată de sine, ea nu poate prinde taina, ci o slăbește, lipsind lumea de caracterul ei tainic, haric și teonom.",
+       "Calea împărătească: principiul selecției aflat la Sf. Vasile devine, prin capadocieni, calea împărătească a apologeticii răsăritene, urmată în raportarea teologiei ortodoxe la orice civilizație și la culmile oricărei culturi.",
+       "Sf. Grigorie de Nyssa, viața: frate cu Sf. Vasile, născut în Cezareea Capadociei. Ajunge retor, se căsătorește, iar după moartea soției se retrage la mănăstirea Iris din Pont, dedicându-se ascezei și studiului. În 371 e ales episcop de Nyssa împotriva voii sale; pierde scaunul în 376 prin uneltiri ariene; ia parte la Sinodul al II-lea Ecumenic (381).",
        "Opera dogmatică: scrierile împotriva lui Eunomie și a lui Apolinarie, Dialogul despre suflet și înviere, Despre credință către Simplicius, Despre Treime către Eustațiu.",
-       "Opera exegetică: Despre crearea omului, Explicație apologetică la Hexaemeron, Despre pitonisă, Despre rugăciunea domnească; de asemenea Despre viața lui Moise.",
-       "Dumnezeul cel Personal: nu o putere fără față și nici o ființă panteistă, ci Dumnezeu întreit în Persoane (Tâlcuire la Cântarea Cântărilor, VIII).",
-       "Cunoașterea prin analogie: pornind de la frumusețea și măreția creației, se urcă spre Ziditorul ei; dar se naște confuzie la cei care se opresc numai la suprafața lumii.",
-       "Deosebirea de temelie: creația are un caracter tainic, nevăzut, care nu se prinde cu simțurile, și se deosebește din temelie de Făcătorul necreat și veșnic.",
-       "Principiul metodic: ținta învățăturii este una, dar metoda nu este aceeași pentru oricine. Cel venit din iudaism se leagă de un fel de idei, cel venit din păgânism de altele, iar cel venit din partida lui Eunomie, a lui Manes sau a lui Marcion, de altele.",
-       "Scopul: metoda apologetică a Sf. Grigorie de Nyssa are drept țintă „zidirea Bisericii”, prin întâmpinarea deosebită a fiecăruia dintre cei care nu cunosc credința în Hristos."
+       "Opera exegetică și restul: Despre crearea omului, Explicație apologetică la Hexaemeron, Despre pitonisă, Despre rugăciunea domnească, Despre viața lui Moise, Tâlcuire la Cântarea Cântărilor și Marele cuvânt catehetic, acesta din urmă cu un caracter apologetic apăsat.",
+       "Împotriva cosmologiei platonice: arată că lumea are un început, afirmând totodată felurimea ei în unitate. Creația are început și sfârșit, la fel ca mișcarea proprie ei.",
+       "Unul, cu alt înțeles: folosește numirea de Unul, obișnuită în neoplatonism, dar cu un sens cu totul deosebit. Unul nu e o esență fără față, nici una panteistă, ci Dumnezeu cel Personal, întreit în Persoane (Tâlcuire la Cântarea Cântărilor, VIII).",
+       "Cunoașterea prin analogie: pornind de la frumusețea și măreția creației, se urcă spre Ziditor; dar se naște confuzie la cei care se opresc numai la suprafața lumii. De aici caracterul tainic al creației, care nu se prinde cu simțurile și se deosebește din temelie de Ziditorul necreat și veșnic.",
+       "Principiul metodic: nu există o singură metodă de a învăța pe toți cei care se apropie de învățătură. Ținta e una, dar calea de a o propovădui nu e aceeași pentru oricine: cel venit din iudaism se leagă de un fel de idei, cel care a trăit în păgânism de altele, iar la fel e și cu cel din partida lui Eunomie, a lui Manes, a lui Marcian, Valentin sau Vasilide.",
+       "Regula: fiindcă fiecare are vederi deosebite, lupta se duce altfel cu fiecare. Iar motivul îl dă Sf. Grigorie într-o singură frază: totdeauna felul bolii ne arată și pe al vindecării (Marele cuvânt catehetic).",
+       "Dubla atenție: o flexibilitate a metodei, potrivită fiecărei împrejurări, împreună cu păstrarea neștirbită a Adevărului, neatins în conținut de împrejurările în care e mărturisit. De aceea trebuie să cunoaștem starea, orientările și ideile celui căruia ne adresăm.",
+       "Unirea înaintea cunoașterii: pentru Sf. Grigorie de Nyssa, unirea este condiția cunoașterii lui Dumnezeu, și nu invers. Cu cât sufletul se unește mai mult cu Dumnezeu, cu atât crește dorința de apropiere. În asta stă adevărata cunoaștere: a cunoaște prin aceea că nu cunoști.",
+       "Neputința cuvântului: toată știința minții omenești este slabă în rostirea celor neajunse. În Omilii la Ecclesiast arată că Dumnezeu, identificat cu Binele, e mai presus de puterea noastră de înțelegere, fiindcă mintea noastră lucrează în spațiu și timp, iar Dumnezeirea e dincolo de veacuri și de spațiu.",
+       "Ce îi rămâne minții: să constate că Cel căutat e cu totul altceva decât lucrurile care pot fi cunoscute, și să ia o atitudine apofatică, de tăcere și admirație în fața tainei.",
+       "Urcușul lui Moise: urcușul catafatic-apofatic al omului spre Dumnezeu este asemănat cu urcușul lui Moise pe muntele Sinai.",
+       "Încheierea capitolului: creștinismul răsăritean nu s-a așezat niciodată pe o poziție potrivnică rațiunii, filosofiei sau științei, dar nici nu a supraestimat puterile rațiunii. Nu face din rațiune un zeu, dar nici nu o anulează, ci o privește ca pe un dar al lui Dumnezeu, încurajând cunoașterea și progresul științei autentice."
       ],
       "extra": [
        "Paginile din manual: 4.2.2 și 4.2.3, pp. 177–182.",
-       "Principiul Sf. Grigorie de Nyssa, că metoda se schimbă după ascultător, este cel mai folositor lucru din tot capitolul pentru o apologetică de azi."
+       "Fraza „felul bolii ne arată și pe al vindecării” este cel mai folositor lucru din tot capitolul pentru o apologetică de azi: metoda se schimbă după ascultător, adevărul rămâne același."
       ],
       "termeni": [
        [
@@ -1930,6 +2129,14 @@ window.PLATFORMA = {
        [
         "kenoză",
         "Golirea de slavă; la Sf. Pavel, smerirea lui Hristos până la cruce."
+       ],
+       [
+        "catafatic",
+        "Vorbirea despre Dumnezeu prin afirmații, pornind de la lucrările Lui."
+       ],
+       [
+        "apofatic",
+        "Vorbirea prin tăgăduiri, care mărturisește că Dumnezeu e mai presus de înțelegere."
        ],
        [
         "eunomieni",
@@ -1950,20 +2157,20 @@ window.PLATFORMA = {
       ],
       "intrebari": [
        [
-        "Cum leagă Sf. Grigorie de Nazianz credința de rațiune?",
+        "Ce cere Sf. Grigorie de Nazianz să se lepede și ce pune în loc?",
+        "Tăcerea lui Pitagora, grăunțele orfice, ideile lui Platon și trecerea sufletelor, ateismul lui Epicur, providența meschină a lui Aristotel, mândria stoicilor și hoinăreala cinicilor. În loc cere să se filosofeze despre lume, suflet, înviere, judecată și patimile lui Hristos."
+       ],
+       [
+        "Cum leagă credința de rațiune?",
         "Spune că atunci când prețuim mai mult rațiunea și părăsim credința, slăbiciunea rațiunii ajunge să pară slăbiciune a tainei; iar credința este împlinirea rațiunii noastre."
        ],
        [
-        "Ce cere Sf. Grigorie de Nazianz contemporanilor săi?",
-        "Să lepede cosmologiile grecești, tăcerea lui Pitagora, grăunțele orfice, ideile lui Platon și trecerea sufletelor în alte trupuri, și să primească o cosmologie cu un Dumnezeu viu și personal."
-       ],
-       [
         "Care este principiul metodic al Sf. Grigorie de Nyssa?",
-        "Că ținta învățăturii este una, dar metoda nu poate fi aceeași pentru toți: fiecare trebuie întâmpinat după ideile din care vine, fie din iudaism, fie din păgânism, fie dintr-o erezie."
+        "Că ținta învățăturii e una, dar metoda nu poate fi aceeași pentru toți: fiecare se întâmpină după ideile din care vine, fiindcă totdeauna felul bolii arată și felul vindecării."
        ],
        [
-        "Ce arată cunoașterea prin analogie și unde este primejdia ei?",
-        "Arată că de la frumusețea creației se poate urca spre Ziditor; primejdia este oprirea la suprafața lumii, care naște confuzia între făptură și Făcător."
+        "Ce înseamnă a cunoaște prin aceea că nu cunoști?",
+        "Că unirea cu Dumnezeu vine înaintea cunoașterii Lui; cu cât sufletul se unește mai mult, cu atât vede mai limpede că Dumnezeu e mai presus de înțelegere, iar aceasta e cunoașterea cea adevărată."
        ]
       ],
       "test": [
@@ -1977,38 +2184,47 @@ window.PLATFORMA = {
         0
        ],
        [
-        "Sf. Grigorie de Nyssa a fost ales episcop în anul:",
+        "„Felul bolii ne arată și pe al vindecării” este din:",
         [
-         "371",
-         "376",
-         "381"
+         "Marele cuvânt catehetic",
+         "Cele cinci cuvântări teologice",
+         "Despre viața lui Moise"
         ],
         0
        ],
        [
-        "După Sf. Grigorie de Nyssa, metoda de a învăța pe alții:",
+        "Sf. Grigorie de Nyssa folosește numirea de Unul cu înțelesul de:",
         [
-         "este una singură pentru toți",
-         "se schimbă după ascultător",
-         "nu are însemnătate"
+         "esență impersonală",
+         "Dumnezeu Personal, întreit în Persoane",
+         "principiu material"
         ],
         1
        ],
        [
-        "Sf. Grigorie de Nazianz cere lepădarea:",
+        "Pentru Sf. Grigorie de Nyssa, unirea cu Dumnezeu este:",
         [
-         "ideilor lui Platon și a grăunțelor orfice",
-         "Scripturii Vechiului Testament",
-         "retoricii"
+         "urmarea cunoașterii",
+         "condiția cunoașterii",
+         "fără legătură cu cunoașterea"
+        ],
+        1
+       ],
+       [
+        "Urcușul catafatic-apofatic este asemănat cu:",
+        [
+         "urcușul lui Moise pe Sinai",
+         "scara lui Iacov",
+         "călătoria lui Avraam"
         ],
         0
        ],
        [
-        "Cei doi Grigorie au apărat Treimea împotriva:",
+        "Prin capadocieni, principiul selecției devine:",
         [
-         "eunomienilor și macedonienilor",
-         "montaniștilor",
-         "donatiștilor"
+         "calea împărătească a apologeticii răsăritene",
+         "o abatere",
+         "o regulă monahală"
         ],
         0
        ]
