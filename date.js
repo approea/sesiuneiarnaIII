@@ -12749,6 +12749,427 @@ window.PLATFORMA = {
         1
        ]
       ]
+     },
+     {
+      "titlu": "42. Jainismul: Parsva, Mahavira, doctrina și asceza",
+      "intro": "Religia în care ascetul strecoară apa printr-un filtru nu din igienă, ci ca să nu ucidă făpturile mărunte din ea, poartă mască pe față ca să nu înghită vreo insectă și mătură pământul înaintea piciorului gol. Modulul dă jainismul în întregime: întemeietorii, alcătuirea universului, substanța karmică cu cele șase culori, și asceza, în care singura viață la adresa căreia poate atenta un jainist e propria lui viață.",
+      "retine": "Mahavira nu a fost întemeietorul unei noi doctrine, ci doar reformatorul uneia mai vechi: el socotea că la iluminare a dobândit înțelepciunea absolută a ceva ce atât el, cât și comunitatea sa cunoscuseră mai înainte, dar la un nivel imperfect și parțial. Iar jainismul, ca și Samkhya, e o doctrină atee, în sensul că respinge credința în crearea lumii de către Dumnezeu.",
+      "ob": [
+       "să explici ce sunt tirthamkarii și să dai biografiile lui Parsva și Mahavira",
+       "să arăți deosebirea dintre digambara și svetambara",
+       "să dai alcătuirea universului, ajiva și jiva, și învățătura despre substanța karmică și cele șase culori",
+       "să prezinți cele cinci mari legăminte și ahimsa dusă până la capăt"
+      ],
+      "puncte": [
+       "Cui a fost atribuită întemeierea jainismului: lui Vardhamana Mahavira, un contemporan al lui Buddha. Acesta nu era însă decât ultimul dintr-o serie de tirthamkara, literal „făcători de vad”, adică „înaintemergători, vestitori ai mântuirii”.",
+       "Întâiul dintre ei, Rsabha sau Adișvara, „maestrul inițial”: ar fi trăit, după legendă, cu miliarde de ani în urmă, la început ca prinț, apoi ascet, înainte de a intra în Nirvana, pe muntele Kailasa.",
+       "Ce au ceilalți douăzeci și unu: o biografie asemănătoare, care nu e altceva decât viața lui Mahavira transfigurată în paradigmă: toți sunt de neam regesc, devin asceți și întemeietori ai unor comunități religioase.",
+       "Cui se recunoaște o anume istoricitate: celui de al 23-lea tirthamkara, Parsva, și celui de al 24-lea și ultimul, Vardhamana Mahavira.",
+       "Parsva, născut pe la 872 înainte de Hristos: era fiul unui rege din Benares. Se pare că a devenit ascet pe la treizeci de ani, a dobândit prin meditație cunoașterea absolută și, după ce a întemeiat opt comunități religioase, a murit după vârsta de o sută de ani, pe vârful unui munte, cu aproximativ două secole și jumătate înaintea lui Mahavira. Se bucură și astăzi de o mare popularitate în cultul și mitologia jainistă.",
+       "Cum e reprezentat orice tirthamkara în iconografia jainistă: de preferință, dacă nu în poziție yoga, atunci în picioare, având o atitudine de „revocare a timpului”, kayotsarga: rigid, drept și nemișcat, cu brațele țepene lăsate în jos și cu degetele de la picioare îndreptate drept înainte.",
+       "Cum e fizicul lui ideal: comparat cu cel al unui leu, cu piept și umeri puternici, fără șolduri, fese zvelte de felină, abdomen înalt și degete puternice la mâini și la picioare, alungite și bine modelate. Toracele lat și neted, bine dezvoltat și fără nicio concavitate, arată vădit efectul exercițiilor îndelungate de respirație, practicate după regulile Yoga.",
+       "De ce e numit un astfel de ascet „erou”, vira: întrucât a dobândit suprema biruință omenească. Acesta e sensul numelui Mahavira, „marele erou”, dat contemporanului lui Buddha, Vardhamana, al 24-lea tirthamkara.",
+       "Cum e numit și de unde vine numele religiei: sfântul ascet e numit și Jina, „învingătorul”, iar ucenicii lui, prin urmare, jainas, „urmașii sau fiii învingătorului”.",
+       "Când și unde s-a născut Mahavira: în jurul anului 540 înainte de Hristos, în Kundapura sau Kundagrama, în apropiere de Vaisali.",
+       "Legenda nașterii: frumoasa regină Trisala, soția regelui Siddhartha, a avut o serie de vise foarte ciudate, iar învățații care le-au tâlcuit au vestit că va naște un fiu care va cunoaște și va propovădui adevărul suprem oamenilor. Ea a născut un fiu care se deosebea de departe prin frumusețe și înțelepciune, iar părinții i-au pus numele Vardhamana.",
+       "Ce a făcut la maturitate: s-a căsătorit cu o tânără nobilă, Yasoda, care i-a născut o fiică. Când a împlinit 28 de ani i-au murit părinții, iar el a hotărât să devină ascet, însă abia după doi ani a primit încuviințarea fratelui său mai mare de a deveni eremit.",
+       "Cum a început: a îmbrăcat veșmântul monahal, și-a ras părul capului și s-a dedicat meditației. După treisprezece luni de viață în acest fel, și-a aruncat veșmântul monahal, pribegind vreme de doisprezece ani absolut gol, ca ascet.",
+       "Unde a dobândit iluminarea: în Jrimbhikagrama, pe malul unui fluviu, sub un arbore numit sala. Din acel moment a devenit un Jina, adică unul care a dobândit propria eliberare.",
+       "Cum s-a sfârșit: a cutreierat țara și a propovăduit învățătura jainistă, iar a murit la vârsta de 72 de ani, prin autoînfometare, în jurul anului 470 înainte de Hristos, la Pava, în apropiere de Patna de azi.",
+       "Ce arată textele canonice budiste, din secolul I înainte de Hristos: amintesc des de jainiști sub vechiul lor nume de Nirgrantha, de la „fără nod, legătură sau sfoară”, adică „cei neîncătușați”, cei eliberați, și se referă la ei ca la o sectă rivală, dar nicăieri ca la una de curând întemeiată.",
+       "Cum e numit conducătorul lor acolo: Jnataputra Vardhamana, „Vardhamana, fiul clanului Jnata”. Iar în contrast cu Buddha, despre el nu se afirmă niciodată că ar fi fost mai înainte ucenicul unor maeștri a căror doctrină nu-l mulțumise.",
+       "Afirmația cea mai însemnată a secțiunii: Mahavira a rămas statornic tradiției în care crescuse și pe care și-o însușise deplin când a devenit monah jainist; deci nu a fost întemeietorul unei noi doctrine, ci doar reformatorul uneia mai vechi.",
+       "Cum se înțelegea el însuși: socotea că în clipa iluminării a dobândit înțelepciunea absolută a ceva ce atât el, cât și comunitatea sa cunoscuseră mai înainte, dar la un nivel imperfect și parțial. N-a făcut altceva decât să se integreze într-o comunitate religioasă existentă de secole.",
+       "Câți adepți avea la moartea lui, după tradiție: în afara unei numeroase comunități laice, 14.000 de călugări și 36.000 de călugărițe. Cifrele par exagerate, dar e surprinzător că majoritatea o reprezintă femeile, atât între monahi, cât și între laici.",
+       "De ce e și mai surprinzător: fiindcă, după unii maeștri jainas, călugărițele nu puteau nădăjdui să dobândească eliberarea, întrucât nu le era îngăduit să practice nuditatea monahală.",
+       "Cum se explică: se crede că Mahavira își îndrepta mesajul cu precădere spre aristocrația nobilă și militară, iar femeile din acele clase descopereau în învățătura lui o învățătură cu rădăcini adânci și arhaice în spiritualitatea indiană primordială, o cale religioasă care le era contestată de ortodoxia brahmanică.",
+       "Cum umblau monahii în vechime: complet goi, lepădându-se de toate simbolurile de castă și de semnele distinctive care alcătuiau esența costumului indian și simbolizau prinderea purtătorului în țesătura robiei și a suferinței omenești.",
+       "Svetambara, „cei al căror veșmânt e alb”: mai târziu, în vremea lui Mahavira, mulți au început să poarte veșmântul alb ca o concesie făcută decenței. Straiul simboliza idealul lor de puritate de natura alabastrului, nefiind deci o abatere prea mare de la modelul celor conservatori.",
+       "Digambara, „cei al căror veșmânt e elementul ce umple cele patru pătrate ale spațiului”: numele monahilor conservatori, care au urmat să umble goi.",
+       "Cum i-au numit grecii: în timpul campaniei lui Alexandru cel Mare în India, 327–326 înainte de Hristos, digambarașii erau încă destul de numeroși, așa încât au atras luarea-aminte a grecilor, care i-au numit gimnosofiști, „filosofi goi”, nume foarte potrivit.",
+       "Cum s-a răspândit învățătura: repede în patria lui Mahavira, Bihar, și în Orissa; în a doua jumătate a mileniului I, cu sprijinul anumitor conducători, a pătruns în Dekkan și în sudul Indiei, iar la începutul mileniului al II-lea în Gujarat.",
+       "De ce a decăzut: revigorarea brahmanismului, înflorirea spiritualității bhakti, de obârșie șivaită și vishnuită, și pătrunderea tot mai năvalnică a islamului; la care s-a adăugat hinduizarea sa crescândă în timpul stăpânirii britanice.",
+       "Ce fel de doctrină e jainismul: asemenea filosofiei Samkhya, una atee, în sensul că respinge credința în crearea lumii de către Dumnezeu. Totodată el susține misterul existenței cosmice infinite.",
+       "Cum poate fi descris acest mister: e de nedescris, avaktavya, și tocmai de aceea nu poate fi descris decât dialectic, prin formulări antinomice, cum ar fi syad asti sarvam, syan nasti sarvam, „Totul există și, totodată, nu există”.",
+       "Cele două părți veșnice ale universului: ajiva și jiva, inconștientul și conștientul, nonspiritul și spiritul. La fel cum există un subiect care cunoaște, spun ei, tot așa și un obiect al cunoașterii.",
+       "În ce se împarte nonspiritul: în „timp”, kala, „spațiu”, akasa, „principiul mișcării”, dharma, „principiul stabilității”, adharma, și „materia”, pudgala. Toate sunt socotite substanțe, dravya, și se deosebesc de spirit prin faptul că sunt lipsite de viață și de conștiință.",
+       "Ce înseamnă fiecare: timpul și spațiul sunt infinite; principiul mișcării e acel ceva prin care mișcarea poate avea loc, iar stabilitatea e principiul prin care mișcarea se poate opri.",
+       "Cele patru calități ale materiei: are culoare, gust, miros și e palpabilă. E veșnică, stă din atomi și cuprinde toate lucrurile care sunt obiectul experienței noastre, trupurile, simțurile și mintea, manas, inclusiv.",
+       "Ce se spune despre atomi: sunt toți la fel, dar pot da naștere la lucruri infinit de variate și distincte, astfel încât materia, așa cum e înțeleasă în lumea empirică, e de natură nedefinită.",
+       "Ce înseamnă jiva: „ceea ce este viu și animat”. Se pare că înțelesul vine din observarea trăsăturilor vieții, nu din căutarea unui principiu metafizic; totuși, după întemeierea metafizicii jainiste, termenul a dobândit înțelesul de „suflet” sau „sine”.",
+       "Ce e universul, după cosmogonia jainistă: el însuși un organism viu, însuflețit prin monadele animate care circulă prin sferele lui, iar acest organism nu va muri niciodată.",
+       "Ce suntem noi: ca monade vii ale universului, suntem de asemenea veșnici. De fiecare dată trecem prin diferite stări și planuri ale existenței, când omenești, când divine, când animale; trupurile pot muri și se pot naște, dar ciclul e neîntrerupt, prefacerile infinite, și tot ce facem nu e altceva decât a trece de la o stare la cealaltă.",
+       "O trăsătură bizară a concepției lor despre suflet: credința în mărimea variabilă a lui jiva, în starea empirică; de pildă, sufletul unui elefant e mare, iar sufletul unei furnici e mic.",
+       "Cum se explică: „Sufletul este în stare să se mărească și să se micșoreze pe potriva dimensiunilor corpului fizic cu care este pentru moment asociat. În această privință el se aseamănă cu o lampă, se spune, căci, deși aceasta rămâne aceeași, ea luminează tot spațiul cuprins în camera mai mică sau mai mare în care se întâmplă să fie așezată.”",
+       "Câte suflete există și în ce: într-un număr infinit, și nu sunt doar părți ale zeilor, oamenilor și animalelor; inclusiv plantele, pietrele, apele au un suflet propriu.",
+       "De ce nu se arată însușirile sufletului: atoateștiința, fericirea deplină și alte însușiri virtuale ale sufletului nu se materializează, nu devin actuale, întrucât sunt prizonierele lumii materiale.",
+       "Karman, substanța karmică: toate actele săvârșite de noi au drept urmare faptul că sufletele sunt străbătute de o anume substanță sau materie subtilă, fluidică, numită de jainiști karman.",
+       "Ce fel de materie e: nevăzută, dar are aceeași structură ca și trupul văzut, întrucât face parte dintre cele cinci substanțe materiale, și îmbracă forme variate. Unele forme stau în calea însușirilor firești ale sufletului, altele duc la apariția a tot felul de patimi.",
+       "Ce hotărăște felul ei: actul însuși care a declanșat străbaterea sufletului. Faptele bune produc substanță karmică pozitivă, iar faptele rele și egoiste pricinuiesc materie karmică negativă; orice act atrage după sine crearea unei noi materii karmice.",
+       "Când se eliberează sufletul: doar atunci când e eliberat de orice substanță karmică, lucru cu putință numai dacă cel ce dorește eliberarea va izbuti să împiedice adunarea de noi substanțe karmice și le va nimici pe cele deja adunate.",
+       "Lesya, cele șase „culori” pe care substanța karmică le dă sufletului, după actele săvârșite: negru, albastru închis, cenușiu-albăstriu, roșu aprins, galbenă sau roz ca un lotus, și albă. Fiecare cu culoarea, mirosul, gustul și calitatea ei tactilă, deci se afirmă că ar exista șase tipuri de suflete individuale.",
+       "Ce înseamnă fiecare, după Zimmer. Negrul: culoarea oamenilor nemiloși, cruzi și neevoluați, care chinuiesc alte ființe, pricinuindu-le doar rău. Albastrul închis: caractere cu manifestări potlogărești și venale, lacome, avide, senzuale și instabile.",
+       "Cenușiu-albăstriul: îi simbolizează pe cei indolenți. Roșul aprins: pe cei cinstiți și credincioși. Galbenul: compasiune, considerație, dezinteres, nonviolență și autocontrol desăvârșit. Albul: culoarea arhetipală pentru sufletele nepătimașe, absolut dezinteresate și imparțiale.",
+       "Cum pătrunde substanța karmică: prin organele fizice, la fel cum apa intră într-un bazin prin diferite canale de aducție. Faptele rele pricinuiesc un „influx de karma rea”, papa-asrava, dând un colorit întunecat spiritului; faptele morale bune aduc un „influx de karma bună și sfântă”, punya-asrava, care dă o culoare albă monadei vitale.",
+       "Dar afirmația care schimbă totul: sporind cantitatea de materie karmică galbenă și albă, faptele bune pricinuiesc relații mai blânde, mai plăcute, dar acestea nu duc la eliberare. Pentru eliberarea finală orice tip de „influx” karmic trebuie blocat cu totul, iar asta presupune nesocotirea oricărei acțiuni, bună sau rea.",
+       "Ce judecată dă manualul: din perspectiva culturii creștine europene, ca și a idealismului grecesc antic, urmările unei asemenea concepții sunt absolut neprimite. Pentru asceții și înțelepții indieni, „umanitatea” nu avea alt înțeles decât acela al unei cochilii care trebuie străpunsă, sfărâmată și aruncată; fiindcă non-acțiunea desăvârșită, în gândire, vorbire și acte, nu poate fi actualizată decât atunci când cineva a devenit „mort” pentru orice preocupare de viață.",
+       "Ce sunt arhații: doar spiritele absolut desăvârșite, eliberate cu totul de substanța karmică, dobândesc eliberarea finală; ei sunt stăpânii supremi, care trăiesc ca divinități într-un tărâm depărtat și neștiut de nimeni, neputând înrâuri în vreun fel treburile oamenilor, dar departe de orice putință de a se reîncarna.",
+       "Cum e sufletul desăvârșit: nu i se mai poate întâmpla nimic, devine nemuritor, fără naștere, suspendat dincolo de legea ciclică a cauzalității karmice, ca o picătură de apă distilată agățată de fața interioară a capacului pus pe o oală ce fierbe. Arată ca o particulă pură, o existență senină, curățită de toate imperfecțiunile care asigură individualitatea.",
+       "Ce fac monadele eliberate: nici nu percep, nici nu gândesc, ci sunt conștiente de toate nemijlocit; cunosc adevărul așa cum este el. Sunt atoateștiutoare, ca însăși forța vitală pură dacă ar putea fi eliberată de întunericul modificator al organismelor. În clipa în care sunt nimicite limitațiile care înlesnesc experiențe particulare, se face intuiția desăvârșită a tot ce este și poate fi cunoscut, iar nevoia de experiență se preface îndată în cunoaștere infinită. Acesta e înțelesul pozitiv al stării de kaivalya.",
+       "Cui e accesibilă calea spre eliberare: doar celor care devin monahi.",
+       "Cele cinci „mari legăminte”, mahavrata: să nu violenteze nicio ființă vie, ahimsa; să spună adevărul, satya; să nu fure, asteya; să-și păstreze castitatea, brahmacarya; și să renunțe la plăcerea oferită de toate lucrurile exterioare, aparigraha.",
+       "Ce se cere laicilor: aproape aceleași restricții, ultimele două fiind mai moderate, în sensul că trebuie să respecte legămintele privitoare la viața sexuală și la moralitate, adică să-și mărginească strict nevoile.",
+       "Ce socotește jainismul despre plăcere: plăcerea oferită de simțiri se identifică cu păcatul, de aceea eliberarea de păcat presupune desprinderea de plăcere și de suferință, ca și independența față de toate obiectele exterioare.",
+       "Care e cea mai însemnată virtute: inofensivitatea față de orice ființă vie, ahimsa, care înseamnă literal orice rău pricinuit cu gândul, cuvântul sau fapta. Obligația e supralicitată de morala jainistă, fiind împinsă până la extrem.",
+       "Cum arată asta în practică: un ascet jainist strecoară apa printr-un filtru când o bea, nu din motive de igienă, ci ca să nu atenteze cumva la viața făpturilor mărunte care mișună în ea; poartă o mască pe figură, ca să nu ucidă vreo insectă din aer când inspiră; și acoperă lampa ca să apere insectele de flacără.",
+       "Cum umblă pe drum: un monah trebuie să fie foarte prudent, ca să nu vătăme vreo ființă vie, iar pe poteci trebuie să meargă măturând pământul în fața sa, astfel ca piciorul gol să nu strivească ceva viu.",
+       "Ce nu are voie să mănânce: niciun jainist nu are voie să jertfească sau să ucidă vreun animal viu; nici monahii, nici laicii nu au voie să mănânce carne, și nici miere, fiindcă aceasta e socotită a fi viața albinei.",
+       "Ce au întemeiat urmând riguros ahimsa: spitale și aziluri, cum sunt cele de la Ahmedabad sau de la Delhi, pentru animale și păsări bătrâne sau rănite.",
+       "Cât de departe merge grija: ascetul nu va primi niciodată din mâncarea strânsă de credincioși pe timp de secetă; nu va primi mâncare acolo unde se află un câine, ca acesta să nu rămână flămând; nu va primi mâncare acolo unde bâzâie muște de jur împrejur, ca să nu fie atinsă viața acestora. Nu va mânca nici pește, nici carne, nici băuturi alcoolice, nici fiertură de ovăz.",
+       "Care rămâne prototipul ascetic al tuturor jainiștilor, Mahavira: „El rătăcea dezbrăcat și nu avea cămin. Iarna medita la umbră, iar în căldura verii se așeza sub soarele dogorâtor. Adesea nu bea luni de zile apă; uneori nu mânca decât a șasea, a opta sau a douăsprezecea masă din cele cuvenite și-și continua meditațiile fără să poftească la ceva.”",
+       "Cum postesc ucenicii: încearcă să mănânce o singură dată pe zi, sau chiar o dată la două zile, iar unii chiar o dată la fiecare șapte zile; alții s-au obișnuit să mănânce în chip regulat doar o dată la cincisprezece zile.",
+       "Ce e postul în concepția jainistă: biruința totală a spiritului în fața dorinței „absurde” de a supraviețui.",
+       "Care e singura viață la adresa căreia poate atenta un jainist: propria sa viață. Astfel Mahavira încurajează suicidul, în special cel prin înfometare lentă, iar asceții care se sinucideau prin post sunt slăviți de jainiști. Mulți au murit în acest fel și, chiar astăzi, mulți dintre conducătorii spirituali jainiști recurg la moartea prin înfometare.",
+       "Care rămâne însă virtutea principală: forța de a rezista în fața umilinței, puterea de a trece peste totul prin răbdare, întruchipată mai ales de Mahavira.",
+       "Cum e descrisă: „Oamenii îl loveau și-și băteau joc de el – nepăsător, el își continua meditațiile. În Ladha, locuitorii l-au prigonit, și-au asmuțit câinii pe el. L-au bătut cu bățul și cu pumnii și au aruncat în el cu fructe, bulgări de pământ și harburi. L-au tulburat din meditație cu tot felul de chinuri. Dar, «ca un erou în fruntea luptei», Mahavira a îndurat totul. Chiar dacă era rănit, nu căuta niciodată ajutorul doctorului. El n-a luat niciun fel de leacuri, nu s-a spălat niciodată, nu s-a îmbăiat niciodată și nici nu și-a curățat dinții.”",
+       "Care e cea mai însemnată formă de asceză lăuntrică: „meditația”, dhyana, care îl pregătește pe monah spre eliberare pe parcursul a patru trepte.",
+       "Cele patru trepte: pornind de la concentrarea asupra anumitor obiecte, ascetul își îndreaptă luarea-aminte asupra unui singur obiect, apoi se concentrează spre o anume formă subtilă a activității corpului, asupra mesajului și a spiritului; iar în cele din urmă, prin încetarea oricărei activități, își părăsește propriul trup și se dedică exclusiv activității spiritului eliberat.",
+       "Ce precede meditația, ca și în Yoga: o anume poziție și atitudine a trupului, „desprinderea de propriul trup”, kayotsarga, și disciplinarea respirației.",
+       "Unde trăiesc astăzi digambarașii: în principal în Maisur și Kannada, ca și în Rajputana răsăriteană și în Punjab. Numele lor se mai justifică doar în parte, întrucât chiar din perioada de stăpânire musulmană li s-a oprit să mai apară goi în public.",
+       "Unde sunt svetambarașii: mai ales în Gujarat, Rajputana occidentală, în nordul și centrul Indiei.",
+       "Câți sunt și ce rol au: deși nu trec ca număr de 4.000.000 de adepți, jainismul a jucat și joacă totuși un rol foarte însemnat în viața culturală a Indiei.",
+       "Ce s-a întâmplat pe la sfârșitul secolului al XIX-lea: a apărut o mișcare care își propunea unificarea tuturor sectelor jainiste.",
+       "Ce au făcut liderii: pretențiile de religie cu caracter universalist i-au făcut, încă de la început, să desfășoare o stăruitoare activitate misionară, inclusiv în rândul populațiilor neariene, iar de pe la sfârșitul veacului al XIX-lea să o extindă chiar în țările occidentale, mai ales prin avocatul indian Vircand Gandhi și prin englezul convertit la jainism, Herbert Warren. Centrul misionar în Occident e societatea Mahavira-Brotherhood, cu sediul la Londra.",
+       "De la ce vârstă se poate intra în comunitatea monahală: la svetambarași, cel puțin, de la șapte ani și jumătate, pentru copii de amândouă sexele, dar în general intrarea are loc la o vârstă mai târzie.",
+       "Cum trăiesc călugării cerșetori: ca asceți peripatetici, în afara sezonului ploios, al musonului, când se adăpostesc în cunoscutele „locuri de refugiu”, upasraya. Hrana o cerșesc de la mireni, iar între obligațiile lor e și aceea de a cerși o dată pe zi."
+      ],
+      "extra": [
+       "Sursa: Nicolae Achimescu, India. Religie și filosofie, capitolul IV, Jainismul, paginile 256–272.",
+       "Jainismul e locul unde se vede cel mai limpede unde duce o etică fără Dumnezeu personal. Ahimsa, dusă până la a filtra apa și a purta mască, e o milă fără margini față de orice ființă; și totuși, fiindcă nici fapta bună nu eliberează, ci numai oprirea oricărei fapte, aceeași religie ajunge să slăvească sinuciderea prin înfometare, iar umanitatea e socotită o cochilie ce trebuie sfărâmată și aruncată. Manualul însuși spune că urmările sunt absolut neprimite din perspectivă creștină. Dacă ți se cere o comparație, aceasta e: la noi mila față de făptură vine din iubirea Creatorului, iar trupul nu e cochilie, ci templu, și viața nu e a noastră ca să o stingem.",
+       "Observă cu luare-aminte paralela cu Mahavira în suferință, fiindcă seamănă izbitor cu o Patimă și tocmai de aceea trebuie bine despărțită. Și el e bătut, scuipat, prigonit, și rabdă totul ca un erou în fruntea luptei, fără doctor și fără leacuri. Dar răbdarea lui e o tehnică de desprindere de trup și de karma, nu o jertfă adusă pentru alții; iar nimeni nu se mântuiește prin răbdarea lui.",
+       "Amănuntul despre cele 36.000 de călugărițe față de 14.000 de călugări e unul dintre cele mai bune de reținut, fiindcă arată ceva adânc despre religiile Indiei: femeile veneau în număr mare într-o învățătură care le spunea că nu se pot elibera, fiindcă nu puteau practica nuditatea monahală. Explicația pe care o dă manualul e că acolo găseau o cale religioasă pe care ortodoxia brahmanică le-o contesta cu totul."
+      ],
+      "termeni": [
+       [
+        "tirthamkara",
+        "„Făcător de vad”, înaintemergător și vestitor al mântuirii; sunt douăzeci și patru."
+       ],
+       [
+        "kayotsarga",
+        "„Revocarea timpului” sau desprinderea de propriul trup; atitudinea iconografică."
+       ],
+       [
+        "Jina",
+        "„Învingătorul”; de unde jainas, fiii învingătorului, și numele religiei."
+       ],
+       [
+        "Nirgrantha",
+        "„Cei neîncătușați”, vechiul nume al jainiștilor în textele budiste."
+       ],
+       [
+        "digambara, svetambara",
+        "Cei goi, „înveșmântați cu spațiul”, și cei în veșmânt alb."
+       ],
+       [
+        "gimnosofiști",
+        "„Filosofi goi”, numele dat digambarașilor de greci, la Alexandru cel Mare."
+       ],
+       [
+        "ajiva, jiva",
+        "Nonspiritul și spiritul, cele două părți veșnice ale universului."
+       ],
+       [
+        "kala, akasa, dharma, adharma, pudgala",
+        "Timpul, spațiul, principiul mișcării, al stabilității și materia."
+       ],
+       [
+        "karman",
+        "Substanța subtilă, fluidică, care străbate sufletul în urma actelor."
+       ],
+       [
+        "lesya",
+        "Cele șase culori pe care le ia substanța karmică."
+       ],
+       [
+        "papa-asrava, punya-asrava",
+        "Influxul de karma rea și cel de karma bună."
+       ],
+       [
+        "arhat",
+        "Spiritul absolut desăvârșit, eliberat de karma, care trăiește ca divinitate."
+       ],
+       [
+        "mahavrata",
+        "Cele cinci mari legăminte monahale."
+       ],
+       [
+        "upasraya",
+        "„Locurile de refugiu” unde stau călugării în sezonul ploios."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce sunt tirthamkarii și care e biografia lui Mahavira?",
+        "Tirthamkara înseamnă „făcător de vad”, adică înaintemergător și vestitor al mântuirii; sunt douăzeci și patru, iar întâiul, Rsabha sau Adișvara, ar fi trăit cu miliarde de ani în urmă. Primii douăzeci și doi au biografii asemănătoare, care sunt viața lui Mahavira transfigurată; istoricitate se recunoaște doar celor doi din urmă. Parsva, născut pe la 872 înainte de Hristos, fiu de rege din Benares, a devenit ascet la treizeci de ani, a dobândit cunoașterea absolută și a murit după o sută de ani, cu două secole și jumătate înaintea lui Mahavira. Mahavira s-a născut în jurul anului 540, la Kundapura, fiu al reginei Trisala și al regelui Siddhartha, s-a numit Vardhamana, s-a căsătorit cu Yasoda, iar la 28 de ani, după moartea părinților, a devenit ascet; după treisprezece luni a lepădat veșmântul și a pribegit gol doisprezece ani, iar sub un arbore sala a dobândit iluminarea, devenind Jina. A murit la 72 de ani, prin autoînfometare, în jurul anului 470."
+       ],
+       [
+        "De ce nu e Mahavira întemeietorul jainismului?",
+        "Textele canonice budiste din secolul I înainte de Hristos amintesc des de jainiști sub numele de Nirgrantha, „cei neîncătușați”, și îi socotesc o sectă rivală, dar nicăieri una de curând întemeiată. Conducătorul lor e numit Jnataputra Vardhamana, și, în contrast cu Buddha, despre el nu se spune niciodată că ar fi fost mai înainte ucenicul unor maeștri a căror doctrină nu-l mulțumise: el a rămas statornic tradiției în care crescuse. Deci nu a fost întemeietorul unei noi doctrine, ci reformatorul uneia mai vechi, socotind că la iluminare a dobândit înțelepciunea absolută a ceva ce el și comunitatea sa cunoscuseră mai înainte, dar imperfect și parțial, și n-a făcut altceva decât să se integreze într-o comunitate existentă de secole."
+       ],
+       [
+        "Cum este alcătuit universul în doctrina jainistă?",
+        "Jainismul, ca Samkhya, e o doctrină atee, fiindcă respinge crearea lumii de către Dumnezeu, dar susține misterul existenței cosmice infinite, de nedescris, avaktavya, exprimabil doar antinomic: „Totul există și, totodată, nu există”. Universul are două părți veșnice, ajiva și jiva, nonspiritul și spiritul. Nonspiritul se împarte în timp, kala, spațiu, akasa, principiul mișcării, dharma, principiul stabilității, adharma, și materia, pudgala, toate socotite substanțe lipsite de viață. Materia are culoare, gust, miros și e palpabilă, e veșnică și stă din atomi toți la fel, care dau totuși lucruri infinit de variate. Jiva înseamnă ce e viu și animat, iar universul e el însuși un organism viu, însuflețit de monadele care circulă prin el și care nu va muri niciodată; noi înșine, ca monade, suntem veșnici. Curios e că jiva are mărime variabilă: sufletul elefantului e mare, al furnicii mic, ca o lampă care luminează camera în care e pusă."
+       ],
+       [
+        "Ce este substanța karmică și care sunt cele șase culori?",
+        "Toate actele noastre fac ca sufletele să fie străbătute de o materie subtilă, fluidică, numită karman, nevăzută, dar cu aceeași structură ca trupul, fiind una dintre cele cinci substanțe materiale; unele forme stau în calea însușirilor firești ale sufletului, altele nasc patimi. Faptele bune dau substanță pozitivă, cele rele negativă, iar orice act creează materie nouă. Ea pătrunde prin organele fizice, ca apa în bazin prin canale: papa-asrava de la faptele rele, punya-asrava de la cele bune. Culorile, lesya, sunt șase: negru, pentru cei nemiloși și cruzi; albastru închis, pentru cei lacomi, senzuali și instabili; cenușiu-albăstriu, pentru cei indolenți; roșu aprins, pentru cei cinstiți și credincioși; galben, pentru compasiune, nonviolență și autocontrol; alb, pentru sufletele nepătimașe și imparțiale. Dar nici karma albă nu eliberează: pentru eliberare orice influx trebuie blocat, adică orice acțiune nesocotită, bună sau rea."
+       ],
+       [
+        "Care sunt legămintele jainiste și cum este dusă ahimsa până la capăt?",
+        "Calea e deschisă doar monahilor, cu cele cinci mahavrata: ahimsa, să nu violenteze nicio ființă vie; satya, să spună adevărul; asteya, să nu fure; brahmacarya, castitatea; aparigraha, lepădarea de plăcerea lucrurilor exterioare. Laicii au aproape aceleași, ultimele două mai moderate. Plăcerea simțurilor se identifică cu păcatul. Ahimsa, cea mai însemnată virtute, e împinsă până la extrem: ascetul strecoară apa ca să nu ucidă făpturile din ea, poartă mască să nu înghită insecte, acoperă lampa, mătură pământul înaintea piciorului gol, nu mănâncă nici carne, nici miere, fiindcă mierea e viața albinei, și a întemeiat spitale pentru animale la Ahmedabad și Delhi. Nu primește mâncare unde e un câine flămând sau unde bâzâie muște. Prototipul e Mahavira, iar postul e biruința spiritului asupra dorinței absurde de a supraviețui; de aceea singura viață la care poate atenta un jainist e a lui, iar sinuciderea prin înfometare e slăvită."
+       ]
+      ],
+      "test": [
+       [
+        "Tirthamkara înseamnă:",
+        [
+         "învingător",
+         "făcător de vad, vestitor al mântuirii",
+         "cel neîncătușat"
+        ],
+        1
+       ],
+       [
+        "Grecii i-au numit pe digambarași:",
+        [
+         "nirgrantha",
+         "gimnosofiști, filosofi goi",
+         "jainas"
+        ],
+        1
+       ],
+       [
+        "Mahavira a murit:",
+        [
+         "ucis de prigonitori",
+         "prin autoînfometare",
+         "de bătrânețe, în pace"
+        ],
+        1
+       ],
+       [
+        "Mierea nu este mâncată de jainiști fiindcă:",
+        [
+         "e prea dulce",
+         "e socotită a fi viața albinei",
+         "vine de la hinduși"
+        ],
+        1
+       ],
+       [
+        "Culoarea albă a substanței karmice simbolizează:",
+        [
+         "cruzimea",
+         "sufletele nepătimașe și imparțiale",
+         "indolența"
+        ],
+        1
+       ],
+       [
+        "Pentru eliberarea finală, jainismul cere:",
+        [
+         "doar fapte bune",
+         "blocarea oricărui influx karmic, deci nesocotirea oricărei acțiuni",
+         "jertfe"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "43. Buddha: istorie și legendă",
+      "intro": "Un prinț ținut de tatăl său între patru palate, câte unul pentru fiecare anotimp, ca să nu vadă nimic neplăcut, iese de patru ori și întâlnește un bătrân, un bolnav, un mort și un călugăr cerșetor senin. Modulul dă viața lui Buddha așa cum o reconstituie manualul, despărțind cât se poate faptele de legendă.",
+      "retine": "Toți cercetătorii contemporani sunt de acord cu faptul că Buddha a fost o persoană istorică, deși întâmplările reale sunt împletite în așa măsură cu materialul legendar încât doar câteva trăsături izolate ar putea fi socotite realități istorice. Cea mai mare parte a cercetătorilor moderni socotesc că a trăit cândva între 560 și 480 înainte de Hristos.",
+      "ob": [
+       "să arăți ce se știe sigur și ce e legendar despre Buddha, și care sunt cele mai vechi biografii",
+       "să dai nașterea, neamul și copilăria lui",
+       "să prezinți cele patru ieșiri, fuga din palat și cei șase ani de asceză",
+       "să dai iluminarea, predica de la Benares și sfârșitul vieții lui"
+      ],
+      "puncte": [
+       "Ce socotesc toți cercetătorii contemporani: că Buddha a fost o persoană istorică. În cercetarea mai veche s-au consemnat diferite teorii prin care s-a încercat o tâlcuire simbolică sau mitologică a legendei lui, de pildă aceea care îl asimila unui simplu mit solar.",
+       "Care sunt cele mai vechi biografii pe care le avem: Buddhacarita a lui Așvaghosha și Nidanakatha, o introducere la comentariul Jataka. În ele se găsesc toate fazele însemnate ale vieții lui, dar întâmplările reale sunt împletite în așa măsură cu materialul legendar încât doar câteva trăsături izolate ar putea fi socotite realități istorice.",
+       "Unde s-a născut: la Kapilavatthu, în sanscrită Kapilavastu, orașul principal de pe teritoriul clanului Sakya, „puternic”, azi orașul Lumbini din regiunea depresionară Terai din Nepal; zona e la aproape o sută cincizeci de mile la nord de Benares, la poalele munților Himalaya.",
+       "Când s-a născut: budiștii din Sri Lanka, ca și cei din Birmania și Thailanda, cred că s-a născut în anul 623 înainte de Hristos și a murit în 543; cea mai mare parte a cercetătorilor moderni socotesc însă că ar fi trăit cândva între 560 și 480 înainte de Hristos.",
+       "Ce arată numele tatălui: Suddhodana, literal „orez pur”, e sugestiv pentru îndeletnicirile clanului; se ocupau cu agricultura, pe un mic teritoriu care nu trecea nouă sute de mile pătrate, în parte pe pantele joase ale Himalayei, în parte pe câmpiile de la poale.",
+       "Ce fel de neam era Sakya: unul dintre neamurile răspândite de-a lungul limitei de nord a bazinului gangetic, la periferia civilizației Indiei de nord. La nașterea lui Buddha, acele popoare erau încă mai mult sau mai puțin independente, conduse de oligarhii, de sfaturi ale bătrânilor sau de o combinație a lor, deci ar putea fi numite mai degrabă republici tribale.",
+       "Ce urmează de aici, și e o corecție importantă: unele își alegeau probabil un conducător pe o perioadă mărginită, dar nu aveau regi în sensul strict al cuvântului, așa că tradiția mai târzie după care Buddha ar fi fost fiul unui rege trebuie respinsă.",
+       "Ce se poate totuși spune: că Sakya socoteau că au efectiv rang de regi, nobili și războinici față de civilizația în ansamblu, și probabil nu recunoșteau întâietatea ceremonială a brahmanilor, așa cum o recunoșteau alte popoare. Se socoteau o elită, și poate că însuși Buddha trata lumea din jur cu siguranța omului ieșit dintr-un neam de seamă.",
+       "Prorocia lui Asita: când s-a născut Gotama, Asita, un mare vizionar din Kapilavatthu, a venit să-l vadă și a prezis că va ajunge un mare sfânt sau un mare rege.",
+       "Ce îi răspund zeii în balada budistă, când îi întreabă de ce se bucură: „Copilul înțelepciune, giuvaierul atât de prețios că pereche nu-și are, s-a născut la Lumbini, pe pământ Sakya, pentru fericire și bucurie în lumea oamenilor.”",
+       "Ce prezice vizionarul când vede pruncul: „Cea mai de sus înălțime a pătrunderii cu mintea o va atinge acest copil; el are să vadă ceea ce este mai pur și va face să se-nvârtă roata dreptății, el, cel plin de compasiune pentru cei mulți. Departe se va răspândi religia lui.”",
+       "Numele: în a cincea zi după naștere, într-o ambianță solemnă, pruncul a primit numele Siddharta, în pali Siddhattha; cu toate acestea, în literatura budistă e pomenit cel mai des cu numele de clan Gautama, în pali Gotama.",
+       "Cine l-a crescut: a doua soție a lui Suddhodana, Mahaprajapati, fiindcă mama sa murise la șapte zile după naștere.",
+       "Cum e descris în legendele de mai târziu: ca un tânăr de geniu, pe care nimeni nu-l putea întrece la nicio probă a trupului sau a minții. El răspundea la toate întrebările înțelepților, dar când el le punea întrebări, chiar și cei mai pricepuți dintre ei erau nevoiți să tacă.",
+       "Visul tatălui: într-una din zile îl vede pe fiul său îmbrăcat în veșminte galbene de ascet, părăsind palatul. Astfel se hotărăște să-i dea toate bucuriile vieții și îi zidește câte un palat pentru fiecare anotimp al anului, poruncind totodată să fie urmărit foarte de aproape.",
+       "Ce poruncea de fiecare dată când fiul părăsea palatul: slujitorilor să înlăture de pe străzi tot ce l-ar putea indispune.",
+       "Căsătoria: la șaisprezece ani s-a căsătorit cu două prințese din regatele învecinate, Gopa și Yasodhara. După treisprezece ani, aceasta din urmă i-a născut un fiu, Rahula.",
+       "Ce socotește manualul despre aceste amănunte: că sunt probabil autentice. De altfel, Siddhartha a fugit din palat la puțină vreme după nașterea lui Rahula, respectând astfel obiceiul indian care nu îngăduia renunțarea la lume decât după nașterea unui fiu sau a unui nepot.",
+       "Cele patru ieșiri: deși tatăl încearcă mai departe să-l izoleze în palat și în grădinile desfătătoare, zeii zădărnicesc planurile lui. În trei ieșiri la rând, Siddharta întâlnește mai întâi un bătrân foarte slăbit, sprijinindu-se în toiagul său; apoi, a doua zi, un bolnav cu față lividă și febră mare; iar a treia zi, la poarta cimitirului, un mort.",
+       "A patra ieșire: Gautama întâlnește un călugăr cerșind, calm și senin, iar această imagine îl liniștește, arătându-i că religia îl poate scăpa de mizeriile și suferințele vieții omenești.",
+       "Ce fac zeii ca să-l întărească în hotărâre: îl trezesc pe prinț în toiul nopții ca să privească trupurile goale și dizgrațioase ale concubinelor adormite.",
+       "Cum pleacă: își cheamă scutierul și părăsește orașul călare pe calul său preferat; după ce se depărtează bine, se oprește, își taie pletele cu spada, își schimbă veșmintele de prinț cu acelea ale unui vânător și își trimite scutierul împreună cu calul înapoi la palat.",
+       "Motivul pe care el însuși îl dă pentru renunțare: „Viața în mijlocul familiei mi-a apărut îngustă și nedemnă, în vreme ce viața petrecută fără adăpost e neîngrădită; e anevoie să duci o viață spirituală desăvârșită și pură în toate privințele și să rămâi în același timp în înghesuiala căminului.”",
+       "Cum a trăit cei șase ani următori: rătăcind prin lume și practicând o asceză foarte dură, în junglele Uruvela. Se hrănea cu semințe și iarbă, iar o perioadă doar cu balegi, și se spune că treptat ajunsese să mănânce doar un bob de orez pe zi.",
+       "Ce își făcea trupului: era îmbrăcat în haine grosolane, își smulsese părul și barba ca să se autochinuiască, zăbovea ore întregi stând în picioare sau întins pe ghimpi. Refuza categoric să-și mai spele trupul și hainele, arătând îngrozitor.",
+       "Unde se odihnea: într-un loc unde trupurile morților erau lăsate pradă păsărilor și fiarelor sălbatice, și dormea înconjurat de trupuri intrate în putrefacție.",
+       "Cuvântul lui despre starea aceea: „Trupul mi-a devenit neînchipuit de subțire. Din pricina puținei hrane, semnul pe care-l lăsam când mă așezam era ca urma copitei unei cămile... Când credeam că-mi ating pielea de pe burtă, puneam în fapt mâna pe șira spinării.”",
+       "Ce a înțeles în pragul morții: că nu se află pe calea cea bună, fiindcă, în ciuda acestor forme extreme de asceză, nu avusese vreo nouă iluminare. De aceea a renunțat la asceză, s-a îmbăiat și a început să se hrănească din nou.",
+       "Ce a urmat: textele sacre spun că Mara, „Cel Rău”, „Moartea”, l-a atacat cu violență și a încercat să-l ispitească în toate felurile, ca să-i ia luarea-aminte de la meditație, dar fără izbândă.",
+       "Cum îl ispitea Mara: „Ești vlăguit de-atâta post și moartea ți-e aproape. Ce folos au caznele tale? Binevoiește să rămâi în viață și ai să fii în stare să faci fapte bune.” Gautama a rămas nepătimitor.",
+       "Cum tâlcuiește manualul aceste ispite: e foarte probabil ca ele să reprezinte în chip alegoric lupta lăuntrică din mintea lui Gautama.",
+       "Ce s-a petrecut după ce l-a depărtat pe Mara: a izbutit să-și adune toate puterile duhovnicești asupra unei singure probleme, eliberarea de suferință.",
+       "Ce a înțeles pe parcursul celor patru stări de veghe, în adâncă meditație: misterul ciclului nesfârșit al nașterilor, morților și reîncarnărilor hotărât de karma; a parcurs retroactiv nenumăratele sale vieți anterioare și a contemplat în câteva clipe existențele nesfârșite ale semenilor săi.",
+       "Ce a dobândit: starea de „iluminare”, bodhi, înțelegând tainele condiționismului universal, iar odată cu venirea zilei a devenit Buddha, „cel iluminat”.",
+       "Cât a rămas în acea stare: șapte săptămâni, fără a mai avea simțământul vreunor trebuințe trupești. În cea de-a 49-a zi, pe acolo au trecut doi negustori care i-au oferit mâncare, iar el a primit-o.",
+       "Ce îndoială avea atunci: dacă înțelepciunea abia dobândită trebuie să o împărtășească și altora sau nu. Ezitarea lui a stârnit îngrijorarea zeilor, astfel că zeul Brahma a coborât din cer și l-a încredințat să propovăduiască învățătura sa celor din jur.",
+       "Cui a hotărât să o spună întâi: celor cinci asceți împreună cu care practicase asceza în junglele Uruvela. I-a aflat în parcul de animale din apropierea orașului Benares, unde a ținut întâia sa predică, așa-numita predică de la Benares.",
+       "Ce a urmat: cei cinci asceți au aderat la învățătura lui, devenind întâii călugări ai comunității budiste. Din acel moment Buddha a rătăcit din sat în sat, iar numărul adepților a crescut foarte repede.",
+       "Ce daruri a primit: regele din Magadha, Bimbisara, i-a dăruit o pădure de bambuși, în care poposea deseori cu monahii săi; iar bogatul negustor Anathapindika din Sravasti a ridicat o mănăstire într-o pădure din apropierea satului, în care Buddha poposea des în anotimpul ploios.",
+       "Comunitatea de călugărițe: a fost întemeiată de el, dar acestea trebuiau să se supună unor reguli mai stricte decât călugării. Ordinul a fost întemeiat la inițiativa celei care l-a crescut, Mahaprajapati, care, rămânând văduvă, dorea să renunțe la lume și i-a cerut încuviințarea să se facă călugăriță.",
+       "Cum a primit: Buddha a șovăit mult în privința accesului femeilor spre comunitatea monahală, dar fiindcă și Ananda a stăruit în acest sens, în cele din urmă a cedat.",
+       "Ce nu arată pasajele din literatura budistă: ele lasă impresia că a avut o viață plină de izbânzi și că a trăit în armonie deplină cu cei din jur; e însă foarte limpede că a trăit și multe dezamăgiri.",
+       "Devadatta, ruda invidioasă: când Buddha a trecut de șaptezeci de ani, aceasta i-a cerut să-i cedeze conducerea comunității. Refuzat, Devadatta a încercat să-l ucidă, pregătind o adevărată strategie: întâi prin asasini plătiți, apoi căutând să-l zdrobească sub o stâncă, și în sfârșit asmuțind asupra lui un elefant foarte agresiv.",
+       "Ce a făcut la urmă: însoțit de un grup de monahi, a inițiat o schismă care propovăduia o asceză mai dură, dar aceasta a eșuat.",
+       "Cum s-a îmbolnăvit: în anotimpul ploilor, însoțit de Ananda, ucenicul său iubit, a poposit în Venugrama, „satul de bambuși”, unde s-a îmbolnăvit de dizenterie; deși a fost la un pas de moarte, a izbutit să treacă peste criză.",
+       "Ce a urmat: la cererea sa, Ananda a adunat toți ucenicii din Vaisali, după care amândoi s-au îndreptat spre Pava, unde au cinat la fierarul Cunda, cina fiind din carne de porc sau din niște ciuperci cu care se hrănesc porcii.",
+       "Ce a urmat îndată: o diaree cu sânge, probabil întoarcerea bolii căreia tocmai supraviețuise. În ciuda bolii, s-a îndreptat spre Kusinagara, iar după o călătorie istovitoare s-a simțit sfârșit și s-a așezat sub un tufiș.",
+       "Ce i-a spus lui Ananda, care izbucnise în hohote de plâns, privindu-l liniștit: „Destul, Ananda; încetează să te chinui și să jeluiești... Cum poți crede că ceea ce se naște nu moare? Acest lucru este cu neputință.”",
+       "Ultimele lui cuvinte către monahii cerșetori: „Mă adresez vouă, o călugări cerșetori: nu vă precupețiți străduințele voastre.”",
+       "Ce s-a întâmplat după moarte: s-a răspândit vestea și au început să apară nenumărați adepți, cu flori și ofrande frumos mirositoare, ca să cinstească trupul său. În cea de-a șaptea zi trupul a fost ars, iar resturile oaselor au fost împărțite între adepții săi cu bunăstare, care au ridicat deasupra lor morminte adăpostind relicve în mijlocul lor, stupa, în pali thupa."
+      ],
+      "extra": [
+       "Sursa: Nicolae Achimescu, India. Religie și filosofie, capitolul V, secțiunea 2, Buddha: istorie și legendă, paginile 282–289.",
+       "Două amănunte de folos la examen, fiindcă sunt corecții pe care manualul le face anume. Întâi, Buddha nu a fost fiul unui rege: neamul Sakya era o republică tribală condusă de oligarhii și sfaturi de bătrâni, iar tradiția târzie despre regalitate trebuie respinsă. Apoi, asceza extremă a celor șase ani a fost părăsită de el însuși, ca drum greșit, fiindcă nu i-a adus nicio iluminare; iluminarea a venit abia după ce s-a îmbăiat și a început să mănânce din nou.",
+       "Dacă ți se cere comparația cu Hristos, fii precis, fiindcă asemănările de suprafață sunt multe: o prorocie la naștere, ispitirea de către Cel Rău după o perioadă de post în pustie, întâia predică, doisprezece ani de propovăduire, un ucenic iubit, o rudă care uneltește. Deosebirile sunt însă de fond. Buddha caută și află singur, prin șase ani de încercări și prin propria pătrundere; Hristos nu caută, fiindcă e Adevărul. Buddha moare bolnav, la șaptezeci și doi de ani, și le spune ucenicilor să nu-și precupețească strădaniile; Hristos moare de bunăvoie, pentru alții, și învie. Și ultimul cuvânt al lui Buddha e un îndemn la propria strădanie, al lui Hristos o făgăduință: „Iată, Eu cu voi sunt în toate zilele.”",
+       "Cuvântul lui către Ananda, „cum poți crede că ceea ce se naște nu moare?”, e cel mai scurt rezumat al întregii învățături budiste despre efemeritate. Ține-l minte ca pe o cheie: toată doctrina care urmează în modulele următoare crește din acea propoziție."
+      ],
+      "termeni": [
+       [
+        "Buddhacarita, Nidanakatha",
+        "Cele mai vechi biografii ale lui Buddha."
+       ],
+       [
+        "Sakya",
+        "„Puternic”; clanul din care venea, cu capitala Kapilavatthu."
+       ],
+       [
+        "Siddharta, Gautama",
+        "Numele primit la cinci zile și numele de clan, cel mai des folosit."
+       ],
+       [
+        "Asita",
+        "Vizionarul care a prezis că va fi mare sfânt sau mare rege."
+       ],
+       [
+        "Mara",
+        "„Cel Rău”, „Moartea”; cel care l-a ispitit."
+       ],
+       [
+        "bodhi",
+        "„Iluminarea”; de unde numele Buddha, cel iluminat."
+       ],
+       [
+        "Ananda",
+        "Ucenicul iubit, care a stăruit și pentru primirea femeilor."
+       ],
+       [
+        "Devadatta",
+        "Ruda invidioasă care a încercat să-l ucidă și a inițiat o schismă."
+       ],
+       [
+        "stupa",
+        "Mormintele ridicate deasupra relicvelor lui."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce se știe sigur și ce este legendar despre Buddha?",
+        "Toți cercetătorii contemporani sunt de acord că a fost o persoană istorică, deși în cercetarea mai veche s-a încercat o tâlcuire mitologică, de pildă ca mit solar. Cele mai vechi biografii sunt Buddhacarita a lui Așvaghosha și Nidanakatha, introducerea la comentariul Jataka, în care se găsesc toate fazele vieții lui, dar întâmplările reale sunt împletite atât de mult cu legenda că doar câteva trăsături izolate pot fi socotite istorice. Budiștii din Sri Lanka, Birmania și Thailanda îl datează între 623 și 543 înainte de Hristos, dar cea mai mare parte a cercetătorilor moderni îl așază între 560 și 480. O corecție anume: Sakya erau republici tribale conduse de oligarhii și sfaturi de bătrâni, fără regi în sensul strict, deci tradiția târzie că ar fi fost fiu de rege trebuie respinsă."
+       ],
+       [
+        "Care sunt nașterea și copilăria lui?",
+        "S-a născut la Kapilavatthu, orașul principal al clanului Sakya, azi Lumbini, în Terai, Nepal, la o sută cincizeci de mile la nord de Benares. Tatăl, Suddhodana, „orez pur”, arată îndeletnicirea agricolă a clanului. Vizionarul Asita a prezis că va ajunge mare sfânt sau mare rege, iar zeii se bucurau că s-a născut „copilul înțelepciune, giuvaierul atât de prețios că pereche nu-și are”. La cinci zile a primit numele Siddharta, dar e pomenit mai des cu numele de clan Gautama. A fost crescut de a doua soție a tatălui, Mahaprajapati, fiindcă mama murise la șapte zile. Legendele îl descriu ca un tânăr de geniu, de neîntrecut la orice probă. La șaisprezece ani s-a căsătorit cu Gopa și Yasodhara, iar după treisprezece ani aceasta i-a născut pe Rahula."
+       ],
+       [
+        "Ce au fost cele patru ieșiri și cum a fugit din palat?",
+        "Tatăl, după un vis în care îl vedea plecând în veșminte galbene de ascet, i-a zidit câte un palat pentru fiecare anotimp și poruncea să fie înlăturat de pe străzi tot ce l-ar indispune. Zeii i-au zădărnicit planul: în trei ieșiri la rând, Siddharta a întâlnit un bătrân slăbit în toiag, un bolnav cu față lividă și febră, și un mort la poarta cimitirului; la a patra, un călugăr cerșind, calm și senin, imagine care l-a liniștit, arătându-i că religia îl poate scăpa de suferințele vieții. Zeii l-au trezit noaptea ca să vadă trupurile dizgrațioase ale concubinelor adormite, iar atunci a plecat călare cu scutierul, s-a depărtat, și-a tăiat pletele cu spada, a schimbat veșmintele de prinț cu ale unui vânător și a trimis scutierul și calul înapoi. Motivul dat de el: viața în familie i s-a arătat îngustă și nedemnă, fiindcă nu poți duce viață desăvârșită în înghesuiala căminului."
+       ],
+       [
+        "Cum a fost asceza și cum a venit iluminarea?",
+        "Șase ani a practicat o asceză foarte dură în junglele Uruvela: se hrănea cu semințe și iarbă, o perioadă cu balegi, până la un bob de orez pe zi; purta haine grosolane, își smulsese părul și barba, sta ore întregi în picioare sau întins pe ghimpi, nu se mai spăla, și dormea printre trupuri în putrefacție, spunând că semnul lăsat când se așeza era ca urma copitei unei cămile. În pragul morții a înțeles că nu e pe calea cea bună, fiindcă nu primise nicio iluminare, deci a părăsit asceza, s-a îmbăiat și a mâncat din nou. Atunci Mara l-a ispitit, îndemnându-l să rămână în viață ca să facă fapte bune, dar el a rămas nepătimitor; manualul socotește ispitele o alegorie a luptei lăuntrice. Apoi, în patru stări de veghe, a înțeles ciclul nașterilor și morților, a străbătut retroactiv viețile sale anterioare și a dobândit bodhi, iluminarea, devenind Buddha."
+       ],
+       [
+        "Cum și-a început propovăduirea și cum a sfârșit?",
+        "A rămas șapte săptămâni în iluminare, fără trebuințe trupești, iar în a 49-a zi doi negustori i-au dat mâncare. Șovăia dacă să împărtășească altora înțelepciunea, iar zeul Brahma a coborât și l-a încredințat să propovăduiască. A început cu cei cinci asceți din Uruvela, aflați în parcul de animale de la Benares, unde a ținut predica de la Benares, iar aceia au devenit întâii călugări. Regele Bimbisara i-a dăruit o pădure de bambuși, iar negustorul Anathapindika o mănăstire. A întemeiat și comunitatea de călugărițe, cu reguli mai stricte, la inițiativa lui Mahaprajapati, după ce Ananda a stăruit. Devadatta, o rudă invidioasă, a încercat să-l ucidă de trei ori și a inițiat o schismă eșuată. S-a îmbolnăvit de dizenterie la Venugrama, apoi, după cina la fierarul Cunda, cu carne de porc sau ciuperci, boala a revenit; a murit la Kusinagara, spunându-i lui Ananda că ce se naște nu poate să nu moară, iar monahilor să nu-și precupețească străduințele. În a șaptea zi a fost ars, iar oasele împărțite și adăpostite în stupe."
+       ]
+      ],
+      "test": [
+       [
+        "Buddha s-a născut la:",
+        [
+         "Benares",
+         "Kapilavatthu, azi Lumbini",
+         "Kusinagara"
+        ],
+        1
+       ],
+       [
+        "Tradiția că Buddha ar fi fost fiul unui rege:",
+        [
+         "e confirmată",
+         "trebuie respinsă, fiindcă Sakya erau republici tribale",
+         "nu se poate verifica"
+        ],
+        1
+       ],
+       [
+        "La a patra ieșire, Siddharta a întâlnit:",
+        [
+         "un mort",
+         "un călugăr cerșind, calm și senin",
+         "un bolnav"
+        ],
+        1
+       ],
+       [
+        "Asceza celor șase ani a fost părăsită fiindcă:",
+        [
+         "i-a interzis tatăl",
+         "nu-i adusese nicio iluminare",
+         "s-a îmbolnăvit"
+        ],
+        1
+       ],
+       [
+        "Întâia predică a fost ținută:",
+        [
+         "la Kapilavatthu",
+         "în parcul de animale de la Benares",
+         "la Pava"
+        ],
+        1
+       ],
+       [
+        "Ultimele cuvinte către monahi au fost:",
+        [
+         "„Iată, Eu cu voi sunt”",
+         "„nu vă precupețiți străduințele voastre”",
+         "„pace vouă”"
+        ],
+        1
+       ]
+      ]
      }
     ]
    }
