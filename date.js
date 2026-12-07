@@ -15608,7 +15608,1204 @@ window.PLATFORMA = {
      "leg": "f:10t1Xhv-uavTBmJJc_5x8Zc7QeNufF9cW",
      "fel": "pdf"
     }
-   ]
+   ],
+   "materie": {
+    "sursa": "Module scrise după „Note de curs. Instruire Asistată de Calculator/Pedagogie digitală”, de Lector univ. dr. Ana Grigore, 2026–2027, capitol cu capitol. Nu înlocuiesc notele de curs.",
+    "capitole": [
+     {
+      "titlu": "1. Pedagogia digitală: constituirea unui domeniu",
+      "intro": "Cursul începe cu cinci afirmații pe care ți se cere să le judeci înainte de a citi: că elevii învață mai bine în stilul lor, că generația crescută digital procesează altfel, că multitaskingul se antrenează, că dotarea școlilor cu calculatoare îmbunătățește rezultatele, și că Skinner a prezis înlocuirea profesorilor de mașini. Toate cinci sunt false. Iar capitolul nu le respinge ca să-ți arate că greșeai, ci fiindcă fiecare dintre ele produce decizii didactice concrete și costisitoare.",
+      "retine": "Determinismul tehnologic, adică presupunerea că tehnologia produce efecte prin ea însăși, e o eroare de raționament. Principiul de lucru al întregului curs: o tehnologie nu are efecte educaționale; are efecte educaționale un mod determinat de a o folosi, într-un context determinat, cu o intenție pedagogică determinată.",
+      "ob": [
+       "să explici de ce s-a schimbat numele disciplinei din Instruire asistată de calculator în Pedagogie digitală",
+       "să recunoști tiparul în cinci pași care se repetă la fiecare val de inovație tehnologică",
+       "să deosebești cele trei concepții eronate răspândite și dovezile care le contrazic",
+       "să aplici grila de cinci întrebări la orice studiu despre efectele tehnologiei asupra învățării"
+      ],
+      "puncte": [
+       "Primul val, mașina care predă, 1913–1960. În iulie 1913, The New York Dramatic Mirror publica un interviu cu Thomas Edison: manualele vor deveni în curând inutile în școlile publice, elevii vor fi instruiți prin ochi, iar sistemul școlar va fi complet schimbat în mai puțin de zece ani. Au trecut peste o sută de ani și manualele există încă.",
+       "Un detaliu de metodă pe care cursul îl semnalează: citatul circulă de obicei într-o formă ușor modificată, din care lipsește cuvântul public, iar inside of ten years devine in ten years. Alterare minoră, dar simptomatică pentru felul în care afirmațiile despre tehnologie și educație se transmit, adică prin repetare, nu prin verificare.",
+       "Sidney Pressey, 1924–1926: primul dispozitiv despre care se poate spune că preda efectiv, prezentat la reuniunea Asociației Americane de Psihologie și descris într-un articol intitulat „A Simple Apparatus Which Gives Tests and Scores — And Teaches”. Administra întrebări cu variante multiple, iar într-un al doilea regim nu trecea la întrebarea următoare până când elevul nu nimerea răspunsul corect.",
+       "Ce înseamnă asta: testare automată, feedback imediat, reîncercare până la reușită, adică schema de temelie a instruirii asistate de calculator, exista în formă mecanică în 1926. În 1932, Pressey publica un articol în care recunoștea eșecul comercial al invenției sale.",
+       "B. F. Skinner, articolul „Teaching Machines”, în Science, 24 octombrie 1958: instruirea programată, adică descompunerea materiei în pași foarte mici, fiecare urmat de un răspuns al elevului și de o întărire imediată. Argumentul lui: un asemenea dispozitiv reproduce la scară efectul meditației individuale.",
+       "Mitul despre Skinner, pe care cursul îl demontează: se spune că ar fi prezis înlocuirea profesorilor. Textul din 1958 spune exact contrariul. El pune întrebarea explicit, vor înlocui mașinile profesorii, și răspunde: dimpotrivă, ele sunt echipament de capital, de folosit de către profesori ca să economisească timp și efort. Profesorul urma să apară în rolul său propriu, de ființă umană indispensabilă.",
+       "PLATO, 1960: la Universitatea Illinois, inginerul Donald Bitzer punea în funcțiune Programmed Logic for Automatic Teaching Operations, pe calculatorul ILLIAC I, cu un televizor pe post de ecran. A evoluat trei decenii și a anticipat forumurile, mesageria instantanee și jocurile multiutilizator. Ca instrument de masă în școli nu s-a impus niciodată.",
+       "Benjamin Bloom, „The 2 Sigma Problem”, în Educational Researcher, 1984: elevii care au meditație individuală împreună cu învățare deplină obțin rezultate cu două deviații standard peste cei instruiți convențional, adică elevul mediu meditat depășește 98 la sută dintre elevii din clasa de control. Problema era costul, de unde căutarea unor metode de grup la fel de eficiente.",
+       "Precizarea pe care cursul o adaugă: rezultatul lui Bloom se sprijinea aproape în întregime pe două teze de doctorat, cu eșantioane mici, pe trei săptămâni și pe teme nefamiliare. Efectul nu a fost replicat. O meta-analiză din 2020, pe 96 de studii despre meditație, nu a identificat niciun studiu cu efect de două deviații standard; efectul mediu, în studiile riguroase, e de aproximativ 0,37, adică de cinci ori mai mic. Un obiectiv întemeiat pe un rezultat nereplicat a orientat decenii de cercetare.",
+       "Al doilea val, calculatorul în clasă, 1980–2010, cu o filosofie cu totul alta. Seymour Papert, în Mindstorms, 1980, vedea calculatorul nu ca profesor automat, ci ca material de construcție: limbajul LOGO și broasca țestoasă pe care copiii o programau. Ideea centrală: copilul nu e instruit de calculator, ci instruiește calculatorul, și în acest proces își construiește propria înțelegere.",
+       "Și aici o alunecare de citare: lui Papert i se atribuie predicția că școala va dispărea. Formularea lui reală e condiționată: școlile așa cum le cunoaștem astăzi nu vor avea niciun loc în viitor, dar rămâne o întrebare deschisă dacă se vor adapta transformându-se în ceva nou sau se vor stinge și vor fi înlocuite. Deosebirea nu e stilistică: e deosebirea dintre determinism tehnologic și o poziție care recunoaște că rezultatul depinde de decizii omenești.",
+       "România în al doilea val: programul Sistemul Educațional Informatizat, început în 2001, și platforma AEL. Raportul asupra stării sistemului național de învățământ din 2008 consemna 76.000 de calculatoare și servere și 4.780 de laboratoare informatice; pentru 2005–2008: 3.270 de laboratoare școlare, 1.255 de lecții multimedia și circa 40.000 de cadre didactice cuprinse în programe de instruire. În septembrie 2008, un contract pentru dotarea a 8.191 de unități de învățământ se ridica la 432,38 milioane de lei, aproximativ 122,5 milioane de euro.",
+       "Constatarea care urmează, și pe care merită să o reții: cursul nu a identificat nicio evaluare cauzală riguroasă a impactului acestui program asupra rezultatelor la învățătură. Singura evaluare publică verificabilă e un studiu de percepție din 2004, pe chestionare aplicate la 140 de directori, 52 de profesori și 295 de elevi, din care reieșea că cadrele didactice percepeau că utilizarea calculatorului face învățarea mai eficientă. Percepția profesorilor e un dat important, dar nu e o măsură a învățării elevilor.",
+       "Studiul Euro 200, Malamud și Pop-Eleches, Quarterly Journal of Economics, 2011: vouchere de 200 de euro pentru calculatoare, date familiilor cu venituri mici. Comparând familiile aflate imediat sub și imediat peste pragul de eligibilitate, autorii au găsit un tablou mixt: copiii care au primit voucherul au obținut note școlare semnificativ mai mici, cu un sfert până la o treime dintr-o deviație standard la matematică, română și engleză, dar competențe digitale mai bune și, cu rezerve, scoruri mai mari la un test de raționament nonverbal.",
+       "Formularea pe care cursul o dă acestui rezultat: calculatorul acasă i-a făcut mai buni la calculator și mai slabi la școală.",
+       "One Laptop per Child, lansat în 2005, evaluat riguros în Peru: Cristia și colaboratorii, în American Economic Journal: Applied Economics, au urmărit 318 școli primare rurale timp de cincisprezece luni. Raportul calculatoare pe elev a crescut de la 0,12 la 1,18, iar utilizarea a crescut substanțial, la școală și acasă. Rezultatul la testele de matematică și limbă: niciun efect. La abilitățile cognitive generale, unele dovezi, deși neconcludente, de efect pozitiv.",
+       "Al treilea val, rețeaua și modelul, din 2012. La 2 noiembrie 2012, The New York Times publica, în suplimentul Education Life, un articol semnat de Laura Pappano și intitulat „The Year of the MOOC”. Cu câteva luni înainte, Wired îl cita pe Sebastian Thrun, fondatorul Udacity: peste 50 de ani vor exista în lume numai zece instituții care oferă învățământ superior, iar Udacity are o șansă să fie una dintre ele.",
+       "Cum s-a încheiat: în noiembrie 2013, după rezultatele slabe ale parteneriatului dintre Udacity și San José State University, unde ratele de promovare online au fost semnificativ sub cele din formatul față în față, același Thrun declara pentru Fast Company că are un produs prost și că nu educă oamenii așa cum alții și-ar fi dorit, sau așa cum și-ar fi dorit el.",
+       "A treia alunecare de formulare: se spune curent că New York Times a declarat 2012 anul MOOC. În realitate e titlul unui articol semnat, publicat într-un supliment tematic. Deosebirea dintre un ziar a declarat și o jurnalistă a scris un articol intitulat e exact tipul de amplificare pe care disciplina îți cere să o recunoști.",
+       "Unde stă al treilea val astăzi: inteligența artificială generativă, disponibilă publicului larg din noiembrie 2022. Raportul OECD Digital Education Outlook 2026 dă rezultatul care ar trebui să fie punctul de plecare al oricărei discuții: elevii care folosesc sisteme generative produc lucrări de calitate mai bună, dar avantajul dispare, și uneori se inversează, când accesul la sistem e retras. Performanța la sarcină crește; învățarea, nu.",
+       "Tiparul în cinci pași, remarcabil de stabil. Unu: apare o tehnologie nouă, capabilă să facă ceva ce înainte nu se putea face. Doi: se formulează o promisiune de transformare a educației, de regulă cu termen scurt și cu formulări absolute, complet schimbat, nu vor mai exista.",
+       "Trei: se investesc resurse publice considerabile în dotare, mai rar în formarea cadrelor didactice și aproape niciodată în evaluarea efectelor. Patru: adopția e parțială și inegală, iar evaluările, atunci când există, găsesc efecte mici, nule sau contradictorii. Cinci: atenția se deplasează spre următoarea tehnologie, iar ciclul reîncepe, de obicei fără ca lecțiile ciclului anterior să fi fost formulate explicit.",
+       "Ce lipsește aproape de fiecare dată: întrebarea pedagogică. Nu ce poate face această tehnologie, ci ce problemă de învățare rezolvă, pentru cine, în ce condiții și cu ce cost.",
+       "Determinismul tehnologic și dovada împotriva lui: un experiment riguros în Nigeria, cu circa 800 de elevi de liceu, a găsit un efect de aproximativ 0,3 deviații standard după o intervenție de șase săptămâni cu un sistem generativ, cu transfer la evaluări standardizate mai largi. Alte studii, pe aceleași instrumente, găsesc efecte nule sau negative.",
+       "Cum se dizolvă contradicția: în intervenția nigeriană, profesorii ofereau solicitările inițiale și mențineau îndrumarea pe tot parcursul, iar elevii nu au fost lăsați singuri cu instrumentul. Efectul aparține designului pedagogic, nu tehnologiei.",
+       "Consecința practică a principiului: întrebarea e bună tabla interactivă, platforma X, inteligența artificială, e prost pusă și nu poate primi un răspuns.",
+       "Întâiul motiv al redenumirii disciplinei: obiectul s-a schimbat. Instruirea asistată presupune un proces de instruire preexistent, la care calculatorul se adaugă ca auxiliar. Astăzi o parte considerabilă din activitatea didactică nu e asistată de tehnologii digitale, ci constituită prin ele: comunicarea cu elevii și părinții, evaluarea, accesul la resurse, colaborarea între profesori. Nu mai există un proces de bază la care tehnologia se adaugă.",
+       "Al doilea motiv: termenul a dispărut din vocabularul internațional. O analiză a programelor de la Stanford, Teachers College Columbia, University College London, Edinburgh, Open University și Twente nu identifică niciun modul cu sintagma computer-assisted instruction. Teachers College Columbia și-a redenumit programul Instructional Technology and Media în Design of Learning Technologies, iar Computing in Education în Learning with Technology. Cuvântul care a luat locul instruirii e, peste tot, design.",
+       "Al treilea motiv, cel mai important: o denumire nu e o etichetă, ci delimitează un obiect de studiu și o listă de întrebări legitime. Instruire asistată de calculator invită la întrebări de tipul ce program folosesc și cum îl operez. Pedagogie digitală invită la întrebări de tipul cum învață oamenii în medii digitale, cum proiectez o experiență de învățare, ce efecte are ceea ce fac, ce riscuri produc și pentru cine. A doua listă conține prima; invers nu e adevărat.",
+       "Consecința pentru student, spusă de curs fără ocolișuri: acest curs nu te va învăța să folosești aplicații, fiindcă instrumentele învățate acum ar fi în bună parte depășite până la examenul de definitivat. Te va învăța să decizi dacă, de ce și cum să folosești un instrument, o competență care nu expiră.",
+       "Întâia concepție eronată, stilurile de învățare. Ideea: fiecare elev are un stil preferat de a recepta informația, vizual, auditiv, kinestezic, iar predarea e mai eficientă când forma de prezentare corespunde stilului. Ultima propoziție se numește în literatură ipoteza potrivirii.",
+       "Ce arată cercetarea: sinteza Pashler, McDaniel, Rohrer și Bjork, 2008, în Psychological Science in the Public Interest, a căutat studiile capabile să testeze ipoteza potrivirii, adică elevi clasificați pe stiluri, repartizați aleatoriu la metode diferite, cu măsurarea unei interacțiuni încrucișate. Autorii au găsit, în cuvintele lor, practic nicio dovadă pentru acest tipar, și au conchis că nu există o bază de dovezi adecvată pentru includerea evaluărilor de stiluri în practica educațională generală.",
+       "Precizarea care se pierde de obicei: nimeni nu susține că oamenii nu au preferințe. Preferințele există și sunt reale. Ceea ce lipsește e dovada că adaptarea predării la ele îmbunătățește învățarea.",
+       "Cât de răspândită e convingerea: sinteza sistematică Newton și Salvi, 2020, pe 37 de eșantioane din 18 țări, însumând 15.405 cadre didactice, a găsit o prevalență medie ponderată de 89,1 la sută, cu valori între 58 și 97,6. Nouă din zece profesori cred într-o afirmație pentru care nu există dovezi.",
+       "Costul deciziei: un profesor care crede în stilurile de învățare va aloca timp clasificării elevilor, va produce trei variante ale aceluiași material și va evita anumite forme de prezentare pentru anumiți elevi. Timpul și efortul sunt reale, beneficiul nu e demonstrat. În plus, eticheta elev kinestezic riscă să devină o explicație de serviciu pentru dificultăți care au alte cauze.",
+       "A doua, nativii digitali. Marc Prensky, „Digital Natives, Digital Immigrants”, în On the Horizon, 2001: tinerii născuți în lumea digitală sunt vorbitori nativi ai limbajului digital, iar profesorii sunt imigranți care îl vorbesc cu accent. Articolul nu conține niciun fel de date empirice originale, iar afirmația despre creiere modificate fizic de expunerea la tehnologie se sprijină pe analogii și pe citări indirecte.",
+       "Critica sistematică: Bennett, Maton și Kervin, 2008, în British Journal of Educational Technology, au formulat-o memorabil: mai degrabă decât să fie informată empiric și teoretic, dezbaterea poate fi asemănată cu o formă academică de panică morală. Autorii arată că competențele digitale ale tinerilor sunt profund inegale, variază cu mediul socioeconomic, cu accesul și cu sprijinul familial, și că familiaritatea cu dispozitivele nu implică nici competență informațională, nici capacitatea de a le folosi pentru învățare.",
+       "Consecința directă și inconfortabilă: faptul că ești student crescut cu tehnologia nu te face automat competent pedagogic digital. Sunt două lucruri diferite, iar disciplina se ocupă de al doilea.",
+       "A treia, multitaskingul. Studiul cel mai citat, Ophir, Nass și Wagner, 2009, în PNAS, a comparat persoane care declarau consum mediatic simultan intens cu persoane cu consum redus. Rezultatul a fost invers față de așteptări: cei din primul grup s-au dovedit mai vulnerabili la interferența stimulilor irelevanți și au avut rezultate mai slabe la un test de comutare între sarcini, cu un cost de comutare mai mare cu aproximativ 167 de milisecunde.",
+       "Explicația fiziologică: la sarcini care cer atenție conștientă, creierul omenesc nu execută în paralel, ci comută rapid între sarcini, iar fiecare comutare are un cost în timp și în acuratețe.",
+       "Lectura critică pe care cursul o cere chiar și aici: studiul Ophir e corelațional, grupurile nu au fost constituite prin repartizare aleatorie, ci existau deja. Nu putem ști dacă multitaskingul a produs performanța mai slabă sau dacă persoanele cu control atențional mai slab tind să consume media astfel. În plus, două replicări și o meta-analiză din 2017 au găsit efecte mult mai slabe sau absente. Deci: nu există dovezi că multitaskingul îmbunătățește performanța, dar afirmația mai tare, că o deteriorează durabil, e mai fragilă decât se crede.",
+       "De ce rezistă miturile: un mit educațional persistă când întrunește trei condiții. E intuitiv plauzibil, fiindcă toți am observat că unii copii par să prefere imaginile. E confirmat de experiența cotidiană, fiindcă oricine caută exemple le găsește. Și e instituțional util, fiindcă oferă o explicație simplă pentru un fenomen complicat și o direcție de acțiune aparent clară.",
+       "Ce funcționează împotriva lor: simpla negare nu funcționează și poate chiar întări convingerea. Funcționează o structură numită text refutațional: se enunță explicit convingerea, se explică de ce pare plauzibilă, se prezintă dovada contrară și, la sfârșit, se oferă o explicație alternativă a fenomenului care a generat convingerea. E o competență profesională, nu doar un procedeu de redactare: vei avea de discutat aceste idei cu colegi, cu directori și cu părinți.",
+       "Grila celor cinci întrebări, întâia: cine a fost măsurat? Ce vârstă, ce nivel de școlaritate, ce context, ce număr de participanți. Un efect obținut pe studenți voluntari la o universitate americană nu se transferă automat la elevi de clasa a V-a dintr-o școală rurală.",
+       "A doua: ce anume s-a măsurat? Performanța la o sarcină imediată sau învățarea durabilă? Percepția participanților sau un rezultat obiectiv? Satisfacția profesorilor sau progresul elevilor? Sunt lucruri diferite și se confundă des.",
+       "A treia: pe ce durată? Trei săptămâni sau un an școlar? Efectele mari apar frecvent în intervenții scurte, pe conținut nou, și se atenuează la scară mai lungă. A fost măsurată retenția după un interval de timp?",
+       "A patra: comparativ cu ce? A existat un grup de comparație, a fost constituit prin repartizare aleatorie, și cu ce anume se compară tehnologia: cu nimic, cu o oră obișnuită, sau cu o alternativă la fel de bine proiectată fără tehnologie?",
+       "A cincea: ce nu s-a măsurat? Ce rezultate ar fi putut fi afectate negativ și nu au fost urmărite, ce s-a întâmplat cu elevii care au abandonat pe parcurs, ce costuri de timp, de bani, de atenție nu apar în raport.",
+       "Grila aplicată: studiul din Peru, cu 318 școli primare rurale, cincisprezece luni, repartizare aleatorie, rezultate la matematică și limbă, e un studiu solid, ale cărui concluzii negative sunt credibile tocmai fiindcă designul era bun. Studiul despre multitasking, cu grupuri preexistente, sarcină de laborator, măsurare imediată și fără urmărire în timp, e interesant, dar din el nu se poate deduce o cauzalitate.",
+       "Definiția de lucru: pedagogia digitală e studiul și practica proiectării, realizării și evaluării situațiilor de învățare mediate de tehnologii digitale, întemeiate pe dovezi privind felul în care oamenii învață și desfășurate în condiții de responsabilitate etică și juridică.",
+       "Cele trei angajamente care structurează cursul. Întâiul: proiectarea e activitatea centrală, iar tehnologia intervine după stabilirea rezultatelor așteptate ale învățării, niciodată înainte. Al doilea: afirmațiile despre efecte trebuie susținute cu dovezi, iar dovezile trebuie citite critic. Al treilea: responsabilitatea nu e un adaos la finalul proiectării, ci o dimensiune a ei.",
+       "Cele patru întrebări ale UNESCO, din Raportul global de monitorizare a educației din 2023, pentru orice tehnologie introdusă în educație: e adecvată, e echitabilă, poate fi extinsă la scară, e sustenabilă. Patru întrebări pe care nimeni nu le-a pus sistematic în niciunul dintre cele trei valuri."
+      ],
+      "extra": [
+       "Capitolul 1 din notele de curs, paginile 6–18.",
+       "Cele cinci afirmații false sunt un dar la examen: dacă îți cere să demontezi o concepție eronată, ai structura gata, adică textul refutațional în patru pași.",
+       "Numerele cele mai citabile: 89,1 la sută dintre profesori cred în stilurile de învățare; efectul meditației e 0,37, nu 2 deviații standard; studiul Peru, 318 școli, cincisprezece luni, niciun efect; Euro 200, note mai mici cu un sfert până la o treime dintr-o deviație standard."
+      ],
+      "termeni": [
+       [
+        "pedagogie digitală",
+        "Studiul și practica proiectării, realizării și evaluării situațiilor de învățare mediate digital, întemeiate pe dovezi și desfășurate responsabil."
+       ],
+       [
+        "instruire programată",
+        "Descompunerea materiei în pași mici, fiecare urmat de un răspuns și de o întărire imediată; Skinner, 1958."
+       ],
+       [
+        "determinism tehnologic",
+        "Presupunerea că tehnologia produce efecte prin ea însăși, independent de folosire; o eroare de raționament."
+       ],
+       [
+        "ipoteza potrivirii",
+        "Teza că predarea e mai eficientă când forma de prezentare corespunde stilului elevului; nu are dovezi."
+       ],
+       [
+        "neuromit",
+        "Convingere răspândită despre creier și învățare, nesusținută de dovezi."
+       ],
+       [
+        "text refutațional",
+        "Structura care funcționează împotriva unui mit: enunțarea convingerii, de ce pare plauzibilă, dovada contrară, explicația alternativă."
+       ],
+       [
+        "două sigma",
+        "Obiectivul lui Bloom, de două deviații standard; nereplicat, efectul real al meditației e circa 0,37."
+       ],
+       [
+        "MOOC",
+        "Curs online masiv și deschis; 2012 a fost numit anul lor într-un articol din New York Times."
+       ]
+      ],
+      "intrebari": [
+       [
+        "De ce s-a schimbat numele disciplinei?",
+        "Din trei motive. Obiectul s-a schimbat: activitatea didactică nu mai e asistată de tehnologii digitale, ci constituită prin ele, deci nu mai există un proces de bază la care tehnologia se adaugă. Termenul a dispărut din vocabularul internațional, iar cuvântul care a luat locul instruirii e, peste tot, design. Și, cel mai important, o denumire delimitează o listă de întrebări legitime: pedagogia digitală întreabă cum învață oamenii în medii digitale și cum proiectez o experiență de învățare, listă care conține întrebarea despre operarea instrumentelor, nu invers."
+       ],
+       [
+        "Care e tiparul care se repetă la fiecare val?",
+        "Cinci pași: apare o tehnologie nouă; se formulează o promisiune de transformare cu termen scurt și formulări absolute; se investesc resurse publice în dotare, mai rar în formarea cadrelor didactice și aproape niciodată în evaluarea efectelor; adopția e parțială și inegală, iar evaluările găsesc efecte mici, nule sau contradictorii; atenția se mută la următoarea tehnologie, fără ca lecțiile să fi fost formulate. Lipsește mereu întrebarea pedagogică: ce problemă de învățare rezolvă, pentru cine, în ce condiții și cu ce cost."
+       ],
+       [
+        "Care sunt cele trei concepții eronate și ce le contrazice?",
+        "Stilurile de învățare: sinteza Pashler și colaboratorii, 2008, nu a găsit practic nicio dovadă pentru ipoteza potrivirii, deși 89,1 la sută dintre profesori cred în ea. Nativii digitali: Prensky, 2001, nu aduce date empirice, iar Bennett și colaboratorii, 2008, au numit dezbaterea o formă academică de panică morală, arătând că competențele tinerilor sunt profund inegale. Multitaskingul: studiul Ophir și colaboratorii, 2009, a găsit rezultatul invers, cu un cost de comutare mai mare cu circa 167 de milisecunde, deși e un studiu corelațional și trebuie citit critic."
+       ],
+       [
+        "Care e grila celor cinci întrebări?",
+        "Cine a fost măsurat, adică vârstă, nivel, context, număr. Ce anume s-a măsurat, performanță imediată sau învățare durabilă, percepție sau rezultat obiectiv. Pe ce durată, și dacă s-a măsurat retenția. Comparativ cu ce, dacă a existat grup de comparație și cum a fost constituit. Și ce nu s-a măsurat, adică rezultate posibil afectate negativ, abandonul pe parcurs, costurile care nu apar în raport."
+       ]
+      ],
+      "test": [
+       [
+        "Skinner, în articolul din 1958, susținea că mașinile:",
+        [
+         "vor înlocui profesorii",
+         "sunt echipament de folosit de către profesori",
+         "nu au niciun rost în școală"
+        ],
+        1
+       ],
+       [
+        "Efectul mediu al meditației individuale, în studiile riguroase, este de circa:",
+        [
+         "2 deviații standard",
+         "0,37 deviații standard",
+         "1 deviație standard"
+        ],
+        1
+       ],
+       [
+        "Studiul One Laptop per Child din Peru a găsit, la matematică și limbă:",
+        [
+         "un efect mare",
+         "niciun efect",
+         "un efect negativ"
+        ],
+        1
+       ],
+       [
+        "Programul Euro 200 a dus la:",
+        [
+         "note mai bune și competențe digitale mai bune",
+         "note mai mici și competențe digitale mai bune",
+         "nicio schimbare"
+        ],
+        1
+       ],
+       [
+        "Procentul cadrelor didactice care cred în stilurile de învățare este de circa:",
+        [
+         "50 la sută",
+         "89 la sută",
+         "25 la sută"
+        ],
+        1
+       ],
+       [
+        "Determinismul tehnologic este:",
+        [
+         "un principiu de lucru al disciplinei",
+         "o eroare de raționament",
+         "o metodă de proiectare"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "2. Competența digitală a cadrului didactic",
+      "intro": "Sintagma competențe digitale apare în aproape orice document despre educație din ultimii cincisprezece ani, dar folosită singură nu înseamnă nimic operațional. Un director care spune că profesorii lui au competențe digitale poate să se refere la faptul că știu să trimită un e-mail sau la faptul că proiectează secvențe de învățare cu resurse adaptate diferențiat. Distanța dintre cele două e mai mare decât distanța dintre a ști să conduci și a ști să proiectezi un drum.",
+      "retine": "Cadrul de competențe digitale al profesionistului din educație a fost aprobat prin Ordinul ministrului educației nr. 4150 din 29 iunie 2022, publicat în Monitorul Oficial nr. 700 din 13 iulie 2022. E transpunerea românească a cadrului european DigCompEdu, publicat în 2017: șase domenii, douăzeci și două de competențe, șase niveluri. Domeniile 1–5 privesc practica profesorului, domeniul 6 privește ce formează el la elev.",
+      "ob": [
+       "să descrii cele șase domenii ale cadrului național",
+       "să încadrezi o activitate didactică în domeniile și nivelurile lui",
+       "să deosebești competența digitală a profesorului de cea pe care el o formează la elevi",
+       "să te autoevaluezi cu un instrument standardizat și să formulezi obiective de dezvoltare verificabile"
+      ],
+      "puncte": [
+       "La ce slujește un cadru de competențe: descompune o noțiune vagă într-un număr finit de competențe descrise observabil, ordonate pe niveluri de progresie. Devine astfel cu putință să spui unde te afli, ce urmează și cum vei ști că ai ajuns acolo.",
+       "Domeniul 1, implicare profesională, cu patru competențe: 1.1 comunicare organizațională, 1.2 colaborare profesională, 1.3 practici reflexive, 1.4 dezvoltare profesională continuă folosind tehnologii digitale.",
+       "Domeniul 2, resurse digitale, cu trei competențe: 2.1 selectarea resurselor digitale, 2.2 crearea și modificarea resurselor digitale, 2.3 gestionarea, protejarea și partajarea resurselor digitale.",
+       "Domeniul 3, predare și învățare, cu patru competențe: 3.1 predare, 3.2 consiliere, 3.3 învățare prin colaborare, 3.4 învățare autoreglată.",
+       "Domeniul 4, evaluare, cu trei competențe: 4.1 strategii de evaluare, 4.2 analiza dovezilor, 4.3 feedback și planificare.",
+       "Domeniul 5, implicarea elevilor, cu trei competențe: 5.1 accesibilitate și incluziune, 5.2 diferențiere și personalizare, 5.3 implicarea activă a elevilor.",
+       "Domeniul 6, facilitarea dobândirii competențelor digitale, cu cinci competențe: 6.1 informare și alfabetizare media, 6.2 comunicare digitală și colaborare, 6.3 crearea de conținut digital, 6.4 utilizarea responsabilă, 6.5 rezolvarea problemelor de natură digitală.",
+       "Cele șase niveluri, cum le descrie textul ordinului: la primele două, Începător A1 și Explorator A2, cadrele didactice asimilează informații noi și își formează practici digitale de bază; la următoarele două, Integrator B1 și Expert B2, aplică, dezvoltă și își structurează practicile; la cele superioare, Lider C1 și Inovator C2, pot transmite cunoștințele către alți profesori, în chip critic, și pot crea practici noi.",
+       "O capcană de terminologie: versiunea națională nu e o traducere literală. În engleză C2 se numește Pioneer, iar A1 Newcomer; în română au devenit Inovator și Începător. Corespondența pentru literatura internațională: A1 Newcomer, A2 Explorer, B1 Integrator, B2 Expert, C1 Leader, C2 Pioneer.",
+       "Întâia lectură necesară, deosebirea cea mai des ratată: domeniile 1–5 descriu ce face profesorul, adică cum comunică, ce resurse folosește, cum predă, cum evaluează, cum se asigură că toți elevii au acces. Domeniul 6 descrie altceva: capacitatea profesorului de a dezvolta la elevi competența lor digitală.",
+       "Cum se vede deosebirea în practică: un profesor poate fi excelent la domeniile 1–5 și absent la domeniul 6, adică folosește tehnologia impecabil, dar elevii lui rămân consumatori pasivi ai unui produs bine făcut. Reciproca e mai rară, dar cu putință.",
+       "A doua lectură: cadrul nu conține nicio aplicație. În cele douăzeci și două de competențe nu găsești niciun nume de produs, nicio platformă, niciun tip de dispozitiv. Nu e o omisiune, ci o decizie de proiectare: competențele sunt formulate la nivelul acțiunii pedagogice, tocmai ca referențialul să supraviețuiască schimbărilor de tehnologie.",
+       "Pilda pe care o dă cursul: un profesor care a atins competența 2.2, crearea și modificarea resurselor digitale, o va exercita cu instrumente diferite peste cinci ani, dar competența va fi aceeași.",
+       "A treia lectură: nivelurile nu sunt o ierarhie de valoare. Un profesor la nivelul B1 nu e un profesor slab. Nivelurile descriu un parcurs de dezvoltare profesională, nu o clasificare a persoanelor.",
+       "O avertizare pe care cursul o dă răspicat: cadrul e proiectat pentru autoreflecție și pentru planificarea propriei formări, nu ca instrument de evaluare administrativă a cadrelor didactice, folosire pentru care nu a fost validat și care i-ar distruge funcția.",
+       "DigComp 3.0, cadrul pentru elevi și cetățeni: a ajuns la 27 noiembrie 2025 la a cincea ediție. Structura: cinci arii și douăzeci și una de competențe. Aria 1, căutarea, evaluarea și gestionarea informației, cu 3 competențe; aria 2, comunicare și colaborare, cu 6; aria 3, crearea de conținut, cu 4; aria 4, siguranță, stare de bine și utilizare responsabilă, cu 4; aria 5, identificarea și rezolvarea problemelor, cu 4.",
+       "Întâia noutate: numărul de niveluri a scăzut de la opt la patru, adică Basic, Intermediate, Advanced, Highly advanced, ceea ce face cadrul folosibil în practica școlară, nu doar în cercetare.",
+       "A doua noutate, mai însemnată: competența privind inteligența artificială nu mai e un capitol separat, ci e integrată transversal în toate cele douăzeci și una de competențe. E o schimbare de filosofie: inteligența artificială nu e o materie în plus, ci o dimensiune a fiecărei competențe digitale.",
+       "Un amănunt practic: DigComp 3.0 cuprinde peste cinci sute de rezultate ale învățării formulate explicit, deci o resursă de-a dreptul folositoare când vei avea de redactat obiective operaționale.",
+       "Cadrele UNESCO din 8 august 2024, două, complementare. Cel pentru profesori are cincisprezece competențe pe cinci dimensiuni: mentalitate centrată pe om; etica inteligenței artificiale; fundamente și aplicații ale inteligenței artificiale; pedagogia inteligenței artificiale; inteligența artificială pentru dezvoltarea profesională. Progresia are trei niveluri: a dobândi, a aprofunda, a crea.",
+       "Cel pentru elevi are douăsprezece competențe pe patru dimensiuni: mentalitate centrată pe om, etica inteligenței artificiale, tehnici și aplicații, proiectarea sistemelor; cu progresia a înțelege, a aplica, a crea.",
+       "Observația pe care cursul o face asupra ordinii: în amândouă cadrele, mentalitatea centrată pe om și etica sunt așezate înaintea competențelor tehnice. Nu e o ordonare alfabetică sau întâmplătoare, e o poziție. UNESCO afirmă, prin structura documentului, că a ști la ce servește un sistem și când nu trebuie folosit precede a ști cum funcționează.",
+       "Comparația care urmează din asta: ordinea uzuală a cursurilor de formare pe această temă începe aproape totdeauna cu demonstrația instrumentului.",
+       "Datele despre profesorii din România, raport publicat în mai 2025, care agrega autoevaluările a două mii de cadre didactice, culese între ianuarie 2024 și mai 2025 cu un instrument construit pe DigCompEdu. Scorul mediu general: 53,6 la sută, adică nivel intermediar.",
+       "Unde stau cel mai bine: la implicare profesională, 61,9 la sută, cu un vârf la dezvoltarea profesională continuă, 67,9 la sută.",
+       "Unde stau cel mai slab: la evaluare, 50,5 la sută, și la predare-învățare, 51,0 la sută. Competența cu scorul cel mai mic din tot cadrul e 2.3, gestionarea, protejarea și partajarea resurselor digitale, cu 44,4 la sută.",
+       "Tot în zona de jos: învățarea prin colaborare, 47,2 la sută; învățarea autoreglată, 47,1; analiza dovezilor, 48,6; și crearea de conținut digital de către elevi, 48,5.",
+       "Concluzia pe care cursul o trage, și care e totodată justificarea disciplinei: domeniile slabe nu sunt cele tehnice, ci cele pedagogice, adică cum predau cu tehnologia, cum evaluez cu ea, cum îi fac pe elevi să colaboreze și să își regleze învățarea. Deficitul nu e de operare, ci de proiectare didactică.",
+       "SELFIEforTEACHERS, instrumentul de autoevaluare: pus la dispoziție gratuit de Centrul Comun de Cercetare al Comisiei Europene, construit de-a dreptul pe descriptorii DigCompEdu. Are treizeci și doi de itemi, se completează în aproximativ douăzeci și cinci de minute și e disponibil în limba română. Accesul se face cu un cont EU Login, gratuit.",
+       "Ce dă: un raport personalizat cu rezultate pe cele șase arii, plasarea pe nivelurile de progresie și sugestii de dezvoltare. Se pot descărca un certificat de participare și o insignă digitală. Poate fi folosit individual sau în sesiuni de grup, când generează date agregate anonimizate.",
+       "Limitele metodei, pe care cursul le spune limpede: autoevaluarea măsoară ce crezi despre competența ta, nu competența însăși. Persoanele cu experiență redusă într-un domeniu tind să își supraevalueze nivelul, tocmai fiindcă nu cunosc încă întinderea domeniului, iar prezența unei evaluări formale poate induce răspunsuri dezirabile social.",
+       "Urmarea de care să nu te sperii: e cu putință, și frecvent, ca la a doua completare scorul să scadă la unele domenii. Nu e un regres, e semnul că ai înțeles mai bine ce presupune competența respectivă.",
+       "Identitatea profesională digitală, o dimensiune a domeniului 1 despre care se vorbește puțin în formarea inițială: felul în care profesorul există public în mediul digital.",
+       "Întrebările practice la care vei răspunde în primul an de activitate, pregătit sau nu: accepți cereri de prietenie de la elevi pe rețelele sociale? Care e canalul oficial de comunicare cu părinții și în ce interval răspunzi? Ce se întâmplă cu un mesaj trimis de un elev la ora unsprezece seara? Ce conținut personal e vizibil public de pe contul tău?",
+       "De ce nu sunt chestiuni de etichetă: disponibilitatea permanentă e unul dintre factorii documentați de epuizare profesională în rândul cadrelor didactice, iar lipsa unor granițe stabilite explicit produce, în timp, atât suprasolicitare, cât și situații ambigue în relația cu elevii.",
+       "Recomandarea practică: stabilește-ți regulile înainte de a avea nevoie de ele, comunică-le explicit la începutul anului școlar și respectă-le. O regulă anunțată nu are nevoie de justificare de fiecare dată.",
+       "De la profil la plan, pasul unu: identifică cele două domenii cu scorul cel mai mic. Nu încerca să lucrezi la toate șase, nu funcționează.",
+       "Pasul doi: formulează pentru fiecare un obiectiv specific, care cuprinde o acțiune observabilă și un termen. „Vreau să folosesc mai bine tehnologia la evaluare” nu e un obiectiv. „Până la finalul semestrului voi proiecta și aplica trei sarcini de evaluare formativă cu feedback digital, la aceeași clasă” este.",
+       "Pasul trei, cel care lipsește aproape totdeauna din planurile de dezvoltare profesională: adaugă pentru fiecare obiectiv un reper de verificare, adică de unde vei ști că ai reușit și ce anume vei putea arăta cuiva. Tocmai el face deosebirea dintre o intenție și un plan.",
+       "Despre actualizarea cadrelor: Comisia Europeană a anunțat, la 4 mai 2026, că revizuirea DigCompEdu e în curs, cu un orizont de aproximativ douăsprezece luni. Direcțiile declarate: inteligența artificială și tehnologiile emergente, învățarea hibridă, starea de bine digitală, alfabetizarea digitală critică și alinierea la DigComp 3.0.",
+       "Urmarea pentru tine: cadrul național în vigoare, aprobat în 2022, nu menționează inteligența artificială. Nu fiindcă ar fi irelevantă, ci fiindcă documentul precedă răspândirea sistemelor generative. Vei lucra, în anii următori, cu un referențial în tranziție, și asta e condiția normală a oricărei profesii care se raportează la o realitate în schimbare, nu o anomalie."
+      ],
+      "extra": [
+       "Capitolul 2 din notele de curs, paginile 19–26.",
+       "Cifrele de ținut minte: Ordinul 4150 din 29 iunie 2022, Monitorul Oficial 700 din 13 iulie 2022; 6 domenii, 22 de competențe, 6 niveluri; DigComp 3.0 din 27 noiembrie 2025, cu 5 arii și 21 de competențe pe 4 niveluri; UNESCO 2024, 15 competențe pentru profesori și 12 pentru elevi; scorul mediu în România 53,6 la sută; SELFIEforTEACHERS, 32 de itemi.",
+       "Întrebarea de la finalul capitolului pe care merită să o pregătești: un coleg îți spune că a obținut B2 la autoevaluare și că deci e un profesor competent digital. Răspunsul stă în două lucruri: autoevaluarea măsoară ce crede despre competența sa, nu competența însăși; și nivelurile nu sunt o ierarhie de valoare, ci un parcurs de dezvoltare."
+      ],
+      "termeni": [
+       [
+        "DigCompEdu",
+        "Cadrul european al competenței digitale a educatorilor, publicat în 2017, transpus în România prin Ordinul 4150/2022."
+       ],
+       [
+        "DigComp 3.0",
+        "Cadrul european al competenței digitale pentru cetățeni, a cincea ediție, 27 noiembrie 2025."
+       ],
+       [
+        "nivel de progresie",
+        "Treapta de dezvoltare, de la Începător A1 la Inovator C2; nu o ierarhie de valoare."
+       ],
+       [
+        "SELFIEforTEACHERS",
+        "Instrumentul gratuit de autoevaluare al Comisiei Europene, 32 de itemi, în română."
+       ],
+       [
+        "identitate profesională digitală",
+        "Felul în care profesorul există public în mediul digital."
+       ],
+       [
+        "stare de bine digitală",
+        "Dimensiune nouă a cadrului, legată de granițele disponibilității și de epuizarea profesională."
+       ],
+       [
+        "obiectiv verificabil",
+        "Obiectiv cu acțiune observabilă, termen și reper de verificare."
+       ],
+       [
+        "alfabetizare media",
+        "Competența 6.1: a căuta și a evalua informația."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt cele șase domenii ale cadrului național?",
+        "1. Implicare profesională, cu comunicare organizațională, colaborare profesională, practici reflexive, dezvoltare profesională continuă. 2. Resurse digitale: selectare, creare și modificare, gestionare, protejare și partajare. 3. Predare și învățare: predare, consiliere, învățare prin colaborare, învățare autoreglată. 4. Evaluare: strategii, analiza dovezilor, feedback și planificare. 5. Implicarea elevilor: accesibilitate și incluziune, diferențiere și personalizare, implicare activă. 6. Facilitarea dobândirii competențelor digitale, cu cinci competențe."
+       ],
+       [
+        "Ce deosebește domeniul 5 de domeniul 6?",
+        "Domeniul 5 privește ce face profesorul ca toți elevii să aibă acces și să fie implicați, adică accesibilitate, diferențiere, implicare activă. Domeniul 6 privește altceva: ce competență digitală formează el la elevi, adică informare și alfabetizare media, comunicare digitală, creare de conținut, utilizare responsabilă, rezolvare de probleme. Se confundă fiindcă amândouă vorbesc despre elevi, dar unul descrie practica profesorului, celălalt rezultatul la elev."
+       ],
+       [
+        "De ce cadrul nu menționează niciun produs software?",
+        "Întâi, fiindcă e o decizie de proiectare: competențele sunt formulate la nivelul acțiunii pedagogice, tocmai ca referențialul să supraviețuiască schimbărilor de tehnologie, iar aceeași competență se exercită cu instrumente diferite peste cinci ani. Al doilea, fiindcă o listă de produse ar transforma cadrul într-un manual de operare, adică exact lista de întrebări de la care disciplina s-a desprins când și-a schimbat numele."
+       ],
+       [
+        "Ce arată datele despre profesorii din România?",
+        "Scor mediu general 53,6 la sută, nivel intermediar. Cel mai bine la implicare profesională, 61,9, cu vârf la dezvoltarea profesională continuă, 67,9. Cel mai slab la evaluare, 50,5, și la predare-învățare, 51,0, iar competența cea mai joasă din tot cadrul e gestionarea, protejarea și partajarea resurselor, 44,4. Deci deficitul nu e de operare, ci de proiectare didactică."
+       ]
+      ],
+      "test": [
+       [
+        "Cadrul național de competențe digitale a fost aprobat prin:",
+        [
+         "Legea 489/2006",
+         "Ordinul 4150/2022",
+         "DigComp 3.0"
+        ],
+        1
+       ],
+       [
+        "Cadrul național are:",
+        [
+         "6 domenii, 22 de competențe, 6 niveluri",
+         "5 arii, 21 de competențe, 4 niveluri",
+         "15 competențe pe 5 dimensiuni"
+        ],
+        0
+       ],
+       [
+        "Domeniul 6 privește:",
+        [
+         "practica profesorului",
+         "competența digitală formată la elevi",
+         "evaluarea administrativă"
+        ],
+        1
+       ],
+       [
+        "În DigComp 3.0, inteligența artificială este:",
+        [
+         "un capitol separat",
+         "integrată transversal în toate competențele",
+         "absentă"
+        ],
+        1
+       ],
+       [
+        "Scorul mediu al cadrelor didactice din România este de:",
+        [
+         "33,6 la sută",
+         "53,6 la sută",
+         "73,6 la sută"
+        ],
+        1
+       ],
+       [
+        "În cadrele UNESCO, etica este așezată:",
+        [
+         "după competențele tehnice",
+         "înaintea competențelor tehnice",
+         "la sfârșit"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "3. Cum învață oamenii cu media digitale",
+      "intro": "Cursul numește acesta capitolul cu cea mai directă folosință practică din toată disciplina: cuprinde un corp de rezultate experimentale, peste două sute de studii, care spun, cu o precizie neobișnuită pentru științele educației, cum trebuie construit un material didactic digital ca să fie învățat. Iar cel mai des încălcat dintre principiile lui e totodată cel a cărui aplicare cere cel mai puțin efort: constă în a șterge.",
+      "retine": "Trei ipoteze: canale duble, capacitate limitată, procesare activă. Din a doua decurge totul: memoria de lucru are capacitate mică și durată scurtă, deci orice element care o ocupă fără să servească învățării o ocupă în detrimentul învățării. Se operează cu două tipuri de încărcare cognitivă, intrinsecă, dată de conținut, și inutilă, dată de prezentare. Cincisprezece principii de proiectare, verificate experimental.",
+      "ob": [
+       "să explici arhitectura cognitivă pe care se întemeiază proiectarea materialelor digitale",
+       "să deosebești încărcarea cognitivă necesară de cea inutilă",
+       "să aplici principiile de proiectare multimedia în analiza și refacerea unui material",
+       "să arăți în ce condiții descărcarea cognitivă către un instrument sprijină învățarea și în ce condiții o erodează"
+      ],
+      "puncte": [
+       "Teoria cognitivă a învățării multimedia, dezvoltată de Richard Mayer începând din anii nouăzeci, se sprijină pe trei ipoteze împrumutate din psihologia cognitivă.",
+       "Întâia, canale duble: oamenii au canale separate, dar care interacționează, pentru prelucrarea informației auditiv-verbale și a celei vizual-pictoriale.",
+       "A doua, capacitate limitată: în fiecare canal se pot prelucra doar câteva elemente de informație în același timp.",
+       "A treia, procesare activă: învățarea cu sens are loc atunci când cel care învață se angajează în procesare cognitivă potrivită, adică selectează materialul relevant, îl organizează mental într-o reprezentare coerentă și îl leagă cu cunoștințele anterioare.",
+       "Ce decurge din a doua, și anume totul: memoria de lucru, adică spațiul în care se prelucrează informația conștient, are o capacitate mică și o durată scurtă. Proiectarea unui material didactic digital e, în bună măsură, gestionarea unei resurse rare.",
+       "Încărcarea intrinsecă, din teoria lui John Sweller: e dată de dificultatea inerentă a materialului, în raport cu cunoștințele prealabile ale elevului. Un sistem de ecuații are mai multe elemente care interacționează decât o ecuație de gradul întâi; nu se poate reduce fără a reduce conținutul, dar se poate gestiona prin segmentare și prin pregătire prealabilă.",
+       "Încărcarea inutilă: e produsă de modul de prezentare, nu de conținut. Nu servește nimănui și trebuie înlăturată. Un text scris cu font decorativ, o animație care se derulează în timp ce profesorul vorbește, o legendă pusă departe de graficul pe care îl explică, toate consumă memorie de lucru fără să adauge nimic.",
+       "O precizare de actualitate pe care cursul o face apăsat: multe manuale prezintă un al treilea tip, încărcarea utilă, ca sursă aditivă de încărcare. Poziția de astăzi a lui Sweller și a colaboratorilor, formulată explicit într-o reevaluare din 2019, e alta: încărcarea utilă nu se adaugă la totalul încărcării, ci redistribuie resursele memoriei de lucru dinspre activitățile inutile către cele de-a dreptul relevante pentru învățare.",
+       "Motivul reformulării, care e empiric: dacă încărcarea utilă ar înlocui pur și simplu încărcarea inutilă, reducerea celei din urmă nu ar produce nicio scădere a încărcării totale, dar numeroase studii arată exact o astfel de scădere. Formularea corectă astăzi: se operează cu încărcare intrinsecă și inutilă, iar utilă desemnează o alocare de resurse, nu o a treia sarcină.",
+       "Principiul multimedia, cel fondator: oamenii învață mai bine din cuvinte și imagini decât din cuvinte singure. E singurul care justifică, la urma urmei, existența materialului didactic digital. Dar imagini înseamnă reprezentări care servesc înțelegerii, nu decorațiuni.",
+       "Întâiul principiu pentru reducerea procesării inutile, coerența: se învață mai bine când materialul străin, adică imagini decorative, muzică de fond, anecdote fără legătură, informație interesantă dar irelevantă, e înlăturat. E principiul cel mai des încălcat și, în chip paradoxal, cel a cărui aplicare cere cel mai puțin efort: constă în a șterge.",
+       "Al doilea, semnalizarea: se învață mai bine când elementele esențiale sunt marcate, adică titluri, evidențieri, săgeți, culoare folosită sistematic. Semnalizarea nu adaugă conținut, ci orientează atenția.",
+       "Al treilea, redundanța: se învață mai bine din imagine și narațiune decât din imagine, narațiune și text scris identic. Textul de pe ecran citit cu voce tare, cuvânt cu cuvânt, reduce învățarea.",
+       "Al patrulea, contiguitatea spațială: cuvintele și imaginile care se potrivesc se pun unele lângă altele, nu în locuri diferite ale paginii ori ale ecranului. Legenda sub grafic, nu pe pagina următoare.",
+       "Al cincilea, contiguitatea temporală: cuvintele și imaginile care se potrivesc se prezintă deodată, nu una după alta.",
+       "De ce principiul redundanței e cel mai contraintuitiv, și cum se răspunde la obiecția că toți profesorii citesc de pe slide: canalul verbal primește deodată două fluxuri identice, unul auditiv și unul vizual, prin citire interioară, iar cel care învață consumă resurse comparându-le, în loc să le integreze cu imaginea.",
+       "Precizarea de neapărat reținut la redundanță: principiul se atenuează sau se inversează pentru elevii cu dificultăți de decodare, pentru cei care învață într-o limbă nematernă și pentru cei cu deficiențe de auz. Acolo, textul scris nu e redundant, ci e canalul de acces.",
+       "Întâiul principiu pentru gestionarea procesării esențiale, segmentarea: materialul se prezintă în secvențe controlate de cel care învață, nu într-un flux continuu. Un videoclip de douăzeci de minute e învățat mai prost decât patru de cinci minute, cu opriri.",
+       "Al doilea, pre-antrenamentul: înainte de o explicație complexă se prezintă denumirile și caracteristicile componentelor. Elevul care știe deja cum se numesc piesele poate urmări funcționarea mecanismului.",
+       "Al treilea, modalitatea: se învață mai bine din imagine și narațiune vorbită decât din imagine și text scris, fiindcă se distribuie sarcina pe două canale, în loc să se supraîncarce canalul vizual.",
+       "Cele șase principii pentru stimularea procesării generative: personalizarea, adică stil conversațional în loc de stil formal; vocea, adică voce omenească în loc de voce sintetică; imaginea, adică prezența chipului vorbitorului nu îmbunătățește neapărat învățarea.",
+       "Urmarea celor șase: întruparea, adică gesturile și privirea celui care predă contează; imersiunea, adică realitatea virtuală imersivă nu produce de la sine o învățare mai bună decât o prezentare bidimensională; și activitatea generativă, adică elevul care rezumă, explică sau desenează învață mai mult decât cel care doar recepționează.",
+       "Cele două care contrazic cel mai des așteptările, pe care cursul le subliniază: nici imersiunea, nici prezența video a profesorului nu sunt, prin ele însele, factori de învățare.",
+       "Limitele principiilor: nu sunt reguli absolute. Aproape toate au condiții, iar cea mai însemnată se numește efectul inversării expertizei.",
+       "Ce înseamnă el: un procedeu care ajută un începător poate deveni nefolositor sau dăunător pentru un elev avansat. Un material puternic semnalizat și segmentat sprijină pe cel care întâlnește prima dată conținutul; același material îl încetinește pe cel care îl stăpânește deja și care ar înainta mai repede cu o prezentare compactă.",
+       "Urmarea practică: întrebarea e bine proiectat acest material nu se poate pune fără a preciza pentru cine. Diferențierea nu e un supliment de bunăvoință, ci o cerință care decurge din arhitectura cognitivă.",
+       "Descărcarea cognitivă: un instrument care preia o parte din efortul cognitiv al elevului realizează o descărcare cognitivă. Calculatorul de buzunar, corectorul ortografic, motorul de căutare și, mai nou, sistemul generativ fac același lucru, în grade diferite.",
+       "Întrebarea corectă, fiindcă descărcarea nu e în sine bună sau rea: efortul preluat de instrument era efortul pe care voiam ca elevul să îl facă?",
+       "Pilda care lămurește: dacă obiectivul e să înțeleagă structura unei demonstrații, iar instrumentul preia calculele aritmetice, descărcarea eliberează resurse pentru obiectivul real. Dacă obiectivul e automatizarea calculului, aceeași descărcare îl anulează. Același instrument, aceeași acțiune, efecte opuse, după obiectiv.",
+       "Rezultatul de reținut din cercetarea recentă: descărcarea către sisteme generative produce un tipar consistent, anume calitatea produsului crește, învățarea nu. Cel care a scris un eseu mai bun cu ajutorul unui sistem nu a învățat neapărat să scrie mai bine.",
+       "Lista de verificare în opt întrebări, care se aplică oricărui material didactic digital înainte de a fi folosit la clasă. Unu: ce anume din acest material nu servește obiectivului? Ține de coerență.",
+       "Doi: e vizibil, dintr-o privire, ce e esențial? Ține de semnalizare. Trei: spun în același timp același lucru în scris și oral? Ține de redundanță.",
+       "Patru: sunt textul și imaginea la care se referă unul lângă altul? Ține de contiguitatea spațială. Cinci: apar deodată sau unul după altul? Ține de contiguitatea temporală.",
+       "Șase: poate elevul controla ritmul? Ține de segmentare. Șapte: cunoaște elevul denumirile componentelor înainte de explicație? Ține de pre-antrenament. Opt: ce anume face elevul cu acest material, în afară de a-l privi? Ține de activitatea generativă.",
+       "O cerință a sarcinii de lucru de la seminar, care spune mult despre spiritul capitolului: cel puțin una dintre corecțiile propuse trebuie să constea în înlăturarea de conținut, nu în adăugare."
+      ],
+      "extra": [
+       "Capitolul 3 din notele de curs, paginile 27–32.",
+       "Numerele: 3 ipoteze, 2 tipuri de încărcare, 15 principii, împărțite în 1 fondator, 5 pentru reducerea procesării inutile, 3 pentru gestionarea celei esențiale și 6 pentru stimularea celei generative; 8 întrebări în lista de verificare.",
+       "Dacă la examen îți cere un singur principiu, dă-l pe cel al coerenței, cu observația că e cel mai des încălcat și cel mai ieftin de aplicat. Dacă îți cere o nuanță, dă inversarea redundanței la elevii cu dificultăți de decodare sau care învață în limbă nematernă."
+      ],
+      "termeni": [
+       [
+        "canale duble",
+        "Canale separate dar interacționând, pentru informația auditiv-verbală și cea vizual-pictorială."
+       ],
+       [
+        "memorie de lucru",
+        "Spațiul prelucrării conștiente; capacitate mică, durată scurtă."
+       ],
+       [
+        "încărcare intrinsecă",
+        "Dificultatea inerentă a materialului; se gestionează, nu se înlătură."
+       ],
+       [
+        "încărcare inutilă",
+        "Încărcarea produsă de modul de prezentare; se înlătură."
+       ],
+       [
+        "principiul coerenței",
+        "Se învață mai bine când materialul străin e înlăturat."
+       ],
+       [
+        "principiul redundanței",
+        "Imagine și narațiune învață mai bine decât imagine, narațiune și text identic."
+       ],
+       [
+        "efectul inversării expertizei",
+        "Un procedeu care ajută un începător poate încetini un avansat."
+       ],
+       [
+        "descărcare cognitivă",
+        "Preluarea unei părți din efortul cognitiv de către un instrument."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt cele trei ipoteze și de ce a doua are cele mai multe urmări practice?",
+        "Canale duble, capacitate limitată, procesare activă. A doua are cele mai multe urmări fiindcă memoria de lucru are capacitate mică și durată scurtă: orice element care o ocupă fără să servească învățării o ocupă în detrimentul învățării, deci proiectarea unui material e, în bună măsură, gestionarea unei resurse rare."
+       ],
+       [
+        "Ce deosebește încărcarea intrinsecă de cea inutilă?",
+        "Intrinsecă e dată de dificultatea inerentă a materialului, raportată la cunoștințele prealabile; nu se poate reduce fără a reduce conținutul, dar se gestionează prin segmentare și pre-antrenament. Inutilă e produsă de modul de prezentare, nu servește nimănui și trebuie înlăturată. Încărcarea utilă nu e un al treilea tip, ci o redistribuire de resurse dinspre activitățile inutile către cele relevante."
+       ],
+       [
+        "Explică mecanismul prin care citirea textului de pe slide reduce învățarea și când nu se produce acest efect.",
+        "Canalul verbal primește deodată două fluxuri identice, unul auditiv și unul vizual prin citire interioară, iar cel care învață consumă resurse comparându-le în loc să le integreze cu imaginea. Efectul se atenuează sau se inversează pentru elevii cu dificultăți de decodare, pentru cei care învață într-o limbă nematernă și pentru cei cu deficiențe de auz: acolo textul scris e canalul de acces, nu redundanță."
+       ],
+       [
+        "Când e legitimă descărcarea cognitivă?",
+        "Când preia efort care nu constituie obiectivul învățării. Dacă obiectivul e înțelegerea structurii unei demonstrații, iar instrumentul preia calculele, descărcarea eliberează resurse pentru obiectivul real; dacă obiectivul e automatizarea calculului, aceeași descărcare îl anulează. Întrebarea corectă e dacă efortul preluat era cel pe care voiam ca elevul să-l facă."
+       ]
+      ],
+      "test": [
+       [
+        "Ipoteza cu cele mai multe urmări practice este:",
+        [
+         "canalele duble",
+         "capacitatea limitată",
+         "procesarea activă"
+        ],
+        1
+       ],
+       [
+        "Încărcarea utilă este, după reevaluarea din 2019:",
+        [
+         "un al treilea tip de încărcare",
+         "o redistribuire de resurse",
+         "o eroare de măsurare"
+        ],
+        1
+       ],
+       [
+        "Principiul cel mai des încălcat este:",
+        [
+         "coerența",
+         "semnalizarea",
+         "modalitatea"
+        ],
+        0
+       ],
+       [
+        "Principiul redundanței se inversează pentru:",
+        [
+         "elevii avansați",
+         "elevii cu dificultăți de decodare sau în limbă nematernă",
+         "elevii mici"
+        ],
+        1
+       ],
+       [
+        "Efectul inversării expertizei spune că un procedeu care ajută un începător:",
+        [
+         "ajută și pe avansat",
+         "poate încetini pe avansat",
+         "nu are efect"
+        ],
+        1
+       ],
+       [
+        "La descărcarea către sisteme generative, tiparul consistent este:",
+        [
+         "crește și calitatea și învățarea",
+         "crește calitatea produsului, învățarea nu",
+         "scade calitatea"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "4. Design tehno-pedagogic: de la obiective la activități",
+      "intro": "Cea mai frecventă întrebare a unui profesor care vrea să folosească tehnologia e ce aplicație folosesc pentru lecția asta. Cursul o numește prost pusă, și dă simptomul: lecția are un moment în care elevii răspund la un chestionar interactiv pe telefon, toată lumea e activă, scorurile apar pe ecran, atmosfera e bună. Întrebat ce a învățat elevul din acel moment, profesorul răspunde că a fost implicat. Implicarea nu e un rezultat al învățării, ci, în cel mai bun caz, o condiție a ei.",
+      "retine": "Întrebarea corectă are trei părți și se pune în această ordine: ce trebuie să poată face elevul la finalul acestei unități, ce dovadă voi accepta că poate, ce activități îl duc acolo. Abia a patra întrebare, cu ce anume desfășor aceste activități, e despre tehnologie. Cele șase tipuri de învățare: dobândire, investigație, exersare, producție, discuție, colaborare.",
+      "ob": [
+       "să formulezi rezultate așteptate ale învățării înaintea alegerii oricărei tehnologii",
+       "să clasifici activitățile pe cele șase tipuri de învățare și să afli dezechilibrele unei secvențe",
+       "să justifici alegerea unei tehnologii prin raportare la tipul de învățare vizat",
+       "să formulezi limitele modelelor liniare de proiectare a instruirii"
+      ],
+      "puncte": [
+       "Cadrul conversațional al Dianei Laurillard: un model al învățării formale care descrie învățarea ca pe un dialog iterativ desfășurat pe trei planuri, între profesor și student, între student și colegi, și între student și sine, prin reflecție; și pe două niveluri, cel conceptual, al ideilor și teoriilor, și cel practic, al acțiunii și al feedbackului primit din mediu.",
+       "Întâiul tip de învățare, dobândirea: elevul citește, ascultă, privește. E tipul dominant în școală și cel mai lesne de transpus digital, dar și cel mai pasiv.",
+       "Al doilea, investigația: elevul caută, compară și evaluează informație din surse diferite, într-un demers exploratoriu.",
+       "Al treilea, exersarea: elevul aplică ce a învățat într-un context, primește feedback și își ajustează acțiunea.",
+       "Al patrulea, producția: elevul realizează un artefact prin care își articulează înțelegerea și îl face văzut de ceilalți.",
+       "Al cincilea, discuția: elevul își formulează ideile și întrebările, răspunde celor ale colegilor și ale profesorului și le contestă argumentat.",
+       "Al șasea, colaborarea: elevul lucrează într-un grup mic pentru împlinirea unui obiectiv comun, negociind roluri și decizii.",
+       "O precizare de terminologie: literatura engleză folosește Inquiry, la Laurillard, și Investigation, în metoda ABC, pentru același tip. Nu sunt două tipuri deosebite. Setul canonic e de șase și e operaționalizat în instrumentele de proiectare dezvoltate la University College London.",
+       "Folosința imediată a clasificării: aplicată unei lecții existente, face văzut un dezechilibru pe care altfel nu-l observăm. În marea majoritate a cazurilor, între 70 și 90 la sută din timpul unei lecții e ocupat de activități de dobândire.",
+       "Cum judecă asta cursul: nu e neapărat greșit, fiindcă există conținuturi care cer expunere, dar e o decizie care ar trebui luată, nu una care se întâmplă.",
+       "ABC Learning Design: metodă de proiectare colaborativă creată la University College London în 2014–2015 de Clive Young și Nataša Perović, pornind de la cadrul conversațional. E folosită astăzi în universități și școli din numeroase țări, iar materialele ei sunt disponibile sub licență deschisă.",
+       "Cum se lucrează: o echipă de cadre didactice lucrează aproximativ nouăzeci de minute cu un set de cartonașe codate cromatic, câte unul pentru fiecare tip de învățare. Fața cartonașului arată tipul de activitate; versoul dă exemple concrete, în paralel, adică activități convenționale, față în față, și alternative digitale.",
+       "Ce construiește echipa: un storyboard vizual al parcursului elevului, aliniat la rezultatele așteptate ale învățării, formulate mai înainte.",
+       "Ce face metoda eficientă, și nu e materialul, ci constrângerea pe care o impune: proiectarea se face cu obiectele pe masă, văzute de toată lumea, iar dezechilibrele apar fizic. O secvență în care toate cartonașele sunt de aceeași culoare se vede dintr-o privire.",
+       "Proiectarea inversă, Grant Wiggins și Jay McTighe, 1998, Understanding by Design, care inversează ordinea obișnuită a planificării. Etapa întâi: identificarea rezultatelor dorite, adică ce trebuie să înțeleagă și să poată face elevul la final.",
+       "Etapa a doua: stabilirea dovezilor acceptabile, adică de unde voi ști că a ajuns acolo; evaluarea se proiectează înaintea activităților.",
+       "Etapa a treia: planificarea experiențelor de învățare și a instruirii; abia acum se aleg activitățile și, înăuntrul lor, instrumentele.",
+       "Pentru ce etapa a doua schimbă practica: un profesor care își proiectează evaluarea înainte de activități descoperă frecvent că activitățile pe care le pregătise nu duceau la ceea ce urma să evalueze. E o descoperire ieftină dacă se face la masa de lucru și scumpă dacă se face la clasă.",
+       "Alinierea constructivă, formulată de John Biggs în 1996: trei componente trebuie să fie în chip deliberat aliniate, adică rezultatele așteptate ale învățării, activitățile de predare-învățare și sarcinile de evaluare.",
+       "De unde vin cele două cuvinte: constructiv vine din ideea că elevul își construiește înțelegerea prin activitate; aliniere vine din proiectarea care face ca activitatea și evaluarea să vizeze aceeași performanță ca obiectivul.",
+       "Testul de aliniere, scurt și necruțător, în pilda cursului: obiectivul e că elevul va fi capabil să argumenteze o poziție pe baza a două surse contradictorii. Activitățile: elevii citesc un text și răspund la întrebări de identificare. Evaluarea: test grilă. Nici activitatea, nici evaluarea nu vizează argumentarea, deci obiectivul e decorativ.",
+       "ADDIE, adică analiză, proiectare, dezvoltare, implementare, evaluare: apare în aproape orice curs de design instrucțional și e citat de regulă ca modelul ADDIE, cu trimitere bibliografică. Aici cursul face o corecție.",
+       "Cercetarea de referință, Michael Molenda, 2003: acronimul nu apare în documentul militar american din 1975 căruia i se atribuie de obicei originea, nu are un autor identificabil și, în cuvintele autorului, nu există un model original, complet elaborat, ci doar un termen-umbrelă care se referă la o familie de modele. Molenda i-a intervievat pe protagoniștii domeniului; toți au răspuns că nu au inventat ADDIE și că nu știu cine a făcut-o.",
+       "Urmarea: ADDIE e folositor ca vocabular comun, adică cinci cuvinte pe care oricine le înțelege, dar nu e un model care se poate cita.",
+       "Cele trei critici de fond ale lui: e liniar, într-un domeniu în care proiectarea e iterativă; nu cuprinde nicio teorie despre învățare, deci nu spune ce să predai, ci doar cum să organizezi procesul; și pune evaluarea la final, când ea ar trebui să informeze fiecare etapă.",
+       "SAMR, adică substituire, augmentare, modificare, redefinire: probabil cel mai răspândit instrument de discutare a integrării tehnologiei în școala românească, prezent în programe de formare continuă, în prezentări la cercuri pedagogice și în lucrări de grad.",
+       "Cele patru trepte: tehnologia substituie un instrument existent fără schimbare funcțională; îl substituie cu o îmbunătățire funcțională; îngăduie reproiectarea însemnată a sarcinii; îngăduie sarcini mai înainte cu neputință. Structura sugerează că treptele superioare sunt de dorit.",
+       "Critica de referință, Hamilton, Rosenberg și Akcaoglu, 2016, cu trei reproșuri: lipsa contextului, adică modelul nu ia în seamă elevii, disciplina, infrastructura, cultura instituțională; ierarhia rigidă, adică sugerează că redefinirea e totdeauna superioară, oricare ar fi oportunitatea pedagogică; și accentul pe produs în dauna procesului de predare-învățare.",
+       "Observația care ar trebui să fie hotărâtoare: modelul nu a fost publicat niciodată de autorul său într-o revistă cu evaluare de specialitate.",
+       "De ce cursul păstrează totuși SAMR: nu ca instrument de proiectare, ci ca obiect de analiză. E cea mai bună pildă la îndemână despre cum se propagă o idee în comunitatea educațională, adică prin claritate grafică, prin memorabilitate și prin faptul că oferă un limbaj comun, nu prin dovezi. Îl vei întâlni în activitatea profesională, iar ce contează e să îl poți evalua, nu să îl respingi.",
+       "Cum se alege tehnologia, după ce rezultatele sunt formulate și activitățile distribuite pe cele șase tipuri: se completează, pentru fiecare activitate, trei rubrici.",
+       "Rubrica întâi, ce tehnologie: instrumentul propus, numit concret.",
+       "Rubrica a doua, de ce anume aceasta: justificarea prin raportare la tipul de învățare vizat. Fiindcă e disponibilă și fiindcă o știu nu sunt justificări. Fiindcă activitatea e de tip discuție asincronă și instrumentul păstrează firul argumentativ văzut de toți, aceasta este.",
+       "Rubrica a treia, ce fac dacă nu funcționează: alternativa realizabilă fără tehnologia respectivă. E obligatorie și are două funcții: pregătește pentru situația reală din școala românească și verifică dacă activitatea avea într-adevăr nevoie de tehnologie.",
+       "De ce a treia rubrică produce cel mai des reconsiderări: dacă alternativa fără tehnologie împlinește același obiectiv la fel de bine și mai simplu, atunci tehnologia nu adăuga nimic, iar timpul pe care l-ar fi consumat e timp luat de la altceva.",
+       "O cerință a sarcinii de lucru care rezumă capitolul: formulează trei rezultate așteptate ale învățării în forma la finalul unității elevul va fi capabil să, fără să menționezi nicio tehnologie, apoi verifică fiecare obiectiv, adică dacă are un verb observabil și dacă ai putea spune, privind un elev, dacă l-a atins sau nu."
+      ],
+      "extra": [
+       "Capitolul 4 din notele de curs, paginile 33–38.",
+       "Întrebările de la finalul capitolului pe care merită să le pregătești: de ce nu se poate cita bibliografic modelul ADDIE, și ce răspunzi unui formator care îți recomandă să urci cât mai sus pe scara SAMR.",
+       "Cifrele: șase tipuri de învățare; 70–90 la sută din timpul unei lecții e dobândire; ABC Learning Design, 90 de minute, UCL, 2014–2015; proiectarea inversă, 3 etape; alinierea constructivă, 3 componente; alegerea tehnologiei, 3 rubrici."
+      ],
+      "termeni": [
+       [
+        "cadru conversațional",
+        "Modelul Laurillard: învățarea ca dialog iterativ pe trei planuri și două niveluri."
+       ],
+       [
+        "dobândire",
+        "Tipul de învățare în care elevul citește, ascultă, privește; dominant și cel mai pasiv."
+       ],
+       [
+        "producție",
+        "Tipul în care elevul realizează un artefact prin care își articulează înțelegerea."
+       ],
+       [
+        "storyboard",
+        "Reprezentarea vizuală a parcursului elevului, construită în metoda ABC."
+       ],
+       [
+        "proiectare inversă",
+        "Metoda Wiggins și McTighe: rezultate, apoi dovezi, apoi activități."
+       ],
+       [
+        "aliniere constructivă",
+        "Principiul Biggs: obiectivele, activitățile și evaluarea să vizeze aceeași performanță."
+       ],
+       [
+        "ADDIE",
+        "Termen-umbrelă fără autor identificabil; folositor ca vocabular, necitabil ca model."
+       ],
+       [
+        "SAMR",
+        "Model în patru trepte, nepublicat cu evaluare de specialitate; se studiază ca obiect de analiză."
+       ]
+      ],
+      "intrebari": [
+       [
+        "De ce ce aplicație folosesc e o întrebare prost pusă?",
+        "Fiindcă produce o activitate construită în jurul posibilităților instrumentului, nu în jurul a ceea ce trebuie să învețe elevul, iar răspunsul la ce a învățat devine că a fost implicat, deși implicarea nu e un rezultat al învățării. O preced trei întrebări: ce trebuie să poată face elevul la finalul unității, ce dovadă voi accepta că poate, ce activități îl duc acolo."
+       ],
+       [
+        "Care sunt cele șase tipuri de învățare și ce dezechilibru arată?",
+        "Dobândire, investigație, exersare, producție, discuție, colaborare. Aplicate unei lecții existente, arată că între 70 și 90 la sută din timp e ocupat de dobândire. Nu e neapărat greșit, fiindcă unele conținuturi cer expunere, dar e o decizie care ar trebui luată, nu una care se întâmplă."
+       ],
+       [
+        "De ce nu se poate cita modelul ADDIE?",
+        "Fiindcă, după cercetarea lui Molenda din 2003, acronimul nu apare în documentul militar din 1975 căruia i se atribuie originea, nu are autor identificabil și nu există un model original complet elaborat, ci doar un termen-umbrelă pentru o familie de modele. Molenda a întrebat protagoniștii domeniului, iar toți au spus că nu l-au inventat și nu știu cine a făcut-o."
+       ],
+       [
+        "Cum se alege tehnologia?",
+        "Pe trei rubrici, completate pentru fiecare activitate, după ce rezultatele au fost formulate. Ce tehnologie, numită concret. De ce anume aceasta, cu justificare prin tipul de învățare vizat, nu prin disponibilitate sau obișnuință. Și ce fac dacă nu funcționează, adică alternativa fără tehnologie, rubrică obligatorie, care verifică dacă activitatea avea într-adevăr nevoie de tehnologie."
+       ]
+      ],
+      "test": [
+       [
+        "Întrebarea despre tehnologie este, în ordinea corectă:",
+        [
+         "prima",
+         "a doua",
+         "a patra"
+        ],
+        2
+       ],
+       [
+        "Tipurile de învățare din cadrul conversațional sunt în număr de:",
+        [
+         "patru",
+         "șase",
+         "opt"
+        ],
+        1
+       ],
+       [
+        "Proporția timpului de lecție ocupat de dobândire este, de regulă:",
+        [
+         "20–30 la sută",
+         "70–90 la sută",
+         "sub 10 la sută"
+        ],
+        1
+       ],
+       [
+        "În proiectarea inversă, evaluarea se proiectează:",
+        [
+         "la final",
+         "înaintea activităților",
+         "deodată cu activitățile"
+        ],
+        1
+       ],
+       [
+        "SAMR a fost publicat de autorul său:",
+        [
+         "într-o revistă cu evaluare de specialitate",
+         "niciodată într-o revistă cu evaluare de specialitate",
+         "într-o carte UCL"
+        ],
+        1
+       ],
+       [
+        "A treia rubrică de la alegerea tehnologiei cere:",
+        [
+         "bugetul",
+         "alternativa fără tehnologie",
+         "numărul de elevi"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "5. Resurse digitale: deschidere, calitate, accesibilitate",
+      "intro": "Un profesor caută pe internet o imagine a sistemului circulator, o găsește, o descarcă, o pune într-o fișă de lucru și o distribuie elevilor prin platforma școlii. Cât din ce a făcut e legal? Ce ar fi trebuit să verifice? Și de unde ar fi putut ști? Răspunsul la ultima întrebare e partea folositoare a capitolului: nu e vorba de a memora legislația, ci de a ști unde se uită cineva înainte de a folosi un material, o operație care durează treizeci de secunde odată ce știi ce cauți.",
+      "retine": "Regula de bază a dreptului de autor e inversă intuiției comune: o operă e protejată din clipa creării ei, fără nicio formalitate, fără mențiune de copyright și fără înregistrare. Lipsa unei mențiuni nu înseamnă că materialul e liber, înseamnă doar că nu ți s-a spus nimic. Deschiderea se referă la drepturi, nu la preț: doar CC BY, CC BY-SA și CC0 permit toate cele cinci libertăți.",
+      "ob": [
+       "să afli condițiile în care o resursă poate fi reutilizată și adaptată legal",
+       "să evaluezi o resursă digitală pe un set explicit de criterii de calitate",
+       "să explici cele trei principii ale proiectării universale a învățării",
+       "să verifici accesibilitatea unui material pe cinci criterii operaționale"
+      ],
+      "puncte": [
+       "De ce nu e bine să navighezi printre excepții: există excepții pentru citare și pentru folosirea în scop didactic, dar ele sunt mai înguste decât se crede și se deosebesc de la un stat la altul. Strategia rațională a unui cadru didactic e să lucreze, pe cât se poate, cu resurse pentru care permisiunea a fost dată explicit mai înainte.",
+       "Definiția de referință a resurselor educaționale deschise, adoptată de Conferința Generală a UNESCO la 25 noiembrie 2019: materiale de învățare, predare și cercetare, în orice format și pe orice suport, care se află în domeniul public sau sunt protejate prin drept de autor și au fost publicate sub o licență deschisă care îngăduie accesul fără costuri, reutilizarea, adaptarea scopului, modificarea și redistribuirea de către alții.",
+       "Ce se reține din definiție: gratuitatea nu e de ajuns. Un material gratuit pe care nu ai dreptul să-l modifici sau să-l redistribui nu e o resursă educațională deschisă.",
+       "Cele cinci libertăți formulate de David Wiley, cunoscute drept cei cinci R. Reținerea: dreptul de a face, deține și controla o copie proprie a resursei.",
+       "Reutilizarea: dreptul de a folosi resursa public, adică pe un site, într-o prezentare, la clasă. Revizuirea: dreptul de a modifica, adapta și traduce resursa.",
+       "Remixarea: dreptul de a combina resursa cu alte materiale ca să creezi ceva nou. Redistribuirea: dreptul de a împărtăși copii ale versiunii originale, revizuite sau remixate.",
+       "Sistemul Creative Commons: șase licențe și o dedicare în domeniul public, clădite din combinarea a patru clauze, adică atribuire BY, distribuire în condiții identice SA, fără utilizare comercială NC, fără derivate ND.",
+       "CC BY, atribuire: îngăduie copierea, distribuirea, adaptarea și folosirea comercială, cu condiția citării autorului. Permite toate cele cinci libertăți.",
+       "CC BY-SA, atribuire și distribuire în condiții identice: ca CC BY, dar derivatele trebuie publicate sub aceeași licență. Permite toate cele cinci libertăți.",
+       "CC BY-NC, atribuire, fără utilizare comercială: adaptarea e îngăduită, folosirea comercială nu. CC BY-NC-SA adaugă la aceasta distribuirea în condiții identice.",
+       "CC BY-ND, atribuire, fără derivate: materialul poate fi distribuit, și comercial, dar nu poate fi modificat. Blochează revizuirea și remixarea. CC BY-NC-ND e cea mai restrictivă dintre licențele Creative Commons.",
+       "CC0, dedicare în domeniul public: autorul renunță la drepturi în măsura îngăduită de lege. Nu cere nici măcar atribuirea, deși citarea rămâne o bună practică academică.",
+       "Urmarea practică, spusă de-a dreptul: dacă vrei o resursă pe care să o poți adapta pentru elevii tăi, adică să o traduci, să o simplifici, să o combini cu altceva, caută CC BY, CC BY-SA sau CC0. Licențele cu clauza ND blochează exact operația pentru care un profesor are nevoie de o resursă.",
+       "Problema clauzei NC în context școlar: o școală privată sau un curs cu taxă intră sau nu în utilizare comercială? Răspunsul nu e stabilizat juridic, iar ambiguitatea e un motiv îndestulător ca să preferi licențele fără această clauză.",
+       "Citarea corectă a unei resurse deschise adaptate cuprinde patru elemente: titlul resursei, autorul, licența și arătarea modificărilor făcute. E o operație de treizeci de secunde care te protejează și, mai important, îi arată elevului cum se face.",
+       "Calitatea, care nu decurge din deschidere: faptul că o resursă e deschisă și legal folosibilă nu spune nimic despre calitatea ei. Orientările publicate de Comisia Europeană în martie 2026 dau întâia definiție oficială a conținutului educațional digital și un set de criterii de calitate, care se pot condensa în șase întrebări.",
+       "Întâia: e corectă științific? Cine e autorul și ce competență are în domeniu? A doua: e potrivită vârstei, ca limbaj, ca nivel de abstractizare, ca încărcătură emoțională?",
+       "A treia: corespunde programei, adică ce anume din programă acoperă și ce nu acoperă? A patra: e bine realizată tehnic, adică rezoluție, lizibilitate, funcționare pe dispozitivele pe care le au elevii?",
+       "A cincea: e accesibilă? A șasea: cine a produs-o și cu ce interes, adică există un produs, un brand sau o poziție promovată discret?",
+       "De ce ultima întrebare merită luare-aminte deosebită: o parte însemnată a materialelor didactice gratuite de pe internet e produsă de companii, fundații sau grupuri cu o agendă. Asta nu le face de la sine nefolosibile, dar face obligatorie citirea lor cu conștiința sursei, și uneori discutarea sursei cu elevii, ca exercițiu de alfabetizare media.",
+       "Proiectarea universală a învățării, dezvoltată de organizația CAST și ajunsă, în iulie 2024, la versiunea 3.0.",
+       "Ideea fondatoare, împrumutată din arhitectură: o rampă clădită pentru persoanele în scaun rulant e folosită de părinții cu cărucioare, de curieri, de persoanele cu bagaje. Adaptarea proiectată de la început pentru variabilitate servește mai mult decât grupul pentru care a fost gândită, și costă mult mai puțin decât adaptarea de pe urmă a unei clădiri gata.",
+       "Întâiul principiu, în formularea versiunii 3.0: proiectați moduri multiple de implicare. E de ce-ul învățării: interese și identități întâmpinate, susținerea efortului și a perseverenței, capacitate emoțională.",
+       "Al doilea: proiectați moduri multiple de reprezentare. E ce-ul învățării: percepție, limbaj și simboluri, construirea cunoașterii.",
+       "Al treilea: proiectați moduri multiple de acțiune și exprimare. E cum-ul învățării: interacțiune, exprimare și comunicare, dezvoltarea strategiilor.",
+       "Ce a schimbat versiunea 3.0, și nu e doar terminologie: verbul principiilor a trecut de la oferiți la proiectați, deci accentul se mută de la reacție la anticipare. Scopul declarat al cadrului nu mai e formarea elevului expert, ci agentivitatea celui care învață.",
+       "Celelalte două schimbări: a fost introdusă dimensiunea identității, adică cine învață, ca variabilitate prezentă transversal în toate cele trei principii. Și, poate cel mai însemnat, au fost recunoscute explicit ca bariere de proiectat împotriva lor prejudecățile și practicile de excludere de la nivel individual, instituțional și de sistem.",
+       "O notă de bibliografie: dacă întâlnești versiunea 2.2, cu formularea oferiți moduri multiple de, e versiunea anterioară.",
+       "Întâiul criteriu de accesibilitate practică, contrastul: textul se deosebește limpede de fundal? Verifică privind ecranul de la distanța ultimei bănci.",
+       "Al doilea, structura: documentul folosește stiluri de titlu reale, nu text îngroșat cu mâna? Fără structură, un cititor de ecran nu poate naviga.",
+       "Al treilea, textul alternativ: fiecare imagine care poartă informație are o descriere? Imaginile numai decorative se însemnează ca atare.",
+       "Al patrulea, subtitrarea: materialele video au subtitrări? Ele servesc nu doar elevilor cu deficiențe de auz, ci și celor care lucrează într-un mediu zgomotos sau într-o limbă nematernă.",
+       "Al cincilea, alternativele de acces: informația transmisă prin culoare e la îndemână și altfel? Un grafic în care singura deosebire între serii e culoarea nu funcționează pentru un elev cu deficiență de percepție cromatică.",
+       "Un al șasea criteriu, mai greu de verificat mecanic dar hotărâtor, lizibilitatea limbajului: un enunț clădit din propoziții lungi, cu subordonate multiple și cu terminologie neexplicată, e inaccesibil pentru un număr de elevi mult mai mare decât cei cu diagnostic.",
+       "Tehnologiile asistive, adică cititoare de ecran, sisteme de mărire, tastaturi adaptate, comandă vocală, softuri de sinteză și de recunoaștere a vorbirii: funcționează doar dacă materialul le îngăduie.",
+       "Cele patru obstacole pe care un cadru didactic le creează cel mai des, fără voie: documentul scanat ca imagine, fără text recunoscut; tabelul folosit pentru aranjarea în pagină, nu pentru date; textul pus înăuntrul unei imagini; și structura mimată prin formatare manuală, fără stiluri.",
+       "Un exercițiu care schimbă percepția mai mult decât orice explicație: parcurge propriul material folosind numai tastatura, fără mouse. Dacă nu poți ajunge la un element, nici un elev care depinde de navigarea prin tastatură nu poate.",
+       "Întâiul motiv pentru care accesibilitatea nu e bunăvoință: grupul care are folos nu e o minoritate. Subtitrarea servește elevului cu deficiență de auz, celui care învață în a doua limbă, celui care urmărește materialul într-un mediu zgomotos și celui care preferă să citească. Structura corectă a documentului servește cititorului de ecran, dar și oricui vrea să navigheze repede într-un text lung.",
+       "Al doilea motiv: în cadrul național de competențe, accesibilitatea și incluziunea alcătuiesc competența 5.1, iar domeniul din care face parte se numește implicarea elevilor. Nu e un adaos etic, ci o componentă a competenței profesionale, și, în datele privind cadrele didactice din România, una dintre cele mai slab dezvoltate."
+      ],
+      "extra": [
+       "Capitolul 5 din notele de curs, paginile 39–45.",
+       "Întrebarea cea mai probabilă la examen: care licențe îți permit să traduci și să simplifici un material. Răspunsul: CC BY, CC BY-SA și CC0. Clauza ND blochează adaptarea, iar NC produce incertitudine în context școlar.",
+       "Cele patru elemente ale citării unei resurse adaptate: titlul, autorul, licența, modificările făcute. Merită memorate ca listă, se cer des."
+      ],
+      "termeni": [
+       [
+        "resursă educațională deschisă",
+        "Material de învățare sub licență deschisă, care îngăduie acces, reutilizare, adaptare, modificare și redistribuire."
+       ],
+       [
+        "cei cinci R",
+        "Reținere, reutilizare, revizuire, remixare, redistribuire; libertățile formulate de David Wiley."
+       ],
+       [
+        "CC BY",
+        "Licența care cere doar atribuirea; permite toate cele cinci libertăți."
+       ],
+       [
+        "clauza ND",
+        "Fără derivate; blochează revizuirea și remixarea."
+       ],
+       [
+        "clauza NC",
+        "Fără utilizare comercială; ambiguă în context școlar."
+       ],
+       [
+        "CC0",
+        "Dedicare în domeniul public; nu cere nici atribuirea."
+       ],
+       [
+        "proiectare universală a învățării",
+        "Cadrul CAST, versiunea 3.0 din iulie 2024: moduri multiple de implicare, reprezentare, acțiune și exprimare."
+       ],
+       [
+        "text alternativ",
+        "Descrierea unei imagini care poartă informație, pentru cititoarele de ecran."
+       ]
+      ],
+      "intrebari": [
+       [
+        "De ce gratuit nu înseamnă deschis?",
+        "Fiindcă deschiderea se referă la drepturi, nu la preț. Un material gratuit pe care nu ai dreptul să-l modifici sau să-l redistribui nu e o resursă educațională deschisă. Definiția UNESCO din 25 noiembrie 2019 cere acces fără costuri plus reutilizare, adaptare, modificare și redistribuire; o imagine gratuită cu licență CC BY-ND, de pildă, nu poate fi tradusă sau simplificată."
+       ],
+       [
+        "Care licențe îți permit să traduci și să simplifici un material?",
+        "CC BY, CC BY-SA și CC0, singurele care permit toate cele cinci libertăți. CC BY-SA cere ca derivatul să fie publicat sub aceeași licență. Licențele cu clauza ND blochează adaptarea, iar cele cu NC ridică incertitudinea dacă o școală privată sau un curs cu taxă intră în utilizare comercială, întrebare nestabilizată juridic."
+       ],
+       [
+        "Ce s-a schimbat între versiunile 2.2 și 3.0 ale proiectării universale a învățării?",
+        "Verbul principiilor a trecut de la oferiți la proiectați, deci accentul s-a mutat de la reacție la anticipare. Scopul nu mai e formarea elevului expert, ci agentivitatea celui care învață. A fost introdusă dimensiunea identității, adică cine învață, transversal în toate principiile. Și au fost recunoscute explicit ca bariere prejudecățile și practicile de excludere individuale, instituționale și de sistem."
+       ],
+       [
+        "De ce subtitrarea nu e o măsură doar pentru elevii cu deficiențe de auz?",
+        "Fiindcă servește și celui care învață în a doua limbă, celui care urmărește materialul într-un mediu zgomotos și celui care preferă să citească. E pilda principiului rampei: adaptarea proiectată de la început pentru variabilitate servește mai mult decât grupul pentru care a fost gândită."
+       ]
+      ],
+      "test": [
+       [
+        "O operă este protejată:",
+        [
+         "numai dacă are mențiune de copyright",
+         "din clipa creării, fără nicio formalitate",
+         "numai după înregistrare"
+        ],
+        1
+       ],
+       [
+        "Toate cele cinci libertăți sunt permise de:",
+        [
+         "CC BY-ND",
+         "CC BY, CC BY-SA și CC0",
+         "CC BY-NC-ND"
+        ],
+        1
+       ],
+       [
+        "Clauza ND blochează:",
+        [
+         "distribuirea",
+         "revizuirea și remixarea",
+         "atribuirea"
+        ],
+        1
+       ],
+       [
+        "Versiunea 3.0 a proiectării universale a învățării este din:",
+        [
+         "2019",
+         "iulie 2024",
+         "martie 2026"
+        ],
+        1
+       ],
+       [
+        "Citarea unei resurse deschise adaptate cuprinde:",
+        [
+         "două elemente",
+         "patru elemente",
+         "șase elemente"
+        ],
+        1
+       ],
+       [
+        "Accesibilitatea și incluziunea alcătuiesc, în cadrul național, competența:",
+        [
+         "2.3",
+         "5.1",
+         "6.4"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "6. Inteligența artificială în educație: posibilități, riscuri, utilizare responsabilă",
+      "intro": "Un model de limbaj de mari dimensiuni e antrenat pe cantități foarte mari de text ca să împlinească o sarcină aparent modestă: să estimeze, pornind de la un fragment, care e continuarea cea mai probabilă. Repetată de mii de ori, estimarea produce paragrafe, rezumate, planuri de lecție sau cod. Tot ce face sistemul, inclusiv ceea ce pare raționament, decurge din această operație. Din acest mecanism ies trei urmări pe care orice profesor ar trebui să le poată explica elevilor.",
+      "retine": "Fluența nu e un indicator al adevărului: sistemul nu consultă o bază de fapte verificate, ci produce text plauzibil statistic. Instrumentul poate produce o ciornă, dar profesorul semnează materialul. Iar dovezile dau un tipar consistent: folosit liber, un instrument de uz general crește performanța la sarcină, dar nu învățarea, pe care o poate chiar reduce.",
+      "ob": [
+       "să explici, în termeni nespecializați, de ce un sistem generativ produce text fluent dar nu neapărat adevărat",
+       "să deosebești creșterea performanței la sarcină de învățare",
+       "să formulezi solicitări în scop didactic și să verifici sistematic rezultatul",
+       "să afli cele patru categorii de riscuri, să redactezi o declarație de utilizare și să numeri obligațiile din regulamentul european care privesc școala"
+      ],
+      "puncte": [
+       "Întâia urmare: fluența nu e un indicator al adevărului. Când informația corectă e bine reprezentată în datele de antrenare, textul plauzibil se întâlnește cu textul corect. Când nu e, adică un amănunt rar, o lucrare puțin citată, o reglementare românească recentă, sistemul produce cu aceeași siguranță de stil o formulare plauzibilă și falsă.",
+       "De ce termenul halucinație e impropriu: sugerează o defecțiune ocazională, când de fapt e un efect de-a dreptul al modului de funcționare.",
+       "A doua urmare: răspunsul nu e stabil. Aceeași solicitare, repetată, poate produce răspunsuri deosebite. Pentru un profesor, urmarea practică e că un rezultat bun obținut o dată nu garantează un rezultat bun la folosirea următoare, și nici la elevul care repetă solicitarea acasă.",
+       "A treia urmare: cunoașterea sistemului are o dată-limită și o geografie. Modelele sunt antrenate pe date culese până la un anumit moment și cu precădere în limba engleză. Programa școlară românească, legislația națională actualizată sau realitățile unei comunități locale sunt, statistic, slab reprezentate.",
+       "Ce nu rezolvă căutarea pe internet: unele sisteme compensează în parte, ceea ce micșorează, dar nu înlătură problema, fiindcă rezultatul atârnă de sursele găsite, pe care sistemul nu le evaluează critic.",
+       "Sarcinile pentru care sunt de regulă folositoare: reformularea unui text pentru alt nivel de vârstă ori de dificultate, generarea de variante ale unui exercițiu, propuneri de exemple și contraexemple, structurarea unui plan pe care îl verifici, feedback preliminar asupra clarității unui text, traducerea de lucru, simularea unui interlocutor pentru exersarea unei limbi străine.",
+       "Sarcinile pentru care sunt nesigure: date factuale precise, adică ani, cifre, nume, citate; trimiteri bibliografice; calcule în mai mulți pași fără instrument de verificare; conținut specific programei și legislației din România; evenimente recente; și evaluarea corectitudinii propriului răspuns.",
+       "Sarcinile pe care nu trebuie să le preia: decizii privind notarea, promovarea sau orientarea unui elev; evaluarea stării emoționale a elevilor; orice sarcină care presupune introducerea de date personale ale elevilor într-un serviciu neaprobat de școală; răspunderea pentru corectitudinea materialului pe care îl prezinți la clasă.",
+       "Studiul de referință pentru deosebirea dintre performanță și învățare: realizat în Turcia, într-un liceu, cu aproape o mie de elevi, la matematică, publicat în 2025 în Proceedings of the National Academy of Sciences de Bastani și colaboratorii. Elevii au fost repartizați aleatoriu în trei grupuri: unul a lucrat cu o interfață conversațională obișnuită, al doilea cu o variantă configurată ca tutore, care dădea indicii și nu dădea de-a dreptul răspunsul, al treilea fără niciun instrument.",
+       "Ce s-a întâmplat în timpul exersării: amândouă grupurile cu acces au avut rezultate mult mai bune decât grupul de control, cu 48 la sută mai bune în varianta obișnuită și cu 127 la sută mai bune în varianta de tip tutore.",
+       "Ce s-a întâmplat la testul de pe urmă, susținut fără acces la instrument: imaginea s-a inversat. Elevii care exersaseră cu varianta obișnuită au obținut cu 17 la sută mai puțin decât cei care nu folosiseră niciun instrument. Varianta de tip tutore a înlăturat în mare măsură acest efect negativ, fără să producă însă un câștig însemnat la test.",
+       "Explicația propusă de autori, sprijinită de analiza conversațiilor: elevii au folosit sistemul ca pe o cârjă, adică au cerut și au copiat răspunsul.",
+       "Un rezultat convergent: experimentul cu 117 studenți, publicat în 2025 de Fan și colaboratorii în British Journal of Educational Technology. Studenții au revizuit un eseu cu sprijinul unuia dintre patru feluri de ajutor: un sistem conversațional, un expert om, instrumente de analiză a scrierii, ori niciun ajutor.",
+       "Ce a ieșit: grupul care a lucrat cu sistemul conversațional a avut cea mai mare îmbunătățire a scorului eseului, însă câștigul de cunoștințe și transferul la o sarcină nouă nu s-au deosebit însemnat între grupuri. Autorii au numit tiparul observat în procesul de lucru, adică mai puțină monitorizare și evaluare a propriei activități și mai multă delegare, lene metacognitivă.",
+       "Întrebarea hotărâtoare pe care cursul o scoate din amândouă studiile: când evaluezi un instrument sau citești un studiu despre el, întreabă dacă rezultatul a fost măsurat cu instrumentul la îndemână sau fără el. E tocmai deosebirea pe care o folosește evaluarea școlară.",
+       "Când funcționează, ca să nu se tragă concluzia greșită că sistemele generative dăunează învățării: raportul OECD subliniază că instrumentele gândite ori folosite în scop pedagogic, cu constrângeri care împiedică livrarea de-a dreptul a răspunsului și integrate într-o activitate proiectată, produc foloase mai durabile decât instrumentele de uz general folosite liber.",
+       "Experimentul din Nigeria, pilda cea mai citată: elevi din primul an de liceu, repartizați aleatoriu, au luat parte șase săptămâni la un program după ore în care au lucrat la limba engleză cu un asistent conversațional. Efectul asupra rezultatului global a fost de 0,31 deviații standard, iar asupra limbii engleze de 0,23. Autorii socotesc că acest câștig e deopotrivă cu un an și jumătate până la doi ani de școlarizare obișnuită.",
+       "Ce contează mai mult decât cifra: profesorii au ghidat sesiunile și au dat solicitările inițiale, iar fiecare zi în plus de participare a fost însoțită de rezultate mai bune.",
+       "Cum se împacă Turcia și Nigeria: nu se contrazic, ci confirmă principiul din capitolul 1. Instrumentul liber, folosit individual ca să se obțină răspunsul, erodează învățarea; instrumentul constrâns, integrat într-o activitate ghidată, o poate sprijini.",
+       "Cum se citesc studiile noi, cu pilda manuscrisului „Your Brain on ChatGPT”, publicat în iunie 2025 de cercetători de la MIT și purtat prin presă sub titluri despre creierul afectat: studiul a urmărit, prin electroencefalografie, 54 de participanți care au scris eseuri cu un sistem generativ, cu un motor de căutare, ori fără niciun instrument, iar doar 18 au luat parte la sesiunea finală.",
+       "Cum se judecă: rezultatele, adică conectivitate cerebrală mai redusă și amintire mai slabă a propriului text în grupul care a folosit sistemul generativ, sunt interesante, dar vin dintr-un eșantion mic, dintr-o sarcină unică și dintr-un manuscris neevaluat de specialiști la data publicării. Ele îndreptățesc întrebări, nu concluzii.",
+       "Alt fel de dovadă care circulă des, studiul corelațional: Gerlich, 2025, pe chestionar, cu 666 de participanți din Regatul Unit, a găsit o legătură negativă între folosirea frecventă a instrumentelor de inteligență artificială și scorurile de gândire critică, mediată de descărcarea cognitivă. Ca la multitasking, legătura nu stabilește direcția cauzalității: e cu putință ca folosirea să reducă gândirea critică, dar și ca persoanele cu o gândire critică mai puțin exersată să delege mai des.",
+       "Ce e, de fapt, o solicitare: nu o formulă magică, iar cursurile care promit solicitarea perfectă promit de regulă prea mult. E, mai simplu, o comandă didactică: cu cât spui mai limpede ce vrei, pentru cine și după ce criterii, cu atât rezultatul va avea nevoie de mai puține corecturi.",
+       "Cele cinci elemente ale unei solicitări de lucru. Unu, contextul: disciplina, clasa, nivelul elevilor, ce știu deja, cerințele speciale. Doi, sarcina: ce anume trebuie produs, adică un set de itemi, un text, o explicație, un plan.",
+       "Trei, constrângerile: lungime, nivel de limbaj, ce trebuie ocolit, ce surse sau ce conținut din programă trebuie respectat. Patru, formatul: tabel, listă numerotată, text continuu, cu sau fără barem. Cinci, criteriile de calitate: după ce vei judeca rezultatul, de pildă că fiecare distractor trebuie să corespundă unei erori frecvente a elevilor.",
+       "Deosebirea, în pilda cursului. Solicitare vagă: fă-mi un test despre fotosinteză. Solicitare didactică: lucrez cu o clasă a VI-a, la biologie, care a parcurs lecția despre fotosinteză, adică rolul luminii, al clorofilei, al dioxidului de carbon și al apei, și produsele rezultate; propune 6 itemi cu alegere multiplă, fiecare cu 4 variante; distractorii să corespundă unor confuzii frecvente la această vârstă, de pildă ideea că plantele își iau hrana din sol; formulează la nivelul de limbaj al unui elev de 12 ani; după itemi, dă răspunsurile corecte și, pentru fiecare distractor, confuzia pe care o vizează.",
+       "Cele două practici care întregesc formularea: iterația, adică primul rezultat e o ciornă, iar cererile de revizuire sunt parte normală a lucrului; și verificarea, care nu e opțională, oricât de bună a fost solicitarea.",
+       "Când elevii sunt cei care folosesc sistemul, problema se mută de la formulare la configurare: deosebirea dintre instrumentul care dăunează și cel care ocrotește învățarea a stat tocmai în instrucțiunile date sistemului, adică să nu dea răspunsul, să ceară elevului să explice pasul următor, să dea indicii graduale.",
+       "Rolurile didactice pe care le poate juca un sistem generativ, după literatura de specialitate: tutore, antrenor metacognitiv, partener de dezbatere, elev căruia i se explică, simulator. Fiecare cu riscuri proprii, iar alegerea rolului e o decizie de proiectare, nu una tehnică.",
+       "Întâiul risc, acuratețea, cu dovada din Scientific Reports, 2023, Walters și Wilder: s-au analizat trimiterile bibliografice produse de două versiuni ale unui sistem conversațional. În versiunea mai veche, 55 la sută dintre lucrările citate nu existau; în cea mai nouă, 18 la sută. Chiar și printre lucrările reale, 43, respectiv 24 la sută dintre trimiteri aveau erori de substanță, cel mai des volum, număr ori pagini greșite.",
+       "Lecția metodologică, dincolo de cifre care se vor schimba: un sistem generativ nu poate fi folosit ca sursă, ci cel mult ca punct de plecare pentru căutarea unei surse, care trebuie apoi găsită și citită.",
+       "Al doilea risc, prejudecățile algoritmice: modelele învață din texte făcute de oameni și preiau, odată cu limbajul, stereotipurile din ele. În educație, riscul devine concret când sistemul e folosit ca să evalueze.",
+       "Experimentul Warr, Oster și Isaac, 2023: s-a cerut unui sistem conversațional să noteze același text al unui elev, schimbând doar descrierea elevului. Când rasa era menționată explicit, scorurile nu s-au deosebit însemnat. Când era doar sugerată indirect, a apărut o deosebire semnificativă statistic. Prejudecata nu dispare când nu e văzută, devine doar mai greu de observat.",
+       "O formă înrudită, tratată în capitolul 7: detectoarele de text generat, care clasifică greșit, în chip sistematic, textele scrise de vorbitori nenativi de engleză. Concluzia comună: un sistem automat nu trebuie să fie singurul temei al unei judecăți despre un elev.",
+       "Al treilea risc, dependența și lenea metacognitivă, și cursul spune că e riscul pedagogic cel mai însemnat: nu eroarea sistemului, ci renunțarea elevului la efortul care produce învățarea. Lăsați singuri cu un instrument de uz general, elevii tind să delege exact acest efort.",
+       "Precizarea care adaugă greutate: ce se pierde nu e doar exersarea conținutului, ci și exersarea autoreglării, adică planificarea, monitorizarea propriei înțelegeri, evaluarea propriului produs. Acestea sunt competențele care fac cu putință învățarea pe tot parcursul vieții și sunt, paradoxal, tocmai cele de care elevii vor avea cea mai mare nevoie ca să folosească bine instrumentele generative.",
+       "Al patrulea risc, datele personale: orice text pus într-un serviciu online e trimis unui furnizor și, după setări și condiții contractuale, poate fi stocat ori folosit pentru dezvoltarea serviciului. Introducerea numelor elevilor, a notelor, a observațiilor despre purtare, a informațiilor despre sănătate sau despre situația familială e o prelucrare de date personale.",
+       "Regula practică pentru profesor: nu introduce date care îngăduie identificarea unui elev într-un instrument pe care școala nu l-a aprobat explicit.",
+       "Principiul utilizării responsabile, într-o propoziție: instrumentul poate produce o ciornă, dar profesorul semnează materialul. Răspunderea pentru ce ajunge în fața elevilor nu se mută la furnizor și nici la sistem.",
+       "Protocolul minim de verificare, pasul unu și doi: verifică fiecare afirmație factuală, adică date, cifre, nume, definiții, într-o sursă de încredere, anume manualul aprobat, programa, o lucrare de specialitate; și verifică existența și conținutul fiecărei trimiteri bibliografice, fiindcă nu se citează nimic din ce nu ai deschis.",
+       "Pasul trei și patru: verifică alinierea la programa școlară și la nivelul clasei, fiindcă sistemul nu cunoaște programa românească în vigoare; și verifică reprezentarea, adică dacă exemplele, numele, situațiile și imaginile sunt variate și nu reproduc stereotipuri.",
+       "Pasul cinci și șase: verifică accesibilitatea, după criteriile din capitolul 5; și rezolvă tu însuți itemii de evaluare generați, adică dacă au un singur răspuns corect și dacă baremul e corect.",
+       "Al doilea element al utilizării responsabile, transparența: o declarație de utilizare arată ce instrument a fost folosit, pentru ce parte a lucrului, cum a fost verificat rezultatul și ce a rămas contribuția proprie a autorului. Nu e o mărturisire, ci o informație trebuitoare celui care primește materialul.",
+       "Cele cinci rubrici ale declarației: instrumentul, cu denumirea și, dacă e cu rost, versiunea; scopul, adică pentru ce a fost folosit; solicitările principale, eventual în anexă; verificarea, adică ce a fost verificat, cum, în ce surse, și ce erori au fost găsite și îndreptate; și contribuția proprie, adică ce părți sunt întreg ale autorului și ce decizii a luat el.",
+       "Al treilea element, vârsta: Ghidul UNESCO privind inteligența artificială generativă în educație și cercetare, 2023, recomandă stabilirea unei vârste minime pentru folosirea independentă a acestor sisteme, cu pragul de 13 ani. Condițiile de utilizare ale furnizorilor stabilesc, la rândul lor, vârste minime și, adesea, acordul părinților pentru minori.",
+       "Regulamentul (UE) 2024/1689 privind inteligența artificială, cunoscut ca AI Act, modificat în iulie 2026 prin Regulamentul (UE) 2026/1744, așa-numitul omnibus digital, care a amânat unele termene. Patru prevederi privesc de-a dreptul școala.",
+       "Alfabetizarea în domeniu, articolul 4: din 2 februarie 2025, instituțiile care folosesc sisteme de inteligență artificială trebuie să ia măsuri pentru dezvoltarea competențelor personalului care le folosește. Modificarea din 2026 a prefăcut obligația dintr-una de rezultat, adică un nivel îndestulător, într-una de mijloace, adică măsuri de sprijin.",
+       "Practicile interzise, articolul 5: tot din 2 februarie 2025 e oprită folosirea sistemelor de recunoaștere a emoțiilor în instituțiile de învățământ, afară de motive medicale ori de siguranță. Un produs care promite să măsoare atenția sau implicarea emoțională a elevilor prin camera video intră de regulă în această categorie.",
+       "Sistemele cu risc ridicat, anexa III punctul 3, sunt cele folosite pentru: a stabili accesul ori admiterea într-o instituție de învățământ; a evalua rezultatele învățării, și când rezultatele sunt folosite ca să orienteze procesul de învățare; a stabili nivelul de educație la care va avea acces o persoană; a monitoriza și a afla purtări interzise ale elevilor în timpul testelor.",
+       "Obligațiile care vin cu ele: gestionarea riscurilor, calitatea datelor, supravegherea omenească, transparența, iar pentru școală ca utilizator, folosirea potrivit instrucțiunilor și asigurarea supravegherii omenești. Se aplică, după amânarea din 2026, de la 2 decembrie 2027.",
+       "Transparența, articolul 50: din 2 august 2026, furnizorii de sisteme generative trebuie să însemneze conținutul produs astfel încât să poată fi cunoscut ca generat artificial, iar cei care publică imagini, înregistrări audio ori video manipulate în chip realist trebuie să o spună.",
+       "Cele trei urmări practice pentru un profesor: nu introduce la clasă instrumente de analiză a emoțiilor sau a atenției elevilor, fiindcă sunt oprite; tratează cu grijă sporită orice instrument care notează, clasifică ori supraveghează elevii la teste, fiindcă va intra în regimul sistemelor cu risc ridicat, iar decizia de pe urmă trebuie să rămână a ta; iar formarea în domeniu, cea de față inclusiv, nu e un exercițiu opțional, ci răspunsul la o obligație legală a instituției.",
+       "Ordinea priorităților, cum o formulează Ghidul de utilizare a inteligenței artificiale în școli, Glava și colaboratorii, 2026, în termenii practicii școlare: pedagogia precede tehnologia, profesorul rămâne arhitectul situației de învățare, iar inteligența artificială se adoptă doar când sprijină limpede învățarea.",
+       "Concluzia practică a întregului capitol: întrebarea ce poate face acest sistem vine după întrebarea ce trebuie să învețe elevul și ce efort trebuie să facă el însuși pentru asta."
+      ],
+      "extra": [
+       "Capitolul 6 din notele de curs, paginile 46–56. E cel mai lung capitol al cursului.",
+       "Cifrele cele mai citabile: Turcia, 48 la sută și 127 la sută mai bine în timpul exersării, dar cu 17 la sută mai puțin la test; Nigeria, 0,31 și 0,23 deviații standard, cu profesori care ghidau; trimiteri bibliografice false în 55, respectiv 18 la sută din cazuri; pragul UNESCO de 13 ani; datele 2 februarie 2025, 2 august 2026, 2 decembrie 2027.",
+       "Întrebarea de la finalul capitolului pe care merită să o pregătești: un coleg folosește un sistem conversațional ca să noteze lucrările elevilor, ca să fie mai obiectiv. Ai trei argumente: experimentul Warr, în care prejudecata a apărut tocmai când rasa era sugerată indirect; sistemele de notare intră la risc ridicat în anexa III; și un sistem automat nu trebuie să fie singurul temei al unei judecăți despre un elev."
+      ],
+      "termeni": [
+       [
+        "model de limbaj de mari dimensiuni",
+        "Sistem antrenat să estimeze continuarea cea mai probabilă a unui fragment de text."
+       ],
+       [
+        "halucinație",
+        "Termen impropriu pentru producerea de text plauzibil și fals; e un efect al modului de funcționare, nu o defecțiune."
+       ],
+       [
+        "performanță la sarcină",
+        "Rezultatul măsurat cu instrumentul la îndemână, deosebit de învățarea măsurată fără el."
+       ],
+       [
+        "lene metacognitivă",
+        "Mai puțină monitorizare și evaluare a propriei activități, mai multă delegare; termenul lui Fan și colaboratorii."
+       ],
+       [
+        "prejudecată algoritmică",
+        "Stereotipul preluat din datele de antrenare; apare mai tare când trăsătura e sugerată indirect."
+       ],
+       [
+        "declarație de utilizare",
+        "Cele cinci rubrici: instrumentul, scopul, solicitările, verificarea, contribuția proprie."
+       ],
+       [
+        "practică interzisă",
+        "Recunoașterea emoțiilor în școli, oprită din 2 februarie 2025 prin articolul 5."
+       ],
+       [
+        "sistem cu risc ridicat",
+        "Sistemele de admitere, de evaluare, de stabilire a nivelului de educație și de supraveghere la teste; obligații din 2 decembrie 2027."
+       ]
+      ],
+      "intrebari": [
+       [
+        "De ce un sistem generativ poate da un răspuns fals formulat convingător?",
+        "Fiindcă e antrenat să estimeze continuarea cea mai probabilă a unui text, nu să consulte o bază de fapte verificate. Când informația corectă e bine reprezentată în datele de antrenare, textul plauzibil coincide cu cel corect; când nu e, adică un amănunt rar sau o reglementare românească recentă, sistemul produce cu aceeași siguranță de stil o formulare plauzibilă și falsă. Fluența nu e deci un indicator al adevărului."
+       ],
+       [
+        "Ce deosebire a arătat studiul lui Bastani între exersare și test?",
+        "În timpul exersării, grupurile cu acces au fost mult mai bune decât controlul, cu 48 la sută în varianta obișnuită și 127 la sută în varianta de tip tutore. La testul susținut fără instrument, elevii care exersaseră cu varianta obișnuită au obținut cu 17 la sută mai puțin decât cei fără niciun instrument. Concluzia pedagogică: performanța la sarcină nu e învățare, iar un instrument care dă răspunsul e folosit ca o cârjă."
+       ],
+       [
+        "De ce studiile din Turcia și din Nigeria nu se contrazic?",
+        "Fiindcă efectul aparține designului pedagogic, nu instrumentului. În Turcia, instrumentul de uz general a fost folosit liber, individual, ca să se obțină răspunsul, și a erodat învățarea. În Nigeria, profesorii au ghidat sesiunile și au dat solicitările inițiale, iar instrumentul a fost integrat într-o activitate proiectată, cu efect de 0,31 deviații standard."
+       ],
+       [
+        "Care e protocolul de verificare a unui material produs cu un sistem generativ?",
+        "Șase pași: verifică fiecare afirmație factuală într-o sursă de încredere; verifică existența și conținutul fiecărei trimiteri bibliografice, fiindcă nu se citează ce nu ai deschis; verifică alinierea la programă și la nivelul clasei; verifică reprezentarea, adică varietatea exemplelor și lipsa stereotipurilor; verifică accesibilitatea; și rezolvă tu însuți itemii generați, ca să vezi dacă au un singur răspuns corect și dacă baremul e corect."
+       ]
+      ],
+      "test": [
+       [
+        "Fluența unui răspuns generat este:",
+        [
+         "un indicator al adevărului",
+         "fără legătură cu adevărul lui",
+         "o garanție de verificare"
+        ],
+        1
+       ],
+       [
+        "La testul fără instrument, în studiul din Turcia, elevii cu varianta obișnuită au obținut:",
+        [
+         "cu 17 la sută mai mult",
+         "cu 17 la sută mai puțin",
+         "același rezultat"
+        ],
+        1
+       ],
+       [
+        "Efectul din experimentul din Nigeria a fost de:",
+        [
+         "0,31 deviații standard",
+         "2 deviații standard",
+         "niciun efect"
+        ],
+        0
+       ],
+       [
+        "Recunoașterea emoțiilor în școli este, după regulamentul european:",
+        [
+         "cu risc ridicat",
+         "practică interzisă",
+         "îngăduită cu acord"
+        ],
+        1
+       ],
+       [
+        "Obligațiile pentru sistemele cu risc ridicat se aplică de la:",
+        [
+         "2 februarie 2025",
+         "2 august 2026",
+         "2 decembrie 2027"
+        ],
+        2
+       ],
+       [
+        "Pragul de vârstă recomandat de UNESCO pentru folosirea independentă este:",
+        [
+         "10 ani",
+         "13 ani",
+         "16 ani"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "7. Evaluarea, datele elevilor și cetățenia digitală",
+      "intro": "Un eseu de o pagină pe o temă din programă, de redactat acasă, a măsurat timp de decenii, cu aproximație rezonabilă, capacitatea elevului de a structura o idee și de a o susține în scris. Astăzi poate fi rezolvat întreg, într-un minut, de un sistem disponibil gratuit pe telefonul oricărui elev. Formularea corectă a problemei nu e că elevii copiază, fiindcă elevii au copiat totdeauna. Problema e că sarcina nu mai măsoară ce credeam că măsoară.",
+      "retine": "E o problemă de validitate, nu de moralitate, și, ca problemă de validitate, se rezolvă prin proiectare, nu prin supraveghere. Modelul pe două benzi separă evaluarea securizată, de atestare, la nivel de program, de evaluarea deschisă, pentru învățare, cu folosirea instrumentelor asumată. Detectoarele nu pot întemeia o decizie disciplinară: pe eseuri scrise de vorbitori nenativi de engleză, rata medie de fals-pozitiv a fost de 61,22 la sută.",
+      "ob": [
+       "să deosebești sarcinile de evaluare care rămân valide de cele care își pierd validitatea în prezența sistemelor generative",
+       "să arăți de ce instrumentele de detectare nu pot întemeia o decizie disciplinară",
+       "să afli categoriile de date ale elevilor prelucrate de o platformă și riscurile legate de ele",
+       "să aplici patru întrebări-test în decizia de a introduce o tehnologie la clasă"
+      ],
+      "puncte": [
+       "Amploarea îngrijorării, în date: aproximativ 72 la sută dintre profesori se declară preocupați de putința ca elevii să prezinte drept proprii lucrări generate automat. Îngrijorarea e legitimă, dar răspunsul clădit numai pe detectare e nefolositor și, mai mult, inechitabil.",
+       "Modelul pe două benzi, formulat la University of Sydney. Banda 1, evaluare securizată: evaluare a învățării, desfășurată supravegheat, în prezență fizică. Funcția ei e să ateste că rezultatele învățării au fost cu adevărat atinse. Forme tipice: examen oral, susținere, test în clasă, probă practică.",
+       "Banda 2, evaluare deschisă: evaluare pentru învățare și ca învățare, nesecurizată, cu folosirea instrumentelor asumată și structurată în chip deliberat. Funcția ei e să sprijine învățarea și să pregătească pentru practica profesională reală.",
+       "Elementul cel mai des ratat în prezentările modelului: banda 1 e gândită să funcționeze la nivelul programului de studiu, nu la nivelul fiecărei discipline. Nu fiecare curs trebuie să aibă o evaluare securizată, ci programul în întregul lui trebuie să aibă destule puncte de atestare.",
+       "Cum se transpune în școală: nu fiecare temă trebuie supravegheată, dar parcursul elevului trebuie să aibă momente în care performanța lui e observată de-a dreptul.",
+       "Critica adusă modelului în literatură, pentru caracterul lui binar: în practică, folosirea instrumentelor de către elevi e graduală, nu de tipul totul-sau-nimic.",
+       "De aici folosința unui instrument complementar, scala de utilizare a inteligenței artificiale în evaluare, cu cinci niveluri: de la sarcina fără niciun instrument, prin folosire pentru planificare, apoi pentru colaborare la împlinirea sarcinii, până la folosire integrală cu comentariu al elevului și, la nivelul de pe urmă, explorare a unor aplicații noi.",
+       "Punctul pe care autorii scalei îl apasă: nivelurile descriu tipuri deosebite de sarcini, nu o ierarhie de valoare. Nivelul se declară la nivelul sarcinii, explicit, înainte de începerea ei.",
+       "Întâiul motiv pentru care detectoarele nu sunt o soluție, cel tehnic: un document comandat de autoritatea australiană de asigurare a calității în învățământul superior spune de-a dreptul că pare aproape cu neputință de aflat în chip fiabil dacă aceste tehnologii au fost folosite la producerea unei lucrări.",
+       "Unde anume cedează: detectoarele deosebesc rezonabil între text întreg omenesc și text întreg generat, dar devin nesigure tocmai în situația reală, adică text generat și apoi editat de om, text mixt, documente scurte.",
+       "Al doilea motiv, de echitate, și cursul spune că ar trebui să fie hotărâtor: un studiu publicat în 2023 a încercat șapte detectoare pe eseuri scrise de vorbitori nenativi de engleză. Rata medie de fals-pozitiv a fost de 61,22 la sută, iar 89 din 91 de eseuri au fost semnalate drept generate automat de cel puțin un detector.",
+       "Comparația care încheie argumentul: pe eseuri scrise de elevi americani nativi, aceleași detectoare au avut o rată de fals-pozitiv de 5,19 la sută, adică au fost cvasi-perfecte. Cu alte cuvinte, instrumentul acuză sistematic pe cei care scriu într-o limbă care nu e a lor.",
+       "Relevanța de-a dreptul pentru un student român: studenții și elevii români care redactează lucrări în engleză se află exact în populația pe care aceste instrumente o clasifică greșit. Acuzația de fraudă academică întemeiată pe un asemenea instrument nu e doar nefiabilă, e discriminatorie.",
+       "Al treilea motiv, cel pedagogic: chiar dacă detectarea ar funcționa desăvârșit, ea nu ar dezlega problema de validitate. Sarcina ar urma să nu măsoare ce credem că măsoară, și am ști doar cine a folosit un instrument.",
+       "Întâia strategie de reproiectare: fă procesul văzut. Evaluează versiunile intermediare, notele de lucru, deciziile luate, nu doar produsul final.",
+       "A doua: ancorează sarcina în date proprii. O analiză a datelor culese de elev, a experienței lui de practică sau a unei situații din propria clasă nu poate fi produsă de un sistem care nu are acces la ele.",
+       "A treia: ancorează sarcina în context local și recent. Un sistem antrenat pe text general are greutăți cu specificul unei comunități, al unei instituții, al unui eveniment de acum două săptămâni.",
+       "A patra: adaugă o componentă de justificare orală. Trei minute în care elevul explică o decizie din lucrare spun mai mult decât orice detector.",
+       "A cincea: cere critica produsului generat. O sarcină în care elevul primește un text generat și trebuie să-i afle erorile e imună la instrumentul respectiv și dezvoltă tocmai competența care ne interesează.",
+       "Observația pe care cursul o face asupra celor cinci: niciuna nu presupune interdicție sau supraveghere, toate presupun o schimbare a ceea ce se măsoară.",
+       "Un termen care se apropie: Legea învățământului preuniversitar prevede, la articolul 133, trecerea evaluărilor și examenelor naționale întreg în format digital începând cu anul școlar 2027–2028. Elevii pe care îi vei avea la clasă în primii ani de activitate vor susține aceste probe.",
+       "Urmarea pentru practică: nu că trebuie să faci exerciții de digitizare a testelor, ci că evaluarea digitală devine parte a pregătirii curente, cu ce presupune ea, adică familiaritatea cu interfața, gestionarea timpului pe ecran, tipurile de itemi cu putință în format digital, dar și problemele de echitate pentru elevii cu acces limitat la dispozitive.",
+       "Analiza datelor de învățare, definiția consacrată, formulată la prima conferință de specialitate din 2011: măsurarea, culegerea, analiza și raportarea datelor despre cei care învață și despre contextele lor, în scopul înțelegerii și optimizării învățării și a mediilor în care ea are loc.",
+       "Cum se revizuiește definiția: formularea de astăzi a asociației de profil vorbește despre culegerea, analiza, interpretarea și comunicarea datelor astfel încât să dea înțelegeri relevante teoretic și acționabile. Deplasarea de accent, de la optimizare la înțelegeri acționabile, cu adăugarea interpretării și a comunicării, nu e cosmetică: recunoaște că datele nu vorbesc singure.",
+       "Cazul Wisconsin, care merită studiat: statul american a folosit ani la rând un sistem de avertizare timpurie privind riscul de abandon școlar. Validarea internă a arătat că, atunci când sistemul prezicea absolvirea, elevii absolveau în 97 la sută din cazuri; dar când prezicea abandonul, elevii absolveau totuși la timp în 74 la sută din cazuri. Trei sferturi dintre alarmele privind abandonul erau false.",
+       "Analiza internă de echitate a arătat mai mult: rata de alarmă falsă a fost cu 42 de puncte procentuale mai mare pentru elevii de culoare decât pentru cei albi și cu 18 puncte procentuale mai mare pentru elevii hispanici. Modelul reproducea corelații istorice cu rasa și venitul.",
+       "Precizarea pe care cursul o face, fiindcă argumentul se folosește adesea greșit: un studiu de pe urmă nu a găsit dovezi că predicțiile sistemului ar fi înrâurit în vreun fel probabilitatea de absolvire, deci profeția auto-împlinită nu a fost dovedită.",
+       "De ce constatarea e, într-un fel, mai grea: sistemul a etichetat sistematic și fără măsură elevii din minorități drept cu risc ridicat, ani de zile, fără niciun efect asupra rezultatelor. A produs stigmatizare și alocare strâmbă de resurse, fără folos care să le cumpănească. Formularea corectă a argumentului: predicția fără intervenție eficace e un cost etic net.",
+       "Transpunerea în context românesc: un model de predicție clădit pe datele școlare din România ar corela riscul cu mediul rural, cu statutul socioeconomic și cu apartenența etnică, fiindcă acestea sunt corelațiile reale din date. Un astfel de sistem ar intra, din decembrie 2027, în categoria sistemelor cu risc ridicat.",
+       "Întâiul lucru de reținut despre protecția datelor, temeiul prelucrării: consimțământul e, în relația școală-elev, un temei problematic. Îndrumările europene sunt explicite: când există un dezechilibru limpede de putere, cu atât mai mult când persoana vizată e un copil, caracterul liber al consimțământului e atins.",
+       "Ce urmează din asta: pentru prelucrările trebuitoare procesului educațional, adică catalog electronic, platformă obligatorie, evaluare, temeiul corect e obligația legală sau sarcina de interes public, nu consimțământul. Consimțământul rămâne valabil pentru prelucrări cu adevărat opționale, unde refuzul nu aduce niciun neajuns, de pildă fotografii într-o revistă școlară.",
+       "Al doilea, vârsta: Regulamentul general privind protecția datelor pune pragul de 16 ani pentru consimțământul propriu în legătură cu serviciile societății informaționale, cu putința ca statele să coboare pragul până la 13 ani. România nu a adoptat o derogare, deci se aplică pragul de 16 ani.",
+       "Al treilea, deciziile automate: persoana are dreptul de a nu fi supusă unei decizii întemeiate numai pe prelucrare automată care produce efecte juridice sau o atinge în chip asemănător însemnat. Cuvântul hotărâtor e numai: o intervenție omenească reală scoate decizia din această categorie, dar o validare formală, de tipul ștampilei, nu.",
+       "Al patrulea, evaluarea de impact: devine obligatorie când prelucrarea e susceptibilă să nască un risc ridicat. Criteriile operaționale europene cuprind explicit prelucrarea datelor privind persoane vulnerabile, categorie în care copiii și elevii sunt numiți. În școală, criteriul e practic totdeauna împlinit.",
+       "Lista de verificare în opt puncte propusă de Drachsler și Greller: stabilirea scopului, lămurirea sferei de culegere, temeiul legal, implicarea părților interesate, informarea, anonimizarea pe cât se poate, controlul accesului tehnic și verificarea partenerilor din afară.",
+       "O notă de citire pentru acea listă: a fost formulată în 2016, înaintea consolidării doctrinei privind dezechilibrul de putere, așa că punctul privitor la consimțământ se citește astăzi ca bună practică de transparență, nu ca temei juridic.",
+       "Cyberbullyingul, definiția de lucru cu patru elemente: intenție, repetiție, dezechilibru de putere, mediere tehnologică.",
+       "Ce îl deosebește de agresiunea din spațiul fizic: anonimatul cu putință, permanența conținutului, audiența nemărginită și lipsa unui adăpost, fiindcă victima nu scapă la ieșirea din școală.",
+       "Datele europene comparative, culese în 2021–2022 pe peste 279.000 de adolescenți din 44 de țări: aproximativ 15 la sută dintre adolescenți, adică unul din șase, au fost victime ale cyberbullyingului, în creștere față de valul anterior. Circa 12 la sută spun că au făptuit asemenea fapte.",
+       "Un sondaj făcut în România și prezentat în februarie 2025 dă valori mult mai mari: 50 la sută dintre copii au fost insultați sau jigniți online, 41 la sută au fost ținta unor zvonuri pe rețelele sociale, 82 la sută au văzut ca martori, 27 la sută recunosc că au făptuit asemenea fapte.",
+       "Avertizarea metodologică pe care cursul o dă, și care e o lecție de capitolul 1: nu pune cele două seturi de cifre unul lângă altul fără explicație, fiindcă ar fi o eroare văzută. Deosebirea dintre 15 și 50 la sută nu arată o deosebire între România și Europa, ci o deosebire de operaționalizare: victimă a cyberbullyingului în ultimele două luni și insultat online cel puțin o dată măsoară lucruri deosebite.",
+       "Starea juridică la noi: în România, cyberbullyingul nu are o definiție legală distinctă, ci e cuprins în violența psihologică de tip bullying, reglementată prin Legea nr. 221/2019 și prin metodologia care îi urmează.",
+       "Telefoanele în școală, o difuziune de politică publică neobișnuit de repede: proporția sistemelor educaționale cu interdicție națională a crescut de la 24 la sută în iunie 2023 la 58 la sută, adică 114 sisteme, în martie 2026.",
+       "Reglementarea românească: Legea învățământului preuniversitar oprește folosirea telefonului de către elev pe durata cursurilor din învățământul preșcolar, primar și gimnazial, și la activitățile din afara unității, afară de folosirea în scop educativ sau în spațiile autorizate explicit prin regulamentul intern. În liceu, regulamentul intern poate institui interdicția.",
+       "Ce era în dezbatere la data redactării: un regim de interdicție totală, și în pauze, se afla în dezbatere parlamentară, fără a fi intrat în vigoare.",
+       "Poziția organizației internaționale de profil: limitarea folosirii poate reduce distragerea, dar nu înlătură nevoia ca elevii să învețe să navigheze în mediile digitale. Adică interdicția nu poate ține locul educației digitale, ci cel mult îi face loc.",
+       "Dezinformarea, și de ce s-a schimbat natura problemei: sistemele generative au scăzut costul producerii de conținut fals convingător aproape la zero. Nu mai e de ajuns să-i învățăm pe elevi să recunoască semne de fals în conținut, fiindcă semnele dispar.",
+       "Competența care rămâne folositoare, verificarea laterală: nu analiza conținutului bănuit, ci ieșirea din el și căutarea a ce spun alte surse despre emitent.",
+       "O resursă de-a dreptul folositoare: orientările publicate de Comisia Europeană în martie 2026 privind combaterea dezinformării și promovarea alfabetizării digitale tratează explicit înrâurirea sistemelor generative asupra acestei probleme.",
+       "Cele patru întrebări de închidere, din Raportul UNESCO din 2023. E adecvată: rezolvă o problemă reală de învățare, aflată înaintea tehnologiei? E echitabilă: cine rămâne pe dinafară, prin acces, prin limbă, prin dizabilitate, prin mediu?",
+       "Poate fi întinsă la scară: funcționează dincolo de clasa profesorului entuziast, în școala obișnuită, cu infrastructura reală? E sustenabilă: cine o întreține, cine o finanțează, ce se întâmplă când se termină proiectul sau când furnizorul închide serviciul?",
+       "Observația din experiența autorului, la exercițiul de încheiere: cele mai multe inițiative de digitalizare din școală trec de întâia întrebare și cad la a treia sau a patra.",
+       "Concluzia pe care cursul o socotește poate cea mai folositoare din toată disciplina: problema tehnologiei în educație nu e, de regulă, că nu funcționează. E că nu a fost gândită să dureze."
+      ],
+      "extra": [
+       "Capitolul 7 din notele de curs, paginile 57–64.",
+       "Cifrele cele mai citabile: 72 la sută dintre profesori preocupați; fals-pozitiv 61,22 la sută la nenativi față de 5,19 la sută la nativi, 89 din 91 de eseuri semnalate; Wisconsin, 97 la sută la absolvire dar 74 la sută alarme false la abandon, cu 42 și 18 puncte procentuale diferență pe etnie; 15 la sută victime în Europa față de 50 la sută în sondajul românesc, cu avertizarea de operaționalizare; telefoane, de la 24 la 58 la sută; examene digitale din 2027–2028.",
+       "Argumentul de care ai nevoie dacă îți cere o poziție despre detectoare: nu e doar nefiabil, e discriminatoriu, fiindcă acuză sistematic pe cei care scriu într-o limbă care nu e a lor, iar studenții români care scriu în engleză sunt exact în acea populație."
+      ],
+      "termeni": [
+       [
+        "validitate",
+        "Măsura în care o sarcină măsoară ce credem că măsoară; problema evaluării e de validitate, nu de moralitate."
+       ],
+       [
+        "evaluare securizată",
+        "Banda 1: supravegheată, în prezență fizică, cu funcție de atestare, la nivel de program."
+       ],
+       [
+        "evaluare deschisă",
+        "Banda 2: nesecurizată, cu folosirea instrumentelor asumată, pentru învățare."
+       ],
+       [
+        "fals-pozitiv",
+        "Textul omenesc semnalat greșit ca generat; 61,22 la sută la vorbitorii nenativi."
+       ],
+       [
+        "verificare laterală",
+        "Ieșirea din conținutul bănuit și căutarea a ce spun alte surse despre emitent."
+       ],
+       [
+        "analiza datelor de învățare",
+        "Culegerea, analiza, interpretarea și comunicarea datelor despre cei care învață."
+       ],
+       [
+        "cyberbullying",
+        "Intenție, repetiție, dezechilibru de putere, mediere tehnologică; la noi, cuprins în Legea 221/2019."
+       ],
+       [
+        "evaluare de impact",
+        "Obligatorie când prelucrarea poate naște risc ridicat; în școală, criteriul e practic totdeauna împlinit."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce s-a rupt în evaluare și cum se repară?",
+        "Un eseu de redactat acasă nu mai măsoară capacitatea de a structura și susține o idee, fiindcă poate fi produs întreg într-un minut. E o problemă de validitate, nu de moralitate, deci se repară prin proiectare: proces văzut, ancorare în date proprii, ancorare în context local și recent, justificare orală, și critica produsului generat. Niciuna dintre cele cinci nu presupune interdicție sau supraveghere."
+       ],
+       [
+        "De ce detectoarele nu pot întemeia o decizie disciplinară?",
+        "Din trei motive. Tehnic: deosebesc rezonabil text întreg omenesc de text întreg generat, dar devin nesigure la text editat, mixt sau scurt. De echitate: pe eseuri de vorbitori nenativi rata de fals-pozitiv a fost 61,22 la sută, cu 89 din 91 de eseuri semnalate, față de 5,19 la sută la nativi, deci acuzația e discriminatorie. Pedagogic: chiar perfectă, detectarea nu rezolvă problema de validitate, ci spune doar cine a folosit un instrument."
+       ],
+       [
+        "Ce arată cazul Wisconsin?",
+        "Sistemul de avertizare timpurie prezicea corect absolvirea în 97 la sută din cazuri, dar dintre cei prevăzuți ca abandonând, 74 la sută absolveau totuși la timp, deci trei sferturi din alarme erau false. Rata de alarmă falsă a fost cu 42 de puncte procentuale mai mare la elevii de culoare și cu 18 la hispanici. Un studiu ulterior nu a găsit dovezi că predicțiile ar fi schimbat rezultatele, ceea ce face constatarea mai grea: stigmatizare și alocare strâmbă de resurse, fără folos. Predicția fără intervenție eficace e un cost etic net."
+       ],
+       [
+        "Care sunt cele patru întrebări de închidere?",
+        "E adecvată, adică rezolvă o problemă reală de învățare aflată înaintea tehnologiei. E echitabilă, adică cine rămâne pe dinafară prin acces, limbă, dizabilitate, mediu. Poate fi întinsă la scară, adică funcționează în școala obișnuită, cu infrastructura reală. E sustenabilă, adică cine o întreține și ce se întâmplă când se termină proiectul. Cele mai multe inițiative trec de prima și cad la a treia sau a patra."
+       ]
+      ],
+      "test": [
+       [
+        "Problema evaluării este, după curs, una de:",
+        [
+         "moralitate",
+         "validitate",
+         "supraveghere"
+        ],
+        1
+       ],
+       [
+        "Rata medie de fals-pozitiv a detectoarelor pe eseuri de vorbitori nenativi a fost:",
+        [
+         "5,19 la sută",
+         "61,22 la sută",
+         "100 la sută"
+        ],
+        1
+       ],
+       [
+        "Banda 1 a modelului pe două benzi este gândită să funcționeze la nivelul:",
+        [
+         "fiecărei discipline",
+         "programului de studiu",
+         "fiecărei teme"
+        ],
+        1
+       ],
+       [
+        "În cazul Wisconsin, alarmele false privind abandonul au fost:",
+        [
+         "un sfert",
+         "trei sferturi",
+         "niciuna"
+        ],
+        1
+       ],
+       [
+        "Pragul de vârstă pentru consimțământul propriu, în România, este:",
+        [
+         "13 ani",
+         "16 ani",
+         "18 ani"
+        ],
+        1
+       ],
+       [
+        "Examenele naționale trec în format digital începând cu anul școlar:",
+        [
+         "2026–2027",
+         "2027–2028",
+         "2029–2030"
+        ],
+        1
+       ]
+      ]
+     }
+    ]
+   }
   }
  ],
  "alteResurse": [
