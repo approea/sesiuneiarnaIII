@@ -6632,7 +6632,7 @@ window.PLATFORMA = {
     "Fișa model are trei rubrici: A. idei principale; B. un aspect care mi-a atras atenția; C. observații din seminar."
    ],
    "materie": {
-    "sursa": "Modulele 1–5, despre India, sunt alcătuite din rezumatul de test al lecturilor (Achimescu, „India. Religie și filosofie”; M. Itu; M. Handoca). Modulele 6–15, despre religia grecilor, sunt scrise direct din Pr. Nicolae Achimescu, „Religii ale lumii antice”, paginile anunțate pentru examen: 282–291, 294–309 și 318–334. Modulele 16–20 sunt scrise din „India. Religie și filosofie”, paginile 118–156 (lecturile temelor T8 și T9). Nu înlocuiesc cartea",
+    "sursa": "Modulele 1–5, despre India, sunt alcătuite din rezumatul de test al lecturilor (Achimescu, „India. Religie și filosofie”; M. Itu; M. Handoca). Modulele 6–15, despre religia grecilor, sunt scrise direct din Pr. Nicolae Achimescu, „Religii ale lumii antice”, paginile anunțate pentru examen: 282–291, 294–309 și 318–334. Modulele 16–20 sunt scrise din „India. Religie și filosofie”, paginile 118–156 (lecturile temelor T8 și T9). Modulele 21–28 sunt scrise capitol cu capitol din aceeași carte, capitolul al II-lea, Vedismul și postvedismul, paginile 24–88. Nu înlocuiesc cartea",
     "capitole": [
      {
       "titlu": "1. Orientul și Occidentul",
@@ -8809,6 +8809,1424 @@ window.PLATFORMA = {
          "maya, o iluzie",
          "dharma, o lege",
          "artha, o avere"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "21. Divinitățile vedice și semnificațiile lor",
+      "intro": "Panteonul vedic nu se învață ca o listă de nume, ci ca o lume în care fenomenul natural și zeul nu sunt încă despărțite: uneori nu se poate spune dacă vântul e vânt sau zeu, fiindcă pentru arianul vedic era amândouă. Modulul acesta îți dă zeii mari, cu funcțiile, atributele și legăturile dintre ei, așa cum îi prezintă Părintele Achimescu după Rigveda.",
+      "retine": "Indra e zeul cel mai invocat, în aproape un sfert din imnurile Rigvedei; Varuna e garantul ordinii cosmice și morale, rta; Agni și Soma sunt zeii sacrificiului. Iar Rudra, zeul fioros al muntelui și al bolii, e numit eufemistic Șiva, „binevoitorul”, și din el va crește marele zeu al hinduismului.",
+      "ob": [
+       "să deosebești divinitățile care sunt personificări ale fenomenelor naturii de cele care nu sunt",
+       "să dai funcțiile zeilor Varuna, Mitra, Indra, Agni, Soma, Vishnu și Rudra",
+       "să explici conceptele rta, vrata și maya",
+       "să arăți de ce binomul Mitra-Varuna a devenit formula exemplară a opozițiilor complementare"
+      ],
+      "puncte": [
+       "Trăsătura de temelie a panteonului vedic: diferitele fenomene ale naturii apar uneori ca fenomene fizice, alteori ca divinități, și nu arareori e greu de făcut deosebirea când sunt concepute ca înseși fenomenele naturii și când ca întruchipări divine ale acelor fenomene.",
+       "Pilda cea mai limpede a acestei nehotărâri: vântul, desemnat în imnurile vedice cu două nume, Vata și Vayu. Amândouă sunt folosite atât pentru vânt ca divinitate, cât și pentru fenomenul natural, dar Vata e cel mai des folosit pentru vânt ca fenomen. Chipul lui nu poate fi descris, se aude doar cum suflă; Vata e numit respirația, atman, a zeilor, iar despre Vayu se spune că ar proveni din suflul, prana, omului primordial.",
+       "Ushas, zeița zorilor, Aurora: i-au fost închinate multe și frumoase imne din Rigveda. Îmbrăcată în lumină, apare la răsărit, își descoperă grațiile și alungă noaptea; e o dansatoare cu sânii descoperiți. Lumina ei trezește la viață tot ce e viu, păsările zboară din cuiburi, iar oamenii pornesc după mâncare.",
+       "Surya, zeul soarelui: privit ca divinitatea care trezește oamenii și îi îmboldește spre lucru. Iscodește întreaga omenire și vede toate faptele bune și rele, alungă bolile și visele rele.",
+       "Savitar, „Cel care îmbărbătează”, al doilea nume sub care e invocat soarele: călătorește în carele sale de aur și vede toate făpturile; dimineața trezește toate vietățile, iar seara trimite la odihnă toate animalele și pe toți oamenii. În imnurile vedice e implorat să izgonească duhurile rele.",
+       "Luna: se vorbește despre ea în anumite imnuri ca despre un fenomen al naturii, dar nu apare în Rigveda ca divinitate de sine stătătoare. Unii cercetători au încercat să identifice diferite divinități vedice cu zeul lunii, însă nicio teorie nu a fost îndeajuns de convingătoare.",
+       "Parjanya, zeul ploii: avea rolul de a ajuta plantele să răsară și de a le hrăni. Prin aceasta nu simboliza doar fertilitatea în general, adică sămânța plantelor, ci și embrionul vacilor, al iepelor și al femeilor.",
+       "Agni, „focul”, zeul vedic al sacrificiului: focul duce jertfele de pe pământ la zeii cerești. Arienii vedici credeau că Agni îi conduce pe ceilalți zei spre locul jertfei, fiindcă el cunoaște atât drumurile spre cer, cât și pe cele spre pământ; de aceea era socotit un fel de călăuză a zeilor și a oamenilor.",
+       "Ce era Agni pentru brahmani: arhetipul ceresc al sacerdoțiului, sacerdotul sacrificial divin. Imnul îl numește „capelanul, zeul sacrificiului, preotul, închinătorul, care ne umple de daruri”. Datorită rolului său în conducerea jertfelor, el e veriga de legătură dintre zei și oameni.",
+       "Agni în casa omului: zeul care ocrotea casele, alungând beznele, depărtând diavolii, apărând de boli și de vrăji. De aceea legăturile lui cu oamenii erau mai strânse decât cele ale altor zei, și era totdeauna invocat cu mare încredere.",
+       "Agni ca principiu cosmic: verigă de legătură între cele trei lumi, fiindcă apare în cer, în atmosferă și pe pământ. Se naște zilnic pe pământ, când omul aprinde focul frecând două bucăți de lemn uscat, bucata de deasupra fiindu-i tată și cea de jos mamă. E numit și apam napat, „zeul apei”, fiindcă se aprinde în apele atmosferice, adică în norii furtunii, coborând pe pământ ca fulger. În cer se naște în fiecare dimineață sub chipul soarelui.",
+       "Soma: numele unei plante și al băuturii sacre scoase din ea, dar și al unei divinități, și e greu de stabilit când notiunea desemnează zeul și când planta ori băutura. Ca divinitate, Soma are atribute asemenea celor ale celorlalți zei: atotvăzător, înțelept, biruitor, darnic; e socotit prietenul și ocrotitorul altor zei, mai ales al lui Indra.",
+       "Regele Soma: așa e numit, mai ales datorită însemnătății sale rituale. În literatura brahmanică, Soma e identificat des cu luna, iar în sanscrita clasică noțiunea de soma e un termen obișnuit pentru „lună”.",
+       "Varuna și Mitra: apar împreună în multe imnuri și sunt amândoi desemnați ca asura, „domn puternic”. Cuvântul e folosit în Rigveda și pentru alți zei, iar în anumite locuri chiar pentru unii demoni, adversari ai zeilor; mai târziu denumirea rămâne exclusiv a demonilor.",
+       "Varuna: cel care menține ordinea firii și ordinea morală, rânduitorul legilor naturii. El a statornicit cerul și pământul, e omniprezent și apărător al întregului univers, sprijinul cerului și al pământului. Fiind garantul ordinii morale, îi pedepsește cu strășnicie pe cei păcătoși; e atoateștiutor și martor neîncetat al adevărului și al minciunii, și nicio făptură nu poate gândi sau săvârși ceva fără să fie văzută de el.",
+       "Rta, legea cosmică: ordinea impusă de Varuna se identifică cu ea. Rta cuprinde întreaga lume și trebuie respectată necondiționat nu doar de oameni, ci și de zei; ea e garantul întregii ordini cosmice, morale și liturgice. Pentru vedici universul în ansamblul său era un întreg desăvârșit de ordonat, aceeași concepție fiind împărtășită și de vechii greci.",
+       "Comparațiile și soarta cuvântului rta: a fost uneori pus alături de moira grecilor și de dao chinezilor, dar, ca și acelea, nu a fost niciodată personificat. Termenul a încetat să mai fie folosit în India chiar înainte de apariția budismului, dar conceptul de lege cosmică a stăpânit gândirea indiană de după aceea, exprimat prin alte noțiuni, karma sau dharma.",
+       "Vrata: căile urmate în viață de cei buni, care respectă rta.",
+       "Maya, legată tot de Varuna, într-o corelație care pare antinomică la zeul păstrător al ordinii: în Rigveda maya înseamnă o schimbare vătămătoare a ordinii existente, schimbarea demonică și iluzorie, dar totodată și „stricarea stricăciunii”, adică nimicirea răului, pe linia restabilirii unei ordini alterate. Etimologic, aproape toți lingviștii îl derivă din rădăcina may, „a schimba”.",
+       "Concluzia care urmează: există maya rele și maya bune. Cele rele sunt vicleșugurile și vrăjile, mai ales cele de prefacere demonică, precum la șarpele Vritra, mayin-ul sau magicianul prin excelență, așa cum se vede din lupta lui cu Indra; o astfel de maya nimicește ordinea cosmică, oprește de pildă mersul soarelui sau ține apele legate, aducând secetă.",
+       "Maya bune, dimpotrivă: restabilesc ordinea cosmică, sunt un fel de anti-maya, maya de luptă împotriva forțelor demonice, maya creatoare de forme și ființe, pe care Varuna le folosește din plin. Maya cosmologică poate fi socotită un echivalent al rta: alternanța zilei cu noaptea, mersul soarelui, căderea ploii apar ca rezultate ale acestei maya creatoare.",
+       "Mitra: nu apare în Vede cu prea multe trăsături care să-l individualizeze, și cel mai des e în compania lui Varuna; i-a fost închinat un singur imn în care apare independent. E zeul prietenos, care întruchipează cel mai bine armonia și înțelegerea între oameni, lucru pe care îl arată însăși etimologia numelui: „pact”, „acord”, „prietenie”. Soarele e ochiul lui, de aceea vede totul.",
+       "În epoca vedică târzie: Mitra e identificat cu ziua, iar Varuna cu noaptea. Dar opoziția dintre ei nu e una de vrăjmășie ori de rivalitate, ci exclusiv de solidaritate și complementaritate, omologate în varianta „soare divin – soare nocturn”. Amândoi, cu ideile și conduitele lor, sunt la fel de folositori vieții oamenilor și cosmosului, iar când sunt opuși, nu se așază automat unul de partea bună și celălalt de partea rea.",
+       "Cât de departe merge solidaritatea lor: în imnuri, nu numai că opera lor comună e atribuită cuplului ca întreg, cu toate aspectele ei, dar se întâmplă uneori ca unul dintre cei doi, numit singur, să apară ca delegat al cuplului și să-și asume caracteristicile amândurora, chiar acelea care se atribuie diferențiat celuilalt atunci când se face deosebirea între ei.",
+       "De ce binomul Mitra-Varuna contează: jucând din cele mai vechi timpuri un rol considerabil ca expresie prin excelență a suveranității divine, a fost folosit mai târziu ca formulă exemplară pentru toate cuplurile antagonice, pentru opozițiile complementare.",
+       "Aditi: mama lui Varuna și a lui Mitra, dar și a altor divinități; fiii ei alcătuiesc o grupă specială, adityas. Dintre ei, în afară de Varuna și Mitra, trebuie amintit Aryaman, ocrotitorul arienilor, care patronează ospitalitatea și încheierea căsătoriilor.",
+       "Indra, fără îndoială cel mai însemnat zeu din vechiul panteon vedic: e invocat în aproape un sfert dintre cele peste o mie de imnuri din Rigveda. E reprezentantul divin al marelui ideal al epocii, adică războinicul viteaz care a dus poporul său biruitor spre India, spre noua lui țară, și care dovedește și mai departe, în fiecare zi, o deosebită vitejie în luptele prin care se cuceresc noi regiuni roditoare.",
+       "Chipul lui: cel mai activ dintre zeii vedici, războinic agresiv, intrând în luptă în carul său de aur, tras de patru cai maro-gălbui; în mâna dreaptă ține arma lui temută, vajra, „tunetul”. E descris ca un uriaș de o mărime și o forță de neînchipuit, iar foamea și setea lui sunt pe măsura dimensiunilor sale: poate mânca întinderi de carne și poate bea lacuri întregi de soma.",
+       "De ce soma îi era atât de însemnată: după ce o bea, căpăta puterea trebuincioasă pentru faptele de vitejie. În imnuri e des chemat să ia parte la sacrificiul soma, ca să primească puteri noi, să-i biruie pe vrăjmași în luptă și să câștige pradă pentru ai săi.",
+       "Fapta cea mai mare a lui Indra: lupta împotriva lui Vritra, șarpele sau dragonul așezat pe munte, unde leagă apele și aduce secetă. În timpul luptei cerul și pământul se cutremură, iar la urmă Indra, după ce a băut soma, retează capul monstrului cu vajra lui și slobozește apele.",
+       "Amănuntul teologic cel mai însemnat al mitului: Indra nu ucide dragonul o singură dată, ci în chip repetat, și e rugat să-l ucidă mereu pe Vritra și în viitor, ca să dea drumul apelor. Din această perspectivă, jertfirea dragonului e premisa unei continuități a vieții, a biruinței vieții asupra morții tocmai prin moarte, prin jertfă, dar nu printr-o jertfă oarecare, ci printr-o jertfă violentă.",
+       "Maruții, Maruts: oaste de luptători tineri, de aceeași vârstă, care îl sprijină pe Indra. Mari și puternici, înarmați cu lănci scânteietoare, zboară prin aer în care de aur; când apar ei, totul se cutremură, iar tunetul, ploaia și vântul le urmează drumul. În timpul luptei cântă, ca să dea puteri în plus lui Indra.",
+       "Cei doi Așvini, literal „călăreții”, cunoscuți și ca Nasatyas: frați gemeni, nedespărțiți ca cei doi ochi, ca cele două mâini, cu toate că se spune despre ei că s-au născut separat. Sunt comparabili cu dioscurii greci sau cu castorii din religia vechilor romani.",
+       "Ce fac Așvinii: purtă grijă de fertilitate și sănătate, dăruiesc copii soției unui bărbat sterp, fac să curgă din nou laptele vacii și se îngrijesc ca fecioarele să se căsătorească. Totodată sunt medici cerești, care îi ajută pe bolnavi și pe suferinzi, și pot vindeca chiar orbi și ologi.",
+       "Pushan, zeul care se îngrijește de bunăstarea poporului: invocat ca cel care cunoaște drumurile și toate cărările, fiind ocrotitorul și stăpânul lor. Toți călătorii din perioada vedică îi cereau ocrotire ca să scape de primejdiile drumului; cu ajutorul lui se putea afla o pășune bună, și tot el aducea înapoi vitele rătăcite, de unde numele de pasupa, „ocrotitorul vitelor”. Deseori e pus în legătură cu soarele, iar comentatorii indieni îl identifică de-a dreptul cu el.",
+       "Vishnu, invocat doar în câteva imnuri vedice: pare să fi îndeplinit o funcție de reglementare a ordinii cosmice. Trăsătura lui esențială sunt cei trei pași prin care măsoară pământul; doi sunt văzuți de om, însă al treilea, cel mai înalt, trece cu totul dincolo de spațiul omenesc. El instituie „anul”, alcătuit din patru anotimpuri de câte nouăzeci de zile și nopți, asemenea unei roți care se pune în mișcare.",
+       "Vishnu și Indra: în lupta împotriva dragonului Vritra, Vishnu face spațiu pentru Indra prin pașii lui mari; de aceea se spune că ei doi ar fi extins împreună spațiul atmosferic și cosmic.",
+       "Cei trei pași în literatura brahmanică: sunt puși limpede în legătură cu pământul, atmosfera și cerul, iar zeul e identificat cu sacrificiul. Preotul care aducea jertfa îl imita pe Vishnu, făcând cei trei pași ai lui pe locul jertfei; prin această identificare, sacerdotul cuprindea întreg universul, pământul, spațiul atmosferic și cerul.",
+       "Rudra, divinitatea cea mai aparte a panteonului vedic: la fel de neprietenos cu ceilalți zei ca și cu oamenii. Îi terorizează pe oameni prin furia lui demonică și îi ucide prin tot felul de boli și catastrofe naturale. Avea părul împletit, brun închis, pântecul negru și spatele roșu; umbla totdeauna înarmat cu arc și săgeți, îmbrăcat în piei de animale, și bântuia prin munții cei mai izolați și fioroși.",
+       "Rudra în literatura postvedică, unde caracterul malefic e mai limpede: locuiește în păduri și jungle sălbatice, stăpânește peste toate fiarele și peste toți cei izolați de societatea ariană. Dacă ceilalți zei locuiesc undeva la răsărit, el locuiește la nord, în munții Himalaya.",
+       "Ce arată locul lui la jertfă: fiind o divinitate de tip contrar, Rudra nu poate lua parte la sacrificiul soma, la care iau parte ceilalți zei, ci are parte doar de anumite ofrande alimentare aruncate pe pământ, de resturile rămase de la unele jertfe sau de ofrande din jertfele vătămate.",
+       "Ce simbolizează Rudra, în Vede ca și în Brahmane: tot ce e haotic, vătămător, neprevăzut. Cu toate acestea are și o latură mai prietenoasă, fiind numit Șiva, „binevoitorul”, „prietenosul”, fiindcă un zeu care aduce atâtea rele se poate totuși și opri de la a le face; de aceea e de multe ori rugat să cruțe familia și animalele ei.",
+       "Latura taumaturgică a lui Rudra, lăudată în anumite locuri: e cel mai cunoscut dintre medici și știe mii de mijloace de vindecare a oamenilor și a animalelor.",
+       "Divinitățile feminine: în general par să nu fi jucat un rol prea însemnat în viața religioasă vedică. Au fost amintite Prithivi, Aditi și Ushas, cea mai însemnată dintre ele.",
+       "Sarasvati: poeții vedici personificau diferite râuri, iar locul de frunte îl ținea ea. Era invocată împreună cu surorile ei, celelalte râuri din partea nord-vestică a Indiei, fiind socotită mama tuturor râurilor, și dăruia putere de viață și urmași. În literatura brahmanică e identificată cu Vac, „Cuvântul”, care apare uneori reprezentat ca o zeiță.",
+       "Apas, apele: apar ocazional personificate în Rigveda, iar arienii vorbesc despre ele ca despre fecioare sau zeițe și le cheamă uneori să ia parte la jertfe. Au puteri taumaturgice și curățitoare, și se credea că toți cei ce intrau în apă se curățeau.",
+       "Apsaras și Gandharvas: două grupe de ființe divine, puse deseori în legătură cu procreerea. Apsaras, pomenite doar rar în Rigveda, erau la început, în concepția unor cercetători, nimfe cerești acvatice."
+      ],
+      "extra": [
+       "Sursa: Nicolae Achimescu, India. Religie și filosofie, Editura Tehnopress, Iași, capitolul II, Vedismul și postvedismul, paginile 24–36.",
+       "Observația de metodă care îți poate fi de folos la examen: Părintele Achimescu nu dă panteonul ca o listă, ci urmează o împărțire în două, mai întâi divinitățile care sunt personificări ale fenomenelor naturii, apoi cele care nu sunt. Dacă ți se cere o prezentare a panteonului vedic, folosește împărțirea aceasta ca schelet.",
+       "Linia care duce de la Rudra la Șiva merită ținută minte, fiindcă pe ea se vede cum vedismul trece în hinduism: zeul fioros al muntelui și al bolii, numit din teamă „binevoitorul”, devine marele zeu al unei religii întregi."
+      ],
+      "termeni": [
+       [
+        "asura",
+        "„Domn puternic”; nume dat lui Varuna și lui Mitra, iar mai târziu exclusiv demonilor."
+       ],
+       [
+        "rta",
+        "Legea cosmică, garantul ordinii cosmice, morale și liturgice, pe care o respectă și zeii."
+       ],
+       [
+        "vrata",
+        "Căile urmate în viață de cei care respectă rta."
+       ],
+       [
+        "maya",
+        "Schimbarea; rele, când stricătoare de ordine, bune, când restabilesc ordinea cosmică."
+       ],
+       [
+        "vajra",
+        "„Tunetul”, arma lui Indra."
+       ],
+       [
+        "apam napat",
+        "„Zeul apei”, nume al lui Agni, care se aprinde în norii furtunii."
+       ],
+       [
+        "adityas",
+        "Grupa fiilor zeiței Aditi, între care Varuna, Mitra și Aryaman."
+       ],
+       [
+        "pasupa",
+        "„Ocrotitorul vitelor”, nume al lui Pushan."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Cum se raportează divinitățile vedice la fenomenele naturii?",
+        "Fenomenele apar uneori ca fenomene fizice, alteori ca divinități, și nu arareori e greu de deosebit când sunt concepute ca fenomene și când ca întruchipări divine ale lor. Pilda limpede e vântul, numit Vata și Vayu, cu Vata folosit mai des pentru fenomen; chipul lui nu poate fi descris, se aude doar cum suflă. Așa stau lucrurile și cu Ushas, zeița zorilor, cu Surya și Savitar pentru soare, cu Parjanya pentru ploaie. Luna însă, deși pomenită ca fenomen, nu apare în Rigveda ca divinitate de sine stătătoare."
+       ],
+       [
+        "Ce funcții au Agni și Soma?",
+        "Amândoi sunt zei ai sacrificiului. Agni, focul, duce jertfele de pe pământ la zeii cerești și îi conduce pe ceilalți zei la locul jertfei, fiindcă știe drumurile spre cer și spre pământ; brahmanii îl socoteau arhetipul ceresc al sacerdoțiului. Ca principiu cosmic e verigă între cele trei lumi: se naște zilnic pe pământ din frecarea a două lemne, se aprinde în norii furtunii ca fulger și în cer se naște ca soare. Soma e numele plantei, al băuturii sacre și al divinității; e numit Regele Soma pentru însemnătatea rituală, iar în literatura brahmanică e identificat cu luna."
+       ],
+       [
+        "Ce este rta și ce legătură are cu maya?",
+        "Rta e legea cosmică, identificată cu ordinea impusă de Varuna; cuprinde întreaga lume și o respectă necondiționat nu doar oamenii, ci și zeii, fiind garantul ordinii cosmice, morale și liturgice. Căile celor care o respectă se numesc vrata. A fost pus alături de moira și de dao, dar nu a fost niciodată personificat, iar cuvântul a ieșit din uz încă înainte de budism, conceptul trecând în karma și dharma. Maya e schimbarea: cele rele strică ordinea, cele bune o restabilesc, iar maya cosmologică, creatoare de forme și ființe, poate fi socotită un echivalent al rta."
+       ],
+       [
+        "De ce este Indra zeul cel mai însemnat și ce înseamnă lupta lui cu Vritra?",
+        "E invocat în aproape un sfert din cele peste o mie de imnuri ale Rigvedei și e reprezentantul divin al idealului epocii, războinicul viteaz care a dus poporul său biruitor spre India. Bea soma ca să capete putere, intră în luptă cu vajra și e sprijinit de Maruți. Fapta lui cea mai mare e uciderea lui Vritra, șarpele care leagă apele pe munte și aduce secetă. Esențial e că nu îl ucide o singură dată, ci în chip repetat, și e rugat să-l ucidă mereu: jertfirea dragonului e premisa continuității vieții, a biruinței vieții asupra morții prin moarte, printr-o jertfă violentă."
+       ],
+       [
+        "Ce legătură este între Rudra și Șiva?",
+        "Rudra e divinitatea cea mai aparte a panteonului: neprietenos cu zeii și cu oamenii, ucigând prin boli și catastrofe, cu părul împletit și umblând înarmat prin munții fioroși, locuind la nord când ceilalți zei locuiesc la răsărit. Fiind de tip contrar, nu ia parte la sacrificiul soma, ci doar la ofrande aruncate pe pământ și la resturi de jertfe. Simbolizează tot ce e haotic și vătămător, dar e numit și Șiva, „binevoitorul”, fiindcă se poate opri de la rău, și e lăudat ca cel mai cunoscut dintre medici. Din el crește marele zeu al hinduismului."
+       ]
+      ],
+      "test": [
+       [
+        "Indra este invocat în Rigveda în aproximativ:",
+        [
+         "un sfert din imnuri",
+         "jumătate din imnuri",
+         "zece imnuri"
+        ],
+        0
+       ],
+       [
+        "Rta este:",
+        [
+         "o jertfă",
+         "legea cosmică",
+         "o băutură sacră"
+        ],
+        1
+       ],
+       [
+        "Agni este numit de brahmani:",
+        [
+         "regele zeilor",
+         "arhetipul ceresc al sacerdoțiului",
+         "zeul morților"
+        ],
+        1
+       ],
+       [
+        "Numele „Șiva”, „binevoitorul”, este dat în Vede zeului:",
+        [
+         "Vishnu",
+         "Rudra",
+         "Varuna"
+        ],
+        1
+       ],
+       [
+        "Cei trei pași sunt trăsătura esențială a zeului:",
+        [
+         "Vishnu",
+         "Indra",
+         "Pushan"
+        ],
+        0
+       ],
+       [
+        "Vajra este:",
+        [
+         "arma lui Indra, tunetul",
+         "băutura sacră",
+         "legea cosmică"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "22. Cosmogonia vedică: rigvedică, brahmanică și upanișadică",
+      "intro": "Trei cosmogonii, una după alta, și același răspuns la capăt: la început a fost Unul, iar lumea nu e o facere din nimic, ci o prefacere a unității primordiale. Modulul urmărește drumul de la Imnul Omului primordial până la Brahman-atman, și îți arată unde se despart aceste texte de Facerea.",
+      "retine": "Concluzia pe care Părintele Achimescu o trage limpede: fie că se raportează la o entitate personală, Purusha sau Prajapati, fie la una impersonală, Oul de Aur, Unul, Brahman sau atman, toate cosmogoniile vedice și postvedice susțin existența unei stări primordiale unitare ca izvor al pluralității. Creația nu e altceva decât o prefacere, o manifestare a unității primordiale.",
+      "ob": [
+       "să dai imaginea vedică despre lume și să arăți de ce în părțile vechi ale Rigvedei nu există mituri cosmogonice",
+       "să prezinți Imnul creației, jertfa lui Purusha și nașterea castelor",
+       "să explici poemul despre principiul nici existent, nici non-existent, cu tapas și kama",
+       "să arăți rolul jertfei la Prajapati și identitatea Brahman-atman în Upanișade"
+      ],
+      "puncte": [
+       "Precizarea cu care se deschide secțiunea și care e cheia pentru un teolog: monoteismul, în sensul de credință într-un Dumnezeu personal și transcendent, Care creează lumea și o pronia-ză până la sfârșitul veacurilor, e prezent doar în acele tradiții religioase înrâurite de vechea credință descoperită de Dumnezeul lui Israel, adică în mozaism, creștinism și islam.",
+       "Imaginea arienilor vedici despre lume e simplă: lumea ar fi fie din două părți, cerul și pământul, fie din trei, cerul, spațiul atmosferic și pământul, iar uneori își închipuiau că fiecare dintre cele trei s-ar împărți la rândul ei în alte trei. Pământul era închipuit ca o suprafață tetragonală, mai târziu ca o fâșie înconjurată de mare.",
+       "Ce nu găsim în părțile mai vechi ale Rigvedei: niciun fel de mituri cosmogonice propriu-zise, iar divinitățile nu au atribute privind ordinea cosmică și cosmogonică.",
+       "Antropogonia e prezentată în chipuri diferite: uneori oamenii ar fi opera zeilor, alteori și-ar avea originea într-un părinte primordial, în Manu, cum e numit primul bărbat, sau în Yama, întâiul muritor, care mai târziu va ajunge stăpânul împărăției morților.",
+       "Unde apar speculațiile: abia în părțile mai noi, în cartea a X-a a Rigvedei, se găsesc imnuri cu un caracter adânc speculativ, care prin ideile lor fac aluzie la preocupările cosmogonice ale gânditorilor din perioadele brahmanică și upanișadică.",
+       "Imnul creației, Rigveda X, 90: universul în întregul său apare dintr-un singur individ, din omul primordial, din Purusha. Uriașul primordial e reprezentat atât ca totalitate cosmică, cât și ca Ființă androgină.",
+       "Ce înseamnă androginia lui: Purusha zămislește Energia creatoare sau Principiul creator feminin, Viraj, și apoi e născut de ea. Viraj e un fel de Șakti, partenera zeului Șiva din hinduism, iar în Brihadaranyaka-Upanișad se căsătorește cu Purusha.",
+       "Creația propriu-zisă e produsul unei jertfe cosmice: zeii îl sacrifică pe Purusha, „Omul”, iar din trupul său tăiat în bucăți se nasc animalele, elementele liturgice, clasele sociale, pământul, cerul, zeii.",
+       "De unde vin castele, după imn: cele patru clase care vor supraviețui în India până astăzi nu sunt altceva decât clasele sociale născute din trupul lui Purusha. Textul spune: gura sa a devenit Brahman, din brațele lui s-a născut Luptătorul, coapsele sale au dat naștere Meșteșugarului, din picioarele lui s-a născut Slujitorul. Adică din gură brahmanii, preoții, din brațe kshatriya, din coapse vaisya, iar din picioare șudra.",
+       "Unde culminează cosmogonia rigvedică: în adâncul poem despre creația datorată unui principiu primordial nici existent, nici non-existent, Rigveda X, 129.",
+       "Textul poemului, în traducerea citată de manual: „Atunci nu era nici neființa, nici ființa; nu era văzduhul, nici cerul cel depărtat. Ce acoperea? Unde? Sub a cui ocrotire erau apele? Era oare un adânc fără fund? Atunci nu era moarte, nici nemurire; semnul nopții și al zilei încă nu era. Liber sufla fără suflare acest Unul; mai presus de el nu mai era nimic altceva.”",
+       "Cum trebuie înțeles: de un anume existent, sub aspectul său manifest, nu poate fi vorba, dar aceasta nu înseamnă că-l putem numi non-existent, fiindcă din ființa pozitivă derivă tot ce există. Realitatea ultimă și absolută, ca temei al întregii lumi, nu poate fi definită nici ca existență, nici ca non-existență, fiindcă le trece pe amândouă și fiindcă nu se poate spune că n-a existat nicio entitate fenomenală sau nicio acțiune.",
+       "Apropierile pe care le face manualul: acel Unu și Totul, mai presus de orice, acel nici-existent și nici-non-existent, aduce aminte de „motorul nemișcat”, movens immobilis, al lui Aristotel, sau de principiul din filosofia chineză a lui Lao zi, „strămoșul tuturor lucrurilor din lume”, cel „fără de formă dar deplin, care a existat înainte de Cer și Pământ, fără substanță, nesupus schimbării, peste tot pătrunzând”, acel „Nenumit” din care „s-au născut Cerul și Pământul”.",
+       "Cum merge poemul mai departe: la început exista un „întuneric învăluit de întuneric”, totul era „o întindere nedeslușită de ape”, iar Germenul ascuns în haos, Unul, „s-a născut prin puterea căldurii”, tapas.",
+       "De ce cuvântul tapas e însemnat: el înseamnă și „asceză”, și reflectă marea prețuire pe care indienii din vechime și până astăzi o dau autorității și disciplinei religioase. Așadar principiul cosmogonic e aici tocmai asceza.",
+       "Kama, „Dorința”: stârnită de căldura primordială, a apărut și a fost „cea dintâi emanație a spiritului”, manasa retas. Termenul kama are deseori în sanscrită înțelesul de dorință sexuală, dragoste, însă aici e privit metafizic, ca principiu fundamental în evoluție, ca emanație a spiritului, ca cea dintâi sămânță a Conștiinței, manas.",
+       "Ce urmează: „Sămânța cea dintâi”, ca emanație a Conștiinței, s-a împărțit apoi în sus și jos, într-un principiu masculin și unul feminin. Dar creația secundară, adică cea fenomenală, rămâne o enigmă; zeii s-au născut după aceea, deci ei nu pot fi socotiți autorii creației lumii.",
+       "Smerenia de la capătul poemului, pe care manualul o reține anume: după ce s-a avântat în astfel de speculații, autorul dă înapoi, parcă speriat de propria lui îndrăzneală. Nici zeii, spune el, nu cunosc originea lumii, întrucât ei înșiși sunt posteriori creației, și probabil că n-o cunoaște nici zeul cel mai mare, care veghează din înaltul cerului asupra întregului univers.",
+       "Celălalt imn al creației, Rigveda X, 121, cu Embrionul de aur: „La început, el a apărut ca Embrionul de aur, hiranyagarbha. Când s-a născut, el singur era stăpânul lumii. El ținea pământul și acest cer acolo sus. Cine este zeul pe care trebuie să-l cinstim prin sacrificiu?”",
+       "Cum e construit imnul: în versurile următoare sunt înșirate meritele acestui zeu, fiecare vers încheindu-se cu întrebarea „Cine este zeul?”. În ultimul vers, care e probabil un adaos de mai târziu, primim în fine răspunsul: zeul căutat e Prajapati.",
+       "Prajapati, divinitatea specifică epocii brahmanice: e figura centrală a literaturii brahmanice, unde apare deseori ca zeu creator sau ca divinitate supremă. Figurile și principiile cosmogonice de mai înainte vor fi acum corelate și identificate cu el: devine Embrionul primordial, „divinitatea primordială” sau Purusha, „Omul” primordial.",
+       "Asceza ca principiu cosmogonic, în Brahmane: Prajapati, care la început era singur, a creat cele trei lumi prin tapas.",
+       "Mitul din Satapatha-Brahmana, întemeiat pe imnul rigvedic: la început acest pământ nu era nici „ființă”, sat, nici „neființă”, asat; exista doar Conștiința, manas, care își dorea să se manifeste ca ceva concret, care căuta un sine propriu, atman, și dorea să se individualizeze. Astfel a apelat la exercițiul ascezei și a căpătat formă manifestă, din potențialitate devenind realitate.",
+       "Reluarea Embrionului de aur în Satapatha-Brahmana: la început nu exista decât o masă haotică de ape, iar ele își doreau un singur lucru, să se înmulțească. Au izbutit prin asceză, tapas, în urma căreia a apărut un ou de aur. Anul nu exista încă; în decurs de un an oul a plutit peste ape, iar din el s-a născut un om, Prajapati, care a desfăcut oul, însă atunci nu exista încă nicio porțiune de uscat pe care să se așeze.",
+       "Facerea prin cuvânt, în același text: după un an, Prajapati a căutat să vorbească și a spus „bhuh”, și prin acest cuvânt a apărut pământul; apoi a spus „bhuvah”, și a apărut văzduhul, spațiul atmosferic; la urmă a spus „suvar”, după care a apărut cerul.",
+       "Ce face din cele trei cuvinte: ele alcătuiesc laolaltă cinci silabe, iar din ele a făcut Prajapati cele cinci anotimpuri ale anului: primăvara, vara, anotimpul ploios, toamna și iarna.",
+       "Oul cosmogonic nu e o trăsătură numai indiană: motivul e prezent și în Polinezia, Indonezia, Iran, Grecia, Fenicia, Letonia, Estonia, Finlanda, la anumite populații din Africa Occidentală, în America Centrală și pe coasta de vest a Americii de Sud; centrul de difuziune trebuie căutat, probabil, în India sau Indonezia.",
+       "Ce se vede din folosirea rituală a oului, după Eliade: oul e adăugat la simbolurile reînnoirii naturii și vegetației, iar în asemenea ansambluri mitico-rituale ideea de bază nu e „nașterea”, ca în cosmogonia brahmanică, ci repetarea nașterii exemplare a Cosmosului, imitarea cosmogoniei. Oul garantează posibilitatea de a se repeta actul cosmogonic primordial.",
+       "Pildele etnografice pe care manualul le dă: țăranul finlandez poartă un ou în buzunar pe durata semănatului, ori așază un ou sub brazdă; estonienii mănâncă ouă în vremea aratului; suedezii aruncă ouă pe câmpurile arate; germanii adaugă ouă la semănatul inului sau pun în arătură ouă sfințite de Paște la biserică; iar brazii de Anul Nou se împodobesc, între altele, cu ouă sau coji de ouă.",
+       "Tensiunea din literatura brahmanică: autorii caută unitatea existenței și înclină să-l socotească pe Prajapati principiul primordial și unic, dar linia aceasta nu devine precumpănitoare. Pentru foarte mulți autori, precumpănitoare rămâne jertfa, ca forță creatoare, ca factor care dinamizează întreaga existență, întregul univers.",
+       "Cum îl văd teologii preocupați de sacrificiu: Prajapati e acel „Unul”, prezent încă de la început și chiar înainte de creație; după creație se identifică cu întregul univers și cu viața de pe pământ în formele ei cele mai felurite, deci e totodată creatorul și creația, într-o manieră absolut panteistă sau panenteistă. Se identifică și cu „anul”, adică cu timpul, kala, cu trecutul, prezentul și viitorul, dar în același timp și cu sacrificiul însuși.",
+       "Mitul epuizării lui Prajapati, în care Eliade vede cosmogonia brahmanică tradusă în termeni biologici: „După ce Prajapati dăduse la iveală viețuitoarele, i s-au desfăcut încheieturile. Or, Prajapati este, desigur, Anul, și încheieturile sale sunt cele două îmbinări ale zilei cu noaptea, adică aurora și amurgul, luna plină și luna nouă, precum și începuturile anotimpurilor. El nu putea sta în picioare cu încheieturile desfăcute.”",
+       "Cum se reface: prin jertfă, adică prin înălțarea unui altar sacrificial, fiindcă el se identifică cu acest altar și cu sacrificiul în sine. Preoții îl realcătuiesc pe Prajapati, îl „adună”, samskri, tocmai prin faptul că zidesc straturile de cărămizi care alcătuiesc altarul.",
+       "Concluzia care urmează, cea mai importantă din secțiune: fiecare sacrificiu repetă actul cosmogonic primordial și garantează continuitatea lumii pentru anul viitor. Prin altarul reconstruit, prin Prajapati re-articulat, lumea își păstrează viața, armonia și fertilitatea, așa cum le-a dobândit prin actul creației.",
+       "Cosmogonia upanișadică, forma finală a speculațiilor: aici se folosește ca expresie pentru principiul suprem al existenței noțiunea de Brahman. În cosmogonia rigvedică termenul însemna forța mistică ce dă putere cuvântului sacru și face lucrătoare formula sacrificială; în Brahmane primește un înțeles și mai însemnat, principiul desemnat de el devenind perechea impersonală a unui Prajapati personal.",
+       "Ce e Brahman în Upanișade: forța creatoare și purtătoare de existență. Taittiriya-Upanișad: „El este cel din care apar toate aceste ființe; cel prin care ele trăiesc după ce au apărut; cel în care ele intră când mor; pe acesta trebuie să încerci să-l cunoști, acesta este Brahman.”",
+       "Cât de departe merge: Brahman e Totul, e tot ce cunoaștem sau am putea cunoaște, dar tot el e acela care trece dincolo de orice formă de cunoaștere, cel care se așază dincolo de limitele cunoașterii noastre. Brihadaranyaka-Upanișad: „Așa cum și-ar depăna păianjenul firul, așa cum din foc se răspândesc scântei mărunte, la fel din Sine se răspândesc toate sufletele, toate lumile, toți zeii și toate ființele.”",
+       "Atman: ideea de Brahman e înlocuită sau cuplată cu noțiunea de atman, cu înțelesul de „Sine”, reprezentând atât Sinele universal, cât și sinele individual. Cu alte cuvinte, există un principiu unificator universal, care dă viață Cosmosului în ansamblu, dar și un sine al omului, al tuturor ființelor și lucrurilor, emanat din atman-ul universal asemenea scânteilor din foc.",
+       "Cum e descrisă prezența lui atman-Brahman în univers: „El este cel care îndeplinește totul, dorește totul, miroase totul, gustă totul, cuprinde universul, tăcut, nepăsător.” Și: „Atman este sus și jos, în vest și în est, în sud și în nord; atman este această întreagă lume.”",
+       "Cele șaisprezece părți ale sale: din el răsare soarele și tot în el apune, toate regiunile cerului sunt organele sale, iar cele patru regiuni ale lumii (est, vest, sud, nord), cele patru părți ale lumii (pământ, atmosferă, cer, ocean), cele patru lumini (focul, soarele, luna, fulgerul) și cele patru sufluri vitale (respirație, ochi, urechi, manas) sunt cele șaisprezece părți.",
+       "Imaginea din Mundaka-Upanișad: „Capul său este focul, ochii – luna și soarele, regiunile cerului – urechile, vocea sa este revelația Vedei, vântul este suflul său, inima sa – lumea, picioarele sale – pământul, el este Sinele lăuntric din toate ființele.”",
+       "Ce înseamnă creația, pornind de la etimologia cuvântului sanscrit srishti: trebuie înțeleasă ca o eliberare, o revărsare, deci ca o apariție a lumii din atman-Brahman.",
+       "Problema care se naște aici și soluția textelor: aparent asta intră în contradicție cu învățătura de temelie despre realitatea unică și absolută a lui Brahman. De aceea doctrina despre creație, ca lumea să nu apară ca fiind opusă lui Brahman, ca altceva, susține că însuși Brahman, după ce a creat lumea, a intrat în ea ca suflet, ca Sine al acesteia; a intrat ca un „Sine viu”, jiva atman, și „a desfășurat nume și forme”.",
+       "Imaginea cetăților, din Brihadaranyaka-Upanișad: Brahman a plăsmuit organismele ca pe niște „cetăți”, puras, și a intrat apoi în ele ca cetățean, purusha, adică ca suflet. „Ca pe niște cetăți el a făcut bipezii și patrupedele la fel ca pe niște cetăți; iar în cetăți el a intrat ca pasărea în zbor, în cetăți el a intrat ca cetățean.” Astfel de locuințe sunt toate ființele vii, deci toate plantele, toate animalele, toți oamenii și toți zeii.",
+       "Mitul androginului, pentru geneza neamului omenesc și a speciilor: la origine atman e Ființa androgină, nici bărbat nici femeie, ci unitatea nedespărțită a amândurora, care se scindează apoi, iar prin procreere ajunge din nou la unificare. După aceasta femeia fuge și se ascunde rând pe rând în diverse specii de animale, însă atman o urmărește prin toate acestea și zămislește astfel indivizii fiecărei specii.",
+       "Ce vrea să spună mitul: dincolo de orice speculații, el ne sugerează că toate formele de animale au o natură identică cu cea a omului și, ca și el, sunt întrupări ale lui atman.",
+       "Concluzia finală a întregii secțiuni: fie că se raportează la o entitate personală, Purusha sau Prajapati, fie la una impersonală, Oul de Aur, Unul, Brahman sau atman, toate cosmogoniile vedice sau postvedice susțin existența unei stări primordiale unitare ca izvor al pluralității. Creația nu e altceva decât o prefacere, o manifestare a unității primordiale."
+      ],
+      "extra": [
+       "Sursa: Nicolae Achimescu, India. Religie și filosofie, capitolul II, secțiunea 3, Cosmogonia, paginile 37–46.",
+       "Deosebirea de pus în evidență la examen, și pe care manualul o așază anume la începutul secțiunii: aici creația e o prefacere a unei unități primordiale, deci o emanație, pe când credința descoperită de Dumnezeul lui Israel vorbește de o facere din nimic, a unui Dumnezeu personal și transcendent, Care creează lumea și o poartă cu purtarea Sa de grijă până la sfârșitul veacurilor. În Rigveda zeii înșiși se nasc după creație și nu-i cunosc originea; în Facere, Dumnezeu e înainte de toate și le face pe toate prin cuvânt.",
+       "Pentru o întrebare despre jertfă, formula cea mai tare din secțiune e aceasta: fiecare sacrificiu repetă actul cosmogonic primordial și garantează continuitatea lumii pentru anul viitor. Jertfa nu e aici o cerere adresată zeilor, ci o lucrare prin care lumea se ține."
+      ],
+      "termeni": [
+       [
+        "Purusha",
+        "Omul primordial, uriașul androgin din al cărui trup jertfit se naște universul."
+       ],
+       [
+        "Viraj",
+        "Energia sau Principiul creator feminin, zămislit de Purusha și care apoi îl naște."
+       ],
+       [
+        "tapas",
+        "Căldura, dar și asceza, ca principiu cosmogonic."
+       ],
+       [
+        "kama",
+        "Dorința, cea dintâi emanație a spiritului, întâia sămânță a Conștiinței."
+       ],
+       [
+        "hiranyagarbha",
+        "Embrionul sau Oul de aur din care se naște Prajapati."
+       ],
+       [
+        "Prajapati",
+        "Zeul creator, figura centrală a literaturii brahmanice, identificat cu anul și cu jertfa."
+       ],
+       [
+        "Brahman",
+        "Principiul suprem al existenței în Upanișade; perechea impersonală a lui Prajapati."
+       ],
+       [
+        "atman",
+        "Sinele, universal și individual, emanat din atman-ul universal ca scânteile din foc."
+       ],
+       [
+        "srishti",
+        "Creația, înțeleasă etimologic ca eliberare, revărsare."
+       ],
+       [
+        "jiva atman",
+        "„Sinele viu”, sufletul individual intrat în organisme."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Prezintă cosmogonia rigvedică.",
+        "În părțile vechi ale Rigvedei nu există mituri cosmogonice; ele apar abia în cartea a X-a. Imnul creației, X, 90, face universul să iasă din Purusha, omul primordial, totalitate cosmică și Ființă androgină care zămislește pe Viraj și e apoi născut de ea; zeii îl jertfesc, iar din trupul tăiat se nasc animalele, elementele liturgice, clasele sociale, pământul, cerul, zeii, castele ieșind din gură, brațe, coapse și picioare. Culminația e X, 129, poemul despre principiul nici existent, nici non-existent: Unul se naște prin tapas, din el iese kama, iar zeii, fiind de după creație, nu-i cunosc originea. X, 121 caută zeul prin Embrionul de aur și răspunde la urmă: Prajapati."
+       ],
+       [
+        "Ce aduce nou cosmogonia brahmanică?",
+        "Toate principiile cosmogonice de mai înainte se identifică acum cu Prajapati: el e Embrionul primordial, Purusha, divinitatea primordială, și creează cele trei lumi prin asceză. Apele haotice doresc să se înmulțească, prin tapas apare oul de aur, din el se naște Prajapati, care rostește bhuh, bhuvah și suvar, și apar pământul, văzduhul și cerul, iar din cele cinci silabe face cele cinci anotimpuri. Dar linia unicității nu precumpănește: pentru mulți autori rămâne precumpănitoare jertfa, ca forță creatoare. Prajapati se identifică cu anul, cu timpul și cu sacrificiul, iar când încheieturile i se desfac după facerea viețuitoarelor, preoții îl reclădesc zidind altarul. De aici: fiecare jertfă repetă actul cosmogonic și garantează continuitatea lumii pentru anul viitor."
+       ],
+       [
+        "Ce este Brahman-atman în cosmogonia upanișadică?",
+        "Brahman, care în Rigveda însemna forța mistică a cuvântului sacru, devine în Upanișade principiul suprem, forța creatoare și purtătoare de existență, din care ies toate, prin care trăiesc și în care intră când mor. El e Totul, dar trece și dincolo de orice cunoaștere. Alături de el apare atman, Sinele, universal și individual, emanat din atman-ul universal ca scânteile din foc. Creația, srishti, e o revărsare a lumii din atman-Brahman; pentru ca lumea să nu pară altceva decât Brahman, textele spun că el a intrat în ea ca suflet, ca jiva atman, plăsmuind organismele ca niște cetăți în care intră ca cetățean, purusha."
+       ],
+       [
+        "Care este concluzia tuturor cosmogoniilor vedice și ce deosebire aduce creștinismul?",
+        "Concluzia e aceeași peste tot: fie că se raportează la o entitate personală, Purusha sau Prajapati, fie la una impersonală, Oul de Aur, Unul, Brahman sau atman, toate susțin o stare primordială unitară ca izvor al pluralității, iar creația nu e altceva decât o prefacere, o manifestare a acelei unități. Manualul așază însă la începutul secțiunii precizarea care face deosebirea: monoteismul, adică credința într-un Dumnezeu personal și transcendent, Care creează lumea și o ține cu purtarea Sa de grijă până la sfârșitul veacurilor, e prezent doar în tradițiile înrâurite de credința descoperită de Dumnezeul lui Israel, în mozaism, creștinism și islam."
+       ]
+      ],
+      "test": [
+       [
+        "Imnul creației din Rigveda X, 90 vorbește despre jertfirea lui:",
+        [
+         "Prajapati",
+         "Purusha",
+         "Indra"
+        ],
+        1
+       ],
+       [
+        "Tapas înseamnă:",
+        [
+         "jertfă",
+         "căldură și asceză",
+         "dorință"
+        ],
+        1
+       ],
+       [
+        "Cele cinci anotimpuri le face Prajapati din:",
+        [
+         "cele cinci elemente",
+         "silabele cuvintelor bhuh, bhuvah, suvar",
+         "cele cinci Vede"
+        ],
+        1
+       ],
+       [
+        "Kama este, în poemul creației:",
+        [
+         "cea dintâi emanație a spiritului",
+         "numele Oului de aur",
+         "zeul morții"
+        ],
+        0
+       ],
+       [
+        "Despre originea lumii, zeii, după Rigveda X, 129:",
+        [
+         "au făcut-o ei",
+         "nu o cunosc, fiind de după creație",
+         "au aflat-o de la Prajapati"
+        ],
+        1
+       ],
+       [
+        "Jiva atman înseamnă:",
+        [
+         "Sinele viu, sufletul individual",
+         "oul cosmogonic",
+         "legea cosmică"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "23. Omul în textele vedice. Fiziologie și psihologie",
+      "intro": "Dacă vrei să vezi cât de departe merge interesul textelor upanișadice pentru om, citește paginile despre dezvoltarea embrionului, lună cu lună, și cele despre cearta suflurilor vitale în fața lui Brahman. Modulul adună antropologia vedismului, de la datoria religioasă a procreării până la identitatea atman-Brahman din inima omului.",
+      "retine": "Inima e centrul vieții conștiente și sediul empiric al Sinelui, deci al lui Brahman. Prana, suflul, e organul vital central, identic cu viața, iar prana și prajña, cunoașterea, sunt două dimensiuni ale aceluiași principiu, pe care l-am putea numi suflet. La capăt: „Sinele meu dinlăuntrul inimii este Brahman. Cu el mă voi contopi după moarte.”",
+      "ob": [
+       "să arăți cum e văzută procreerea și care e tendința ascetică potrivnică ei",
+       "să dai învățătura upanișadică despre gestație, despre alcătuirea trupului și despre cele cinci sufluri vitale",
+       "să explici rolul inimii și tensiunea dintre sediul lui Brahman în trup și disprețuirea trupului",
+       "să arăți ce este atman ca sine individual și ca Sine universal"
+      ],
+      "puncte": [
+       "În literatura upanișadică actul procreării apare în general ca o îndatorire religioasă, prescris alături de însușirea și predarea Vedei, și e descris deseori alegoric, ca o acțiune sacrificială.",
+       "Ce i se spune ucenicului la plecare: discipolul care și-a încheiat stagiul pe lângă un maestru e îndrumat să poarte grijă ca genealogia neamului său să nu se întrerupă. După moartea tatălui, fiul nu numai că va săvârși lucrările sacre în locul acestuia, ci va fi acela prin care părintele său va continua să existe în această lume.",
+       "Un întreg capitol din Brihadaranyaka-Upanișad dă instrucțiuni limpezi despre cum cineva poate procrea un fiu sau o fiică având anumite însușiri, iar acel capitol alcătuiește epilogul instruirii religioase împărtășite ucenicului înainte de a se despărți de ucenicie și de a intra în viața de familie.",
+       "Tendința potrivnică, ascetică: în Brihadaranyaka-Upanișad se spune că brahmanii care l-au cunoscut pe Atman renunță la dorința de copii, avere și lume, fiindcă nu au nevoie de urmași, sinele lor identificându-se cu această lume. „Ce vom face cu odraslele, când ale noastre sunt Sinele acesta... Desprinzându-se de dorul fecorilor, de dorul averilor și de dorul lumii, ei duceau viață de cerșetori. Căci dorul de feciori este dor de averi și dorul de avere este dor de lume.”",
+       "Perioada de gestație: e socotită la zece luni lunare, dar poate fi la fel de bine mai scurtă sau mai lungă.",
+       "Evoluția embrionului, după Garbha-Upanișad: în urma fecundației, după o noapte apare un nodulet, adică o celulă; după șapte nopți o veziculă; în două săptămâni un bulgăre, un corp de mărimea unei portocale; după trei luni se conturează membrele inferioare; în luna a patra gleznele, abdomenul și coapsele; în a cincea coloana vertebrală; în a șasea gura, nasul, urechile; în a șaptea fătul primește sufletul, jiva; în a opta organogeneza s-a încheiat.",
+       "Ce hotărăște sexul și integritatea corporală, după același text: dacă precumpănește sămânța paternă, fătul va fi de sex masculin; dacă precumpănește cea maternă, de sex feminin; dacă e cumpănă între amândouă, fătul va avea caracter hermafrodit, bisexuat. „Dacă sufletul este toropit, iau ființă orbi, ologi, cocoșați și pitici.” Iar dacă celula embrionară se împarte în două, apar gemenii.",
+       "Amănuntul cel mai curios și cel mai legat de karma: textul adaugă că deja în luna a doua fătul devine conștient și își amintește de existențele sale anterioare, de faptele sale bune și rele. Însă, la o naștere normală, „ajungând la poarta părților sexuale, chinuit prin strânsoare și abia născut cu mari dureri”, fătul intră într-o stare de amnezie totală: nu-și mai aduce aminte de nașterile și morțile anterioare și nu mai are cunoștință de faptele sale bune și rele.",
+       "Statutul dublu al trupului: din clipa în care e zămislit și se naște, trupul noului-născut e muritor, devine o virtuală pradă a morții; totodată însă el e sălașul Sinelui, atman, celui nemuritor și neîntrupat.",
+       "Ce face întruparea: întrupat, adică gândind că acest trup sunt eu și că eu sunt acest trup, Sinele e cu adevărat pradă plăcerii și neplăcerii, și fiind întrupat nu le poate ocoli. Dacă e însă neîntrupat, adică atunci când știe că e deosebit de trup, rămâne nesimțitor la orice simțământ de mulțumire sau nemulțumire.",
+       "Alcătuirea trupului din cele trei elemente, ca și corpurile materiale din lumea de afară, hrană, apă, foc: hrana, odată mâncată, se desface în trei părți, partea cea mai groasă devine excremente, cea mijlocie se preface în carnea omului, iar cea mai fină se materializează în gânduri, manas.",
+       "Tot așa apa: partea mai grosieră devine urină, cea mijlocie sânge, iar cea mai fină se preface în suflu, prana. Și focul: partea mai groasă devine oase, cea mijlocie măduvă, iar cea mai subțire glas, vac.",
+       "Inima, centrul vieții conștiente și sediul conștiinței: în inimă rămân organele sufletului în timpul somnului și tot acolo se regrupează în clipa morții; prin inimă se cunosc formele, se cunoaște credința, se procreează fiul, se cunoaște adevărul, și în ea sălășluiește logosul, vac.",
+       "Inima ca sediu al lui Brahman: „În spațiul dinlăuntrul inimii odihnește el, cârmuitorul Totului, stăpânul Totului și domnul Totului.”",
+       "Tensiunea care urmează îndată: deși sediul lui Brahman-atman e în trup, adică în inimă, se găsesc totuși descrieri foarte pesimiste ale trupului, prezentat ca fiind fără valoare, trecător, supus morții, pur și simplu luat în râs și dispreț.",
+       "Textul din Maitrayani-Upanișad: „În acest trup lipsit de miez, urât mirositor, din oase, piele, tendoane, măduvă, carne, sămânță, sânge, mucozități, lacrimi, urdori, excremente, urină, fiere și flegmă aruncate la un loc – cum s-ar putea savura doar bucurie!” Și, în altă parte: trupul e „o îngrămădire de oase, unse pe deasupra cu carne, înconjurată de piele... și umplut cu multe boli ca o trezorerie cu comori”.",
+       "Deosebirea din Atma-Upanișad: acel Sine în care sunt piele, oase, carne, măduvă, păr, șira spinării, unghii, organe genitale, coapse, obraji, sprâncene, frunte, brațe, coaste, cap, vene, ochi și urechi, care se naște și moare, acesta se numește Sinele exterior.",
+       "Cele cinci organe și funcțiuni senzoriale din care se socotește alcătuit omul viu: ochi, urechi, gânduri, voce sau cuvânt, și respirație; ele sunt desemnate ca „sufluri vitale”, prana. Sunt pomenite totuși des împreună cu altele, cum ar fi limba, pielea, gustul sau simțământul.",
+       "Disputa ierarhiei, din Brihadaranyaka-Upanișad: suflurile vitale intră în conflict, fiecare revendicându-și în fața lui Brahman primul loc. Brahman hotărăște că cel mai însemnat dintre ele e acela care, prin lipsă, poate aduce moartea trupului; în cele din urmă se ajunge la concluzia că suflul, respirația, prana, e organul vital central, fiind identic cu viața.",
+       "Întrebarea care rămâne și după aceea: dacă nu cumva în spatele lui prana se mai află o altă funcție, un principiu fundamental care stăpânește toate funcțiile senzoriale organice. „Cine sunt eu, oare, atunci când vocea glăsuiește, când se respiră prin suflu, când cu ajutorul urechilor se percep sunete, când cu ajutorul pielii apar senzațiile...?”",
+       "Ce se întâmplă în somnul fără vise și după moarte, după capitolul al III-lea din Kaushitaki-Upanișad: gândurile l-au părăsit, nu mai aude, nu mai vede, nu mai vorbește, nu mai raționează; a devenit una, s-a contopit cu suflul vieții. Cuvântul, văzul, auzul și rațiunea, împreună cu funcțiile lor, se contopesc cu prana.",
+       "Ce dovedește asta: că un anume „ceva” supraviețuiește clipei în care funcțiile senzoriale intră în lucrare sau își încetează lucrarea.",
+       "Somnul cu vise, pe care vechii gânditori îl prețuiesc anume: în somn mintea se simte ca și cum s-ar bucura de mai multă libertate și își arată vădit puterile de percepție și acțiune. În starea de veghe voința conștientă păzește legătura strânsă dintre nervi și creier, dar în somn voința conștientă trece în stare latentă, iar organele sale se izolează unul de celălalt și lucrează liber.",
+       "Textul din Prasna-Upanișad despre vis: „Colo, în «vis», acea divinitate, mintea, pătrunde Măreția. Ea vede din nou tot ce-a fost văzut, aude din nou tot ce-a fost auzit. Și ce-a fost văzut și ce n-a fost văzut, și ce-a fost auzit și ce n-a fost auzit... ea trăiește din nou și din nou; ea vede tot, vede tot.”",
+       "Prajña, conștiința sau cunoașterea: în același capitol se subliniază că fiecare dintre funcțiile senzoriale e cu totul dependentă de ea și că nu pot niciodată lucra în afara acestui principiu. În acest context prana și prajña sunt identice, deci cele două noțiuni sunt cele două dimensiuni ale aceluiași fenomen, un principiu fundamental aflat la temelia fiecărei funcții senzoriale, pe care l-am putea numi suflet.",
+       "Textul care încheie: „Acest suflu al vieții este Sinele care constă din cunoaștere, este fericirea, el nu este vechi, ci nemuritor..., este propriul meu Sine.”",
+       "Atman ca sine individual: factorul care stă la temelia funcțiunilor senzoriale și care mijlocește legătura între ele, deși rămâne nevăzut. Ca și prana, e corelat cu cunoașterea: constă din cunoaștere, vijñana, și e Ființa care reprezintă lumina lăuntrică a inimii.",
+       "Paradoxul lui: ca purtător și suport al cunoașterii, atman poate recunoaște toate lucrurile, dar rămâne în același timp de necunoscut. „El este Sinele tău atotlăuntric... Nu-l poți vedea pe văzătorul vederii; nu-l poți auzi pe auzitorul auzirii; nu-l poți gândi pe gânditorul gândirii; nu-l poți cunoaște pe cunoscătorul cunoașterii.”",
+       "Textul care arată de ce nu trebuie căutat pe bucăți: „Nimeni nu-l vede, căci el este neîntreg: răsuflând, numele său este «suflu»; vorbind, «glas»; văzând, «văz»; auzind, «auz»; gândind, «gând». Acestea nu sunt decât numele acțiunilor sale. Cel care meditează la unul câte unul din ele, acela nu știe... Să mediteze la el ca «Sine», căci toate devin aici unul. Ceea ce trebuie urmărit în Totul este Sinele, căci prin el se știe Totul.”",
+       "Atman ca Sine universal: e cu mult mai mult decât sinele sau sufletul individual, e și temeiul existenței. Asta presupune că atman și Brahman sunt identici, iar atman-ul pe care îl purtă omul e identic cu principiul suprem al existenței: „Sinele meu dinlăuntrul inimii este Brahman. Cu el mă voi contopi după moarte.”"
+      ],
+      "extra": [
+       "Sursa: Nicolae Achimescu, India. Religie și filosofie, capitolul II, secțiunea 4.1, Omul. Elemente de fiziologie și psihologie, paginile 46–52.",
+       "Punctul în care se vede cel mai bine deosebirea față de antropologia creștină: aici trupul e, în același timp, sălașul lui Brahman și o îngrămădire de oase urât mirositoare, iar mântuirea stă în a ști că Sinele e deosebit de trup. În teologia ortodoxă omul e ipostas de trup și suflet, trupul e templu al Duhului Sfânt și are parte de înviere, iar desăvârșirea nu e desprinderea de trup, ci îndumnezeirea omului întreg.",
+       "Observația despre amnezia de la naștere e un detaliu pe care profesorii îl rețin ușor la examen: fătul își amintește existențele anterioare din luna a doua, dar le uită la naștere, din pricina durerii. E explicația textului pentru de ce nu ne amintim de karma noastră."
+      ],
+      "termeni": [
+       [
+        "jiva",
+        "Sufletul, pe care fătul îl primește, după Garbha-Upanișad, în luna a șaptea."
+       ],
+       [
+        "prana",
+        "Suflul, respirația; organul vital central, identic cu viața; și numele celor cinci sufluri vitale."
+       ],
+       [
+        "prajña",
+        "Conștiința sau cunoașterea, de care depind toate funcțiile senzoriale; identică cu prana."
+       ],
+       [
+        "vijñana",
+        "Cunoașterea din care constă atman."
+       ],
+       [
+        "manas",
+        "Gândurile, conștiința; partea cea mai fină a hranei."
+       ],
+       [
+        "vac",
+        "Glasul, cuvântul, logosul care sălășluiește în inimă; partea cea mai subțire a focului."
+       ],
+       [
+        "Sinele exterior",
+        "În Atma-Upanișad, acel sine alcătuit din părțile trupului, care se naște și moare."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Cum privesc textele upanișadice procreerea?",
+        "Ca pe o îndatorire religioasă, prescrisă alături de însușirea și predarea Vedei, și descrisă deseori alegoric, ca o acțiune sacrificială. Ucenicul care își încheie stagiul e îndrumat să aibă grijă ca genealogia neamului să nu se întrerupă, iar fiul va săvârși lucrările sacre în locul tatălui mort și va fi acela prin care părintele va continua să existe aici. Mai târziu apare totuși o tendință ascetică potrivnică: brahmanii care l-au cunoscut pe Atman renunță la dorința de copii, avere și lume și duc viață de cerșetori, fiindcă dorul de feciori este dor de averi și dorul de avere este dor de lume."
+       ],
+       [
+        "Ce spun textele despre gestație și despre alcătuirea trupului?",
+        "Gestația e socotită la zece luni lunare. Garbha-Upanișad descrie embrionul pas cu pas: nodulet după o noapte, veziculă după șapte nopți, bulgăre în două săptămâni, membrele inferioare după trei luni, apoi gleznele și coapsele, coloana, gura și urechile, iar în luna a șaptea fătul primește sufletul. Sexul e hotărât de care sămânță precumpănește. Trupul e alcătuit din hrană, apă și foc, fiecare desfăcându-se în trei: hrana dă excremente, carne și gânduri; apa dă urină, sânge și suflu; focul dă oase, măduvă și glas."
+       ],
+       [
+        "Ce rol are inima și ce tensiune apare în privința trupului?",
+        "Inima e centrul vieții conștiente și sediul conștiinței: în ea rămân organele sufletului în somn și se regrupează la moarte, prin ea se cunosc formele, credința și adevărul, și în ea sălășluiește cuvântul. Mai mult, e sediul empiric al Sinelui și al lui Brahman: în spațiul dinlăuntrul inimii odihnește cârmuitorul Totului. Totuși apar îndată descrieri foarte pesimiste ale trupului, socotit fără valoare, trecător, luat în râs ca o îngrămădire de oase urât mirositoare, plină de boli ca o trezorerie cu comori."
+       ],
+       [
+        "Cum se ajunge de la suflurile vitale la atman?",
+        "Omul viu e socotit alcătuit din cinci organe sau funcțiuni, numite sufluri vitale. Când ele se ceartă pentru întâietate, Brahman hotărăște că cel mai însemnat e acela a cărui lipsă aduce moartea, deci prana, identic cu viața. Dar se întreabă mai departe dacă în spatele lui nu stă un principiu care stăpânește toate funcțiile; în somn fără vise și la moarte toate se contopesc cu prana, deci ceva supraviețuiește. Acel ceva e prajña, cunoașterea, identică cu prana: împreună alcătuiesc principiul pe care l-am putea numi suflet. Atman e temelia nevăzută a funcțiunilor, constă din cunoaștere, cunoaște totul și rămâne necunoscut, iar ca Sine universal e identic cu Brahman."
+       ]
+      ],
+      "test": [
+       [
+        "Fătul primește sufletul, după Garbha-Upanișad, în luna:",
+        [
+         "a treia",
+         "a șaptea",
+         "a noua"
+        ],
+        1
+       ],
+       [
+        "Organul vital central, identic cu viața, este:",
+        [
+         "manas",
+         "prana",
+         "vac"
+        ],
+        1
+       ],
+       [
+        "Sediul empiric al Sinelui și al lui Brahman este:",
+        [
+         "creierul",
+         "inima",
+         "suflul"
+        ],
+        1
+       ],
+       [
+        "Prana și prajña sunt, în Kaushitaki-Upanișad:",
+        [
+         "opuse",
+         "identice, două dimensiuni ale aceluiași principiu",
+         "fără legătură"
+        ],
+        1
+       ],
+       [
+        "Partea cea mai fină a hranei se preface, după text, în:",
+        [
+         "gânduri",
+         "sânge",
+         "oase"
+        ],
+        0
+       ],
+       [
+        "De ce nu ne amintim existențele anterioare, după text:",
+        [
+         "nu le-am avut",
+         "durerile nașterii aduc amnezie totală",
+         "zeii le șterg"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "24. Mântuirea ca eliberare, între karman și samsara",
+      "intro": "Aici se vede limpede ce înseamnă mântuirea în vedism și cât de străin e lucrul acesta de ce înțelege Biserica prin același cuvânt: eliberarea e ieșirea din ciclu, nu înviere, iar unirea cu Absolutul e asemenea picăturii care cade în ocean. Modulul dă legea karmei, samsara și mokșa așa cum le prezintă textele upanișadice, cu toate citatele.",
+      "retine": "Mokșa, sau mukti, e eliberarea lui atman din ciclul nesfârșit al reîncarnărilor și e întoarcerea individului spre origini, spre Brahman: o contopire impersonală, ca picătura de apă în ocean sau ca sarea dizolvată în apă, de nemai găsit, dar de recunoscut prin gust. Iar faptele bune, deși utile, nu duc decât la noi reîncarnări; singură cunoașterea Sinelui e eliberatoare.",
+      "ob": [
+       "să explici legătura dintre maya, avidya și karman",
+       "să arăți ce înseamnă karma în Brahmane și ce adaugă autorii upanișadici",
+       "să prezinți samsara și condițiile eliberării",
+       "să dai cele două variante ale unirii cu Brahman după moarte și consecința morală a formulei tat tvam asi"
+      ],
+      "puncte": [
+       "De unde pornește totul: din pricina iluziei, maya, omul dă valoare lumii materiale, aflate în necontenită schimbare, anicca, în loc să-și adune luarea-aminte asupra Sinelui veșnic și nepieritor. Trăiește într-o stare de ignoranță ieșită din necunoaștere, avidya, și face ca atman să rămână prins în iluzia experienței materiale.",
+       "Imaginea pe care textul o dă pentru asta: „Așa cum nu pot găsi o comoară de aur îngropată cei care nu-i cunosc așezarea, deși umblă mereu pe deasupra, la fel nu găsesc toate făpturile lumea lui Brahman, deși ajung zi de zi la ea, căci îi împiedică înșelăciunea.”",
+       "Ce urmează din ignoranță: apare în plan duhovnicesc un proces asemenea legii acțiunii și reacțiunii din lumea fizică, numit karman.",
+       "Ce înseamnă karma în Brahmane: activitatea rituală și urmările ei bune, dat fiind că după moarte sacrificatorul are intrare în lumea zeilor.",
+       "Lărgirea care schimbă totul: orice acțiune, prin simplul fapt că dobândește un rezultat, se integrează într-o serie nelimitată de cauze și efecte. Așa cum jertfele aduc sacrificatorului rezultate bune, tot așa celelalte fapte ale lui cer o fructificare, produc urmări care îl împiedică să intre în lumea zeilor sau îi mărginesc existența acolo, silindu-l să se întoarcă într-o nouă experiență de viață, ca să culeagă roadele acelor fapte.",
+       "Cum lucrează legea: în virtutea karmei, orice acțiune are automat un efect asupra subiectului săvârșitor. Legea karmei nu face altceva decât să aplice legea cauzei și efectului, sau principiul conservării în plan moral.",
+       "Comparația care o lămurește cel mai bine: conservarea valorilor morale e asemănătoare, cumva, conservării energiei fizice. Nu se poate pierde absolut nimic din ceea ce ne asumăm printr-un act săvârșit; nu ni se atribuie nimic fără să fi făcut și fără să merităm.",
+       "Cine insistă cel mai mult pe legea karmei: fără îndoială autorii upanișadici. Întrebat despre destinul morților, Yajnavalkya a răspuns: „Ia-mă de mână, dragă Arthabaga! Aceasta o vom ști numai noi doi; nu aici în fața lumii.” Depărtându-se, cei doi au stat de vorbă, și de-au grăit despre ceva, numai despre faptă, karman, au grăit; și de-au preamărit ceva, numai fapta au preamărit-o. Într-adevăr, devii bun prin fapta bună și rău prin cea rea.",
+       "Omul ca produs al faptelor lui: existența sa oglindește întocmai calitatea acestora. „Omul este rodul dorinței: precum îi este dorința, astfel îi este și strădania; precum îi este strădania, astfel și fapta ce făptuiește; fapta ce făptuiește este și cea din care se înfruptă.”",
+       "Ce sunt faptele, mai exact: un fel de forțe autonome, care după moartea trupului lucrează mai departe, hotărând destinul omului. Nu e vorba atât de lumea de dincolo, de „lumea părinților”, pitriloka, în care acela intră, cât de înrâurirea faptelor asupra unei noi existențe pământești.",
+       "Samsara: Upanișadele învață că fiecare individ trece de la o existență la alta și că forma existenței imediat următoare e hotărâtă de suma faptelor săvârșite în existența anterioară.",
+       "Textul din Brihadaranyaka-Upanișad: „Acolo merge înlănțuitul odată cu fapta, unde Semnul, corpul subtil, gândul îi este țintuit. Dându-i de capăt faptei, oripecare o făptuiește el aici, din acea lume se înapoiază în asta lume, întru faptă.”",
+       "Descrierea amănunțită a samsarei, din Chandogya-Upanișad: cei ce în această viață au avut „purtare vrednică vor nimeri negreșit într-o matcă vrednică: de brahman, deci în casta preoților, de kshatriya, casta războinicilor, sau de vaisya, casta negustorilor. Iar cei care au aici o purtare scârbavnică vor nimeri negreșit într-o matcă scârbavnică: de câine, de porc sau de candala”, subcasta marginalizată a celor socotiți spurcați.",
+       "Mijlocul prin care omul poate ieși din asta: cunoașterea, prajña. Trebuie să înțeleagă că lumea în care trăiește e o lume a distincțiilor, a diferențierilor și a multitudinii, și că atâta vreme cât va rămâne prizonierul ei se va reîncarna ciclic.",
+       "Ce trebuie să înțeleagă fără nicio condiție: că Brahman, veșnic și neînșelător, e unitatea universului, a însăși existenței în întregul ei. Cel care izbutește să înțeleagă că Brahman e principiul suprem și că sinele individual și Brahman sunt identici, alcătuiesc o unitate, acela intră în Brahman și nu se mai reîncarnează.",
+       "Dar nici cunoașterea singură nu e de ajuns: cel ce dorește să se contopească cu Brahman trebuie să se desprindă de orice dorință. Dacă o singură dorință își face simțită prezența în preocupările cuiva, acela se va reîncarna într-o lume a faptelor, fiindcă dorințele devin acte; cel ce se desprinde de orice dorință, însă, este Brahman, se contopește cu Brahman.",
+       "Despre asceză: cel care se face ascet și se izolează poate împlini mai lesne acest lucru, dar aceasta nu e o condiție neapărată. Hotărâtor e dacă izbutește să-și nimicească orice dorință legată de această viață, dacă se dedică exclusiv cunoașterii Sinelui, lui Brahman și unirii cu acesta.",
+       "Mokșa, sau mukti: eliberarea lui atman din ciclul nesfârșit al reîncarnărilor, care corespunde întoarcerii individului spre origini, spre Brahman. E o contopire impersonală a lui atman cu Brahman.",
+       "Cele două imagini care o descriu: picătura de apă care cade în ocean și devine astfel una cu el, și sarea care, odată dizolvată în apă, nu mai poate fi găsită, dar e totodată de recunoscut prin gustul pe care îl dă apei.",
+       "Textul din Mundaka-Upanișad: „După cum râurile curg și se sfârșesc în mare, pierzându-și numele și înfățișarea, tot așa înțeleptul eliberat de nume și înfățișare se îndreaptă spre sufletul divin, care-i mai mare decât tot ce-i mare. Cel care cunoaște pe Brahman suprem devine Brahman.”",
+       "Scena sării, din Chandogya-Upanișad: „Adu sarea pe care ai aruncat-o în apă aseară!” Dând s-o apuce, nu a mai găsit-o, întrucât se topise. „Ei bine, soarbe dintr-o parte! Cum e?” „Sărată.” „Soarbe de la mijloc!” „Sărată.” „Soarbe din partea cealaltă!” „Sărată.” Iar tatăl i-a spus: „De bună seamă, dragul meu, tu nu zărești Ființa de aici, și totuși este chiar aici.”",
+       "Consecința morală a identității dintre sinele individual și Sinele universal: formula upanișadică tat tvam asi, „tu ești acesta”, cu referire la identitatea dintre sinele fiecărui om și cel al semenilor săi și al universului, postulează o relație desăvârșită de iubire între el și aproapele său.",
+       "Cum sună argumentul: trebuie să-ți iubești aproapele ca pe tine însuți, pentru că tu ești identic cu aproapele tău, iar distincția eu-tu e doar aparentă și fără substanță. Fiecare persoană din jurul tău e, de fapt, „tu” într-un punct diferit din spațiu și timp și într-un grad diferit de existență.",
+       "Ce urmează din asta, după Radhakrishnan: când realizezi faptul că toate ființele, animalele incluse, nu sunt decât sinele tău, atman eva bhuta, atunci toate actele tale sunt desprinse de orice egoism și țintesc exclusiv binele lor.",
+       "Afirmația care face deosebirea cea mai tăioasă față de etica creștină: deși utile, faptele bune nu duc decât la noi reîncarnări. Singură cunoașterea adevăratului și unicului Sine e eliberatoare, de aceea în Upanișade se afirmă deseori că pentru eliberarea finală e absolut trebuincioasă renunțarea la orice faptă, fie ea bună sau rea.",
+       "Textul care o spune: „Precum apa nu se lipește de frunza lotusului albastru, tot astfel nu se lipește fapta rea de cel ce știe astfel.”",
+       "Întrebarea legitimă care se naște: o asemenea doctrină nu duce cumva la o decădere morală?",
+       "Răspunsul pe care îl sugerează Upanișadele: prin desprinderea de orice acte, sinele individual se eliberează de egoism și ajunge la adevărata libertate duhovnicească; în chip spontan el se unifică și se lasă rânduit de voința universală, de ordinea cosmică și morală, ale cărei legi se impun de la sine, dincolo de strădaniile noastre. Aceste legi lucrează automat și impersonal, fiind un instrument pasiv al Absolutului, el însuși lipsit de vreo inițiativă egoistă.",
+       "Unde ajunge cel desprins de orice intenționalitate: dincolo de distincția dintre bine și rău. Asta înseamnă că înțeleptul se eliberează de orice atașamente pământești și, prin urmare, e liber de orice ispită de a păcătui. Când trece dincolo de bine și rău, ajunge să perceapă Sinele, atman-Brahman, care îi dă putința să se identifice cu Absolutul, iar tot ce e relativ nu mai are valoare, devine fără sens.",
+       "Textul care arată această trecere: „Pe el nu-l biruie gândul că de aceea a făptuit răul sau că de aceea a făptuit binele; dimpotrivă, el le biruie pe acestea amândouă. Făptuirea și nefăptuirea nu-l chinuie.”",
+       "Cele două variante ale unirii cu Brahman după moarte, așa cum le dau Upanișadele. Întâia: sinele individual se contopește cu Brahman, fiind nimicită orice urmă de individualitate a omului; așa cum spune Yajnavalkya, după moarte conștiința omului dispare, e nimicită.",
+       "Textul acestei variante: „Când totul a devenit una cu Sinele său, atunci cu ce și pe cine să vadă, cu ce și pe cine să miroasă, cu ce și pe cine să guste, cu ce și cui să vorbească, cu ce și pe cine să audă, cu ce și la cine să se gândească, cu ce și pe cine să pipăie, cu ce și pe cine să cunoască? Cu ce să-l cunoască pe cel care cunoaște totul?”",
+       "A doua variantă: nu poate fi vorba de o contopire totală cu Brahman, fiindcă cei eliberați în Brahman, în lumea aceluia, se pot manifesta mai departe ca ființe individuale.",
+       "Cum e descrisă această lume: ca o lume minunată în care cel mort e întâmpinat de cinci sute de nimfe, apsara, care îl împodobesc pe noul venit cu ghirlande, veșminte și plante aromate. După ce străbate multe locuri, el se descotorosește de faptele sale bune și de cele rele: rudele foarte dragi lui îi moștenesc faptele bune, iar adversarii pe cele rele. În sfârșit, el ajunge în împărăția lui Brahman."
+      ],
+      "extra": [
+       "Sursa: Nicolae Achimescu, India. Religie și filosofie, capitolul II, secțiunea 4.2, Mântuirea ca eliberare. Între karman și samsara, paginile 52–57.",
+       "Dacă ți se cere comparația cu teologia creștină, cele trei puncte tari sunt acestea. Mai întâi, aici răul se vindecă prin cunoaștere, nu prin pocăință, iar necunoașterea, avidya, ia locul păcatului; la noi păcatul e o rupere de relație cu un Dumnezeu personal și se tămăduiește prin iubire și har, nu prin informație. Apoi, faptele bune sunt aici o piedică la eliberare, de vreme ce și ele leagă în ciclu; Evanghelia spune, dimpotrivă, că din fapte se va judeca omul, și că credința fără fapte e moartă. Și la urmă, mântuirea e aici dizolvarea persoanei, pe când învierea e păstrarea și preaslăvirea ei.",
+       "Observă totuși, și e cinstit să o spui, că formula tat tvam asi dă o întemeiere foarte puternică iubirii aproapelui, numai că pe altă cale: nu fiindcă celălalt e o persoană de sine stătătoare, de aceeași cinste cu mine, ci fiindcă el nu e de fapt altul."
+      ],
+      "termeni": [
+       [
+        "anicca",
+        "Necontenita schimbare a lumii materiale."
+       ],
+       [
+        "avidya",
+        "Necunoașterea, din care iese ignoranța ce ține pe atman prins în iluzie."
+       ],
+       [
+        "karman",
+        "Fapta și legea ei; în Brahmane, activitatea rituală și urmările ei bune."
+       ],
+       [
+        "pitriloka",
+        "„Lumea părinților”, lumea de dincolo în care intră mortul."
+       ],
+       [
+        "samsara",
+        "Trecerea fiecărui individ de la o existență la alta, hotărâtă de suma faptelor."
+       ],
+       [
+        "candala",
+        "Subcasta marginalizată a celor socotiți spurcați; matcă a purtării scârbavnice."
+       ],
+       [
+        "mokșa, mukti",
+        "Eliberarea lui atman din ciclul reîncarnărilor, întoarcerea spre Brahman."
+       ],
+       [
+        "tat tvam asi",
+        "„Tu ești acesta”; identitatea sinelui meu cu cel al aproapelui și al universului."
+       ],
+       [
+        "apsara",
+        "Nimfele care îl întâmpină pe cel mort în lumea lui Brahman."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce este legea karmei și cum se schimbă înțelesul ei?",
+        "În Brahmane karma înseamnă activitatea rituală și urmările ei bune, fiindcă după moarte sacrificatorul are intrare în lumea zeilor. Dar orice acțiune, prin simplul fapt că dobândește un rezultat, intră într-o serie nelimitată de cauze și efecte: așa cum jertfa aduce rezultate bune, și celelalte fapte cer fructificare și silesc omul să se întoarcă într-o nouă viață ca să le culeagă roadele. Legea nu face decât să aplice principiul cauzei și efectului în plan moral, iar conservarea valorilor morale e asemenea conservării energiei fizice: nu se pierde nimic din ce ne asumăm printr-un act, și nu ni se atribuie nimic fără să fi făcut și fără să merităm."
+       ],
+       [
+        "Ce este samsara și cum se iese din ea?",
+        "Samsara e trecerea fiecăruia de la o existență la alta, forma existenței următoare fiind hotărâtă de suma faptelor din cea anterioară: purtarea vrednică duce într-o matcă de brahman, kshatriya sau vaisya, iar cea scârbavnică într-o matcă de câine, de porc sau de candala. Ieșirea se face prin cunoaștere: omul trebuie să înțeleagă că lumea lui e o lume a distincțiilor și că Brahman e unitatea existenței, iar sinele individual și Brahman sunt identici. Dar nici cunoașterea singură nu ajunge: trebuie desprindere de orice dorință, fiindcă dorințele devin acte. Asceza ușurează lucrul, dar nu e o condiție neapărată."
+       ],
+       [
+        "Ce este mokșa?",
+        "Eliberarea lui atman din ciclul nesfârșit al reîncarnărilor, care corespunde întoarcerii individului spre origini, spre Brahman, și e o contopire impersonală. Imaginile textelor sunt picătura de apă care cade în ocean și devine una cu el, și sarea dizolvată în apă, de nemai găsit, dar de recunoscut prin gust. Mundaka-Upanișad: râurile curg și se sfârșesc în mare, pierzându-și numele și înfățișarea, tot așa înțeleptul eliberat de nume și înfățișare se îndreaptă spre sufletul divin, iar cel care cunoaște pe Brahman suprem devine Brahman."
+       ],
+       [
+        "Ce consecințe morale are identitatea atman-Brahman și nu duce doctrina la decădere morală?",
+        "Formula tat tvam asi, „tu ești acesta”, postulează o relație desăvârșită de iubire cu aproapele, dar pe alt temei: trebuie să-l iubești ca pe tine însuți pentru că ești identic cu el, iar distincția eu-tu e doar aparentă; fiecare om din jur e „tu” într-un alt punct din spațiu și timp. Totuși faptele bune, deși utile, nu duc decât la noi reîncarnări, iar pentru eliberare e trebuincioasă renunțarea la orice faptă, bună sau rea. La întrebarea dacă asta nu duce la decădere morală, Upanișadele răspund că prin desprinderea de acte sinele se eliberează de egoism și se lasă rânduit de voința universală; cel desprins trece dincolo de bine și rău și e liber de orice ispită, iar făptuirea și nefăptuirea nu-l mai chinuie."
+       ],
+       [
+        "Cum are loc unirea cu Brahman după moarte?",
+        "Textele dau două variante. După întâia, sinele individual se contopește cu Brahman și orice urmă de individualitate e nimicită; Yajnavalkya spune că după moarte conștiința dispare, iar textul întreabă cu ce și pe cine să mai vadă, să mai audă, să mai cunoască cel ce a devenit una cu Sinele. După a doua, nu e vorba de o contopire totală, fiindcă cei eliberați se pot manifesta mai departe ca ființe individuale în lumea lui Brahman, descrisă ca o lume minunată, unde mortul e întâmpinat de cinci sute de nimfe care îl împodobesc cu ghirlande, veșminte și plante aromate, iar el se descotorosește de faptele bune, moștenite de rudele dragi, și de cele rele, moștenite de adversari."
+       ]
+      ],
+      "test": [
+       [
+        "Avidya înseamnă:",
+        [
+         "iluzie",
+         "necunoaștere",
+         "faptă"
+        ],
+        1
+       ],
+       [
+        "Mokșa este comparată, în texte, cu:",
+        [
+         "focul care arde lemnul",
+         "picătura de apă care cade în ocean",
+         "sămânța care încolțește"
+        ],
+        1
+       ],
+       [
+        "Formula tat tvam asi înseamnă:",
+        [
+         "„eu sunt cel ce sunt”",
+         "„tu ești acesta”",
+         "„fapta te urmează”"
+        ],
+        1
+       ],
+       [
+        "Pentru eliberarea finală, Upanișadele cer renunțarea:",
+        [
+         "doar la faptele rele",
+         "la orice faptă, bună sau rea",
+         "la jertfe"
+        ],
+        1
+       ],
+       [
+        "Candala este:",
+        [
+         "o castă de preoți",
+         "subcasta marginalizată a celor socotiți spurcați",
+         "un fel de jertfă"
+        ],
+        1
+       ],
+       [
+        "În a doua variantă a unirii cu Brahman, mortul este întâmpinat de:",
+        [
+         "cinci sute de nimfe",
+         "Yama",
+         "zeii adityas"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "25. Mistica upanișadică. Unirea cu Absolutul",
+      "intro": "Secțiunea aceasta e cea mai importantă din tot capitolul pentru un student la teologie, fiindcă aici apare, pentru întâia dată în istoria gândirii universale, un Absolut cunoscut apofatic, prin neti, neti, „nici așa, nici așa”, și o mistică a Luminii lăuntrice. Vei găsi în ea lucruri care seamănă uimitor cu ce știi din Sfinții Părinți, și tocmai de aceea trebuie să vezi limpede și unde se despart.",
+      "retine": "Pentru întâia dată în istoria gândirii universale se descoperă aici un Absolut perceput apofatic, negativ. Dar negația neti, neti nu e o simplă negație făcută de dragul negației, ci o afirmație prin negație: negând orice atribut, afirmăm despre Absolut că e mai presus de ele. Iar mistica aceasta impersonală devine, de aici înainte, temelia oricărei mistici a eliberării din istoria religioasă a Indiei.",
+      "ob": [
+       "să arăți ce înseamnă numele upanișad și cine sunt autorii acestei mistici",
+       "să explici identitatea atman-Brahman cu metaforele lui Uddalaka și Yajnavalkya",
+       "să prezinți coincidența contrariilor și calea apofatică a lui neti, neti",
+       "să dai învățătura despre contemplarea Luminii lăuntrice și urmările ei în istoria religioasă a Indiei"
+      ],
+      "puncte": [
+       "Întâiul traducător european al Upanișadelor, Anquetil Duperron, a tradus noțiunea upanișad prin secretum tegendum, „taina ascunsă”, și traducerea e cu totul îndreptățită, de vreme ce înțelepciunea tainică a Upanișadelor e o creație a vizionarilor mistici din acea perioadă.",
+       "Cine stă în fruntea lor: legendarul Yajnavalkya, promotorul propriu-zis al misticii indiene, și Uddalaka Aruni.",
+       "Un amănunt social care contează mult: înțelepciunea mistică upanișadică n-a fost niciodată apanajul exclusiv al sacerdoților, ba mai mult, mirenii au jucat și ei un rol considerabil în creația ei. În dialoguri pot fi întâlniți des prinți, femei și membri ai unor caste inferioare în postură de discipoli și interlocutori; se întâmplă chiar ca un rege să iasă biruitor într-un dialog cu un brahman, și tot așa ca un brahman să fie învățat în școala unui laic.",
+       "Legătura cu ce a fost mai înainte: e vădită legătura dintre Upanișade și speculațiile sacerdotale din Brahmana. Abia în literatura upanișadică mai târzie se vede o desprindere a acestei mistici de temeiul teologiei sacrificiului brahmanic, iar atunci își găsește un temei nou în psihotehnica Yoga și în filosofia Samkhya.",
+       "Strigătul care deschide căutarea, dintr-un text upanișadic cunoscut: un împătimit după eliberare i se adresează maestrului său duhovnicesc: „Salvează-mă, căci mă simt în această lume asemenea unei broaște într-un puț fără apă.”",
+       "Rugăciunea dintr-o Brahmana, rostită pe un ton aproape deznădăjduit: „Condu-mă din neființă la ființă, din întuneric la lumină, din moarte la nemurire.”",
+       "Întrebarea care se pune aici: unde se află adevărata existență, adevărata lumină și viață, undeva aici sau dincolo?",
+       "Răspunsul textelor: calea spre mântuire trece obligatoriu prin noi înșine, prin lăuntrul nostru. Cel ce își desprinde simțirile de la lumea de afară, cel ce își nimicește dorințele, fiind preocupat în exclusivitate de cunoașterea Sinelui duhovnicesc, acela se autoluminează și ajunge să trăiască în extaz experiența unei deplinei unități lăuntrice, adică unitatea dintre sinele individual și Sinele cosmic, experiența mistică a Sinelui nediferențiat, atman-Brahman.",
+       "Metafora sării, la Uddalaka: când gustăm apa în care s-a dizolvat sarea, nu o putem vedea, dar o simțim cu gustul. „De bună seamă... tu nu zărești Ființa de aici, și totuși este chiar aici.” Și: „Lămura aceasta e cea în care Totul își are firea, este Realul, este Sinele. Tu ești acesta.”",
+       "Metafora smochinei, din același dialog: când despici o smochină și apoi despici și semințele dinăuntru, nu mai descoperi nimic. „Lămura aceasta pe care nu o zărești este lămura din care se înalță atât de mare smochinul. Să crezi, dragul meu!” Deși nu putem identifica nimic înăuntrul semințelor, e totuși sigur că smochinii cresc din aceste semințe mărunte; tot așa, chiar dacă nu putem percepe direct Sinele, el se află ascuns în străfundul existenței noastre.",
+       "Cum se citește formula: „Tu ești acesta”, tat tvam asi, unde „tu” înseamnă sinele empiric, individual, care înclină deseori să fie egoist, iar „acesta” vizează Sinele cosmic.",
+       "Ce sugerează metaforele lui Uddalaka: că Sinele cosmic, ca principiu al întregii existențe, trece dincolo de lumea obiectivă, de sfera „numelor și formelor”, nama-rupa, fiind totuși atotcuprinzător, ca sarea. Brahman e la fel de subtil ca sâmburele sâmburelui de fruct; e înăuntrul tuturor ființelor, ca potențialitatea vieții lor în desfășurare.",
+       "Ce dobândește cel care realizează identitatea: cel care realizează că e identic cu Brahman, aham brahma asmi, „Eu sunt Brahman”, acela devine Totul, și nici măcar zeii nu-l pot împiedica, fiindcă el e Sinele lor.",
+       "Ce se întâmplă cu conștiința, după Yajnavalkya: individualitatea dispare prin eliberare, iar pentru orice înțelept eliberat și desăvârșit conștiința își pierde înțelesul după ce „totul a devenit una cu Sinele”.",
+       "Raționamentul din dialogul cu soția sa Maitreyi: „Când pare că există dualitate, atunci unul îl vede pe celălalt, unul îl miroase pe celălalt, unul îl gustă pe celălalt, unul îi vorbește celuilalt, unul îl aude pe celălalt, unul se gândește la celălalt, unul îl pipăie pe celălalt, unul îl cunoaște pe celălalt. Dar când totul a devenit una cu Sinele său, atunci cu ce și pe cine să vadă...? Cu ce să-l cunoască pe cel care cunoaște totul?”",
+       "Cum e descris Sinele în același text: „Despre Sinele acesta se spune numai «Nu, nu», neti, neti: de neapucat, căci nu este apucat; de nenimicit, căci nu este nimicit; fără legături, căci nu se leagă de nimic; de neînlănțuit, căci nu tremură și nu este vătămat. Cu ce oare să-l cunoască pe cunoscător?”",
+       "Ce urmează din asta: atunci când dispare dualitatea pe care se întemeiază conștiința, conștiința însăși încetează să mai lucreze și se intră într-o lume a nediferențierilor, a unitarului. Principiul fundamental nu dispare însă.",
+       "Cum se explică: în viața noastră obișnuită se arată necontenit opoziția de tip dualist dintre subiect și obiect, iar subiectul cunoașterii percepe totdeauna felurite obiecte. Atunci când el, adică omul, devine conștient de Sine, se autopercepe, și toate celelalte devin Sinele său, atunci nu mai percepe niciun obiect, totul se unește cu Sinele. E vorba de un fel de conștiință a inconștientului, o stare a subiectului pur, lipsit de orice obiect.",
+       "Ce se poate spune despre Realitatea ultimă pe această treaptă: cel aflat în extaz mistic o trăiește, și nu poate exclama decât atât, „există”, asti. Dispărând orice distincții de genul eu-tu, subiect-obiect, dispar și orice distincții valorice, fiindcă acestea apar totdeauna în relația eu-tu.",
+       "Cum devine conștiința: nelimitată și infinită, extinsă la dimensiuni cosmice, cosmicizată. „Sinele meu dinlăuntrul inimii este mai mic decât bobul de orez, de orz, de muștar, de mei sau decât sâmburele de mei. Sinele meu dinlăuntrul inimii este mai mare decât pământul, mai mare decât văzduhul, mai mare decât cerul, mai mare decât lumile.”",
+       "Ce se petrece atunci: vacuumul infinit devine pentru mistic o plinătate infinită. El recunoaște în atman întreaga lume, întregul univers, percepe totul ca pe Sinele său și exclamă: „Eu sunt acest Tot.”",
+       "Formulele de identitate prin care se exprimă unirea: „acesta este Acela”, tad etad; „atman este Brahman”; „inima este supremul Brahman”; „eu sunt Brahman”, brahmasmi; „ceea ce tu ești, aceea sunt eu”. Dar cea mai însemnată dintre ele, „marele cuvânt”, mahavakyam, rămâne tat tvam asi, „acesta ești tu însuți”.",
+       "De ce unitatea Sinelui nu se dovedește cu argumente: pentru autorii Upanișadelor ea nu ține într-o măsură prea mare de raționamente, de argumente explicite, fiindcă e mai degrabă un obiect al experienței, al gnozei, al intuiției. Admiri cosmosul și mulțimea de forme vii prin care se exprimă, iar apoi nu-ți rămâne decât să exclami despre acest întreg unitar: „este Unul”; la asta te obligă mai întâi experiența directă, și numai după aceea rațiunea.",
+       "Brahman ca maximum și minimum deodată: e extrem de mare și extrem de mic. „El e mare, divin, cu neputință de imaginat; mai subtil decât ceea ce este subtil; el se află infinit de departe și aici aproape, în trup; el sălășluiește, pentru cei care-l contemplă, aici, în cavitatea inimii.”",
+       "Textul lutului, al aramei și al fierului, prin care Uddalaka arată că toate lucrurile fenomenale nu sunt decât forme de exprimare a Sinelui: „Așa cum printr-un singur bulgăre de lut, dragul meu, se poate cunoaște tot ce e de lut, iar feluritele prefaceri sunt ceva ce atârnă de vorbire, o denumire, și numai «lutul» realitatea, satya; așa cum printr-un singur boț de aramă... și numai «arama» realitatea; așa cum printr-un simplu clește de unghii... și numai «fierul» realitatea, la fel este, dragul meu, și cu acea învățătură.”",
+       "Ce sunt lutul, arama și fierul în acest text: Sinele aflat totdeauna dincolo de lumea fenomenală, Realitatea ultimă, de neidentificat și totodată de identificat prin fenomenele în care se regăsește, non-obiectuală și totodată obiectivizată prin lucrurile prin care se exprimă.",
+       "Metaforele lui Yajnavalkya pentru același lucru, adică pentru identitatea dintre microcosmos și macrocosmos: „Așa cum nimeni nu e în stare să prindă sunetele ieșite dintr-o tobă în care se bate, dar prinzând toba sau pe toboșar, este prins sunetul; așa cum nimeni nu e în stare să prindă sunetele ieșite dintr-o scoică în care se suflă, dar prinzând scoica sau pe suflătorul în scoică, este prins sunetul; așa cum nimeni nu e în stare să prindă sunetele ieșite dintr-o lăută la care se cântă, dar prinzând lăuta sau pe cântărețul din lăută, este prins sunetul.”",
+       "Argumentul etimologic pe care îl face manualul, și care merită ținut minte: noțiunea de „definiție” e incompatibilă cu ceea ce e Absolutul, indiferent dacă acesta are caracter personal sau impersonal, fiindcă a defini înseamnă a mărgini, a limita, a restrânge. Or Absolutul, de orice natură, nu poate fi limitat, definit, pentru că astfel ar fi relativizat, n-ar mai fi Absolut, ar fi coborât la nivelul creaturalului.",
+       "Ce urmează de aici: toate conceptele și ideile definite și circumscrise de cadre intelectuale trebuie privite ca simple semne ajutătoare, care fac aluzie la ceea ce rămâne nedefinibil și de nespus prin nume. Tot ce e tangibil și conceptual, tot ce ține de domeniul formelor materiale, rupa, și al numelor, naman, nu e nimic altceva decât simple reflexe.",
+       "Ce e Absolutul, după Upanișade: o forță primordială, un principiu suprem din care provine totul, ca o manifestare fenomenală pur temporală. Acest principiu universal, unic, dar totodată subzistent la nivelul întregii creații în toate părțile ei, trece dincolo de sferele sensibile și de cele conceptuale, deci el este neti, neti, „nici așa, nici așa”. E ceva „de unde cuvintele se întorc înapoi, împreună cu mintea, fără a-și fi atins ținta”.",
+       "Precizarea de evitat o greșeală: cu toate acestea, nu poate fi vorba aici de nicio dihotomie și de niciun antagonism între real și ireal, între existent și non-existent, de niciun dualism, pentru că Absolutul transcendent și expresiile lui sensibile, concrete și verbal-conceptuale sunt în esență una și aceeași, adică simple definiții.",
+       "Apropierea pe care manualul o face, și care e cea mai prețioasă pentru un teolog: toate acestea amintesc de teoria lui Nicolaus Cusanus, preluată apoi de Wittgenstein, cu privire la coincidentia oppositorum, coincidența contrariilor.",
+       "Ce spune acea teorie: individualul e identic cu universalul, lumea e identică cu Dumnezeu; în Dumnezeu, aceeași Ființă absolută, care în lume se prezintă în forme finite, e cuprinsă infinit. Infinitul e unitatea vie și veșnică a aceluia care în finit apare ca pluralitate extinsă. Dumnezeu e, prin urmare, unitatea tuturor contrariilor, iar ca Realitate absolută, în El toate posibilitățile se realizează și se împacă de la sine; contrariile nu mai sunt două esențe, ci una singură.",
+       "Ce rămâne Absolutul upanișadic: inefabil, de nedescris, de nespus. Nu e altceva decât ceea ce suntem noi înșine, iar conștiința îl cuprinde tocmai în măsura în care conștiința e cunoaștere. Și totuși, când încercăm să-l exprimăm, cuvintele noastre trebuie să se reducă la neti, neti.",
+       "Textul apofatic, din Brihadaranyaka-Upanișad: „Brahmanii spun că nu este nici gros, nici subțire, nici scurt, nici lung... nici umbră, nici beznă, nici aer, nici spațiu, fără atingere, fără gust, fără miros, fără văz, fără auz, fără glas, fără gând..., fără suflu, fără chip, fără măsură, fără lăuntru, fără afară.”",
+       "Afirmația cea mai tare a secțiunii: pentru întâia oară în istoria gândirii universale descoperim aici un Absolut perceput apofatic, negativ. El nu poate fi cunoscut în ființa sa, nu poate fi vizualizat, și se manifestă doar în lăuntrul nostru, în inimă. „La el nu se poate ajunge cu vorba sau cu mintea sau cu ochii. Cum ar putea să fie cunoscut de altul decât de acela care spune că există?”",
+       "Cum trebuie înțeleasă negația: cu toate acestea, neti, neti nu e o simplă negație făcută de dragul negației, ci o afirmație prin negație. Fiindcă negând orice atribut care i s-ar putea da Absolutului, în fapt afirmăm despre acesta că e mai presus decât ele, că le trece, că rămâne dincolo de ele; cu ajutorul afirmației prin negație, realitatea ultimă își poate păstra statutul de Absolut, ieșind din capcana relativizării.",
+       "Textul lui Yajnavalkya care arată aceasta: „Acesta e Sinele tău,... văzătorul nevăzut, auzitorul neauzit, gânditorul negândit, cunoscătorul necunoscut. Nu există alt văzător, nu există alt auzitor, nu există alt gânditor, nu există alt cunoscător în afară de el. Acesta e Sinele tău, rânduitorul lăuntric, antar-yamin, nemuritorul. Orice altceva este durere.”",
+       "Concluzia misticilor din perioada upanișadică: Sinele cosmic, Brahman, poate fi cunoscut direct sub forma Luminii pure, într-o experiență nemijlocită a Luminii supranaturale. Totodată, această Lumină transcosmică e identică cu lumina lăuntrică, percepută de ascet înăuntrul său în timpul exercițiului mistic.",
+       "Textul identității: „Iar lumina din cer care strălucește acolo sus, deasupra fiecăruia, deasupra tuturor, în lumi mai înalte decât cele mai înalte, aceasta este ceea ce este și lumina dinlăuntrul omului.”",
+       "Semnele care însoțesc experiența: o creștere treptată a temperaturii corpului și perceperea unor sunete cu caracter mistic. „Ea se vede atunci când simți căldură la atingerea trupului. Ea se aude atunci când, astupându-ți urechile, auzi parcă un zgomot, foșnetul unui foc care arde. Să se mediteze la ea ca fiind cea văzută și auzită.”",
+       "Ce dovedește asta: că percepția Sinelui ca Lumină nu e o simplă cunoaștere, ci o experiență mult mai adâncă, de tip extatic, care angajează însăși schimbarea existenței, a modului de a fi al ascetului. De aceea rugăciunea: „De la neființă condu-mă la ființă, de la întuneric condu-mă la lumină, tamaso ma jyotir gamaya, de la moarte condu-mă la nemurire.”",
+       "Versurile rigvedice citate în Chandogya-Upanișad despre contemplarea Luminii „ce se aprinde dincolo de cer”: „Desprinsă din întuneric, privind lumina ce se-nalță, privind lucirea ce se-nalță, la zeul între zei, la Soare ajunserăm, lumina înălțată – lumina înălțată.”",
+       "Lumina din inimă: Brihadaranyaka-Upanișad identifică pe atman cu ființa aflată în inima omului, sub chipul unei „lumini în inimă”. „Această ființă senină, ridicându-se din trupul său și atingând cea mai înaltă lumină, apare în forma sa proprie. Ea este atman. Este nemuritorul, cel ce nu se teme, este Brahman.”",
+       "Ce se întâmplă la moarte: sufletul individual urcă spre înălțimi prin razele solare și se apropie de Soare, socotit de autorul upanișadic „poarta lumii”. „Iar când își părăsește trupul, pe razele acelea urcă spre înălțimi; el spune «Om» și se grăbește spre înălțimi. Iute ca gândul, el ajunge la Soare. Într-adevăr, aceasta e poarta lumii, loc de intrare pentru știutori și opreliște pentru neștiutori.”",
+       "Ce este gnoza upanișadică, după Mircea Eliade: o știință de natură transcendentală și iniciatică, pentru faptul că cel inițiat nu a dobândit doar un mod de cunoaștere, ci și un nou mod de existență, mult mai înalt decât cel de dinainte.",
+       "Cum se petrece conștientizarea identității atman-Brahman: spontan, asemenea fulgerului. După cum absolut nimic nu vestește strălucirea orbitoare a fulgerului care sfâșie întunericul des, tot așa aparent nimic nu vestește experiența iluminării ascetului aflat în extaz: momentul aparține unui alt plan de referință, nu există nicio continuitate între timpul care o precede și momentul atemporal în care se realizează.",
+       "Cele trei împrejurări în care ascetul descoperă Lumina lăuntrică: când devine conștient de propriul său Sine, când pătrunde însăși esența propriei sale vieți și a elementelor cosmice, și, în cele din urmă, când moare. În oricare dintre acestea, iluzia, maya, ignoranța, e nimicită.",
+       "Ce se petrece atunci: ascetul e copleșit instantaneu de Lumină, adică contemplă adevărata Ființă; trece dincolo de lumea profană, condiționată, și se regăsește pe un plan absolut, se întoarce la origini, ad originem, în lumea lui atman-Brahman, în lumea Absolutului din care provine. Ajunge într-un alt plan de existență: acela al Ființei pure, al divinului nediferențiat și non-distinct, al cunoașterii supreme și al libertății absolute.",
+       "Cum se încheie experiența, și aici e deosebirea de fond față de mistica ortodoxă: el cunoaște Realitatea ultimă, care trece dincolo de orice atribut, și de aceea e percepută ca o strălucitoare Lumină albă, în care ascetul intră orbit și sfârșește prin a dispărea, topindu-se în ea fără urmă.",
+       "Ce înrâurire a avut mai departe această mistică impersonală: s-a constituit de aici înainte, în întreaga istorie religioasă a Indiei, în temeiul oricărei mistici a eliberării. Inclusiv mistica budistă legată de Nirvana își are originile în ea, iar mistica bhakti, cu un caracter teist, din perioada hinduistă a fost și ea înrâurită de aceasta.",
+       "Ce se mai întemeiază pe ea: celebrele sisteme de metafizică indiană, iar întreaga speculație filosofică și spiritualitatea de mai târziu a Indiei păstrează filoane serioase din gândirea upanișadică a legendarului Yajnavalkya. Chiar și nu mai puțin celebrul Rabindranath Tagore preia multe idei și imbolduri din Upanișade pentru mistica sa sincretistă, care avea să-l consacre în istoria spiritualității universale."
+      ],
+      "extra": [
+       "Sursa: Nicolae Achimescu, India. Religie și filosofie, capitolul II, secțiunile 4.3, 4.3.1, 4.3.2 și 4.3.3, paginile 57–68.",
+       "Aici e locul unde trebuie să fii cel mai atent, fiindcă asemănările cu teologia ortodoxă sunt reale, dar superficiale, iar deosebirea e de fond. Apofatismul e și al Părinților: Sfântul Dionisie Areopagitul spune și el ce nu e Dumnezeu, iar Sfântul Grigorie de Nyssa vorbește de întunericul mai presus de lumină. Lumina lăuntrică e și a Sfântului Simeon Noul Teolog și a Sfântului Grigorie Palama, cu lumina necreată a Taborului, iar locul inimii e locul rugăciunii isihaste. Până și semnele, căldura și sunetele, seamănă cu ce descriu Părinții.",
+       "Deosebirea e însă aceasta, și o poți spune în două propoziții. Absolutul upanișadic e impersonal, iar unirea cu el înseamnă dispariția ascetului, care se topește în Lumină fără urmă; la Palama, Dumnezeu e Treime de Persoane, lumina e energie necreată a Lui, iar omul se îndumnezeiește rămânând el însuși, în comuniune, nu în contopire. Și apoi: acolo mântuirea se dobândește prin cunoaștere, ca ieșire din necunoaștere; la noi, prin har, prin pocăință și prin iubire, ca vindecare a unei relații rupte. Apofatismul nostru nu desființează persoana, ci o apără.",
+       "Observă și amănuntul despre mireni și femei ca interlocutori în dialoguri, cu regele care biruie pe brahman și brahmanul învățat în școala unui laic. E un argument bun dacă ți se cere să arăți că mistica upanișadică nu e o teologie de castă, ci o mișcare mai largă."
+      ],
+      "termeni": [
+       [
+        "secretum tegendum",
+        "„Taina ascunsă”; traducerea lui Anquetil Duperron pentru upanișad."
+       ],
+       [
+        "Yajnavalkya",
+        "Promotorul propriu-zis al misticii indiene, alături de Uddalaka Aruni."
+       ],
+       [
+        "nama-rupa",
+        "Sfera numelor și a formelor, lumea obiectivă dincolo de care trece Sinele."
+       ],
+       [
+        "aham brahma asmi",
+        "„Eu sunt Brahman”; formula identificării."
+       ],
+       [
+        "neti, neti",
+        "„Nici așa, nici așa”; calea apofatică, afirmație prin negație."
+       ],
+       [
+        "mahavakyam",
+        "„Marele cuvânt”, cea mai însemnată formulă: tat tvam asi."
+       ],
+       [
+        "antar-yamin",
+        "„Rânduitorul lăuntric”, nume al Sinelui la Yajnavalkya."
+       ],
+       [
+        "coincidentia oppositorum",
+        "Coincidența contrariilor, teoria lui Nicolaus Cusanus, apropiată aici."
+       ],
+       [
+        "asti",
+        "„Există”; singurul lucru ce se poate spune în extaz despre Realitatea ultimă."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce înseamnă numele upanișad și cine a creat această mistică?",
+        "Întâiul traducător european, Anquetil Duperron, a tradus upanișad prin secretum tegendum, „taina ascunsă”, și traducerea e îndreptățită, fiindcă înțelepciunea lor e o creație a vizionarilor mistici din acea perioadă, în fruntea cărora stau legendarul Yajnavalkya, promotorul propriu-zis al misticii indiene, și Uddalaka Aruni. Dar ea n-a fost niciodată apanajul exclusiv al sacerdoților: în dialoguri apar des prinți, femei și membri ai castelor inferioare, un rege poate birui un brahman, iar un brahman poate fi învățat în școala unui laic. Legătura cu speculațiile din Brahmana e vădită, iar abia mai târziu mistica se desprinde de teologia jertfei și se întemeiază pe Yoga și pe Samkhya."
+       ],
+       [
+        "Cum se arată identitatea atman-Brahman?",
+        "Prin metafore. Uddalaka arată sarea dizolvată în apă, care nu se vede, dar se gustă: nu zărești Ființa de aici, și totuși este chiar aici; și smochina, în a cărei sămânță despicată nu afli nimic, deși din ea crește smochinul, deci Sinele e ascuns în străfundul existenței. Yajnavalkya arată că sunetul tobei, al scoicii sau al lăutei nu se poate prinde în sine, dar se prinde prinzând toba, scoica sau lăuta. Uddalaka mai dă lutul, arama și fierul: feluritele prefaceri atârnă de o denumire, numai materia e realitatea. Formula cea mai însemnată, mahavakyam, rămâne tat tvam asi, unde „tu” e sinele individual, iar „acesta” Sinele cosmic."
+       ],
+       [
+        "Ce este coincidența contrariilor și cum se leagă de neti, neti?",
+        "Brahman e deodată maximum și minimum, mai subtil decât ce e subtil, infinit de departe și aici, în inimă. Fiindcă a defini înseamnă a mărgini, Absolutul nu poate fi definit fără a fi relativizat, deci toate conceptele sunt doar semne ajutătoare. El e neti, neti, ceva de unde cuvintele se întorc înapoi împreună cu mintea, fără a-și fi atins ținta. Nu e totuși dualism, fiindcă Absolutul și expresiile lui sunt în esență una, iar lucrul acesta amintește de coincidentia oppositorum a lui Nicolaus Cusanus, unde individualul e identic cu universalul și Dumnezeu e unitatea tuturor contrariilor. Iar negația nu e făcută de dragul negației, ci e afirmație prin negație: negând atributele, afirmăm că El e mai presus de ele."
+       ],
+       [
+        "Ce este contemplarea Luminii lăuntrice?",
+        "Misticii upanișadici au ajuns la concluzia că Brahman poate fi cunoscut direct ca Lumină pură, iar Lumina transcosmică e identică cu lumina lăuntrică văzută de ascet: lumina din cer, deasupra tuturor, e aceeași cu lumina dinlăuntrul omului. Experiența e însoțită de creșterea temperaturii trupului și de sunete, foșnetul unui foc care arde, deci nu e o simplă cunoaștere, ci o experiență extatică ce schimbă modul de a fi. Atman e ființa din inimă, sub chipul unei lumini în inimă, iar la moarte sufletul urcă pe razele soarelui, poarta lumii, intrare pentru știutori și opreliște pentru neștiutori. Eliade numește gnoza upanișadică o știință transcendentală și iniciatică, fiindcă dă un nou mod de existență, iar iluminarea vine spontan, ca fulgerul."
+       ],
+       [
+        "Ce urmări a avut mistica upanișadică în istoria religioasă a Indiei?",
+        "Această mistică impersonală s-a făcut, de aici înainte, temeiul oricărei mistici a eliberării din întreaga istorie religioasă a Indiei. Mistica budistă legată de Nirvana își are originile în ea, iar mistica bhakti, cu caracter teist, din perioada hinduistă a fost și ea înrâurită de ea. Pe ea se întemeiază și marile sisteme de metafizică indiană, iar întreaga speculație filosofică și spiritualitatea de mai târziu păstrează filoane serioase din gândirea lui Yajnavalkya. Chiar Rabindranath Tagore preia multe idei din Upanișade pentru mistica sa sincretistă."
+       ]
+      ],
+      "test": [
+       [
+        "Noțiunea upanișad a fost tradusă de Anquetil Duperron prin:",
+        [
+         "„cunoaștere sacră”",
+         "secretum tegendum, taina ascunsă",
+         "„cale a eliberării”"
+        ],
+        1
+       ],
+       [
+        "Neti, neti înseamnă:",
+        [
+         "„da, da”",
+         "„nici așa, nici așa”",
+         "„tu ești acesta”"
+        ],
+        1
+       ],
+       [
+        "Marele cuvânt, mahavakyam, este:",
+        [
+         "aham brahma asmi",
+         "tat tvam asi",
+         "neti, neti"
+        ],
+        1
+       ],
+       [
+        "Coincidentia oppositorum este teoria lui:",
+        [
+         "Nicolaus Cusanus",
+         "Yajnavalkya",
+         "Mircea Eliade"
+        ],
+        0
+       ],
+       [
+        "Iluminarea ascetului se petrece, după texte:",
+        [
+         "treptat, în ani",
+         "spontan, asemenea fulgerului",
+         "numai la moarte"
+        ],
+        1
+       ],
+       [
+        "La capătul experienței, ascetul:",
+        [
+         "rămâne el însuși, în comuniune",
+         "se topește în Lumină fără urmă",
+         "se întoarce la jertfă"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "26. Cultul vedic: locurile de cult, jertfa și sacerdoțiul",
+      "intro": "În perioada vedică nu existau temple, iar altarul ținea locul templului. Modulul arată cum se construia și ce însemna locul de jertfă, apoi ce era jertfa însăși, un mecanism care lucrează automat și de care atârnă nu doar norocul omului, ci mersul lumii: „Soarele n-ar putea răsări, dacă preotul n-ar aduce sacrificiul.”",
+      "retine": "De fiecare dată când se înalță un nou altar al focului, nu se recreează doar lumea, ci se „clădește Anul”, adică timpul e recreat, regenerat. Iar funcția principală a jertfei nu era alta decât aceea de a pune din nou laolaltă, samdha, ceea ce fusese despărțit la începuturi: prin jertfă se reunifică membrele dislocate ale lui Prajapati, iar sacrificantul se „adună” totodată pe sine însuși.",
+      "ob": [
+       "să arăți cum era așezat și consacrat locul de jertfă, cu vihara, vedi și yupa",
+       "să explici dublul simbolism al altarului, ca facere a lumii și ca integrare a timpului",
+       "să prezinți relația do ut des și caracterul automat al jertfei în literatura brahmanică",
+       "să descrii desfășurarea jertfei și cele patru categorii de preoți"
+      ],
+      "puncte": [
+       "În perioada vedică indienii nu aveau temple. Cultul particular se săvârșea în jurul vetrei, socotită altarul casei.",
+       "Pentru jertfele publice legate de sărbători se alegea un loc anume, așezat undeva în apropierea casei sacrificantului, care nu trebuia să fie obligatoriu de fiecare dată același. Acolo se hotărnicea un spațiu sau o ridicătură de pământ, în formă pătrată, pe care se presăra iarbă verde; era locul unde, se credea, vor sta zeii ca să-și ia jertfele aduse. Pe stratul de iarbă se zidea un altar de cărămizi, iar după aducerea jertfei iarba era arsă.",
+       "Ce trebuia făcut mai înainte: locul trebuia consacrat prin rituri speciale, cel mai însemnat fiind cel al așezării focurilor sacre. Acele rituri urmăreau facerea unui foc în care ardeau exclusiv elemente socotite curate, închinate zeului focului, Agni.",
+       "Cum se aprindea focul și de ce: prin frecare, simbol al începutului și al noului, în credința că astfel vor fi depărtate absolut toate spiritele rele, toți demonii. Focul avea darul de a-i alunga pe demoni, fiindcă se identifica cu însuși zeul Agni; iar focul jertfei împărtășea același dar locului de jertfă, consacrându-l.",
+       "Vihara: așezământul consacrat, în formă pătrată, de dimensiuni destul de mari.",
+       "Vedi: înlăuntrul acelui spațiu se afla un altul mai bine însemnat, cu un caracter la fel de sacru, care corespundea altarului propriu-zis și ținea o poziție mai centrală decât focurile de jertfă, fiindcă acele focuri, spre deosebire de alte religii, nu erau așezate pe altar, ci în jurul lui.",
+       "Cum se contura: spațiul pe care se ridica altarul era desenat pe pământ cu ajutorul unei lopeți sau al unei săbii făcute dintr-un lemn cu proprietăți magice; astfel locul era curățit și consacrat.",
+       "Yupa, stâlpul de care urma să fie legată victima: cea mai însemnată dintre uneltele depuse acolo. Textele brahmanice arată că acest stâlp era unul dintre punctele de convergență și de concentrare a tuturor forțelor religioase aflate în joc în timpul jertfei, iar prin poziția lui verticală amintește felul în care zeii au urcat la cer.",
+       "Întâiul simbolism al consacrării spațiului, altarul ca facere a lumii: apa în care s-a diluat argila e asimilată cu apa primordială, argila pusă la temelia altarului cu Pământul, pereții laterali cu atmosfera și așa mai departe.",
+       "Al doilea simbolism, altarul ca integrare a timpului: zidirea altarului e totodată o materializare a timpului în însuși corpul altarului. Textul spune că „Anul este altarul focului”, iar cele 360 de cărămizi de împrejmuire simbolizează cele 360 de nopți ale anului, iar cele 360 de cărămizi yajusmati cele 360 de zile.",
+       "Ce urmează de aici: de fiecare dată când se înalță un nou altar al focului nu se recreează doar lumea, ci se „clădește Anul”, în sensul că timpul e recreat, regenerat. Și, de vreme ce Anul e asimilat zeului cosmic Prajapati, ridicarea oricărui nou altar presupune simbolic învierea lui Prajapati și reconsacrarea întregii creații.",
+       "De ce timp e vorba: nu de timpul profan, de simpla durată temporală, ci de timpul liturgic, consacrat, așa cum îl întâlnim în mai toate credințele religioase ale lumii. Înălțarea altarului focului în vedism urmărește sacralizarea lumii, în sensul integrării ei în adevăratul timp, timpul sacru.",
+       "Observația lui Eliade: aici altarul vedic ține locul templului. Întâiul care a arătat apropierea etimologică dintre templum, templu, și tempus, timp, a fost Hermann Usener, care a tâlcuit cei doi termeni cu ajutorul noțiunii de „intersectare”; cercetările de mai târziu au confirmat că templum privește aspectul spațial, iar tempus aspectul temporal al mișcării orizontului în spațiu și timp.",
+       "Ce înseamnă toate acestea, tot după Eliade: pentru orice om religios din culturile arhaice lumea se reînnoiește în fiecare an, la fiecare început de an e reconsacrată și își regăsește sfințenia originară, dobândită prin creație. „Anul”, așa cum apare și în lumea vedică, era asemenea unui cerc închis: avea un început și un sfârșit, dar și putința de a renaște ca An Nou, iar fiecare An Nou presupunea intrarea într-un timp nou, curat, consacrat, liturgic, adică într-un timp nefolosit, neuzat, nedemonizat.",
+       "Yajna, jertfa, e actul ritualic central al religiei vedice. Se aduceau jertfe ca să se dobândească de la zei bunuri materiale, urmași, sănătate și o viață cât mai lungă; aducând daruri zeilor, oamenii așteptau de la ei o răsplată.",
+       "Ce fel de relație e aceasta: ca și în Mesopotamia antică, relația dintre arienii vedici și zei era una de tipul do ut des, „dau ca să-mi dai”, o relație pur contractuală și chiar egoistă. Cu înrâurirea și puterea lor mare, zeii îi pot face omului anumite servicii, fiindcă demonii îl amenință totdeauna cu tot felul de boli și suferințe, iar omul îi poate și el constrânge pe zei prin jertfe.",
+       "Ce fel de jertfe existau și ce fel nu: se aduceau și jertfe de ispășire, dar în întreaga literatură vedică nu se găsește niciun fel de jertfă de mulțumire.",
+       "Rostul mai adânc al jertfei: orice jertfă nu urmărea neapărat doar împlinirea unor dorințe personale ale celui care o aducea; sacrificiul era mai degrabă trebuincios ca să se păstreze ordinea cosmică.",
+       "Cum se potriveau jertfele: totdeauna în bună rânduială cu mersul lucrurilor, cu evoluția cosmică, ciclic și nu liniar; totul era ritmat, etapizat. Acest atribut face obiectul unei analize adânci în literatura brahmanică, dar același lucru se vede și în Rigveda, unde jertfa e mult mai mult decât o simplă ofrandă adusă zeilor pentru favoruri personale.",
+       "Ce devine jertfa în literatura brahmanică: un mecanism ritualic deosebit de complex, care, atunci când e săvârșit cum trebuie, lucrează absolut automat.",
+       "Consecința uimitoare: zeii cărora le sunt închinate jertfele sunt puși efectiv în umbră de aceste jertfe; ei sunt siliți să preia jertfele aduse, iar puterea și nemurirea lor se datorează exclusiv jertfei pe care o primesc. E vorba de o forță magică de care atârnă cursul regulat al naturii. Textul spune: „Soarele n-ar putea răsări, dacă preotul n-ar aduce sacrificiul.”",
+       "De ce preoții se străduiau să înțeleagă toate înțelesurile ritualului: fiindcă de vreme ce jertfa juca un rol atât de însemnat, trebuia priceput sub toate aspectele lui.",
+       "Pilda cea mai lămuritoare din literatura brahmanică: ploaia e pricinuită de vânt; ea, la rândul ei, face să crească plantele; tot așa vacile dau lapte, fiindcă mănâncă plante și beau apă; de aceea zeul Vayu, vântul, e cel care produce laptele, și din același motiv lui i se aduce ca jertfă lapte.",
+       "Corespondențele pe care le căutau preoții: iarba plantată pe altarul jertfei simbolizează lumea, iar cele cinci părți ale melodiei cântate în timpul jertfei sunt identificate cu cele cinci anotimpuri ale anului, primăvara, vara, anotimpul ploios, toamna și iarna.",
+       "Unde era valabil tot acest mecanism: doar la marile jertfe publice, când slujeau sacerdoți anume rânduiți, cu atribuții foarte restrictive. Cursul naturii, evoluția ei în anul respectiv, atârna de-a dreptul de felul în care ei se achitau de funcțiile lor ritualice; cea mai mică greșeală putea avea urmări catastrofale, până la eclipse de soare sau la succesiunea neregulată a lunilor anului.",
+       "Desfășurarea jertfei, întâia parte: după ce era îmbăiată, victima era adusă în spațiul consacrat, făcându-se diferite libații. Era totodată implorată să se liniștească, și era invocat zeul ocrotitor al animalelor, ca să i se ceară încuviințarea pentru jertfirea victimei.",
+       "Ce arată epitetele de laudă adresate victimei înainte de jertfă: caracterul sacru al acesteia; era socotită un lucru excepțional, o proprietate a zeilor.",
+       "Legarea de stâlp: în clipa aceea brahmanul nu mai avea dreptul să o atingă cu mâinile, iar însuși sacrificantul se ferea să se mai apropie de ea, din pricina caracterului absolut sacru al victimei. Cel ce urma să facă jertfirea avea nevoie de rostirea unei formule speciale de către un preot.",
+       "Ce urmează: sufocării victimei urmează un rit special de curățire a ei, iar după aceea tranșarea. Sângele scurs după întâia lovitură de cuțit e destinat demonilor.",
+       "Partea cea mai însemnată, dată zeului: vapa, partea de deasupra a peritoneului. Grăsimea, fiertura și spuma ridicată la suprafață în oala în care se gătește sunt destinate zeului sau cuplului de zei cărora se adresează jertfa, și toate acestea se jertfesc în foc.",
+       "Ce înseamnă arderea: ceea ce se nimicește astfel prin ardere reprezintă formal încă o dată victima în întregul ei. Mai departe, alte părți ale victimei erau împărțite preoților care luau parte la jertfă.",
+       "Ce devine jertfa începând cu perioada brahmanică, oricare i-ar fi fost rostul în protoistoria indo-ariană: principalul mijloc de restabilire a unității primordiale. Prin jertfă are loc reunificarea membrelor dislocate ale lui Prajapati, adică se reconstituie Ființa divină primordială, adusă jertfă la începutul creației, ca din trupul ei să apară lumea.",
+       "Funcția principală a jertfei: aceea de a pune din nou laolaltă, samdha, ceea ce fusese despărțit la începuturi.",
+       "Partea care îl privește pe om: reconstituirea simbolică a lui Prajapati presupune și un proces de reintegrare în persoana sacrificantului. Reunind ritualic membrele lui Prajapati, sacrificantul se „adună”, samharati, pe sine însuși, restabilind unitatea adevăratului său Sine.",
+       "Ce se vede de aici despre spiritul indian: privit ca mijloc de reunificare, sacrificiul brahmanic arată năzuința necontenită a spiritului indian spre trecerea dincolo de contrarii, spre împăcarea lor și spre ridicarea la nivelul unei realități totale.",
+       "Ce explică lucrul acesta, după Eliade: de ce indienii au refuzat totdeauna să dea vreo valoare istoriei și de ce India tradițională n-a avut o conștiință istorică. În viziunea lor, ceea ce se înțelege de obicei prin istoria universală, în raport cu realitatea totală, nu e decât un moment particular al unei drame cosmice grandioase.",
+       "Cine putea aduce jertfele: în general fiecare părinte de familie putea aduce el însuși jertfele zilnice, sau putea chema un preot să facă lucrul acesta în locul său. Jertfele publice însă nu puteau fi aduse decât de sacerdoți specializați.",
+       "Daksina, onorariul: preoții luau victima de la cei care o dădeau spre jertfire, iar aceia le dădeau în schimb un onorariu pentru osteneală, alcătuit din haine, vaci sau aur. Existau prescripții foarte exacte privind valoarea onorariului, după felul jertfei și după rangul fiecărui preot.",
+       "Cele patru categorii principale de preoți din literatura sacră vedică și postvedică, întâia: hotar, care avea sarcina să invoce zeii prin recitarea unor imnuri din Rigveda.",
+       "A doua: udgatar, care avea misiunea să cânte imnuri speciale din Samaveda pentru pregătirea jertfei.",
+       "A treia: adhvaryu, cel care se ocupa de partea practică a aducerii jertfei și cel care murmura diferite formule din Yajurveda.",
+       "A patra, răspunzătorul general: brahmanul. Avea datoria de a priveghea toate amănuntele legate de jertfă și de a îndrepta orice abatere.",
+       "Cum îndrepta: dacă apăreau greșeli legate de execuția victimei sau de intonarea imnurilor, el trebuia să intervină îndreptând abaterile prin rostirea unor formule magice speciale din Atharvaveda, fiindcă altfel jertfa risca să nu-și atingă scopul.",
+       "De ce lua jumătate din onorariu: tocmai de aceea brahmanul primea jumătate din onorariul plătit de cel care oferea jertfa, întrucât răspunderea sa era mult mai mare decât cea a celorlalți preoți."
+      ],
+      "extra": [
+       "Sursa: Nicolae Achimescu, India. Religie și filosofie, capitolul II, secțiunile 5.1 și 5.2, Locuri de cult și Sacrificiile și sacerdoțiul, paginile 68–75.",
+       "Punctul în care comparația cu Liturghia e cea mai lămuritoare, și cel mai primejdios de confundat: și aici jertfa face timpul sacru, și aici se zidește un altar, și aici jertfa reface o unitate ruptă. Dar jertfa vedică lucrează automat și magic, iar zeii înșiși atârnă de ea, până acolo că fără jertfa preotului soarele n-ar putea răsări. În Liturghie nu Dumnezeu atârnă de jertfă, ci noi: Hristos e Cel ce aduce și Cel ce Se aduce, Cel ce primește și Cel ce Se împarte, iar lucrarea nu e automată, ci a Duhului Sfânt, chemat prin rugăciune.",
+       "Amănuntul că în toată literatura vedică nu există nicio jertfă de mulțumire e unul dintre cele mai bune lucruri de spus la examen. Arată limpede că raportul e contractual, do ut des, și nu euharistic, de la euharistia, mulțumire."
+      ],
+      "termeni": [
+       [
+        "vihara",
+        "Așezământul consacrat, în formă pătrată, locul de jertfă."
+       ],
+       [
+        "vedi",
+        "Altarul propriu-zis, însemnat înlăuntrul viharei, cu focurile în jurul lui."
+       ],
+       [
+        "yupa",
+        "Stâlpul de care se lega victima; prin verticalitate amintește urcarea zeilor la cer."
+       ],
+       [
+        "do ut des",
+        "„Dau ca să-mi dai”; relația contractuală cu zeii."
+       ],
+       [
+        "yajna",
+        "Jertfa, actul ritualic central al religiei vedice."
+       ],
+       [
+        "vapa",
+        "Partea de deasupra a peritoneului, cea mai însemnată parte dată zeului."
+       ],
+       [
+        "samdha",
+        "A pune din nou laolaltă; funcția principală a jertfei."
+       ],
+       [
+        "samharati",
+        "A se „aduna” pe sine; ce face sacrificantul reunind membrele lui Prajapati."
+       ],
+       [
+        "daksina",
+        "Onorariul dat preoților, în haine, vaci sau aur."
+       ],
+       [
+        "hotar, udgatar, adhvaryu, brahman",
+        "Cele patru categorii de preoți: cel ce recită din Rigveda, cel ce cântă din Samaveda, cel ce lucrează practic cu formule din Yajurveda, și răspunzătorul general."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Cum era așezat și consacrat locul de cult vedic?",
+        "Nu existau temple: cultul particular se făcea la vatră, socotită altarul casei, iar pentru jertfele publice se alegea un loc lângă casa sacrificantului, nu obligatoriu același de fiecare dată, unde se hotărnicea o ridicătură pătrată presărată cu iarbă verde, pe care se zidea un altar de cărămizi; după jertfă iarba era arsă. Locul se consacra prin rituri, cel mai însemnat fiind așezarea focurilor sacre, aprinse prin frecare, ca să fie alungați demonii, fiindcă focul se identifică cu Agni. Așezământul pătrat se numea vihara, iar înlăuntrul lui era vedi, altarul propriu-zis, cu focurile în jurul lui, nu pe el; spațiul se contura cu o lopată sau o sabie de lemn cu proprietăți magice, iar acolo se punea yupa, stâlpul victimei."
+       ],
+       [
+        "Care este dublul simbolism al altarului?",
+        "Pe de o parte, zidirea lui e înțeleasă ca o facere a lumii: apa în care s-a diluat argila e apa primordială, argila de la temelie e Pământul, pereții laterali atmosfera. Pe de alta, e o integrare a timpului în corpul altarului: Anul este altarul focului, iar cele 360 de cărămizi de împrejmuire sunt nopțile anului și cele 360 de cărămizi yajusmati zilele lui. De aici: la fiecare altar nou nu se recreează doar lumea, ci se clădește Anul, deci timpul e regenerat, iar fiindcă Anul e Prajapati, orice altar nou înseamnă simbolic învierea lui și reconsacrarea creației. Eliade adaugă că altarul vedic ține locul templului și amintește apropierea lui Usener între templum și tempus."
+       ],
+       [
+        "Ce este jertfa vedică și de ce lucrează automat?",
+        "Yajna e actul ritualic central, prin care se cereau zeilor bunuri, urmași, sănătate, viață lungă, într-o relație de tip do ut des, contractuală și chiar egoistă: zeii pot face servicii omului, iar omul îi poate constrânge prin jertfe. Existau și jertfe de ispășire, dar nicio jertfă de mulțumire. Rostul mai adânc era păstrarea ordinii cosmice, iar jertfele urmau ciclic mersul cosmic. În literatura brahmanică jertfa devine un mecanism care, bine săvârșit, lucrează absolut automat: zeii sunt puși în umbră de el, sunt siliți să primească jertfele, iar puterea și nemurirea lor atârnă exclusiv de ele. De aceea: soarele n-ar putea răsări, dacă preotul n-ar aduce sacrificiul."
+       ],
+       [
+        "Cum se desfășura jertfa și cine o săvârșea?",
+        "Victima era îmbăiată, adusă în spațiul consacrat cu libații, implorată să se liniștească, iar zeul ocrotitor al animalelor era rugat să-și dea încuviințarea; epitetele de laudă arătau că era socotită proprietate a zeilor. Legată de stâlp, nu mai putea fi atinsă cu mâinile, iar jertfirea cerea o formulă rostită de preot. După sufocare urma un rit de curățire, apoi tranșarea; sângele de la întâia lovitură era al demonilor, iar vapa, grăsimea, fiertura și spuma mergeau în foc pentru zeu. Jertfele zilnice le putea aduce capul familiei, dar cele publice numai sacerdoți specializați, plătiți cu daksina: hotar recita din Rigveda, udgatar cânta din Samaveda, adhvaryu lucra practic cu formule din Yajurveda, iar brahmanul priveghea totul și îndrepta greșelile cu formule din Atharvaveda, luând de aceea jumătate din onorariu."
+       ],
+       [
+        "Ce înseamnă jertfa ca mijloc de restabilire a unității?",
+        "Din perioada brahmanică, jertfa devine principalul mijloc de restabilire a unității primordiale: prin ea se reunifică membrele dislocate ale lui Prajapati, adică se reconstituie Ființa divină jertfită la începutul creației, din trupul căreia a apărut lumea. Funcția ei principală e aceea de a pune din nou laolaltă, samdha, ce fusese despărțit la începuturi. Totodată sacrificantul se adună, samharati, pe sine însuși, restabilind unitatea Sinelui său. Eliade vede aici năzuința spiritului indian de a trece dincolo de contrarii, și tot de aici explică de ce India tradițională n-a avut conștiință istorică: istoria universală nu e, față de realitatea totală, decât un moment al unei drame cosmice."
+       ]
+      ],
+      "test": [
+       [
+        "În perioada vedică, altarul casei era:",
+        [
+         "templul",
+         "vatra",
+         "stâlpul yupa"
+        ],
+        1
+       ],
+       [
+        "Vedi este:",
+        [
+         "așezământul pătrat",
+         "altarul propriu-zis",
+         "onorariul preoților"
+        ],
+        1
+       ],
+       [
+        "„Anul este altarul focului”, cu cele 360 de cărămizi care simbolizează:",
+        [
+         "zeii",
+         "nopțile și zilele anului",
+         "castele"
+        ],
+        1
+       ],
+       [
+        "În toată literatura vedică lipsesc jertfele:",
+        [
+         "de ispășire",
+         "de mulțumire",
+         "publice"
+        ],
+        1
+       ],
+       [
+        "Preotul care priveghea totul și îndrepta greșelile era:",
+        [
+         "hotar",
+         "adhvaryu",
+         "brahmanul"
+        ],
+        2
+       ],
+       [
+        "Funcția principală a jertfei brahmanice era:",
+        [
+         "hrănirea zeilor",
+         "a pune din nou laolaltă ce fusese despărțit",
+         "iertarea păcatelor"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "27. Riturile vedice: domestice și solemne",
+      "intro": "De la ofranda de orez pe care capul familiei o aruncă în focul din vatră, dimineața și seara, până la sacrificiul calului, numit „regele riturilor”, care ținea un an și la care lua parte toată curtea regelui. Modulul adună cele două mari categorii de rituri și le dă pe fiecare cu desfășurarea ei.",
+      "retine": "Riturile domestice, grihya, își au autoritatea în tradiție, smriti, „memorial”, iar cele solemne, srauta, în revelația directă, sruti, „auditivă”. Iar ritul cel mai însemnat pentru un copil din castele superioare e upanayana, inițierea la un guru, asimilată unei a doua nașteri, de unde numele dvija, „cel de două ori născut”.",
+      "ob": [
+       "să dai cele două categorii de rituri și temeiul autorității fiecăreia",
+       "să prezinți cele cinci mari jertfe zilnice și samskara, consacrările care însoțesc viața omului",
+       "să descrii upanayana și ritualul nunții",
+       "să prezinți riturile solemne: agnihotra, soma, agnicayana, diksa, rajasuya, asvamedha și purusamedha"
+      ],
+      "puncte": [
+       "Împărțirea de temelie: riturile pot fi împărțite în două mari categorii, domestice, grihya, și solemne, srauta. Primele își au autoritatea în tradiție, smriti, adică „memorial”, iar cele solemne în revelația directă, „auditivă”, sruti.",
+       "Ce sunt riturile domestice: numite și particulare, săvârșite acasă, sunt ceremonii cultuale care au loc zilnic sau la anumite date hotărâte din an. Așa cum sunt prescrise în Grihya-Sutra, nu par prea complicate față de cele solemne.",
+       "Ce foc se folosește: exclusiv focul din vatră, ca foc de jertfă. De regulă, asemenea rituri sunt săvârșite de însuși părintele familiei, dar el poate chema un preot să slujească, mai ales la ceremoniile mai deosebite.",
+       "Ofranda zilnică: dimineața și seara, stăpânul casei aduce ca ofrandă orez, orz, lapte acru sau secară măcinată pentru zeii Agni și Prajapati, iar după alte izvoare pentru Surya și Prajapati dimineața și pentru Agni și Prajapati seara.",
+       "Cele cinci „mari jertfe”, mahayajna, aduse de asemenea zilnic, dimineața și seara. Întâia, devayajna: se aruncă hrană ca ofrandă pentru zei în foc.",
+       "A doua: se depune hrană în anumite locuri curățite din lăuntrul și din afara casei, pentru zei și demoni. A treia: se aruncă hrană spre sud, ca ofrandă adusă strămoșilor.",
+       "A patra, brahmayajna: studierea Vedelor de către capul familiei, socotită de asemenea o „mare jertfă”. A cincea, manushyayajna, „ofranda pentru oameni”: găzduirea oaspeților.",
+       "Samskara, consacrările sau „sacramentele”: o serie de rituri care îl însoțesc pe om de la naștere până la moarte, mai precis din clipa concepției embrionare până la moarte.",
+       "Ce se face în timpul sarcinii: diferite ceremonii menite să ocrotească pe viitoarea mamă și pe fătul pe care îl va naște. Nașterea însăși și perioada de după ea dau și ele prilejul unor ritualuri speciale.",
+       "Jatakarman, ceremoniile nașterii: se săvârșesc în folosul copilului născut. De pildă, tatăl îi face respirație artificială noului-născut, ca să-i asigure o viață lungă, sau îi murmură la ureche formule sacre, ca să-i stimuleze rațiunea.",
+       "Namakarana, „punerea numelui”, ritualul din urmă al celor legate de naștere: copilul primește două nume, unul oficial și altul secret, pe care îl știu doar părinții. Numele secret îl va ocroti pe copil dacă vreo lucrare magică îl va viza.",
+       "Upanayana, ritul cel mai însemnat pentru copiii din castele superioare: cel legat de clipa în care sunt luați de un brahman ca să fie învățați din punct de vedere religios.",
+       "Cum se petrece: după petreceri în familie, tânărul e dus de tatăl său la un profesor, guru, și urmează anumite ceremonii; între altele, discipolul se leagă să ducă viață sfântă, închinată studiului și castității, brahmacarya, rugându-l pe profesor să-l primească în rândul celorlalți discipoli. După ce primește încuviințarea, va purta numele de brahmacarin.",
+       "De ce se numește a doua naștere: ritualul inițiatic e asimilat unei nașteri, de aceea băieții din castele superioare, dar mai ales din cea a brahmanilor, sunt numiți deseori dvija, „cel de două ori născut”.",
+       "Că e o naștere duhovnicească o întărește și literatura sacră de mai târziu: după Manava-Dharma-Șastra, „Cartea Legii lui Manu”, cel care îl inițiază pe noul novice în cunoașterea Vedelor, adică brahmanul, e socotit tată și mamă; iar între părinte și brahman, al doilea era adevăratul tată, fiindcă adevărata naștere, nașterea întru nemurire, avea loc abia acum.",
+       "Cât de pan-indiană e această concepție: ea e reluată mai târziu de budism, unde cel ce se inițiază își lasă numele de familie și devine un „fiu al lui Buddha”, sakya-putto, fiindcă „s-a născut între sfinți”. Kassapa spune despre el însuși: „Fiul natural al Celui Binecuvântat, născut din gura sa, născut din dhamma, modelat de dhamma.”",
+       "Vârstele inițierii: pentru un copil din casta brahmanilor la 8 ani, pentru unul din casta războinicilor, kshatriya, la 11 ani, iar pentru unul din casta negustorilor, vaisya, la 12 ani.",
+       "Ce trebuie să facă discipolul: înainte de orice să studieze Vedele și să cunoască înțelesul și tehnica ritualurilor. Pe tot parcursul studiului trebuie să trăiască în castitate, să nu vadă nicio femeie goală, să nu se îmbăieze și să nu mănânce nimic condimentat sau sărat.",
+       "Cât ține: nu există date precise privind durata studiului, dar oricum e vorba de o perioadă îndelungată.",
+       "Snataka, „cel care s-a îmbăiat”: discipolul își încheie studiul prin ceremonii speciale, între care o baie rituală, de unde numele. După aceasta, cel devenit matur și înțelept se întoarce acasă, urmând să-și întemeieze familie.",
+       "Ritualul nunții, întâia parte: are loc în casa miresei. Mai înainte, mireasa se îmbăiază în apă parfumată și își pune o năframă roșie, ca simbol al fertilității. După ce s-a îmbăiat și a împlinit anumite ceremonii, mirele e dus de un grup de tinere la casa miresei; el îi oferă miresei o rochie și o împodobește, iar rudele o încing cu un cordon de lână roșie, având trei amulete purtătoare de noroc.",
+       "Ce urmează: se aduce o jertfă și se săvârșesc diferite acte rituale pentru norocul tinerilor. Între altele, mirele sau preotul trebuie să înconjoare cu mireasa focul de jertfă, apoi s-o lase să se așeze pe o piatră.",
+       "Cei șapte pași: însoțită de mire, mireasa va face șapte pași spre nord-est, iar la fiecare pas se rostea o formulă magică; în timpul ritualului se arunca apă pe capetele mirilor. Luându-se de mână, mirii erau duși în noua lor casă, unde era adus și focul nupțial.",
+       "Primele trei nopți: soții trebuiau să trăiască în castitate, noaptea trebuiau să doarmă întinși pe pământ și nu aveau voie să aibă asupra lor alimente sărate sau condimentate.",
+       "Îndatorirea cea mai însemnată a soțului ca cap de familie: aceea de a întreține focul nupțial. Acesta e de acum focul din vatra casei, locul unde se aduceau jertfele zilnice.",
+       "Ce e caracteristic pentru riturile solemne: mai întâi, cele trei focuri de jertfă sacre, așezate pe locul de jertfă după prescripții foarte exacte. Erau săvârșite de unul sau mai mulți preoți, cu competențe bine hotărnicite.",
+       "Pentru cine erau: firește, doar pentru oamenii bogați, fiindcă la asemenea ocazii era nevoie de onorarii foarte mari pentru preoți, de neatins pentru oamenii de rând. Multe dintre ele cereau pregătiri îndelungate: stăpânul victimelor trebuia deseori să postească și să treacă printr-o perioadă de abstinență sexuală, iar în multe cazuri el și soția lui erau supuși unor rituri de curățire și consacrare.",
+       "Agnihotra: rit zilnic, închinat jertfei focului, la care dimineața și seara se aducea lapte ca jertfă zeului Agni. Era adus de un singur preot, adhvaryu, și era deosebit de simplu față de riturile solemne periodice.",
+       "Jertfele din zilele cu lună nouă și lună plină: se întind pe două zile și sunt conduse de doi preoți. În ziua întâi se fac pregătirile: cel ce aduce jertfa trebuie să se ferească de orice fel de carne, să ocolească orice act sexual, să-și radă părul capului și barba și să nu mintă.",
+       "În ziua următoare: pregătirile se continuă îndată după agnihotra. Se sfințesc vasele, se săvârșesc rituri pentru depărtarea demonilor, se coc prăjiturile de ofrandă, se înalță altarul, vedi, se sfințește lemnul și iarba ce vor fi mistuite de foc, se așază prăjiturile pe altar. Apoi, după aprinderea focului, zeii sunt chemați să șadă pe altar, li se aduc ca jertfă unt și prăjituri, iar cei de față primesc și ei partea lor.",
+       "Soma, cel mai însemnat dintre ritualurile vedice: cel al băuturii sacre. Jertfa cerea pregătiri și ceremonii dinainte deosebite și era foarte complicată; literatura vedică spune că la ea luau parte 16 preoți.",
+       "Cum se făcea băutura: din planta cu același nume, soma, o plantă de culoare galbenă, prin tescuirea ei cu ajutorul unor pietre. Sucul era strecurat într-un vas de lemn, unde se adăuga apă și lapte, iar uneori lapte acru și orez.",
+       "Despre puterea băuturii: se spune că ar fi fost foarte alcoolică, dar fiindcă era făcută și băută în aceeași zi, fermentația fiind foarte scurtă, e de presupus că procentul de alcool nu era așa de mare. Tocmai de aceea e foarte probabil ca sucul să fi cuprins vreo substanță otrăvitoare, care să fi adus o stare de surescitare, de halucinație.",
+       "Ce făcea băutura, după texte: dădea putere zeilor în lupta lor împotriva demonilor, dar și oamenilor care luau parte la rit, aducându-le o stare de extaz. Prin băutul ei se restabilea legătura între zei și oameni, iar aceștia se împărtășeau din binefacerile nemuririi, amrita. Rigveda: „Am băut acum soma, am devenit nemuritori; am fost iluminați, i-am găsit pe zei.”",
+       "Agnistoma, întâiul dintre riturile legate de soma: avea loc în fiecare primăvară și era cunoscut și ca ekaha, „durata unei zile”, fiindcă ritualul, tescuirea plantei inclusă, se desfășura într-o singură zi; existau însă ceremonii premergătoare de mai multe zile. Cu acest prilej se jertfeau nu mai puțin de trei animale.",
+       "Agnicayana, „stivuirea cărămizilor pentru altarul focului”, rit asociat jertfei soma și de fapt facultativ: după textele vedice, cum arată Eliade, se jertfeau cinci victime, între care și un bărbat, iar capetele lor erau apoi încastrate în primul rând de cărămizi. Pregătirile țineau un an întreg.",
+       "Cum arăta altarul: ridicat din 10.800 de cărămizi zidite pe cinci rânduri, căpăta forma unei păsări, simbolizând urcarea mistică a sacrificantului la cer. După cercetătorii avizați, jertfirea unui bărbat reactualiza autosacrificiul lui Prajapati, iar zidirea altarului simboliza recrearea lumii, înnoirea actului cosmogonic.",
+       "Diksa, ritul inițiatic la care trebuia supus oricine se pregătea pentru jertfa soma: avea rostul de a-l întoarce pe acela ad originem, la stadiul fetal. După Atharvaveda, novicele e asimilat celui pe cale de a renaște, ca să devină destoinic să facă jertfa soma.",
+       "Ce presupune: o sfințire dinainte a sacrificatorului, în sensul unui regressus ad uterum; prin acest rit premergător, sacerdoții îl prefac din nou în embrion pe cel pe care îl inițiază.",
+       "Ce urmează, după Maitrayani-Samhita: inițiatul părăsește după aceea lumea aceasta și „se naște în lumea zeilor”, întrucât adevărata lui naștere se face prin jertfă. E vorba de nașterea lui duhovnicească, atunci când își desființează propria existență biologică și se întoarce într-o situație care e totodată embrionară și primordială, adică virtualitate pură.",
+       "Rajasuya, ceremonialul „încoronării regelui”: nu era un rit săvârșit numai la preluarea tronului, ci se repeta periodic în timpul domniei. La început era repetat anual, cu scopul de a întări regalitatea, de a asigura fertilitatea și de a restabili ordinea cosmică.",
+       "Ce era probabil: că rajasuya a fost o variantă prescurtată a unei serii de ceremonii anuale menite să restaureze Universul. Regele ocupa un loc central, întrucât, ca sacrificantul, el întruchipa oarecum cosmosul.",
+       "Cele trei etape ale ritualului și ce însemnau: întoarcerea viitorului suveran la starea embrionară, gestația sa timp de un an, și renașterea sa mistică în calitate de cosmocrator, fiind identificat totodată cu Prajapati și cu cosmosul.",
+       "Ce înseamnă fiecare fază: întâia, întoarcerea la stadiul prenatal, însemna desființarea individului; în a doua se reconstituia noul trup al suveranului; în a treia regele dobândea suveranitatea asupra celor trei lumi, adică întrupa cosmosul și devenea stăpân al lumii.",
+       "Scena ungerii: stătea pe tron, cu brațele ridicate, ca un simbol al axei cosmice, axis mundi, care lega cerul și pământul. Devenea un fel de centru al lumii, în sensul că dobândea suveranitatea asupra universului spațio-temporal în ansamblul său.",
+       "Asvamedha, „sacrificiul calului”, cel mai complex dintre riturile vedice, numit de altfel și „regele riturilor”: nu putea fi organizat decât de un rege încununat de biruințe. Serbarea era primăvara, când regele chema la un prânz ritual pe sacerdoții care se ocupau de jertfă, prânz alcătuit dintr-o mâncare gătită în patru feluri din orez fiert în apă.",
+       "Seara: după agnihotra, regele se așeza lângă soția sa preferată în fața focului de jertfă, unde rămâneau împreună toată noaptea, fără să aibă legături trupești.",
+       "Ziua următoare: era adus un armăsar care urma să fie pregătit pentru jertfă. După ceremonii, el era slobozit în direcția nord-est, însoțit de alți 100 de cai bătrâni sau castrați, iar 400 de tineri primeau însărcinarea de a-l priveghea un an întreg, ca să nu se pună în vreo primejdie, să nu intre în atingere cu vreo iapă sau cu vreo apă socotită necurată.",
+       "Jertfa însăși, după anul scurs: ține trei zile. În ziua a doua, după ceremonii speciale, se jertfesc diferite animale domestice, iar după aceea armăsarul, care îl reprezintă pe Prajapati, pregătit pentru jertfă, e sugrumat.",
+       "Scena care urmează: cele patru regine ocolesc cadavrul, iar soția principală se întinde alături de acesta; peste ei se așterne o mantie, iar regina simulează un act sexual, în timp ce preoții și femeile de față fac schimb de cuvinte obscene. Când regina se scoală, armăsarul e tăiat în bucăți, sângele e fiert și carnea friptă. Ziua a treia se încheie cu o baie curățitoare și cu alte ceremonii.",
+       "Ce arată Eliade despre asvamedha: are o origine indo-europeană, fiindcă anumite rămășițe ale acestei jertfe se găsesc la germani, iranieni, greci, romani, armeni, dalmați. E posibil ca la început să fi fost o sărbătoare de primăvară, un rit de Anul Nou.",
+       "Ce înseamnă: jertfirea calului, identificat cu cosmosul-Prajapati, reactualizează actul cosmogonic. Totodată asvamedha e un „mister” de tip ezoteric, menit să regenereze întreg cosmosul și să restabilească toate clasele sociale și vocațiile. Satapatha-Brahmana: „Într-adevăr, asvamedha este totul, și cel care, brahman fiind, nu știe de asvamedha, nu știe absolut nimic, nu este un brahman și merită să fie prădat.”",
+       "Purusamedha, „sacrificiul bărbatului”, de care se vorbește în Srauta-Sutra: în multe puncte era asemănător jertfei calului, fiind înțeles ca un fel de completare a ei, în sensul că putea da sacrificantului în plus tot ce asvamedha nu izbutise.",
+       "Ce nu se știe despre el: mulți cercetători pendulează între două ipoteze, că purusamedha ar fi fie un prototip pierdut în timp al jertfei calului, fie o simplă imitație teoretică a ei.",
+       "Convingerea lui Eliade: pornește de la faptul că în timpul ritualului purusamedha era recitat cunoscutul imn cosmogonic Purusasukta, adică Rigveda X, 90; identificarea victimei cu Purusha-Prajapati presupune identificarea dintre sacrificant și Prajapati.",
+       "Paralela germanică pe care o dă: rănit de lance și atârnat de „Arborele lumii”, Yggdrasill, timp de nouă nopți, zeul Odin se autosacrifică pentru a dobândi înțelepciunea și a stăpâni arta magiei. Jertfa zeului se reactualiza la fiecare nouă ani prin spânzurarea a nouă oameni la Uppsala și prin alte victime animale; lucrul acesta îl face pe Eliade să creadă că purusamedha se săvârșea efectiv."
+      ],
+      "extra": [
+       "Sursa: Nicolae Achimescu, India. Religie și filosofie, capitolul II, secțiunea 5.3, Riturile, paginile 75–84.",
+       "Dacă ți se cere comparația cu Botezul, upanayana e locul potrivit, dar fii exact. Și acolo e o a doua naștere, și acolo cel inițiat capătă un nume și un tată duhovnicesc, iar numele dvija, „cel de două ori născut”, sună foarte aproape de „născut din apă și din Duh”. Numai că upanayana e doar pentru băieții din castele superioare și de la o vârstă legată de castă, pe când Botezul e pentru toți, fără deosebire de parte bărbătească sau femeiască, de rob sau de liber. Și acolo nașterea e intrarea într-o învățătură, aici e intrarea în Hristos.",
+       "Amănuntul despre numele secret, știut doar de părinți, care ocrotește copilul de lucrările magice, e un bun exemplu dacă ți se cere să arăți cât de adânc era împletit cultul vedic cu magia.",
+       "Nu te mira de scena obscenă din asvamedha și nu o trece cu vederea dacă ți se cere să prezinți ritul: ea aparține logicii riturilor de fertilitate și de Anul Nou, în care regenerarea cosmosului e închipuită prin împreunare. Textul însuși spune că asvamedha e totul, deci nimic din el nu e întâmplător."
+      ],
+      "termeni": [
+       [
+        "grihya",
+        "Riturile domestice, cu autoritatea în tradiție, smriti."
+       ],
+       [
+        "srauta",
+        "Riturile solemne, cu autoritatea în revelația auditivă, sruti."
+       ],
+       [
+        "mahayajna",
+        "Cele cinci „mari jertfe” zilnice, de la hrana aruncată în foc la găzduirea oaspeților."
+       ],
+       [
+        "samskara",
+        "Consacrările sau „sacramentele” care îl însoțesc pe om de la concepție la moarte."
+       ],
+       [
+        "jatakarman",
+        "Ceremoniile nașterii."
+       ],
+       [
+        "namakarana",
+        "„Punerea numelui”; copilul primește un nume oficial și unul secret."
+       ],
+       [
+        "upanayana",
+        "Inițierea religioasă la un guru, a doua naștere."
+       ],
+       [
+        "brahmacarya",
+        "Viața de studiu și castitate a discipolului; cel care o duce e brahmacarin."
+       ],
+       [
+        "dvija",
+        "„Cel de două ori născut”, numele dat celor din castele superioare după inițiere."
+       ],
+       [
+        "snataka",
+        "„Cel care s-a îmbăiat”; numele celui care a încheiat studiul."
+       ],
+       [
+        "agnihotra",
+        "Ritul zilnic al jertfei focului, cu lapte adus lui Agni."
+       ],
+       [
+        "agnicayana",
+        "„Stivuirea cărămizilor”; altarul în formă de pasăre, din 10.800 de cărămizi."
+       ],
+       [
+        "diksa",
+        "Ritul inițiatic al întoarcerii ad originem, regressus ad uterum."
+       ],
+       [
+        "rajasuya",
+        "Ceremonialul încoronării, repetat periodic, cu regele ca axis mundi."
+       ],
+       [
+        "asvamedha",
+        "„Sacrificiul calului”, regele riturilor, de origine indo-europeană."
+       ],
+       [
+        "purusamedha",
+        "„Sacrificiul bărbatului”, completare a jertfei calului."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt cele două categorii de rituri și ce le deosebește?",
+        "Riturile domestice, grihya, și cele solemne, srauta. Primele își au autoritatea în tradiție, smriti, „memorial”, cele solemne în revelația directă, auditivă, sruti. Cele domestice se fac acasă, zilnic sau la date hotărâte, folosind exclusiv focul din vatră ca foc de jertfă, și sunt săvârșite de obicei de capul familiei, care poate însă chema un preot la ceremoniile mai deosebite. Cele solemne cer trei focuri sacre așezate după prescripții exacte, slujitori specializați cu competențe hotărnicite, pregătiri îndelungate, cu post și abstinență, și erau accesibile doar bogaților, din pricina onorariilor mari."
+       ],
+       [
+        "Ce sunt cele cinci mari jertfe și samskara?",
+        "Mahayajna sunt cinci jertfe aduse zilnic, dimineața și seara, pe lângă ofranda de orez, orz, lapte acru sau secară pentru Agni și Prajapati: hrană aruncată în foc pentru zei, devayajna; hrană depusă în locuri curățite din casă și din afara ei, pentru zei și demoni; hrană aruncată spre sud, pentru strămoși; studierea Vedelor de către capul familiei, brahmayajna; și găzduirea oaspeților, manushyayajna. Samskara sunt consacrările care îl însoțesc pe om din clipa concepției până la moarte: ceremonii în timpul sarcinii, jatakarman la naștere, unde tatăl face respirație artificială copilului și îi murmură formule la ureche, și namakarana, punerea numelui, cu un nume oficial și unul secret, știut doar de părinți, care îl apără de lucrări magice."
+       ],
+       [
+        "Ce este upanayana?",
+        "Ritul cel mai însemnat pentru copiii din castele superioare, legat de clipa în care sunt luați de un brahman ca să fie învățați religios. Tânărul e dus de tată la un guru, se leagă să ducă viață de studiu și castitate, brahmacarya, și primit, poartă numele de brahmacarin. Ritul e asimilat unei nașteri, de unde numele dvija, „cel de două ori născut”, iar Legea lui Manu spune că brahmanul care inițiază e tată și mamă, ba chiar adevăratul tată, fiindcă adevărata naștere, întru nemurire, are loc abia atunci. Inițierea începe la 8 ani pentru brahmani, 11 pentru kshatriya, 12 pentru vaisya, iar studiul cere castitate și cumpătare, se încheie cu o baie rituală, de unde numele snataka."
+       ],
+       [
+        "Prezintă jertfa soma și riturile legate de ea.",
+        "Soma e cel mai însemnat rit vedic, foarte complicat, la care luau parte 16 preoți. Băutura se făcea din planta galbenă cu același nume, tescuită cu pietre, cu suc strecurat într-un vas de lemn, în care se adăuga apă și lapte. Se spune că era foarte alcoolică, dar fiind făcută și băută în aceeași zi, e probabil să fi cuprins o substanță otrăvitoare care aducea surescitare și halucinație. Dădea putere zeilor împotriva demonilor și extaz oamenilor, restabilind legătura cu zeii și împărtășind din nemurire, amrita. Legate de ea: agnistoma, în primăvară, numit și ekaha, cu trei animale jertfite; agnicayana, cu cinci victime, între care un bărbat, și un altar de 10.800 de cărămizi în formă de pasăre; și diksa, ritul inițiatic al întoarcerii la stadiul fetal, regressus ad uterum."
+       ],
+       [
+        "Ce sunt rajasuya și asvamedha?",
+        "Rajasuya e ceremonialul încoronării regelui, repetat periodic, la început anual, ca să întărească regalitatea, să asigure fertilitatea și să restabilească ordinea cosmică; probabil o formă prescurtată a unor ceremonii anuale de restaurare a Universului. Cele trei etape sunt întoarcerea la starea embrionară, deci desființarea individului, gestația de un an, și renașterea mistică drept cosmocrator, identificat cu Prajapati și cu cosmosul; la ungere regele stă pe tron cu brațele ridicate, ca axis mundi. Asvamedha, sacrificiul calului, e cel mai complex rit, numit regele riturilor, organizat doar de un rege biruitor: armăsarul e slobozit spre nord-est cu 100 de cai și păzit un an de 400 de tineri, apoi sugrumat, cu scena reginelor și a cuvintelor obscene, și tăiat în bucăți. E de origine indo-europeană, probabil un rit de Anul Nou, și reactualizează actul cosmogonic."
+       ]
+      ],
+      "test": [
+       [
+        "Riturile domestice se numesc:",
+        [
+         "srauta",
+         "grihya",
+         "samskara"
+        ],
+        1
+       ],
+       [
+        "Dvija înseamnă:",
+        [
+         "„cel care s-a îmbăiat”",
+         "„cel de două ori născut”",
+         "„fiul lui Buddha”"
+        ],
+        1
+       ],
+       [
+        "Inițierea unui copil din casta brahmanilor începe la:",
+        [
+         "8 ani",
+         "11 ani",
+         "12 ani"
+        ],
+        0
+       ],
+       [
+        "Altarul din agnicayana, din 10.800 de cărămizi, avea forma:",
+        [
+         "unui pătrat",
+         "unei păsări",
+         "unui car"
+        ],
+        1
+       ],
+       [
+        "Diksa urmărea întoarcerea novicelui:",
+        [
+         "la casta lui",
+         "ad originem, la stadiul fetal",
+         "în lumea zeilor"
+        ],
+        1
+       ],
+       [
+        "„Regele riturilor” este:",
+        [
+         "rajasuya",
+         "asvamedha",
+         "agnihotra"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "28. Eshatologia vedică și cultul morților",
+      "intro": "Rigveda nu știe nimic despre reîncarnare, și nici măcar nu are un cuvânt pentru „suflet”. Modulul arată cum se naște treptat eshatologia indiană, de la post-existența printre zei sub Yama, cu cei doi câini cu câte patru ochi la poarta cerului, până la ideea unui trup transfigurat în Brahmane, și cum se îngropau sau se ardeau morții.",
+      "retine": "În Rigveda nu există nicio noțiune care ar putea fi tradusă prin cuvântul „suflet”, iar conceptia despre un suflet se ajunge abia la sfârșitul perioadei vedice. Faptele își primesc răsplata sau pedeapsa doar în lumea de dincolo, pentru ca în Upanișade ele să lucreze automat chiar în lumea de aici asupra celui care le săvârșește.",
+      "ob": [
+       "să arăți ce spune și ce nu spune Rigveda despre soarta celor morți",
+       "să dai cuvintele vedice care țin locul noțiunii de suflet",
+       "să prezinți împărăția lui Yama și judecata de la poarta cerului",
+       "să descrii riturile funerare și perioada de necurăție a rudelor"
+      ],
+      "puncte": [
+       "Ce nu amintește Rigveda: nimic despre o transmigrație a sufletului după moarte, ci doar despre o post-existență a celor buni printre zei, sub îndrumarea lui Yama, și despre o călătorie a celor răi într-o regiune subterestră, la care se face însă numai obscur aluzie. Aceleași referiri se găsesc și în Atharvaveda și în Brahmane.",
+       "Deosebirea față de Upanișade, și e esențială: faptele își primesc răsplata sau pedeapsa doar în lumea de dincolo, pentru ca în Upanișade ele să lucreze automat chiar în lumea de aici asupra celui care le săvârșește.",
+       "Ce lipsește cu totul: în Rigveda nu există nicio noțiune care ar putea fi tradusă prin cuvântul „suflet”.",
+       "Cuvintele care țin locul ei: manas, „gând”, „conștiință”; asu, „viață”; atman, „suflu”, „viață”; și tanu, „personalitate”, „sine”. Abia la sfârșitul perioadei vedice se ajunge la concepția despre un așa-numit suflet.",
+       "Credința din Rigveda despre starea celui mort: că va trăi mai departe având același chip ca și în viața pământească.",
+       "Ce urmează de aici în practică: tocmai de aceea, în nenumărate imnuri rigvedice folosite la arderea trupului celui mort, era invocat zeul focului, Agni, ca să nu vătăme cumva trupul mortului. Într-un loc din Atharvaveda, Agni e rugat să nu ardă organele sexuale ale mortului, întrucât multe femei îl așteaptă în ceruri.",
+       "Ce insistă literatura brahmanică: asupra felului în care, după ardere, diferitele părți ale mortului se contopesc cu anumite elemente din natură și asupra felului în care acele elemente transferă celui mort, în ceruri, ceea ce au luat. Chiar un imn de îngropăciune din Rigveda spune: „Ochiul va merge spre soare, iar sufletul spre vânt.”",
+       "Post-existența printre zei: e pomenită în multe dintre imnurile mai vechi din Rigveda ca o milă deosebită din partea zeilor, și pentru aceasta sunt invocați Agni, Maruții, Mitra-Varuna, Soma și alți zei.",
+       "Yama: mai târziu apare ca acela care a descoperit calea spre înălțimile luminoase ale cerului; el tronează acolo și îi adună pe toți cei morți.",
+       "Cei doi câini de la poarta cerului: ca să intre în împărăția lui Yama, „sufletul” celui mort trebuia să treacă cu bine pe lângă cei doi câini pestriți, cu câte patru ochi și cu nasul lat, ai lui Yama. Ei aveau datoria de a păzi intrarea în lumea cerului și nu îngăduiau intrarea oricui, de unde urmează că după moarte avea loc o judecată a celui mort.",
+       "Cum era privit Yama: ca un fel de prinț în țara preafericiților; el tronează undeva departe, în mijlocul cerului, în cel mai de sus cer, într-o veșnică lumină, petrecând cu zeii și înconjurat de cei morți.",
+       "Ce fac morții: continuă să trăiască și după moarte în jurul lui Yama, având parte de o bucurie necontenită, fiindcă „ziua lor” e o zi de sărbătoare.",
+       "Cele două chipuri în care e descrisă împărăția lui Yama, după felul cum o văd autorii vedici: pe de o parte ca un fel de loc al îmbuibării de tip epicurian, pe de alta ca o stare duhovnicească desăvârșită, în care fiecare mort e pătruns de o beatitudine lăuntrică, de o lumină duhovnicească de nespus.",
+       "Soarta celor răi, la care Rigveda face doar referiri aluzive: ei sunt îmbrânciți de zeii Indra și Soma într-o peșteră, vavra, într-un întuneric nemărginit, într-o beznă totală.",
+       "Cum se dezvoltă eshatologia în Atharvaveda: anumite versete descriu starea celor răi ca pe una de neînchipuit, din pricina pedepselor grele care îi așteaptă după moarte. „Aceia șed acolo în bălțile de sânge, / Părul propriu cât hrană morfolind. / Vărsatele lacrimi / Ale jeluitorului, chinuitului, pe care / Le au zeii ca apă de băut, / Chinuitorule de brahmani, îți sunt ție hotărâte.”",
+       "De ce se ocupă mai mult Brahmanele: de starea celor buni după moarte.",
+       "Învățătura despre trupul transfigurat: după aceste texte, cei buni vor învia în lumea de dincolo cu același trup cu care au murit, dar acest trup va fi unul transfigurat.",
+       "Hrana în lumea de dincolo, pe măsura jertfelor din viața aceasta: mulți oameni evlavioși se vor hrăni în lumea de dincolo doar o dată la paisprezece zile, la patru luni, la șase luni, la douăsprezece luni, la o sută de ani, sau chiar nu mai au nevoie de hrană.",
+       "Ce putință li se dă: aceea de a trăi într-o comuniune veșnică cu zeii, sau chiar cu Absolutul impersonal, cu Brahman.",
+       "Ce urmăresc riturile funerare: atât starea celui mort pe drumul său spre lumea de dincolo, cât și ocrotirea celor apropiați ai lui, ca urmare a atingerii lor cu el.",
+       "Arderea și îngroparea: de cele mai multe ori trupul era ars, dar se practica și îngroparea, de pildă în cazul copiilor morți sub vârsta de doi ani, dacă nu cumva erau lăsați, pur și simplu, undeva într-o pădure.",
+       "Cine săvârșea riturile: o rudă a celui mort sau un preot adhvaryu.",
+       "Pregătirile dinainte de a lua trupul din familie: între altele, trebuiau aduse jertfe stăpânului morților, Yama; bocitoarele se loveau în piept și peste coapse, iar mortul era spălat, îmbrăcat în haine noi și împodobit cu flori.",
+       "Cortegiul: se mișca spre sud, în direcția locului arderii, și niciun însoțitor nu avea voie să privească înapoi.",
+       "Scena de pe rug: după ceremonii speciale, trupul era așezat pe rugul așezat acolo, iar după aceea soția mortului se așeza în partea dreaptă a lui.",
+       "Textul care a cântărit greu în istorie: înainte de a fi aprins focul, soția era chemată, prin recitarea unui text din Rigveda, să se mai ridice o dată. „Ridică-te, femeie, spre lumea celor vii; tu stai alături de un neînsuflețit, vino!” Acest text va fi folosit mai târziu ca argument împotriva arderii soțiilor alături de soții morți.",
+       "Curățirea celor de față: cei care luau parte la ardere erau datori să se supună unor rituri speciale de curățire, în care se foloseau formule magice, fum și flori.",
+       "Necurăția rudelor: rudele celui mort erau socotite necurate câteva zile, iar în acest timp nu aveau voie să mănânce, să atingă apa și să studieze Vedele.",
+       "Ce se cerea în plus: fiii celui mort erau datori la abstinență trupească un an de zile, sau cel puțin douăsprezece zile, iar văduva trebuia să trăiască tot restul vieții în castitate.",
+       "Oasele: după câteva zile, oasele rămase pe locul arderii, după stingerea focului, erau adunate și îngropate.",
+       "Jertfele de după: multă vreme după aceea, rudele erau datoare să aducă jertfe regulat pentru cel mort. Aceste jertfe speciale erau deosebit de însemnate, întrucât mai trebuia să treacă un timp până ce mortul intra cu adevărat în „lumea părinților”, pitriloka, adică a strămoșilor.",
+       "Ce e mortul până atunci: va rătăci în jurul celor rămași în viață ca un fel de „fantomă”, preta.",
+       "Ce se întâmplă pe urmă: mortul nu se va mai bucura de jertfe speciale, mulțumindu-se cu acelea aduse în chip obișnuit tuturor strămoșilor în rândul cărora a intrat deja."
+      ],
+      "extra": [
+       "Sursa: Nicolae Achimescu, India. Religie și filosofie, capitolul II, secțiunea 6, Eshatologia. Cultul morților, paginile 84–88.",
+       "Observația cea mai folositoare pentru un examen: eshatologia vedică nu cunoaște reîncarnarea. Ea apare abia în Upanișade, iar aici morții trăiesc mai departe sub Yama, cu trup, cu bucurie și cu judecată la poarta cerului. Dacă ți se cere să arăți cum s-a născut doctrina reîncarnării, pornește de aici: întâi răsplata în lumea de dincolo, apoi, în Upanișade, lucrarea automată a faptei chiar în lumea de aici.",
+       "Învățătura din Brahmane despre învierea cu același trup, dar transfigurat, e de departe cel mai apropiat punct de credința creștină din tot capitolul, și merită spus. Deosebirea rămâne însă: acolo starea de după moarte atârnă de jertfele aduse în viață și de jertfele pe care rudele le aduc mai departe, nu de iubirea unui Dumnezeu personal, iar trupul transfigurat e în comuniune cu zeii ori cu un Absolut impersonal, nu cu Hristos înviat.",
+       "Textul „Ridică-te, femeie, spre lumea celor vii” e de ținut minte anume, fiindcă e un exemplu rar în care un text religios vechi a fost folosit mai târziu împotriva unei practici crude ieșite din aceeași tradiție, arderea văduvelor."
+      ],
+      "termeni": [
+       [
+        "manas, asu, atman, tanu",
+        "Cele patru cuvinte vedice care țin locul noțiunii de suflet: gând, viață, suflu, sine."
+       ],
+       [
+        "Yama",
+        "Cel care a descoperit calea spre cer; stăpânul morților, prinț în țara preafericiților."
+       ],
+       [
+        "vavra",
+        "Peștera întunericului nemărginit în care sunt îmbrânciți cei răi."
+       ],
+       [
+        "pitriloka",
+        "„Lumea părinților”, a strămoșilor, în care mortul intră abia după un timp."
+       ],
+       [
+        "preta",
+        "„Fantoma”; starea mortului care rătăcește în jurul celor vii până intră în pitriloka."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce spune Rigveda despre soarta celor morți?",
+        "Nimic despre transmigrația sufletului, ci doar despre o post-existență a celor buni printre zei, sub Yama, pomenită ca o milă deosebită a zeilor, și despre o călătorie a celor răi într-o regiune subterestră, la care face numai obscur aluzie. Cei răi sunt îmbrânciți de Indra și Soma într-o peșteră, vavra, într-o beznă totală. Aceleași referiri se găsesc în Atharvaveda și în Brahmane, iar deosebirea față de Upanișade e că aici faptele își primesc răsplata doar în lumea de dincolo, pe când acolo lucrează automat chiar în lumea de aici."
+       ],
+       [
+        "Ce noțiuni țin locul cuvântului „suflet”?",
+        "În Rigveda nu există nicio noțiune care ar putea fi tradusă prin „suflet”, iar concepția despre un suflet se ajunge abia la sfârșitul perioadei vedice. Expresiile care îi țin locul sunt manas, gând sau conștiință, asu, viață, atman, suflu sau viață, și tanu, personalitate sau sine. Credința era că mortul va trăi mai departe având același chip ca în viața pământească, de aceea în imnurile de la ardere era invocat Agni să nu vătăme trupul mortului. Literatura brahmanică insistă asupra felului cum părțile mortului se contopesc cu elementele naturii și cum acelea îi transferă în ceruri ce au luat: ochiul va merge spre soare, iar sufletul spre vânt."
+       ],
+       [
+        "Cum este descrisă împărăția lui Yama?",
+        "Yama a descoperit calea spre înălțimile luminoase ale cerului, tronează acolo și adună pe toți morții. Ca să intre, sufletul trebuia să treacă pe lângă cei doi câini pestriți, cu câte patru ochi și nasul lat, care păzeau intrarea și nu îngăduiau oricui, de unde urmează că după moarte avea loc o judecată. Yama e un fel de prinț în țara preafericiților, tronând în cel mai de sus cer, într-o veșnică lumină, iar morții trăiesc în jurul lui cu o bucurie necontenită, ziua lor fiind zi de sărbătoare. Împărăția e descrisă în două chipuri: ca loc al îmbuibării de tip epicurian și ca stare duhovnicească desăvârșită, de beatitudine și lumină de nespus. Brahmanele adaugă învierea cu același trup, dar transfigurat, și hrana rărită după jertfele din viață, până la a nu mai avea nevoie de hrană."
+       ],
+       [
+        "Cum se desfășurau riturile funerare?",
+        "Trupul era de obicei ars, dar se practica și îngroparea, de pildă pentru copiii morți sub doi ani. Riturile le făcea o rudă sau un preot adhvaryu. Se aduceau jertfe lui Yama, bocitoarele se loveau în piept și peste coapse, mortul era spălat, îmbrăcat în haine noi și împodobit cu flori; cortegiul mergea spre sud, fără ca nimeni să privească înapoi. Soția se așeza la dreapta trupului pe rug, iar înainte de aprinderea focului era chemată să se ridice, cu textul „Ridică-te, femeie, spre lumea celor vii”, folosit mai târziu împotriva arderii văduvelor. Cei de față se curățeau cu formule, fum și flori, rudele erau necurate câteva zile, fiii datori la abstinență un an, iar văduva la castitate toată viața."
+       ],
+       [
+        "Ce se întâmpla cu mortul după ardere?",
+        "După câteva zile oasele rămase erau adunate și îngropate, iar rudele erau datoare să aducă jertfe regulat multă vreme. Acele jertfe erau deosebit de însemnate, fiindcă mai trebuia să treacă un timp până ce mortul intra cu adevărat în lumea părinților, pitriloka, a strămoșilor. Până atunci el rătăcea în jurul celor rămași în viață ca un fel de fantomă, preta. Pe urmă nu se mai bucura de jertfe speciale, mulțumindu-se cu acelea aduse obișnuit tuturor strămoșilor în rândul cărora intrase."
+       ]
+      ],
+      "test": [
+       [
+        "Despre reîncarnare, Rigveda:",
+        [
+         "o învață limpede",
+         "nu amintește nimic",
+         "o neagă"
+        ],
+        1
+       ],
+       [
+        "Poarta cerului, în împărăția lui Yama, este păzită de:",
+        [
+         "Maruți",
+         "doi câini pestriți cu câte patru ochi",
+         "nimfele apsara"
+        ],
+        1
+       ],
+       [
+        "Cuvântul tanu înseamnă:",
+        [
+         "suflu",
+         "personalitate, sine",
+         "gând"
+        ],
+        1
+       ],
+       [
+        "În Brahmane, cei buni vor învia:",
+        [
+         "fără trup",
+         "cu același trup, dar transfigurat",
+         "într-un alt trup, prin reîncarnare"
+        ],
+        1
+       ],
+       [
+        "Preta este:",
+        [
+         "lumea strămoșilor",
+         "fantoma mortului care rătăcește",
+         "preotul de la ardere"
+        ],
+        1
+       ],
+       [
+        "Textul „Ridică-te, femeie, spre lumea celor vii” a fost folosit mai târziu:",
+        [
+         "ca argument împotriva arderii văduvelor",
+         "la nuntă",
+         "la inițiere"
         ],
         0
        ]
