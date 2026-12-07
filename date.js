@@ -11700,6 +11700,841 @@ window.PLATFORMA = {
         0
        ]
       ]
+     },
+     {
+      "titlu": "7. Starea civilă a clerului",
+      "intro": "Canonul 5 apostolic caterisește episcopul care își leapădă soția sub cuvânt de evlavie. Canonul 12 Trulan caterisește episcopul care trăiește cu soția lui. Între aceste două canoane stă toată istoria acestei probleme, iar Floca arată limpede că nu e o chestiune dogmatică, ci una de disciplină, și de aceea se poate da dispensă.",
+      "retine": "La început, clericii de toate treptele erau liberi să se căsătorească înainte sau după hirotonie. Canonul 26 apostolic a îngăduit căsătoria după hirotonie numai citeților și cântăreților; canonul 10 Ancira o îngăduia diaconilor în anumite condiții; canonul 6 Trulan a oprit-o, dar s-a impus abia prin novela lui Leon VI Filosoful, din 897. Azi preoții și diaconii pot fi căsătoriți sau celibi, episcopii numai monahi.",
+      "ob": [
+       "să urmărești pe canoane cum s-a ajuns la oprirea căsătoriei după hirotonie",
+       "să arăți de ce hirotonia nu e piedică dogmatică la Cununie",
+       "să explici cum a ajuns starea monahală obligatorie pentru episcopi",
+       "să cunoști hotărârile Sfântului Sinod din 1938 și 1952"
+      ],
+      "puncte": [
+       "Punctul de plecare: la început, clericii de toate treptele, diaconi, presbiteri și episcopi, aveau deplina libertate de a se căsători sau nu, și de a se căsători înainte sau după hirotonie.",
+       "Pe ce se întemeia: pe rânduielile lăsate de Apostoli, care nu cuprindeau nici norme, nici îndrumări restrictive, lăsând fiecăruia libertatea de a-și alege starea.",
+       "Singura îngrădire: monogamia și păzirea ei strictă, față de bigamia îngăduită atât de legile romane, cât și de cele mozaice, care îngăduiau, alături de soția legală, și o concubină, legătura cu ea fiind tot legală, dar de o treaptă inferioară.",
+       "Cuvântul Sf. Pavel: episcopul să fie bărbat al unei singure femei (I Timotei 3, 2). Nu precizează însă când se puteau căsători slujitorii, înainte sau după hirotonie; lipsa acestei precizări a lăsat loc practicii libere din Biserica veche.",
+       "Canonul 26 apostolic: dintre cei care intră în cler necăsătoriți, să nu se mai căsătorească decât citeții și cântăreții. Dar canonul nu prevede nicio pedeapsă pentru ceilalți care ar fi dorit să se căsătorească după hirotonie, fiindcă o astfel de pedeapsă nu avea pe ce să se întemeieze.",
+       "Canonul 10 al sinodului de la Ancira (312): cei hirotoniți diaconi care, chiar la hirotonie, au mărturisit că trebuie să se însoare, fiindcă nu pot rămâne așa, însurându-se după aceea, să rămână în slujbă, fiindcă li s-a dat voie de către episcop. Iar cei care, tăcând și primind hirotonia cu condiția de a rămâne așa, s-au însurat după aceea, să înceteze din diaconie.",
+       "Ce se vede din canonul 10 Ancira: într-o parte a Bisericii se introdusese rânduiala de a îngădui numai diaconilor căsătoria după hirotonie, și numai cu condiția declarării la hirotonie, cu îndepărtarea celor care s-ar căsători fără să fi cerut acest drept.",
+       "Concluzia pe care o trage Floca din acest canon: căsătoria nu este o piedică doctrinară sau dogmatică la primirea Hirotoniei, iar rânduiala care oprește căsătoria clerului după hirotonie este de natură juridică; de aceea de la ea se poate da dispensă, în cazurile pe care le socotește autoritatea bisericească.",
+       "Canonul 6 al Sinodului VI ecumenic: reluând canonul 26 apostolic și dându-i o interpretare autentică, cere ca cei care vor să se căsătorească să facă aceasta înainte de hirotesia întru ipodiacon sau de hirotonia întru diacon sau preot, sub pedeapsa caterisirii.",
+       "Contradicția: același sinod a dat canoanelor de la Ancira, deci și canonului 10, valabilitate generală în Biserică; iar acel canon îngăduie, în anumite condiții, căsătoria diaconului după hirotonie, pe când canonul 6 Trulan o oprește.",
+       "Când s-a impus definitiv oprirea: abia spre sfârșitul veacului al IX-lea, când, în anul 897, împăratul Leon VI Filosoful a dat o novelă prin care oprea practica, încă în ființă, de a se îngădui nu numai diaconilor, ci și preoților căsătoria după hirotonie, pentru care se dădea un termen de doi ani de la hirotonie.",
+       "Ce arată novela: că în practica bisericească se păstrase rânduiala din canonul 10 Ancira, aplicată prin analogie și presbiterilor, dar cu restrângerea la doi ani de la hirotonie. De la sfârșitul veacului al IX-lea și începutul veacului al X-lea s-a generalizat oprirea.",
+       "Episcopii, la început: puteau fi și ei căsătoriți sau necăsătoriți, ca ceilalți clerici, urmându-se vreme îndelungată aceeași rânduială. Între Apostoli unii erau căsătoriți, fără a fi defăimați pentru asta.",
+       "Canonul 5 apostolic: episcopul sau diaconul să nu-și lepede soția sub cuvânt de evlavie; iar de o va lepăda, să se afurisească, și stăruind, să se caterisească.",
+       "Canonul 51 apostolic: dacă vreun episcop, diacon sau oricare din catalogul ierarhicesc se abține de la nuntă nu pentru mântuire, ci din scârbă, ori să se îndrepteze, ori să se caterisească și să se lepede de Biserică.",
+       "Ce se vede din acestea: nu numai că episcopii erau liberi să se căsătorească, ci chiar încercarea unora de a nu se căsători din anumite pretexte, sau de a se despărți de soții sub cuvânt de evlavie, a fost osândită.",
+       "Primele măsuri pentru celibatul episcopilor, la Sinodul Trulan (692): canonul 48 cere ca cei aleși pentru treapta de episcop să se despartă prin bună înțelegere de soțiile lor după hirotonie, iar acestea să se retragă la mănăstire. Canonul nu prevede nicio sancțiune dacă nu s-ar despărți sau dacă soția n-ar vrea să se retragă.",
+       "Canonul 12 Trulan: oprește ca episcopii să convieţuiască cu soțiile lor după hirotonie, sub pedeapsa caterisirii. Prin asta li se schimbă starea civilă, înlocuindu-se căsătoria cu celibatul; dar nicio hotărâre de atunci sau de mai târziu nu-i impune episcopului starea monahală.",
+       "Cum își motivează Sinodul Trulan măsura: numai pe un considerent moral, arătând că nu urmărește să răstoarne cele legiferate de Apostoli, adică tocmai canoanele 5 și 51, ci un bine mai mare al credincioșilor și al stării sacerdotale. Deci măsura a fost socotită o excepție, nu o abrogare.",
+       "De ce s-a luat atunci: din pricina stărilor foarte grele create pentru viața Bisericii de invazia arabă.",
+       "Ce s-a întâmplat în practică: nu s-a trecut la aplicarea întocmai a canonului 12, ci s-a îngăduit mai departe ca unii episcopi să fie căsătoriți, stare care a ținut în Răsărit până în veacul al XII-lea inclusiv, iar episcopi căsătoriți se mai pomenesc chiar în veacul al XVIII-lea.",
+       "Ce a lucrat în favoarea celibatului: o lege a împăratului Justinian I, care cerea ca episcopul să fie ales dintre persoane necăsătorite; și faptul că la treapta episcopală fuseseră ridicați monahi, ale căror merite au dat o cinstire deosebită stării lor.",
+       "Cele trei stări civile cu putință pentru episcopi, până la canonul 6 Trulan: căsătoria, celibatul și monahismul. De atunci se oprește categoric căsătoria și se tinde la generalizarea celibatului.",
+       "Concurența dintre celibat și monahism: din veacul al IX-lea, starea celibatară intră în concurență cu cea monahală, care își câștigase greutate în timpul luptelor iconoclaste.",
+       "Reacția: canonul 2 al sinodului local de la Constantinopol din 879 declară că între starea monahală și treapta de episcop este incompatibilitate, din pricina contradicției dintre îndatoririle lor; dacă un episcop ar vrea să se pogoare la viața monahicească și să împlinească locul pocăinței, să nu mai aibă pretenție la treapta lui.",
+       "Cum s-a impus totuși monahismul: numai prin puterea obiceiului, care în acest caz nu doar a abrogat un text de canon, ci l-a înlocuit cu o normă nouă, de-a dreptul contrară lui.",
+       "Starea de astăzi: preoții și diaconii pot fi căsătoriți sau celibi; episcopii pot fi numai monahi. Candidatul pentru clerul de mir care vrea să se căsătorească o poate face numai înainte de hirotonie, fiind oprită căsătoria după hirotonie sub pedeapsa caterisirii.",
+       "Cele două aspecte sub care s-a pus problema căsătoriei a doua a clerului: cel dogmatic și cel canonic sau legal.",
+       "Argumentul dogmatic invocat: că ar fi oprită prin cuvintele Sf. Pavel, după care clericul nu poate fi decât bărbatul unei singure femei, și că Hirotonia ar fi o piedică dogmatică la primirea Cununiei.",
+       "Răspunsul lui Floca la primul argument: porunca Sf. Pavel înseamnă că niciun cleric nu trebuie să fie bigam. A fost tâlcuită însă ca oprire de a se căsători de două ori, iar acelei opriri i s-a dat caracter dogmatic. În fond nu e o chestiune de credință, ci de disciplină matrimonială.",
+       "Răspunsul la al doilea argument: niciuna dintre stările de har pe care le dă o Taină nu poate fi piedică pentru sporirea acelei stări printr-un har nou. Iar canonul 10 Ancira și practica Bisericii până în veacul al IX-lea, care îngăduia și preoților căsătoria după hirotonie, arată că nimeni nu a socotit hirotonia piedică dogmatică la Cununie.",
+       "Aspectul canonic, singurul real: căsătoria clerului de mir după hirotonie e oprită atât prin texte de canoane, cât și prin obiceiul îndelungat, care a dobândit putere de lege. Dar fiind norme fără fond dogmatic, pot fi abrogate sau schimbate de autoritatea competentă, adică de Sinodul ecumenic sau, în lipsa putinței de a-l întruni, de consensul tuturor Bisericilor.",
+       "Dispensa: autoritatea chemată să aplice canoanele poate da dispensă de la orice canon care nu are cuprins dogmatic și nu rostește un principiu moral cu fond dogmatic. În temeiul acestei puteri, autoritatea competentă din fiecare Biserică autocefală poate încuviința, pe cale de dispensă, căsătoria după hirotonie.",
+       "Congresul Sinod-Panortodox de la Constantinopol, 1923: a dat hotărâri privitoare la recăsătorirea preoților și diaconilor văduviți prin deces. La ele se raportează hotărârile Sfântului Sinod al Bisericii Ortodoxe Române.",
+       "Hotărârea Sfântului Sinod din septembrie 1952, întâiul punct: nu își poate însuși integral hotărârile Congresului din 1923, fiindcă nu cunoaște hotărârile sinoadelor celorlalte Biserici surori și nu se poate convinge dacă s-a împlinit măcar în parte acel „consensus ecclesiae dispersae”, adică învoirea majorității sinoadelor ortodoxe.",
+       "Al doilea punct al aceleiași hotărâri: față de stările de fapt create în cei aproape treizeci de ani, și din respect pentru acel sinod panortodox și din datoria de a păstra comuniunea, situația preoților și diaconilor văduviți prin deces și recăsătoriți să fie lăsată pe seama fiecărui chiriarh, spre a fi rezolvată de la caz la caz, cu pogorământ, în virtutea puterii de a lega și dezlega ce decurge din harul arhieriei, până la întrunirea unui Sinod ecumenic.",
+       "Cealaltă temă din 1952, despre căsătoria clerului de mir după hirotonie: s-a ivit fiindcă prin revenirea Bisericii greco-catolice la Biserica Mamă veniseră mulți preoți de mir hirotoniți fără să fi încheiat mai întâi căsătorie, iar la asta se adăugau trecerile dese la Ortodoxie ale clericilor celibi romano-catolici.",
+       "Celibatul în Apus, de unde a venit: din veacul al IV-lea, sub înrâurirea rigorismului, iar mai târziu sub înrâurirea rânduielilor privitoare la slujitorii religioși existente la popoarele barbare care au cotropit Imperiul Roman de Apus.",
+       "Cele trei momente de căpătâi ale orientării apusene: canonul 3 al sinodului local de la Elvira, în Spania, întrunit între 300 și 305, care impune clerului celibatul; hotărârile Sinodului I ecumenic, care resping generalizarea celibatului obligatoriu, îngăduindu-l alături de căsătorie; și hotărârile Sinodului Trulan, care impun celibatul pentru episcop (can. 12) și îl resping pentru ceilalți clerici (can. 13).",
+       "Ce constată Sinodul Trulan despre Apus: că acolo celibatul se practică aproape ca rânduială generală (preambulul can. 13). Nu îl osândește în sine, ci numai încercarea de a fi impus împotriva canonului 5 apostolic și a unor canoane de la Cartagina (3, 4, 33), și îl îngăduie în chip excepțional în ținuturile cotropite de barbari (can. 30, VI ec.).",
+       "Când a devenit regulă generală în Apus: din a doua jumătate a veacului al XI-lea, îndată după marea schismă din 1054, când papa Grigore al VII-lea l-a impus în anul 1074 printr-o hotărâre a sa.",
+       "Critica din partea reformatorilor: de la marea schismă încoace, și cu deosebire de la Martin Luther și de la reformatorii veacului al XVI-lea. În toate Bisericile ieșite din Reformă se primește starea civilă a căsătoriei pentru clerul din toate treptele, fără ca ea să fie obligatorie.",
+       "Biserica Anglicană: a revenit nu numai la starea de dinainte de marea schismă, ci chiar la rânduielile apostolice, primind căsătoria presbiterilor, a diaconilor și a episcopilor, deopotrivă înainte și după hirotonie.",
+       "Biserica Vetero-Catolică: organizată de la 1870 încoace, desprinzându-se din cea Romano-Catolică, a reintrodus printre alte vechi rânduieli și pe aceea care îngăduie clerului căsătoria atât înainte, cât și după hirotonie, deopotrivă presbiterilor, diaconilor și episcopilor."
+      ],
+      "extra": [
+       "Paginile din manual: pp. 57–67.",
+       "Manualul tipărește „papa Grigore al VI-lea” pentru hotărârea din 1074; e o greșeală de tipar, hotărârea e a lui Grigore al VII-lea. Dacă dai anul 1074, dă-l cu Grigore VII.",
+       "Firul de ținut minte pe canoane: 26 apostolic, apoi 10 Ancira, apoi 6 Trulan, apoi novela lui Leon VI din 897. Pentru episcopi: 5 și 51 apostolice, apoi 48 și 12 Trulan, apoi 2 Constantinopol 879."
+      ],
+      "termeni": [
+       [
+        "cler de mir",
+        "Clericii căsătoriți sau celibi care slujesc în parohii, deosebiți de cei din monahism."
+       ],
+       [
+        "celibat",
+        "Starea de necăsătorit asumată ca stare civilă."
+       ],
+       [
+        "dispensă",
+        "Scutirea de la aplicarea unui canon fără cuprins dogmatic, dată de autoritatea competentă."
+       ],
+       [
+        "chiriarh",
+        "Episcopul cârmuitor al unei eparhii."
+       ],
+       [
+        "consensus ecclesiae dispersae",
+        "Învoirea Bisericilor risipite, adică a sinoadelor locale, când nu se poate întruni un sinod ecumenic."
+       ],
+       [
+        "bigamie",
+        "Starea celui care are două legături conjugale deodată; oprită de Sf. Pavel pentru clerici."
+       ],
+       [
+        "rigorism",
+        "Asprimea excesivă în disciplină, pe care Floca o socotește izvor al celibatului apusean."
+       ],
+       [
+        "Biserica Vetero-Catolică",
+        "Biserică desprinsă din cea Romano-Catolică după 1870, care a reintrodus căsătoria clerului."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Cum s-a ajuns la oprirea căsătoriei după hirotonie?",
+        "Canonul 26 apostolic a îngăduit-o numai citeților și cântăreților, fără pedeapsă pentru ceilalți; canonul 10 Ancira o îngăduia diaconilor care o ceruseră la hirotonie; canonul 6 Trulan a oprit-o sub caterisire; dar s-a impus definitiv abia prin novela lui Leon VI Filosoful, din 897."
+       ],
+       [
+        "De ce hirotonia nu e piedică dogmatică la Cununie?",
+        "Fiindcă nicio stare de har dată de o Taină nu poate împiedica sporirea ei printr-un har nou. Iar canonul 10 Ancira și practica până în veacul al IX-lea, care îngăduia și preoților căsătoria după hirotonie, arată că Biserica nu a socotit-o niciodată piedică dogmatică."
+       ],
+       [
+        "Cum a ajuns starea monahală obligatorie pentru episcopi?",
+        "Canonul 12 Trulan le-a oprit convieţuirea cu soțiile, impunând celibatul, dar nu monahismul. Monahismul s-a impus prin puterea obiceiului, deși canonul 2 al sinodului de la Constantinopol din 879 declara incompatibilitate între starea monahală și treapta de episcop. Obiceiul nu doar a abrogat acel canon, ci l-a înlocuit cu norma contrară."
+       ],
+       [
+        "Ce a hotărât Sfântul Sinod în 1938 și 1952?",
+        "Că nu își poate însuși integral hotărârile Congresului Panortodox din 1923 despre recăsătorirea preoților văduviți, fiindcă nu știe dacă s-a împlinit consensul celorlalte Biserici; dar că, față de stările de fapt, lasă fiecare caz pe seama chiriarhului, spre a fi rezolvat cu pogorământ, până la întrunirea unui Sinod ecumenic."
+       ]
+      ],
+      "test": [
+       [
+        "Căsătoria după hirotonie a fost oprită definitiv prin:",
+        [
+         "can. 26 apostolic",
+         "novela lui Leon VI Filosoful din 897",
+         "can. 10 Ancira"
+        ],
+        1
+       ],
+       [
+        "Canonul 5 apostolic caterisește episcopul care:",
+        [
+         "se căsătorește după hirotonie",
+         "își leapădă soția sub cuvânt de evlavie",
+         "trăiește cu soția după hirotonie"
+        ],
+        1
+       ],
+       [
+        "Celibatul episcopilor este impus de:",
+        [
+         "can. 12 Trulan",
+         "can. 48 Trulan",
+         "can. 2 Constantinopol 879"
+        ],
+        0
+       ],
+       [
+        "Starea monahală a episcopilor s-a impus prin:",
+        [
+         "un canon ecumenic",
+         "puterea obiceiului",
+         "o lege a lui Justinian"
+        ],
+        1
+       ],
+       [
+        "Sinodul local care impune cel întâi celibatul clerului este cel de la:",
+        [
+         "Elvira (300–305)",
+         "Ancira (312)",
+         "Sardica (343)"
+        ],
+        0
+       ],
+       [
+        "În Apus celibatul a devenit regulă generală în anul:",
+        [
+         "1054",
+         "1074",
+         "1870"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "8. Administrarea Cununiei: condiții, logodna, efecte",
+      "intro": "Definiția căsătoriei pe care o folosește Biserica nu e scrisă de un Părinte, ci de un jurist roman din veacul al III-lea, Herenius Modestinus. Biserica a primit-o în întregime, fiindcă ea cuprinde deodată consensul firesc al celor doi și împărtășirea de drepturile dumnezeiești. Fără consens, binecuvântarea nu-și face lucrarea.",
+      "retine": "Cununia o săvârșesc numai episcopul și preotul cu hirotonie validă și cu competență, de față cu cei doi. Condițiile primitorilor se împart, ca la Hirotonie, în religioase, morale, fizice și sociale. Căsătoria a patra e oprită prin sinodul de la Constantinopol din 920. Divorțul se îngăduie în principiu numai pentru adulter.",
+      "ob": [
+       "să dai definiția căsătoriei și să arăți cele două elemente ale ei",
+       "să enumeri condițiile religioase, morale, fizice și sociale ale Cununiei",
+       "să arăți care sunt efectele juridice bisericești ale Cununiei",
+       "să explici de ce logodna bisericească poate fi piedică la hirotonie"
+      ],
+      "puncte": [
+       "Definiția, de la Herenius Modestinus, jurisconsult roman din veacul al III-lea, primită de Biserică în întregime: căsătoria este legătura bărbatului și a femeii prin însoțire pentru întreaga viață și pentru a se împărtăși unul altuia de drepturile dumnezeiești și omenești.",
+       "Cele două elemente ale definiției: elementul comun, firesc, al consensului; și elementul religios sau mai presus de fire, care pecetluiește, întărește și sfințește acel consens.",
+       "Ce este Cununia: lucrarea sfântă prin care se desăvârșește, prin har, înțelegerea dintre două persoane care încheie căsătoria. Căsătoria religioasă nu se reduce la Cununie: are și o parte nereligioasă, adică înțelegerea firească stabilită prin consensul celor doi.",
+       "De ce consensul e temelia: el este baza naturală a căsătoriei, rânduită de Creator în firea omului, conceput ca unitate: bărbat și femeie l-a făcut (Facerea 1, 27). Fără acest consens, binecuvântarea religioasă nu poate fi dată, iar dacă se dă, nu produce efectul haric al acestei lucrări.",
+       "Căsătoria, act de împlinire: viața omenească nu e deplină nici numai sub aspectul femeiesc, nici numai sub cel bărbătesc; fiecare este, cum îi spune și numele, numai o parte din om. Prin legătura dintre cele două se face adevărata împlinire a vieții omenești, singurul mijloc cu putință de a transmite viața.",
+       "Săvârșitorii: numai episcopul și preotul, cu hirotonie validă, adică nefiind sub o pedeapsă care să-i oprească de la săvârșirea Tainelor.",
+       "A doua cerință: competența, adică îndreptățirea legală de a săvârși Tainele în general și Cununia în special. Floca amintește că, dintr-o anumită vreme, s-a socotit că episcopii, fiind monahi, adică lepădați de cele lumești, nu ar avea îngăduința să săvârșească Cununia (Nomocanonul slav).",
+       "A treia cerință: ca săvârșitorul să fie prezent, adică de față cu persoanele cărora le administrează Taina.",
+       "Condițiile religioase ale primitorilor: dreapta credință; botezul valid; calitatea de membru al Bisericii cu toate drepturile, deci să nu fie excomunicat, anatematizat sau sub vreo pedeapsă care l-ar opri, fie și simpla oprire de la Împărtășanie; niciunul să nu fie logodit bisericește cu altcineva; niciunul să nu fie căsătorit.",
+       "Condiții religioase privitoare la partea femeiască, din Biserica veche: să nu facă parte din vreuna din asociațiile religioase ale văduvelor, presbiterelor, ascetelor, fecioarelor sau diaconeselor, și mai ales să nu aibă hirotesie întru diaconiță (can. 15, IV ec.).",
+       "Voturile: niciunul să nu fi depus voturile monahale sau alte voturi, cum era votul necăsătoriei la care erau datoare femeile din asociațiile presbiterelor, văduvelor, ascetelor și fecioarelor (can. 16, IV ec.) și diaconeselor (can. 15, IV ec.).",
+       "Nunii: să fie ortodocși cununați bisericește, iar nu de altă confesiune și cu atât mai puțin de altă religie.",
+       "Dispensa: să aibă dispensă de impedimentele religioase de la care aceasta se poate obține.",
+       "Condițiile morale: să fie conștienți, adică teferi la minte și răspunzători; să poată da consensul în mod liber, fără să fie prejudiciat de nimic; să fie morali, adică să nu fi săvârșit fapte grele care i-ar descalifica.",
+       "Condiția morală privitoare la soțiile candidaților la preoție: să fie fecioare (Novelele lui Justinian; Pravila Mare, Glavele 58 și 61) și, în general, de condiție morală neîntinată (can. 17, 18 ap.; 44, VI ec.), adică să nu fie văduve sau divorțate.",
+       "Înrudirea morală: să nu fie rude prin adopțiune sau înfiere, ori prin tutelă, în gradele în care căsătoria ar fi oprită.",
+       "Condițiile fizice: să nu fie de același sex, ci una parte bărbătească și una parte femeiască; să aibă sănătatea fizică trebuitoare; vârsta cerută.",
+       "Condițiile sociale: să fie cetățeni ai statului în care vor să încheie căsătoria și să aibă liberul exercițiu al drepturilor civile; să aibă deplină libertate socială, adică să nu fie în detenție sau în vreo situație în care nu pot lua singuri hotărârea; să aibă aprobarea autorității superioare când e nevoie, cum e binecuvântarea arhierească pentru candidatul la hirotonie; să fi încheiat în prealabil căsătoria civilă și să prezinte dovada; să aibă dispensele trebuitoare.",
+       "Categoriile fără deplină libertate socială: deținuții, în trecut sclavii și alte categorii dependente, unele categorii de funcționari ai statului, cei aflați sub arme, și, în parte, cei din starea clericală.",
+       "Rânduielile despre modul administrării: cei care vor să se căsătorească să se mărturisească mai înainte și să primească dezlegare de păcate.",
+       "Vestirile: înainte de căsătorie și de cununie se fac vestirile, acolo unde se practică, adică anunțarea în trei duminici sau sărbători la rând a hotărârii de a se căsători, ca să se dea putința de a fi oprite căsătoriile în calea cărora stau impedimente grele și necunoscute. Lor le corespunde, în viața civilă, afișarea anunțului de căsătorie.",
+       "Logodna: s-a ajuns ca ea să se săvârșească în același ritual cu cununia, ca să se ferească încurcăturile și neînțelegerile care puteau să apară în vremea dintre logodnă și cununie, când se oficiau separat. Rânduiala nu oprește însă săvârșirea logodnei bisericești ca act deosebit, cu mult înaintea cununiei.",
+       "Condițiile aparte ale logodnei, care au existat cândva: priveau vârsta și libertatea celor care voiau să se logodească, îngăduind-o chiar minorilor, fără ca asta să însemne și îngăduirea căsătoriei înainte de majorat.",
+       "Efectele juridice bisericești ale Cununiei: cei cununați formează cea mai mică unitate socială religioasă, adică familia creștină sau sanctuarul familial creștin, care intră, împreună cu altele, în alcătuirea unei comunități locale.",
+       "Un trup: deși fiecare dintre cele două persoane își păstrează individualitatea, ele sunt socotite ca formând un trup și contează ca atare în toate regulile despre rudenie și despre socotirea gradelor de înrudire.",
+       "Celelalte efecte: între soți se nasc îndatoriri și drepturi deopotrivă și egale sub raport religios; soții au aceleași drepturi și îndatoriri față de copii; legătura îi obligă să viețuiască împreună până la sfârșitul vieții.",
+       "Încetarea: e primită numai pentru cauza firească a morții și pentru cauze asemuite cu moartea.",
+       "Divorțul: despărțirea unei căsătorii valid încheiate nu se îngăduie în principiu decât pentru adulter, și în chip excepțional pentru motive care pot fi asemuite cu moartea parțială sau totală, fie fizică, fie religioasă, fie morală, fie civilă.",
+       "Ce sunt impedimentele: nu sunt altceva decât piedicile care stau în calea încheierii unei căsătorii sau a administrării valide a Cununiei. Privite în sine, nu au conținut pozitiv și propriu, ci constau tocmai în lipsa condițiilor trebuitoare. De aceea se definesc mai bine în chip negativ.",
+       "Cum se sistematizează: urmând întocmai schema condițiilor. Așa cum condițiile se împart în cele privitoare la săvârșitor, la primitori și la modul administrării, iar cele privitoare la primitori în religioase, morale, fizice și sociale, tot așa se împart și impedimentele.",
+       "Impedimentele cele mai însemnate privitoare la primitori: înrudirea; lipsa consensului liber; starea civilă a vreunuia dintre ei, adică de logodit, căsătorit, de trei ori căsătorit, monah, sau cleric hirotonit ori hirotesit cel puțin ipodiacon; lipsa însușirilor morale; lipsa unor însușiri fizice; lipsa dispenselor.",
+       "Înrudirea, pe trepte: după natura ei poate fi religioasă, morală sau fizică. În grade mai îndepărtate nu e piedică, sau e o piedică de la care se poate da dispensă. În grade prea apropiate e piedică de la care nu se poate da dispensă, iar căsătoria încheiată totuși e socotită nulă, adică nu ca una încheiată care trebuie anulată, ci ca una care nu s-a încheiat.",
+       "Viciile consensului: violența (vis), răpirea (raptus), când nu e doar o înscenare sprijinită pe consens liber, înșelăciunea sau amăgirea (dolus, fraus), și spaima sau teama (metus) stârnită de amenințări grele, care exercită presiuni morale la care nu se poate rezista.",
+       "Consensul socotit viciat sau inexistent: la cel atins de debilitate mintală, la cei cu alienație mintală, la cei în stare de ebrietate, și la cei puși sub curatelă sau tutelă.",
+       "Logodna bisericească nedesfăcută: cei care vor să se cunune cu altcineva decât cel cu care au fost logodiți trebuie mai întâi să ceară desfacerea logodnei bisericești.",
+       "De ce logodna e piedică la hirotonie: logodna bisericească se socoteşte ca primă căsătorie, iar căsătoria cu cununie ca a doua. Fiindcă cei căsătoriți de două ori nu pot fi hirotoniți (can. 17 ap.), logodna bisericească devine, chiar desfăcută, un impediment la hirotonie, pentru care trebuie dispensă.",
+       "Dacă a fost tăinuită: dacă se dovedește că și-a ascuns logodna bisericească și a încheiat căsătoria cu altcineva fără să o desfacă și fără dispensă, candidatul se supune pedepselor bisericești.",
+       "Starea de căsătorie, de două feluri: căsătorit numai civil, sau căsătorit civil și cununat bisericește. În amândouă cazurile e un impediment de la care nu se poate da dispensă; o nouă căsătorie încheiată totuși e socotită nulă din clipa încheierii.",
+       "Răspunderea penală: răspund atât delegatul de stare civilă care ar oficia o astfel de căsătorie, cât și slujitorul bisericesc care ar binecuvânta-o.",
+       "Ce trebuie mai întâi: slujitorul nu poate cununa decât după ce cei în cauză au obținut divorțul civil și bisericesc, dacă fuseseră căsătoriți și religios, ori numai divorțul civil, dacă încheiaseră numai căsătoria civilă. Uneori nu e nevoie de divorț, ci de actul de anulare sau de actul prin care justiția stabilește că o căsătorie a încetat prin declararea unuia dintre soți ca mort.",
+       "Oprirea căsătoriei a patra: dacă vreunul dintre cei care vor să se cunune a fost până atunci căsătorit de trei ori, chiar numai civil, cununia e oprită. Măsura a fost luată de un sinod întrunit la Constantinopol în anul 920 și a fost primită în toată Ortodoxia ca având puterea unui canon general obligatoriu.",
+       "Cât de strict se aplică: nu se ține seamă nici că persoana a rămas văduvă prin deces din cele trei căsătorii, nici că vreuna ar fi fost declarată nulă sau anulată. Biserica Apuseană, dimpotrivă, se conduce după aceste considerente și îngăduie, în caz de văduvie sau de nulitate, nu numai patru, ci și mai multe căsătorii.",
+       "Monahii: după canonul 16 al Sinodului IV ecumenic, și în Biserica veche și după legile de stat, monahii dobândeau o stare civilă de celibatari cărora le era oprită căsătoria sub pedepse aspre. Depunerea voturilor avea caracterul unui act prin care se schimbă starea civilă, din mirean celibatar în celibatar monah, stare care atrăgea oprirea de a se căsători."
+      ],
+      "extra": [
+       "Paginile din manual: pp. 67–76.",
+       "Punctul cu logodna bisericească socotită primă căsătorie e cel mai surprinzător din capitol și cel mai des cerut; se ține minte împreună cu canonul 17 apostolic.",
+       "Viciile consensului se rețin mai ușor pe latinește, cum le dă și manualul: vis, raptus, dolus, metus."
+      ],
+      "termeni": [
+       [
+        "consens",
+        "Învoirea liberă a celor doi; baza firească a căsătoriei, fără de care Cununia nu lucrează."
+       ],
+       [
+        "impediment",
+        "Piedică la căsătorie sau la cununie; constă în lipsa unei condiții trebuitoare."
+       ],
+       [
+        "vestiri",
+        "Anunțarea hotărârii de căsătorie în trei duminici sau sărbători la rând."
+       ],
+       [
+        "vis, raptus, dolus, metus",
+        "Violența, răpirea, înșelăciunea și teama: cele patru vicii ale consensului."
+       ],
+       [
+        "nunii",
+        "Martorii cununiei; se cer ortodocși și cununați bisericește."
+       ],
+       [
+        "căsătorie nulă",
+        "Căsătorie socotită ca și neîncheiată, nu ca una încheiată care se anulează."
+       ],
+       [
+        "curatelă",
+        "Ocrotirea legală a unei persoane cu capacitate redusă; viciază consensul."
+       ],
+       [
+        "sanctuar familial",
+        "Numele dat de Floca familiei creștine, cea mai mică unitate socială religioasă."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care e definiția căsătoriei și cele două elemente ale ei?",
+        "Legătura bărbatului și a femeii prin însoțire pentru întreaga viață și pentru a se împărtăși unul altuia de drepturile dumnezeiești și omenești; definiția e a lui Herenius Modestinus. Cele două elemente sunt consensul firesc și elementul religios, care îl pecetluiește și îl sfințește."
+       ],
+       [
+        "Care sunt condițiile primitorilor Cununiei?",
+        "Religioase (dreapta credință, botez valid, drepturi deplin, nelogodit, necăsătorit, nuni ortodocși, fără voturi), morale (conștiință, consens liber, moralitate, fără înrudire morală), fizice (sex deosebit, sănătate, vârstă) și sociale (cetățenie, libertate socială, aprobări, căsătorie civilă încheiată)."
+       ],
+       [
+        "Care sunt efectele juridice bisericești ale Cununiei?",
+        "Se întemeiază familia creștină, ca cea mai mică unitate socială religioasă; cei doi sunt socotiți un trup la socotirea rudeniei; se nasc drepturi și îndatoriri egale între soți și față de copii; sunt datori să viețuiască împreună până la sfârșit; încetarea se primește numai prin moarte sau prin cauze asemuite cu ea, iar divorțul în principiu numai pentru adulter."
+       ],
+       [
+        "De ce logodna bisericească poate fi piedică la hirotonie?",
+        "Fiindcă se socotește ca primă căsătorie, iar cununia cu altcineva ca a doua. Cum cei căsătoriți de două ori nu pot fi hirotoniți (can. 17 ap.), logodna bisericească, chiar desfăcută, cere dispensă; dacă a fost tăinuită, candidatul se supune pedepselor."
+       ]
+      ],
+      "test": [
+       [
+        "Definiția căsătoriei primită de Biserică este a lui:",
+        [
+         "Herenius Modestinus",
+         "Ulpian",
+         "Justinian"
+        ],
+        0
+       ],
+       [
+        "Căsătoria a patra a fost oprită de sinodul de la Constantinopol din anul:",
+        [
+         "879",
+         "897",
+         "920"
+        ],
+        2
+       ],
+       [
+        "Cele patru vicii ale consensului sunt:",
+        [
+         "vis, raptus, dolus, metus",
+         "vis, fraus, error, metus",
+         "raptus, dolus, error, culpa"
+        ],
+        0
+       ],
+       [
+        "Logodna bisericească se socotește:",
+        [
+         "o simplă făgăduință",
+         "prima căsătorie",
+         "fără urmări canonice"
+        ],
+        1
+       ],
+       [
+        "Divorțul se îngăduie în principiu pentru:",
+        [
+         "adulter",
+         "neînțelegere",
+         "lipsa copiilor"
+        ],
+        0
+       ],
+       [
+        "Cununia poate fi săvârșită de:",
+        [
+         "episcop și preot",
+         "și de diacon",
+         "și de monah nehirotonit"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "9. Rudenia religioasă și morală ca impediment",
+      "intro": "Un bărbat care voia să scape de soția lui își ținea dinadins propriul copil la botez. Prin asta devenea cu ea rudă religioasă de gradul doi, iar canonul 53 Trulan cerea despărțirea lor. Floca scrie limpede că din acest canon s-au făcut numeroase abuzuri, și arată și de ce motivarea lui nu stă în picioare.",
+      "retine": "Regula de socotire e una singură: câte nașteri sunt, atâtea grade de înrudire. Nășia de la botez e impediment până la gradul doi fără dispensă, iar în gradul trei cu dispensă. Nășia de la cununie, neprevăzută în canoane, s-a impus prin obicei până la gradul trei. Tutela e impediment numai în gradul întâi și numai cât durează. Adopțiunea, până la gradul doi în practica bisericească, până la trei în Codul familiei.",
+      "ob": [
+       "să aplici regula de socotire a gradelor de înrudire",
+       "să dai gradele nășiei de la botez și de la cununie, cu dispensele",
+       "să arăți ce este rudenia morală și care sunt cele trei feluri",
+       "să explici de ce logodna bisericească e impediment"
+      ],
+      "puncte": [
+       "De unde vin regulile: mai întâi din legea mozaică și din dreptul roman, după care se conduceau toți creștinii din primele veacuri. Apostolii le-au confirmat și au adăugat unele norme noi, pe temeiuri religioase; apoi au fost completate prin obicei și prin legiferare canonică.",
+       "Până când nu a existat o rânduială uniformă: cel puțin până în veacul al VII-lea, adică până la Sinodul Trulan (692). Abia acel sinod reglementează uniform, prin canonul 53, limitele înrudirii religioase din ținerea la botez, și prin canonul 54 limitele înrudirii de sânge și ale cuscriei.",
+       "Izvoarele de stat: Codex Theodosianus (438), Codex Justinianeus și Novelele, apoi Vasilicalele (910–912). Din veacul al VIII-lea înainte au mai adus hotărâri și unele sinoade endemice, precum și unii împărați bizantini.",
+       "Avertismentul manualului: nici până astăzi limitele în care feluritele raporturi de rudenie devin impedimente nu sunt reglementate în chip uniform.",
+       "Semnele convenționale ale schemelor, fiindcă fără ele nu se pot citi schițele din manual: pătrățelul e familia, adică soț și soție; cercul e partea bărbătească; triunghiul e partea femeiască, semn folosit din antichitatea greco-romană-egipteană.",
+       "Liniile: linia verticală scurtă între două persoane înseamnă nașterea fizică; linia curbă boltită în jos, cu capetele pe un cerc și pe un triunghi, înseamnă căsătoria; aceeași linie boltită în sus înseamnă legătura din afara căsătoriei, adică concubinajul; linia curbă din mici segmente înseamnă logodna.",
+       "Celelalte linii: linia verticală din segmente e filiația adoptivă; linia punctată e filiația religioasă din ținerea la botez; linia din segmente și puncte e înrudirea religioasă din asistarea la cununie; linia sinuoasă verticală e tutela; iar o diagonală trasă peste orice semn înseamnă încetarea din viață a persoanei sau încetarea legăturii.",
+       "Regula de socotire: se socotesc atâtea grade de înrudire câte nașteri despart o persoană de alta, sau câte acte asemănătoare nașterii fizice, adică nașteri religioase sau morale, le despart. Pe scurt: câte nașteri sunt, atâtea grade de înrudire.",
+       "Când se întâlnesc felurile: dacă nașterile fizice se întâlnesc cu cele morale sau religioase, fiecare naștere numără un grad, iar șirul nu se întrerupe la trecerea de la un fel la altul.",
+       "Pildele pe linie directă: tată–fiu, 1 grad; moș–nepot, 2 grade. La fel socotit în sus: fiu–tată, 1 grad; nepot–moș, 2 grade.",
+       "Pildele pe linie colaterală: frați, 2 grade; veri primari, 4 grade; veri de-al doilea, 6 grade; unchi–nepot, 3 grade; străunchi–strănepot, 4 grade.",
+       "Nășia de la botez, la început: era socotită impediment numai între naș și fin, adică în gradul întâi. Rânduiala s-a impus prin obicei și a fost consacrată printr-o lege din anul 530 a împăratului Justinian.",
+       "Canonul 53 al Sinodului VI ecumenic: întinde impedimentul până la gradul doi, oprind limpede căsătoria între naș și mama finului, iar dacă s-ar încheia totuși, cerând despărțirea și supunerea celor doi la epitimiile pentru desfrânați.",
+       "Motivarea canonului: că rudenia duhovnicească e mai presus decât legătura cea după trup.",
+       "Abuzul născut din el: Floca arată că dispoziția a fost folosită nu o singură dată ca să se obțină divorțul. Soțul, știind cuprinsul canonului, își ținea cu bună știință propriul fiu sau propria fiică la botez, după care urma aplicarea canonului, adică despărțirea, soții fiind supuși și epitimiilor pentru desfrânare.",
+       "Critica motivării, la Floca: formula canonului e menită să impresioneze, dar nu se potrivește realităților la care se referă. E adevărat că cele duhovnicești sunt mai presus de cele trupești în general, dar de aici nu urmează că raportul dintre înrudirea religioasă și cea fizică se judecă la fel, fiindcă înrudirea de sânge statornicește o legătură mai strânsă, mai vie și cu o rază mai largă, deci și o solidaritate mai mare.",
+       "Dovada din canoanele înseși: însuși canonul 53, care nu întinde impedimentul religios cât pe cel de sânge, și canonul 54 care urmează, arată că înrudirea religioasă nu a fost socotită în practică mai grea decât cea fizică. La fel arată toată legislația și practica de după aceea.",
+       "Ce au făcut Vasilicalele: au întins până la gradul trei, în toate cazurile, impedimentul nășiei de la botez.",
+       "Ce s-a păstrat în practică: acest fel de rudenie a fost socotit impediment până în gradul doi în toate cazurile, și foarte rar până în gradul trei, unde prin obicei s-a statornicit că se poate da dispensă. În gradele întâi și doi nu se poate cere și nici obține dispensă, ținându-se la canonul 53.",
+       "Nășia de la cununie: nu e prevăzută în vechile rânduieli canonice, ci s-a impus prin obicei, fiind asemuită cu nășia de la botez. S-a statornicit ca impediment până în gradul trei exclusiv în toate cazurile, cu putința de a se da dispensă în gradul trei.",
+       "Pravila cea Mare de la Târgoviște (1652): întinde acest impediment chiar până în gradul patru, iar pe cel al nășiei de la botez îl asemuie cu înrudirea de sânge, adică până la gradul șapte inclusiv, între descendenții nașului și ai finului. Rânduiala aceasta nu s-a păzit decât arareori și a căzut în desuetudine.",
+       "Unde se practică nășia de la cununie: nu în toate Bisericile Ortodoxe locale, ci în practica generală a Bisericii Ortodoxe Române și a celei Sârbe; în altele, cum e Biserica Bulgară, numai ca practică parțială, în unele ținuturi.",
+       "Cele trei feluri de rudenie morală: din tutelă, din adopțiune sau înfiere, și din logodna bisericească.",
+       "Tutela: cel mai simplu fel de rudenie morală, impediment numai într-un singur grad, adică între tutore și persoana aflată sub tutelă, dacă una e parte bărbătească și cealaltă femeiască, și numai pentru durata tutelei.",
+       "Cum se citește regula tutelei: ținând seamă dacă între tutore și cel tutelat nu există, independent de tutelă, și altă înrudire, religioasă, morală, de sânge sau de cuscrie.",
+       "Adopțiunea: asemănătoare formal cu tutela, dar deosebită prin firea ei, fiindcă naște raporturi depline de familie și pentru toată viața, între cel care înfiază și cel înfiat, și între ceilalți membri ai familiilor lor. De aceea e impediment în toate cazurile până în gradul trei.",
+       "Cum s-a fixat întinderea: mai întâi prin obicei, prin analogie cu nășia de la botez, deci până la gradul doi inclusiv. Obiceiul a fost întărit juridic printr-o novelă a împăratului Leon al VI-lea Filosoful, care oprește căsătoria între frații adoptivi, aflați în gradul doi.",
+       "Încercarea de întindere: mai târziu, tot prin analogie cu nășia de la botez, s-a încercat întinderea până la gradul șapte, dar în practică nu a trecut de gradul patru inclusiv, după vechile norme ale dreptului roman.",
+       "Cum a rămas: Biserica, binecuvântând prin slujbă anume actul adopțiunii, a socotit înrudirea impediment cel mult până în gradul patru; apoi, slăbind practica binecuvântării, a coborât impedimentul la gradul doi inclusiv, rânduială care se păstrează.",
+       "Deosebirea față de legile statului: Codul familiei întinde impedimentul înfierii până în gradul trei în toate cazurile. Așadar, numai la acest singur fel de rudenie practica bisericească e mai puțin aspră decât legile de stat.",
+       "Logodna bisericească: al treilea fel de rudenie morală, cel care naște cele mai multe încurcături. Logodna civilă nu e socotită creatoare de impediment.",
+       "Părerea greșită pe care o combate Floca: că logodna ar fi îngăduită, în principiu și fără dispensă, chiar în cazuri în care nu e îngăduită căsătoria. Este greșită fiindcă logodna nu e un act cu scop în sine și nu creează o stare civilă de durată, ci una trecătoare: scopul ei e numai căsătoria.",
+       "Urmarea: dacă s-ar îngădui logodirea unor persoane care nu se pot căsători, s-ar face un act potrivnic scopului logodnei și ar fi induse în eroare și încurcate în viață persoane de a căror necunoaștere se abuzează. Deci toate impedimentele care opresc căsătoria opresc și logodna.",
+       "Singura excepție primită: cea privitoare la vârstă, adică un impediment care piere de la sine cu trecerea vremii. Tocmai de aceea s-a îngăduit în trecut logodna între persoane care nu aveau vârsta pentru căsătorie și nici măcar o vârstă pentru care s-ar fi putut da dispensă.",
+       "De ce logodna naște înrudire: fiindcă încheierea ei cere aceleași condiții și înlăturarea acelorași impedimente ca și căsătoria, iar făgăduința solemnă sau arvuna căsătoriei, în care stă de fapt logodna, înseamnă anticiparea căsătoriei, deci statornicirea relațiilor de apropiere pe toată scara pe care le dă căsătoria.",
+       "Cum s-a socotit în practică: impedimentele născute din logodnă au fost prețuite felurit, mergându-se la început spre restrângere, fie numai până la gradul doi al rudelor de sânge ale vreunuia dintre logodnici, fie cel mult până la gradul șase, socotindu-se însă impediment numai înrudirea unui logodnic cu consângenii celuilalt, nu și între consângenii unuia și consângenii celuilalt.",
+       "Critica lui Floca aici: așa se face o reglementare numai parțială, căreia îi dă expresie și canonul 98 Trulan. Nimeni nu poate ignora că o legătură se statornicește și între consângenii unuia și ai celuilalt, uneori chiar mai apropiată, cum e între părinții, copiii sau frații logodnicilor.",
+       "Absurditatea la care duce litera: ar urma că între rudele de gradul cinci și șase ale unui logodnic și celălalt logodnic nu s-ar putea încheia căsătorie, dar s-ar putea încheia între copiii celor doi logodnici, între părinții lor și chiar între frații lor, ceea ce e o încălcare mult mai gravă a apropierii care face însăși esența rudeniei."
+      ],
+      "extra": [
+       "Paginile din manual: pp. 83–92.",
+       "Regula „câte nașteri, atâtea grade” se exersează pe schițe; fără câteva exerciții pe hârtie nu se ține minte, cum spune și manualul.",
+       "La examen, deosebirea cerută cel mai des: nășia de la botez are temei în canonul 53 Trulan; nășia de la cununie nu are canon, doar obicei, și numai în unele Biserici."
+      ],
+      "termeni": [
+       [
+        "grad de înrudire",
+        "Numărul nașterilor, fizice, religioase sau morale, care despart două persoane."
+       ],
+       [
+        "nășie",
+        "Înrudirea religioasă născută din ținerea la botez sau din asistarea la cununie."
+       ],
+       [
+        "linie directă",
+        "Șirul descendenților și ascendenților: tată, fiu, nepot."
+       ],
+       [
+        "linie colaterală",
+        "Rudele din ramuri deosebite: frați, veri, unchi și nepoți."
+       ],
+       [
+        "tutelă",
+        "Ocrotirea legală a unui minor; impediment numai în gradul întâi, cât durează."
+       ],
+       [
+        "adopțiune",
+        "Înfierea; naște raporturi depline de familie, impediment până la gradul doi în practica bisericească."
+       ],
+       [
+        "sinod endemic",
+        "Sinodul alcătuit din ierarhii aflați la Constantinopol, care lua hotărâri de însemnătate generală."
+       ],
+       [
+        "Vasilicale",
+        "Culegerea de legi bizantine din anii 910–912."
+       ],
+       [
+        "desuetudine",
+        "Ieșirea din uz a unei rânduieli, prin nefolosire."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Cum se socotesc gradele de înrudire?",
+        "Câte nașteri despart două persoane, atâtea grade sunt; se socotesc deopotrivă nașterile fizice, religioase și morale, iar șirul nu se întrerupe la trecerea de la un fel la altul. Așa: frați 2 grade, veri primari 4, unchi–nepot 3."
+       ],
+       [
+        "Până la ce grad e impediment nășia, de la botez și de la cununie?",
+        "Nășia de la botez, până la gradul doi fără putință de dispensă, după canonul 53 Trulan, iar în gradul trei cu dispensă, după obicei; Vasilicalele o întindeau la trei în toate cazurile. Nășia de la cununie, neprevăzută în canoane, s-a impus prin obicei până la gradul trei, cu dispensă în acel grad."
+       ],
+       [
+        "Care sunt cele trei feluri de rudenie morală și gradele lor?",
+        "Tutela, impediment numai în gradul întâi și numai cât durează; adopțiunea, până la gradul doi în practica bisericească, până la trei în Codul familiei; și logodna bisericească, cea mai încurcată, fiindcă se asemuie cu căsătoria."
+       ],
+       [
+        "De ce logodna bisericească e impediment?",
+        "Fiindcă nu e un act cu scop în sine, ci numai anticiparea căsătoriei: cere aceleași condiții și statornicește aceleași legături de apropiere. De aceea toate impedimentele care opresc căsătoria opresc și logodna, afară de cel al vârstei, care piere cu trecerea vremii."
+       ]
+      ],
+      "test": [
+       [
+        "Regula de socotire a gradelor este:",
+        [
+         "câte nașteri sunt, atâtea grade",
+         "câte generații sunt, atâtea grade",
+         "câte căsătorii sunt, atâtea grade"
+        ],
+        0
+       ],
+       [
+        "Verii primari sunt rude de sânge în gradul:",
+        [
+         "trei",
+         "patru",
+         "șase"
+        ],
+        1
+       ],
+       [
+        "Nășia de la botez e reglementată de:",
+        [
+         "can. 53 Trulan",
+         "can. 54 Trulan",
+         "can. 98 Trulan"
+        ],
+        0
+       ],
+       [
+        "Nășia de la cununie se întemeiază pe:",
+        [
+         "un canon ecumenic",
+         "obicei",
+         "o novelă imperială"
+        ],
+        1
+       ],
+       [
+        "Tutela e impediment:",
+        [
+         "în gradul întâi, cât durează tutela",
+         "până la gradul trei",
+         "pe toată viața"
+        ],
+        0
+       ],
+       [
+        "Adopțiunea e impediment, în practica bisericească de azi, până la gradul:",
+        [
+         "doi",
+         "trei",
+         "patru"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "10. Rudenia fizică: sângele și cuscria",
+      "intro": "Cuscria de felul al doilea, adică înrudirea dintre consângenii celor doi soți, ajunge să fie piedică până în gradul șapte, la fel ca sângele. Floca spune pe față că asta frapează, și că la temelia ei stă nu un principiu bisericesc, ci o mentalitate mai mult bizantină, impusă de un sinod din anul 996.",
+      "retine": "Rudenia de sânge e impediment până în gradul șapte inclusiv, pe linie directă nelimitat în practică. Cuscria de felul întâi, între un soț și consângenii celuilalt, e impediment până la patru, pe linie directă la infinit, iar pe colaterală până la cinci. Cuscria de felul al doilea până la cinci, iar în șase și șapte numai când se produce amestec ilicit de nume. Cuscria de felul al treilea, până la trei, numai din obicei.",
+      "ob": [
+       "să dai gradele rudeniei de sânge și cine acordă dispensa",
+       "să deosebești cele trei feluri de cuscrie",
+       "să explici ce este amestecul ilicit de nume",
+       "să arăți ce prevede Codul familiei, față de rânduiala bisericească"
+      ],
+      "puncte": [
+       "Cele două modalități ale rudeniei fizice: rudenia de sânge și rudenia cuscriei.",
+       "Normele de la început pentru sânge: cele ale dreptului mozaic, din capitolul 18 al Leviticului, după care e oprită căsătoria între rudele de sânge, atât în linie directă, cât și colaterală, până la gradul trei inclusiv.",
+       "Dreptul roman: nu întindea nici el impedimentul peste gradul trei. Împăratul Teodosie cel Mare l-a întins la gradul patru, oprind căsătoria între verii primari.",
+       "Ce s-a întâmplat: norma s-a lovit de rânduielile mai vechi, care nu treceau de gradul trei, așa încât practic s-a îngăduit și căsătoria între verii primari, până când Sinodul Trulan, prin canonul 54, a oprit-o din nou și categoric, oprind totodată căsătoria între rudele de sânge de gradul patru în toate cazurile, și pe linie directă și pe colaterală.",
+       "Întinderile de după: Vasilicalele au mers până la gradul șase în toate cazurile; gradul șapte a fost adăugat mai întâi provizoriu, de un sinod întrunit la Constantinopol între 1025 și 1043, și definitiv de un alt sinod de la Constantinopol, din 1166.",
+       "Regula de azi pentru sânge: atât pe linie directă, cât și pe linie colaterală, e impediment până în gradul șapte inclusiv.",
+       "Pe linie directă: practica vieții bisericești a statornicit că e impediment nelimitat, s-ar putea spune până la infinit, deși legiuirile nu pomenesc decât cel mult gradul șapte. Motivul e simplu: între grade mai îndepărtate nici nu e cu putință o legătură, fiindcă abia dacă se mai găsesc în viață rude de sânge pe linie directă până în gradul cinci.",
+       "Dispensele pe linie colaterală: în gradele șapte, șase și cinci dispensa o poate da episcopul; până la gradul trei nu se poate cere și nici obține dispensă; în gradul patru, la verii primari, dispensa se poate obține numai de la sinod.",
+       "Cele trei feluri de cuscrie: întâi, între un soț și consângenii celuilalt; a doua, între consângenii celor doi soți; a treia, între membrii a două familii, legați printr-o a treia familie, adică prin cel puțin două căsătorii.",
+       "Cuscria de felul al treilea, mai exact: înrudirea dintre membrii a două familii care se mijlocește printr-o a treia, fie prin căsătoria a cel puțin doi membri dintr-o familie centrală cu membri din două familii laterale, fie prin căsătoria succesivă a unui membru din familia centrală.",
+       "Cuscria de felul întâi, temeiul: Biserica s-a orientat după Levitic 18 și după dreptul roman, socotind-o impediment până în gradul trei în toate cazurile.",
+       "Cum a crescut: deși nu era prevăzută pentru toate cazurile nici în Levitic, nici în Vasilicale, nici în canonul 54 Trulan, în practică Biserica a socotit-o impediment în toate cazurile mai întâi până la gradul trei, iar de la canonul 54 până la gradul patru inclusiv.",
+       "Deosebirea de linii la cuscria întâi: pe linia directă impedimentul a fost întins la infinit; pe linia colaterală a fost întins mai târziu, prin analogie cu rudenia de sânge, până la gradul cinci.",
+       "Dispensele la cuscria întâi: în gradele cinci și șase le dă episcopul, iar în gradul patru numai sinodul.",
+       "Cuscria de felul al doilea, temeiul: a fost socotită din început impediment de aceeași greutate ca cea de felul întâi, Biserica orientându-se după dreptul roman și după obiceiul statornicit între creștini. Pe temeiul acestora și al canonului 54 Trulan, a fost socotită impediment până în gradul patru inclusiv.",
+       "Întinderea: cu timpul a fost întinsă până în gradul șase inclusiv, de sinodul de la Constantinopol din anul 996.",
+       "Deosebirea pentru gradul șase: numai atunci e piedică dacă prin căsătorie s-ar produce așa-numitul amestec necuviincios de nume, adică confuzia ilicită a numelor; altfel, căsătoria e îngăduită și între rudele de gradul șase.",
+       "Temeiul acestei deosebiri: un principiu rostit de canonul 87 al Sf. Vasile cel Mare. Astfel, în acel caz, impedimentul cuscriei de felul al doilea s-a întins până în gradul șapte.",
+       "Observația lui Floca: lucrul pare curios și frapează, fiindcă o înrudire destul de îndepărtată, cum e cuscria de felul al doilea, e socotită impediment de o greutate la fel de mare ca înrudirea de sânge, căci numai aceea merge până la gradul șapte inclusiv.",
+       "Ce este amestecul de nume, în general: de obicei toate căsătoriile între rude produc un amestec de nume, fiindcă două persoane care aveau pe scara înrudirii o poziție cu un nume anume dobândesc prin căsătorie un nume nou, fără să-l piardă pe cel vechi. Numele vechi și noi se amestecă.",
+       "Când e licit și când e ilicit: dacă amestecul se face în limitele gradelor care îngăduie căsătoria, cu sau fără dispensă, se numește amestec licit, îngăduit sau onest. Dacă se face prin căsătoria între persoane a căror înrudire nu le îngăduie căsătoria nici cu dispensă, se numește amestec ilicit, neonest sau rușinos. Caracterul lui ilicit se trage, de fapt, din caracterul ilicit al căsătoriei.",
+       "Felul grav al amestecului ilicit: acela în care, prin căsătoria între două rude de cuscrie de felul al doilea, unele persoane care pe scara înrudirii se aflau sub nivelul părinților ajung la nivelul parental sau chiar deasupra lui, devenind, de pildă, un fiu sau un nepot cvasi-cumnat al tatălui, ori chiar cvasi-unchi al tatălui.",
+       "De ce e socotit rușinos: fiindcă prin el nu numai că s-ar nesocoti, ci s-ar încălca de-a dreptul respectul datorat părinților.",
+       "Urmarea practică: dacă la un proiect de căsătorie între cuscri de felul al doilea se constată că s-ar produce un asemenea amestec, înrudirea e impediment și în gradul șase și în gradul șapte.",
+       "Amestecul prezumtiv de nume: un alt fel, mai puțin grav, în care amestecul nu se face prin căsătoria însăși, ci s-ar face abia între urmași, adică între copii. E cazul căsătoriei a doi frați cu două verișoare primare, pomenit de unele scrieri vechi.",
+       "Ce spune Floca despre el: nu-l putem socoti cu adevărat între cazurile care produc, nici măcar prezumtiv, amestec necuviincios de nume, fiindcă nu e mai necuviincios decât amestecul obișnuit care se face între copiii rudelor de sânge între care căsătoria e îngăduită. Impedimentul a fost ridicat de patriarhul Samuil I al Constantinopolului (1763–1768), printr-un Tomos al sinodului endemic, semnat și de patriarhii Alexandriei și Ierusalimului.",
+       "Judecata de fond a lui Floca: căsătoria între rudele la care s-ar produce această confuzie nu se împotrivește scopului general al căsătoriei, nici considerentelor religioase, morale și fizice care au dus la oprirea căsătoriei între rudele mai apropiate. Iar această confuzie de nume e mai puțin gravă decât cea produsă de căsătoria între rude de sânge, chiar îngăduită cu dispensă.",
+       "De aceea: practica bisericească nu dă amestecului ilicit de nume greutatea pe care i-a dat-o o mentalitate mai mult bizantină decât bisericească, impusă în veacul al X-lea prin hotărârea sinodului din 996. Ca urmare, dispensa în gradele șase și șapte ale cuscriei de felul al doilea e lăsată episcopului, nu rezervată sinodului.",
+       "Regulile cuscriei de felul al doilea, pe scurt: impediment în toate cazurile până inclusiv în gradul cinci; în gradele șase și șapte numai dacă s-ar produce amestec ilicit de nume, care în gradul șapte este inevitabil. Dispensele în gradele cinci, șase și șapte le dă episcopul, iar în gradul patru numai sinodul.",
+       "Cuscria de felul al treilea: impediment, după rânduielile bisericești, până inclusiv în gradul trei, așa cum s-a statornicit prin obicei.",
+       "Pe ce se întemeiază: nu pe vreun canon, ci numai pe obicei și pe unele norme ale dreptului roman și bizantin aplicate și în viața Bisericii. Rânduiala s-a generalizat din veacurile al XIII-lea și al XIV-lea, fiind totuși cu putință să se dea dispensă în gradul trei.",
+       "La ce slujesc toate aceste impedimente: la asigurarea celor mai bune condiții pentru încheierea căsătoriei, ferindu-se cauzele religioase, morale și fizice care ar prejudicia sănătatea familiei.",
+       "De ce la gradele apropiate nu se dă dispensă: fiindcă acolo nu doar se prejudiciază căsătoria și familia, ci se nasc adevărate boli care se transmit și duc la dărâmarea instituției familiei, iar cea mai gravă urmare, și fizică și morală, este degenerarea fizică atât a soților rude apropiate, cât și a copiilor născuți din asemenea căsătorii.",
+       "Ce prevede Codul familiei: nici cuscria, nici rudenia religioasă, nici cea din logodnă nu sunt piedici la căsătorie. Rămân numai tutela de gradul întâi, cât durează tutoratul; înfierea până la gradul trei inclusiv, cu dispensă în gradul trei; și înrudirea de sânge până la gradul patru inclusiv, cu dispensă în gradul patru pe linie colaterală, adică la verii primari.",
+       "Cum se înlătură impedimentele: unele pier de la sine, pe cale firească, cum e cel de vârstă prin trecerea vremii, cel de boală prin însănătoșire, cel al neputinței prin redobândirea capacității. Cele mai multe însă, și mai ales cele întemeiate pe înrudire, se înlătură numai prin dispensă.",
+       "Cine dă dispensa: în Biserică, episcopul și sinodul, după caz; în stat, felurite organe ale puterii de stat.",
+       "De ce dreptul episcopului de a dispensa e canonic, deși nu e scris: fiindcă se întemeiază pe un obicei îndelungat, străvechi, care prin păzire a dobândit puterea legii scrise. Pe acest temei, în cele mai multe cazuri episcopul poate da dispensă de toate impedimentele dispensabile; sinodului i s-a rezervat competența numai pentru anumite cazuri, din motive de întărire a disciplinei."
+      ],
+      "extra": [
+       "Paginile din manual: pp. 92–101.",
+       "Un tabel scurt de ținut minte: sânge, 7 grade (dispensă episcop la 5, 6, 7; sinod la 4 între veri primari; nimic sub 3). Cuscrie I, 4 grade (directă la infinit, colaterală 5). Cuscrie II, 5 grade, plus 6 și 7 la amestec de nume. Cuscrie III, 3 grade, numai din obicei.",
+       "Manualul însoțește tot capitolul de schițe grafice; dacă le ai la îndemână, ține minte semnele din modulul 9, altfel nu se pot citi."
+      ],
+      "termeni": [
+       [
+        "rudenie de sânge",
+        "Înrudirea din nașterea firească, pe linie directă sau colaterală."
+       ],
+       [
+        "cuscrie",
+        "Înrudirea născută din căsătorie, între un soț și rudele celuilalt, sau între rudele celor doi."
+       ],
+       [
+        "amestec ilicit de nume",
+        "Confuzia numelor de rudenie produsă de o căsătorie neîngăduită; la Floca, o mentalitate mai mult bizantină."
+       ],
+       [
+        "Levitic 18",
+        "Capitolul mozaic de la care pornesc opririle de căsătorie între rude."
+       ],
+       [
+        "Tomos",
+        "Hotărâre sinodală solemnă; aici, cea a patriarhului Samuil I."
+       ],
+       [
+        "Codul familiei",
+        "Legea de stat românească despre căsătorie, familie și copii, la vremea manualului."
+       ],
+       [
+        "dispensă episcopală",
+        "Dezlegarea de un impediment, dată de episcop în gradele îndepărtate."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Până la ce grad e impediment rudenia de sânge și cine dă dispensa?",
+        "Până în gradul șapte inclusiv, pe linie directă nelimitat în practică. Dispensa o dă episcopul în gradele cinci, șase și șapte; în gradul patru, la verii primari, numai sinodul; până la gradul trei nu se poate da deloc."
+       ],
+       [
+        "Care sunt cele trei feluri de cuscrie?",
+        "Întâi, între un soț și consângenii celuilalt; a doua, între consângenii celor doi soți; a treia, între membrii a două familii legate printr-o a treia, adică prin cel puțin două căsătorii."
+       ],
+       [
+        "Ce este amestecul ilicit de nume?",
+        "Confuzia numelor de rudenie care se produce când se încheie o căsătorie neîngăduită nici cu dispensă. Felul grav e cel în care cineva aflat sub nivelul părinților ajunge, prin căsătorie, la nivelul lor sau deasupra, devenind de pildă cvasi-cumnat al tatălui; prin asta se calcă respectul datorat părinților."
+       ],
+       [
+        "Ce prevede Codul familiei față de rânduiala bisericească?",
+        "Nu socotește piedici nici cuscria, nici rudenia religioasă, nici logodna. Păstrează numai tutela de gradul întâi cât durează, înfierea până la gradul trei cu dispensă în acel grad, și sângele până la gradul patru cu dispensă în gradul patru la verii primari."
+       ]
+      ],
+      "test": [
+       [
+        "Rudenia de sânge e impediment până în gradul:",
+        [
+         "patru",
+         "șase",
+         "șapte"
+        ],
+        2
+       ],
+       [
+        "Gradul șapte la rudenia de sânge a fost fixat definitiv de sinodul de la Constantinopol din:",
+        [
+         "996",
+         "1166",
+         "1025"
+        ],
+        1
+       ],
+       [
+        "Dispensa pentru verii primari o dă:",
+        [
+         "episcopul",
+         "sinodul",
+         "nimeni"
+        ],
+        1
+       ],
+       [
+        "Cuscria de felul al doilea e impediment în toate cazurile până la gradul:",
+        [
+         "patru",
+         "cinci",
+         "șase"
+        ],
+        1
+       ],
+       [
+        "În gradul șapte al cuscriei de felul al doilea, amestecul de nume este:",
+        [
+         "imposibil",
+         "inevitabil",
+         "indiferent"
+        ],
+        1
+       ],
+       [
+        "Cuscria de felul al treilea se întemeiază pe:",
+        [
+         "can. 54 Trulan",
+         "obicei și dreptul roman",
+         "Vasilicale"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "11. Încetarea căsătoriei și divorțul",
+      "intro": "Dacă divorțul bisericesc nu ar dezlega legătura de taină, atunci a doua și a treia cununie n-ar fi taine, ci închipuiri amăgitoare ale tainei, iar Biserica ar binecuvânta bigamia. Cu acest argument Floca dărâmă o părere răspândită și arată de ce mitropolitul Irineu Mihălcescu a alcătuit o rânduială de dezlegare pentru cartea de despărțenie.",
+      "retine": "Biserica n-a stabilit niciodată o listă precisă de motive de divorț. La început a primit un singur motiv, adulterul, cel pe care îl socotește ca atare Mântuitorul însuși. Celelalte motive se grupează în patru categorii, după felul morții cu care sunt asemuite: religioasă, morală, fizică parțială și civilă. Divorțul nu șterge rudeniile născute din căsătorie, deci ele rămân impedimente.",
+      "ob": [
+       "să arăți cum poate înceta căsătoria și ce deosebire e între nulitate, anulare și divorț",
+       "să enumeri cele patru categorii de motive de divorț",
+       "să explici argumentul lui Floca împotriva părerii că divorțul nu dezleagă taina",
+       "să arăți ce efecte are divorțul asupra rudeniei"
+      ],
+      "puncte": [
+       "Încetarea firească: legătura căsătoriei nu încetează în chip normal decât prin moartea unuia dintre soți sau a amândurora. Atunci căsătoria încetează să mai existe, adică își pierde ființa legală.",
+       "Declararea morții: dacă trec cel puțin trei ani de la ultimul semn de viață al unei persoane declarate dispărute, ea poate fi declarată moartă prin hotărâre judecătorească. Prin efectul acelei hotărâri, legătura de căsătorie încetează automat, de la data hotărârii.",
+       "Deci două căi de încetare: moartea firească și declararea unuia dintre soți ca mort prin hotărâre judecătorească.",
+       "Nulitatea: dacă o căsătorie s-a încheiat existând impedimente de la care nu se poate da dispensă, ea e declarată nulă, adică inexistentă sau neîncheiată, chiar dacă s-au făcut formele, fiindcă acele forme sunt socotite fără obiect. Aici nu avem încetarea căsătoriei, ci nulitatea ei, care se declară după o procedură anume. Se numește nulitate absolută.",
+       "Anularea: dacă se constată că o căsătorie a fost legal încheiată, dar lipsa unor condiții a viciat consensul, se trece la anularea ei. În acest caz însă căsătoria e socotită că a avut ființă legală de la data încheierii până la data anulării.",
+       "Divorțul: desfacerea, printr-un act legal, a unei căsătorii care există real și legal, când intervin cauze care fac cu neputință păstrarea legăturii.",
+       "Deosebirea dintre legi: motivele de divorț primite de legile de stat și cele primite de legile bisericești s-au deosebit și se deosebesc, și ca număr și după greutatea pe care le-o dă o legislație sau alta.",
+       "Ce nu a făcut Biserica: legislația bisericească și practica vieții bisericești nu au statornicit niciodată o listă hotărâtă sau precisă de motive de divorț. S-a orientat mai întâi după normele ei religioase, apoi după cele ale statului din fiecare epocă.",
+       "Singurul motiv de la început: adulterul, cel pe care îl socotește ca atare și Mântuitorul însuși. În cazul lui, despărțirea nu întâmpina nicio greutate din partea autorității bisericești.",
+       "Împotrivirea la celelalte: pentru orice alt motiv, oricât de grav, Biserica s-a împotrivit totdeauna divorțului, ținând la trăinicia căsătoriei, după cuvântul Domnului că ce a împreunat Dumnezeu omul să nu despartă (Matei 19, 6) și după cuvintele Sf. Pavel: legatu-te-ai cu femeia, nu căuta despărțirea (I Corinteni 7, 27), și celor căsătoriți nu eu, ci Dumnezeu le poruncește: femeia să nu se despartă de bărbat (I Corinteni 7, 10).",
+       "Cum s-a ajuns totuși la mai multe motive: pe cale practică și prin unele hotărâri, unele chiar din epoca apostolică, s-a primit divorțul pentru mai multe categorii de motive asemuite cu moartea, adică socotite că produc efecte asemănătoare cu moartea fizică, deși nu identice, și că, precum prin aceea încetează căsătoria, tot așa și acestea pot impune încetarea ei.",
+       "Cele patru categorii de motive: cele care pricinuiesc moartea religioasă; cele care pricinuiesc moartea morală; cele care pricinuiesc moartea fizică parțială; cele care pricinuiesc moartea civilă.",
+       "Moartea religioasă: apostazia, erezia și ținerea la botez a propriului fiu.",
+       "Moartea morală: alienația incurabilă, crima, avortul, atentatul la viața soțului, osânda grea din partea duhovnicului dată pentru păcate foarte grele, cum sunt cele strigătoare la cer, adulterul, boala venerică, silirea la acte imorale, refuzul conviețuirii conjugale și părăsirea domiciliului.",
+       "Moartea fizică parțială: neputința împlinirii îndatoririlor conjugale, adică impotența; boala grea, incurabilă și contagioasă, cum e lepra.",
+       "Moartea civilă: declararea unui soț ca dispărut, anularea unei căsătorii prin hotărâre judecătorească, călugărirea și alegerea de episcop.",
+       "Cine judecă: în viața de stat, instanțele judecătorești, la noi judecătoriile și tribunalele județene.",
+       "Cine judeca în Biserică: de-a lungul istoriei, mai multe organe, începând cu episcopul și presbiterii săi, trecând apoi la horepiscopi, iar mai târziu la unele instanțe eparhiale și mitropolitane.",
+       "Dicasteriile: instanțele bisericești cu competență în chestiunile matrimoniale. Cele din Principate au încetat când cauzele de divorț au trecut la instanțele civile; cele din mitropolia Ardealului și a Bucovinei și Basarabiei s-au păstrat până la unificarea legislației bisericești din 1925.",
+       "Cazul Greciei: acolo numai căsătoria religioasă produce toate efectele juridice, iar toate pricinile legate de căsătorie și divorț sunt încă de competența instanțelor bisericești, numite dicasterii, după vechea terminologie bizantină. Pentru neortodocși, competența rămâne instanțelor civile ale statului.",
+       "Cele două faze ale procedurii, oricum s-a organizat: o procedură de cercetare și anchetă, împreunată cu încercarea stăruitoare de împăcare a soților; la noi, mai demult, organul însărcinat cu această primă fază era protopopul.",
+       "A doua fază: judecarea cauzei în fața instanței sau dicasteriei eparhiale ori mitropolitane, alcătuită din clerici și prezidată de episcop; când nu o prezida, el aproba sau respingea hotărârile.",
+       "Cartea de despărțenie: actul oficial de divorț, emis de episcop, în care se arăta motivul divorțului.",
+       "Părerea greșită pe care o combate Floca: că divorțul bisericesc n-ar desface legătura pe care o creează Cununia, ci ar avea numai caracterul unei îngăduințe a separării; de unde urmează că, dacă soții se răzgândesc, nu mai trebuie cununați din nou, fiindcă reintră în legătura dinainte.",
+       "Argumentul lui, pas cu pas: fiecare dintre soții divorțați bisericește se poate căsători cu alte persoane și primește, la a doua căsătorie, Taina Cununiei; iar dacă se desface și a doua, poate primi și a treia oară Cununia.",
+       "Unde duce părerea greșită: ar trebui să spunem că nici a doua, nici a treia cununie nu sunt de fapt cununii, ci numai simulacre, adică nu taine, ci închipuiri amăgitoare ale tainei. Iar dacă le socotim taine adevărate, atunci ar trebui să admitem imposibilul, adică să admitem că Biserica ar binecuvânta bigamia și trigamia, sau măcar concubinajul, și acesta repetat de două ori.",
+       "Ultima treaptă a argumentului: a primi recăsătorirea soților din prima căsătorie, după ce fiecare a mai fost căsătorit de două ori cu alte persoane, ar însemna a primi căsătoria a patra, oprită în Biserică, și încă socotind-o părtașă unei stări harice pe care o socotim, în chip sacrileg, nedesfăcută prin divorțul care s-a pronunțat.",
+       "Ce s-a făcut: mulți ierarhi și teologi ortodocși au pus problema unei forme sacramentale potrivite caracterului divorțului religios, de act prin care se desface legătura de taină. De aici s-a reintrodus în practică vechea carte de despărțire, la emiterea căreia arhiereul să rostească divorțul în cadrul unui ritual alcătuit din rugăciuni și citiri potrivite.",
+       "Cine a alcătuit-o: mitropolitul Moldovei, dogmatistul Irineu Mihălcescu, care a întocmit o astfel de rânduială și o rugăciune de dezlegare a legăturii de taină, a propus-o Sfântului Sinod și a aplicat-o în timpul arhipăstoririi sale. A fost publicată în revista Mitropolia Moldovei, în 1942.",
+       "Prima inovație apuseană criticată: învățătura despre caracterul indelebil al Cununiei, adică faptul că harul dat celor ce se cunună nu s-ar șterge niciodată, de unde ar urma că nu ar fi cu putință nici divorțul bisericesc.",
+       "Ce răspunde Floca: această învățătură, ca și cea despre caracterul indelebil al altor Taine, este fundamental greșită după doctrina ortodoxă, și nu se poate sprijini pe nimic teologic, ci cel mult pe un punct de vedere strict pragmatic, care însă nu se poate primi. Dovada: Ortodoxia a primit, și teoretic și practic, divorțul bisericesc și repetarea Cununiei la căsătoria a doua și a treia.",
+       "A doua inovație: că nu preotul administrează Cununia, ci cei care se căsătoresc și-o administrează unul altuia, preotul fiind numai de față, ca unul care face cu putință lucrarea. De aici ar urma că nici preotul, nici episcopul nu ar putea dezlega ceea ce nu ei au legat.",
+       "Convalidarea: încercarea de a întări o căsătorie prin înlăturarea unor impedimente necunoscute la încheiere sau de la care nu se obținuse dispensă, ca să-i dea un temei neviciat. Se face prin reînnoirea consimțământului și a cununiei.",
+       "Critica ei: dacă se reînnoiește numai consimțământul, convalidarea e doar formală, fiindcă un consimțământ neurmat de cununie nu are efectul haric al tainei. Iar dacă se repetă și cununia, în fond se oficiază cununia valid pentru întâia dată, deci nu avem o convalidare propriu-zisă, ci oficierea în regulă a unei căsătorii pentru prima dată.",
+       "De ce se recurge totuși la ea: ca să fie mângâiați cei care trăiseră viață conjugală fără a fi cu adevărat căsătoriți, și ca să li se dea un sprijin conștiinței religioase.",
+       "Restricțiile vechi la recăsătorirea cu alte persoane: după Scriptură, era oprită căsătoria soțului vinovat cu altă persoană cât trăia soțul nevinovat; era oprită căsătoria soțului vinovat cu persoana din pricina căreia s-a produs divorțul; din vremea lui Justinian, adică din veacul al VI-lea, s-a început a se îngădui și căsătoria soțului vinovat, dar abia după cinci ani de la divorț.",
+       "O restricție civilă: ca soția divorțată să nu se poată recăsători decât după un an de la divorț, sau cel mai curând după zece luni, ca să se ferească greutățile la stabilirea paternității unui copil născut în a doua căsătorie.",
+       "Recăsătorirea foștilor soți între ei: divorțul bisericesc nu a produs niciun efect restrictiv, așa că s-a primit mereu. Codul civil român însă nu o îngăduia în trecut, și de aceea nici Biserica nu putea; cei care doreau își reluau numai de fapt legătura, fără urmări juridice. Restricția a fost abrogată prin decretul nr. 32 din 31 ianuarie 1954.",
+       "De unde s-a născut teoria greșită: tocmai din dorința unor slujitori de a da mângâiere celor împăcați după divorț, zămislind ideea că prin reluarea conviețuirii și-au refăcut și legătura harică.",
+       "Efectele divorțului asupra rudeniei, argumentul lui Floca: dacă părinții s-au despărțit, au dispărut și copiii, sau îndatoririle foștilor soți față de copii? Au devenit foști părinți, iar copiii lor numai foști copii? Evident nu; drepturile și îndatoririle continuă și nu se pot șterge prin divorț.",
+       "Urmarea: nu se șterg nici legăturile de sânge ale copiilor cu rudele după mamă și după tată, cu unchii, verii și nepoții lor; și se păstrează, de asemenea, și raporturile de cuscrie statornicite prin căsătoria celor care au divorțat. Deci toate aceste rudenii rămân impedimente la căsătorie, exact ca și dacă soții nu ar fi divorțat.",
+       "Poziția de principiu a Bisericii: este împotriva divorțului, fiindcă nu îl socotește un act normal și pozitiv, prin care viața credincioșilor să fie ajutată în vreun fel, ci un act negativ, care pricinuiește multe suferințe și neajunsuri, și sub aspect profan și religios, și individual și social.",
+       "Când îl primește: atunci când păstrarea unei căsătorii nu mai este cu putință din pricini grave, care fac să nu mai poată fi asigurat nici scopul firesc, nici cel religios al căsătoriei."
+      ],
+      "extra": [
+       "Paginile din manual: pp. 101–111.",
+       "Cele patru categorii de motive se țin minte pe felul morții cu care sunt asemuite: religioasă (apostazie, erezie, ținerea la botez a propriului fiu), morală (lista cea mai lungă), fizică parțială (impotență, lepră), civilă (dispariție, anulare, călugărire, alegere de episcop).",
+       "Argumentul cu a doua și a treia cununie e cel mai puternic din capitol; dacă îl ai, ai tot capitolul."
+      ],
+      "termeni": [
+       [
+        "nulitate absolută",
+        "Declararea că o căsătorie nu s-a încheiat niciodată, din pricina unui impediment nedispensabil."
+       ],
+       [
+        "anulare",
+        "Desființarea unei căsătorii legal încheiate, socotită valabilă până la data anulării."
+       ],
+       [
+        "carte de despărțenie",
+        "Actul oficial de divorț, emis de episcop, cu arătarea motivului."
+       ],
+       [
+        "dicasterie",
+        "Instanța bisericească cu competență în pricini matrimoniale, după terminologia bizantină."
+       ],
+       [
+        "horepiscop",
+        "Episcop de țară, cu atribuții limitate; a avut și competență în pricini de divorț."
+       ],
+       [
+        "indelebil",
+        "Care nu se poate șterge; învățătură apuseană despre har, respinsă de Floca."
+       ],
+       [
+        "convalidare",
+        "Încercarea de a întări o căsătorie prin înlăturarea unui impediment și reînnoirea consensului."
+       ],
+       [
+        "apostazie",
+        "Lepădarea de credință; motiv de divorț din categoria morții religioase."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Cum poate înceta căsătoria și ce deosebire e între nulitate, anulare și divorț?",
+        "Firesc, prin moartea unui soț, sau prin declararea lui ca mort pe cale judecătorească. Nulitatea înseamnă că n-a existat niciodată, din pricina unui impediment nedispensabil; anularea desființează o căsătorie legal încheiată, socotită valabilă până la acea dată; divorțul desface o căsătorie care există real și legal."
+       ],
+       [
+        "Care sunt cele patru categorii de motive de divorț?",
+        "Cele care pricinuiesc moartea religioasă (apostazia, erezia, ținerea la botez a propriului fiu); moartea morală (alienația incurabilă, crima, avortul, atentatul la viața soțului, adulterul, boala venerică, refuzul conviețuirii, părăsirea domiciliului și altele); moartea fizică parțială (impotența, boala grea contagioasă); și moartea civilă (dispariția, anularea, călugărirea, alegerea de episcop)."
+       ],
+       [
+        "Cum combate Floca părerea că divorțul nu dezleagă taina?",
+        "Arătând că soții divorțați primesc Cununia la a doua și chiar la a treia căsătorie. Dacă legătura de taină n-ar fi fost dezlegată, acele cununii ar fi simulacre, iar Biserica ar binecuvânta bigamia și trigamia; iar reluarea primei căsătorii după alte două ar însemna o a patra căsătorie, oprită."
+       ],
+       [
+        "Ce efecte are divorțul asupra rudeniei?",
+        "Niciunul: rudeniile de sânge ale copiilor și raporturile de cuscrie statornicite prin căsătorie rămân, iar drepturile și îndatoririle față de copii nu se sting. Deci aceste rudenii rămân impedimente la căsătorie, ca și dacă soții nu ar fi divorțat."
+       ]
+      ],
+      "test": [
+       [
+        "Singurul motiv de divorț primit de Biserică la început este:",
+        [
+         "adulterul",
+         "părăsirea domiciliului",
+         "alienația"
+        ],
+        0
+       ],
+       [
+        "Ținerea la botez a propriului fiu e motiv de divorț din categoria morții:",
+        [
+         "religioase",
+         "morale",
+         "civile"
+        ],
+        0
+       ],
+       [
+        "Alegerea de episcop e motiv de divorț din categoria morții:",
+        [
+         "religioase",
+         "fizice parțiale",
+         "civile"
+        ],
+        2
+       ],
+       [
+        "Rânduiala de dezlegare pentru cartea de despărțenie a fost alcătuită de:",
+        [
+         "Irineu Mihălcescu",
+         "Ioan N. Floca",
+         "patriarhul Justinian"
+        ],
+        0
+       ],
+       [
+        "Restricția din Codul civil la recăsătorirea foștilor soți a fost abrogată în:",
+        [
+         "1925",
+         "1942",
+         "1954"
+        ],
+        2
+       ],
+       [
+        "După divorț, rudeniile născute din căsătorie:",
+        [
+         "se sting",
+         "rămân impedimente",
+         "rămân numai pe linie directă"
+        ],
+        1
+       ]
+      ]
      }
     ]
    }
