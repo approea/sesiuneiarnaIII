@@ -12535,6 +12535,836 @@ window.PLATFORMA = {
         1
        ]
       ]
+     },
+     {
+      "titlu": "12. Tainele ereticilor și ale schismaticilor. Acrivia și iconomia",
+      "intro": "Canoanele împart ereticii în trei: cei care trebuie botezați, cei care se primesc numai prin ungere cu Mir, și cei cărora nu li se dă nici ungerea, ci numai Împărtășania. Deosebirea nu vine din asprime, ci din două măsuri pe care Biserica le folosește deodată: acrivia și iconomia.",
+      "retine": "Acrivia e măsurarea strictă a tainelor din afara Bisericii după rânduiala Bisericii; iconomia e pogorământul. Criteriul statornic: cel care primise Botezul valid în Biserică și a căzut nu se mai botează, fiindcă efectele Botezului nu se pierd nici prin erezie, nici prin schismă; cel botezat în afara Bisericii se botează, și asta nu e repetare. Iconomia are trei temeiuri și este un mijloc extraordinar, nu obișnuit.",
+      "ob": [
+       "să deosebești acrivia de iconomia și să arăți când se folosesc",
+       "să explici împărțirea adevărurilor de credință în esențiale și neesențiale",
+       "să dai cele trei categorii de eretici după canoane",
+       "să numești cele trei temeiuri ale iconomiei"
+      ],
+      "puncte": [
+       "Întrebarea de la care pornește capitolul: toată lucrarea harică din Biserică are drept scop sfințirea vieții creștine prin împărtășirea de har. Nicio taină nu poate avea alt rost. De aceea, când se pune raportarea Tainelor Bisericii la tainele ereticilor sau schismaticilor, la asta trebuie să ne gândim întâi.",
+       "Acrivia: aprecierea riguroasă, adică raportarea strictă a tainelor săvârșite în afara Bisericii la rânduielile Bisericii și măsurarea acelora prin acestea. După acrivie, nicio taină din afara Bisericii nu poate fi socotită taină propriu-zisă, ci cel mult o dorință formală de a se primi, prin acte asemănătoare, harul pe care îl dau numai Sfintele Taine.",
+       "Iconomia: fiindcă însuși cuvântul exprimă îngăduința sau pogorământul, aplicarea ei este o apreciere neriguroasă a validității tainelor.",
+       "Ce este erezia: o rătăcire conștientă și statornică de la dreapta credință, adică una în care se stăruie cu bună știință, pretinzându-se că prin ea se rostește dreapta credință, iar nu prin învățătura pe care o păstrează Biserica.",
+       "Împărțirea adevărurilor de credință: unele sunt esențiale, adică mărturisirea lor condiționează mântuirea, iar lepădarea lor lipsește pe cel rătăcit de un element de temelie; altele au caracter secundar sau neesențial, adică nu condiționează în chip absolut mântuirea, fiind totuși trebuitoare și de folos.",
+       "De ce împărțirea e de neocolit: toată practica vieții bisericești a fost închinată acestui scop, dându-i expresie întâi prin scurtele simboluri folosite în catehumenat, apoi în chipul cel mai oficial prin Simbolul niceo-constantinopolitan.",
+       "Ce au făcut sinoadele: au definit numai adevăruri esențiale pentru credință, ferindu-se de amănunte. Prin canonul 1 al Sinodului Trulan s-a alcătuit și consacrat un adevărat nou simbol de credință, mai cuprinzător decât cel niceo-constantinopolitan în unele privințe, dar mărginit tot la adevărurile esențiale.",
+       "Canoanele clasice ale acestei deosebiri: 8 și 19 ale Sinodului I ecumenic; 7 al Sinodului II; 95 al Sinodului VI; apoi 7 Laodiceea, 2, 24 și 116 ale sinodului din Cartagina, canoanele Sf. Ciprian al Cartaginei și canoanele 1 și 5 ale Sf. Vasile cel Mare.",
+       "Tradiția mai veche: canoanele 45, 46, 47 și 60 apostolice și o seamă de alte rânduieli privitoare la elementele esențiale și neesențiale ale credinței.",
+       "Chiar legile de stat: legile Statului bizantin, prin care creștinismul e mărturisit ca religie de stat, dau expresie numai adevărurilor esențiale, arătând că acelea sunt absolut trebuitoare tuturor și că statul însuși le apără. Așa sunt cele două legi ale lui Teodosie I cel Mare, una mai laconică, din 380, și alta mai explicită.",
+       "Că deosebirea nu nesocotește nimic: s-a făcut totdeauna fără ca cineva să fi vrut să nesocotească vreun adevăr revelat, punându-l mai prejos. Însuși Mântuitorul și Apostolii au vorbit adesea de cele esențiale, deosebindu-le de celelalte, fără a le declara pe acestea de prisos.",
+       "Pildele date de Floca: cuvântul Domnului că cel care crede și se va boteza se va mântui; și precizarea că în dragostea de Dumnezeu și de aproapele, cea mai mare poruncă, se cuprind toată legea și profeții.",
+       "Cele două grupuri de erezii: cele care sunt rătăciri de la adevărurile esențiale ale credinței, și cele care nu au această greutate, fiind rătăciri de la adevăruri neesențiale.",
+       "Tainele ereziilor grave: au fost socotite totdeauna ca nefiind taine și ca neavând nimic din firea Sfintelor Taine. Tainele celor din a doua categorie au fost socotite ca având măcar în parte firea Tainelor.",
+       "Urmarea practică: toate tainele ereticilor antitrinitari sau ale altora cu rătăciri la fel de grele au fost declarate nevalide, iar aceștia au fost supuși botezării când cereau să fie primiți în Biserică.",
+       "Cum îi socoteau Sf. Ciprian și Sf. Vasile cel Mare pe cei din această categorie: cu totul căzuți din har și aflați cu totul în afara Bisericii, acolo unde nu este nici preoție, nici taine, deci nici har mântuitor. Într-o asemenea stare, tainele lor nu pot fi socotite taine, iar gruparea lor nu poate fi socotită Biserică.",
+       "Cele trei categorii pe care le dau canoanele: ereticii care trebuie botezați, tainele lor fiind socotite fără nicio valoare; cei care trebuie numai unși cu Sfântul Mir, tainele lor fiind socotite valide; și cei cărora nu li se dă nici ungerea, ci numai Împărtășania, ca semn și mijloc de primire în comuniunea Bisericii.",
+       "Unde stau scrise aceste trei categorii: canoanele 8 și 19 ale Sinodului I ecumenic; 7 al Sinodului II; 95 al Sinodului VI; 7 și 8 Laodiceea.",
+       "Că deosebirea nu e numai de acrivie: la categoriile a doua și a treia Biserica a pus și elementul iconomiei. Prin aplicarea lui a fost cu putință, de pildă, să fie socotite valide tainele unor eretici ca arienii și macedonienii, și să se facă deosebire între modul de primire a acestora și al nestorienilor și eutihienilor, ale căror rătăciri nu erau mai puțin grele.",
+       "Schismaticii: Biserica a făcut și la ei deosebiri, după măsura îndepărtării lor, fie numai prin indisciplină sau prin călcarea unor rânduieli mai neînsemnate, fie prin îndepărtarea datorată și unei învățături greșite despre însăși Biserica.",
+       "Observația lui Floca: o astfel de învățătură greșită despre Biserică se cuprinde, de fapt, în fiecare schismă, fiindcă orice despărțire de Biserică înseamnă nesocotirea credinței despre ea.",
+       "Cum se primeau schismaticii: după lepădarea de schismă și mărturisirea dreptei credințe, ori angajamentul de a urma în toate învățăturile Bisericii (can. 8, I ec.), erau primiți prin Împărtășanie, dar numai după Taina Pocăinței, întocmai ca a treia categorie de eretici.",
+       "De aici: între ereticii din categoria a treia și schismaticii propriu-ziși Biserica a făcut o foarte mică deosebire, aplicând principiul iconomiei în amândouă cazurile, ca să-i poată împăca mai lesne și să le deschidă ușa mântuirii pe care ei înșiși o închiseseră.",
+       "Criteriul statornic al Bisericii: dacă ereticii sau schismaticii fuseseră membri ai Bisericii și primiseră Botezul valid, la reprimirea lor nu li se mai administrează Botezul, fiindcă efectele Botezului nu se pierd nici prin erezie, nici prin schismă.",
+       "Cealaltă jumătate a criteriului: dacă primiseră botezul în afara Bisericii, unde nu este har și nici preoție adevărată, cum spune Sf. Vasile cel Mare în canonul 1, atunci unii ca aceștia se supun Botezului, nu repetând Botezul, ci administrându-le abia cu acel prilej adevăratul Botez.",
+       "Ce explică acest criteriu: deosebirile în aprecierea validității botezului ereticilor și distincțiile făcute între categoriile de eretici; dar și măsura în care Biserica a aplicat iconomia.",
+       "Că iconomia e un mijloc excepțional: se folosește la eretici, la schismatici și la orice alte categorii cărora nu li se pot aplica în chip obișnuit mijloacele Bisericii. Deci este un mijloc excepțional, folosit în cazuri excepționale, nu în lucrarea comună a Bisericii.",
+       "Întâiul temei al iconomiei: misiunea mântuitoare a Bisericii, căreia i s-a încredințat continuarea lucrării mântuitoare a lui Hristos până la sfârșitul veacurilor.",
+       "Al doilea temei: că Biserica este depozitara harului sfințitor, prin prezența și lucrarea neîncetată a Duhului Sfânt în ea; în această calitate e chivernisitoarea sau econoama harului, econoama tainelor lui Dumnezeu, cum sunt numiți și preoții. Ca atare este îndreptățită să prețuiască starea celor dinăuntru și a celor din afară și să le vină în ajutor prin har, care are puterea să vindece pe cele neputincioase și să împlinească pe cele de lipsă.",
+       "Al treilea temei: îndatorirea Bisericii de a nu închide nimănui ușa mântuirii, ci de a o deschide tuturor, deci și celor care nu pot primi în chip obișnuit harul sfințitor.",
+       "O precizare: deși mijloc extraordinar, iconomia este totuși un mijloc propriu și trebuitor lucrării Bisericii.",
+       "Avertismentul: cuvintele că doctorul nu vine să vindece pe cei sănătoși, ci pe cei bolnavi, nu trebuie înțelese în sensul că Biserica ar trebui să lase purtarea de grijă a membrilor ei nevinovați și să se îndrepte numai spre cei rătăciți, ci în sensul că are față de aceștia o îndatorire morală.",
+       "Rânduiala presbiterului Timotei din Constantinopol: închegată prin veacul al V-lea, cuprinde trei slujbe deosebite pentru trei categorii, una pentru cei primiți prin botez, alta pentru cei primiți prin ungere cu Sfântul Mir, a treia pentru cei primiți numai după lepădarea de erezie sau schismă.",
+       "Ce se cere în toate cele trei: mai întâi să dea anatemei rătăcirile sau să se lepede de schismă, făgăduind supunere rânduielilor Bisericii, apoi să mărturisească dreapta credință, dând despre aceasta mărturisire scrisă, adică libel de credință, ori făcând numai mărturisire verbală.",
+       "Unde se păstrează: elementele rânduielii sunt în cărțile de cult, adică în molitfelnice, iar rânduiala e și astăzi în uz, ca rânduială oficială primită prin practica îndelungată în toată Biserica.",
+       "Până unde se întinde iconomia: Biserica a socotit până acum că nu poate aplica iconomia decât în cadrul său, adică poate valida tainele săvârșite în afara ei numai în cazul celor care sunt primiți în sânul său, nesocotindu-se competentă să aplice iconomia în afara granițelor sale.",
+       "Ce adaugă Floca: că acest lucru e adevărat pentru trecut, și că Biserica are putința, în virtutea aceleiași puteri de care a făcut uz atât de felurit, să procedeze și astăzi în chipuri noi, ținând seamă de temeiurile și de rosturile iconomiei, care îi vizează tocmai pe cei din afară.",
+       "Critica stării de fapt: atitudinea prin care Biserica Ortodoxă și cea Romano-Catolică nu își recunosc Tainele decât în teorie, iar practic doar când un romano-catolic e primit în Ortodoxie sau un ortodox în catolicism, oprește la mijloc și lucrarea iconomiei și lucrarea pentru unire.",
+       "Istoria practicii față de catolici: în Biserica rusă, din 1620 până în 1667, romano-catolicii erau primiți prin rebotezare. În Bisericile grecești, în cea română, bulgară și sârbă, din 1756 nu s-a mai recunoscut nicio Taină a catolicilor ca validă, practică ce a ținut până în a doua jumătate a veacului al XIX-lea, când a încetat de la sine.",
+       "Botezul protestanților: nici el nu a fost recunoscut ca valid în Biserica rusă, tot din 1620 până în 1667. Iar celelalte Biserici ortodoxe nu păzesc nici astăzi o rânduială unitară privitoare la botezul protestanților și neoprotestanților.",
+       "Botezul antitrinitarilor: nu poate fi recunoscut valid prin nicio iconomie, nefiind săvârșit în numele Sfintei Treimi.",
+       "Hirotonia: în lumina canoanelor, apare cu putință primirea ca validă a hirotoniei numai în cazul clerului catolic, vetero-catolic, anglican, precum și al celui nestorian sau monofizit; la celelalte Biserici sau confesiuni nu se poate recunoaște nicio Taină afară de botez, și aceea pe calea celui mai deplin pogorământ.",
+       "Încheierea: atitudinea Ortodoxiei, caracterizată deodată prin acrivie și prin iconomie, nu taie punțile și nu închide ușa mântuirii nimănui. În amândouă are mijloacele cele mai potrivite ca să nu fie prea îngăduitoare, până la pierderea din vedere a scopului mântuirii, dar nici prea aspră, până la a-i arunca în deznădejde pe cei pe care e datoare să-i cheme.",
+       "Analogia finală: procedând așa față de cei care nu sunt membri ai săi, Biserica aplică, pe alt plan, aceeași rânduială pe care o aplică în interiorul său la Taina Pocăinței, cu măsura acriviei și cu măsura iconomiei."
+      ],
+      "extra": [
+       "Paginile din manual: pp. 111–122.",
+       "Acrivie și iconomie e cuplul de termeni pe care îl cere orice examen de drept canonic; aici ai și definițiile, și cele trei temeiuri, și pilda arienilor față de nestorieni.",
+       "Rânduiala presbiterului Timotei e răspunsul scurt la întrebarea cum se primesc azi ereticii: elementele ei stau în molitfelnic."
+      ],
+      "termeni": [
+       [
+        "acrivie",
+        "Aplicarea riguroasă a rânduielii; măsurarea strictă a tainelor din afară după cele ale Bisericii."
+       ],
+       [
+        "iconomie",
+        "Pogorământul; aprecierea neriguroasă, folosită în cazuri excepționale, pentru mântuirea celor din afară."
+       ],
+       [
+        "adevăr esențial",
+        "Adevăr de credință a cărui mărturisire condiționează mântuirea."
+       ],
+       [
+        "antitrinitar",
+        "Cel care tăgăduiește Treimea; botezul lui nu poate fi recunoscut prin nicio iconomie."
+       ],
+       [
+        "schismă",
+        "Despărțirea de Biserică fără rătăcire dogmatică de temelie, dar care cuprinde implicit o învățătură greșită despre Biserică."
+       ],
+       [
+        "libel de credință",
+        "Mărturisirea scrisă a dreptei credințe, cerută celui primit din erezie sau schismă."
+       ],
+       [
+        "rânduiala lui Timotei",
+        "Cele trei slujbe de primire a ereticilor și schismaticilor, închegate în veacul al V-lea."
+       ],
+       [
+        "econom al harului",
+        "Chivernisitor al harului; numire dată Bisericii și preoților."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce este acrivia și ce este iconomia?",
+        "Acrivia e măsurarea strictă a tainelor din afara Bisericii după rânduiala Bisericii, după care nicio taină din afară nu e taină propriu-zisă. Iconomia e pogorământul, aprecierea neriguroasă, folosită ca mijloc excepțional pentru a nu închide nimănui ușa mântuirii."
+       ],
+       [
+        "De ce se împart adevărurile de credință în esențiale și neesențiale?",
+        "Fiindcă mărturisirea unora condiționează mântuirea, iar lepădarea lor lipsește pe cel rătăcit de un element de temelie, pe când altele sunt trebuitoare și de folos, dar nu condiționează în chip absolut mântuirea. Pe această deosebire se sprijină toată practica primirii ereticilor; o dau sinoadele, canoanele și chiar legile bizantine."
+       ],
+       [
+        "Care sunt cele trei categorii de eretici după canoane?",
+        "Cei care trebuie botezați, tainele lor fiind fără valoare; cei care se primesc numai prin ungere cu Sfântul Mir, tainele lor fiind socotite valide; și cei cărora nu li se dă nici ungerea, ci numai Împărtășania, după Pocăință, ca semn de primire în comuniune (can. 8 și 19, I ec.; 7, II ec.; 95, VI ec.; 7 și 8 Laod.)."
+       ],
+       [
+        "Care sunt cele trei temeiuri ale iconomiei?",
+        "Misiunea mântuitoare încredințată Bisericii până la sfârșitul veacurilor; faptul că ea e depozitara și econoama harului sfințitor, care vindecă pe cele neputincioase și împlinește pe cele de lipsă; și îndatorirea de a nu închide nimănui ușa mântuirii."
+       ]
+      ],
+      "test": [
+       [
+        "Aprecierea riguroasă a tainelor din afara Bisericii se numește:",
+        [
+         "acrivie",
+         "iconomie",
+         "convalidare"
+        ],
+        0
+       ],
+       [
+        "Cel botezat valid în Biserică și căzut în erezie, revenind:",
+        [
+         "se botează",
+         "nu se mai botează",
+         "se botează numai cu dispensă"
+        ],
+        1
+       ],
+       [
+        "Tainele arienilor și macedonienilor au fost socotite valide prin:",
+        [
+         "acrivie",
+         "iconomie",
+         "hotărâre sinodală ecumenică"
+        ],
+        1
+       ],
+       [
+        "Rânduiala celor trei slujbe de primire s-a păstrat sub numele:",
+        [
+         "presbiterului Timotei din Constantinopol",
+         "Sf. Vasile cel Mare",
+         "Sf. Ciprian"
+        ],
+        0
+       ],
+       [
+        "Hirotonia poate fi primită ca validă, după manual, la clerul:",
+        [
+         "catolic, vetero-catolic, anglican, nestorian sau monofizit",
+         "oricărei confesiuni creștine",
+         "numai catolic"
+        ],
+        0
+       ],
+       [
+        "Iconomia este, după Floca:",
+        [
+         "rânduiala obișnuită a Bisericii",
+         "un mijloc excepțional",
+         "o practică apuseană"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "13. Ierurgiile: Marele Mir, antimisele, hirotesiile, înmormântarea",
+      "intro": "Harul e unul singur, spune Floca; nu există un har al Tainelor și altul al ierurgiilor. Deosebirea nu e în har, ci în chipul și în rostul împărtășirii lui, și mai ales în aceea că Tainele sunt de instituire divină, iar ierurgiile de instituire bisericească.",
+      "retine": "Ierurgiile sunt acte sfinte mai puțin însemnate decât Tainele, de instituire bisericească, dar fac parte din Sfânta Tradiție. Marele Mir se sfințește în Joia Mare de întâistătătorul Bisericii autocefale, cu sinodul. Antimisele se sfințesc numai de episcopi, ceea ce face ca toată viața liturgică să atârne de această ierurgie. Hirotesia e punerea mâinilor, hirotonia e întinderea mâinii; hirotesiile se fac în afara altarului.",
+      "ob": [
+       "să arăți deosebirea dintre Taine și ierurgii",
+       "să spui cine sfințește Marele Mir și când",
+       "să explici deosebirea dintre hirotonie și hirotesie, și ce se pierde la fiecare",
+       "să cunoști rânduielile despre înmormântare și poziția Bisericii față de incinerare"
+      ],
+      "puncte": [
+       "Ce sunt ierurgiile: a doua categorie de acte sfinte, mult mai puțin însemnate decât Tainele, prin care se sfințește viața credincioșilor. Se deosebesc de Taine prin caracterul lor de acte auxiliare și neesențiale și prin efectele lor.",
+       "Ce dau Tainele: harul sfințitor absolut trebuitor mântuirii. Asta nu înseamnă că harul tuturor Tainelor e absolut trebuitor fiecăruia, fiindcă nu toți sunt datori să primească harul preoției, nici pe cel al Cununiei sau al Maslului; dar fără harul Botezului și al Cuminecăturii nu este cu putință mântuirea.",
+       "Ce dau ierurgiile: un har fără de care mântuirea nu este primejduită prin nimic.",
+       "Punctul de temelie: harul este numai unul, după firea sa. El se împărtășește însă în chipuri deosebite și cu rosturi deosebite, prin cele două categorii de lucrări sfințitoare din Biserică, adică prin Taine și prin ierurgii.",
+       "Deosebirea cea adevărată: nu se raportează la vreo deosebire de fire între harul uneia și al celeilalte categorii, ci la modul împărtășirii.",
+       "Instituirea: Tainele sunt de instituire divină; ierurgiile, de instituire bisericească. Nu au fost instituite prin voința Mântuitorului, ci prin lucrarea Apostolilor și a altor slujitori, care au găsit potrivit ca, atunci când nu era cazul vreunei Taine, să se împărtășească har prin rugăciuni și binecuvântări deosebite.",
+       "Totuși fac parte din Sfânta Tradiție: nu doar din tradiția bisericească în general, ci din conținutul tradiției de natură dogmatică. Dovada: orice ierurgie e socotită, după învățătura Bisericii, ca împărtășind celui care o primește un har sfințitor, adică o lucrare a Duhului Sfânt, care îl întărește și îi sporește starea de har.",
+       "Pilda cea mai limpede a acestui caracter: raportul dintre Taina Mirungerii și sfințirea Marelui Mir, adică dintre Taină și ierurgia prin care se sfințește elementul material fără de care Taina nu se poate săvârși.",
+       "Sfințirea Marelui Mir, în vechime: o puteau săvârși atât preoții, cât și episcopii. Prin canonul 6 al sinodului de la Cartagina din 419 s-a rânduit să fie rezervată numai episcopilor, rânduială care începuse mai dinainte să se impună prin obicei.",
+       "Cum s-a restrâns mai departe: nu de către toți episcopii, ci a trecut pe seama întâistătătorilor unităților mai mari, adică ai mitropoliilor, apoi arhiepiscopiilor, exarhatelor și patriarhatelor, deci ai Bisericilor autocefale ori autonome.",
+       "Dar nici aceștia singuri: numai în prezența altor episcopi din aceeași unitate sau a întregului sinod episcopal. Rânduiala s-a introdus prin obicei și a dobândit puterea legii scrise, adică puterea unui canon.",
+       "Rânduiala de azi: Marele Mir se sfințește în Joia Mare, adică în joia Patimilor, de către întâistătătorul Bisericii autocefale, asistat fie de sinodul tuturor episcopilor acelei Biserici, fie de un sinod restrâns. Pot fi de față și pot sluji și alți chiriarhi străini, invitați sau primiți de întâistătătorul care oficiază ori de sinod.",
+       "Pretenția Patriarhiei ecumenice: unii au susținut că numai Patriarhul ecumenic are dreptul de a sfinți Marele Mir. Asemenea păreri le mai susținuseră și patriarhi mai vechi, inclusiv canonistul Balsamon în veacul al XII-lea, dar în înțelesul păstrării unității ecumenice a Ortodoxiei.",
+       "Ce critică Floca: felul în care unii exponenți ai Patriarhiei ecumenice din veacurile XIX și XX au încercat să folosească acest privilegiu, dându-i caracterul unui temei canonic pentru titlul de Patriarh ecumenic și al unui sprijin pentru o pretinsă supremație jurisdicțională în Ortodoxie.",
+       "Propunerea lui Floca: s-ar putea găsi o formulă nouă, ca Marele Mir să se sfințească pentru toată Ortodoxia într-un singur loc, cum ar fi sfânta cetate a Ierusalimului, de către toți întâistătătorii sau delegații lor. Și adaugă că ar avea o semnificație mult mai creștină dacă acest privilegiu i s-ar recunoaște, prin consensul tuturor Bisericilor, chiar patriarhului Ierusalimului.",
+       "Sfințirea antimiselor: a doua ierurgie însemnată rezervată episcopilor, păstrată pe seama lor până astăzi, fără ca obiceiul să fi schimbat ceva.",
+       "De unde vin antimisele: din împrejurările prigoanelor, care au cerut altare portative. De aceea au fost făcute din pânză cât mai bună și mai rezistentă.",
+       "Ce s-a întâmplat după prigoane: nu au dispărut, ci au rămas în practică mai ales în ținuturile barbare, unde viața bisericească era la fel de nestatornică, și apoi pentru nevoile corăbierilor și ale misionarilor.",
+       "Rânduiala mai veche cu care au mers paralel: ca Euharistia să se săvârșească, pe cât e cu putință, deasupra moaștelor mucenicilor sau ale altor sfinți, fie în biserici, fie la mormintele lor.",
+       "Lovitura iconoclasmului: de la anul 725 înainte, prigoana s-a întins nu numai asupra cultului icoanelor, ci și asupra cultului moaștelor și al sfinților.",
+       "Răspunsul Sinodului VII ecumenic, canonul 7: câte biserici s-au consacrat fără sfintele moaște ale mucenicilor, să se pună moaște în ele, pe lângă obișnuitele rugăciuni; iar cel care va consacra vreo biserică fără sfinte moaște să se caterisească, ca unul care a călcat tradiția bisericească.",
+       "Însemnătatea acestei ierurgii: prin rânduiala de astăzi, toată viața cultică a Bisericii atârnă de existența antimiselor și de sfințirea lor de către episcopi, printr-o ierurgie rezervată numai lor.",
+       "Etimologia: hirotesie înseamnă punerea mâinilor; hirotonie înseamnă întinderea mâinii. Amândouă au avut la început înțelesul de hirotonie, adică de act prin care se transmite preoția.",
+       "Că folosirea a rămas încurcată: până târziu, după veacul al XV-lea, cuvântul hirotesie a mai fost folosit și în sens de hirotonie propriu-zisă; așa îl găsim încă la Sf. Simeon al Tesalonicului.",
+       "Canoanele care încurcă termenii: can. 2 ap. și 15, II ec. folosesc hirotonie și în sens de hirotesie; can. 15, IV ec. și 14, 40, VI ec. folosesc hirotonie pentru hirotesia diaconițelor; can. 10 Antiohia folosește hirotesie în sens de hirotonie.",
+       "Cum se deosebesc, atunci: nu după cuvânt, ci după firea actelor despre care e vorba în textul respectiv.",
+       "Cine le săvârșește: la început numai episcopii, care puteau autoriza și pe horepiscopi. Cu timpul, hirotesia de citeț sau anagnost și cea de ipodiacon au putut fi săvârșite, pe la mănăstiri și cu îngăduința episcopului, și de stareți, cu condiția să aibă hirotonia întru presbiter și hirotesia întru egumen (can. 14, VII ec.; can. 6 Sf. Nichifor Mărturisitorul). În afară de acestea două, toate celelalte sunt rezervate episcopilor.",
+       "Horepiscopii: canonul 10 Antiohia le îngăduie să hirotesească anagnoști, ipodiaconi și exorciști.",
+       "Hirotesia întru duhovnic: binecuvântarea pe care episcopul o dă, într-un ritual anume, oricărui preot, ca să poată administra Taina Pocăinței.",
+       "Părerea greșită despre ea, încă o dată: că abia prin ea i s-ar da preotului calitatea harică de a spovedi. În realitate e numai o încuviințare sau o dezlegare; calitatea harică o primește prin Hirotonie. Duhovnicia îl întărește personal, ca să poată administra cu mai multă chibzuință, dar nu adaugă un har la cel primit prin Hirotonie.",
+       "O observație ascuțită a lui Floca: pentru ca duhovnicia să aibă caracter de dezlegare, ar trebui să existe mai înainte o oprire a preotului nou hirotonit de la această Taină; dar despre o astfel de oprire nu se cunoaște nicio mențiune.",
+       "Efectul juridic al duhovniciei: îndreptățirea de a administra și Taina Pocăinței. Săvârșirea ei înainte de primirea duhovniciei atrage pedepsirea celui vinovat, fără ca aceasta să prejudicieze efectul tainei săvârșite.",
+       "Excepția: în cazuri grele, cum e primejdia de moarte, preotul poate săvârși Pocăința chiar fără duhovnicie (can. 13, I ec.; 6 Ancira; 7 Cartagina; 75 Sf. Vasile cel Mare; 2, 5 Sf. Grigorie de Nyssa).",
+       "O deosebire de ținut minte: toate hirotesiile se săvârșesc în afara sfântului altar, pe când hirotoniile numai în interiorul altarului.",
+       "Ce se pierde și ce nu: binecuvântarea primită prin hirotesii se poate pierde prin căderea în erezie, cum se pierde și harul hirotoniei. Dar la hirotesii se poate proceda la anularea efectelor juridice, adică la luarea treptei de protodiacon, arhidiacon, protopresbiter, econom; la hirotonii nu, fiindcă treptele date prin hirotonie nu se pot anula decât prin căderea în erezie. Caterisirea din alte motive nu anulează hirotonia, ci numai oprește de la săvârșirea actelor sfinte.",
+       "Locașurile de cult: canoanele, ținând seamă de caracterul sacru dobândit prin sfințire, opresc atât să li se dea vreo destinație nereligioasă, cât și să fie secularizate (can. 74, 76, 88, VI ec.; 28 Laod.; 42 Cart.; 4 Teodor Studitul).",
+       "Alte ierurgii: logodna religioasă, înfierea și înfrățirea religioasă, pomenite la rudenia ca impediment la căsătorie.",
+       "Înmormântarea, regula: se săvârșește numai creștinilor botezați valid, dacă au trecut la cele veșnice împăcați cu Biserica, adică nefiind excomunicați sau dați anatemei în clipa morții.",
+       "Cui este oprită: necreștinilor, ereticilor, schismaticilor, celor aflați sub excomunicare sau anatemă, celor care refuză Sfintele Taine și se împotrivesc înmormântării creștine, și sinucigașilor (can. 14 Timotei al Alexandriei).",
+       "Ce s-a adăugat în timp: unei anumite categorii de condamnați, socotiți încărcați de păcate grele care le-ar atrage excomunicarea, și celor uciși în duel, asemuiți cu sinucigașii (can. 178 al pravilei lui Petru Movilă).",
+       "Pogorământul la cererea altei confesiuni: dacă e chemat un preot ortodox, nefiind slujitor de confesiunea respectivă, el e dator să ceară consimțământul episcopului, iar dacă împrejurările nu îngăduie, să oficieze și să anunțe în cel mai scurt timp autoritatea bisericească cea mai apropiată, adică protopopul.",
+       "De ce s-a ajuns aici: din nevoi practice și ca semn al spiritului de apropiere dintre Biserici, născut din veacul trecut prin mișcările de refacere a unității creștine, în frunte cu Mișcarea Ecumenică. S-a ajuns chiar la unele acorduri între Biserica Ortodoxă și cea Anglicană.",
+       "Incinerarea: numărul celor care o aleg a fost foarte mic la început, dar crește. Biserica Ortodoxă nu s-a grăbit să o osândească, cum a făcut cea Romano-Catolică, ci a socotit mai bine să-i sfătuiască pe credincioși să o ocolească, fiind un obicei străin de tradiția creștină, care a primit înhumarea tocmai ca să se deosebească de păgâni.",
+       "Poziția de principiu: împotriva incinerării nu se poate ridica nicio obiecție de natură dogmatică, deci nu poate fi oprită formal, deși nu se recomandă favorizarea ei. Aglomerările urbane și sporirea populației, care nu mai îngăduie întinderi mari de teren pentru înhumare, o fac tot mai greu de ocolit.",
+       "Tunderea în monahism: simbolizează într-un fel înmormântarea pentru lumea aceasta, ca să se nască o viață nouă. De la o vreme s-a impus rânduiala ca tunderea călugărițelor să fie rezervată numai episcopilor, dar nu s-a generalizat și nu se mai păzește ca obligatorie.",
+       "O rânduială veche dispărută: canonul 6 Cartagina rânduia ca și consacrarea sau hirotesia fecioarelor să fie rezervată episcopului."
+      ],
+      "extra": [
+       "Paginile din manual: pp. 122–133.",
+       "Deosebirea cea mai cerută: Taine de instituire divină, ierurgii de instituire bisericească, dar harul e unul. Și locul: hirotonia în altar, hirotesia în afara altarului.",
+       "Propunerea lui Floca despre sfințirea Marelui Mir la Ierusalim e o părere a lui, nu o rânduială; se dă ca atare."
+      ],
+      "termeni": [
+       [
+        "ierurgie",
+        "Lucrare sfântă de instituire bisericească, deosebită de Taine prin rost și prin efecte, nu prin har."
+       ],
+       [
+        "antimis",
+        "Pânză sfințită de episcop, cu moaște, pe care se săvârșește Liturghia; la început altar portativ."
+       ],
+       [
+        "hirotesie",
+        "Punerea mâinilor; se face în afara altarului și dă trepte care se pot lua."
+       ],
+       [
+        "hirotonie",
+        "Întinderea mâinii; se face în altar și dă o treaptă care nu se poate anula decât prin erezie."
+       ],
+       [
+        "anagnost",
+        "Citeț; treaptă dată prin hirotesie."
+       ],
+       [
+        "horepiscop",
+        "Episcop de țară, care putea hirotesi anagnoști, ipodiaconi și exorciști."
+       ],
+       [
+        "secularizare",
+        "Trecerea unui bun bisericesc în folos nereligios; oprită pentru locașurile sfințite."
+       ],
+       [
+        "Joia Mare",
+        "Joia Patimilor, ziua în care se sfințește Marele Mir."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care e deosebirea dintre Taine și ierurgii?",
+        "Tainele sunt de instituire divină și dau harul absolut trebuitor mântuirii; ierurgiile sunt de instituire bisericească și dau un har fără de care mântuirea nu e primejduită. Harul însă e unul singur după fire: deosebirea e în chipul și rostul împărtășirii. Ierurgiile fac totuși parte din Sfânta Tradiție."
+       ],
+       [
+        "Cine sfințește Marele Mir și când?",
+        "Întâistătătorul Bisericii autocefale, în Joia Mare, asistat de sinodul episcopilor ei sau de un sinod restrâns. La început o puteau face preoții și episcopii; canonul 6 Cartagina (419) a rezervat-o episcopilor, iar obiceiul a trecut-o la întâistătători."
+       ],
+       [
+        "Ce deosebește hirotonia de hirotesie și ce se pierde la fiecare?",
+        "Hirotonia e întinderea mâinii, se face în altar și dă o treaptă care nu se poate anula decât prin căderea în erezie; caterisirea doar oprește lucrarea. Hirotesia e punerea mâinilor, se face în afara altarului, iar treptele date prin ea se pot lua, adică efectele juridice se pot anula."
+       ],
+       [
+        "Ce rânduieli sunt despre înmormântare și incinerare?",
+        "Înmormântarea se face numai creștinilor botezați valid, morți împăcați cu Biserica; e oprită necreștinilor, ereticilor, schismaticilor, excomunicaților, celor care o refuză și sinucigașilor. Incinerarea nu e osândită dogmatic, deci nu poate fi oprită formal, dar Biserica sfătuiește să fie ocolită ca obicei străin tradiției creștine."
+       ]
+      ],
+      "test": [
+       [
+        "Ierurgiile sunt de instituire:",
+        [
+         "divină",
+         "bisericească",
+         "sinodală"
+        ],
+        1
+       ],
+       [
+        "Harul ierurgiilor, față de cel al Tainelor, este:",
+        [
+         "de altă fire",
+         "același după fire",
+         "mai slab prin fire"
+        ],
+        1
+       ],
+       [
+        "Marele Mir se sfințește în:",
+        [
+         "Joia Mare",
+         "Duminica Floriilor",
+         "Sâmbăta Mare"
+        ],
+        0
+       ],
+       [
+        "Canonul 7 al Sinodului VII ecumenic cere:",
+        [
+         "punerea de moaște în altarul fiecărei biserici",
+         "folosirea antimiselor",
+         "restaurarea icoanelor"
+        ],
+        0
+       ],
+       [
+        "Hirotesiile se săvârșesc:",
+        [
+         "în altar",
+         "în afara altarului",
+         "oriunde"
+        ],
+        1
+       ],
+       [
+        "Înmormântarea creștină e oprită, după can. 14 Timotei al Alexandriei:",
+        [
+         "sinucigașilor",
+         "celor morți fără spovedanie",
+         "celor morți în străinătate"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "14. Evidența actelor sfințitoare: condici, cataloage, diptice",
+      "intro": "Până la 1865, în țara noastră singurele acte de stare civilă pentru toți oamenii erau cele ținute de Biserică, iar ele făceau dovadă și în fața statului. Abia în 1929 și-au pierdut puterea de probă. Dar rostul cel mai adânc al registrelor era altul: prin listele de episcopi se dovedea succesiunea apostolică.",
+      "retine": "Trei Taine au cerut de la început evidență: Botezul, Împărtășania și Hirotonia. Listele de clerici aveau două rosturi mai înalte: să arate vechimea și statornicia scaunelor episcopale și să fie dovada formală a succesiunii apostolice. Dipticele erau listele de pomenire a patriarhilor; ștergerea cuiva din diptice însemna încetarea comuniunii.",
+      "ob": [
+       "să arăți care Taine au cerut evidență și de ce",
+       "să explici cele două rosturi mai înalte ale listelor de clerici",
+       "să spui ce sunt dipticele și ce însemna ștergerea din ele",
+       "să cunoști istoria actelor de stare civilă la noi"
+      ],
+      "puncte": [
+       "De când: nu se poate preciza timpul exact, dar există indicii și chiar dovezi că ținerea unor astfel de evidențe era o îndatorire a slujitorilor încă din veacul al II-lea, poate chiar de la sfârșitul veacului întâi, adică de la sfârșitul epocii apostolice.",
+       "Cele trei Taine care au creat îndatorirea: Botezul, Hirotonia și Euharistia. Se ținea evidență precisă a celor botezați, a celor admiși la Împărtășanie, a celor opriți temporar sau excluși cu totul, și a celor care primiseră Hirotonia în oricare treaptă.",
+       "Temeiul canonic: canoanele apostolice 46, 47 și 69, în care e vorba de aceste trei Taine, a căror validitate e subliniată în raport cu tainele ereticilor, declarate nevalide.",
+       "Ce stabilea evidența Botezului: identitatea și poziția fiecărui creștin în Biserică. Cel botezat de eretici nu putea fi socotit membru, chiar dacă își arăta dorința și mărturisea dreapta credință: trebuia botezat, fiindcă numai Botezul adevărat dă calitatea de membru și deci identitatea de creștin, îndreptățit să primească și alte Taine și să fie socotit subiect de drept în obștea creștină.",
+       "Cum se putea pierde calitatea: prin abatere de la credință sau de la normele de purtare. Întâi oprirea de la Împărtășanie pentru un timp, o săptămână, două, trei sau mai multe, ori până la îndreptare (can. 3 Ioan Postitorul); dacă stăruia, judecata obștii și excomunicarea sau afurisirea, adică pierderea calității de membru.",
+       "Catehumenii: când s-a organizat catehumenatul, a trebuit să se țină liste sau cataloage ale lor, cu arătarea treptei pe care se aflau și a zilei în care urmau să fie primiți prin Botez.",
+       "Cele cinci categorii pentru care se țineau evidențe: membrii cu drepturi deplin; cei care pierduseră o parte din drepturi; cei care își pierduseră cu totul calitatea prin excomunicare; cei care urmau să fie reprimiți după rânduiala penitenței; și catehumenii.",
+       "Categoria „neprimiților”: canonul 12 apostolic o pomenește. Erau penitenții care trecuseră prin treptele pocăinței și erau gata de reprimire solemnă, dar actul nu se împlinise încă. În această stare nu mai erau nici penitenți, nici membri ai Bisericii, ci simpli foști excomunicați, numiți „neprimiți”.",
+       "De ce se dădea atâta însemnătate Botezului și Împărtășaniei: fiindcă prin raportare la ele credincioșii care se deplasau își legitimau, în alte comunități, fie calitatea de membri cu toate drepturile, fie starea schimbată. Așa se fereau încurcăturile și smintelile, ca primirea ca membri adevărați a unor botezați de eretici, ori primirea la Împărtășanie a celor opriți, a „neprimiților”, a penitenților sau a catehumenilor.",
+       "Întâiul rost mai înalt al listelor de clerici: să arate și să legitimeze originea, vechimea și statornicia scaunelor episcopale, înșirând cronologic pe toți episcopii care s-au urmat în ele, ca urmași ai celui mai vechi a cărui amintire s-a păstrat, și arătând că aceia fuseseră ucenici direcți sau indirecți ai Apostolilor; calitate care era garanția că au păstrat nealterată dreapta credință primită din predania apostolică.",
+       "Al doilea rost: să fie dovada formală a succesiunii apostolice, prin șirul neîntrerupt al harului preoției de la Apostoli. Aceasta era a doua garanție a păstrării moștenirii apostolice întregi, fiindcă ea e alcătuită deopotrivă din dreapta credință și din harul sfințitor.",
+       "Canonul 15 al sinodului de la Neocezareea (314): rânduiește să nu fie mai mult de șapte diaconi la fiecare biserică, oricât de mare ar fi cetatea, trimițând la Faptele Apostolilor.",
+       "Lămurirea canonului 16 Trulan: comparând ideea Părinților cu cele spuse de Apostoli, s-a găsit că la Apostoli nu era vorba despre bărbații care slujeau Tainelor, ci despre slujirea trebuitoare la mese, cum arată locul din Fapte despre cei șapte bărbați aleși ca să nu lase Apostolii cuvântul lui Dumnezeu pentru a sluji la mese.",
+       "Cât de mulți erau de fapt: printr-o novelă a lui Justinian s-a rânduit ca la Marea Biserică din Constantinopol să fie statornic 60 de presbiteri, 100 de diaconi, 40 de diaconițe, 90 de ipodiaconi, 110 citeți și 25 de cântăreți, în total 425 de persoane.",
+       "Sporirea sub Heraclie (612): 80 de presbiteri, 150 de diaconi, 40 de diaconițe, 70 de ipodiaconi, 160 de citeți, 25 de cântăreți și 75 de ușieri, în total 600 de persoane.",
+       "Ce se vede din asta: rânduiala sinodului de la Neocezareea nu a fost păzită nici în veacul al VI-lea, nici în al VII-lea. De aceea Părinții de la Trulan au lămurit sensul canonului, sprijinindu-se pe tâlcuirea Sf. Ioan Gură de Aur la locul din Fapte (Omilia 14).",
+       "Canonul 89 al Sf. Vasile cel Mare: dă instrucțiuni horepiscopilor să nu mai îngăduie încălcarea rânduielii din canoanele Părinților, de a se întocmi și păstra, după obiceiul foarte vechi, lista sau catalogul tuturor slujitorilor bisericii din fiecare loc.",
+       "Interesul statului: de la Constantin cel Mare încoace, numai cei trecuți în aceste liste puteau avea privilegiile pe care statul le dădea slujitorilor Bisericii. Statul voia să știe numărul și numele celor care se foloseau de privilegii și să nu se strecoare între ei persoane care fugeau de îndatoriri publice, alergând după starea clericală numai în acest scop.",
+       "De aici măsurile imperiale: limitarea numărului slujitorilor unora dintre biserici și hotărârea numărului pentru fiecare categorie, cum a făcut Justinian prin novela III și Heraclie printr-o novelă a sa. Chiar și numărul parabolanilor aflați în slujba Bisericii a fost uneori precizat prin lege.",
+       "Alte evidențe adăugate: ale slujitorilor așezămintelor de binefacere, ale așezămintelor însele cu bunurile lor și ale celor adăpostiți în ele.",
+       "Evidențele matrimoniale: după ce s-a răspândit căsătoria bisericească și logodna religioasă, care n-a fost obligatorie vreme îndelungată, s-a impus întocmirea de liste ale celor cărora li se administra Cununia, și, în paralel, ale celor care divorțau.",
+       "Evidențele funerare: practica înmormântării creștine, cu restricțiile pentru unele categorii, ca sinucigașii, a cerut evidența celor înmormântați după rânduiala Bisericii și a celor cărora li s-a refuzat înmormântarea.",
+       "Evidențele monahale și ale hirotesiilor: liste ale membrilor cinului monahal, ale celor care primeau tunderea, hirotonia sau hirotesiile; apoi liste de protopresbiteri, arhipresbiteri și ale celor care primeau duhovnicia.",
+       "Pentadele: la centrele bisericești mai însemnate s-au organizat, din presbiteriile de altădată, adevărate corpuri de demnitari bisericești, împărțite în grupuri de câte cinci, numite pentade, al căror număr a variat, ajungând până la nouă.",
+       "Dipticele: liste alcătuite din două file sau două tăblii, pe care erau scrise numele patriarhilor în funcțiune, în ordinea ierarhiei lor onorifice. Se păstrau în altar, ca să fie folosite la slujbe, când patriarhul slujitor făcea pomenirea celorlalți.",
+       "Pentarhia: rânduiala pomenirii reciproce a patriarhilor s-a impus mai ales când a început să se contureze instituția pentarhiei, adică a sinodului celor cinci patriarhi, cărora le reveneau îndatoriri de îndrumare a vieții bisericești în situații excepționale.",
+       "Ce însemna ștergerea din diptice: încetarea comuniunii cu cel șters, fie prin schismă, fie prin supunerea lui unei pedepse bisericești, ca anatema sau caterisirea.",
+       "Dipticele celorlalți: și ceilalți ierarhi păstrau astfel de liste la bisericile lor, ca să poată pomeni pe patriarhi sau pe ierarhii de rang egal; iar preoții erau datori să aibă diptice ca să-i pomenească pe episcopii proprii și pe căpeteniile mai înalte.",
+       "Pomenirea episcopului propriu: îndatorirea clerului dintr-o episcopie de a-l pomeni la slujbe s-a impus sub pedeapsa caterisirii (can. 13, I–II).",
+       "Actele de stare civilă în Europa: singurele acte de stare civilă obișnuite pentru toți oamenii le întocmea și le păstra Biserica, și aveau caracter de acte publice, dovedind starea civilă și în fața autorității de stat. Rânduiala a ținut pretutindeni în Europa până la revoluția franceză, mai precis până la introducerea codului civil al lui Napoleon, în 1807.",
+       "La noi: actele de stare civilă, numite pe alocuri mitrice sau metrice, s-au ținut numai de Biserică până în 1865, când s-a pus în aplicare codul civil al lui Cuza Vodă, iar legea pentru organizarea comunelor din același an a dat întocmirea lor primarilor, ca ofițeri ai stării civile.",
+       "Ce a urmat: Biserica a continuat să întocmească și să păstreze propriile acte, socotite oficiale alături de cele de stat, și nu au pierdut această calitate decât din 1929, când legea de unificare a legilor civile din toate provinciile a adus încetarea valabilității lor oficiale.",
+       "Ce le-a rămas: și-au pierdut puterea de probă în fața statului, dar s-a primit folosirea lor ca documente oficiale doveditoare ale stării civile în cazurile în care nu existau sau nu puteau fi procurate actele întocmite de autoritățile de stat."
+      ],
+      "extra": [
+       "Paginile din manual: pp. 135–147.",
+       "Cele două date de ținut minte pentru examen: 1865, când actele de stare civilă trec la primari; 1929, când cele bisericești își pierd puterea de probă.",
+       "Canonul 16 Trulan e pilda clasică de tâlcuire a unui canon mai vechi prin lumina Scripturii: cei șapte din Fapte nu erau diaconi slujitori ai Tainelor, ci diaconi pentru mese."
+      ],
+      "termeni": [
+       [
+        "diptic",
+        "Listă din două file cu numele ierarhilor de pomenit la slujbe; păstrată în altar."
+       ],
+       [
+        "pentarhie",
+        "Sinodul celor cinci patriarhi, cu îndatoriri de îndrumare în situații excepționale."
+       ],
+       [
+        "pentadă",
+        "Grup de cinci demnitari bisericești la centrele mai însemnate."
+       ],
+       [
+        "neprimiți",
+        "Penitenții care împliniseră treptele pocăinței, dar nu fuseseră încă reprimiți formal."
+       ],
+       [
+        "mitrice",
+        "Numele dat la noi registrelor bisericești de stare civilă; se mai spune și metrice."
+       ],
+       [
+        "parabolani",
+        "Slujitori ai Bisericii cu sarcini de îngrijire a bolnavilor; numărul lor a fost uneori fixat prin lege."
+       ],
+       [
+        "catalog al clerului",
+        "Lista slujitorilor unei biserici, ținută din obicei foarte vechi, cerută de can. 89 Sf. Vasile."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care Taine au cerut evidență și de ce?",
+        "Botezul, Împărtășania și Hirotonia. Botezul, fiindcă prin el se stabilea calitatea de membru al Bisericii; Împărtășania, fiindcă prin raportare la ea se vedea dacă cineva își pierduse unele drepturi; Hirotonia, fiindcă prin ea se legitima preoția validă. Temeiul e în canoanele apostolice 46, 47 și 69."
+       ],
+       [
+        "Care sunt cele două rosturi mai înalte ale listelor de clerici?",
+        "Să arate originea, vechimea și statornicia scaunelor episcopale, prin șirul cronologic al episcopilor până la ucenicii Apostolilor; și să fie dovada formală a succesiunii apostolice, prin șirul neîntrerupt al harului preoției."
+       ],
+       [
+        "Ce sunt dipticele și ce însemna ștergerea din ele?",
+        "Liste din două file cu numele patriarhilor în funcțiune, păstrate în altar, după care se făcea pomenirea la slujbe. Ștergerea cuiva însemna încetarea comuniunii cu el, fie prin schismă, fie prin pedeapsă bisericească, ca anatema sau caterisirea."
+       ],
+       [
+        "Cum au stat actele de stare civilă la noi?",
+        "Au fost ținute numai de Biserică, sub numele de mitrice, până în 1865, când codul civil al lui Cuza și legea comunelor le-au dat primarilor. Biserica a continuat să le țină, cu caracter oficial, până în 1929, când legea de unificare le-a luat puterea de probă, rămânând folosite doar în lipsa actelor de stat."
+       ]
+      ],
+      "test": [
+       [
+        "Canonul 15 al sinodului de la Neocezareea rânduiește cel mult:",
+        [
+         "șapte diaconi la fiecare biserică",
+         "șapte presbiteri la fiecare biserică",
+         "șapte ipodiaconi"
+        ],
+        0
+       ],
+       [
+        "Canonul 16 Trulan lămurește că cei șapte din Fapte erau:",
+        [
+         "diaconi slujitori ai Tainelor",
+         "diaconi pentru slujirea la mese",
+         "presbiteri"
+        ],
+        1
+       ],
+       [
+        "Ștergerea unui patriarh din diptice însemna:",
+        [
+         "pierderea titlului",
+         "încetarea comuniunii",
+         "retrogradarea în ierarhie"
+        ],
+        1
+       ],
+       [
+        "Actele de stare civilă trec la primari, la noi, în anul:",
+        [
+         "1807",
+         "1865",
+         "1929"
+        ],
+        1
+       ],
+       [
+        "Actele bisericești de stare civilă își pierd puterea de probă în:",
+        [
+         "1865",
+         "1907",
+         "1929"
+        ],
+        2
+       ],
+       [
+        "Pomenirea episcopului propriu de către clerul eparhiei e cerută sub pedeapsa:",
+        [
+         "afurisirii",
+         "caterisirii",
+         "opririi de la slujire"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "15. Rânduielile cultului: Liturghia, sărbătorile, posturile, locașurile",
+      "intro": "Sf. Vasile cel Mare înșiră câteva din „tainele nescrise ale Bisericii” și se oprește, spunând că înșirarea lor i-ar lua prea mult timp. Printre ele: serbarea duminicii, semnul crucii, întoarcerea spre răsărit la rugăciune, epicleza, cele trei afundări. Acolo se vede cum s-a păstrat cultul: nu prin lege, ci prin conștiința întregii Biserici.",
+      "retine": "Cele mai vechi formulare de Liturghie au fost 50–60, din care s-a păstrat jumătate; cele ale Sf. Vasile și Sf. Ioan Gură de Aur s-au impus din veacul al V-lea. Data Paștilor a fost fixată de Sinodul I printr-o scrisoare, nu printr-un canon: prima duminică cu lună plină după echinocțiul de primăvară. Jertfa se aduce numai cu pâine și vin amestecat cu apă.",
+      "ob": [
+       "să numești tainele nescrise pomenite de Sf. Vasile cel Mare",
+       "să cunoști principalele formulare de Liturghie și pe autorii lor",
+       "să dai regula datei Paștilor și felul în care a fost hotărâtă",
+       "să cunoști normele despre sărbători, posturi și locașurile de cult"
+      ],
+      "puncte": [
+       "De unde vin formele cultului: au fost așezate de Apostoli după îndrumările și pilda Mântuitorului, cea mai tipică fiind aceea de la Cina cea de Taină.",
+       "Ce nu a dat Mântuitorul: îndrumări amănunțite pentru toate lucrările sfinte. Dar Apostolii mărturisesc că au primit îndrumări privind elementele esențiale ale lucrării sfințitoare.",
+       "Cum s-au transmis: Apostolii le-au folosit și le-au dat episcopilor și preoților, dar deopotrivă și celorlalți credincioși, care au luat cunoștință de ele și au contribuit la păstrarea lor alături de cler.",
+       "Ce cuprindeau: nu numai forma Tainelor, ci și anumite binecuvântări sau ierurgii, dezvoltate apoi de ceilalți slujitori din epoca apostolică și postapostolică, mai ales de cei harismatici.",
+       "Tainele nescrise ale Bisericii, pomenite de Sf. Vasile cel Mare în canoanele 91 și 92: serbarea duminicii; însemnarea cu semnul crucii; întoarcerea cu fața spre răsărit la rugăciune; epicleza; sfințirea apei la Botez; sfințirea untdelemnului și folosirea lui după Botez; cufundarea de trei ori la Botez; lepădarea de satana și de îngerii lui; rânduielile privitoare la Cincizecime și la cele șapte săptămâni ale ei.",
+       "De ce se oprește acolo: Sf. Vasile spune că înșirarea tainelor nescrise ale Bisericii i-ar cere foarte mult timp.",
+       "Cui se datorează păstrarea: Bisericii întregi, care a moștenit elementele esențiale de la Apostoli, dar le-a dat forme felurite, care s-au tot cernut până la statornicirea lor.",
+       "La ce se referă rânduielile: la Taine, adică la forma și modul săvârșirii; la ierurgii; la zilele de sărbătoare; la viața religioasă și morală legată de sărbători, mai ales la posturi; la locașurile de cult și mai ales la altare; la obiectele și vasele folosite; și la întocmirea îndrumătoarelor pentru ansamblul cultului.",
+       "Ce înseamnă liturghie: slujire, și în chip deosebit slujirea celor sfinte.",
+       "Canonul 19 al sinodului de la Laodiceea (343), cu rânduiala Liturghiei: după predica episcopului, mai întâi rugăciunea catehumenilor; după ieșirea lor, rugăciunea celor în pocăință; apoi trei rugăciuni pentru credincioși, cea întâi în taină, a doua și a treia cu glas înalt; apoi se dă pacea, mai întâi presbiterii episcopului, apoi mirenii; și așa se săvârșește Sfânta Jertfă. Iar numai celor sfințiți le este îngăduit să intre în altar și să se cuminece.",
+       "Excepția la regula intrării în altar: canonul 69 Trulan a întregit-o cu un caz, pe temeiul unei tradiții foarte vechi, îngăduind acest lucru și împăratului, ca unul care deține deplină stăpânire și autoritate.",
+       "Câte formulare de Liturghie au fost: mărturiile istorice atestă un număr foarte mare, care poate fi prețuit la vreo 50 sau 60. Cele mai multe s-au pierdut, dar jumătate s-au păstrat. Numai în Biserica Etiopiei există vreo 14 formulare.",
+       "Liturghia romană: a avut la început o formă grecească și una latină. Cel mai vechi document care o atestă e Apologia I a Sf. Iustin Martirul, în care se oglindește rânduiala liturghiei romane din veacul al II-lea. Textul latin s-a definitivat în vremea papei Damasus, apoi prin stăruința altor papi, ca Siricius (†399), Inocențiu I (†417) și Virgiliu (†555).",
+       "Liturghia Sf. Vasile cel Mare: este fără îndoială opera lui, cum ne spune arhiepiscopul Proclu al Constantinopolului (†446), care arată că Sf. Vasile a prescurtat liturghia siriană a Sf. Iacob, fratele Domnului. S-a impus din veacul al V-lea în Biserica bizantină. Este amintită în canonul 32 Trulan, care spune că Vasile, arhiepiscopul Cezareei, a cărui faimă s-a răspândit în toată lumea, ne-a predanisit în scris tainica lucrare sfințitoare.",
+       "Liturghia Sf. Ioan Gură de Aur: aparține și ea autorului sub numele căruia s-a păstrat, după mărturia aceluiași Proclu al Constantinopolului.",
+       "Liturghia africană: în Biserica din Africa romană s-a format o liturghie latină, deosebită de cea romană, pomenită în scrieri vechi, inclusiv la Tertulian.",
+       "Canoanele africane despre formulare: canonul 25 al sinodului de la Hippo (393) oprește folosirea de formulare de rugăciuni străine fără aprobarea sinodului; canonul 9 al sinodului al XI-lea de la Cartagina (407) îngăduie numai formularele cercetate de sinod și adunate în colecție de oameni competenți; canonul 103 al sinodului de la Cartagina (419) reproduce aceste prevederi, sub titlul despre rugăciunile care trebuie citite în fața sfântului jertfelnic.",
+       "Ce reprezintă aceste canoane: cele dintâi măsuri luate prin hotărâre sinodală de autoritatea bisericească pentru controlul textelor liturgice.",
+       "Alte liturghii apusene: galicană, din veacurile V–VI; spaniolă sau mozarabică, foarte veche, dar nedatată precis; celtică, pomenită pe la veacul al VI-lea, în anul 564.",
+       "Materia Jertfei: numai pâine și vin amestecat cu apă, fiindcă așa a fost instituită de Mântuitorul (can. 3 ap.; 37 Cart.; 32, VI ec.). Deci e oprit să se aducă alte lucruri, cum ar fi animale, păsări sau fructe.",
+       "Opriri privitoare la slujitori: clericii caterisiți și cei împovărați cu păcate grele nu pot săvârși Sfânta Jertfă (can. 28 ap.; 9 Neocez.); clericul care primește jertfa ereticilor să se caterisească (can. 46 ap.).",
+       "Liturghia în prezența ereticilor: să nu se săvârșească, fără numai dacă ei făgăduiesc a se pocăi și a fugi de erezie (can. 9 Timotei al Alexandriei; 33 Laod.).",
+       "Alte norme: femeia să nu vorbească în timpul Liturghiei (can. 70, VI ec.); credincioșii care nu rămân în biserică până la sfârșitul Liturghiei să se afurisească (can. 9 ap.; 2 Antiohia); clericii și mirenii să nu lipsească de la biserică trei duminici la rând, altminteri clericii să se caterisească și mirenii să se afurisească (can. 80, VI ec.; 11 Sard.).",
+       "Rugăciunea: să se facă totdeauna stând cu fața către răsărit (can. 91 Sf. Vasile cel Mare); în toate duminicile de peste an și în toate zilele de la Paști până la Rusalii, numai stând în picioare, iar nu în genunchi (can. 20, I ec.; 90, VI ec.; 15 Petru al Alexandriei; 91 Sf. Vasile cel Mare); credincioșii să facă rugăciuni pentru păcătoși și pentru cei osândiți (can. 11 Petru al Alexandriei).",
+       "Cântările: prin canonul 59 Laodiceea se oprește să se cânte în biserică cântări neaprobate de autoritatea bisericească.",
+       "Canonul 86 Trulan, un caz de o asprime anume: prevede afurisirea pentru mireni și caterisirea pentru clerici dacă ar adăuga la cântarea „Sfinte Dumnezeule” cuvinte neaprobate și născocite de eretici; iar dacă stăruie în rătăcire și după pedepse, să fie dați anatemei.",
+       "De ce atâta asprime: ca să se ferească introducerea de învățături eretice pe calea cântărilor bisericești, metodă pe care ereticii nu au folosit-o o singură dată.",
+       "Citirile: canoanele fixează care cărți ale Vechiului și Noului Testament se citesc (can. 85 ap.; 60 Laod.; 2 Sf. Atanasie cel Mare; canonul unic al Sf. Grigorie Teologul; canonul unic al lui Amfilohie de Iconiu; 24 Cart.).",
+       "O rânduială de nuanță: unele scrieri sfinte să nu fie răspândite sau puse la îndemâna tuturor credincioșilor, ca să fie feriți de rătăcire sau sminteală, „din cauza celor tainice dintr-însele” (can. 85 ap.).",
+       "Opriri la citiri: se oprește răspândirea în Biserică, sub numele de cărți sfinte, a cărților cu inscripții false ale necinstitorilor de Dumnezeu (can. 60 ap.), adică a celor eretice înfățișate ca fiind canonice; credincioșii sunt datori să nu strice cărțile sfinte și să nu le vândă celor care nu le folosesc în scopuri sfinte (can. 68, VI ec.).",
+       "Actele martirilor: se îngăduie să se citească în biserică scrierile în care se descriu patimile mucenicilor (can. 46 Cart.), dar nu cele plăsmuite de eretici; acelea să se arunce în foc (can. 63, VI ec.).",
+       "Predica: să nu predice în biserică decât clericii cu pregătire potrivită, fiind opriți mirenii (can. 64, VI ec.) și în special femeile (can. 70, VI ec.); iar episcopii sunt opriți să predice în altă eparhie fără învoirea episcopului locului (can. 20, VI ec.; 3, 11 Sard.).",
+       "Sărbătorile de căpătâi din legislația canonică: duminica, Paștile, Rusaliile și sărbătorile sfinților.",
+       "Duminica, temeiul canonic: canonul 39 Laodiceea oprește ținerea sărbătorilor cu păgânii. Mai limpede, canonul 29 al aceluiași sinod: nu se cuvine creștinilor să urmeze obiceiurile iudaice și să petreacă sâmbăta în repaus, ci să lucreze în ziua aceea, iar duminica, cinstind-o cu deosebire, de le-ar fi cu putință, să o petreacă în odihnă, ca niște creștini.",
+       "Controversa pascală: deosebirile de dată au dus la o adevărată controversă între mai multe Biserici locale, așa încât Sinodul I ecumenic a hotărât ca Paștile să se serbeze în prima duminică cu lună plină care urmează după echinocțiul de primăvară.",
+       "Un amănunt de ținut minte: hotărârea nu s-a dat în formă de canon, ci sub forma unei scrisori adresate tuturor Bisericilor.",
+       "Cum a fost întărită: prin canonul 7 apostolic, care oprește ca Paștile să fie sărbătorite împreună cu iudeii, înainte de echinocțiul de primăvară; și prin canonul 1 al sinodului din Antiohia, care trimite la hotărârea sinodului de la Niceea și cere să fie păzită întocmai, sub pedeapsa caterisirii pentru clerici și a afurisirii pentru laici.",
+       "Cine calcula data: Sinodul I hotărâse ca data Paștilor să fie stabilită de Biserica din Alexandria și comunicată celorlalte, fiindcă acolo se formase o tradiție care îngăduia calcularea cu mai multă ușurință și precizie.",
+       "Sărbătorile sfinților: pomenirile mucenicilor să se facă, în timpul păresimilor, numai sâmbăta și duminica (can. 51 Laod.); cei care dispreţuiesc slujbele făcute în cinstea mucenicilor să fie dați anatemei (can. 20 Gangra); creștinii care cinstesc pe mucenicii ereticilor să fie excomunicați (can. 3 și 34 Laod.); cei care socotesc adevărate actele martirilor alterate de eretici să fie dați anatemei (can. 63, VI ec.).",
+       "Moaștele: să fie puse la temelia fiecărei biserici și să nu mai fie sfințită niciuna fără ele (can. 7, VII ec.); iar altarele ridicate în aparență spre cinstirea mucenicilor, dar sub care nu se află moaștele lor, să fie distruse (can. 83 Cart.).",
+       "Posturile: slujitorii care nu postesc postul Paștilor să fie caterisiți, iar mirenii afurisiți, afară de neputință (can. 69 ap.); toată patruzecimea să fie postită cu mâncări uscate (can. 50 Laod.); postul Paștilor se încheie la miezul nopții din sâmbăta Patimilor (can. 89, VI ec.; 1 Dionisie al Alexandriei); în postul Paștilor să nu se facă nunți și să nu se serbeze zilele de naștere (can. 52 Laod.); bolnavii sunt scutiți de post (can. 69 ap.; 8, 10 Timotei al Alexandriei).",
+       "Celelalte posturi: canoanele cuprind rânduieli și pentru postul Crăciunului, al Sfinților Apostoli Petru și Pavel și al Adormirii Maicii Domnului (can. 20 Sf. Nichifor Mărturisitorul; 3 Nicolae al Constantinopolului), precum și despre felul de postire al clericilor și al monahilor (can. 56, VI ec.; 28, 33, 48 Sf. Nichifor Mărturisitorul).",
+       "De unde s-a născut calendarul creștin: din tabelele speciale întocmite pentru însemnarea tuturor zilelor de sărbătoare, a rânduielilor de cult legate de ele și a posturilor.",
+       "Locașurile de cult: să nu li se dea nicio destinație nereligioasă și să nu fie secularizate, sub pedeapsa afurisirii (can. 74, 77, VI ec.; 28 Laod.; 42 Cart.); nici clericii, nici mirenii să nu țină animale în curtea bisericii, afară de forță majoră (can. 88, VI ec.); nimeni să nu-și facă așternut și să nu locuiască în biserică (can. 28 Laod.), putând zăbovi numai puțin în pridvor, la nevoie (can. 3 Sf. Nichifor Mărturisitorul); nici bisericile, nici mănăstirile să nu fie prefăcute în locașuri lumești (can. 13, VII ec.).",
+       "Agapele: să nu se facă în biserică (can. 28 Laod.); cei care organizează agape chiar în interiorul locașului să fie afurisiți (can. 74, VI ec.; 42 Cart.); cei care participă să nu ia din mâncări ca să le ducă acasă (can. 27 Laod.); iar cei care defăimează pe cei ce fac agape și cheamă la ele pe săraci să fie dați anatemei (can. 11 Gangra)."
+      ],
+      "extra": [
+       "Paginile din manual: pp. 147–164.",
+       "Trei lucruri pe care le cer cel mai des la examen din acest capitol: tainele nescrise de la Sf. Vasile; că hotărârea despre Paști a fost dată prin scrisoare, nu prin canon; și că materia Jertfei e numai pâine și vin amestecat cu apă.",
+       "Canonul 19 Laodiceea dă rânduiala Liturghiei din veacul al IV-lea, cu catehumenii și penitenții scoși pe rând; e cel mai bun text pentru a arăta cum arăta Liturghia înainte de cele două formulare de azi."
+      ],
+      "termeni": [
+       [
+        "taine nescrise",
+        "Rânduieli de cult păstrate prin conștiința Bisericii, nu prin scris; le înșiră Sf. Vasile în can. 91."
+       ],
+       [
+        "epicleză",
+        "Chemarea Duhului Sfânt în rugăciunea Liturghiei."
+       ],
+       [
+        "patruzecime",
+        "Postul Mare, cele patruzeci de zile înaintea Paștilor."
+       ],
+       [
+        "păresimi",
+        "Postul Mare; în timpul lui pomenirile mucenicilor se fac numai sâmbăta și duminica."
+       ],
+       [
+        "agapă",
+        "Masă de dragoste pentru credincioșii lipsiți; oprită în interiorul bisericii."
+       ],
+       [
+        "liturghie mozarabică",
+        "Liturghia spaniolă veche, numită și mozarabică."
+       ],
+       [
+        "echinocțiu de primăvară",
+        "Reperul de la care se socotește data Paștilor."
+       ],
+       [
+        "ierosiți",
+        "Cei sfințiți, adică clericii; numai lor le e îngăduit să intre în altar."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt tainele nescrise pomenite de Sf. Vasile cel Mare?",
+        "Serbarea duminicii, semnul crucii, întoarcerea spre răsărit la rugăciune, epicleza, sfințirea apei la Botez, sfințirea și folosirea untdelemnului, cele trei afundări, lepădarea de satana și de îngerii lui, și rânduielile Cincizecimii. El însuși spune că înșirarea lor i-ar cere prea mult timp."
+       ],
+       [
+        "Care sunt principalele formulare de Liturghie?",
+        "Au fost vreo 50–60, din care s-a păstrat jumătate. Cea romană, atestată în Apologia I a Sf. Iustin; cea a Sf. Vasile cel Mare, prescurtare a liturghiei siriene a Sf. Iacob, după mărturia lui Proclu; cea a Sf. Ioan Gură de Aur; cea africană; și cele apusene galicană, mozarabică și celtică."
+       ],
+       [
+        "Cum a fost hotărâtă data Paștilor?",
+        "Sinodul I ecumenic a hotărât să se serbeze în prima duminică cu lună plină după echinocțiul de primăvară, nu printr-un canon, ci printr-o scrisoare trimisă tuturor Bisericilor; a fost întărită prin can. 7 apostolic și can. 1 Antiohia. Calculul era făcut de Biserica din Alexandria și comunicat celorlalte."
+       ],
+       [
+        "Ce norme sunt despre posturi și locașuri?",
+        "Cine nu postește postul Paștilor se caterisește, iar mirenii se afurisesc, afară de neputință; patruzecimea se postește cu mâncări uscate; postul se încheie la miezul nopții din sâmbăta Patimilor; bolnavii sunt scutiți. Locașurile nu pot primi destinație profană, nu pot fi secularizate, nu se poate locui în ele și nu se fac agape înăuntru."
+       ]
+      ],
+      "test": [
+       [
+        "Materia Sfintei Jertfe este, după canoane:",
+        [
+         "pâine și vin amestecat cu apă",
+         "pâine și vin curat",
+         "pâine, vin și untdelemn"
+        ],
+        0
+       ],
+       [
+        "Liturghia Sf. Vasile cel Mare este, după Proclu, o prescurtare a liturghiei:",
+        [
+         "romane",
+         "siriene a Sf. Iacob",
+         "alexandrine"
+        ],
+        1
+       ],
+       [
+        "Hotărârea Sinodului I despre data Paștilor a fost dată:",
+        [
+         "ca un canon",
+         "printr-o scrisoare către toate Bisericile",
+         "printr-un edict imperial"
+        ],
+        1
+       ],
+       [
+        "Data Paștilor era calculată de Biserica din:",
+        [
+         "Ierusalim",
+         "Alexandria",
+         "Constantinopol"
+        ],
+        1
+       ],
+       [
+        "Canonul 86 Trulan pedepsește adăugirile eretice la:",
+        [
+         "Crez",
+         "cântarea „Sfinte Dumnezeule”",
+         "Tatăl nostru"
+        ],
+        1
+       ],
+       [
+        "În altar le este îngăduit să intre, după can. 19 Laodiceea:",
+        [
+         "numai celor sfințiți",
+         "și cântăreților",
+         "și catehumenilor"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "16. Calendarul și instituirea sărbătorilor",
+      "intro": "Floca susține că dorința ca toți creștinii să prăznuiască Paștile în aceeași zi nu se va împlini niciodată, și nu din pricina oamenilor, ci a legilor firii: când la o jumătate a globului e ziuă, la cealaltă e noapte. Serbarea simultană și serbarea la aceeași dată calendaristică nu sunt același lucru.",
+      "retine": "Primele calendare creștine s-au născut din martirologii, adică din liste cu zilele morții martirilor; Sf. Ciprian cere astfel de tabele încă în veacul al III-lea. Reforma gregoriană e din 1582; protestanții au primit-o în 1775; patriarhul Ieremia I și sinodul endemic au respins-o în 1583. În viața de stat la noi calendarul gregorian intră la 13 octombrie 1863.",
+      "ob": [
+       "să arăți de unde vine numele calendarului și cum s-au numit zilele și lunile",
+       "să urmărești cum s-au născut calendarele creștine din martirologii",
+       "să cunoști istoria reformei calendarului și pozițiile ortodoxe",
+       "să explici de ce, după Floca, Paștile nu pot fi serbate simultan de toți creștinii"
+      ],
+      "puncte": [
+       "Etimologia: numele vine de la cuvântul greco-latin calendae, prin care erau numite zilele întâi ale fiecărei luni, adică zilele de început ale unității de timp socotită după fazele lunii; de aici și numele de luni.",
+       "Împărțirea lunii: fie în unități de câte zece zile, numite decade, fie de șapte zile, numite săptămâni.",
+       "Numele zilelor, din numele zeilor: marți de la Marte, zeul războiului; miercuri de la Mercur, zeul negoțului; joi de la Joe sau Jupiter, căpetenia zeilor; vineri de la Venus, zeița dragostei.",
+       "Numele lunilor: martie de la Marte; iulie de la Iulius Cezar; august de la Octavian August; septembrie de la septem, șapte; octombrie de la octo, opt; noiembrie de la novem, nouă; decembrie de la decem, zece.",
+       "Ce se vede din numele lunilor: că la data când le-au fost date numele, anul era împărțit numai în zece luni, la care se mai adăugau, după socotelile aproximative de atunci, niște frânturi de luni, ca să se rotunjească anul. Mai târziu anul a fost împărțit în douăsprezece luni, păstrându-se vechile numiri.",
+       "Cum a început: Biserica și credincioșii au folosit la început calendarele pe care le aveau la îndemână, adică pe cele păgâne.",
+       "Ce s-a însemnat în ele: Nașterea Domnului, alte evenimente din viața Mântuitorului dinainte de moarte și înviere, și unele de după înviere, mai ales Înălțarea și Pogorârea Duhului Sfânt, în zilele pe care le-au putut stabili făuritorii celor dintâi calendare, pe temeiul cunoștințelor religioase și astronomice.",
+       "Cum s-a făcut trecerea: încă din veacurile II și III, prin însemnarea numelor și a evenimentelor, calendarele comune s-au prefăcut din păgâne în creștine, și au existat și s-au dezvoltat paralel cu cele oficiale ale societății civile necreștine.",
+       "Că nu erau la fel: în fiecare Biserică locală mai însemnată, sau în fiecare parte a imperiului cu individualitatea sa, s-au alcătuit calendare locale, care se deosebeau în multe privințe.",
+       "Tipul primitiv de calendar creștin: lista sau catalogul calendaristic al mucenicilor, în care la diverse zile ale anului erau însemnate numele martirilor, cu ziua morții lor și uneori chiar viața și sfârșitul lor. Acestea s-au numit martirologii.",
+       "Despre vechime: se spune în general că au apărut din prima jumătate a veacului al III-lea, ceea ce lui Floca nu i se pare deloc sigur, fiindcă nevoia unor calendare, cât de rudimentare, a apărut încă în veacul al II-lea.",
+       "Argumentul lui: într-o epocă în care numărul creștinilor creștea vertiginos, în care se întruneau sinoade și se osândeau eretici, în care s-au creat școlile catehetice, în care a apărut controversa pascală și cea despre botezul ereticilor, și în care existau deja formulare de Liturghie atestate de Didahie și de Apologia I a Sf. Iustin, nu se poate să nu se fi întocmit, în diverse părți, măcar un răboj al zilelor mai însemnate.",
+       "Mărturia Sf. Ciprian al Cartaginei: în veacul al III-lea dispune să se întocmească tabele în care să fie însemnate zilele morții martirilor, ca să se săvârșească sfinte slujbe în acele zile (Epistola 12, 2).",
+       "Cel mai vechi martirologiu care trece peste cele locale: Martirologium Syriacum, din anul 411; dar el este versiunea siriacă a unui martirologiu general scris în grecește înainte de anul 400.",
+       "Celelalte: Martirologium Romanum, păstrat din prima jumătate a veacului al V-lea; Martirologium Hieronimianum, cel mai răspândit în Apus, întocmit pe la jumătatea veacului al V-lea în Italia de Nord și atribuit Fericitului Ieronim; un martirologiu galican din anii 592–600; martirologiul lui Beda Venerabilul; și cel mai dezvoltat dintre toate, al lui Usuard, din Galia, întocmit pe la 875.",
+       "Alte tipuri de liste: calendare, sinaxare și menologii, adică liste lunare de sărbători și de sfinți; unele cu date scurte despre viața sfinților, altele mai dezvoltate, ajungând uneori la proporțiile unor adevărate vieți de sfinți.",
+       "Sărbătorile fixate în epoca lui Heraclie, adică în prima jumătate a veacului al VII-lea: Adormirea Maicii Domnului, fixată definitiv la 15 august în anul 602, dată la care se prăznuiește până astăzi; Acoperământul Maicii Domnului, fixat în 620, la 2 iulie; Înălțarea Sfintei Cruci, fixată în 629, la 14 septembrie.",
+       "Duminica Ortodoxiei: introdusă în anul 843, în epoca restabilirii definitive a cultului icoanelor, cu prăznuirea în prima duminică din postul Paștilor. Hotărârea a fost luată de împărăteasa Teodora, împreună cu fiul ei, împăratul Mihail III, și cu patriarhul Metodie al Constantinopolului (843–847).",
+       "Novela 88 a lui Leon VI Filosoful (886–912): hotărăște prăznuirea generală în tot imperiul a câtorva dintre marii dascăli ai Bisericii: Sf. Vasile cel Mare, Sf. Grigorie Teologul, Sf. Grigorie de Nyssa, Sf. Ioan Gură de Aur, Sf. Atanasie cel Mare, Sf. Chiril al Alexandriei și Sf. Epifanie. Abia de atunci prăznuirea lor s-a generalizat, și în Răsărit și în Apus.",
+       "Legea lui Manuil I Comnen: a urmărit să reducă numărul sărbătorilor, care era prea mare, lucru care păgubea activitatea obștească și crea complicații chiar vieții bisericești. Unele dintre sărbătorile trecute sub tăcere de ea au fost mai târziu reintroduse.",
+       "Cum s-a fixat sinaxarul: pe cale de lege imperială, dată cu încuviințarea unui sinod endemic și a patriarhului de atunci al Constantinopolului; cu mici schimbări s-a păstrat de atunci în toată Biserica de Răsărit.",
+       "Sărbătorile în care e oprită orice muncă, din lista manualului: Nașterea Maicii Domnului (8 septembrie), Înălțarea Sfintei Cruci (14 septembrie), Adormirea Sf. Ioan Evanghelistul (26 septembrie), Sf. Ioan Gură de Aur (13 noiembrie), Intrarea în Biserică a Maicii Domnului (21 noiembrie), Sf. Apostol Andrei (30 noiembrie), de la 20 decembrie până la 6 ianuarie Crăciunul și Botezul Domnului, Întâmpinarea Domnului (2 februarie), Buna Vestire (25 martie), Sfinții Constantin și Elena (21 mai), Nașterea Sf. Ioan Botezătorul (24 iunie), Sf. Apostoli Petru și Pavel (29 iunie), Schimbarea la Față (6 august), și sărbătorile Paștilor de la învierea lui Lazăr până la a opta zi după Paști.",
+       "Sărbătorile în care sunt îngăduite unele munci, câteva din listă: Sf. Grigorie de Nyssa (10 ianuarie), Sfinții patruzeci de mucenici (9 martie), Sf. mare mucenic Gheorghe (23 aprilie), Sf. Atanasie cel Mare (2 mai), Sf. Chiril al Alexandriei (9 iunie), Sfinții Cosma și Damian (1 iulie), Sf. prooroc Ilie (20 iulie), Sf. Pantelimon (27 iulie).",
+       "Îndreptările calendarului: fiindcă s-a văzut cu timpul că se făcuseră greșeli în socotirea crugului anului, s-a trecut la felurite îndreptări, care în fond nu sunt decât rectificări ale calculelor greșite de altădată.",
+       "Reforma gregoriană: cea mai însemnată îndreptare, făcută în 1582 de papa Grigore al XIII-lea; în 1775 a fost primită și de toată lumea protestantă.",
+       "Calendarul iulian: Biserica Ortodoxă nu a primit reforma, continuând să folosească calendarul moștenit de la Iuliu Cezar, de unde și numele de iulian.",
+       "Datele împotrivirii: problema îndreptării s-a pus serios în 1007, în Bizanț; apoi în 1583, îndată după reforma gregoriană, când patriarhul Ieremia I al Constantinopolului, împreună cu sinodul endemic, a hotărât să nu fie nicidecum primită reforma gregoriană.",
+       "Veacul al XIX-lea: problema s-a pus din nou în lumea ortodoxă, fără rezultat; i s-a împotrivit și ierarhia Bisericii Române în epoca lui Cuza Vodă, care a trecut totuși la introducerea calendarului gregorian în viața de stat, cu data de 13 octombrie 1863.",
+       "După Primul Război Mondial: problema a fost reluată în toată Ortodoxia.",
+       "Proiectele de calendar unic: s-au întocmit felurite proiecte, nu numai de organele bisericești, ci și de organe create de vechea Ligă a Națiunilor și de Organizația Națiunilor Unite.",
+       "Că socotirea exactă e azi cu putință: există mijloace care nu lasă îndoială că un calendar nou, întocmit pe baza calculelor de acum, nu ar mai cere îndreptare decât într-un viitor atât de îndepărtat încât nici nu poate fi prevăzut.",
+       "Prima piedică, cea din legile firii: când într-o jumătate a globului e ziuă, în cealaltă e noapte. Dacă unii creștini ar prăznui Paștile într-o anumită zi, ceilalți nu ar putea-o serba deodată decât în timpul nopții, ceea ce pentru o parte sau pentru alta înseamnă o nepotrivire.",
+       "Alternativa: ca și unii și alții să o serbeze simultan, trebuie ca unii să o serbeze ziua și alții noaptea; iar dacă vor să o serbeze la aceeași dată calendaristică, atunci unii trebuie să o serbeze cu 24 de ore mai înainte și alții cu 24 de ore mai târziu.",
+       "Concluzia lui Floca: serbarea simultană a Paștilor în toată lumea nu se poate realiza. Se poate realiza totuși la aceeași dată calendaristică, prin consensul întregii creștinătăți.",
+       "Ce ar cere asta: o completare a hotărârii Sinodului I ecumenic, care să arate că Paștile se vor serba în aceeași zi calendaristică, stabilită după prima duminică cu lună plină după echinocțiul de primăvară din emisfera de nord, oricare ar fi anotimpul în care ar cădea pe restul planetei.",
+       "Ce rămâne neatins: în acord cu toată tradiția creștină, ziua Paștilor trebuie să fie o duminică."
+      ],
+      "extra": [
+       "Paginile din manual: pp. 164–175.",
+       "Datele de ținut minte: 1582 reforma gregoriană; 1583 respingerea de către Ieremia I; 1775 primirea de către protestanți; 13 octombrie 1863 introducerea în viața de stat la noi; 602, 620 și 629 pentru cele trei sărbători fixate sub Heraclie; 843 Duminica Ortodoxiei.",
+       "Argumentul lui Floca despre imposibilitatea serbării simultane a Paștilor e o părere a lui, limpede argumentată; dacă o dai la examen, dă-o ca poziția manualului."
+      ],
+      "termeni": [
+       [
+        "calendae",
+        "Zilele întâi ale fiecărei luni la romani; de aici numele calendarului."
+       ],
+       [
+        "martirologiu",
+        "Cea mai veche formă de calendar creștin: listă cu zilele morții martirilor."
+       ],
+       [
+        "sinaxar",
+        "Lista sărbătorilor și a sfinților, cu scurte date despre viața lor."
+       ],
+       [
+        "menologiu",
+        "Listă lunară de sărbători și de sfinți."
+       ],
+       [
+        "calendar iulian",
+        "Calendarul moștenit de la Iuliu Cezar, păstrat de Ortodoxie."
+       ],
+       [
+        "reforma gregoriană",
+        "Îndreptarea calendarului făcută de papa Grigore al XIII-lea în 1582."
+       ],
+       [
+        "crugul anului",
+        "Ciclul complet al unui an."
+       ],
+       [
+        "sinod endemic",
+        "Sinodul ierarhilor aflați la Constantinopol, care a respins reforma gregoriană în 1583."
+       ]
+      ],
+      "intrebari": [
+       [
+        "De unde vine numele calendarului și al zilelor și lunilor?",
+        "Calendar, de la calendae, zilele întâi ale lunilor la romani. Zilele au nume de zei: marți de la Marte, miercuri de la Mercur, joi de la Jupiter, vineri de la Venus. Lunile, de la zei, de la împărați sau de la numere: septembrie de la septem, decembrie de la decem, semn că anul avea la început zece luni."
+       ],
+       [
+        "Cum s-au născut calendarele creștine?",
+        "Din însemnarea, în calendarele păgâne, a Nașterii Domnului și a celorlalte evenimente, încă din veacurile II–III. Tipul primitiv a fost martirologiul, lista cu zilele morții martirilor; Sf. Ciprian cere astfel de tabele în veacul al III-lea. Cel mai vechi general e Martirologium Syriacum, din 411."
+       ],
+       [
+        "Care e istoria reformei calendarului?",
+        "Reforma gregoriană e din 1582, primită de protestanți în 1775. Ortodoxia a păstrat calendarul iulian; în 1583 patriarhul Ieremia I și sinodul endemic au hotărât să nu fie primită. În veacul al XIX-lea problema s-a pus din nou fără rezultat, iar statul român a introdus calendarul gregorian la 13 octombrie 1863."
+       ],
+       [
+        "De ce, după Floca, Paștile nu pot fi serbate simultan de toți creștinii?",
+        "Fiindcă legile firii fac ca, atunci când într-o jumătate a globului e ziuă, în cealaltă să fie noapte. Serbarea simultană ar cere ca unii să prăznuiască ziua și alții noaptea. Se poate realiza numai serbarea la aceeași dată calendaristică, prin consensul întregii creștinătăți, într-o duminică."
+       ]
+      ],
+      "test": [
+       [
+        "Numele calendarului vine de la:",
+        [
+         "calendae",
+         "calendarium",
+         "kalos"
+        ],
+        0
+       ],
+       [
+        "Cea mai veche formă de calendar creștin este:",
+        [
+         "sinaxarul",
+         "martirologiul",
+         "menologiul"
+        ],
+        1
+       ],
+       [
+        "Reforma gregoriană a calendarului este din anul:",
+        [
+         "1582",
+         "1583",
+         "1775"
+        ],
+        0
+       ],
+       [
+        "Patriarhul care a respins reforma gregoriană, cu sinodul endemic, este:",
+        [
+         "Ieremia I",
+         "Metodie",
+         "Manuil I"
+        ],
+        0
+       ],
+       [
+        "Duminica Ortodoxiei a fost introdusă în anul:",
+        [
+         "602",
+         "843",
+         "875"
+        ],
+        1
+       ],
+       [
+        "Calendarul gregorian a fost introdus în viața de stat la noi în:",
+        [
+         "1863",
+         "1865",
+         "1924"
+        ],
+        0
+       ]
+      ]
      }
     ]
    }
