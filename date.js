@@ -10748,7 +10748,7 @@ window.PLATFORMA = {
     }
    ],
    "materie": {
-    "sursa": "Module scrise după „Drept canonic ortodox. Legislație și administrație bisericească”, vol. II, de Arhid. prof. dr. Ioan N. Floca (Ed. Institutului Biblic, 1990), capitol cu capitol, și după Statutul pentru organizarea și funcționarea Bisericii Ortodoxe Române (text adnotat, 2022). Nu înlocuiesc manualul și nici cursul Pr. conf. dr. Emilian-Iustinian Roman.",
+    "sursa": "Module scrise după „Drept canonic ortodox. Legislație și administrație bisericească”, vol. II, de Arhid. prof. dr. Ioan N. Floca (Ed. Institutului Biblic, 1990), capitol cu capitol, și după Statutul pentru organizarea și funcționarea Bisericii Ortodoxe Române (text adnotat, 2022). Modulele 22–29 acoperă partea a doua din Floca și Statutul BOR, cu temeiurile canonice din notele ediției adnotate. Nu înlocuiesc manualul și nici cursul Pr. conf. dr. Emilian-Iustinian Roman.",
     "capitole": [
      {
       "titlu": "1. Activitate, administrație și jurisdicție bisericească",
@@ -14707,6 +14707,823 @@ window.PLATFORMA = {
          "o aplicare directă a canoanelor",
          "o tâlcuire prin iconomie",
          "o abrogare a canoanelor"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "25. Organizarea Bisericii Ortodoxe Române după Statut",
+      "intro": "Statutul începe nu cu instituții, ci cu o definiție: Biserica Ortodoxă Română este comunitatea creștinilor ortodocși, clerici, monahi și mireni, constituiți canonic în parohii și mănăstiri. Abia după aceea vine organizarea, de la Patriarhie în jos. Ordinea aceasta spune ceva: unitatea de temelie nu e administrația, ci obștea care mărturisește și se împărtășește.",
+      "retine": "Biserica Ortodoxă Română e organizată ca Patriarhie, cu titulatura Patriarhia Română, hotărâtă de Sfântul Sinod în ședința din 4 februarie 1925. Legea de înființare a fost promulgată în 25 februarie 1925, iar mitropolitul-primat Miron Cristea a fost întronizat ca întâi Patriarh în 1 noiembrie 1925. Are conducere sinodală ierarhică și se administrează autonom prin organisme proprii de clerici și mireni.",
+      "ob": [
+       "să dai definiția Bisericii din art. 1 și cele patru note din articolele 2–5",
+       "să arăți cum e organizată Patriarhia Română pe mitropolii și eparhii, în țară și în afara granițelor",
+       "să explici termenul eparhie și de unde vine",
+       "să cunoști rangurile onorifice cu titlu personal și rostul Dipticelor"
+      ],
+      "puncte": [
+       "Art. 1, definiția: Biserica Ortodoxă Română este comunitatea creștinilor ortodocși, clerici, monahi și mireni, constituiți canonic în parohii și mănăstiri din eparhiile Patriarhiei Române aflate în interiorul și în afara granițelor României, care mărturisesc pe Dumnezeu în Sfânta Treime, pe temeiul Sfintei Scripturi și al Sfintei Tradiții, și participă la viața Bisericii prin aceleași Sfinte Taine, slujbe liturgice și rânduieli canonice.",
+       "Art. 2: Biserica Ortodoxă Română, de origine apostolică, este și rămâne în comuniune și unitate dogmatică, liturgică și canonică cu Biserica Ortodoxă universală; este autocefală și unitară în organizarea și în lucrarea sa pastorală, misionară și administrativă.",
+       "Nota de la art. 2 dă ordinea de precădere a Bisericilor autocefale: Patriarhia Ecumenică a Constantinopolului, Patriarhia Alexandriei, Patriarhia Antiohiei, Patriarhia Ierusalimului, Patriarhia Moscovei, Patriarhia Română, Patriarhia Bulgară, Patriarhia Sârbă, Arhiepiscopia Ciprului, Arhiepiscopia Greciei, Arhiepiscopia Albaniei, Mitropolia Poloniei, Mitropolia Cehiei și Slovaciei.",
+       "Bisericile autonome, după aceeași notă: Biserica Sinaiului, sub Patriarhia Ierusalimului; Biserica Ortodoxă a Finlandei, sub Constantinopol; Biserica Ortodoxă Japoneză și Biserica Ortodoxă Chineză, sub Moscova.",
+       "Art. 3: Biserica Ortodoxă Română are conducere sinodală ierarhică, potrivit învățăturii și canoanelor Bisericii Ortodoxe și tradiției sale istorice; se administrează în chip autonom prin organisme proprii reprezentative, alcătuite din clerici și mireni.",
+       "Art. 4: Biserica Ortodoxă Română este autonomă față de Stat și față de alte instituții, și stabilește relații de dialog și cooperare cu Statul și cu diferite instituții pentru împlinirea misiunii sale pastorale, spiritual-culturale, educaționale și social-filantropice.",
+       "Nota de la art. 4 dă temeiul: Biserica e atât realitate duhovnicească, mistică, cât și realitate instituțională, socială, iar omul, ca subiect al istoriei, aparține atât împărăției Cerurilor, cât și celei a Cezarului (Matei 22, 17–22; Marcu 12, 14–17). Modelul ortodox cere deci atât autonomia Bisericii față de autoritatea politică, cât și o colaborare distinctă, în respect reciproc (can. 30 și 84 ap., 3, VII ec.).",
+       "Cadrul legal de astăzi, din aceeași notă: Legea nr. 489/2006 privind libertatea religioasă și regimul general al cultelor, prin care s-a păstrat sistemul cultelor recunoscute.",
+       "Art. 5: Biserica Ortodoxă Română cuprinde pe creștinii ortodocși din țară și pe creștinii ortodocși români din afara granițelor țării, precum și pe cei primiți canonic în comunitățile ei. Și, la alineatul următor, că este națională și majoritară potrivit vechimii și numărului de credincioși.",
+       "Art. 6: Biserica Ortodoxă Română e organizată ca Patriarhie, cu titulatura Patriarhia Română, și cuprinde eparhii, adică arhiepiscopii și episcopii, grupate în mitropolii, plus alte unități din interiorul sau din afara granițelor.",
+       "Ce înseamnă Patriarhie, după notă: cea mai înaltă formă de organizare eclezială a unei Biserici autocefale, aflată sub autoritatea unui sinod de ierarhi prezidat de un întâistătător cu rangul de patriarh.",
+       "Datele înființării: în ședința din 4 februarie 1925 Sfântul Sinod a hotărât ca Biserica Ortodoxă Română să fie organizată ca Patriarhie; legea de înființare a fost promulgată în 25 februarie 1925; în 1 noiembrie 1925 mitropolitul-primat Miron Cristea (1868–1939) a fost întronizat ca întâi Patriarh.",
+       "Ce înseamnă eparhie: unitatea administrativ-bisericească aflată sub autoritatea unui episcop, alcătuită din parohiile și mănăstirile de pe acel teritoriu.",
+       "De unde vine termenul: din limbajul juridic roman. Împăratul Constantin cel Mare, urmând pilda lui Dioclețian, a împărțit Imperiul în patru prefecturi, care se subîmpărțeau în dioceze; diocezele erau alcătuite din provincii, numite în grecește eparhii. De aici termenul a trecut în limbajul bisericesc, mai întâi cu înțelesul de provincie, adică mitropolie, iar mai apoi cu cel de astăzi, de episcopie sau arhiepiscopie.",
+       "Mitropoliile din țară: Mitropolia Munteniei și Dobrogei, cu Arhiepiscopia Bucureștilor în frunte; Mitropolia Moldovei și Bucovinei, cu Arhiepiscopia Iașilor; Mitropolia Ardealului, cu Arhiepiscopia Sibiului; Mitropolia Clujului, Maramureșului și Sălajului, cu Arhiepiscopia Vadului, Feleacului și Clujului; Mitropolia Olteniei, cu Arhiepiscopia Craiovei; Mitropolia Banatului, cu Arhiepiscopia Timișoarei.",
+       "Două schimbări de titulatură din 1990: în ședința din 3–4 aprilie Sfântul Sinod a aprobat trecerea Mitropoliei Ungro-Vlahiei la titulatura Mitropolia Munteniei și Dobrogei, și a Mitropoliei Moldovei și Sucevei la Mitropolia Moldovei și Bucovinei.",
+       "Mitropoliile din afara granițelor: Mitropolia Ortodoxă Română a Europei Occidentale și Meridionale, cu Arhiepiscopia Europei Occidentale, Episcopia Italiei, cu sediul la Roma, și Episcopia Spaniei și Portugaliei; Mitropolia Ortodoxă Română a Germaniei, Europei Centrale și de Nord, cu Arhiepiscopia Germaniei, Austriei și Luxemburgului și Episcopia Europei de Nord; Mitropolia Ortodoxă Română a celor două Americi, cu Arhiepiscopia Statelor Unite ale Americii și Episcopia Canadei, cu sediul la St. Hubert.",
+       "Art. 7 alin. 1: înființarea, desființarea, modificarea teritorială și schimbarea titulaturii mitropoliilor, arhiepiscopiilor și episcopiilor se fac prin hotărâri ale Sfântului Sinod, ținându-se seama de cerințele pastoral-misionare și luându-se în considerare organizarea administrativ-teritorială a Statului.",
+       "Alin. 2: titulatura mitropoliților, arhiepiscopilor și episcopilor e cea a mitropoliei sau a eparhiei în care păstoresc; titulatura vicarilor se stabilește de Sfântul Sinod, la propunerea Patriarhului pentru cei patriarhali și a chiriarhului locului pentru ceilalți.",
+       "Alin. 3, rangurile onorifice: ierarhii eparhioți din scaune cu trecut istoric recunoscut și cu însemnătate pastoral-misionară, administrativă și cultural-națională, care s-au deosebit printr-o slujire chiriarhală îndelungată, pot primi, cu aprobarea Sfântului Sinod, ranguri cu titlu personal: de mitropolit onorific cei dintre arhiepiscopi, de arhiepiscop onorific cei dintre episcopi.",
+       "Ce nu se schimbă prin aceasta: eparhia își păstrează locul stabilit în Dipticele canonic și administrativ al Bisericii Ortodoxe Române. Iar episcopiile vechi pot deveni arhiepiscopii, pe temeiul unei motivări temeinice.",
+       "Urmările rangului onorific: membrii Sfântului Sinod cărora li se acordă ranguri cu titlu personal sunt înscriși în lista membrilor și pomeniți la slujbe după mitropoliți, respectiv după arhiepiscopi, din ordinea administrativă. Iar urmașii în scaun ai celor care au primit asemenea ranguri nu preiau dreptul de a le folosi.",
+       "Ce sunt Dipticele, după nota Statutului: la început o tăbliță din două părți, uneori împodobită pe dinafară și scrisă pe dinăuntru, pe care creștinismul a folosit-o ca să noteze numele celor ce aparțineau Bisericii, vii sau morți; când un membru devenea eretic, era îndată șters de pe listă.",
+       "Ce sunt astăzi: în Diptice sunt înscrise toate Bisericile locale ortodoxe în ordinea lor onorifică. Înscrierea unei Biserici locale arată că e în comuniune canonică, dogmatică și cultică cu Biserica Ortodoxă și îi arată locul exact în ordinea de precădere. Iar în fiecare Biserică locală există un diptice canonic și administrativ propriu, cu eparhiile ei, după ordinea proprie de precădere.",
+       "Despre vicari, din nota de la art. 12: reactivarea instituției episcopului-vicar la arhiepiscopie și a arhiereului-vicar la episcopie s-a aprobat prin hotărârea sinodală din 3 iunie 1967, iar atribuțiile de principiu au fost stabilite în 19 martie 1969. La o eparhie poate funcționa numai un episcop-vicar sau un arhiereu-vicar, după rangul eparhiei, cu excepția statutară a Patriarhiei Române.",
+       "O hotărâre din 2009 cu privire la vârstă: toți chiriarhii care au împlinit 75 de ani și nu au vicar să propună statutar, în trei luni, candidați pentru aceste posturi, de preferință tineri, între 30 și 45 de ani.",
+       "Îndatorirea de teren a vicarilor, din hotărârea din 2010: să fie prezenți pe teren cel puțin trei zile pe săptămână, să participe la lucrările organismelor deliberative și executive eparhiale și să le semneze procesele-verbale alături de chiriarh, și să aducă lunar la cunoștința chiriarhului, prin rapoarte cu constatări și propuneri, lucrarea desfășurată."
+      ],
+      "extra": [
+       "Articolele din Statut: 1–11, paginile 41–56 ale ediției adnotate.",
+       "Dacă la examen ți se cere „organizarea Bisericii Ortodoxe Române”, dă-i ordinea Statutului: definiția din art. 1, notele din 2–5, apoi Patriarhia cu mitropoliile și eparhiile, apoi cine le înființează și le schimbă titulatura.",
+       "Mitropoliile din diaspora sunt cele mai des uitate la examen; sunt trei, și una dintre ele e a celor două Americi."
+      ],
+      "termeni": [
+       [
+        "Patriarhie",
+        "Cea mai înaltă formă de organizare a unei Biserici autocefale, sub un sinod prezidat de un patriarh."
+       ],
+       [
+        "eparhie",
+        "Unitatea administrativ-bisericească sub un episcop, cu parohiile și mănăstirile de pe teritoriul ei."
+       ],
+       [
+        "prefectură",
+        "Împărțirea administrativă romană de la Constantin, subîmpărțită în dioceze și apoi în eparhii."
+       ],
+       [
+        "Diptice",
+        "Lista de precădere; la început tăblița cu numele celor din Biserică."
+       ],
+       [
+        "mitropolit onorific",
+        "Rang cu titlu personal dat unui arhiepiscop, fără schimbarea locului eparhiei în Diptice."
+       ],
+       [
+        "episcop-vicar",
+        "Arhiereul ajutător la o arhiepiscopie; la episcopie se numește arhiereu-vicar."
+       ],
+       [
+        "autocefalie",
+        "Neatârnarea deplină, pe care art. 2 o afirmă pentru Biserica Ortodoxă Română."
+       ],
+       [
+        "cult recunoscut",
+        "Regimul juridic păstrat prin Legea nr. 489/2006."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Cum definește Statutul Biserica Ortodoxă Română?",
+        "Ca fiind comunitatea creștinilor ortodocși, clerici, monahi și mireni, constituiți canonic în parohii și mănăstiri din eparhiile Patriarhiei Române din interiorul și din afara granițelor, care mărturisesc pe Dumnezeu în Sfânta Treime pe temeiul Scripturii și al Tradiției și participă la viața Bisericii prin aceleași Taine, slujbe și rânduieli canonice."
+       ],
+       [
+        "Cum e organizată Patriarhia Română?",
+        "Pe șase mitropolii în țară: Munteniei și Dobrogei, Moldovei și Bucovinei, Ardealului, Clujului, Maramureșului și Sălajului, Olteniei, Banatului; și trei în afara granițelor: a Europei Occidentale și Meridionale, a Germaniei, Europei Centrale și de Nord, și a celor două Americi. Fiecare mitropolie cuprinde arhiepiscopii și episcopii."
+       ],
+       [
+        "De unde vine termenul eparhie?",
+        "Din limbajul juridic roman. Constantin cel Mare, urmând pilda lui Dioclețian, a împărțit Imperiul în patru prefecturi, subîmpărțite în dioceze, iar diocezele în provincii, numite în grecește eparhii. Termenul a trecut apoi în Biserică, întâi cu înțelesul de mitropolie, apoi cu cel de episcopie sau arhiepiscopie."
+       ],
+       [
+        "Ce sunt rangurile onorifice cu titlu personal?",
+        "Ierarhii din scaune cu trecut istoric recunoscut, care s-au deosebit printr-o slujire îndelungată, pot primi, cu aprobarea Sfântului Sinod, rangul de mitropolit onorific, dacă sunt arhiepiscopi, sau de arhiepiscop onorific, dacă sunt episcopi. Eparhia își păstrează locul în Diptice, iar urmașii în scaun nu preiau dreptul de a folosi rangul."
+       ]
+      ],
+      "test": [
+       [
+        "Hotărârea de organizare ca Patriarhie e din:",
+        [
+         "1885",
+         "4 februarie 1925",
+         "1948"
+        ],
+        1
+       ],
+       [
+        "Întâiul Patriarh al Bisericii Ortodoxe Române a fost:",
+        [
+         "Nicodim Munteanu",
+         "Miron Cristea",
+         "Iustinian Marina"
+        ],
+        1
+       ],
+       [
+        "În ordinea de precădere, Patriarhia Română vine după:",
+        [
+         "Patriarhia Bulgară",
+         "Patriarhia Moscovei",
+         "Arhiepiscopia Ciprului"
+        ],
+        1
+       ],
+       [
+        "Mitropoliile din afara granițelor sunt în număr de:",
+        [
+         "două",
+         "trei",
+         "cinci"
+        ],
+        1
+       ],
+       [
+        "Rangul onorific de mitropolit cu titlu personal se dă:",
+        [
+         "unui episcop",
+         "unui arhiepiscop",
+         "unui vicar"
+        ],
+        1
+       ],
+       [
+        "La o eparhie din Biserica Ortodoxă Română poate funcționa:",
+        [
+         "numai un vicar, după rangul eparhiei",
+         "oricâți vicari",
+         "niciun vicar"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "26. Organismele centrale: Sfântul Sinod, Patriarhul, Adunarea Națională",
+      "intro": "Statutul așază organismele centrale pe trei trepte: deliberative, care hotărăsc, executive, care duc la împlinire, și administrative, care lucrează zilnic. Pe cea dintâi stau Sfântul Sinod, Sinodul Permanent și Adunarea Națională Bisericească; pe a doua, Patriarhul României, Consiliul Național Bisericesc și Permanența lui; pe a treia, Cancelaria Sfântului Sinod și Administrația Patriarhală.",
+      "retine": "Sfântul Sinod e cea mai înaltă autoritate a Bisericii Ortodoxe Române în toate domeniile ei de activitate. Sinodul Permanent lucrează în timpul dintre ședințele Sfântului Sinod, când însemnătatea unor probleme cere cercetarea lor fără întârziere. Adunarea Națională Bisericească e organismul central deliberativ pentru problemele administrative, sociale, culturale, economice și patrimoniale, iar hotărârile ei devin executorii după ratificarea de către Sfântul Sinod.",
+      "ob": [
+       "să arăți din ce se alcătuiește Sfântul Sinod și care sunt atribuțiile lui de temelie",
+       "să deosebești Sinodul Permanent de Sfântul Sinod și să dai alcătuirea lui",
+       "să arăți ce este Adunarea Națională Bisericească, cum se alcătuiește și ce hotărăște",
+       "să cunoști titulatura, însemnele și atribuțiile Patriarhului României"
+      ],
+      "puncte": [
+       "Art. 11: Sfântul Sinod este cea mai înaltă autoritate a Bisericii Ortodoxe Române, în toate domeniile ei de activitate.",
+       "Alcătuirea, art. 12 alin. 1: Patriarhul României și toți mitropoliții, arhiepiscopii, episcopii eparhioți, episcopii-vicari patriarhali, episcopii-vicari și arhiereii-vicari în funcție.",
+       "Îndatorirea lor: ierarhii în funcție sunt datori să-și desfășoare activitatea în cooperare sinodală, supunându-se hotărârilor Sfântului Sinod și prevederilor Statutului; iar ierarhii retrași din funcție sunt datori să păstreze disciplina canonică sinodală.",
+       "Președintele: Patriarhul României. În lipsa lui, președinte este, în ordine, mitropolitul Moldovei și Bucovinei, mitropolitul Ardealului, mitropolitul Clujului, Maramureșului și Sălajului, mitropolitul Olteniei, mitropolitul Banatului, apoi ceilalți mitropoliți, arhiepiscopi sau episcopi, după ordinea canonică a eparhiilor, adică după Diptice.",
+       "Secretarul: unul dintre episcopii-vicari patriarhali, desemnat de plen la propunerea Patriarhului României.",
+       "Ședințele, art. 13: Sfântul Sinod se întrunește anual în cel puțin două ședințe de lucru, în perioadele de primăvară și de toamnă, iar în ședințe extraordinare ori de câte ori e nevoie; se poate întruni și în ședințe solemne.",
+       "Calendarul stabilit printr-o hotărâre din 2010: în săptămâna de după Duminica Fiului Risipitor, marți ședința Consiliului Național Bisericesc, miercuri a Adunării Naționale Bisericești, joi ședința de lucru a Sfântului Sinod, pentru primăvară; la începutul lui iulie, după sărbătoarea Sfinților Apostoli Petru și Pavel și a Sfântului Voievod Ștefan cel Mare, ședința de lucru dacă e cazul; iar îndată după Sfântul Cuvios Dimitrie cel Nou, din 27 octombrie, ședința solemnă și cea de lucru, pentru toamnă.",
+       "Competența de judecată: Sfântul Sinod e autoritatea canonică disciplinară și de judecată centrală a membrilor săi în ultimă instanță; și e autoritatea canonică disciplinară de cercetare și de judecată în primă și ultimă instanță a Patriarhului României.",
+       "Întâia atribuție, art. 14 alin. 1: păstrează unitatea dogmatică, liturgică și canonică, statutară și regulamentară în Biserica Ortodoxă Română, precum și comuniunea cu întreaga Biserică Ortodoxă.",
+       "A doua: promovează coresponsabilitatea, consultarea și cooperarea între ierarhii săi, și în timpul și între ședințe, prin conslujire la evenimente centrale și regionale, prin conlucrare între sinoadele mitropolitane învecinate, prin întrajutorarea frățească a eparhiilor mai sărace din interiorul și din afara granițelor, și prin solidaritate spirituală și materială în cazuri de urgență, la dezastre și calamități.",
+       "Alte atribuții de seamă: exprimă poziția oficială a Bisericii Ortodoxe Române asupra proiectelor de lege care o privesc și în probleme de interes general ale societății; inițiază și aprobă acorduri și parteneriate cu Statul și cu alte instituții; are dreptul și îndatorirea de a se îngriji de păstorirea credincioșilor ortodocși români din afara granițelor.",
+       "Atribuțiile de alegere: alege, cu două treimi din totalul voturilor valide, pe Patriarhul României; alege, cu jumătate plus unu, pe episcopii-vicari patriarhali, pe episcopii-vicari și pe arhiereii-vicari; emite gramata sinodală pentru întronizarea Patriarhului.",
+       "Atribuțiile de iertare și de disciplină: aprobă sau respinge motivat cererile de iertare ale preoților și diaconilor caterisiți, și pe cele ale ierarhilor sancționați; aprobă sau respinge hotărârile Consistoriului Superior Bisericesc.",
+       "Atribuțiile de învățământ și de carte: stabilește normele privind învățământul confesional de toate nivelurile; inițiază, autorizează și supraveghează traducerea, diortosirea, editarea și răspândirea cărților de cult și a celor teologice; aprobă înființarea și desființarea instituțiilor de presă bisericească.",
+       "Atribuțiile asupra vieții duhovnicești și sociale: aprobă normele activității misionar-pastorale; stabilește normele activității de asistență social-filantropică; aprobă înființarea, organizarea și desființarea asociațiilor și fundațiilor bisericești; acordă sau retrage binecuvântarea, adică aprobarea scrisă, pentru înființări.",
+       "Sinodul Permanent, art. 17 alin. 1: organismul central deliberativ care funcționează în timpul dintre ședințele Sfântului Sinod, când însemnătatea unor probleme cere cercetarea lor fără întârziere.",
+       "Alcătuirea: Patriarhul României și toți mitropoliții în funcție de la eparhiile din țară și din afara granițelor, plus alți trei ierarhi eparhioți, un arhiepiscop și doi episcopi, desemnați anual de Sfântul Sinod. Până la Statutul din 2003 era alcătuit numai din Patriarh și din mitropoliții în funcție.",
+       "Cum hotărăște: prin consens sau cu votul a jumătate plus unu dintre membrii prezenți. Președinte e Patriarhul României, iar Secretarul Sfântului Sinod e și Secretarul Sinodului Permanent.",
+       "Atribuțiile Sinodului Permanent, în timpul dintre ședințe: exprimă poziția oficială în relațiile cu Statul și în probleme de interes general; sprijină predarea Religiei în școli; inițiază și sprijină traducerea, diortosirea, editarea și răspândirea Scripturii și a cărților de cult, a acatistelor, a calendarului bisericesc și a manualelor.",
+       "O atribuție de veghe: semnalează Sfântului Sinod literatura teologică și duhovnicească sincretistă și confuză.",
+       "O atribuție patrimonială: hotărăște în privința înstrăinării în orice chip, prin vânzare, schimb, donație ori cedare de drepturi litigioase, a bunurilor imobile bisericești ale Patriarhiei Române, afară de bunurile sacre, care sunt inalienabile.",
+       "Sinodul Permanent ca autoritate disciplinară: e autoritatea canonică disciplinară centrală pentru mitropoliți, pentru ierarhii din afara României aflați sub directa autoritate a Patriarhiei Române și pentru episcopii-vicari patriarhali; aprobă sau respinge, cu două treimi din membrii prezenți, trimiterea ierarhilor în judecata Consistoriului Arhieresc Prim; și aprobă, cu aceeași majoritate, propunerea de hotărâre a acelui consistoriu, ori i-o trimite motivat spre rejudecare.",
+       "Adunarea Națională Bisericească, art. 19: organismul central deliberativ al Bisericii Ortodoxe Române pentru problemele administrative, sociale, culturale, economice și patrimoniale.",
+       "Alcătuirea, art. 20: câte trei reprezentanți ai fiecărei eparhii, un cleric și doi mireni, delegați de Adunările eparhiale din țară și din jurul granițelor, pe termen de patru ani; pot fi delegați pentru cel mult două mandate. Ierarhii Sfântului Sinod participă la lucrările ei, iar președinte e Patriarhul României.",
+       "Regula care arată raportul de putere: hotărârile Adunării Naționale Bisericești devin executorii după ratificarea lor de către Sfântul Sinod.",
+       "Când se întrunește: o dată pe an în ședință de lucru, iar la nevoie ori de câte ori trebuie; se întrunește și în ședințe solemne.",
+       "Atribuțiile ei: susține drepturile și activitățile Bisericii; avizează regulamente de aplicare a Statutului în domeniile date de Sfântul Sinod; la propunerea Patriarhului, alege membrii Consiliului Național Bisericesc; adoptă măsuri pentru sprijinirea așezămintelor culturale, social-filantropice, economice și fundaționale.",
+       "Atribuțiile financiare: examinează și aprobă Raportul general anual al Consiliului Național Bisericesc; aprobă contul de execuție bugetară și bilanțul financiar-contabil, precum și bugetul general al Administrației Patriarhale, al Institutului Biblic și de Misiune Ortodoxă și al instituțiilor centrale cu scop misionar; aprobă măsuri unitare privind administrarea bunurilor; aprobă proiectele sociale, culturale, educaționale și de comunicare.",
+       "Patriarhul României, art. 24: întâistătătorul între ierarhii Bisericii Ortodoxe Române și președintele organismelor centrale deliberative și executive.",
+       "Ce înseamnă întâistătător, după notă: el e totdeauna socotit un ierarh printre ierarhii sinodului acelei Biserici, adică primul, însă primul între egali (can. 34 ap., 9 Antiohia), fiindcă, la slujirea unui întâistătător, e vorba de o diaconie, nu de o putere.",
+       "Privilegiile pe care canoanele i le dau totuși, din aceeași notă: dreptul de a convoca și prezida lucrările Sfântului Sinod (can. 4, I ec.; 9 și 17, IV ec.; 19 și 20 Antiohia); dreptul de a supraveghea lucrările însemnate din Biserica sa (can. 34 ap., 9 Antiohia); dreptul de devoluțiune (can. 11, VII ec.); dreptul de a face vizite canonice și pastorale în eparhiile Bisericii sale (can. 52 Cartagina).",
+       "Art. 25: Patriarhul Bisericii Ortodoxe Române e și Arhiepiscopul Bucureștilor și Mitropolitul Munteniei și Dobrogei.",
+       "Titulatura: Preafericirea Sa, Preafericitul Părinte (N), Arhiepiscopul Bucureștilor, Mitropolitul Munteniei și Dobrogei, Locțiitorul tronului Cezareei Capadociei și Patriarhul Bisericii Ortodoxe Române; ori, pe scurt, Patriarhul României.",
+       "Rânduiala pomenirii: Patriarhul României e pomenit de către mitropoliți, mitropoliții sunt pomeniți de ierarhii sufragani, iar arhiepiscopii și episcopii sunt pomeniți de preoții slujitori.",
+       "Însemnele: o cruce și două engolpioane, haine de culoare albă, adică reverendă și rasă, culion și camilafcă având cruce.",
+       "Actele pe care le emite: tomosuri patriarhale, gramate patriarhale, acte patriarhale, decizii și dispoziții patriarhale, acte de acordare a unor ordine, distincții și ranguri bisericești. Tomosul patriarhal se dă pentru proclamarea ridicării în rang a unei eparhii, cu aprobarea Sfântului Sinod; gramata patriarhală, pentru întronizarea mitropoliților și a chiriarhilor din eparhiile de sub autoritatea directă a Patriarhiei, și pentru acordarea de ranguri onorifice.",
+       "Atribuțiile lui, pe scurt: convoacă și prezidează organismele centrale deliberative și executive; convoacă Sfântul Sinod în cel mult trei zile în cazuri de urgență; reprezintă Patriarhia Română în relațiile cu autoritățile publice centrale și Biserica Ortodoxă Română în relațiile cu celelalte Biserici; adresează scrisori pastorale pentru întreaga Biserică.",
+       "Atribuțiile de vizitare: efectuează vizite canonice, adică statutare, în eparhiile Bisericii Ortodoxe Române; vizite irenice la celelalte Biserici Ortodoxe; și vizite oficiale la alte Biserici creștine și la organizații creștine.",
+       "Atribuțiile legate de ierarhi: prezidează Sfântul Sinod pentru alegerea mitropoliților; hirotonește împreună cu alți ierarhi și întronizează pe mitropoliți; numește locțiitori de mitropoliți la vacanța scaunelor; sfătuiește frățește pe ierarhii din țară și din afara granițelor; sesizează Sinodul Permanent, prin adresă scrisă, cu privire la abateri; primește apelul motivat al unui ierarh sancționat; exercită dreptul de a primi apel și dreptul de devoluțiune.",
+       "Atribuțiile de propunere: în consultare cu Sinodul Permanent, propune Sfântului Sinod candidați pentru episcopii-vicari patriarhali; în consultare cu Adunarea eparhială a eparhiei vacante, propune candidați pentru eparhiile de sub autoritatea directă a Patriarhiei.",
+       "O atribuție puțin știută: numește membrii Comisiei de Pictură Bisericească, emite, suspendă sau anulează atestatele de pictor și de restaurator bisericesc, aprobă, modifică sau respinge soluțiile acelei comisii, și aprobă anual lista pictorilor și restauratorilor autorizați."
+      ],
+      "extra": [
+       "Articolele din Statut: 10–30, paginile 57–105 ale ediției adnotate.",
+       "Majoritățile de ținut minte: Patriarhul se alege cu două treimi, vicarii cu jumătate plus unu; Sinodul Permanent hotărăște prin consens sau cu jumătate plus unu din cei prezenți; trimiterea unui ierarh în judecata Consistoriului Arhieresc Prim cere două treimi.",
+       "Deosebirea pe care examinatorii o cer cel mai des: Sfântul Sinod e autoritatea supremă în toate domeniile, Adunarea Națională Bisericească numai în cele administrative, sociale, culturale, economice și patrimoniale, iar hotărârile ei trebuie ratificate de Sfântul Sinod."
+      ],
+      "termeni": [
+       [
+        "organism deliberativ",
+        "Cel care hotărăște: Sfântul Sinod, Sinodul Permanent, Adunarea Națională Bisericească."
+       ],
+       [
+        "organism executiv",
+        "Cel care duce la împlinire: Patriarhul, Consiliul Național Bisericesc și Permanența lui."
+       ],
+       [
+        "primus inter pares",
+        "Primul între egali; felul în care nota Statutului tâlcuiește întâistătătoria."
+       ],
+       [
+        "drept de devoluțiune",
+        "Dreptul întâistătătorului de a lua asupra sa o pricină nerezolvată la treapta de jos (can. 11, VII ec.)."
+       ],
+       [
+        "vizită irenică",
+        "Vizita de pace făcută la o altă Biserică Ortodoxă."
+       ],
+       [
+        "engolpion",
+        "Medalionul purtat pe piept de arhierei; Patriarhul poartă două."
+       ],
+       [
+        "bunuri sacre",
+        "Bunurile inalienabile ale Bisericii, care nu pot fi înstrăinate în niciun chip."
+       ],
+       [
+        "diortosire",
+        "Îndreptarea și revizuirea textului unei cărți de cult sau a Scripturii."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Din ce se alcătuiește Sfântul Sinod și ce atribuții de temelie are?",
+        "Din Patriarhul României și toți mitropoliții, arhiepiscopii, episcopii eparhioți și vicarii în funcție. Păstrează unitatea dogmatică, liturgică și canonică și comuniunea cu întreaga Ortodoxie; promovează coresponsabilitatea între ierarhi; exprimă poziția oficială a Bisericii; alege Patriarhul cu două treimi și vicarii cu jumătate plus unu; stabilește normele învățământului, ale misiunii și ale asistenței sociale; și e instanță de judecată în ultimă instanță pentru membrii săi."
+       ],
+       [
+        "Ce deosebește Sinodul Permanent de Sfântul Sinod?",
+        "Sinodul Permanent lucrează numai în timpul dintre ședințele Sfântului Sinod, când o problemă cere dezlegare fără întârziere, și e alcătuit din Patriarh, toți mitropoliții în funcție și alți trei ierarhi eparhioți desemnați anual. Hotărăște prin consens sau cu jumătate plus unu din cei prezenți, și aduce la cunoștința Sfântului Sinod, spre aprobare, hotărârile luate."
+       ],
+       [
+        "Ce este Adunarea Națională Bisericească?",
+        "Organismul central deliberativ pentru problemele administrative, sociale, culturale, economice și patrimoniale. E alcătuită din câte trei reprezentanți ai fiecărei eparhii, un cleric și doi mireni, delegați pe patru ani, cel mult două mandate. Alege membrii Consiliului Național Bisericesc, aprobă bugetul și bilanțul, iar hotărârile ei devin executorii după ratificarea de către Sfântul Sinod."
+       ],
+       [
+        "Care sunt titulatura și însemnele Patriarhului României?",
+        "Titulatura: Preafericirea Sa, Preafericitul Părinte (N), Arhiepiscopul Bucureștilor, Mitropolitul Munteniei și Dobrogei, Locțiitorul tronului Cezareei Capadociei și Patriarhul Bisericii Ortodoxe Române. Însemnele: o cruce și două engolpioane, haine albe, adică reverendă și rasă, culion și camilafcă cu cruce."
+       ]
+      ],
+      "test": [
+       [
+        "Cea mai înaltă autoritate a Bisericii Ortodoxe Române este:",
+        [
+         "Adunarea Națională Bisericească",
+         "Sfântul Sinod",
+         "Consiliul Național Bisericesc"
+        ],
+        1
+       ],
+       [
+        "Sinodul Permanent cuprinde, pe lângă Patriarh și mitropoliți:",
+        [
+         "încă trei ierarhi eparhioți",
+         "toți episcopii",
+         "numai vicarii"
+        ],
+        0
+       ],
+       [
+        "Hotărârile Adunării Naționale Bisericești devin executorii:",
+        [
+         "îndată",
+         "după ratificarea de Sfântul Sinod",
+         "după aprobarea Statului"
+        ],
+        1
+       ],
+       [
+        "Adunarea Națională Bisericească are din fiecare eparhie:",
+        [
+         "un cleric și doi mireni",
+         "doi clerici și un mirean",
+         "trei clerici"
+        ],
+        0
+       ],
+       [
+        "Patriarhul României este și:",
+        [
+         "Mitropolitul Moldovei",
+         "Arhiepiscopul Bucureștilor și Mitropolitul Munteniei și Dobrogei",
+         "Mitropolitul Olteniei"
+        ],
+        1
+       ],
+       [
+        "Judecata Patriarhului României, în primă și ultimă instanță, aparține:",
+        [
+         "Sinodului Permanent",
+         "Sfântului Sinod",
+         "Consistoriului Superior"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "27. Parohia, parohul și organismele parohiale",
+      "intro": "Parohia e singura unitate din Statut definită cu același cuvânt cu care e definită Biserica întreagă: comunitatea creștinilor ortodocși, clerici și mireni. Deosebirea e doar că parohia e situată pe un anume teritoriu, are un paroh numit de chiriarh și e subordonată Centrului eparhial canonic, juridic, administrativ și patrimonial. Patru legături, nu una.",
+      "retine": "Parohia are ca organism deliberativ Adunarea parohială și ca organism executiv Consiliul parohial. Parohul e președinte de drept al amândurora și al Comitetului parohial. Adunarea parohială se întrunește o dată pe an, în primul trimestru; Consiliul parohial lunar, și e legal constituit cu trei pătrimi din membri. Comitetul parohial are un număr dublu de membri față de Consiliu.",
+      "ob": [
+       "să dai definiția parohiei și cele patru legături cu Centrul eparhial",
+       "să arăți drepturile și îndatoririle credincioșilor parohiei",
+       "să deosebești Adunarea parohială, Consiliul parohial și Comitetul parohial",
+       "să cunoști atribuțiile parohului, ca păstor și ca administrator, și pe cele ale protopopului"
+      ],
+      "puncte": [
+       "Art. 43, definiția: parohia este comunitatea creștinilor ortodocși, clerici și mireni, situată pe un anume teritoriu și subordonată Centrului eparhial din punct de vedere canonic, juridic, administrativ și patrimonial, condusă de un preot paroh numit de chiriarhul eparhiei.",
+       "Art. 44: înființarea, desființarea și delimitarea teritorială a parohiilor se aprobă de Permanența Consiliului eparhial, ținând seamă de cerințele misionare și pastorale din teritoriu.",
+       "Art. 45, drepturile credincioșilor: de a avea asistență religioasă, de a alege și de a fi aleși în organismele parohiale, de a primi ajutor filantropic, după putință.",
+       "Îndatoririle lor: de a susține, întări și mărturisi credința Bisericii Ortodoxe; de a viețui potrivit învățăturii de credință ortodoxă; de a lua parte la sfintele slujbe; de a se împărtăși cu Sfintele Taine; de a împlini faptele milei creștine; de a întreține și a ajuta Biserica și pe slujitorii ei.",
+       "Filia, art. 46: comunitatea de credincioși care nu poate susține cu mijloace proprii o parohie se poate alătura, prin hotărârea Permanenței Consiliului eparhial, la o comunitate vecină, cu care formează parohia. Comunitatea care se alătură se numește filie, iar membrii ei au aceleași drepturi și îndatoriri ca cei din comunitatea la care s-au alăturat.",
+       "Întrajutorarea: prin hotărârea Permanenței Consiliului eparhial, parohiile cu putere economică ajută parohiile sărace și cu număr mic de credincioși.",
+       "Clasificarea, art. 47: parohiile se împart pe categorii, ținând seamă de condițiile misionar-pastorale, de numărul credincioșilor, de putința materială și de așezarea în mediu urban sau rural. Clasificarea se aprobă de Permanența Consiliului eparhial, pe temeiul unui raport cu date statistice oficiale: număr de credincioși, condiții materiale, zonă geografică, medie de vârstă.",
+       "Obligația de a locui în parohie, art. 48: pe durata activității lor, preoții și diaconii sunt datori să locuiască în parohie, în case parohiale acolo unde există, sau în case închiriate, și au dreptul de folosință gratuită a unei suprafețe de teren, proprietatea parohiei, aprobată de Centrul eparhial.",
+       "Ce se face unde nu e casă parohială: ea va fi zidită; iar dacă nu sunt condiții, Consiliul parohial va lua măsuri pentru cumpărarea unei case ori pentru plata chiriei, până la zidirea uneia noi. La parohiile și bisericile noi, consiliile parohiale vor prevedea în buget și vor susține zidirea de case parohiale.",
+       "Pricina pentru care Statutul insistă: o hotărâre sinodală din martie 2006 a aprobat un comunicat oficial cu măsuri pastorale având ca scop limitarea navetismului preoților.",
+       "Parohul, art. 49: ca delegat al chiriarhului, e păstorul sufletesc al credincioșilor dintr-o parohie, iar în activitatea administrativă e conducătorul administrației parohiale și președinte al Adunării parohiale, al Consiliului parohial și al Comitetului parohial.",
+       "Numirea și revocarea: se fac de chiriarh într-o ședință a Permanenței Consiliului eparhial, având în vedere calitatea activității desfășurate. Din motive administrative, misionare sau disciplinare, oficiul parohial se poate încredința de chiriarh și celorlalți preoți slujitori.",
+       "Atribuțiile parohului în întreita slujire, art. 50: săvârșește Sfânta Liturghie și Laudele bisericești în duminici, sărbători și în alte zile ale săptămânii, cu rostirea cuvântului de învățătură; săvârșește Sfinte Taine și ierurgii; catehizează copii, tineri și adulți după îndrumările Centrului eparhial; și asigură accesul zilnic în lăcașul de cult, după programul afișat la intrarea în biserică.",
+       "O rânduială nouă din aceeași parte: transmiterea slujbelor religioase în direct, pe internet, de către parohii sau mănăstiri se face numai cu acordul Centrului eparhial.",
+       "Adunarea parohială, art. 54: organismul deliberativ al parohiei, alcătuită din credincioșii majori ai parohiei, bărbați și femei, care mărturisesc prin credința, faptele și ținuta lor morală atașamentul față de Biserica Ortodoxă, de învățătura ei de credință și de instituțiile ei.",
+       "Cine o prezidează: parohul; iar dacă el e absent sau suspendat din funcție, un preot delegat de protopop dintre slujitorii parohiei sau de la o parohie învecinată. Dacă la Adunare ia parte protopopul sau un preot delegat de Centrul eparhial, acela prezidează ședința. Preoții și diaconii slujitori, și cei pensionari cu domiciliul stabil pe teritoriul parohiei, sunt membri de drept.",
+       "Atribuțiile Adunării parohiale, art. 55: alege membrii Consiliului parohial și pe cei ai Comitetului parohial; aprobă raportul de activitate al Consiliului și pe cel al Comitetului; avizează bugetul anual al parohiei, spre a fi aprobat de Permanența Consiliului eparhial.",
+       "Atribuțiile de zidire și de patrimoniu: ia hotărâri cu privire la zidirea, repararea, restaurarea și întreținerea bisericii, a casei parohiale și a celorlalte clădiri, precum și la păstrarea și restaurarea patrimoniului mobil, și cere aprobarea scrisă a Permanenței Consiliului eparhial, care verifică, prin specialiștii de la Centrul eparhial, trebuința, legalitatea și calitatea proiectelor.",
+       "Atribuțiile financiare: hotărăște înființarea de fonduri cu scop bisericesc, cultural sau social-filantropic; la propunerea Consiliului parohial, fixează cuantumul contribuțiilor benevole de cult, potrivit nevoilor parohiei, înștiințând Centrul eparhial; face propuneri Consiliului eparhial cu privire la înstrăinarea în orice chip a bunurilor imobile bisericești ale parohiei.",
+       "Când se întrunește: în ședință ordinară o dată pe an, anume în primul trimestru, iar în ședințe extraordinare ori de câte ori e nevoie. Convocarea se face de președinte cu cel puțin o săptămână înainte, cu arătarea locului, datei, orei și a problemelor de pe ordinea de zi.",
+       "Contestațiile: împotriva hotărârilor Adunării parohiale se pot face contestații la Permanența Consiliului eparhial, depuse în termen de 14 zile lucrătoare de la data ședinței.",
+       "Consiliul parohial, art. 59: organismul executiv al Adunării parohiale. Membrii și supleanții, persoane majore, sunt aleși de Adunarea parohială.",
+       "O oprire de rudenie: membrii aceleiași familii, adică soțul și soția, părinții și copiii, frații, verii, nu pot fi în același timp membri ai Consiliului parohial. Preoții și diaconii slujitori sunt membri de drept, cu vot deliberativ.",
+       "Revocarea, art. 60: pentru activitate ostilă Bisericii, purtare imorală și ofensatoare; cei revocați nu pot fi realeși timp de cinci ani în Consiliul parohial.",
+       "Atribuțiile Consiliului parohial, art. 61: desemnează dintre membrii Adunării parohiale un delegat pentru alegeri; întocmește raportul anual privind situația economico-financiară a parohiei; primește și verifică justificarea financiară anuală a gestiunii Comitetului parohial; aprobă propunerile parohului privind înzestrarea bisericii cu veșminte, cărți și odoare.",
+       "O atribuție de pangar: veghează ca aprovizionarea pangarului parohiei cu lumânări, calendare și celelalte să se facă pe căile rânduite.",
+       "O atribuție de bună rânduială: unde sunt mai mulți slujitori ai altarului, încredințează, cu proces-verbal, sectoarele de activitate. Și întocmește proiectul de buget, cu venituri, cu arătarea resurselor, și cheltuieli.",
+       "Când se întrunește: lunar sau ori de câte ori e nevoie; convocarea o face parohul, cu arătarea problemelor; e legal constituit cu prezența a trei pătrimi dintre membri; hotărârile sunt valabile pentru toți credincioșii parohiei.",
+       "Epitropii, art. 63: Consiliul parohial deleagă unul sau doi membri care, ca epitropi, sprijină parohul în administrarea dreaptă și roditoare a bunurilor parohiale. Numele lor se comunică protopopiatului. Cuvântul vine din grecescul epitropos, care înseamnă administrator.",
+       "Răspunderea pentru avere, art. 64: parohul e administratorul întregii averi parohiale, mobile și imobile, împreună cu Consiliul parohial, sub controlul Centrului eparhial. Aprobarea anuală a gestiunii nu-l scutește de răspundere.",
+       "Îndatoririle lui ca administrator, art. 65: administrează drept bunurile mobile și imobile ale parohiei și ale instituțiilor ei; ia măsuri pentru păstrarea în siguranță a bunurilor și a documentelor; ia măsuri pentru restaurarea, păstrarea și ocrotirea bunurilor mobile; ține registrul de venituri și cheltuieli; prezintă anual Consiliului și Adunării parohiale o informare.",
+       "Comitetul parohial, art. 66: organismul bisericesc parohial care funcționează sub președinția de drept a parohului și e subordonat Consiliului parohial. Membrii se aleg de Adunarea parohială dintre membrii ei, și are un număr dublu de membri față de Consiliul parohial.",
+       "Cum lucrează: e alcătuit din persoane majore ale comunității, pe principiul voluntariatului, și e prezidat de paroh, ajutat de un birou de conducere alcătuit din coordonator de programe, secretar și casier.",
+       "Gestiunea lui: poate avea prevederi și evidență gestionară proprie în cadrul bugetului parohial, folosind, sub controlul parohului, același cont bancar, și face justificarea financiară anuală față de Consiliul parohial, pentru al cărui control financiar Consiliul desemnează doi cenzori.",
+       "Cele cinci servicii ale Comitetului parohial, după cuprinsul Statutului: serviciul social, serviciul misionar, serviciul cultural, serviciul pentru tineret și serviciul administrativ-gospodăresc.",
+       "Protopopiatul, art. 69: unitate bisericească administrativă care cuprinde mai multe parohii și filii dintr-un teritoriu. Înființarea, desființarea, delimitarea și schimbarea întinderii lui sunt în competența organismelor eparhiale; fiecare protopopiat are cancelarie administrativă proprie.",
+       "Protopopul, art. 70: preotul conducător al protopopiatului, numit de chiriarh pe o perioadă de patru ani, cu putința de a fi numit, prin decizie chiriarhală, pentru un nou mandat.",
+       "Atribuțiile lui, art. 71, exercitate prin mandat: îndrumă, coordonează și supraveghează activitatea bisericească a parohiilor; inspectează cel puțin o dată pe an parohiile, filiile și așezămintele sociale, înscriind în registrul de inspecție procesul-verbal amănunțit; supraveghează și îndrumă activitatea catehetică și misionar-pastorală.",
+       "Atribuțiile lui față de Centrul eparhial: întocmește și prezintă anual Permanenței Consiliului eparhial situațiile cerute; urmărește ca ordinele și dispozițiile autorităților superioare bisericești să fie împlinite; face propuneri chiriarhului pentru suplinirea posturilor vacante; întocmește un raport anual general privind întreaga viață bisericească din protopopiat, și unul trimestrial, pastoral-misionar și financiar.",
+       "Atribuțiile lui de avizare și de judecată: avizează lucrările organismelor parohiale care urmează a fi aprobate mai sus; avizează bugetele anuale ale parohiilor; avizează decizia de inventariere a bunurilor parohiale; și susține acuzarea în cauzele aflate pe rolul Consistoriului disciplinar protopopesc.",
+       "O atribuție mărunta dar cerută la examen: aprobă preoților și diaconilor din protopopiat până la opt zile pe an din concediu, și aprobă concediul de odihnă al personalului neclerical de la parohii."
+      ],
+      "extra": [
+       "Articolele din Statut: 43–72, paginile 115–148 ale ediției adnotate.",
+       "Deosebirea cea mai cerută: Adunarea parohială deliberează, Consiliul parohial execută, Comitetul parohial lucrează pe voluntariat și e subordonat Consiliului, cu număr dublu de membri.",
+       "Cifrele: Adunarea o dată pe an în primul trimestru, Consiliul lunar, cvorumul Consiliului trei pătrimi, contestațiile în 14 zile lucrătoare, revocarea oprește realegerea cinci ani, protopopul numit pe patru ani."
+      ],
+      "termeni": [
+       [
+        "parohie",
+        "Comunitatea creștinilor ortodocși de pe un teritoriu, condusă de un paroh numit de chiriarh."
+       ],
+       [
+        "filie",
+        "Comunitatea care, neputând susține o parohie, se alătură la una vecină."
+       ],
+       [
+        "epitrop",
+        "Membrul Consiliului parohial care sprijină parohul în administrarea bunurilor; din grecescul epitropos, administrator."
+       ],
+       [
+        "Centru eparhial",
+        "Administrația eparhiei, de care parohia depinde canonic, juridic, administrativ și patrimonial."
+       ],
+       [
+        "navetism",
+        "Faptul de a nu locui în parohie; Sfântul Sinod a luat măsuri pentru limitarea lui în 2006."
+       ],
+       [
+        "pangar",
+        "Locul din biserică unde se vând lumânări, calendare și cărți."
+       ],
+       [
+        "protoierie",
+        "Celălalt nume al protopopiatului; protopopul se numește și protoiereu."
+       ],
+       [
+        "cenzor",
+        "Cel desemnat de Consiliul parohial pentru controlul financiar al Comitetului parohial."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Cum definește Statutul parohia?",
+        "Comunitatea creștinilor ortodocși, clerici și mireni, situată pe un anume teritoriu și subordonată Centrului eparhial canonic, juridic, administrativ și patrimonial, condusă de un preot paroh numit de chiriarhul eparhiei."
+       ],
+       [
+        "Care sunt drepturile și îndatoririle credincioșilor parohiei?",
+        "Drepturi: asistență religioasă, de a alege și de a fi aleși în organismele parohiale, ajutor filantropic după putință. Îndatoriri: să susțină, întărească și mărturisească credința ortodoxă, să viețuiască potrivit ei, să ia parte la slujbe, să se împărtășească, să împlinească faptele milei și să întrețină și ajute Biserica și pe slujitorii ei."
+       ],
+       [
+        "Ce deosebește cele trei organisme parohiale?",
+        "Adunarea parohială e deliberativă, alcătuită din credincioșii majori, se întrunește o dată pe an în primul trimestru și alege celelalte organisme. Consiliul parohial e executiv, se întrunește lunar, e constituit cu trei pătrimi din membri și întocmește bugetul. Comitetul parohial e subordonat Consiliului, are număr dublu de membri, lucrează pe voluntariat, cu cele cinci servicii: social, misionar, cultural, pentru tineret și administrativ-gospodăresc."
+       ],
+       [
+        "Care sunt atribuțiile parohului?",
+        "Ca păstor: săvârșește Liturghia și Laudele cu cuvânt de învățătură, Tainele și ierurgiile, catehizează copii, tineri și adulți, asigură accesul zilnic în biserică. Ca administrator: e administratorul întregii averi parohiale împreună cu Consiliul parohial, sub controlul Centrului eparhial, ține registrul de venituri și cheltuieli și prezintă anual o informare. Și e președinte de drept al celor trei organisme parohiale."
+       ]
+      ],
+      "test": [
+       [
+        "Organismul deliberativ al parohiei este:",
+        [
+         "Consiliul parohial",
+         "Adunarea parohială",
+         "Comitetul parohial"
+        ],
+        1
+       ],
+       [
+        "Consiliul parohial e legal constituit cu:",
+        [
+         "jumătate plus unu",
+         "două treimi",
+         "trei pătrimi"
+        ],
+        2
+       ],
+       [
+        "Comitetul parohial are, față de Consiliul parohial, un număr:",
+        [
+         "egal",
+         "dublu",
+         "pe jumătate"
+        ],
+        1
+       ],
+       [
+        "Comunitatea alăturată la o parohie vecină se numește:",
+        [
+         "filie",
+         "mahala",
+         "sector"
+        ],
+        0
+       ],
+       [
+        "Protopopul se numește de chiriarh pe:",
+        [
+         "doi ani",
+         "patru ani",
+         "nelimitat"
+        ],
+        1
+       ],
+       [
+        "Cei revocați din Consiliul parohial nu pot fi realeși timp de:",
+        [
+         "un an",
+         "trei ani",
+         "cinci ani"
+        ],
+        2
+       ]
+      ]
+     },
+     {
+      "titlu": "28. Eparhia, chiriarhul, mitropolia și sinodul mitropolitan",
+      "intro": "Mitropolit vine de la mitropolie, iar mitropolia de la metropolă, adică cetatea-mamă, din mitir, mamă, și polis, cetate. Titlul s-a dat la început episcopilor din cetățile-mamă. Astăzi înțelesul nu e același peste tot: în Bisericile de limbă greacă toți episcopii care păstoresc o eparhie purtă titlul de mitropolit, adică titlul e deopotrivă cu cel de chiriarh.",
+      "retine": "Organismele de conducere ale eparhiei sunt: chiriarhul, Adunarea eparhială ca organism deliberativ, Consiliul eparhial ca organism executiv, și Permanența Consiliului eparhial între ședințele acestuia. Adunarea eparhială are 30 de membri aleși, o treime clerici și două treimi mireni, pe termen de patru ani. Consiliul eparhial are 9 membri, trei clerici și șase mireni.",
+      "ob": [
+       "să arăți ce este eparhia și care sunt organismele ei de conducere",
+       "să dai atribuțiile de temelie ale chiriarhului",
+       "să deosebești Adunarea eparhială, Consiliul eparhial și Permanența lui, cu alcătuirea și cvorumul fiecăruia",
+       "să arăți ce este mitropolia și ce face Sinodul mitropolitan"
+      ],
+      "puncte": [
+       "Art. 84: eparhiile sunt unități bisericești alcătuite dintr-un număr de parohii și mănăstiri; sunt arhiepiscopii sau episcopii, conduse de arhiepiscop ori de episcop. Nicio eparhie nu poate avea, înființa sau administra unități de cult pe teritoriul altei eparhii.",
+       "Art. 85: organismele de conducere ale eparhiei sunt chiriarhul, Adunarea eparhială, Consiliul eparhial și Permanența Consiliului eparhial. Bunurile eparhiei se administrează de Consiliul eparhial prin Administrația eparhială, sub îndrumarea și controlul chiriarhului.",
+       "Art. 86: în eparhia sa, chiriarhul își exercită întreaga slujire în comuniune cu Sinodul, și își exercită dreptul de a conduce eparhia din clipa întronizării.",
+       "Art. 88, atribuțiile chiriarhului, întâia: exercită slujirea de învățător, de slujitor al Sfintelor Taine și de păstor al credincioșilor; conduce eparhia potrivit Sfintelor Canoane, Statutului și regulamentelor; păstrează unitatea statutară, regulamentară și administrativă bisericească.",
+       "Atribuțiile de veghe și de conducere: veghează la bunul mers al vieții bisericești din eparhie și al organismelor ei; convoacă și prezidează organismele deliberative și executive ale eparhiei; reprezintă eparhia în relațiile cu autoritățile publice centrale și locale, și cu cultele religioase recunoscute de pe teritoriul ei.",
+       "Vizitele: efectuează vizite canonice și pastorale în eparhie, cu scopul de a îndruma și de a vedea starea lucrurilor la fața locului.",
+       "Atribuțiile privitoare la cler: hirotonește clerici și se îngrijește de ocuparea la timp a parohiilor vacante; numește, transferă, promovează, sancționează și revocă personalul eparhiei; emite decizia de încetare a activității pentru personalul clerical și neclerical; aprobă înființarea și desființarea de posturi la Centrul eparhial și la parohii.",
+       "O precizare sinodală despre hirotonii, din notele Statutului: chiriarhul poate săvârși hirotonii de diacon și de preot numai pentru eparhia sa; iar dacă, din pricini medicale, un chiriarh nu poate săvârși slujba hirotoniei, poate cere mitropolitului său ajutorul.",
+       "Atribuțiile de cinstire și de propunere: conferă distincții clericilor și mirenilor, precum și ranguri bisericești; după o consultare prealabilă de principiu cu Președintele Sfântului Sinod, propune doi candidați de episcop-vicar la arhiepiscopie, respectiv de arhiereu-vicar la episcopie; adresează scrisori pastorale clerului și credincioșilor din eparhie.",
+       "Cartea canonică: chiriarhul o eliberează unui cleric, de mir ori din cinul monahal, iar pentru clericii care trec în afara granițelor ori sub altă jurisdicție, cu acordul Patriarhului României.",
+       "Dispensele: acordă dispense bisericești de căsătorie și de recăsătorire pentru credincioșii eparhiei. Și acordă concediul de odihnă personalului clerical și neclerical din administrația eparhială.",
+       "Însemnele, art. 87: arhiepiscopul, episcopul, episcopul-vicar și arhiereul-vicar poartă uniforma rânduită. Pe durata vacanței, eparhia e condusă de locțiitorul desemnat canonic și statutar.",
+       "Adunarea eparhială, art. 90: organism deliberativ pentru toate problemele administrative, culturale, social-filantropice, economice și patrimoniale ale eparhiei.",
+       "Alcătuirea, art. 91: reprezentanții aleși ai clerului și ai mirenilor, în proporție de o treime clerici și două treimi mireni. Numărul membrilor aleși este de 30, pe termen de patru ani.",
+       "Cum se aleg: membrii mireni se aleg de delegații consiliilor parohiale, iar membrii clerici de către toți preoții și diaconii din circumscripția respectivă.",
+       "Cine prezidează: arhiepiscopul sau episcopul; iar episcopul-vicar ori arhiereul-vicar e membru de drept.",
+       "Atribuțiile Adunării eparhiale, art. 92: susține interesele și drepturile Bisericii și ale eparhiei; veghează la respectarea măsurilor cu caracter general în cuprinsul eparhiei; promovează activitățile educaționale, culturale, social-filantropice și misionare.",
+       "Atribuțiile de alegere: deleagă un cleric și doi mireni, dintre membrii săi, ca reprezentanți în Adunarea Națională Bisericească; alege membrii Consiliului eparhial, la propunerea chiriarhului; alege pe cei trei membri ai Consistoriului eparhial și pe cei doi supleanți, la propunerea chiriarhului.",
+       "Atribuțiile financiare: aprobă raportul general anual întocmit de Consiliul eparhial; aprobă contul de execuție bugetară și bilanțul financiar-contabil; aprobă bugetul general al eparhiei, al instituțiilor și fundațiilor ei; hotărăște cu privire la chipul de administrare a bunurilor eparhiei.",
+       "Când se întrunește, art. 93: în ședință anuală de lucru, și e statutar constituită cu prezența a două treimi dintre membri. Convocarea, cu arătarea ordinii de zi, se face de președinte.",
+       "Consiliul eparhial, art. 95: organism executiv al Adunării eparhiale.",
+       "Alcătuirea, art. 96: nouă membri, trei clerici și șase mireni. Președinte e chiriarhul; episcopul-vicar sau arhiereul-vicar e membru de drept. Secretarul eparhial e și secretar al Consiliului eparhial.",
+       "Cine mai ia parte: vicarul eparhial, consilierii eparhiali, inspectorul eparhial, secretarul eparhial și ceilalți slujbași ai Centrului eparhial.",
+       "Cvorumul, art. 97: Consiliul eparhial e legal constituit cu prezența a cel puțin două treimi dintre membri, și se întrunește la convocarea președintelui.",
+       "Atribuțiile Consiliului eparhial, art. 98, în timpul dintre ședințele Adunării: întocmește și prezintă Adunării eparhiale contul de execuție bugetară; întocmește bugetul general anual al eparhiei, al instituțiilor și fundațiilor ei.",
+       "Atribuțiile de învățământ și de catehizare: sprijină catehizarea copiilor, tinerilor și adulților și ia măsuri pentru ea; se îngrijește de bunul mers al instituțiilor de învățământ teologic și al școlilor; înființează, organizează și supraveghează activitatea editurii și tipografiei eparhiale.",
+       "Atribuțiile patrimoniale: hotărăște înființarea de fonduri eparhiale destinate ajutorării parohiilor; hotărăște în privința înstrăinării în orice chip a bunurilor; stabilește normele, adică instrucțiunile, de administrare a bunurilor bisericești.",
+       "Permanența Consiliului eparhial, art. 99: funcționează între ședințele Consiliului eparhial.",
+       "Alcătuirea, art. 100: chiriarhul, ca președinte, iar ca membri episcopul-vicar sau arhiereul-vicar, vicarul eparhial, consilierii eparhiali, inspectorul eparhial, secretarul eparhial, exarhul, consilierul juridic și contabilul-șef.",
+       "Cum lucrează: se întrunește de obicei săptămânal, la convocarea chiriarhului sau a delegatului său; din încredințarea chiriarhului poate fi prezidată de episcopul-vicar, de arhiereul-vicar, de vicarul eparhial sau de unul dintre consilierii eparhiali, și atunci procesul-verbal se supune aprobării chiriarhului. Hotărârile se iau cu votul majorității.",
+       "Ce face: examinează și definitivează dările de seamă anuale; analizează și definitivează contul de execuție bugetară și bilanțul; prezintă Consiliului eparhial, spre verificare și avizare, proiectul bugetului. Este și organismul care aprobă înființarea, desființarea și delimitarea parohiilor, clasificarea lor pe categorii, numirea și revocarea parohilor, și contestațiile împotriva hotărârilor organismelor parohiale.",
+       "Mitropolia, art. 110: sub raport canonic și administrativ, episcopiile și arhiepiscopiile sunt grupate în mitropolii, conduse de un mitropolit, atât în interiorul, cât și în afara granițelor țării.",
+       "Ce înseamnă mitropolia, după notă: unitatea administrativă eclezială care reunește mai multe eparhii și are ca organism de autoritate Sinodul mitropolitan, alcătuit din ierarhii acelor eparhii și prezidat de mitropolit.",
+       "Etimologia: mitropolit vine de la metropolă, cetatea-mamă, din mitir, mamă, și polis, cetate; titlul s-a dat la început episcopilor din cetățile-mamă. Mitropolitul e întâiul ierarh al unei circumscripții bisericești alcătuite din mai multe eparhii.",
+       "Deosebirea de înțeles de astăzi: în cele mai multe Biserici autocefale s-a păstrat înțelesul clasic. Fac excepție Bisericile de limbă greacă, adică Patriarhia Constantinopolului, Patriarhia Alexandriei, Biserica Greciei și Biserica Ciprului, unde toți episcopii care păstoresc o eparhie purtă titlul de mitropolit; acolo titlul e deopotrivă cu cel de chiriarh.",
+       "Sinodul mitropolitan, art. 111: mitropolitul, împreună cu arhiepiscopii, episcopii, precum și episcopii-vicari și arhiereii-vicari de la eparhiile sufragane, alcătuiesc Sinodul mitropolitan.",
+       "Ce face: coordonează activitățile comune ale eparhiilor din mitropolie, în limitele înscrise în Sfintele Canoane și în normele statutare.",
+       "La ce veghează: ca pe cuprinsul mitropoliei, prin consultare și cooperare ierarhică, să fie apărate și promovate credința ortodoxă, unitatea liturgică și disciplina canonică a clerului și a monahilor, precum și întrajutorarea frățească între eparhii.",
+       "Ca autoritate disciplinară: Sinodul mitropolitan e autoritatea canonică disciplinară locală pentru ierarhii din mitropolie, adică pentru mitropolitul onorific, arhiepiscop, arhiepiscop onorific, episcop, episcop-vicar și arhiereu-vicar, în ceea ce privește abaterile acestora.",
+       "Ședințele comune: sinoadele mitropolitane se pot întruni în ședințe comune ca să alcătuiască și să pună în lucrare planuri de cooperare permanentă la nivel pastoral-misionar, social-filantropic și cultural de interes regional, despre care vor informa în scris Sfântul Sinod.",
+       "Cine îl prezidează: mitropolitul. Și tot Sinodul mitropolitan e cel care, la alegerile de ierarhi, stabilește prin vot secret consultativ lista celor doi candidați, așa cum s-a văzut la modulul despre alegerea ierarhilor."
+      ],
+      "extra": [
+       "Articolele din Statut: 84–113, paginile 161–195 ale ediției adnotate.",
+       "Cifrele cele mai cerute: Adunarea eparhială 30 de membri aleși, o treime clerici și două treimi mireni, pe patru ani, cvorum două treimi; Consiliul eparhial 9 membri, trei clerici și șase mireni, cvorum două treimi; Permanența săptămânal.",
+       "Pentru o lucrare pe tema mitropoliei, nota despre înțelesul titlului în Bisericile de limbă greacă e un punct bun de plecare: acolo mitropolit și chiriarh sunt unul și același lucru."
+      ],
+      "termeni": [
+       [
+        "chiriarh",
+        "Arhiepiscopul sau episcopul eparhiot, cel care conduce eparhia."
+       ],
+       [
+        "eparhie sufragană",
+        "Eparhia din cuprinsul unei mitropolii, în afară de cea a mitropolitului."
+       ],
+       [
+        "metropolă",
+        "Cetatea-mamă, de la care vine numele mitropoliei."
+       ],
+       [
+        "vicar eparhial",
+        "Clericul care conduce administrația eparhială, deosebit de episcopul-vicar."
+       ],
+       [
+        "exarh",
+        "Slujbașul eparhial care supraveghează mănăstirile; membru al Permanenței."
+       ],
+       [
+        "Carte canonică",
+        "Actul prin care un cleric trece sub altă jurisdicție."
+       ],
+       [
+        "dispensă de căsătorie",
+        "Îngăduința chiriarhului pentru o căsătorie sau recăsătorire într-un caz oprit de rânduială."
+       ],
+       [
+        "Consistoriu eparhial",
+        "Instanța de judecată a eparhiei; cei trei membri și doi supleanți se aleg de Adunarea eparhială."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce este eparhia și care sunt organismele ei de conducere?",
+        "Unitate bisericească alcătuită dintr-un număr de parohii și mănăstiri, arhiepiscopie sau episcopie, condusă de arhiepiscop ori de episcop. Organismele: chiriarhul, Adunarea eparhială ca organism deliberativ, Consiliul eparhial ca organism executiv, și Permanența Consiliului eparhial între ședințele acestuia."
+       ],
+       [
+        "Care sunt atribuțiile de temelie ale chiriarhului?",
+        "Exercită slujirea de învățător, de slujitor al Tainelor și de păstor; conduce eparhia după canoane, Statut și regulamente; convoacă și prezidează organismele eparhiale; reprezintă eparhia; face vizite canonice și pastorale; hirotonește clerici și se îngrijește de ocuparea parohiilor vacante; numește, transferă, sancționează și revocă personalul; conferă distincții și ranguri; eliberează Cartea canonică și acordă dispense de căsătorie."
+       ],
+       [
+        "Cum se deosebesc cele trei organisme eparhiale?",
+        "Adunarea eparhială deliberează, are 30 de membri aleși, o treime clerici și două treimi mireni, pe patru ani, se întrunește anual, cvorum două treimi. Consiliul eparhial execută, are nouă membri, trei clerici și șase mireni, cvorum două treimi. Permanența lucrează între ședințele Consiliului, se întrunește săptămânal și e alcătuită din chiriarh și slujbașii Centrului eparhial."
+       ],
+       [
+        "Ce este mitropolia și ce face Sinodul mitropolitan?",
+        "Mitropolia reunește mai multe eparhii sub un mitropolit. Sinodul mitropolitan, alcătuit din mitropolit și din ierarhii eparhiilor sufragane, vicarii lor cu ei, coordonează activitățile comune, veghează la apărarea credinței, la unitatea liturgică și la disciplina canonică, e autoritatea disciplinară locală pentru ierarhii mitropoliei și propune, prin vot secret consultativ, candidații la alegerile de ierarhi."
+       ]
+      ],
+      "test": [
+       [
+        "Numărul membrilor aleși ai Adunării eparhiale este:",
+        [
+         "15",
+         "30",
+         "9"
+        ],
+        1
+       ],
+       [
+        "Proporția în Adunarea eparhială este:",
+        [
+         "jumătate clerici, jumătate mireni",
+         "o treime clerici, două treimi mireni",
+         "două treimi clerici"
+        ],
+        1
+       ],
+       [
+        "Consiliul eparhial se compune din:",
+        [
+         "9 membri, 3 clerici și 6 mireni",
+         "12 membri",
+         "30 de membri"
+        ],
+        0
+       ],
+       [
+        "Permanența Consiliului eparhial se întrunește, de regulă:",
+        [
+         "lunar",
+         "săptămânal",
+         "anual"
+        ],
+        1
+       ],
+       [
+        "În Bisericile de limbă greacă titlul de mitropolit este deopotrivă cu cel de:",
+        [
+         "patriarh",
+         "chiriarh",
+         "vicar"
+        ],
+        1
+       ],
+       [
+        "Autoritatea disciplinară locală pentru ierarhii unei mitropolii este:",
+        [
+         "Sinodul mitropolitan",
+         "Sfântul Sinod",
+         "Consiliul eparhial"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "29. Mănăstirea și judecata bisericească în Statutul BOR",
+      "intro": "Statutul numără nouă instanțe de judecată bisericească: trei pe treapta întâi, două pe cea mitropolitană, două la Patriarhie și două pentru ierarhi. Fiecare treaptă are o instanță pentru clerul de mir și una pentru monahi. Iar la capătul tuturor stă o regulă de drept de stat: hotărârile instanțelor bisericești, la toate nivelurile, nu sunt atacabile în fața instanțelor civile.",
+      "retine": "Instanțele pentru clerul de mir și monahi: Consistoriul disciplinar protopopesc, Consistoriul eparhial și Consistoriul eparhial monahal pe treapta întâi; Consistoriul mitropolitan și Consistoriul mitropolitan monahal pe a doua; Consistoriul Superior Bisericesc și cel Monahal la Patriarhie. Pentru ierarhi: Consistoriul Arhieresc Prim, cu 5 membri, judecă în fond; Consistoriul Arhieresc Ultim, cu 13 membri, judecă în apel. Vârsta minimă de primire în mănăstire ca novice e 18 ani.",
+      "ob": [
+       "să arăți ce este mănăstirea după Statut și cum se primește cineva în monahism",
+       "să numeri instanțele de judecată bisericească pe trepte",
+       "să arăți alcătuirea și rostul Consistoriului disciplinar protopopesc",
+       "să cunoști cele două Consistorii Arhierești și regula privitoare la instanțele civile"
+      ],
+      "puncte": [
+       "Art. 74: mănăstirea e o comunitate de călugări sau călugărițe care au ales viața monahală. Schitul și metocul funcționează în subordinea mănăstirii rânduite de chiriarh. Catedrala eparhială are statut canonic de mănăstire. Mănăstirea depinde direct de chiriarhul locului.",
+       "Art. 75: înființarea, desființarea și prefacerea mănăstirilor sunt în competența organismelor rânduite de Statut, iar ale schiturilor și metocurilor, la treapta eparhială. În mănăstirea, schitul sau metocul date în folosință prin sfințire nu se poate aduce schimbare fără rânduiala cuvenită.",
+       "Art. 77, primirea în monahism: vârsta minimă pentru primirea în mănăstire, ca novice, e de 18 ani. Tunderea în monahism se face, cu aprobarea chiriarhului, după cel puțin trei ani de noviciat.",
+       "Hirotonia monahilor: în treapta de ierodiacon și de ieromonah se face cu aprobarea chiriarhului. Toți monahii și monahiile dintr-o mănăstire sau schit, pensionarii între ei, sunt supuși rânduielii obștii.",
+       "Plecarea dintr-o eparhie în alta: monahii care vor să plece din eparhiile ortodoxe române au nevoie de rânduiala canonică a trecerii, nu pot pleca de la sine.",
+       "O rânduială care ține de votul monahal: monahii, în virtutea votului ascultării, nu pot să compară în fața instanțelor civile fără îngăduința cuvenită.",
+       "Art. 78, conducerea: chiriarhul e conducătorul canonic al mănăstirilor, al schiturilor și al metocurilor. Starețul sau stareța și egumenul sau egumena se numesc de-a dreptul de chiriarh, dintre vieţuitorii cu pregătirea și viața cuvenite.",
+       "Cine îl ajută: starețul sau stareța e ajutat în îndeplinirea atribuțiilor de conducere de soborul mănăstirii. Cu aprobarea scrisă a chiriarhului, starețul reprezintă mănăstirea în raporturile din afară, iar administrarea bunurilor mănăstirești se face de stareț sau de stareță sub control eparhial.",
+       "Art. 149, instanțele pentru personalul bisericesc clerical de mir și pentru monahi, pe trei trepte. Pe treapta întâi: Consistoriul disciplinar protopopesc, Consistoriul eparhial și Consistoriul eparhial monahal.",
+       "Pe treapta a doua: Consistoriul mitropolitan și Consistoriul mitropolitan monahal.",
+       "Pe treapta a treia, la Patriarhie: Consistoriul Superior Bisericesc și Consistoriul Superior Bisericesc Monahal.",
+       "Consistoriul disciplinar protopopesc, art. 150: e instanța disciplinară și de judecată pentru personalul neclerical, și totodată organismul de împăcare pentru neînțelegerile ivite în rândul personalului bisericesc, precum și între parohieni și preot.",
+       "Alcătuirea lui: funcționează pe lângă fiecare protopopiat, cu aprobarea chiriarhului, și e alcătuit dintr-un președinte cleric și trei membri, dintre care doi clerici, numiți pe patru ani de chiriarh dintre preoții din protopopiat cu cel puțin gradul II, doctori, absolvenți de masterat ori licențiați în teologie, cu cunoștințe canonice și juridice, plus un membru din rândul cântăreților bisericești. Are un grefier desemnat de președinte și numit de chiriarh.",
+       "O rânduială de bun simț: când sunt judecate cazuri ale preoților, membrul mirean, adică cântărețul, nu ia parte la ședința de judecată.",
+       "Ce se face dacă nu s-a ajuns la împăcare: dacă, prin hotărârea dată, părțile nu s-au declarat împăcate, cazul se trece, în ultimă instanță, la Consistoriul eparhial.",
+       "Hotărârile privitoare la cântăreți: sunt definitive după aprobarea chiriarhului și nu pot fi atacate cu recurs la Consistoriul eparhial, afară de cele care prevăd destituirea.",
+       "Consistoriul eparhial, art. 151: instanță disciplinară și de judecată pentru abaterile și delictele clerului de mir; judecă și propune chiriarhului, spre aprobare, hotărâri privind sancționarea. Hotărârile devin definitive după aprobarea chiriarhului.",
+       "Unde funcționează și cum se alcătuiește: la fiecare arhiepiscopie și episcopie; membrii se aleg de Adunarea eparhială la propunerea chiriarhului, iar numirea membrilor și a președintelui se face de chiriarh. Are un grefier cleric numit de chiriarh.",
+       "Consistoriul eparhial monahal, art. 152: instanță disciplinară și de judecată pentru monahi; funcționează la fiecare arhiepiscopie și episcopie, cu membri desemnați de chiriarh și grefier numit de el dintre monahi.",
+       "Art. 153, o prevedere practică: eparhiile care nu au un număr îndestulător de monahi pentru alcătuirea unui consistoriu monahal propriu se folosesc de rânduiala de ajutorare prevăzută de Statut.",
+       "Consistoriul mitropolitan, art. 154: instanță disciplinară și de judecată la treapta mitropolitană; funcționează la fiecare mitropolie, din încredințarea mitropolitului, iar președintele e numit prin decizia mitropolitului.",
+       "Consistoriul mitropolitan monahal, art. 155: aceeași treaptă, pentru monahi; hotărârile lui privind depunerea din treaptă urmează calea de aprobare prevăzută de Statut.",
+       "Consistoriul Superior Bisericesc, art. 156: funcționează la Patriarhia Română, împreună cu Consistoriul Superior Bisericesc Monahal, ca instanță de ultimă treaptă pentru clerul de mir și pentru monahi.",
+       "Art. 157, o garanție de nepărtinire: pentru atitudine părtinitoare în exercitarea funcției lor în consistorii, membrii oricărui consistoriu pot fi revocați de autoritatea care i-a numit sau confirmat.",
+       "Art. 158 alin. 1 și 2: hotărârile instanțelor de judecată sunt puse în aplicare de autoritatea bisericească învestită în acest scop și devin executorii din clipa aprobării lor de către chiriarh, mitropolit, Sinodul mitropolitan sau Sfântul Sinod, după caz.",
+       "Alin. 3, întinderea hotărârilor: hotărârile instanțelor superioare, adică ale Consistoriului mitropolitan, ale celui mitropolitan monahal și ale Consistoriului Superior Bisericesc, au caracter obligatoriu în toate eparhiile Bisericii Ortodoxe Române.",
+       "Ce se face la refuz: dacă o asemenea hotărâre nu e primită în eparhia din care vine clericul sancționat, chiriarhul locului e dator să arate în scris pricinile refuzului, în fața Sinodului mitropolitan pentru cazurile de depunere din treaptă și în fața Sfântului Sinod pentru cazurile de caterisire, care vor stabili chipul de aplicare a hotărârii.",
+       "Alin. 4, regula cea mai însemnată: pe temeiul autonomiei cultelor, prevăzută de lege, și al competențelor lor proprii, instanțele de judecată bisericească dezleagă probleme de disciplină internă, iar hotărârile lor, la toate nivelurile, nu sunt atacabile în fața instanțelor civile.",
+       "Precizarea din notă, ca să nu se înțeleagă greșit: potrivit art. 26 alin. 3 din Legea 489/2006, existența organelor proprii de judecată nu înlătură aplicarea legislației cu privire la contravenții și infracțiuni în sistemul jurisdicțional.",
+       "Art. 159, consistoriile pentru ierarhi: pentru judecarea în fond a cauzei, Consistoriul Arhieresc Prim; pentru judecarea în apel, Consistoriul Arhieresc Ultim.",
+       "Consistoriul Arhieresc Prim: 5 membri și 2 supleanți, propuși de Sinodul Permanent și aprobați de Sfântul Sinod pentru un mandat de patru ani, cu putința de a fi realeși, dintre ierarhii eparhioți cu o deosebită competență și corectitudine administrativă. Doi dintre cei cinci se aleg dintre mitropoliți, unul fiind președinte, celălalt vicepreședinte.",
+       "Consistoriul Arhieresc Ultim: 13 membri și 2 supleanți, propuși și aprobați la fel, pentru patru ani. Trei dintre ei se aleg dintre mitropoliți, unul fiind președinte și ceilalți doi vicepreședinți.",
+       "Grefierul: ierarhul din țară cel mai nou în slujirea de eparhiot îndeplinește răspunderile de grefier al Consistoriului Arhieresc.",
+       "Două incompatibilități: ierarhii eparhioți care sunt membri în Consistoriul Arhieresc Prim nu pot fi desemnați membri și în Consistoriul Arhieresc Ultim; iar ierarhii eparhioți din Comisia canonică, juridică și pentru disciplină nu pot fi membri ai Consistoriilor Arhierești.",
+       "Art. 160, urgența pastorală: în caz de urgență pastorală, potrivit prevederilor Sfintelor Canoane, chiriarhul poate hotărî singur sancțiuni disciplinare, fără trecerea prin consistoriu.",
+       "Încetarea activității clericale, art. 134: poate înceta prin deces, prin pensionare pe motiv de vârstă sau de boală, și prin retragerea pentru binele Bisericii.",
+       "Cine aprobă pensionarea: pentru preoți și diaconi, chiriarhul, într-o ședință a Permanenței Consiliului eparhial, cu arătarea locului de îmbisericire; pentru ierarhi, la cerere, Sfântul Sinod."
+      ],
+      "extra": [
+       "Articolele din Statut: 74–83 pentru mănăstire, 134 pentru încetarea activității clericale, 149–160 pentru judecata bisericească; paginile 149–160 și 230–259 ale ediției adnotate.",
+       "Numerele de ținut minte: nouă instanțe în total; Consistoriul disciplinar protopopesc are un președinte și trei membri, numiți pe patru ani; Consistoriul Arhieresc Prim 5 membri, Ultim 13, amândouă cu doi supleanți și mandat de patru ani; noviciat cel puțin trei ani, vârsta minimă 18 ani.",
+       "Regula care se cere cel mai des la examen: hotărârile instanțelor bisericești nu sunt atacabile în fața instanțelor civile, dar existența judecății bisericești nu înlătură aplicarea legii penale și contravenționale."
+      ],
+      "termeni": [
+       [
+        "metoc",
+        "Așezământ monahal mic, în subordinea unei mănăstiri."
+       ],
+       [
+        "novice",
+        "Cel primit în mănăstire înainte de tundere; vârsta minimă 18 ani."
+       ],
+       [
+        "noviciat",
+        "Vremea de încercare dinaintea tunderii, de cel puțin trei ani."
+       ],
+       [
+        "egumen",
+        "Conducătorul unui schit; la mănăstire, stareț."
+       ],
+       [
+        "sobor",
+        "Obștea care ajută starețul în conducere."
+       ],
+       [
+        "consistoriu",
+        "Instanța de judecată bisericească."
+       ],
+       [
+        "grefier",
+        "Cel care ține actele unei instanțe bisericești."
+       ],
+       [
+        "depunere din treaptă",
+        "Pedeapsa prin care un cleric pierde treapta, mai mică decât caterisirea."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce este mănăstirea după Statut și cum se primește cineva în monahism?",
+        "O comunitate de călugări sau călugărițe care au ales viața monahală, depinzând de-a dreptul de chiriarhul locului; schitul și metocul îi sunt subordonate, iar catedrala eparhială are statut canonic de mănăstire. Vârsta minimă de primire ca novice e 18 ani, tunderea se face cu aprobarea chiriarhului după cel puțin trei ani de noviciat, iar hirotonia de ierodiacon și ieromonah tot cu aprobarea lui."
+       ],
+       [
+        "Care sunt instanțele de judecată bisericească?",
+        "Pentru clerul de mir și monahi, pe trei trepte: Consistoriul disciplinar protopopesc, Consistoriul eparhial și Consistoriul eparhial monahal; Consistoriul mitropolitan și cel mitropolitan monahal; Consistoriul Superior Bisericesc și cel Superior Bisericesc Monahal, la Patriarhie. Pentru ierarhi: Consistoriul Arhieresc Prim, în fond, și Consistoriul Arhieresc Ultim, în apel."
+       ],
+       [
+        "Cum e alcătuit și la ce slujește Consistoriul disciplinar protopopesc?",
+        "E instanța pentru personalul neclerical și organismul de împăcare pentru neînțelegerile dintre membrii personalului bisericesc și dintre parohieni și preot. Are un președinte cleric și trei membri, doi clerici cu cel puțin gradul II, doctori, masteranzi ori licențiați în teologie, cu cunoștințe canonice și juridice, plus un cântăreț; numiți pe patru ani de chiriarh. La cazurile preoților, cântărețul nu participă."
+       ],
+       [
+        "Care sunt cele două Consistorii Arhierești și cum stau hotărârile bisericești față de instanțele civile?",
+        "Consistoriul Arhieresc Prim, cu 5 membri și 2 supleanți, doi dintre ei mitropoliți, judecă în fond; Consistoriul Arhieresc Ultim, cu 13 membri și 2 supleanți, trei dintre ei mitropoliți, judecă în apel; amândouă pe mandat de patru ani. Hotărârile instanțelor bisericești dezleagă probleme de disciplină internă și nu sunt atacabile în fața instanțelor civile, dar existența lor nu înlătură aplicarea legii cu privire la contravenții și infracțiuni."
+       ]
+      ],
+      "test": [
+       [
+        "Vârsta minimă pentru primirea în mănăstire ca novice este:",
+        [
+         "16 ani",
+         "18 ani",
+         "21 de ani"
+        ],
+        1
+       ],
+       [
+        "Tunderea în monahism se face după un noviciat de cel puțin:",
+        [
+         "un an",
+         "trei ani",
+         "șapte ani"
+        ],
+        1
+       ],
+       [
+        "Consistoriul Arhieresc Prim este alcătuit din:",
+        [
+         "5 membri",
+         "13 membri",
+         "9 membri"
+        ],
+        0
+       ],
+       [
+        "Consistoriul Arhieresc Ultim este alcătuit din:",
+        [
+         "5 membri",
+         "13 membri",
+         "7 membri"
+        ],
+        1
+       ],
+       [
+        "Hotărârile instanțelor bisericești, în fața instanțelor civile:",
+        [
+         "pot fi atacate",
+         "nu sunt atacabile",
+         "se judecă din nou"
+        ],
+        1
+       ],
+       [
+        "La judecarea cazurilor preoților în Consistoriul protopopesc, cântărețul:",
+        [
+         "prezidează",
+         "nu participă",
+         "votează"
         ],
         1
        ]
