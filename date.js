@@ -1544,7 +1544,7 @@ window.PLATFORMA = {
        "Genul Protrepticului: cuvânt de îndemn, gen inaugurat probabil de Aristotel și folosit apoi de Cleante, Posidonius sau Cicero, și chiar în medicină. Rostul lui era să-l convingă pe cititor să treacă la o anumită școală de gândire; Clement îl mută asupra adevărului creștin.",
        "Icoana lui Orfeu: precum Orfeu îmblânzea fiarele cu cântecul său, așa Hristos Întrupat îmblânzește pe oameni cu cuvintele Sale, spre mântuirea neamului omenesc (capitolul I).",
        "Protrepticul, capitolele 3–5: critică cultul politeist, pe care îl pune pe seama demonilor, astrologia, miturile și jertfele omenești.",
-       "Protrepticul, capitolele 7–9: arată că filosofii și poeții greci, mai ales Platon, au desluşit unele lucruri despre Dumnezeu, dar că descoperirea cea mai vrednică de crezare o găsim la profeții Vechiului Testament. În urma ei, Dumnezeu cheamă pe oameni la adevăr prin cuvintele Logosului Însuși.",
+       "Protrepticul, capitolele 7–9: arată că filosofii și poeții greci, mai ales Platon, au deslușit unele lucruri despre Dumnezeu, dar că descoperirea cea mai vrednică de crezare o găsim la profeții Vechiului Testament. În urma ei, Dumnezeu cheamă pe oameni la adevăr prin cuvintele Logosului Însuși.",
        "Pedagogul, capitolele 1–3: omul e ca un copil călăuzit spre desăvârșire de Hristos-Logosul.",
        "Pedagogul, capitolele 5–6: împotriva gnosticilor, care disprețuiau starea de copil, Clement aduce locurile biblice care dau pe copii drept pildă de curăție.",
        "Pedagogul, capitolele 7–13: împotriva gnosticilor și marcioniților, care spuneau că bunătatea lui Dumnezeu și dreptatea Lui nu stau împreună. Folosind înțelesurile multiple ale cuvântului logos, leagă Logosul de rațiunea omului, care trebuie călăuzită spre o viață morală.",
@@ -1821,13 +1821,13 @@ window.PLATFORMA = {
      },
      {
       "titlu": "13. Sfântul Atanasie cel Mare",
-      "intro": "Un singur cuvânt luat de la eretici și din filosofia antică, deofiinţă, ajunge punte între conținutul Revelației și mijloacele omenești de a o rosti. Dar lucrul cel mai adânc pe care îl face Sf. Atanasie e altul: pune hotarul dintre creat și necreat, iar din el se naște toată teologia de după.",
+      "intro": "Un singur cuvânt luat de la eretici și din filosofia antică, deoființă, ajunge punte între conținutul Revelației și mijloacele omenești de a o rosti. Dar lucrul cel mai adânc pe care îl face Sf. Atanasie e altul: pune hotarul dintre creat și necreat, iar din el se naște toată teologia de după.",
       "retine": "Sf. Atanasie (295–373) face deosebirea de temelie între creat și necreat, și de aici între teologie și iconomie, susținând participarea creației la Dumnezeu prin energiile necreate. Prin ὁμοούσιος preia o unealtă a potrivnicilor și o umple cu conținut revelațional. Din 46 de ani de episcopat, peste 16 i-a petrecut în exil.",
       "ob": [
        "să explici deosebirea dintre creat și necreat și ce urmează din ea",
        "să arăți ce susținea Arie și ce îi răspunde Sf. Atanasie",
        "să spui ce cosmologii critică și de ce",
-       "să explici principiul selecției pe pilda termenului deofiinţă"
+       "să explici principiul selecției pe pilda termenului deoființă"
       ],
       "puncte": [
        "Viața: născut la Alexandria în 295; petrece o vreme în pustiul Tebaidei cu Sf. Antonie cel Mare; diacon în Alexandria, ia parte la Sinodul I Ecumenic de la Niceea (325). În 328 e ales patriarh al Alexandriei. Pentru lupta cu arianismul e de cinci ori exilat: din 46 de ani de episcopat, peste 16 i-a petrecut în surghiun.",
@@ -1840,7 +1840,7 @@ window.PLATFORMA = {
        "De ce era nevoie de ea: teologia dinainte de Niceea avea în centru iconomia, adică lucrarea Treimii în creație. Părinții Sinodului I se ostenesc să traseze hotarele între creat și necreat, între Treime și cosmos, fără să izoleze Treimea de lume, dar și fără să o confunde cu ea.",
        "Întinderea apologiei lui: privea nu doar cosmologia, ci și hristologia, și de aici mântuirea.",
        "Specificul gândirii lui: întemeierea biblică a învățăturii despre Treime și a cosmologiei creștine, spre deosebire de cercurile care voiau să sprijine dogma trinitară pe noțiuni ale filosofiei grecești și ajungeau astfel la panteism.",
-       "Termenul deofiinţă: ὁμοούσιος ferește de panteism și se impune în Simbolul de credință niceo-constantinopolitan. Sf. Atanasie preia terminologia filosofică și o împlinește cu conținut revelațional, tocmai ca Revelația să fie înțeleasă de oamenii vremii.",
+       "Termenul deoființă: ὁμοούσιος ferește de panteism și se impune în Simbolul de credință niceo-constantinopolitan. Sf. Atanasie preia terminologia filosofică și o împlinește cu conținut revelațional, tocmai ca Revelația să fie înțeleasă de oamenii vremii.",
        "Sabelianismul: tăgăduia deosebirea Persoanelor, spunând că Dumnezeu S-a descoperit ca Ziditor sub chipul Tatălui, iar la Întrupare același Dumnezeu ar fi luat o altă persoană, a Fiului.",
        "Arianismul: despărțea Persoanele până la anularea egalității după ființă. Arie susținea că Fiul este după ființă o creatură, dar că prin El Dumnezeu a făcut toate, chiar și timpul; că Dumnezeu L-a creat pe Fiul tocmai pentru facerea lumii, Fiul primind puterea creatoare a Tatălui și ajungând astfel Fiu adoptiv.",
        "Urmarea gravă: la Arie, învățătura despre Logos, care în Scriptură ține de mântuire, se preface într-o speculație despre lume, iar viața Fiului lui Dumnezeu ajunge după cosmos.",
@@ -1856,7 +1856,7 @@ window.PLATFORMA = {
        "Răspunsul lui Antonie: credința se naște din simțirea sufletului, iar argumentarea rațională din meșteșugul celor ce construiesc; cei care au lucrarea credinței nu au nevoie de dovedire rațională. Ceea ce noi înțelegem prin credință, voi încercați să dovediți prin judecăți.",
        "Mintea și cartea: la întrebarea ce e mai întâi, mintea sau cartea, ei răspund că mintea a născocit cartea; iar Antonie le spune că cel cu mintea sănătoasă nu are nevoie de carte.",
        "Ce urmează de aici: cunoașterea rațională e mai prejos de cea prin credință și chiar neîndestulătoare, dar nu se cuvine nesocotită; unită cu credința, dă roade și face unitatea actului cunoașterii. Credința o ia înaintea argumentării.",
-       "O a treia cunoaștere: Sf. Antonie deosebește cunoașterea rațională, mai prejos decât credința, de cunoașterea rodită din cugetarea diavolească, care este neraţională și strâmbă.",
+       "O a treia cunoaștere: Sf. Antonie deosebește cunoașterea rațională, mai prejos decât credința, de cunoașterea rodită din cugetarea diavolească, care este nerațională și strâmbă.",
        "Principiul selecției: Sf. Atanasie ia un termen folosit de eretici și cu rădăcini adânci în filosofia antică și îl preface în punte între Revelație și mijloacele omenești de a o rosti. Prin aceasta nu dă numai un răspuns arienilor, ci arată un principiu despre raportul dintre teologie și cultura lumii."
       ],
       "extra": [
@@ -1866,7 +1866,7 @@ window.PLATFORMA = {
       "termeni": [
        [
         "ὁμοούσιος",
-        "Deofiinţă: de aceeași ființă cu Tatăl."
+        "Deoființă: de aceeași ființă cu Tatăl."
        ],
        [
         "creat și necreat",
@@ -1900,7 +1900,7 @@ window.PLATFORMA = {
        ],
        [
         "Ce susținea Arie și ce îi răspunde Sf. Atanasie?",
-        "Arie spunea că Fiul e după ființă creatură, făcut tocmai pentru facerea lumii, deci Fiu adoptiv. Sf. Atanasie răspunde prin ὁμοούσιος, deofiinţă, arătând că Fiul este de aceeași ființă cu Tatăl."
+        "Arie spunea că Fiul e după ființă creatură, făcut tocmai pentru facerea lumii, deci Fiu adoptiv. Sf. Atanasie răspunde prin ὁμοούσιος, deoființă, arătând că Fiul este de aceeași ființă cu Tatăl."
        ],
        [
         "Ce cosmologii critică și de ce?",
@@ -1916,7 +1916,7 @@ window.PLATFORMA = {
         "Termenul ὁμοούσιος înseamnă:",
         [
          "asemănător după ființă",
-         "deofiinţă",
+         "deoființă",
          "nenăscut"
         ],
         1
@@ -2261,6 +2261,855 @@ window.PLATFORMA = {
          "o regulă monahală"
         ],
         0
+       ]
+      ]
+     },
+     {
+      "titlu": "16. Credința ca vedere mai presus de minte. Reperele filocalice",
+      "intro": "Odată cu modernitatea s-a consolidat o mentalitate care acreditează ideea unei separații între rațiune și credință, iar prin influență ideologică separarea a devenit suportul unor conflicte artificiale între credință și rațiune, între teologie și știință. Prin iluminism s-au consacrat expresii precum „crede și nu cerceta”, care s-au impus ca sloganuri ale unei propagande ideologice, cu eficiență devastatoare la nivelul opiniei publice. În acest fel, atât identitatea credinței, cât și cea a rațiunii sunt distorsionate.",
+      "retine": "Gândirea filocalică socotește credința drept viața călăuzită de poruncile dumnezeiești și orientată către cultivarea virtuților și comuniunea cu Dumnezeu, și o așază ca forma cea mai înaltă a înțelegerii omenești. Sfântul Grigorie Palama o numește vedere mai presus de minte, vedere mai presus de înțelegere, vedere a inimii; iar deasupra ei pune vederea celor nădăjduite, vedere mai înaltă decât vederea cea mai presus de minte.",
+      "ob": [
+       "să arăți cum s-a născut separația modernă dintre credință și rațiune și ce distorsionează ea",
+       "să deosebești cele două înțelesuri ale credinței și cele trei stadii de cunoaștere",
+       "să dai formulările Sfântului Grigorie Palama despre credință ca vedere",
+       "să arăți legătura dintre lucrarea poruncilor, despătimire și puterea de înțelegere"
+      ],
+      "puncte": [
+       "Ce a produs separația: în acest fel de înțelegere, credința rămâne doar trăire subiectivă, structurată printr-o atitudine emoțională, iar rațiunea e doar gândire obiectivă, exprimată printr-un demers cerebral supus exigențelor logicii formale. Într-o asemenea perspectivă s-au dezvoltat tipare reducționiste și unilaterale.",
+       "De ce manualul apelează la Filocalie: structurarea deopotrivă duhovnicească și eclesială a Apologeticii ortodoxe poate fi accentuată prin valorificarea reperelor filocalice care privesc relația dintre credință și rațiune, iar Tradiția filocalică are un potențial însemnat care poate să inspire spre depășirea schemelor reducționiste.",
+       "Cele două înțelesuri ale credinței: una e credința în existența lui Dumnezeu și alta e credința în El. Prima poate fi asociată cu credința din auz (Romani 10, 17), iar cealaltă e credința ca temelie, ca adeverire a celor nădăjduite (Evrei 11, 1).",
+       "Cum le deosebește Patriarhul Calist: e o credință care ia ființă prin cuvântul simplu și deci are nevoie de dovedire, și o alta care nu are deloc nevoie de dovedire, sădind o încredințare îndestulătoare în credincios, din unele lucruri vădite (Capete despre rugăciune, cap. 52).",
+       "Ce spune Sfântul Isaac Sirul despre credința a doua: rezidă în primirea cu ochii duhovnicești a tainelor ascunse în suflet și a bogăției dumnezeiești celei ascunse ochilor, descoperite în Duhul celor ce se ospătează la masa lui Hristos prin cugetarea la legile Lui.",
+       "Alte două formulări ale lui: e credința care vede și răsare din înțelegere și se numește recunoașterea și arătarea adevărului; și care răsare în suflet din lumina harului, având mărturia minții și sprijinind inima ca să biruiască orice îndoială, din siguranța nădejdii, care o ferește de orice înșelare.",
+       "Ce nu e această credință: nu o adeziune intelectuală, ci o putere de înțelegere sporită; o credință trăită ca act decisiv al vieții personale, o convingere adâncă pe temeiul unei înțelegeri, al unei intuiții, al unui contact tainic și direct cu Dumnezeu în Treime și cu Hristos, prin lucrarea Duhului Sfânt ori a harului în suflet.",
+       "Cele trei stadii pe care mulți autori patristici le deosebesc: o receptare și o înțelegere de primă instanță a ceea ce cade sub simțuri; o cunoaștere care urmează acesteia și care constă în desprinderea anumitor cunoștințe din lucrurile sensibile; și, în sfârșit, cea care le cuprinde și le depășește pe acestea două, credința.",
+       "Textul filocalic care le ierarhizează, al lui Calist și Ignatie Xanthopol: credința e mai subțire decât cunoștința, după cum și cunoștința e mai subțire decât cunoașterea lucrurilor ce cad sub simțuri (Metoda sau Cele 100 capete).",
+       "Cum comentează Părintele Dumitru Stăniloae: perceperea lucrurilor sensibile e proprie oricui, chiar și animalelor; cunoștința unor principii raționale e mai subtilă, căci cere o putere de abstragere de la lucrurile sensibile și de la mulțimea lor; dar credința e mai subtilă și decât această cunoștință, căci surprinde indefinitul, care e forma realității celei mai înalte sau cea care e proprie persoanei.",
+       "Cele trei formulări ale Sfântului Grigorie Palama: credința noastră e o vedere mai presus de minte; vedere mai presus de înțelegere; vedere a inimii.",
+       "Unde merge mai departe: dincolo de această vedere mai presus de minte se află dobândirea celor crezute. Forma cea mai cuprinzătoare de înțelegere, vederea cea mai adâncă a lumii, adevărata cunoaștere, care vede lumea și viața drept transparente în raport cu Dumnezeu, e vederea celor nădăjduite, vedere proprie vieții veșnice, modului transfigurat al existenței omenești din Împărăția lui Dumnezeu.",
+       "Cum o numește: vedere mai înaltă decât vederea cea mai presus de minte (Cuvânt pentru cei ce se liniștesc cu evlavie, cap. 41).",
+       "Limita pe care o pune totuși în acest urcuș: chiar dacă prin credință, și apoi prin dobândirea celor nădăjduite, omul ajunge să vadă și să aibă cele mai presus de toate cele cunoscute prin simțuri și prin minte, totuși acestea nu sunt ființa lui Dumnezeu, căci ființa lui Dumnezeu e dincolo și de aceasta prin depășire.",
+       "Ce sunt primele două stadii și cui se potrivesc: perceperea lucrurilor sensibile și cunoașterea lor, cu desprinderea unor cunoștințe, sunt potrivite lucrurilor și sunt în multe privințe specifice explorării științifice și reflecției raționale a omului, fiindcă toate sunt rezultatul unor abordări metodice ale realității, printr-o fragmentare a ei.",
+       "Ce face omul în cuprinsul acestei cunoașteri: iscodește realitatea, punând întrebări și căpătând răspunsuri parțiale și întrucâtva particulare, desprinse de fundalul întreg al existenței, care nu pot sesiza prezența și lucrarea lui Dumnezeu în lume.",
+       "Judecata Sfântului Isaac Sirul despre acestea: metodele cunoașterii au cârmuit lumea cinci mii de ani, sau ceva mai puțin, sau mai mult, și omul n-a putut să-și ridice nicidecum capul de la pământ și să simtă puterea Ziditorului său până ce n-a răsărit credința noastră și nu ne-a eliberat pe noi de întunericul lucrării pământești și din robia de după împrăștierea cea deșartă.",
+       "Observația Părintelui Stăniloae la acest loc: însăși căderea în păcat de la început poate fi socotită ca o împrăștiere din unitatea primordială a oamenilor din dragostea de Dumnezeu și dintre ei.",
+       "Ce urmează din ea: câtă vreme rațiunea omenească dezvoltă forme de cunoaștere fragmentate, care nu mai sunt puse împreună în slujba vieții, pentru întrajutorarea oamenilor și slava lui Dumnezeu, ele rămân umbrite de împrăștierea unității primordiale, pe care o sporesc.",
+       "De ce cunoașterea rațională nu poate ține locul credinței: având un orizont mai restrâns, chiar dacă poate sprijini desprinderea unor cunoștințe mai înalte despre lume și viață, nu poate înlocui credința. Iar în cuprinsul înțelegerii născute din eforturile rațiunii neluminate de credință, credința însăși rămâne nepătrunsă.",
+       "Cuvântul Sfântului Isaac Sirul despre lipsurile cunoștinței: nu este cunoștință fără lipsuri, oricât de mult s-ar îmbogăți; dar vistieriile credinței nu le încape cerul și pământul; cel ce-și reazimă inima de nădejdea credinței nu va fi lipsit niciodată de ceva, și când nu are nimic, toate le are prin credință.",
+       "Miezul deosebirii, care lămurește tot restul: în cazul credinței, miezul e alcătuit dintr-o relație interpersonală, divino-umană, între Persoanele Sfintei Treimi și persoana omenească. Credința deschide pe om către Dumnezeul Personal, într-un chip deosebit de cel în care cercetarea iscoditoare a realității, dezvoltată prin știință, face accesibile înțelesurile lucrurilor.",
+       "Cum se transmite credința: tot într-un mediu interpersonal, adică de la Hristos Dumnezeu-Omul către Apostoli, în Duhul Sfânt, și de la Apostoli către toți credincioșii, prin lucrarea Duhului Sfânt. Credința e starea potrivită vederii, cunoașterii și înțelegerii persoanelor.",
+       "Ce scrie Părintele Stăniloae despre aceasta: omul e calea prin care vine credința în cineva, iar asta se referă nu doar la cuprinsul credinței, ci și la puterea pe care o dă ea omului care crede. Cel mai minunat lucru e forța cu care se comunică certitudinea de credință de la omul care o are la cel care îl vede. Cine se află în preajma unui om care își mărturisește încordat ori calm, dar neclintit, credința, greu poate rezista să nu devină și el credincios. Certitudinea din altul naște certitudinea din noi.",
+       "Legătura dintre credință și porunci: prin lucrarea de cultivare a virtuților pe care o angajează, credința luminează rațiunea și felul de a vedea lumea și lucrurile ei.",
+       "Pilda Sfântului Antonie cel Mare: trupul vede prin ochi, iar sufletul prin minte; și precum trupul fără ochi e orb și nu vede soarele care luminează tot pământul și marea, nici nu se poate bucura de lumină, așa și sufletul, dacă nu are minte bună și viețuire cuvioasă, e orb și nu înțelege pe Dumnezeu.",
+       "Principiul care stă dedesubt: starea pătimașă ori despătimită a sufletului organizează în chip specific percepția asupra realității, fiindcă, după Sfântul Petru Damaschinul, mintea se preface după forma fiecărui lucru și se colorează după chipul lucrului cunoscut de ea.",
+       "Cele două direcții: pe de o parte, mintea e trasă în jos de simțuri, dacă lucrarea lor nu e hotărnicită de rațiune; iar reversul, adică despătimirea, lărgește și întinde puterile de înțelegere ale omului. Celui curat, spune Sfântul Antonie, nimic nu-i e neînțeles.",
+       "Rolul rațiunii în această rânduială, după Calist Catafygiotul: rațiunea e rânduită să cumpănească experiențele simțurilor, ca ele să nu producă vreo vătămare minții. Nu e vorba de o respingere nedeslușită a lucrurilor sensibile, ci de o întrebuințare cumpătată și de o prețuire potrivită a lor.",
+       "Când se restabilește firea minții: când rațiunea judecă cu pricepere lucrarea simțurilor, fără să le facă mai tocite decât trebuie și fără să acopere ori să disprețuiască frumusețile celor supuse simțurilor, dar și fără să le laude în chip josnic, deci fără să pună autoritatea minții sub ascultarea acestora cu nepăsare, atunci mintea se face îndată unitară și simplă.",
+       "De ce mintea e simplă după firea ei: pentru că și Dumnezeu e simplu; iar câtă vreme e alipită de lucrurile mărginite ale lumii sensibile, e fragmentată între acestea.",
+       "Cele patru puteri cuprinzătoare ale minții, după Cuviosul Nichita Stithatul: cumințenia, agerimea, înțelegerea și destoinicia. Cel ce le unește cu cele patru virtuți cuprinzătoare ale sufletului, însoțind cu cumințenia minții cumpătarea sufletului, cu agerimea chibzuința, cu înțelegerea dreptatea, cu destoinicia bărbăția, și-a întocmit sieși, în chip îndoit, căruță cu foc ce-l duce la cer.",
+       "Cum nu se restaurează lucrarea minții: nu prin disprețuirea lucrurilor din planul lumii sensibile, ci, dimpotrivă, prin descoperirea conturului unitar al frumuseții lumii. Aceeași viziune o dă limpede Sfântul Maxim Mărturisitorul, după care drumul către desăvârșire, către sfințenie, trece prin contemplarea lumii.",
+       "Cât de aproape pune Sfântul Grigorie Sinaitul poruncile de credință, până la identificare: socotește ca lege nemijlocită a poruncilor credința care lucrează în inimă, căci din această credință izvorăște toată porunca și ea produce luminarea sufletelor.",
+       "Ce face credința cu viața omului: înfăptuind poruncile și cultivând virtuțile, într-o viață tot mai mult călăuzită și transfigurată de har, omul reorganizează întreg spațiul și timpul lumii. Credința ajunge să resemnifice întreaga viață omenească și să reorganizeze câmpul acțiunilor omenești, umplând cu sens fiecare gest, fiecare cuvânt.",
+       "Cele trei locuri scripturistice pe care manualul le dă aici: toate sunt cu putință celui ce crede (Marcu 9, 23); căci credința se socotește în loc de dreptate (Romani 4, 9); căci sfârșitul legii este Hristos (Romani 10, 4).",
+       "Ce se întâmplă cu cei care Îl caută pe Dumnezeu numai pe calea rațiunii: nu vor găsi nimic. Dumnezeu, spune Sfântul Simeon Noul Teolog, nu e nicăieri pentru cei ce privesc trupește, căci e nevăzut. Iar Teognost: nu căuta cu mintea ce este Dumnezeu și unde este, căci e mai presus de ființă și necuprins de loc, fiind mai presus de toate.",
+       "Unde e de fapt cu putință să fie sesizat: prin credința vie, făptuitoare, căci e ascuns în poruncile Sale, și, după Marcu Ascetul, cei ce-L caută pe El Îl găsesc pe măsura împlinirii lor; iar, după Teognost, pe cât se curăță, pe atât se învrednicesc de iluminare.",
+       "Ce se descoperă celor care ajung să înțeleagă duhovnicește: Dumnezeu Se descoperă a fi pretutindeni, căci e de față, fiind în toate și în afară de toate; El e în toate și aproape de cei ce se tem de El (Psalmi 84, 10)."
+      ],
+      "extra": [
+       "Paginile din manual: 185–193.",
+       "Autorii filocalici citați în acest capitol, care se cer la întâia întrebare de la finalul lui: Sfântul Antonie cel Mare, Calist Catafygiotul, Patriarhul Calist, Calist și Ignatie Xanthopol, Sfântul Grigorie Palama, Sfântul Grigorie Sinaitul, Sfântul Isaac Sirul, Marcu Ascetul, Cuviosul Nichita Stithatul, Sfântul Petru Damaschinul, Sfântul Simeon Noul Teolog și Teognost.",
+       "Dacă îți cere o singură formulare, ia-o pe a Sfântului Grigorie Palama, cu cele trei trepte: vederea mai presus de minte, adică credința; dobândirea celor crezute; și vederea celor nădăjduite, care e mai înaltă decât vederea cea mai presus de minte. Dar nici acestea nu sunt ființa lui Dumnezeu."
+      ],
+      "termeni": [
+       [
+        "credința din auz",
+        "Credința în existența lui Dumnezeu, care are nevoie de dovedire (Romani 10, 17)."
+       ],
+       [
+        "adeverirea celor nădăjduite",
+        "Credința ca temelie, din Evrei 11, 1."
+       ],
+       [
+        "vedere mai presus de minte",
+        "Formularea Sfântului Grigorie Palama pentru credință."
+       ],
+       [
+        "vederea celor nădăjduite",
+        "Vederea proprie vieții veșnice, mai înaltă decât vederea mai presus de minte."
+       ],
+       [
+        "cunoștință",
+        "Al doilea stadiu: desprinderea unor înțelesuri din lucrurile sensibile."
+       ],
+       [
+        "despătimire",
+        "Eliberarea de înțelesurile pătimașe, care lărgește puterile de înțelegere."
+       ],
+       [
+        "simț spiritual",
+        "Numele pe care Părintele Stăniloae îl dă lărgirii puterilor de înțelegere prin har."
+       ],
+       [
+        "împrăștiere",
+        "Starea de după cădere: ieșirea din unitatea primordială a oamenilor în dragostea de Dumnezeu."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Cum s-a născut separația modernă dintre credință și rațiune?",
+        "Odată cu modernitatea s-a consolidat mentalitatea unei separații, iar prin influență ideologică, mai ales prin iluminism, s-au consacrat sloganuri precum „crede și nu cerceta”, cu eficiență devastatoare în opinia publică. Urmarea: credința rămâne doar trăire subiectivă și atitudine emoțională, iar rațiunea doar gândire obiectivă supusă logicii formale, deci se distorsionează identitatea amândurora."
+       ],
+       [
+        "Care sunt cele două înțelesuri ale credinței și cele trei stadii de cunoaștere?",
+        "Credința în existența lui Dumnezeu, care e credința din auz (Romani 10, 17) și are nevoie de dovedire, și credința în El, adeverirea celor nădăjduite (Evrei 11, 1), care nu are nevoie de dovedire. Stadiile: perceperea lucrurilor sensibile, comună și animalelor; cunoștința, adică desprinderea unor principii raționale, specifică omului; și credința, care le cuprinde și le depășește, fiindcă surprinde indefinitul, propriu persoanei."
+       ],
+       [
+        "Cum definește Sfântul Grigorie Palama credința?",
+        "Vedere mai presus de minte, vedere mai presus de înțelegere, vedere a inimii. Deasupra ei pune dobândirea celor crezute, iar mai sus vederea celor nădăjduite, proprie vieții veșnice, pe care o numește vedere mai înaltă decât vederea cea mai presus de minte. Dar pune și o limită: nici acestea nu sunt ființa lui Dumnezeu, căci ea e dincolo și de aceasta prin depășire."
+       ],
+       [
+        "Cum se leagă poruncile de puterea de înțelegere?",
+        "Starea pătimașă ori despătimită a sufletului organizează percepția, fiindcă mintea se preface după forma fiecărui lucru și se colorează după chipul lucrului cunoscut. Lucrarea poruncilor, ca expresie vie a credinței, despătimește pe om și îi lărgește puterile de înțelegere, iar celui curat nimic nu-i e neînțeles. Restaurarea nu se face prin disprețuirea lumii sensibile, ci prin descoperirea conturului unitar al frumuseții lumii: drumul spre sfințenie trece prin contemplarea lumii."
+       ]
+      ],
+      "test": [
+       [
+        "Sloganul „crede și nu cerceta” s-a consacrat, după manual, mai ales prin:",
+        [
+         "gândirea patristică",
+         "iluminism",
+         "scolastică"
+        ],
+        1
+       ],
+       [
+        "Credința este, după Calist și Ignatie Xanthopol:",
+        [
+         "mai subțire decât cunoștința",
+         "mai grosieră decât cunoștința",
+         "deopotrivă cu cunoștința"
+        ],
+        0
+       ],
+       [
+        "Sfântul Grigorie Palama numește credința:",
+        [
+         "adeziune intelectuală",
+         "vedere mai presus de minte",
+         "cunoștință desăvârșită"
+        ],
+        1
+       ],
+       [
+        "Mai înaltă decât vederea mai presus de minte este:",
+        [
+         "cunoștința",
+         "vederea celor nădăjduite",
+         "percepția sensibilă"
+        ],
+        1
+       ],
+       [
+        "Cele patru puteri cuprinzătoare ale minții, după Nichita Stithatul, sunt:",
+        [
+         "cumințenia, agerimea, înțelegerea, destoinicia",
+         "credința, nădejdea, dragostea, dreptatea",
+         "memoria, voința, rațiunea, simțirea"
+        ],
+        0
+       ],
+       [
+        "Drumul spre desăvârșire trece, după Sfântul Maxim, prin:",
+        [
+         "disprețuirea lumii",
+         "contemplarea lumii",
+         "fuga de lume"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "17. Repere apologetice la Sfântul Ioan Gură de Aur",
+      "intro": "Sfântul Ioan Gură de Aur a murit la Comana, în Pont, la 14 septembrie 407, rostind cuvintele care au rămas mărturie a credinței și jertfei sale: „Slavă lui Dumnezeu pentru toate!”. Dar manualul nu se oprește la biografie: cele cinci cuvântări împotriva anomeilor sunt lucrarea apologetică de la care se învață cum se folosește apofatismul creației și al omului ca argument pentru apofatismul lui Dumnezeu.",
+      "retine": "Ideea de temelie a cuvântărilor împotriva anomeilor e că oamenii sunt pulbere și cenușă (Facerea 18, 27), carne și sânge (Matei 16, 17), iarbă și floare a câmpului (Isaia 40, 6), umbră (I Cronici 29, 15), fum (Psalmi 101, 4) și deșertăciune (Psalmi 38, 5). Iar între lut și olar nu e nicio deosebire de natură, pe când între Dumnezeu și om deosebirea de substanță e atât de mare încât niciun cuvânt nu o poate cuprinde spre a-i socoti măsura.",
+      "ob": [
+       "să dai viața și opera Sfântului Ioan Gură de Aur",
+       "să arăți ce susțineau anomeii și împotriva cui s-au ridicat Părinții",
+       "să arăți cum folosește Sfântul Ioan apofatismul creației și al omului în argumentarea apofatismului lui Dumnezeu",
+       "să arăți ce rol are credința în cunoașterea lui Dumnezeu, după el"
+      ],
+      "puncte": [
+       "Viața: s-a născut la Antiohia în jurul anului 354. Mama sa, Antusa, era creștină, iar tatăl său, Secundus, care avea o înaltă demnitate militară, a murit curând după nașterea lui.",
+       "Formarea: după o copilărie în care a fost crescut de mama sa, rămasă văduvă la douăzeci de ani, Ioan a avut o aleasă instruire clasică de la retorul Libaniu. A fost botezat târziu, în jurul anului 372, de Meletie, episcopul Antiohiei, și s-a împrietenit cu Teodor, viitorul episcop de Mopsuestia.",
+       "Monahismul: a intrat în monahism după moartea mamei sale, trăind câțiva ani o viață retrasă și aspră, ceea ce i-a atins sănătatea.",
+       "Preoția și faima: a fost făcut preot de episcopul Flavian în 386 și a început să predice în bisericile din Antiohia. Mai multe predici, cu puternice accente critice la adresa autorităților imperiale, i-au adus faimă. A dezvoltat multe cuvinte apologetice la adresa anomeilor și ample comentarii la cărți biblice ale Vechiului și Noului Testament.",
+       "Patriarhatul: în 397 a fost ales patriarh al Constantinopolului. A urmat o slujire cu numeroase tulburări de ordin politic. Mai multe măsuri cu caracter moral și administrativ, precum și unele cuvântări cu aspre critici la adresa luxului autorităților din Constantinopol, i-au făcut pe mulți potrivnici.",
+       "Sfârșitul: începând cu anul 404 a trăit o perioadă grea, de exil, și a murit la Comana, în Pont, la 14 septembrie 407, rostind: Slavă lui Dumnezeu pentru toate.",
+       "Opera, cum o judecă manualul: cu greu s-ar putea găsi în tradiția patristică un scriitor capabil să-l întreacă prin opera lui.",
+       "Lucrările exegetice: de mare întindere, deopotrivă pentru texte ale Vechiului Testament, cum sunt cele la Facerea, Psalmi și Isaia, și ale Noului Testament, la Evanghelia Sfântului Matei, a Sfântului Ioan, la Faptele Apostolilor și la Epistolele Sfântului Pavel.",
+       "Celelalte: ample lucrări apologetice și dogmatico-polemice, cum sunt cele contra anomeilor și contra iudeilor; multe lucrări ascetice și educativ-morale, cum e celebrul tratat Despre preoție; și o bogată corespondență. Opera cuprinde optsprezece volume, de la 47 la 64, în ediția Migne.",
+       "Cât de departe merge: scrierile lui ating mai toate aspectele dogmatice însemnate, ale vieții morale și pastorale, ajungând până la comentarea practicilor vieții de fiecare zi; urmăresc tâlcuirea cărților Vechiului Testament celor mai folosite în Biserică; laudă personalitatea multor personaje biblice, a sfinților și a contemporanilor săi de seamă; se opresc asupra învățăturilor de temelie ale Bisericii și apără ortodoxia creștină de asaltul ereziilor, foarte numeroase în epocă.",
+       "Cine erau anomeii: un grup eretic ce mărturisea o variantă ariană a doctrinei, după care Dumnezeu-Fiul nu era de aceeași ființă cu Tatăl. Desprinderea din trunchiul arian a avut loc în condițiile prigoanei împotriva arienilor din vremea lui Teodosie.",
+       "Reprezentantul lor și cine s-a ridicat împotrivă: secta l-a avut ca reprezentant mai însemnat pe Eunomiu din Cizic, împotriva căruia s-au ridicat mulți teologi ai timpului, adică Sfântul Vasile cel Mare, Sfântul Grigorie de Nyssa, Didim din Alexandria, Apolinarie din Laodiceea și Teodor de Mopsuestia.",
+       "Ce adăugau la arianism: ideea că subordonarea Fiului față de Tatăl se arată chiar la nivelul esenței. Faptul de a fi nenăscut, acordat Tatălui prin mijlocirea aristotelismului, nu putea fi acordat și Fiului, ceea ce ar fi adus deosebiri de esență între Dumnezeu-Tatăl și Dumnezeu-Fiul. Altfel spus, nu puteau împărtăși aceeași ființă.",
+       "Cum sunt împărțite cele cinci cuvântări: primele două nu se opresc la implicațiile doctrinare ale teoriei anomeilor, ci tratează mai degrabă atitudinea duhovnicească ce trebuie luată față de un Dumnezeu aflat dincolo de putința omului de a-L cuprinde cu mintea. Următoarele trei folosesc un suport doctrinar mai apăsat, pe lângă strategiile oratorice și înălțimea discursului.",
+       "Pilda lui Avraam: patriarhul care vorbea cu Dumnezeu spune despre sine, iar eu sunt pulbere și cenușă. Libertatea de a-I vorbi lui Dumnezeu nu i-a stârnit orgoliul, ba dimpotrivă, deținerea acestei libertăți îl face să păstreze măsura.",
+       "Argumentul lutului și al olarului, din Iov 4, 19: nu iau în seamă pe cei ce locuiesc în case de lut, din același lut din care noi înșine ne tragem obârșia. Dacă omul se arată mai bun și mai frumos decât lutul, deosebirea nu vine dintr-o deosebire de natură, ci din înțelepciunea meșteșugarului, fiindcă altminteri nu te deosebești cu nimic față de lut.",
+       "Unde duce argumentul: pe când între lut și olar nu e nicio deosebire, între Dumnezeu și om deosebirea de substanță e atât de mare încât niciun cuvânt nu o poate cuprinde spre a-i socoti măsura.",
+       "Apofatismul creației, întâiul pas: cunoașterea substanței din care e făcută lumea nu e cu putință. Splendoarea cerului e vădită, nu însă și substanța lui.",
+       "Textul care o spune: vezi acest cer? Știm că poartă chipul unei bolți, dar chiar și acest lucru nu îl învățăm pornind de la raționamentele noastre, ci din dumnezeiasca Scriptură. Mai știm și că înconjoară întreg Pământul, fiindcă am auzit acest lucru tot acolo. În schimb, ne e necunoscut care e substanța cerului. Dacă se găsește vreunul care și-ar susține cu vehemență ideile și ar fi gata de ceartă, să spună care e esența cerului: e cumva gheață solidificată, e cumva nor comasat, e un aer mai dens? Nimeni nu ar fi în stare să afirme cu precizie.",
+       "Cum comentează manualul acest loc: afirmația se regăsește în discursul fizicienilor și cosmologilor secolului al XX-lea într-un chip vădit. Desigur, știința a răspuns la o parte dintre necunoscutele privind materia cosmică, dispusă în spațiu, însă rămâne în multe privințe departe de a lămuri natura spațiului și suportul lui de pe urmă.",
+       "Argumentul cunoașterii în parte: Sfântul Ioan folosește cuvintele Sfântului Pavel, cunoaștem în parte, dar precizează că asta nu înseamnă cunoașterea unei părți, ci a unei părți neînsemnate dintr-o anume parte.",
+       "De ce Sfântul Pavel a ales pruncul, și nu copilul, în I Corinteni 13, 11: ca să sublinieze distanța foarte mare dintre cunoașterea în parte pe care o putem avea în lume și cea desăvârșită din Împărăția lui Dumnezeu. Un prunc vede, aude și exprimă multe, însă nu vede, nu aude, nici nu exprimă limpede vreun lucru; el gândește, însă nu în chip logic.",
+       "Cum își aplică lui însuși acest lucru: așa și eu știu multe, știu că Dumnezeu e peste tot și că e în întregime peste tot, dar nu știu cum; că e fără de început și nevăzut, dar nu știu cum. Căci rațiunea refuză să priceapă cum se poate ca ceva să fie o substanță fără să aibă ființă nici de la sine, nici de la altul. Știu că L-a născut pe Fiul, dar nu cunosc cum. Știu că Duhul e de la El, dar cum e de la El nu cunosc.",
+       "Apofatismul omului, al doilea pas: nici omul nu se cunoaște pe sine îndeajuns. Ce anume e esența sufletului? Să fie cumva aer, un suflu, un vânt ori un foc? Toate sunt de natură corporală, pe când sufletul e necorporal.",
+       "Argumentul despre felul în care sufletul e în trup: nici măcar nu putem spune care e modalitatea în care se află sufletul în trupul nostru. Să fie oare adevărat că s-ar răspândi prin întreaga masă a corpului? Dar o asemenea afirmație e lipsită de sens, fiindcă e o modalitate de a fi proprie ființelor corporale.",
+       "Dovada: de fiecare dată când se întâmplă să fie amputate mâinile ori picioarele, sufletul rămâne întreg, nu e mutilat cu nimic în urma ciuntirii corpului. Atunci, dacă nu se află în întreg corpul, să se afle în schimb adunat într-o anumită parte? În acest caz urmează cu necesitate ca celelalte părți rămase să fie moarte, fiindcă un lucru neînsuflețit e mort pe de-a-ntregul.",
+       "Convergența pe care manualul o semnalează: și aici se găsește o convergență remarcabilă în afirmațiile științelor recente care au în atenție omul, care constată, pe diferite căi, o anumită transcendență a persoanei omenești în raport cu toate modelele și structurile care încearcă descrierea ei exhaustivă, cu trimitere la G. W. Allport, Structura și dezvoltarea personalității.",
+       "Argumentul ierarhiei puterilor, cu pilda lui Daniel: puterile omenești sunt mai slabe decât cele ale îngerilor. Daniel a făcut un efort ascetic deosebit ca să fie pregătit să primească vedenia unui înger, iar după ce a văzut îngerul a spus că măreția lui s-a prefăcut în stricăciune; nici nu avea puterea să înfrunte acea lumină.",
+       "Cum îl formulează Sfântul Ioan: Daniel, înaintea căruia leii își plecau ochii de teamă, cel care avea puterea ca, având trup omenesc, să înfăptuiască lucruri care depășesc omul, nu poate îndura prezența unuia care e împreună cu el rob al lui Dumnezeu, ba încă își pierde atunci suflarea.",
+       "Că natura divină e ascunsă și îngerilor: serafimii cântă Sfânt, Sfânt, Sfânt (Isaia 6, 3) și își plecă ochii, neavând putere să îndure nici măcar coborârea lui Dumnezeu spre a fi laolaltă cu ei, iar heruvimii rostesc binecuvântată fie slava Domnului în locul unde sălășluiește El (Iezechiel 3, 12).",
+       "Comparația cu cutezanța anomeilor: câtă teamă e acolo sus, și cât orgoliu aici jos? Aceia preamăresc, aceștia caută să iscodească; aceia își acoperă ochii, aceștia pun în discuție putința de a fixa cu nerușinare privirea asupra slavei negrăite.",
+       "Cum se citesc, în această lumină, textele în care profeții spun că L-au văzut pe Dumnezeu: nu că ei au văzut esența divină, ci numai chipul coborârii, și chiar și pe acesta într-un chip mai puțin deslușit decât văd puterile îngerești, fiindcă profeții, în condiția existenței omenești, trup și suflet marcate de finitudine, nu au avut puterea să vadă precum heruvimii.",
+       "Hotarul pe care cele cinci cuvinte îl pun la finalul fiecărei demonstrații: Dumnezeu e incomprehensibil în ființa Sa. Pilda textului adus în sprijin: de mă voi sui la cer, acolo ești, și de mă voi coborî în iad, ești și acolo (Psalmi 138, 8). Cum e cu putință să fie prezent peste tot? Profetul nu o știe; el însă se cutremură, se pierde și e copleșit numai gândindu-se la aceasta.",
+       "Cum judecă rațiunea în cele dumnezeiești: ce poate avea în comun raționamentul omenesc cu cele sfinte? Nimic nu poate fi mai rău, mai puțin potrivit, decât alegerea raționamentelor omenești pentru a judeca și a măsura lucrurile cele dumnezeiești.",
+       "Ce se întâmplă cu cel ce încearcă: cel ce încearcă să privească înspre lumina dumnezeiască, încercând să vadă ceva deslușit prin raționamente omenești, nu numai că va cădea, ci încă și batjocorește harul lui Dumnezeu. Iar judecarea rațională a celor dumnezeiești e socotită nebunie, una care înlocuiește în lume supranaturalul și divinul, punând în locul credinței rațiunea.",
+       "Celălalt drum: în locul abordărilor raționale, omul are credința, capabilă să îl ridice la lucrurile cerului și să îl învrednicească să le contemple. Ceea ce nu poate înțelege înțelepciunea omenească, credința o înțelege și o pune în practică în chip ușor.",
+       "Precizarea care îl ferește de fideism, și care trebuie reținută: Sfântul Ioan nu socotește rațiunea omenească fără relevanță în urcușul omului către Dumnezeu. Ea îi poate sluji omului în cunoașterea celor sensibile ca dovezi ale existenței Lui, însă nu poate depăși, prin puterile ei, teritoriul acesta, nu poate ajunge să vadă lămurit și nici nu-l poate ajuta pe om să înțeleagă Cine e Dumnezeu și cum putem să trăim în comuniune cu El.",
+       "Cum caracterizează credința: ca o privire mai pătrunzătoare, o putere prin care omul își depășește, de fapt, propriile puteri. Ea convinge mai mult pe cineva decât oricare dintre raționamentele omenești, fiind cu mult mai clară decât dovezile ieșite din judecata noastră, și nicio altă gândire ori idee falsă nu o mai poate zgudui vreodată.",
+       "Argumentul cel mai puternic al lui, despre cele mai însemnate adevăruri: dacă Bunul Dumnezeu ne-a acordat ceva mai bun și mai mare decât raționamentul omenesc, atunci cu adevărat aceasta e credința pe care a sădit-o în noi. Nu e cu putință ca cel tare în credință să ceară raționamente omenești, căci iată că cele mai însemnate ale noastre sunt lipsite de raționamente omenești și se sprijină numai pe credință.",
+       "Pilda pe care o dă îndată: nicăieri nu e Dumnezeu, și cu toate acestea El e pretutindeni. Ce poate fi mai nelogic decât aceasta? Dumnezeu nu e în spațiu ori în loc, dar nu e un loc în care să nu fie. Nu S-a făcut El pe Sine și nici nu a început a fi. Ce raționament omenesc primește acestea, dacă nu ar fi credința?",
+       "Argumentul care închide capitolul, de la înviere: prin credință vine cunoștința, și deci nu e cu putință a-L cunoaște pe El fără credință. Prin credință trebuie să cunoaștem puterea învierii Lui din morți, fiindcă altfel, prin ce raționament am putea-o înțelege? Prin niciunul, ci numai prin credință.",
+       "Cum urcă de la înviere la naștere: dar dacă învierea lui Hristos e cunoscută prin credință, atunci cum vom înțelege prin raționamente nașterea lui Dumnezeu Cuvântul, când învierea e un fapt mai mic decât această naștere? Așadar, și nașterea Lui, și învierea numai prin credință pot fi înțelese.",
+       "Și de la cunoaștere la pătimire: din credință vine apoi și împărtășirea de patimile lui Hristos. Dacă n-am fi crezut, n-am fi pătimit; dacă n-am fi crezut că, pătimind împreună cu El, vom și împărăți împreună cu El, n-am fi suferit ceea ce am suferit."
+      ],
+      "extra": [
+       "Paginile din manual: 193–202.",
+       "Structura argumentului, care e tot ce îți trebuie la examen: apofatismul creației, adică nu știm substanța cerului; apofatismul omului, adică nu știm esența sufletului și nici cum e el în trup; ierarhia puterilor, adică nici îngerii, serafimii și heruvimii nu văd ființa; deci cu atât mai mult Dumnezeu e incomprehensibil în ființa Sa. Iar celălalt drum e credința.",
+       "Precizarea care deosebește poziția lui de fideism și care nu trebuie uitată: rațiunea nu e fără relevanță, îi slujește omului în cunoașterea celor sensibile ca dovezi ale existenței lui Dumnezeu, dar nu poate trece dincolo de acest teritoriu."
+      ],
+      "termeni": [
+       [
+        "anomei",
+        "Grup eretic care susținea că Fiul e nu doar subordonat, ci deosebit de Tatăl chiar în esență."
+       ],
+       [
+        "Eunomiu din Cizic",
+        "Reprezentantul cel mai însemnat al anomeilor."
+       ],
+       [
+        "incomprehensibilitate",
+        "Faptul că Dumnezeu nu poate fi cuprins cu mintea în ființa Sa."
+       ],
+       [
+        "apofatismul creației",
+        "Că nici substanța lumii create nu poate fi cunoscută; argument folosit de Sfântul Ioan."
+       ],
+       [
+        "chipul coborârii",
+        "Ce au văzut profeții, nu esența divină."
+       ],
+       [
+        "Libaniu",
+        "Retorul de la care Sfântul Ioan a avut instruirea clasică."
+       ],
+       [
+        "Antusa",
+        "Mama Sfântului Ioan, rămasă văduvă la douăzeci de ani."
+       ],
+       [
+        "Despre preoție",
+        "Tratatul lui cel mai cunoscut dintre lucrările ascetice și educativ-morale."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt viața și opera Sfântului Ioan Gură de Aur?",
+        "Născut la Antiohia în jurul anului 354, din Antusa, creștină, și Secundus, cu înaltă demnitate militară, mort curând după nașterea lui. Instruit de retorul Libaniu, botezat în jurul anului 372 de Meletie, intrat în monahism după moartea mamei sale, făcut preot de Flavian în 386, ales patriarh al Constantinopolului în 397, exilat din 404, mort la Comana în Pont la 14 septembrie 407. Opera: lucrări exegetice la Vechiul și Noul Testament, lucrări apologetice contra anomeilor și contra iudeilor, lucrări ascetice ca Despre preoție, și o bogată corespondență; optsprezece volume în ediția Migne."
+       ],
+       [
+        "Ce susțineau anomeii?",
+        "O variantă ariană, după care Fiul nu e de aceeași ființă cu Tatăl, cu adaosul că subordonarea se arată chiar la nivelul esenței: faptul de a fi nenăscut, acordat Tatălui prin mijlocirea aristotelismului, nu putea fi acordat Fiului. Reprezentantul lor a fost Eunomiu din Cizic, iar împotriva lui s-au ridicat Sfântul Vasile cel Mare, Sfântul Grigorie de Nyssa, Didim din Alexandria, Apolinarie din Laodiceea și Teodor de Mopsuestia."
+       ],
+       [
+        "Cum folosește apofatismul creației și al omului?",
+        "Ca argument pregătitor: dacă nu putem spune care e substanța cerului, deși vedem splendoarea lui, și dacă nu putem spune nici ce e esența sufletului, nici cum se află el în trup, fiindcă la amputarea unui membru sufletul rămâne întreg, atunci cu atât mai mult ființa lui Dumnezeu e necuprinsă. La care adaugă ierarhia puterilor: Daniel nu putea îndura prezența unui înger, iar serafimii și heruvimii își plecă ochii; deci cutezanța anomeilor depășește și pe cea a îngerilor."
+       ],
+       [
+        "Ce rol are credința în cunoașterea lui Dumnezeu?",
+        "E celălalt drum: ceea ce nu poate înțelege înțelepciunea omenească, credința o înțelege și o pune în practică ușor. E o privire mai pătrunzătoare, o putere prin care omul își depășește propriile puteri, mai clară decât dovezile ieșite din judecata noastră. Cele mai însemnate adevăruri, adică nașterea Fiului și învierea, numai prin credință pot fi înțelese, iar din credință vine și împărtășirea de patimile lui Hristos. Dar rațiunea nu e fără rost: slujește în cunoașterea celor sensibile ca dovezi ale existenței lui Dumnezeu."
+       ]
+      ],
+      "test": [
+       [
+        "Sfântul Ioan Gură de Aur a murit la:",
+        [
+         "Antiohia",
+         "Comana, în Pont",
+         "Constantinopol"
+        ],
+        1
+       ],
+       [
+        "Cuvântările împotriva anomeilor sunt în număr de:",
+        [
+         "trei",
+         "cinci",
+         "șapte"
+        ],
+        1
+       ],
+       [
+        "Reprezentantul mai însemnat al anomeilor a fost:",
+        [
+         "Arie",
+         "Eunomiu din Cizic",
+         "Apolinarie"
+        ],
+        1
+       ],
+       [
+        "Argumentul lutului și al olarului e luat din:",
+        [
+         "Iov 4, 19",
+         "Facerea 18, 27",
+         "Psalmi 138, 8"
+        ],
+        0
+       ],
+       [
+        "Profeții au văzut, după Sfântul Ioan:",
+        [
+         "esența divină",
+         "chipul coborârii",
+         "nimic"
+        ],
+        1
+       ],
+       [
+        "Rațiunea, după Sfântul Ioan, îi slujește omului:",
+        [
+         "deloc",
+         "în cunoașterea celor sensibile ca dovezi ale existenței lui Dumnezeu",
+         "în cunoașterea ființei lui Dumnezeu"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "18. Sfântul Ioan Damaschin, apologetul dogmei",
+      "intro": "Sfântul Ioan Damaschin e numit „părintele filosofiei bisericești”, dar manualul precizează îndată: el nu e în sens propriu nici filosof, nici savant, ci doar teolog, însă un teolog cuprinzător, care dovedește interes față de filosofie în scopuri teologice și dogmatice. Silogismele, logica și dialectica de influență aristotelică nu determinau structurile gândirii lui teologice, ci slujeau la buna ei exprimare, la baza rațiunii stând credința.",
+      "retine": "A fost prin excelență apologetul dogmei, așa cum a fost ea trăită și formulată în Biserică. Lucrarea lui de temelie e trilogia alcătuită din Dialectica, Împotriva ereziilor și Expunerea exactă a credinței ortodoxe, cunoscută sub titlul Izvorul cunoștinței. Iar cuvântul care rezumă apologia lui pentru icoane: nu mă închin materiei, ci mă închin Creatorului, Care pentru mine S-a făcut materie, a locuit în materie și prin materie a săvârșit mântuirea mea.",
+      "ob": [
+       "să dai viața și opera Sfântului Ioan Damaschin",
+       "să arăți locul și rolul filosofiei în gândirea lui apologetică",
+       "să arăți atitudinea lui față de datele științifice ale vremii și de astrologie",
+       "să dai argumentele lui împotriva iconoclasmului și viziunea despre materie"
+      ],
+      "puncte": [
+       "Viața: Sfântul Ioan Damaschin, circa 675–749, s-a născut într-o familie nobilă, în Damasc, capitala Siriei, intrată în secolul al VII-lea sub stăpânire arabă.",
+       "Formarea: l-a avut ca profesor pe călugărul Cosma cel Bătrân, de la care a învățat aritmetica, geometria, astronomia, apoi teologia și filosofia. A luat slujba tatălui său, de consilier al califilor arabi care conduceau Damascul.",
+       "Retragerea și lupta: înainte de 736 s-a retras la mănăstirea Sfântul Sava din Palestina, fiind hirotonit preot. După 726, când Leon Isaurul a publicat edictul împotriva sfintelor icoane, a apărat cultul icoanelor scriind trei tratate împotriva iconoclaștilor.",
+       "Cine a fost: teolog, imnograf, luptător împotriva iconomahilor, erezie care pune sub semnul îndoielii însuși evenimentul Întrupării Logosului în istorie, bun cunoscător al filosofiei antice.",
+       "Ce a făcut cu Tradiția: a asimilat și a sistematizat în chip original și creator întreaga Tradiție dogmatică a Răsăritului creștin, în strânsă legătură cu gândirea filosofică specifică culturii elenistice.",
+       "Trilogia: Dialectica, Împotriva ereziilor, Expunerea exactă a credinței ortodoxe, cunoscută sub titlul de Izvorul cunoștinței. Alte lucrări: Trei tratate contra celor ce luptă împotriva sfintelor icoane, legate de Dialogurile împotriva maniheilor.",
+       "Împotriva cui luptă în acele lucrări: împotriva celor care luptau împotriva cultului icoanelor și a celor care susțineau că răul e constitutiv creației, generând astfel nu numai un conflict teologic, ci și unul cultural-social.",
+       "Ce fel de apologet a fost: prin excelență apologetul dogmei, așa cum a fost ea trăită și formulată în Biserică. Din perspectiva dogmei a sistematizat întreaga lui gândire, care cuprinde referințe masive nu doar la parcursul dogmei în gândirea patristică, ci și la filosofia antică asumată selectiv de Părinți.",
+       "Locul filosofiei: terminologia filosofică ocupă un loc deosebit în gândirea lui, dar e folosită ca să argumenteze și să exprime dogma. Gândirea lui apologetică se exprimă înăuntrul gândirii dogmatice a Bisericii, cu deschidere spre valorile filosofiei antice sub forma cărora era transmis și propovăduit adevărul revelației Logosului în istorie.",
+       "Precizarea care contează, și care îl deosebește de scolastică: silogismele, logica și dialectica filosofică de influență aristotelică nu determinau structurile gândirii lui teologice, ci slujeau la buna ei exprimare, la baza rațiunii stând credința, iar Dumnezeu fiind înțeles prin credință, nu prin simpla reflecție rațională.",
+       "Cui era adresată demonstrația rațională: nu lipsește din gândirea lui, și e adresată mai ales celor care nu credeau în adevărul Scripturilor. Rațiunea are un rol bine hotărnicit, nu doar în coerența exprimării dogmei, ci și în raport cu argumentele în favoarea ei.",
+       "Raportul firesc dintre teologie și știință în vremea lui: Sfântul Ioan dă nenumărate informații științifice, fără să aibă conștiința definitivului lor sau a vreunei contraziceri cu datele credinței, privind amănuntele creației și părțile ei, subliniind însă de fiecare dată prezența și lucrarea lui Dumnezeu în creație.",
+       "Despre ce vorbește: lumină, foc, luminători, adică soare, lună, stele, planete, aer, vânturi, ape, mări, pământ, animale, dezvoltând o teologie a creației întregi, văzute și nevăzute, fără să ocolească datele științifice din vremea sa.",
+       "Metoda: pornește de la textul biblic privind datele creației, apoi le supune unor tâlcuiri științifice specifice acelor vremuri, iar în privința datelor științifice prezintă părerea unor învățați.",
+       "Concluzia la care ajunge: universul se conduce după legi fixe pe care Creatorul le-a așezat. Teologia nu intră astfel în vreo întrecere cu datele științifice privind cosmosul, ci se folosește de ele în chip inspirat.",
+       "De ce combate astrologia: pentru că suprimă libertatea omului, supunându-l nu lui Dumnezeu, Care e libertatea absolută și sensul libertății omului, ci puterilor cosmice.",
+       "Textul lui împotriva astrologiei: elinii spun că prin răsăritul, apusul și prin conjuncția acestor stele, a soarelui și a lunii, se conduc destinele noastre; cu aceasta se ocupă astrologia. Dar noi susținem că ele sunt semne de ploaie, de secetă, de frig, de căldură, de umezeală, de uscăciune, de vânturi și de altele asemenea, dar nici într-un caz semne ale faptelor noastre, căci noi am fost făcuți liberi de creator și suntem stăpânii faptelor noastre.",
+       "Argumentul care închide: dacă facem toate din cauza mișcării stelelor, facem cu necesitate ceea ce facem; iar ceea ce se face cu necesitate nu e nici virtute, nici viciu.",
+       "Cele două confuzii pe care le depășește: confuzia dintre lumea inteligibilă și lumea sensibilă, și confuzia dintre lumea inteligibilă și Creatorul necreat și veșnic, confuzie specifică ereziilor gnostice și maniheiste din primele secole creștine.",
+       "Deosebirea de temelie pe care o afirmă: între ființa lui Dumnezeu, neîmpărtășibilă, și energiile Sale, prin care creația participă la dimensiunea de viață a Sfintei Treimi. Pe toate le umple și nu e cuprins de nimic; Dumnezeu străbate prin toate fără să Se amestece și împărtășește tuturor energia Lui, fiind în întregime în toate și în întregime mai presus de toate.",
+       "Cum a început lupta pentru icoane: când Leon Isaurul, 717–740, a publicat edictul împotriva cultului icoanelor în 726, patriarhul Ioan al V-lea al Ierusalimului a cerut ajutorul Sfântului Ioan Damaschin.",
+       "Cum sunt rânduite cele trei tratate: întâiul a fost scris ca răspuns la edictul lui Leon Isaurul; al doilea, pentru credincioșii care nu înțeleseseră primul; iar al treilea, după un timp, în care sistematizează ideile din primele două.",
+       "Ce se vede în aceasta: o reacție apologetică repede, într-o formă care trimite la pozițiile formulate în Tradiția Bisericii, aplicând metoda rațional-duhovnicească.",
+       "Cum folosește deosebirea creat-necreat și ființă-energii: le aplică și la învățătura despre sfintele moaște, despre cinstirea sfinților și a sfintelor icoane, teme care au adânci implicații cosmologice și soteriologice.",
+       "Ce evită prin aceasta: confuzia dintre creatură și Creator, pe de o parte, și separația dintre adorare și închinare, pe de alta, fiindcă Sfânta Scriptură unește totdeauna adorarea cu închinarea.",
+       "Temeiul hristologic al cinstirii icoanelor: când Cel fără de corp, fără de formă, fără de greutate și calitate, fără de mărime din pricina superiorității firii Lui, Cel care există în chipul lui Dumnezeu, a luat chip de rob prin această apropiere de cantitate și calitate și a îmbrăcat chipul corpului, atunci zugrăvește-L în icoane și așază spre contemplare pe Acela care a primit să fie văzut.",
+       "Ce evită viziunea lui despre materie: nu doar concepția maniheistă după care materia ar fi rea și necinstită, care aduce ideea că Dumnezeu e autorul celor rele, ci și urmările unui spiritualism acosmic, care ar fi avut o înrâurire capitală asupra realismului Întrupării și al soteriologiei.",
+       "Cuvântul care rezumă totul: nu mă închin materiei, ci mă închin Creatorului, Care pentru mine S-a făcut materie, a locuit în materie și prin materie a săvârșit mântuirea mea. Cuvântul trup S-a făcut și a locuit printre noi. E limpede însă tuturor că trupul e materie și zidire. Cinstesc, venerez și mă închin materiei prin care s-a făcut mântuirea mea; o cinstesc nu ca pe Dumnezeu, ci ca fiind plină de lucrare dumnezeiască și de har.",
+       "Ce urmează din aceasta: împotriva concepției platonice și maniheiste, materia e bună, fiind opera lui Dumnezeu, mediul în care și prin care s-a împlinit mântuirea noastră. Aici se vede, din perspectivă hristologică, legătura strânsă dintre cosmologie, antropologie și soteriologie.",
+       "Urcușul pe care îl face: de la materia înduhovnicită și transfigurată a trupului lui Iisus Hristos trece la materia în sens larg, așa cum e ea în lumea creată, care, datorită îndumnezeirii firii omenești în Hristos, poate fi și ea transfigurată.",
+       "Formula care încheie: Duhul nu e exterior materiei, ci interior ei, materia devenind astfel loc în care se împlinește mântuirea. În felul acesta dualismul antic dintre spirit și materie, dintre inteligibil și sensibil, e depășit.",
+       "Cine merge pe aceeași linie: Sfântul Teodor Studitul, care, ca și Sfântul Ioan Damaschin, are ca precursori pe Sfântul Maxim Mărturisitorul și pe alți Părinți.",
+       "Ce reafirmă apologia lui pentru icoane: viziunea Bisericii asupra materiei și cosmosului, delimitându-se prin aceasta de filosofia greacă; putința materiei și a trupului omenesc de a fi transfigurate; și realitatea și implicațiile soteriologice ale Întrupării și Învierii, precum și realitatea teandrică a Persoanei lui Iisus Hristos.",
+       "Ce se vede în icoană: firea transfigurată, ca imagine a veacului viitor. În icoană contemplăm și simțim ca prezență misterul eshatologic al întregii creații, om și cosmos, mister pe care se întemeiază și spre care tind toate cele create.",
+       "Cum îl judecă manualul: perspectiva sistematică, argumentativă și precisă în care își expune ideile face din el unul dintre cei mai redutabili apologeți ai creștinismului răsăritean, calitate pusă în valoare de atitudinea lui fermă împotriva iconoclasmului.",
+       "Precizarea despre titlul de părinte al filosofiei bisericești, pe temeiul lui Basile Tatakis: deși e socotit astfel, el nu e în sens propriu nici filosof, nici savant, ci doar teolog, dar un teolog cuprinzător, care dovedește interes față de filosofie în scopuri teologice și dogmatice, și care duce mai departe gândirea precursorilor săi, Leonțiu de Bizanț, Sfântul Maxim Mărturisitorul și Sfântul Anastasie Sinaitul.",
+       "Concluzia: opera lui e un model deosebit de construcție dogmatic-apologetică dezvoltată înăuntrul Tradiției și exprimată într-un chip sintetic și, totodată, original."
+      ],
+      "extra": [
+       "Paginile din manual: 204–209.",
+       "Două întrebări de la finalul capitolului se referă la el: locul și rolul filosofiei în gândirea lui apologetică, și atitudinea lui față de iconoclasm. Pentru prima, cheia e formularea că silogismele nu determinau structurile gândirii teologice, ci slujeau la buna ei exprimare, la baza rațiunii stând credința.",
+       "Pentru apologia icoanelor, cele trei lucruri de dat: temeiul hristologic al Întrupării; deosebirea dintre ființă și energii, respectiv dintre creat și necreat, care evită confuzia dintre creatură și Creator; și afirmarea bunătății materiei, împotriva maniheismului, cu cuvântul că nu ne închinăm materiei, ci Creatorului Care prin materie a săvârșit mântuirea."
+      ],
+      "termeni": [
+       [
+        "Izvorul cunoștinței",
+        "Trilogia: Dialectica, Împotriva ereziilor, Expunerea exactă a credinței ortodoxe."
+       ],
+       [
+        "iconomahi",
+        "Luptătorii împotriva icoanelor; erezia care pune sub îndoială Întruparea."
+       ],
+       [
+        "Cosma cel Bătrân",
+        "Călugărul care l-a învățat aritmetica, geometria, astronomia, teologia și filosofia."
+       ],
+       [
+        "energii necreate",
+        "Lucrările prin care creația participă la viața Treimii, deosebite de ființa neîmpărtășibilă."
+       ],
+       [
+        "spiritualism acosmic",
+        "Poziția care ar fi atins realismul Întrupării, respinsă alături de maniheism."
+       ],
+       [
+        "teandric",
+        "Divino-omenesc; despre Persoana lui Iisus Hristos."
+       ],
+       [
+        "adorare și închinare",
+        "Unite totdeauna în Scriptură; separația lor e o greșeală."
+       ],
+       [
+        "Leonțiu de Bizanț",
+        "Unul dintre precursorii lui, alături de Sfântul Maxim și Sfântul Anastasie Sinaitul."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt viața și opera Sfântului Ioan Damaschin?",
+        "Născut în jur de 675 într-o familie nobilă din Damasc, aflat sub stăpânire arabă, învățat de călugărul Cosma cel Bătrân, consilier al califilor, retras înainte de 736 la mănăstirea Sfântul Sava și hirotonit preot, mort în jur de 749. Opera: trilogia Izvorul cunoștinței, adică Dialectica, Împotriva ereziilor și Expunerea exactă a credinței ortodoxe; Trei tratate contra iconoclaștilor; Dialogurile împotriva maniheilor; omilii și imne intrate în cultul Bisericii."
+       ],
+       [
+        "Care sunt locul și rolul filosofiei în gândirea lui apologetică?",
+        "Terminologia filosofică ocupă un loc deosebit, dar e folosită ca să argumenteze și să exprime dogma. Silogismele, logica și dialectica de influență aristotelică nu determinau structurile gândirii lui teologice, ci slujeau la buna ei exprimare, la baza rațiunii stând credința, iar Dumnezeu fiind înțeles prin credință, nu prin simpla reflecție rațională. Demonstrația rațională e adresată mai ales celor care nu credeau în adevărul Scripturilor."
+       ],
+       [
+        "Cum stă față de datele științifice și de astrologie?",
+        "Dă nenumărate informații științifice despre lumină, foc, luminători, planete, aer, vânturi, ape, mări, pământ și animale, fără să aibă conștiința definitivului lor și fără să vadă vreo contrazicere cu credința, și conchide că universul se conduce după legi fixe pe care Creatorul le-a așezat. Combate astrologia fiindcă suprimă libertatea omului, supunându-l puterilor cosmice: ceea ce se face cu necesitate nu e nici virtute, nici viciu."
+       ],
+       [
+        "Ce argumente dă împotriva iconoclasmului?",
+        "Temeiul hristologic: Cel fără de formă a luat chip de rob și a îmbrăcat chipul corpului, deci zugrăvește-L în icoane. Deosebirea dintre creat și necreat și dintre ființă și energii, care evită confuzia dintre creatură și Creator și separația dintre adorare și închinare. Și afirmarea bunătății materiei: nu mă închin materiei, ci Creatorului Care pentru mine S-a făcut materie și prin materie a săvârșit mântuirea mea; o cinstesc nu ca pe Dumnezeu, ci ca fiind plină de lucrare dumnezeiască și de har."
+       ]
+      ],
+      "test": [
+       [
+        "Trilogia Sfântului Ioan Damaschin se numește:",
+        [
+         "Ambigua",
+         "Izvorul cunoștinței",
+         "Triadele"
+        ],
+        1
+       ],
+       [
+        "Edictul împotriva icoanelor a fost publicat în 726 de:",
+        [
+         "Constans II",
+         "Leon Isaurul",
+         "Teodosie"
+        ],
+        1
+       ],
+       [
+        "Silogismele filosofice, în gândirea lui:",
+        [
+         "determinau structurile teologiei",
+         "slujeau la buna exprimare a dogmei",
+         "erau respinse cu totul"
+        ],
+        1
+       ],
+       [
+        "Astrologia e combătută fiindcă:",
+        [
+         "e neștiințifică",
+         "suprimă libertatea omului",
+         "vine de la elini"
+        ],
+        1
+       ],
+       [
+        "Materia este, după el:",
+        [
+         "rea și necinstită",
+         "bună, opera lui Dumnezeu, mediul mântuirii",
+         "indiferentă"
+        ],
+        1
+       ],
+       [
+        "Titlul de „părinte al filosofiei bisericești” este, după manual:",
+        [
+         "propriu, căci e filosof",
+         "nepropriu, căci e doar teolog, dar cuprinzător",
+         "greșit cu totul"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "19. Sfântul Maxim Mărturisitorul: rațiunile creației și omul ca inel de legătură",
+      "intro": "Aristotel, în Categorii, propune zece categorii ca să desprindă o stratificare a realității: substanță, calitate, cantitate, relație, loc, timp, poziție, posesie, acțiune și pasivitate. Sfântul Maxim face o clasificare asemănătoare, dar cu cinci rațiuni generale: ființa, mișcarea, deosebirea, unirea și poziția. Deosebirea nu e de număr, ci de rost: la Sfântul Maxim, aceste rațiuni fac cu putință, prin contemplare naturală, o anumită cunoaștere despre Dumnezeu și despre raporturile Lui cu lumea și cu omul.",
+      "retine": "Cele cinci rațiuni generale ale creației: ființa, grecescul ousia; mișcarea, kinesis; deosebirea, diaphora; unirea, krasis; și poziția, stasis. Ființa, mișcarea și deosebirea dau o cunoaștere a lui Dumnezeu în relația Lui cu creația, ca Ziditor, Proniator și Judecător, în vreme ce unirea și poziția dau o cunoaștere despre om în viața lui virtuoasă și în relație cu Dumnezeu.",
+      "ob": [
+       "să dai viața și opera Sfântului Maxim Mărturisitorul",
+       "să numeri cele cinci rațiuni generale și corespondența lor cu categoriile aristotelice",
+       "să arăți ce înseamnă că omul e inel de legătură și laborator al creației",
+       "să explici dimensiunea euharistică a creației, cu tâlcuirea vedeniei Sfântului Petru"
+      ],
+      "puncte": [
+       "Viața: Sfântul Maxim, circa 580–662, s-a născut la Constantinopol dintr-o familie de nobili creștini, a primit o educație aleasă și a devenit secretar al împăratului Heraclie.",
+       "Monahismul și disputele: a intrat în monahism, într-o mănăstire de la Chrysopolis-Scutari, și a luat parte la mai multe dispute cu monoteliștii. A petrecut câțiva ani și la Roma, determinându-l pe papa Martin I să osândească monotelismul în Sinodul de la Lateran, în 649.",
+       "Procesul și exilul: a fost arestat din porunca lui Constans al II-lea, împreună cu Anastasie, ucenicul său, și adus la Constantinopol în 653. În urma procesului, Maxim a fost exilat la Bizya, în Tracia, iar Anastasie la Perberis, la marginea imperiului.",
+       "Sfârșitul: a fost judecat din nou la Constantinopol, unde i s-a tăiat limba și mâna dreaptă, și a fost trimis iar în exil, la Lazika, pe țărmul Mării Negre, unde a murit în suferințe grele, la 82 de ani.",
+       "Opera, pe genuri: a scris în numeroase genuri, adică exegetică, dogmatică, mistică, liturgică, moral-ascetică, atingând o gamă largă de teme hristologice, soteriologice și cosmologice, și preocupându-se de aspecte apologetice privind mai ales ereziile monofizită și monotelită.",
+       "Cum e judecat: s-a dovedit a fi, fără îndoială, figura dominantă a secolului al VII-lea, bucurându-se de o largă recunoaștere în teologia de astăzi.",
+       "Judecata lui Claudio Moreschini, din Istoria filosofiei patristice: a avut extraordinara capacitate de a îmbina exigențele metafizice cu efortul de definire a dogmei credinței, îndeosebi în ceea ce privește natura lui Hristos; de a trece prin experiențele monahale pe care le-a adâncit și limpezit în gândirea sa; de a se sluji din plin, până la atingerea erudiției, de contribuțiile predecesorilor săi, pentru ca la sfârșit să propună o concepție nouă în care converg și se întâlnesc toate lumile culturale și religioase ale epocii anterioare lui.",
+       "Judecata lui Hans Urs von Balthasar, din Die Kosmische Liturgie: viziunea lumii pe care ne-a lăsat-o Maxim Mărturisitorul în scrierile sale e culmea și bilanțul cugetării grecești, atât a celei teologice și mistice, cât și a celei filosofice.",
+       "Cum caracterizează Părintele Stăniloae opera: o sinteză grandioasă și personală a marilor curente filosofice ale Antichității și a principalelor idei patristice, așezate toate în lumina unei teologii autentice, cu valențe hristocentrice, antropologice și cosmologice remarcabile.",
+       "Felurimea scrierilor: replici temeinice, profund creștine și bogat filosofice, la unele aspecte problematice grave din opera lui Origen și Evagrie; tâlcuiri la unele locuri din scrierile Sfinților Pseudo-Dionisie Areopagitul și Grigorie de Nyssa; tratate polemice împotriva monoteliților; comentarii și lămuriri la pasaje din Sfântul Grigorie de Nazianz; învățături despre îndumnezeire întemeiate pe soteriologia Sfântului Chiril al Alexandriei și pe hristologia calcedoniană.",
+       "Ce simte Părintele Stăniloae, cel care l-a tradus întâi în spațiul românesc, înaintea unei prezentări sistematice: stârnește un sentiment aproape paralizant; e sentimentul pe care îl trezește un masiv alpin la gândul de a-l îmbrățișa.",
+       "Un amănunt de stil: toate acestea au fost exprimate într-o manieră care a ocolit adesea caracterul savant al limbii îngăduite de dialectul atic, lucru pe care patriarhul Fotie i l-a reproșat, spunând, după ce i-a analizat discursul ascetic, că nu preferă totdeauna dialectul atic.",
+       "Ce a pecetluit opera: martiriul său, care a desăvârșit această operă matură.",
+       "Ce au devenit elementele teologiei lui: un excelent cadru filosofic și teologic și un fond terminologic inspirat pentru întreaga gândire și spiritualitate bizantină, asigurând, alături de lucrările capadocienilor și de opera Sfântului Ioan Damaschin, un cadru autoritativ de referință pentru cele mai multe dintre controversele doctrinare din Răsăritul creștin în Evul Mediu.",
+       "Contribuțiile de pomenit: hristologia inspirată, care afirmă cele două voințe ale lui Hristos; antropologia și cosmologia hristocentrice; o gnoseologie adânc structurată de experiența ascetică și mistică; o eclesiologie mistagogică.",
+       "Cele zece categorii ale lui Aristotel, din Categorii, pentru care și-a ales ca punct de plecare tiparele în care ne exprimăm cu privire la lume: substanță, calitate, cantitate, relație, loc, timp, poziție, posesie, acțiune și pasivitate.",
+       "Cele cinci rațiuni generale ale Sfântului Maxim: ființa, în grecește ousia; mișcarea, kinesis; deosebirea, diaphora; unirea, adică combinarea, sinteza, amestecarea, krasis; și poziția, adică stabilitatea, stasis.",
+       "Corespondența pe care o face Părintele Stăniloae: identice sunt substanța, poziția și, cu un nume deosebit, mișcarea, care la Aristotel e acțiunea. Relația a devenit la Sfântul Maxim sinteză. Deosebirea, care e proprie Sfântului Maxim, e la Aristotel expresia generală a deosebirilor categoriilor.",
+       "Restul corespondenței: locul e implicat la Sfântul Maxim în poziție; timpul, în mișcare; cantitatea, în ființă; calitatea, în deosebire; posesia, în relație.",
+       "Ce face ousia: e ființa creației, toate celelalte categorii fiind predicate ale ei. Totalitatea lucrurilor care există e, după Sfântul Maxim, învățătoarea teologiei, pentru că, pornind de la lucruri, omul ajunge să constate existența unei cauze.",
+       "Cum urcă argumentul: căutând cauza a tot ce există, ajungem la cauza tuturor, la ființa-cauză a tot ce există. Altfel spus, însăși cauza tuturor e arătată, în chip indirect, în toate cele ce există, pentru că lucrurile nasc întrebări privind cauzele lor, orientând gândurile către un Cauzator.",
+       "Ce e deosebirea, diafora: se referă la deosebirile dintre naturile și formele din cuprinsul substanței creației, care asigură felurimea. Și e pusă în legătură cu Dumnezeu.",
+       "Textul care o pune: propriu-zis e una și aceeași Rațiune, care prin infinitatea și transcendența ei e în sine și pentru sine negrăită și necuprinsă, fiind dincolo de toată creațiunea și de deosebirea și varietatea ce există și se cugetă în ea, arătându-se și multiplicându-se din bunătate în toate câte sunt din ea, pe măsura fiecăreia, și recapitulând toate în sine.",
+       "Cum vede lucrarea omului cu cele sensibile și inteligibile: drept căi de dezvoltare a virtuților, prin care se arată că omul a primit o putere creatoare de unire cu Dumnezeu, făcând creația, impregnată de virtuțile lui, demnă de Dumnezeu, Cel Atotbun.",
+       "Ce e stabilitatea, stasis: rămânerea părților și puterilor create în albia lucrării lor, pentru binele comun, care cheamă și pe cei ce le cugetă la cultivarea virtuților. E numită învățătoarea moralității voluntare, care trebuie să stea fermă pe lângă ceea ce a hotărât bine împotriva a ceea ce se opune persistenței în el, neprimind să fie abătută de la baza rațională de cele ce-i vin în cale.",
+       "Ce e mișcarea, kinesis: atributul care dă elementelor substanței potența asocierii în combinații noi.",
+       "Cum era privită mișcarea în filosofia antică greacă: deși era un aspect foarte însemnat în înțelegerea naturii, Aristotel scria în Fizica că trebuie să înțelegem mișcarea pentru a înțelege natura, ea era asociată cu nedesăvârșirea, cu stricăciunea.",
+       "Ce schimbă teologia: prin Sfântul Atanasie cel Mare, teologia arată că mișcarea existentă în lume are un scop bun.",
+       "Ce adaugă Sfântul Maxim: Însuși Fiul lui Dumnezeu S-a făcut om, adică subiectul rațiunii, al gândirii și al mișcării, ca să-l pună pe om și lumea întreagă într-un total acord cu rațiunea și cu mișcarea Sa divină plină de iubire, recentrând mișcarea oamenilor prin lume și readucând-o pe făgașul ei, spre Dumnezeu.",
+       "La ce slujesc, în ansamblu, cele cinci rațiuni: îl călăuzesc pe om către cunoașterea lui Dumnezeu, pentru a-l încredința că El e Creatorul, Proniatorul și Judecătorul lumii; și totodată îl orientează spre lucrarea de dobândire a virtuților.",
+       "Împărțirea lor, după Lars Thunberg: ființa, mișcarea și deosebirea dau o anumită cunoaștere a lui Dumnezeu în relația Lui cu creația, ca Ziditor, Proniator și Judecător, în vreme ce unirea și poziția dau o cunoaștere despre om în viața lui virtuoasă și în relație cu Dumnezeu.",
+       "Cum privesc sfinții lumea: cuprinzând-o pe de-a-ntregul, nelăsând nimic în afara ei ca fiind lipsit de însemnătate în urcușul omului spre Dumnezeu. Privind toată creațiunea în stabilitatea ei, au concentrat cele cinci moduri arătate ale contemplației în trei, cunoscând că creațiunea, constând din cer, pământ și cele din mijloc, e prin rațiunea ei învățătoarea filosofiei morale, naturale și teologice.",
+       "Chipul care încheie: întreaga creație e văzută ca o carte, în care literele și silabele sunt corpuri alcătuite prin combinarea multor calități, toate fiind expresia unui unic Cuvânt prezent în toate.",
+       "Locul omului: om, chip al Logosului, ocupă un loc cu totul excepțional printre celelalte creaturi, având ca scop al întregii vieți dobândirea asemănării cu Dumnezeu.",
+       "Ce are de făcut: înzestrat cu trup material și suflet duhovnicesc, cu simțuri destinate lumii sensibile și cu minte înțelegătoare, trebuie să lucreze la unirea întregii creații cu Dumnezeu.",
+       "Cele cinci uniri pe care trebuie să le împlinească: între creat și necreat; între inteligibil și sensibil, în lumea lucrurilor create; între cer și pământ, pe pământ; între paradis și lumea oamenilor, în omenire; și între bărbat și femeie, între masculin și feminin.",
+       "Cele două numiri: omul avea rolul de verigă, de inel de legătură, în grecește syndesmos, și de laborator, ergasterion, care leagă și ține toate într-un ansamblu și e în chip natural intermediarul între extremitățile tuturor diviziunilor, tocmai pentru că avea capacitatea de a uni și calitățile părților lumii.",
+       "Argumentul luat din cronologia creației: faptul că era destinat să aibă aceste roluri se vede și din aceea că, între toate creaturile, omul e ultimul, ca un fel de legătură naturală între toate, fiindcă creșterea și împlinirea lui, care se realizează prin această unificare a tuturor, se împlinește în Dumnezeu, în Care nu există diviziune.",
+       "Ce a zădărnicit menirea: păcatul. Deodată cu armonia creației și unitatea ei, căderea lui Adam a atins și propriile lui puteri. Teologia afirmă că această menire e împlinită de Hristos, Cuvântul lui Dumnezeu Întrupat, Care restaurează puterile duhovnicești ale omului și întreaga creație.",
+       "Ce e în centrul viziunii: Logosul divin, Care dă sens vieții omenești și umple de sensuri, adică de rațiuni, toate lucrurile lumii.",
+       "Ce face Întruparea cu atotprezența lui Dumnezeu, după Părintele Stăniloae: o pune într-o fază dinamică, exercitându-și puterea de atracție asupra noastră, ajutându-ne într-un chip mult mai activ ca înainte la depășirea distanței între noi și El și între noi înșine.",
+       "Creația ca mâncare duhovnicească: privită fără patimă, creația se dezvăluie, la urma urmei, ca fiind mâncare duhovnicească pentru mintea omului.",
+       "Vedenia Sfântului Petru, din Fapte 10, 9–17: Petru s-a suit pe acoperiș să se roage pe la ceasul al șaselea, i s-a făcut foame și a căzut în extaz; a văzut cerul deschis și coborându-se ceva ca o față mare de pânză, legată în patru colțuri, în care erau toate dobitoacele cu patru picioare și târâtoarele pământului și păsările cerului; și glas a fost către el: sculându-te, Petre, junghie și mănâncă.",
+       "Răspunsul și porunca: iar Petru a zis, nicidecum, Doamne, căci niciodată n-am mâncat nimic spurcat și necurat; și iarăși, a doua oară, a fost glas către el: cele ce Dumnezeu a curățit, tu să nu le numești spurcate. Și aceasta s-a făcut de trei ori.",
+       "Cum o tâlcuiește Sfântul Maxim: fețele de pânză și dobitoacele de pe ea sunt indicii prin care Dumnezeu îi arată lui Petru că lumea văzută e mâncare duhovnicească, prin înțelesurile ei cele nevăzute, prin rațiunile ei, arătate prin chipurile lucrurilor sensibile. În felul acesta, pentru Sfântul Maxim, lumea nu mai cuprinde nimic necurat în ea.",
+       "Cuvântul care rezumă aceasta, din Capete despre iubire: nu mâncărurile sunt rele, ci lăcomia; nici banii, ci iubirea de arginți; nici slava, ci slava deșartă. Iar dacă e așa, nu există nimic rău în cele ce sunt, afară de abuzul lor."
+      ],
+      "extra": [
+       "Paginile din manual: 209–216.",
+       "A doua întrebare de la finalul capitolului e exact despre dimensiunea euharistică a creației: răspunsul stă în tâlcuirea vedeniei Sfântului Petru din Fapte 10 și în cuvântul din Capete despre iubire, că nu există nimic rău în cele ce sunt, afară de abuzul lor.",
+       "Dacă îți cere corespondența cu Aristotel, dă-o pe a Părintelui Stăniloae: identice substanța, poziția și mișcarea, adică acțiunea la Aristotel; relația devine sinteză; deosebirea e proprie Sfântului Maxim; locul intră în poziție, timpul în mișcare, cantitatea în ființă, calitatea în deosebire, posesia în relație."
+      ],
+      "termeni": [
+       [
+        "ousia",
+        "Ființa creației; toate celelalte categorii sunt predicate ale ei; învățătoarea teologiei."
+       ],
+       [
+        "kinesis",
+        "Mișcarea; atributul care dă potența asocierii în combinații noi."
+       ],
+       [
+        "diaphora",
+        "Deosebirea, care asigură felurimea naturilor și formelor."
+       ],
+       [
+        "krasis",
+        "Unirea, combinarea, sinteza, amestecarea."
+       ],
+       [
+        "stasis",
+        "Poziția, stabilitatea; învățătoarea moralității voluntare."
+       ],
+       [
+        "syndesmos",
+        "Inel de legătură; rolul omului între extremitățile tuturor diviziunilor."
+       ],
+       [
+        "ergasterion",
+        "Laborator; cealaltă numire a omului în creație."
+       ],
+       [
+        "contemplare naturală",
+        "Calea prin care rațiunile creației dau o cunoaștere despre Dumnezeu."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt viața și opera Sfântului Maxim Mărturisitorul?",
+        "Născut în jur de 580 la Constantinopol, dintr-o familie de nobili creștini, secretar al împăratului Heraclie, intrat în monahism la Chrysopolis-Scutari, a determinat pe papa Martin I să osândească monotelismul la Lateran în 649; arestat din porunca lui Constans al II-lea, exilat la Bizya, judecat din nou la Constantinopol, unde i s-a tăiat limba și mâna dreaptă, și trimis la Lazika, unde a murit în suferințe grele la 82 de ani, în 662. A scris exegetică, dogmatică, mistică, liturgică, moral-ascetică; e figura dominantă a secolului al VII-lea."
+       ],
+       [
+        "Care sunt cele cinci rațiuni generale ale creației?",
+        "Ființa, ousia; mișcarea, kinesis; deosebirea, diaphora; unirea, krasis; poziția, stasis. Față de cele zece categorii aristotelice: identice sunt substanța, poziția și mișcarea, care la Aristotel e acțiunea; relația devine sinteză; deosebirea e proprie Sfântului Maxim; locul intră în poziție, timpul în mișcare, cantitatea în ființă, calitatea în deosebire, posesia în relație."
+       ],
+       [
+        "Ce înseamnă că omul e inel de legătură și laborator?",
+        "Că, înzestrat cu trup material și suflet duhovnicesc, cu simțuri pentru cele sensibile și minte pentru cele inteligibile, el leagă și ține toate într-un ansamblu și e intermediarul firesc între extremitățile tuturor diviziunilor. Are de împlinit cinci uniri: între creat și necreat, între inteligibil și sensibil, între cer și pământ, între paradis și lumea oamenilor, între bărbat și femeie. Faptul că e ultimul în cronologia creației arată aceasta. Menirea, zădărnicită de păcat, e împlinită de Hristos."
+       ],
+       [
+        "Ce înseamnă dimensiunea euharistică a creației?",
+        "Că, privită fără patimă, creația se dezvăluie ca mâncare duhovnicească pentru mintea omului. Sfântul Maxim tâlcuiește vedenia Sfântului Petru din Fapte 10: fețele de pânză și dobitoacele sunt indicii prin care Dumnezeu îi arată că lumea văzută e mâncare duhovnicească prin înțelesurile ei nevăzute, prin rațiunile ei. De aceea lumea nu mai cuprinde nimic necurat: nu mâncărurile sunt rele, ci lăcomia; nici banii, ci iubirea de arginți; nu există nimic rău în cele ce sunt, afară de abuzul lor."
+       ]
+      ],
+      "test": [
+       [
+        "Sfântul Maxim a murit în exil la:",
+        [
+         "Bizya",
+         "Lazika",
+         "Roma"
+        ],
+        1
+       ],
+       [
+        "Rațiunile generale ale creației sunt în număr de:",
+        [
+         "trei",
+         "cinci",
+         "zece"
+        ],
+        1
+       ],
+       [
+        "Învățătoarea teologiei este, după Sfântul Maxim:",
+        [
+         "mișcarea",
+         "ființa, adică totalitatea lucrurilor care există",
+         "poziția"
+        ],
+        1
+       ],
+       [
+        "Omul este numit syndesmos, adică:",
+        [
+         "laborator",
+         "inel de legătură",
+         "microcosmos"
+        ],
+        1
+       ],
+       [
+        "Mișcarea, în filosofia antică greacă, era asociată cu:",
+        [
+         "desăvârșirea",
+         "nedesăvârșirea și stricăciunea",
+         "veșnicia"
+        ],
+        1
+       ],
+       [
+        "Vedenia Sfântului Petru arată, după Sfântul Maxim, că:",
+        [
+         "unele animale sunt curate",
+         "lumea văzută e mâncare duhovnicească prin rațiunile ei",
+         "trebuie să mâncăm de toate"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "20. Sfântul Grigorie Palama: Triadele ca manual de apologetică",
+      "intro": "Varlaam de Calabria îl acuza pe Sfântul Grigorie că e un ignorant lipsit de educație, iar Nichifor Gregoras îi reproșa că abandonase studiile la cincisprezece ani, respingându-i astfel calitatea de interlocutor valabil. Dar Meyendorff povestește un episod care spune altceva: Sfântul a fost chemat de împăratul Andronic să se exprime despre logica lui Aristotel și a arătat o atât de adâncă înțelegere a filosofiei încât marele logofăt a spus împăratului: Aristotel însuși, dacă ar fi fost aici, l-ar fi lăudat.",
+      "retine": "Triadele dau trei repere metodologice pentru o apologetică ortodoxă de astăzi: o apologie ortodoxă e întâi de toate o alcătuire duhovnicească; deosebirea, în planul cunoașterii, între rodul harismei și al științei face cu putință folosirea cu discernământ a mijloacelor cunoașterii naturale, cu păstrarea competențelor specifice; iar rostul unei inițiative apologetice e totdeauna duhovnicesc, expresia unei căutări de ordin eclesial.",
+      "ob": [
+       "să dai viața Sfântului Grigorie Palama și miezul învățăturii lui despre energiile necreate",
+       "să arăți ce susținea Varlaam de Calabria și de ce poziția lui era primejdioasă",
+       "să dai cele trei repere metodologice pe care le oferă Triadele",
+       "să arăți care e specificul cunoașterii prin credință, după Sfântul Grigorie"
+      ],
+      "puncte": [
+       "Cine a fost: teolog al luminii necreate dumnezeiești, pe care a trăit-o el însuși ca unul care și-a curățit inima pentru a primi darul de Sus al contemplării de Dumnezeu. Sfântul Grigorie Palama, 1296–1359, arhiepiscop al Tesalonicului, s-a arătat în viața sa un apărător inspirat de Dumnezeu al isihasmului.",
+       "Formarea: de mic copil a vădit calități intelectuale remarcabile, care i-au îngăduit să primească o educație aleasă la curtea împăratului Andronic al II-lea Paleologul. Intrat în monahism la mănăstirea Vatoped din Sfântul Munte, a pus în slujba lui Dumnezeu toate darurile sale naturale și duhovnicești.",
+       "Ce a sintetizat: învățătura Părinților athoniți despre o cunoaștere reală a lui Dumnezeu, nu în ființă, ci prin har, prin energiile necreate dumnezeiești care hrănesc întreaga creație și o mențin în existență.",
+       "Cui a opus-o: părerii raționaliste de cunoaștere a lui Dumnezeu conceptual, prin filosofare, prin demers exclusiv rațional.",
+       "Greșeala pe care Varlaam o expunea: o greșeală sistematică a teologiei apusene de a vedea în har o energie creată. În acest fel, esența teologiei creștine, formulată de Sfântul Atanasie cel Mare încă din secolul al IV-lea, anume că Dumnezeu S-a făcut om pentru ca omul să se îndumnezeiască, devenea lipsită de sens.",
+       "Ce e teologia palamită: o genială adâncire teologică a gnoseologiei divine, care exprimă adevărul revelat al cognoscibilității lui Dumnezeu nu în ființa Sa, ci prin energiile Sale necreate.",
+       "Ce urmează din ea pentru cunoașterea lumii: cunoașterea întregii lumi capătă sensul adânc al unei gustări duhovnicești a prezenței divine din ea, arătând o adevărată transparență către Creatorul său.",
+       "De ce Triadele sunt o apologie: caracterul apologetic e explicit prin structurarea materialului sub formă de răspunsuri la obiecții formulate privind sensul spiritualității creștine și al practicii isihaste.",
+       "De unde vine numele: întâia pomenire a termenului Triade se află în Elogiul închinat Sfântului de patriarhul Filotei: înțeleptul Grigorie va redacta atunci nouă tratate, împărțite în trei Triade. Există însă și un titlu manuscris, „Pentru cei care se sfințesc în isihie”, pe care Meyendorff, în ediția critică franceză, îl traduce cu o tentă mai apologetică: Apărarea sfinților isihaști.",
+       "Ce afirmă Sfântul în contextul acelor clarificări: trăirea teologică e afirmată ca urmare a experienței suprafirești, mistice, trăite de om în integralitatea sa, în relația cu Dumnezeu prin viața eclesială.",
+       "Ce face prin referirile la educația profană și la științe: pune în evidență competențele specifice ale fiecărui demers de cunoaștere în parte, teologic și științific, în condițiile în care cele științifice erau afirmate de adversari ca obligatorii pentru devenirea teologică a omului, adică absolut necesare mântuirii.",
+       "Confuzia pe care o înlătură: cea primejdioasă în planul mântuirii, între ce ține de lucrarea suprafirească a harului și ce ține de o lucrare circumscrisă ordinii naturale a lucrurilor.",
+       "Contextul: prin vocea lui Varlaam de Calabria, teologhisirea pe care o propunea Occidentul în epoca Renașterii, și care acum iradia în Orient, promova cunoștințele filosofice ca mediator necesar către Dumnezeu, acordând filosofiei valențe soteriologice.",
+       "Ce mai făcea: se interesa de lucrarea intelectului în dauna vieții ascetice, mergând până la a ridiculiza experiența mistică a rugăciunii inimii, care alcătuia tradiția și practica atonită în care Sfântul Grigorie crescuse.",
+       "Cine era Varlaam: grec de origine italiană, născut în jurul anului 1300 la Seminara, în Calabria. A urmat studiile profane în Italia, unde s-a inițiat în gândirea scolastică, și a studiat la Constantinopol scrierile originale ale filosofilor greci. Specializarea în gândirea Sfântului Dionisie Pseudo-Areopagitul i-a îngăduit să ocupe o catedră la Universitatea imperială în vremea împăratului Andronic al III-lea. A fost hirotonit episcop de Seminara spre sfârșitul vieții și a murit spre anul 1350 în Calabria. A scris mai multe lucrări de logică și de astronomie.",
+       "Ce se vedea în disputa despre Filioque: afirmând problematizarea Filioque ca pură dialectică, Varlaam a ajuns la concluzia că niciun raționament privind adevărul dumnezeiesc nu se poate sprijini pe o demonstrație. Orice reflecție privind Filioque i s-a părut nefolositoare, mergând până la a relativiza credința ortodoxă prin propunerea ca ortodocșii și catolicii să creadă fiecare cum vrea despre Duhul Sfânt și astfel să ajungă la comuniune.",
+       "Observația manualului despre această poziție: apologia ortodoxiei propusă de Varlaam se desfășoară în spațiul cugetării filosofice, afirmând că e cu neputință ca latinii să poată demonstra cu silogisme că nu numai Tatăl e principiul și sursa divinului. Iată deci o respingere a Filioque pe criterii scolastice.",
+       "Ce suferea teologia: presiunea unei intelectualizări care o deforma încetul cu încetul către speculație intelectuală, abătând-o de la miezul ei liturgic printr-o centrare în cugetarea omenească.",
+       "Ce făcea Varlaam cu apofatismul dionisian: printr-o tâlcuire pur intelectuală a apofatismului evocat de Sfântul Dionisie Pseudo-Areopagitul, nu vedea în teologie decât o cunoaștere intelectuală și simbolică a lui Dumnezeu, tăgăduind practic putința de participare la nivel existențial la viața divină, singura care îl poate duce pe om la îndumnezeire.",
+       "De ce la Varlaam nu există deosebire reală între teologie și filosofie: pentru că face din intelect organul privilegiat al cunoașterii lui Dumnezeu.",
+       "Textul lui, care arată programul: nu numai că ne ocupăm cu tainele naturii, măsurăm evoluția celestă, studiem mișcările opuse ale stelelor, conjuncțiile lor, fazele lor și creșterile, căutăm consecințele care decurg și suntem mândri de asta, dar mai mult, pentru că rațiunile acestor fenomene se găsesc în Inteligența divină, primă și creatoare, în timp ce imaginile acestor rațiuni există în sufletele noastre, ne grăbim să cunoaștem aceste fenomene și să ne debarasăm de semnele ignoranței prin metodele distincției, raționamentului și analizei; vrem astfel, rămânând vii după moarte, să căpătăm asemănarea cu Dumnezeu.",
+       "Ce lipsește acelui sistem: sistemul de gândire propriu exercițiului științelor ori filosofiei, pe care Varlaam îl crede și îl afirmă ca adevărata teologie, e în realitate lipsit de puterea harică sfințitoare.",
+       "Cum începe răspunsul Sfântului Grigorie: m-am simțit incapabil să răspund acestor lucruri, am păstrat tăcerea în fața lor; dar astăzi, Te rog, Părinte, să mă înveți ce trebuie să spun pentru a apăra Adevărul, pentru ca să fiu gata, urmând apostolului, să dau răspuns despre nădejdea noastră (I Petru 3, 15).",
+       "Ce spune acest început despre natura apologiei: rațiunea de a fi a unei apologii fiind apărarea Adevărului creștin, o astfel de apărare țâșnește firesc din trăirea teologică a inimii, se împletește cu rugăciunea, având ca punct de plecare încredințarea lăuntrică a Domnului prin rugăciune, pe fondul conștientizării propriilor neputințe în a-I sluji așa cum se cuvine.",
+       "Întâiul motiv pentru care Triadele sunt o capodoperă a genului apologetic: e vorba de mărturia scrisă a unei experiențe duhovnicești exprimate curajos cu originalitatea teologică a celui familiarizat prin propria-i trăire cu Dumnezeu.",
+       "Al doilea motiv: afirmă deosebirea dintre competențele de ordin teologic, dăruite unora dintre oameni în chip harismatic, și cele naturale, aparținând la măsuri mai mari ori mai mici tuturor oamenilor; și afirmă trebuința discernământului duhovnicesc în ceea ce privește educația în școlile profane.",
+       "Al treilea motiv: dă mărturia de temelie, sintetizată prin cuvântul Apostolului Petru care îndeamnă a da socoteală oricui o cere despre nădejdea creștină (I Petru 3, 15), despre sensul apologiei creștine clădite dinăuntrul trăirii teologice.",
+       "Întâiul reper metodologic: o apologie ortodoxă e întâi de toate o alcătuire duhovnicească.",
+       "Al doilea reper: deosebirea în planul cunoașterii între rodul harismei și al științei face cu putință folosirea cu discernământ a mijloacelor cunoașterii naturale în sprijinul afirmațiilor de ordin teologic, cu păstrarea competențelor specifice.",
+       "Al treilea reper: rostul unei inițiative apologetice e totdeauna duhovnicesc, expresia unei căutări de ordin eclesial.",
+       "Ce nu sunt Triadele: nu o alcătuire cu pretenții științifice sau filosofice, ci răspuns duhovnicesc la acel discurs cu pretenție de teologie care risca să niveleze, la nivel de competențe specifice, teologia și știința.",
+       "Deosebirea de miez pe care manualul o trage din asta: dacă astăzi dialogul dintre teologie și știință ori filosofie e inițiat adesea pentru rațiuni de ordin intelectual, reliefând convergențe ori divergențe între cele două moduri de cunoaștere, teonom-duhovnicesc și autonom-rațional, implicarea problematicii teologie-știință poartă în apologie o finalitate eminamente teologică, anume justificarea ori apărarea adevărurilor de credință.",
+       "Cum se sintetizează: motivația apologiei e totdeauna de ordin teologic, implicând afirmarea ei ca discurs teologic, în vreme ce motivația dialogului teologie-știință poate rămâne la nivel epistemologic.",
+       "Ce evocă Sfântul în fața acuzațiilor: educația primită în tinerețea sa. Evocarea se găsește într-o scrisoare adresată lui Gregoras și e pomenită de Filotei Kokkinos, patriarh al Constantinopolului, în cuvântul său despre Sfântul Grigorie.",
+       "Episodul povestit de Meyendorff: a fost chemat de împăratul Andronic să se exprime despre logica lui Aristotel și a arătat o atât de adâncă înțelegere a filosofiei încât împăratul și cei de față au fost uimiți, iar marele logofăt se pare că a spus împăratului: Aristotel însuși, dacă ar fi fost aici, l-ar fi lăudat.",
+       "Cum e împărțită problematica educației în Triade: primul tratat al primei Triade evocă o definire a normelor și a limitelor în interiorul cărora ne e de folos să ne dedăm studiilor, iar primul tratat al celei de-a doua e scris împotriva celor care declară că cunoașterea provenind din educația profană e cea care aduce cu adevărat mântuirea.",
+       "Formula de echilibru: educația profană se poate arăta folositoare pentru teologie, dar în niciun caz indispensabilă, și comportă riscuri dacă o folosim fără discernământ teologic.",
+       "Avertizarea lui: cel rău ne sugerează întinderea variată și adâncă, mulțimea cunoștințelor, așa cum sugerează altora bogăția și plăcerile trupului, pentru ca să ne ocupăm toată viața cu căutarea acestora și astfel să nu avem îndestulătoare vigoare în educația care nu curățește sufletul.",
+       "Ce înseamnă, de aici, un apologet în sens ortodox: un om inspirat de Dumnezeu a pune în lucrare competențele primite prin educație, fără ca aceasta să însemne că respectivele cunoștințe în sine pot apăra trăirea creștină.",
+       "De ce metoda nu ține locul trăirii: prin transpunerea mijloacelor analitice de care dispune filosofia științelor profane în cercetarea lucrurilor necesare, și servindu-ne de anumite elemente pe care ni le dă formarea filosofică pentru a lămuri Scriptura, ne putem depărta ușor de calea dreaptă dacă nu posedăm harul Duhului Sfânt, care e singura cheie a Sfintelor Scripturi.",
+       "Ce a făcut Biserica în 1351: aprobând doctrina palamită și recunoscând în Grigorie Palama un Sfânt Părinte, a osândit într-o manieră solemnă secularizarea Modernității, opunându-i un umanism creștin și refuzându-l astfel pe cel centrat doar în om, și nu în Hristos Dumnezeu-Omul.",
+       "Unde sunt centrate, prin el, așteptările apologetice: pe viața eclesială, și nu pe exercițiul autonom al științelor; pe lucrarea divino-omenească specifică spațiului eclesial, și nu pe cea autonom-rațională cu care științele arată eficacitate în studiul lumii materiale.",
+       "Cum se petrece cunoașterea lumii, după el: sesizarea și înțelegerea lumii se petrec în chip minunat în unirea simțurilor trupului, capabil să sesizeze cele sensibile, cu mintea, capabilă să vadă înțelesurile lor.",
+       "Cum se extind acestea prin har: precum mintea unită în chip negrăit cu simțirea vede cele supuse simțurilor, și precum simțirea își înfățișează simbolic și sensibil cele inteligibile odată ajunsă la perceperea lor prin unirea ei cu mintea, așa și acestea amândouă, unite cu Duhul, vor vedea lumina nevăzută în chip duhovnicesc, mai bine zis vor conviețui, odată îndumnezeite, veșnic împreună cu ea.",
+       "De ce credința e singura cale pentru cele mai presus de înțelegere: ea nu se întemeiază pe dovezi experimentale, cum e cazul științei, și nici nu crește prin argumente raționale, cum se petrec lucrurile în reflecția filosofică. E o formă de cunoaștere care se deosebește, în fond și în cuprindere, de exercițiul rațiunii omenești.",
+       "Formula care dă deosebirea dintre teologie, filosofie și știință: în dogmele creștinilor călăuzește credința, nu dovedirea.",
+       "Definiția lui pentru credință: eu socotesc și sfânta noastră credință ca fiind un fel de vedere, a inimii, mai presus de toate simțirile și de toate înțelegerile, ca una ce întrece toate puterile înțelegătoare ale sufletului nostru. Și numesc credință nu mărturisirea binecredincioasă, ci întemeierea neclintită pe ea și pe cele făgăduite de Dumnezeu.",
+       "Ce face credința dincolo de a descoperi taine: unește pe om cu Dumnezeu, aducându-l într-o stare mai presus de înțelegere. Credința, depășind ideile născute din privirea făpturilor, ne-a unit pe noi cu Rațiunea aflată mai presus de toate și cu Adevărul neconstruit și simplu; și am înțeles mai bine decât prin demonstrație nu numai că toate s-au făcut din cele ce nu sunt, ci și că s-au făcut numai cu cuvântul lui Dumnezeu.",
+       "De ce sunt mai fericiți cei ce n-au văzut și au crezut (Ioan 20, 29) decât cei ce au văzut și au crezut în Cel înviat din morți: căci aceștia, prin ochii mai presus de lume ai credinței, au văzut și au cinstit cele ce ochiul văzându-le nu le crede prin el însuși și înțelegerea nu le poate cuprinde.",
+       "Ce face credința cu viața: ca vedere mai presus de minte, împuternicește duhovnicește pe om în viața și mișcarea lui prin lume, devenind hotărâtoare și în făptuirea lui concretă, încât înțelegerea și viața lui, cuvintele și faptele lui devin toate mărturisitoare, prin aceea că sunt transparente acestei vederi simple și neînșelătoare.",
+       "Unde se unește planul cunoașterii cu viața: împlinirea poruncilor și faptele credinței sunt indispensabile credinței și vederilor ei. Împlinirea concretă a poruncilor, ca formă de a împlini viața, se descoperă a fi calea cunoașterii deplină a lui Dumnezeu, atât cât e cu putință omului.",
+       "Formula care încheie: viața se împlinește în cunoașterea lui Dumnezeu și adevărata cunoaștere e viață întru El; iar amândouă sunt cu putință prin credință. Și toate cele trei, viața omului, credința în Dumnezeu, Care-i împuternicește duhovnicește viața, și cunoașterea Lui prin credință, sunt ascunse, ca și El, în porunci, și se descoperă omului, ca și El, prin împlinirea concretă a poruncilor.",
+       "De ce virtutea deschide orizonturi mai largi decât științele: nu cel mult învățat se apropie de Dumnezeu, ci acela care s-a curățit prin virtute de patimi și s-a lipit prin rugăciune stăruitoare și curată de Dumnezeu, ajungând prin ele la deplina încredințare și gustare a bunătăților viitoare, încredințare și gustare pe care au numit-o arvună tainică.",
+       "Cum comentează Părintele Stăniloae: dobândirea virtuților e calea de curățire de adevărata neștiință de Dumnezeu. Cei ce se curățesc au o vedere a lui Dumnezeu care e o arvună a vederii depline din viața viitoare, iar în această vedere e o certitudine a prezenței lui Dumnezeu."
+      ],
+      "extra": [
+       "Paginile din manual: 216–225.",
+       "Două întrebări de la finalul capitolului vin de aici: de ce Triadele sunt un îndreptar apologetic, și care e specificul cunoașterii prin credință. Pentru prima, dă cele trei repere metodologice; pentru a doua, formula că în dogmele creștinilor călăuzește credința, nu dovedirea.",
+       "Cheia poziției lui Varlaam, de ținut minte: vedea în har o energie creată, iar în teologie doar o cunoaștere intelectuală și simbolică, făcând din intelect organul privilegiat al cunoașterii lui Dumnezeu; de aceea la el nu există deosebire reală între teologie și filosofie, iar cuvântul Sfântului Atanasie, că Dumnezeu S-a făcut om pentru ca omul să se îndumnezeiască, rămânea fără sens."
+      ],
+      "termeni": [
+       [
+        "energii necreate",
+        "Lucrările dumnezeiești prin care Dumnezeu e cunoscut, nu în ființă; hrănesc creația și o țin în existență."
+       ],
+       [
+        "isihasm",
+        "Tradiția rugăciunii inimii, pe care Sfântul Grigorie a apărat-o."
+       ],
+       [
+        "Triade",
+        "Cele nouă tratate împărțite în trei, numite și Apărarea sfinților isihaști."
+       ],
+       [
+        "Varlaam de Calabria",
+        "Grec de origine italiană, format în scolastică, adversarul Sfântului Grigorie."
+       ],
+       [
+        "arvună tainică",
+        "Gustarea bunătăților viitoare, dobândită prin virtute și rugăciune."
+       ],
+       [
+        "teonom",
+        "Rânduit de Dumnezeu, despre modul duhovnicesc de cunoaștere; opus autonomului rațional."
+       ],
+       [
+        "harismă",
+        "Darul dumnezeiesc, deosebit de competențele naturale ale educației."
+       ],
+       [
+        "Filioque",
+        "Adaosul latin despre purcederea Duhului, pe care Varlaam îl respingea pe criterii scolastice."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt viața Sfântului Grigorie Palama și miezul învățăturii lui?",
+        "Născut în 1296, educat la curtea împăratului Andronic al II-lea Paleologul, intrat în monahism la Vatoped, arhiepiscop al Tesalonicului, mort în 1359. A sintetizat învățătura Părinților athoniți despre o cunoaștere reală a lui Dumnezeu, nu în ființă, ci prin har, prin energiile necreate care hrănesc creația și o mențin în existență, și a opus-o părerii raționaliste de cunoaștere conceptuală. Biserica a aprobat doctrina palamită în 1351."
+       ],
+       [
+        "Ce susținea Varlaam de Calabria și de ce era primejdios?",
+        "Vedea în har o energie creată, iar în teologie doar o cunoaștere intelectuală și simbolică a lui Dumnezeu, tăgăduind putința participării existențiale la viața divină, singura care duce la îndumnezeire; făcea din intelect organul privilegiat al cunoașterii, deci nu deosebea real teologia de filosofie, și promova cunoștințele filosofice ca mediator necesar către Dumnezeu, cu valențe soteriologice, ridiculizând rugăciunea inimii. Urmarea: cuvântul Sfântului Atanasie, că Dumnezeu S-a făcut om pentru ca omul să se îndumnezeiască, rămânea fără sens."
+       ],
+       [
+        "Care sunt cele trei repere metodologice ale Triadelor?",
+        "Întâi, o apologie ortodoxă e înainte de toate o alcătuire duhovnicească. Al doilea, deosebirea între rodul harismei și al științei face cu putință folosirea cu discernământ a mijloacelor cunoașterii naturale în sprijinul afirmațiilor teologice, cu păstrarea competențelor specifice. Al treilea, rostul unei inițiative apologetice e totdeauna duhovnicesc, expresia unei căutări de ordin eclesial."
+       ],
+       [
+        "Care e specificul cunoașterii prin credință?",
+        "Nu se întemeiază pe dovezi experimentale, cum e știința, și nu crește prin argumente raționale, cum e filosofia: în dogmele creștinilor călăuzește credința, nu dovedirea. E o vedere a inimii, mai presus de toate simțirile și înțelegerile, și nu mărturisirea binecredincioasă, ci întemeierea neclintită pe ea. Unește pe om cu Dumnezeu, se împlinește prin lucrarea poruncilor, iar nu cel mult învățat se apropie de Dumnezeu, ci cel curățit prin virtute și lipit prin rugăciune."
+       ]
+      ],
+      "test": [
+       [
+        "Sfântul Grigorie Palama a fost arhiepiscop al:",
+        [
+         "Constantinopolului",
+         "Tesalonicului",
+         "Alexandriei"
+        ],
+        1
+       ],
+       [
+        "Varlaam vedea în har:",
+        [
+         "o energie necreată",
+         "o energie creată",
+         "o simplă metaforă"
+        ],
+        1
+       ],
+       [
+        "Triadele cuprind:",
+        [
+         "trei tratate",
+         "nouă tratate împărțite în trei",
+         "douăzeci de tratate"
+        ],
+        1
+       ],
+       [
+        "În dogmele creștinilor călăuzește:",
+        [
+         "dovedirea",
+         "credința",
+         "silogismul"
+        ],
+        1
+       ],
+       [
+        "Doctrina palamită a fost aprobată de Biserică în:",
+        [
+         "1341",
+         "1351",
+         "1359"
+        ],
+        1
+       ],
+       [
+        "Educația profană este, pentru teologie:",
+        [
+         "indispensabilă",
+         "folositoare, dar nu indispensabilă",
+         "vătămătoare totdeauna"
+        ],
+        1
        ]
       ]
      }
@@ -11729,7 +12578,7 @@ window.PLATFORMA = {
        "Canonul 51 apostolic: dacă vreun episcop, diacon sau oricare din catalogul ierarhicesc se abține de la nuntă nu pentru mântuire, ci din scârbă, ori să se îndrepteze, ori să se caterisească și să se lepede de Biserică.",
        "Ce se vede din acestea: nu numai că episcopii erau liberi să se căsătorească, ci chiar încercarea unora de a nu se căsători din anumite pretexte, sau de a se despărți de soții sub cuvânt de evlavie, a fost osândită.",
        "Primele măsuri pentru celibatul episcopilor, la Sinodul Trulan (692): canonul 48 cere ca cei aleși pentru treapta de episcop să se despartă prin bună înțelegere de soțiile lor după hirotonie, iar acestea să se retragă la mănăstire. Canonul nu prevede nicio sancțiune dacă nu s-ar despărți sau dacă soția n-ar vrea să se retragă.",
-       "Canonul 12 Trulan: oprește ca episcopii să convieţuiască cu soțiile lor după hirotonie, sub pedeapsa caterisirii. Prin asta li se schimbă starea civilă, înlocuindu-se căsătoria cu celibatul; dar nicio hotărâre de atunci sau de mai târziu nu-i impune episcopului starea monahală.",
+       "Canonul 12 Trulan: oprește ca episcopii să conviețuiască cu soțiile lor după hirotonie, sub pedeapsa caterisirii. Prin asta li se schimbă starea civilă, înlocuindu-se căsătoria cu celibatul; dar nicio hotărâre de atunci sau de mai târziu nu-i impune episcopului starea monahală.",
        "Cum își motivează Sinodul Trulan măsura: numai pe un considerent moral, arătând că nu urmărește să răstoarne cele legiferate de Apostoli, adică tocmai canoanele 5 și 51, ci un bine mai mare al credincioșilor și al stării sacerdotale. Deci măsura a fost socotită o excepție, nu o abrogare.",
        "De ce s-a luat atunci: din pricina stărilor foarte grele create pentru viața Bisericii de invazia arabă.",
        "Ce s-a întâmplat în practică: nu s-a trecut la aplicarea întocmai a canonului 12, ci s-a îngăduit mai departe ca unii episcopi să fie căsătoriți, stare care a ținut în Răsărit până în veacul al XII-lea inclusiv, iar episcopi căsătoriți se mai pomenesc chiar în veacul al XVIII-lea.",
@@ -11807,7 +12656,7 @@ window.PLATFORMA = {
        ],
        [
         "Cum a ajuns starea monahală obligatorie pentru episcopi?",
-        "Canonul 12 Trulan le-a oprit convieţuirea cu soțiile, impunând celibatul, dar nu monahismul. Monahismul s-a impus prin puterea obiceiului, deși canonul 2 al sinodului de la Constantinopol din 879 declara incompatibilitate între starea monahală și treapta de episcop. Obiceiul nu doar a abrogat acel canon, ci l-a înlocuit cu norma contrară."
+        "Canonul 12 Trulan le-a oprit conviețuirea cu soțiile, impunând celibatul, dar nu monahismul. Monahismul s-a impus prin puterea obiceiului, deși canonul 2 al sinodului de la Constantinopol din 879 declara incompatibilitate între starea monahală și treapta de episcop. Obiceiul nu doar a abrogat acel canon, ci l-a înlocuit cu norma contrară."
        ],
        [
         "Ce a hotărât Sfântul Sinod în 1938 și 1952?",
@@ -11917,7 +12766,7 @@ window.PLATFORMA = {
        "Viciile consensului: violența (vis), răpirea (raptus), când nu e doar o înscenare sprijinită pe consens liber, înșelăciunea sau amăgirea (dolus, fraus), și spaima sau teama (metus) stârnită de amenințări grele, care exercită presiuni morale la care nu se poate rezista.",
        "Consensul socotit viciat sau inexistent: la cel atins de debilitate mintală, la cei cu alienație mintală, la cei în stare de ebrietate, și la cei puși sub curatelă sau tutelă.",
        "Logodna bisericească nedesfăcută: cei care vor să se cunune cu altcineva decât cel cu care au fost logodiți trebuie mai întâi să ceară desfacerea logodnei bisericești.",
-       "De ce logodna e piedică la hirotonie: logodna bisericească se socoteşte ca primă căsătorie, iar căsătoria cu cununie ca a doua. Fiindcă cei căsătoriți de două ori nu pot fi hirotoniți (can. 17 ap.), logodna bisericească devine, chiar desfăcută, un impediment la hirotonie, pentru care trebuie dispensă.",
+       "De ce logodna e piedică la hirotonie: logodna bisericească se socotește ca primă căsătorie, iar căsătoria cu cununie ca a doua. Fiindcă cei căsătoriți de două ori nu pot fi hirotoniți (can. 17 ap.), logodna bisericească devine, chiar desfăcută, un impediment la hirotonie, pentru care trebuie dispensă.",
        "Dacă a fost tăinuită: dacă se dovedește că și-a ascuns logodna bisericească și a încheiat căsătoria cu altcineva fără să o desfacă și fără dispensă, candidatul se supune pedepselor bisericești.",
        "Starea de căsătorie, de două feluri: căsătorit numai civil, sau căsătorit civil și cununat bisericește. În amândouă cazurile e un impediment de la care nu se poate da dispensă; o nouă căsătorie încheiată totuși e socotită nulă din clipa încheierii.",
        "Răspunderea penală: răspund atât delegatul de stare civilă care ar oficia o astfel de căsătorie, cât și slujitorul bisericesc care ar binecuvânta-o.",
@@ -13082,7 +13931,7 @@ window.PLATFORMA = {
        "Un amănunt de ținut minte: hotărârea nu s-a dat în formă de canon, ci sub forma unei scrisori adresate tuturor Bisericilor.",
        "Cum a fost întărită: prin canonul 7 apostolic, care oprește ca Paștile să fie sărbătorite împreună cu iudeii, înainte de echinocțiul de primăvară; și prin canonul 1 al sinodului din Antiohia, care trimite la hotărârea sinodului de la Niceea și cere să fie păzită întocmai, sub pedeapsa caterisirii pentru clerici și a afurisirii pentru laici.",
        "Cine calcula data: Sinodul I hotărâse ca data Paștilor să fie stabilită de Biserica din Alexandria și comunicată celorlalte, fiindcă acolo se formase o tradiție care îngăduia calcularea cu mai multă ușurință și precizie.",
-       "Sărbătorile sfinților: pomenirile mucenicilor să se facă, în timpul păresimilor, numai sâmbăta și duminica (can. 51 Laod.); cei care dispreţuiesc slujbele făcute în cinstea mucenicilor să fie dați anatemei (can. 20 Gangra); creștinii care cinstesc pe mucenicii ereticilor să fie excomunicați (can. 3 și 34 Laod.); cei care socotesc adevărate actele martirilor alterate de eretici să fie dați anatemei (can. 63, VI ec.).",
+       "Sărbătorile sfinților: pomenirile mucenicilor să se facă, în timpul păresimilor, numai sâmbăta și duminica (can. 51 Laod.); cei care disprețuiesc slujbele făcute în cinstea mucenicilor să fie dați anatemei (can. 20 Gangra); creștinii care cinstesc pe mucenicii ereticilor să fie excomunicați (can. 3 și 34 Laod.); cei care socotesc adevărate actele martirilor alterate de eretici să fie dați anatemei (can. 63, VI ec.).",
        "Moaștele: să fie puse la temelia fiecărei biserici și să nu mai fie sfințită niciuna fără ele (can. 7, VII ec.); iar altarele ridicate în aparență spre cinstirea mucenicilor, dar sub care nu se află moaștele lor, să fie distruse (can. 83 Cart.).",
        "Posturile: slujitorii care nu postesc postul Paștilor să fie caterisiți, iar mirenii afurisiți, afară de neputință (can. 69 ap.); toată patruzecimea să fie postită cu mâncări uscate (can. 50 Laod.); postul Paștilor se încheie la miezul nopții din sâmbăta Patimilor (can. 89, VI ec.; 1 Dionisie al Alexandriei); în postul Paștilor să nu se facă nunți și să nu se serbeze zilele de naștere (can. 52 Laod.); bolnavii sunt scutiți de post (can. 69 ap.; 8, 10 Timotei al Alexandriei).",
        "Celelalte posturi: canoanele cuprind rânduieli și pentru postul Crăciunului, al Sfinților Apostoli Petru și Pavel și al Adormirii Maicii Domnului (can. 20 Sf. Nichifor Mărturisitorul; 3 Nicolae al Constantinopolului), precum și despre felul de postire al clericilor și al monahilor (can. 56, VI ec.; 28, 33, 48 Sf. Nichifor Mărturisitorul).",
@@ -14412,7 +15261,7 @@ window.PLATFORMA = {
        "Athosul: ca vechi așezământ monahal, reprezintă de fapt unitatea ecumenică a Ortodoxiei, fiindcă teritoriul lui a fost din vechime proprietatea obștii monahale atonite, alcătuită din reprezentanți ai tuturor popoarelor ortodoxe.",
        "Cum s-a guvernat: s-a bucurat totdeauna de autonomie bisericească și politică, alcătuindu-se ca o confederație sau republică monahală ortodoxă ecumenică, organizată după regulile Sf. Atanasie Atonitul, după obiceiurile locale, apoi după tipicoane, hrisoave imperiale, sigilii patriarhale, decrete ale sultanilor, canonisme, și după hotărârile conducerii proprii.",
        "Ce s-a tulburat: rânduielile străvechi au fost tulburate de măsurile restrictive luate treptat de statul elen și de Patriarhia Ecumenică, prin care s-a anulat caracterul ortodox ecumenic al Sfântului Munte, prefăcându-l într-o obște monahală exclusiv grecească.",
-       "Ce s-a restabilit: în ultimul timp, relațiile frățești dintre conducerile Bisericilor locale și vieţuitorii lor. Biserica Ortodoxă Română, începând cu 1975, și-a reluat firul tradiției de a trimite vieţuitori din țară.",
+       "Ce s-a restabilit: în ultimul timp, relațiile frățești dintre conducerile Bisericilor locale și viețuitorii lor. Biserica Ortodoxă Română, începând cu 1975, și-a reluat firul tradiției de a trimite viețuitori din țară.",
        "Calendarul, hotărârea Conferinței de la Moscova din 1948: ca sărbătorirea Sfintelor Paști să se fixeze după stilul vechi, adică după calendarul iulian, în conformitate cu Pascalia Alexandrină; iar sărbătorile fixe după calendarul în uz al fiecărei Biserici autocefale.",
        "Îndatorirea care decurge: clericii și simplii credincioși sunt datori să urmeze stilul acelei Biserici locale în granițele căreia locuiesc, primindu-l ca pe unul din obiceiurile ei.",
        "Ce face Biserica Ortodoxă Română: aplică, în privința calendarului, hotărârile Consfătuirii de la Moscova. O reglementare unitară se așteaptă de la viitorul Sfânt și Mare Sinod.",
@@ -15383,7 +16232,7 @@ window.PLATFORMA = {
        "Hirotonia monahilor: în treapta de ierodiacon și de ieromonah se face cu aprobarea chiriarhului. Toți monahii și monahiile dintr-o mănăstire sau schit, pensionarii între ei, sunt supuși rânduielii obștii.",
        "Plecarea dintr-o eparhie în alta: monahii care vor să plece din eparhiile ortodoxe române au nevoie de rânduiala canonică a trecerii, nu pot pleca de la sine.",
        "O rânduială care ține de votul monahal: monahii, în virtutea votului ascultării, nu pot să compară în fața instanțelor civile fără îngăduința cuvenită.",
-       "Art. 78, conducerea: chiriarhul e conducătorul canonic al mănăstirilor, al schiturilor și al metocurilor. Starețul sau stareța și egumenul sau egumena se numesc de-a dreptul de chiriarh, dintre vieţuitorii cu pregătirea și viața cuvenite.",
+       "Art. 78, conducerea: chiriarhul e conducătorul canonic al mănăstirilor, al schiturilor și al metocurilor. Starețul sau stareța și egumenul sau egumena se numesc de-a dreptul de chiriarh, dintre viețuitorii cu pregătirea și viața cuvenite.",
        "Cine îl ajută: starețul sau stareța e ajutat în îndeplinirea atribuțiilor de conducere de soborul mănăstirii. Cu aprobarea scrisă a chiriarhului, starețul reprezintă mănăstirea în raporturile din afară, iar administrarea bunurilor mănăstirești se face de stareț sau de stareță sub control eparhial.",
        "Art. 149, instanțele pentru personalul bisericesc clerical de mir și pentru monahi, pe trei trepte. Pe treapta întâi: Consistoriul disciplinar protopopesc, Consistoriul eparhial și Consistoriul eparhial monahal.",
        "Pe treapta a doua: Consistoriul mitropolitan și Consistoriul mitropolitan monahal.",
