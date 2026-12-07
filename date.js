@@ -14531,6 +14531,186 @@ window.PLATFORMA = {
         1
        ]
       ]
+     },
+     {
+      "titlu": "24. Alegerea ierarhilor în Statutul BOR și temeiul ei canonic",
+      "intro": "Sfintele canoane opresc în chip absolut orice transfer al episcopilor de la o eparhie la alta. Statutul îngăduie totuși ca un episcop să fie ales chiriarh al altei eparhii după șapte ani de păstorire. Textul adnotat spune limpede ce este asta: o tâlcuire prin iconomie a acelor canoane de către Sfântul Sinod. Aici se vede cel mai bine cum lucrează raportul dintre Statut și canoane.",
+      "retine": "Alegerea de Patriarh, mitropolit, arhiepiscop și episcop eparhiot se face prin vot secret de Sfântul Sinod, după consultarea clerului și a mirenilor, în cel mult 60 de zile de la vacantarea scaunului. Sfântul Sinod e constituit statutar cu trei pătrimi din membri. Patriarhul se alege cu două treimi din voturile valide; mitropolitul, cu jumătate plus unu.",
+      "ob": [
+       "să dai regula generală a art. 126 și temeiurile ei canonice",
+       "să urmărești pas cu pas procedura alegerii Patriarhului",
+       "să arăți condițiile de eligibilitate pentru fiecare treaptă",
+       "să explici cum se raportează Statutul la canoanele care opresc transferul episcopilor"
+      ],
+      "puncte": [
+       "Regula generală, art. 126 alin. 1: alegerea de Patriarh al României, mitropolit, arhiepiscop și episcop eparhiot se face prin vot secret, de către Sfântul Sinod, după consultarea clerului și a mirenilor din organismele bisericești, în termen de cel mult 60 de zile de la vacantarea scaunului sau de la înființarea unei noi eparhii.",
+       "Temeiurile canonice date în note la acest alineat: pentru alegerea de către sinod, canoanele 4 și 6 ale Sinodului I ecumenic, 3 Trulan, 19 și 23 Antiohia; pentru consultarea clerului și a mirenilor, canoanele 6 Sardica și 50 Cartagina; pentru termen, canonul 25 al Sinodului IV ecumenic.",
+       "O nepotrivire pe care nota însăși o semnalează: canonul 25 al Sinodului IV prevede pentru ocuparea scaunelor vacante un termen de cel mult trei luni, iar Statutul pune 60 de zile.",
+       "Alin. 2, cvorumul: Sfântul Sinod, în cazul alegerilor de ierarhi, este constituit statutar cu prezența a trei pătrimi dintre membrii săi. Temeiuri în note: canoanele 19 al Sinodului IV ecumenic, 76 Cartagina, 40 Laodiceea, 6 Sardica.",
+       "Alin. 3, ordinea: ședința Sfântului Sinod pentru alegere are loc după ce s-a împlinit procedura de consultare prevăzută de Statut.",
+       "Alin. 4, oprirea transferului: niciun ierarh eparhiot nu poate fi desemnat candidat pentru alegere la o altă eparhie într-o perioadă mai scurtă de 7 ani de la data întronizării în eparhia pe care o păstorește, nici dacă are vârsta peste 70 de ani, nici nu poate trece la o eparhie de același rang.",
+       "Nota care lămurește acest alineat, cea mai însemnată pentru o lucrare despre temeiul canonic: sfintele canoane opresc în chip absolut orice fel de transfer al episcopilor de la o eparhie la alta (can. 14 ap.; 15, I ec.; 5, IV ec.; 21 Antiohia; 48 Cartagina; 1 și 2 Sardica).",
+       "Cum se împacă atunci Statutul cu ele: îngăduința ca un episcop să poată fi ales chiriarh al altei eparhii de același rang după 7 ani de păstorire trebuie înțeleasă, în primul rând, ca o tâlcuire prin iconomie a acestor canoane de către Sfântul Sinod al Bisericii Ortodoxe Române.",
+       "Al doilea argument al notei: după o perioadă de șapte ani de vrednică păstorire, alegerea unui episcop în altă eparhie de același rang poate fi socotită și o promovare, pe temeiul rezultatelor activității lui pastorale.",
+       "Excepția: eventuala excepție la întocmirea listelor de candidați eligibili, motivată doar de apărarea credinței ortodoxe și de situații de urgență misionară la eparhiile din țară și din afara granițelor, se aprobă prin vot secret de Sfântul Sinod, cu două treimi din voturile valide, îndată după vacantarea unei eparhii sau înființarea uneia noi.",
+       "Condițiile de eligibilitate pentru Patriarh, art. 127 alin. 1: este eligibil oricare dintre mitropoliții, arhiepiscopii și episcopii eparhioți în funcțiune, cetățeni români, care sunt doctori sau licențiați în teologie și s-au impus în conștiința Bisericii și a societății prin dragoste față de Dumnezeu și de Biserică, viață curată, cultură teologică, demnitate eclesială, zel misionar și simț gospodăresc, având o vechime de cel puțin 7 ani de slujire ca ierarh eparhiot la data alegerii.",
+       "Temeiul canonic al acestei condiții, din nota de la art. 127: canoanele 34 apostolic și 9 Antiohia, în care se spune textual că episcopii fiecărui neam trebuie să-l cunoască pe cel dintâi dintre ei.",
+       "Cele două condiții care ies din aceste canoane, după nota Statutului: sinodul să aleagă exclusiv dintre episcopii săi, adică „cel dintâi dintre ei”; și cel ales să fie cunoscut de episcopii sinodului său. De aici nota conchide că cerința vechimii de cel puțin șapte ani este absolut îndreptățită canonic.",
+       "Lista eligibililor: se întocmește de Cancelaria Sfântului Sinod, pe baza Condicii Sfinte a hirotoniei arhiereilor, și alcătuiește buletin de vot consultativ.",
+       "Cine prezidează: mitropolitul cu cea mai mare vechime în slujirea arhierească, care anunță public, în deschiderea ședinței, că nu acceptă să fie propus pentru candidatură.",
+       "Prima treaptă: Sfântul Sinod stabilește, prin consultare deschisă urmată de vot secret consultativ, o listă de 2 candidați dintre chiriarhii eligibili, cu motivarea fiecărei propuneri.",
+       "Rânduiala votării, pas cu pas: președintele, ajutat de Secretarul Sfântului Sinod, verifică dacă buletinele sunt ștampilate și cuprind numele chiriarhilor eligibili, afară de cazul în care vreunul s-ar retrage de pe listă.",
+       "Al doilea pas: la apelul secretarului, fiecare votant primește un buletin, sărută Sfânta Evanghelie și, mergând în cabina de votare, cu frică de Dumnezeu și dragoste de Biserică, bifează numele celui pe care îl socotește vrednic; înainte de a ieși, împăturește buletinul în patru, așa încât ștampila să fie văzută.",
+       "Al treilea și al patrulea: fiecare votant pune buletinul în prima urnă; votarea este obligatorie, iar buletinele nebifate, bifate greșit sau cu adăugiri sunt voturi nule și nu se iau în seamă.",
+       "Numărarea: președintele numără buletinele, trecându-le din prima urnă în a doua; numărul lor trebuie să fie egal cu al votanților prezenți. Apoi desface fiecare buletin din a doua urnă, citește cu voce tare numele bifat și îl pune în prima urnă, iar secretarul înscrie voturile.",
+       "Închiderea: secretarul verifică dacă numărul voturilor e egal cu cel al buletinelor, semnează lista întocmită în ordinea numărului de voturi și o predă președintelui, care o citește cu voce tare și o semnează.",
+       "La egalitate: se organizează o nouă votare la care participă doar cei aflați la egalitate, până când vor rezulta primii doi eligibili cu cele mai multe voturi. Pe listă sunt înscriși, în ordinea Dipticelor, primii doi.",
+       "A doua treaptă, Colegiul Național Consultativ: Sinodul Permanent se consultă, într-o ședință specială, cu membrii clerici și mireni din Adunarea Națională Bisericească și cu membrii Adunării Eparhiale a Arhiepiscopiei Bucureștilor, la care se adaugă decanul Facultății de teologie și directorul Seminarului teologic din Arhiepiscopia Bucureștilor. Aceștia, împreună, formează Colegiul Național Consultativ.",
+       "Unde și când: consultarea are loc la sediul Patriarhiei Române, la data stabilită de locțiitorul de Patriarh împreună cu Sinodul Permanent.",
+       "Ce se cere Colegiului: opinia privind menținerea listei celor doi candidați sau completarea ei motivată cu încă un candidat eligibil. Dacă votul deschis al Colegiului e pozitiv, adică jumătate plus unu din voturile valide, se trece la votare secretă pentru încă un candidat.",
+       "Cine votează acolo: numai membrii organismelor bisericești participanți la ședința specială; membrii Sinodului Permanent nu votează. Numele celui care obține jumătate plus unu din voturile valide se adaugă pe listă de către Sfântul Sinod.",
+       "A treia treaptă, alegerea, art. 128: lucrările Sfântului Sinod sunt deschise și închise de locțiitorul de Patriarh și sunt prezidate de ierarhul eparhiot cu cea mai mare vechime în slujirea arhierească, în ordinea Dipticelor, după Condica Sfântă a hirotoniei arhiereilor.",
+       "Biroul Sfântului Sinod: președintele e asistat, ca bărbați de încredere, de primii doi episcopi-vicari sau arhierei-vicari cu cea mai mare vechime; secretar de ședință este episcopul-vicar sau arhiereul-vicar cu cea mai nouă hirotonie. Aceștia patru alcătuiesc Biroul.",
+       "Urnele și buletinele: cei doi asistenți arată celor prezenți că amândouă urnele sunt goale; buletinele poartă pe un colț ștampila Sfântului Sinod, iar pe fiecare sunt înscrise, în ordinea Dipticelor, numele celor doi sau trei candidați nominalizați.",
+       "Majoritatea pentru Patriarh: devine Patriarh ales candidatul care a obținut două treimi din totalul voturilor valide. Dacă niciunul nu întrunește numărul, se organizează o nouă votare între primii doi, iar votarea se repetă până la obținerea celor două treimi.",
+       "Încheierea: rezultatul se consemnează într-un proces-verbal la care se anexează buletinele; președintele anunță solemn numele celui ales, apoi predă conducerea ședinței locțiitorului de Patriarh, spre a o închide.",
+       "Eligibilitatea pentru mitropolit, art. 129: oricare dintre mitropoliții onorifici, arhiepiscopii, arhiepiscopii onorifici sau episcopii eparhioți membri ai Sfântului Sinod, doctori sau licențiați în teologie, cu aceleași însușiri, cu o vechime de cel puțin 7 ani de la întronizarea în eparhia pe care o păstoresc și cu vârsta de până la 70 de ani.",
+       "Situația care lărgește lista: dacă numărul ierarhilor eparhioți care împlinesc condițiile coboară la minimum patru, sau dacă scaunul vacant de mitropolit se află în afara granițelor țării, pe listă sunt incluși, după consultarea prealabilă a chiriarhilor lor, episcopi-vicari patriarhali, episcopi-vicari și arhierei-vicari.",
+       "Nerespectarea listei: duce la anularea de către Sfântul Sinod a propunerii Sinodului mitropolitan.",
+       "Nota canonică pentru mitropolit: tot canoanele 34 apostolic și 9 Antiohia. Fiind întâistătător al unei mitropolii, se impun pentru el, principial, aceleași condiții ca pentru patriarh; nu poate fi ales decât dintre ierarhii membri ai Sfântului Sinod, și anume dintre cei cunoscuți printr-o activitate pastorală susținută de minimum șapte ani.",
+       "Cine propune: Sinodul mitropolitan, prezidat de Patriarhul României sau de locțiitorul desemnat canonic și statutar, stabilește prin vot secret consultativ o listă de 2 candidați, în ordinea Dipticelor, cu motivarea fiecărei propuneri.",
+       "Cu cine se consultă apoi: cu membrii Adunării eparhiale ai eparhiei vacante, la care se adaugă membrii clerici și mireni din celelalte eparhii ale mitropoliei, delegați în Adunarea Națională Bisericească, plus un decan și un director de la unitățile de învățământ teologic din mitropolie. Consultarea are loc la sediul mitropoliei vacante.",
+       "Majoritatea pentru mitropolit: devine mitropolit ales candidatul care a obținut jumătate plus unu din totalul voturilor valide; dacă niciunul nu întrunește, se organizează o nouă votare între primii doi; în caz de paritate, decid sorții.",
+       "Eligibilitatea pentru arhiepiscop, art. 130 alin. 1: episcopii eparhioți, episcopii-vicari patriarhali, episcopii-vicari și arhiereii-vicari, cu vârsta între minimum 35 și cel mult 70 de ani, doctori sau licențiați în teologie, cu aceleași însușiri.",
+       "Eligibilitatea pentru episcop eparhiot, alin. 2: episcopii-vicari patriarhali, episcopii-vicari, arhiereii-vicari, arhimandriții și preoții văduvi prin deces, care împlinesc condițiile de la alin. 1 și 4.",
+       "Cum se propun: vicarii, după consultarea prealabilă a chiriarhului lor; arhimandriții și preoții văduvi, numai la propunerea scrisă și motivată a chiriarhului eparhiei de care aparțin. Episcopii-vicari și arhiereii-vicari de la eparhiile vacante sunt înscriși de drept pe lista eligibililor pentru scaunele chiriarhale ale eparhiilor în care lucrează.",
+       "Cele șapte condiții din art. 130 alin. 4 pentru arhimandriți și preoți văduvi: vârsta de cel puțin 35 de ani, viață duhovnicească aleasă și recomandarea duhovnicului; dovadă constantă de ascultare față de chiriarh și de fidelitate față de Centrul eparhial; doctori, absolvenți de masterat sau cel puțin licențiați în teologie, cu media minimă de 8,50.",
+       "Urmarea condițiilor: să fi publicat cel puțin o carte sau 10 studii teologice științifice de minimum 10 pagini fiecare, redactate cu onestitate academică; cel puțin 5 ani de slujire liturgică și de activitate administrativă; buni cunoscători ai cel puțin unei limbi moderne de circulație internațională; buni oratori, cu capacitate de comunicare deosebită și spirit de lucru în echipă.",
+       "Derogările: în cazuri excepționale, de urgență pastorală și misionară, cu precădere privind eparhiile din afara granițelor țării sau situații asemănătoare din țară, Sfântul Sinod poate aproba derogări de la condițiile de la literele d, e și f, adică publicațiile, vechimea și limba străină.",
+       "Dosarul: propunerea dintre arhimandriți sau preoți văduvi trebuie însoțită de recomandarea scrisă a chiriarhului, de curriculum vitae și de memoriul de activitate.",
+       "Alegerea vicarilor, art. 131: se face prin votul secret al Sfântului Sinod, cu jumătate plus unu din totalul voturilor valide. Episcopii-vicari patriarhali se aleg la propunerea Patriarhului României, făcută în consultare cu Sinodul Permanent; episcopii-vicari și arhiereii-vicari de la eparhii, la propunerea chiriarhului, făcută în consultare cu Sinodul mitropolitan.",
+       "O condiție dublă la vicari: niciun candidat nu poate fi ales dacă nu a obținut jumătate plus unu din voturile valide și dacă nu a întrunit un număr de voturi egal cu o treime din numărul ierarhilor prezenți.",
+       "Eparhiile din afara granițelor, art. 132: alegerea mitropoliților, arhiepiscopilor și episcopilor de la eparhiile ortodoxe române din afara granițelor se face de Sfântul Sinod din cei unu sau doi candidați propuși de Adunarea eparhială a eparhiei vacante, după statutul propriu al acesteia, aprobat de Sfântul Sinod.",
+       "Dacă e un singur candidat: iar acela nu este ales de Sfântul Sinod, Adunarea eparhială va propune un al doilea candidat.",
+       "Vicarii de peste hotare: se aleg prin vot secret de Sfântul Sinod, la propunerea chiriarhului, făcută în consultare cu Sinodul mitropolitan sau cu organismele eparhiale prevăzute în statutele proprii.",
+       "Întronizarea, art. 133: se face potrivit rânduielilor canonice și după datinile Bisericii Ortodoxe Române. Numele celor aleși se comunică Președintelui României, prim-ministrului și instituției administrației publice centrale de resort; întronizarea ierarhilor eparhioți din afara granițelor va fi adusă la cunoștința principalelor autorități civile și bisericești din țările respective.",
+       "Cele trei gramate: gramata sinodală, emisă de Sfântul Sinod pentru Patriarhul României; gramata patriarhală, emisă de Patriarhul României pentru mitropoliți și pentru ierarhii eparhiilor aflate sub autoritatea directă a Patriarhiei; gramata mitropolitană, emisă de mitropolit pentru arhiepiscopii și episcopii din mitropolie.",
+       "Pentru vicari: Președintele Sfântului Sinod emite actul patriarhal de confirmare a alegerii.",
+       "Dacă cel ales nu e arhiereu: va fi hirotonit de mitropolitul locului împreună cu cel puțin alți doi arhierei, și numai după aceea poate primi gramata de întronizare ori actul de confirmare, după caz."
+      ],
+      "extra": [
+       "Articolele din Statut: 126–133, paginile 208–229 ale ediției adnotate.",
+       "Pentru lucrarea de laborator, firul cel mai bun e acesta: regula generală din art. 126, apoi temeiurile canonice din notele ediției adnotate (can. 4 și 6, I ec.; 3 Trulan; 19 și 23 Antiohia pentru alegerea de către sinod; 6 Sardica și 50 Cartagina pentru consultarea clerului și a mirenilor; 25, IV ec. pentru termen; 34 ap. și 9 Antiohia pentru condiția vechimii), apoi tensiunea cu canoanele care opresc transferul (14 ap.; 15, I ec.; 5, IV ec.; 21 Antiohia; 48 Cartagina; 1 și 2 Sardica) și soluția de iconomie a Sfântului Sinod.",
+       "Două nepotriviri pe care le poți semnala tu însuți în lucrare, fiindcă ediția adnotată le semnalează: termenul de 60 de zile al Statutului față de cele trei luni ale canonului 25 al Sinodului IV; și oprirea absolută a transferului în canoane față de îngăduința de după șapte ani."
+      ],
+      "termeni": [
+       [
+        "Diptice",
+        "Ordinea de precădere a ierarhilor; după ea se înscriu numele pe buletinele de vot."
+       ],
+       [
+        "Condica Sfântă",
+        "Registrul hirotoniilor arhiereilor, după care se stabilește vechimea."
+       ],
+       [
+        "Colegiul Național Consultativ",
+        "Sinodul Permanent cu Adunarea Națională Bisericească, Adunarea eparhială a Bucureștilor, un decan și un director."
+       ],
+       [
+        "vot secret consultativ",
+        "Votul prin care se stabilește lista de candidați, deosebit de votul de alegere."
+       ],
+       [
+        "gramată de întronizare",
+        "Actul prin care se întronizează cel ales: sinodală, patriarhală sau mitropolitană."
+       ],
+       [
+        "locțiitor de Patriarh",
+        "Ierarhul care deschide și închide lucrările alegerii de Patriarh."
+       ],
+       [
+        "Birou al Sfântului Sinod",
+        "Președintele de ședință, doi bărbați de încredere și secretarul, la alegerea Patriarhului."
+       ],
+       [
+        "iconomie statutară",
+        "Tâlcuirea prin pogorământ a unui canon de către Sfântul Sinod, cum e la transferul episcopilor."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care e regula generală a art. 126 și temeiurile ei canonice?",
+        "Alegerea de Patriarh, mitropolit, arhiepiscop și episcop eparhiot se face prin vot secret de Sfântul Sinod, după consultarea clerului și a mirenilor, în cel mult 60 de zile de la vacantare; sinodul e constituit cu trei pătrimi din membri. Temeiuri: can. 4 și 6, I ec., 3 Trulan, 19 și 23 Antiohia pentru alegerea sinodală; 6 Sardica și 50 Cartagina pentru consultare; 25, IV ec. pentru termen; 19, IV ec., 76 Cartagina, 40 Laodiceea, 6 Sardica pentru cvorum."
+       ],
+       [
+        "Cum se alege Patriarhul, pas cu pas?",
+        "Sfântul Sinod, prezidat de mitropolitul cu cea mai mare vechime care anunță că nu primește candidatura, stabilește prin vot secret consultativ o listă de doi candidați. Apoi Sinodul Permanent se consultă cu Colegiul Național Consultativ, care poate cere completarea listei cu un al treilea. În fine, Sfântul Sinod alege, iar Patriarh devine cel care obține două treimi din voturile valide, votarea repetându-se până la acea majoritate."
+       ],
+       [
+        "Care sunt condițiile de eligibilitate pe trepte?",
+        "Pentru Patriarh: mitropolit, arhiepiscop sau episcop eparhiot în funcțiune, cetățean român, doctor sau licențiat în teologie, cu cel puțin 7 ani de slujire ca ierarh eparhiot. Pentru mitropolit: ierarh membru al Sfântului Sinod, cu 7 ani de la întronizare și până la 70 de ani. Pentru arhiepiscop: între 35 și 70 de ani. Pentru episcop eparhiot: și arhimandriții și preoții văduvi, cu cele șapte condiții din art. 130 alin. 4."
+       ],
+       [
+        "Cum se raportează Statutul la canoanele care opresc transferul episcopilor?",
+        "Canoanele 14 ap., 15 I ec., 5 IV ec., 21 Antiohia, 48 Cartagina, 1 și 2 Sardica opresc în chip absolut transferul. Statutul îngăduie alegerea la altă eparhie de același rang după șapte ani de păstorire, iar ediția adnotată spune că aceasta este o tâlcuire prin iconomie a acelor canoane de către Sfântul Sinod, și totodată o promovare pe temeiul rezultatelor pastorale."
+       ]
+      ],
+      "test": [
+       [
+        "Alegerea ierarhilor se face în termen de cel mult:",
+        [
+         "30 de zile",
+         "60 de zile",
+         "trei luni"
+        ],
+        1
+       ],
+       [
+        "Sfântul Sinod e constituit statutar, la alegeri de ierarhi, cu:",
+        [
+         "jumătate plus unu",
+         "două treimi",
+         "trei pătrimi"
+        ],
+        2
+       ],
+       [
+        "Patriarhul se alege cu:",
+        [
+         "jumătate plus unu",
+         "două treimi din voturile valide",
+         "trei pătrimi"
+        ],
+        1
+       ],
+       [
+        "Mitropolitul se alege cu:",
+        [
+         "jumătate plus unu din voturile valide",
+         "două treimi",
+         "unanimitate"
+        ],
+        0
+       ],
+       [
+        "Vechimea cerută pentru a fi eligibil ca Patriarh este de cel puțin:",
+        [
+         "5 ani",
+         "7 ani",
+         "10 ani"
+        ],
+        1
+       ],
+       [
+        "Îngăduința de a trece la altă eparhie după șapte ani este, după ediția adnotată:",
+        [
+         "o aplicare directă a canoanelor",
+         "o tâlcuire prin iconomie",
+         "o abrogare a canoanelor"
+        ],
+        1
+       ]
+      ]
      }
     ]
    }
