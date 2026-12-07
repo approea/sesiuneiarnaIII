@@ -6632,7 +6632,7 @@ window.PLATFORMA = {
     "Fișa model are trei rubrici: A. idei principale; B. un aspect care mi-a atras atenția; C. observații din seminar."
    ],
    "materie": {
-    "sursa": "Modulele 1–5, despre India, sunt alcătuite din rezumatul de test al lecturilor (Achimescu, „India. Religie și filosofie”; M. Itu; M. Handoca). Modulele 6–15, despre religia grecilor, sunt scrise direct din Pr. Nicolae Achimescu, „Religii ale lumii antice”, paginile anunțate pentru examen: 282–291, 294–309 și 318–334. Modulele 16–20 sunt scrise din „India. Religie și filosofie”, paginile 118–156 (lecturile temelor T8 și T9). Modulele 21–28 sunt scrise capitol cu capitol din aceeași carte, capitolul al II-lea, Vedismul și postvedismul, paginile 24–88. Modulele 29–32 sunt scrise din capitolul al III-lea, Hinduismul, paginile 89–117. Nu înlocuiesc cartea",
+    "sursa": "Modulele 1–5, despre India, sunt alcătuite din rezumatul de test al lecturilor (Achimescu, „India. Religie și filosofie”; M. Itu; M. Handoca). Modulele 6–15, despre religia grecilor, sunt scrise direct din Pr. Nicolae Achimescu, „Religii ale lumii antice”, paginile anunțate pentru examen: 282–291, 294–309 și 318–334. Modulele 16–20 sunt scrise din „India. Religie și filosofie”, paginile 118–156 (lecturile temelor T8 și T9). Modulele 21–28 sunt scrise capitol cu capitol din aceeași carte, capitolul al II-lea, Vedismul și postvedismul, paginile 24–88. Modulele 29–37 sunt scrise din capitolul al III-lea, Hinduismul, paginile 89–217. Nu înlocuiesc cartea",
     "capitole": [
      {
       "titlu": "1. Orientul și Occidentul",
@@ -8858,7 +8858,7 @@ window.PLATFORMA = {
        "Amănuntul teologic cel mai însemnat al mitului: Indra nu ucide dragonul o singură dată, ci în chip repetat, și e rugat să-l ucidă mereu pe Vritra și în viitor, ca să dea drumul apelor. Din această perspectivă, jertfirea dragonului e premisa unei continuități a vieții, a biruinței vieții asupra morții tocmai prin moarte, prin jertfă, dar nu printr-o jertfă oarecare, ci printr-o jertfă violentă.",
        "Maruții, Maruts: oaste de luptători tineri, de aceeași vârstă, care îl sprijină pe Indra. Mari și puternici, înarmați cu lănci scânteietoare, zboară prin aer în care de aur; când apar ei, totul se cutremură, iar tunetul, ploaia și vântul le urmează drumul. În timpul luptei cântă, ca să dea puteri în plus lui Indra.",
        "Cei doi Așvini, literal „călăreții”, cunoscuți și ca Nasatyas: frați gemeni, nedespărțiți ca cei doi ochi, ca cele două mâini, cu toate că se spune despre ei că s-au născut separat. Sunt comparabili cu dioscurii greci sau cu castorii din religia vechilor romani.",
-       "Ce fac Așvinii: purtă grijă de fertilitate și sănătate, dăruiesc copii soției unui bărbat sterp, fac să curgă din nou laptele vacii și se îngrijesc ca fecioarele să se căsătorească. Totodată sunt medici cerești, care îi ajută pe bolnavi și pe suferinzi, și pot vindeca chiar orbi și ologi.",
+       "Ce fac Așvinii: purta grijă de fertilitate și sănătate, dăruiesc copii soției unui bărbat sterp, fac să curgă din nou laptele vacii și se îngrijesc ca fecioarele să se căsătorească. Totodată sunt medici cerești, care îi ajută pe bolnavi și pe suferinzi, și pot vindeca chiar orbi și ologi.",
        "Pushan, zeul care se îngrijește de bunăstarea poporului: invocat ca cel care cunoaște drumurile și toate cărările, fiind ocrotitorul și stăpânul lor. Toți călătorii din perioada vedică îi cereau ocrotire ca să scape de primejdiile drumului; cu ajutorul lui se putea afla o pășune bună, și tot el aducea înapoi vitele rătăcite, de unde numele de pasupa, „ocrotitorul vitelor”. Deseori e pus în legătură cu soarele, iar comentatorii indieni îl identifică de-a dreptul cu el.",
        "Vishnu, invocat doar în câteva imnuri vedice: pare să fi îndeplinit o funcție de reglementare a ordinii cosmice. Trăsătura lui esențială sunt cei trei pași prin care măsoară pământul; doi sunt văzuți de om, însă al treilea, cel mai înalt, trece cu totul dincolo de spațiul omenesc. El instituie „anul”, alcătuit din patru anotimpuri de câte nouăzeci de zile și nopți, asemenea unei roți care se pune în mișcare.",
        "Vishnu și Indra: în lupta împotriva dragonului Vritra, Vishnu face spațiu pentru Indra prin pașii lui mari; de aceea se spune că ei doi ar fi extins împreună spațiul atmosferic și cosmic.",
@@ -9212,7 +9212,7 @@ window.PLATFORMA = {
        "Atman ca sine individual: factorul care stă la temelia funcțiunilor senzoriale și care mijlocește legătura între ele, deși rămâne nevăzut. Ca și prana, e corelat cu cunoașterea: constă din cunoaștere, vijñana, și e Ființa care reprezintă lumina lăuntrică a inimii.",
        "Paradoxul lui: ca purtător și suport al cunoașterii, atman poate recunoaște toate lucrurile, dar rămâne în același timp de necunoscut. „El este Sinele tău atotlăuntric... Nu-l poți vedea pe văzătorul vederii; nu-l poți auzi pe auzitorul auzirii; nu-l poți gândi pe gânditorul gândirii; nu-l poți cunoaște pe cunoscătorul cunoașterii.”",
        "Textul care arată de ce nu trebuie căutat pe bucăți: „Nimeni nu-l vede, căci el este neîntreg: răsuflând, numele său este «suflu»; vorbind, «glas»; văzând, «văz»; auzind, «auz»; gândind, «gând». Acestea nu sunt decât numele acțiunilor sale. Cel care meditează la unul câte unul din ele, acela nu știe... Să mediteze la el ca «Sine», căci toate devin aici unul. Ceea ce trebuie urmărit în Totul este Sinele, căci prin el se știe Totul.”",
-       "Atman ca Sine universal: e cu mult mai mult decât sinele sau sufletul individual, e și temeiul existenței. Asta presupune că atman și Brahman sunt identici, iar atman-ul pe care îl purtă omul e identic cu principiul suprem al existenței: „Sinele meu dinlăuntrul inimii este Brahman. Cu el mă voi contopi după moarte.”"
+       "Atman ca Sine universal: e cu mult mai mult decât sinele sau sufletul individual, e și temeiul existenței. Asta presupune că atman și Brahman sunt identici, iar atman-ul pe care îl purta omul e identic cu principiul suprem al existenței: „Sinele meu dinlăuntrul inimii este Brahman. Cu el mă voi contopi după moarte.”"
       ],
       "extra": [
        "Sursa: Nicolae Achimescu, India. Religie și filosofie, capitolul II, secțiunea 4.1, Omul. Elemente de fiziologie și psihologie, paginile 46–52.",
@@ -10557,7 +10557,7 @@ window.PLATFORMA = {
      },
      {
       "titlu": "31. Panteonul hinduist: divinitățile masculine",
-      "intro": "Zeii hinduismului nu sunt zeii Vedelor, deși le purtă numele. Varuna, Indra, Agni și Soma rămân, dar nu mai sunt figuri centrale, iar doi zei care în Vede aveau un rol inferior, Vishnu și Șiva, ajung cele mai proeminente figuri ale panteonului indian. Modulul dă triada Vishnu, Șiva și Brahma, cu cele zece avataruri ale lui Vishnu.",
+      "intro": "Zeii hinduismului nu sunt zeii Vedelor, deși le purta numele. Varuna, Indra, Agni și Soma rămân, dar nu mai sunt figuri centrale, iar doi zei care în Vede aveau un rol inferior, Vishnu și Șiva, ajung cele mai proeminente figuri ale panteonului indian. Modulul dă triada Vishnu, Șiva și Brahma, cu cele zece avataruri ale lui Vishnu.",
       "retine": "În hinduism zeii se aseamănă în multe privințe oamenilor: locuiesc pe muntele Meru și sunt mai puternici decât pământenii, dar nu-i pot apăra pe oameni de ciclul reîncarnărilor, fiindcă și ei se supun legii neîndurătoare a karmei. Când faptele lor bune s-au consumat, și ei trebuie să se reîncarneze după merite.",
       "ob": [
        "să arăți ce se schimbă în panteon și în relația zeu-om la trecerea de la vedism la hinduism",
@@ -10962,6 +10962,1018 @@ window.PLATFORMA = {
          "sunt asemănătoare",
          "nu trebuie insistat asupra pretinselor asemănări",
          "au aceeași origine"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "33. Cele șase darshane. Vedanta",
+      "intro": "Sanscrita nu are un cuvânt pentru „filosofie”. Un sistem se numește darshana, „punct de vedere”, de la rădăcina dri, „a vedea”, „a contempla”. Modulul dă cele șase sisteme ortodoxe și apoi, pe îndelete, Vedanta, de la forma ei dinainte de Șankara până la marele filosof care a sistematizat-o și la portretul omului „eliberat în timpul vieții”.",
+      "retine": "Conceptul de temelie al lui Șankara e advaita, „non-dualitatea”, nediferențierea și non-distincția lui Brahman absolut. Pluralitatea lumii aparente e rodul iluziei, maya, iar pricina ei primordială e avidya, necunoașterea, care ține sufletele în prinsoarea ciclului reîncarnărilor. Iar Brahman creează lumea prin prefacere, vivarta, nu prin evoluție, parinama.",
+      "ob": [
+       "să dai cele șase darshane, întemeietorii lor și felul cum sunt privite laolaltă",
+       "să prezinți Vedanta presankariană, cu cele trei teorii despre atman și Brahman",
+       "să prezinți advaita lui Șankara și rolul lui avidya",
+       "să descrii omul eliberat în timpul vieții, jivanmukta"
+      ],
+      "puncte": [
+       "Cum stau Upanișadele față de filosofie: nu le putem privi ca pe sisteme filosofice, dar nu există nicio îndoială că ideile din ele au îmboldit în mare măsură gândirea sistematică de mai târziu, alcătuindu-i chiar temelia.",
+       "Ce cereau acele idei: identitatea dintre sinele individual și Sinele universal, doctrina karmică și năzuințele spre eliberare cereau deodată o cercetare sistematică și migăloasă, dar și căutarea unor metode potrivite pentru adevărata eliberare de sub stăpânirea acestei existențe.",
+       "Cele șase școli socotite „ortodoxe”, adică mergând pe linia hinduismului clasic și neînduplecat: Vedanta, Mimamsa, Samkhya, Yoga, Nyaya și Vaiseshika.",
+       "De ce se numesc darshane: sanscrita nu are un cuvânt care să corespundă termenului european de „filosofie”. Un sistem filosofic se cheamă darshana, „un punct de vedere, înțelegere, doctrină, mod de a privi lucrurile”, iar rădăcina termenului e dri, „a vedea”, „a contempla”, „a înțelege”.",
+       "Cum sunt privite laolaltă: din punct de vedere hindus, aceste filosofii clasice sunt socotite a fi cele șase aspecte ale unei tradiții hinduse ortodoxe unice. Deși aparent se contrazic, sunt înțelese ca expresii complementare ale adevărului unic asupra diverselor planuri ale conștiinței hinduse, ca intuiții completive din diferite unghiuri ale realității unice.",
+       "Întemeietorii, reali sau presupuși: Kapila, Patanjali, Jaimini, Vyasa, Gautama și Kanada. Ar trebui priviți mai degrabă ca școli în sine decât ca indivizi, fiindcă în afara numelor lor nu se cunoaște nimic despre ei.",
+       "Ce sunt Sutrele lor: un adevărat prolog al unei hermeneutici de mai târziu, fiecare dintre punctele de vedere prezentate cuprinzând argumente împotriva celorlalte.",
+       "Observația lui Eliade despre cronologie: orice tratat filosofic indian reiterează concepte anterioare datei redactării sale, de cele mai multe ori străvechi. Dacă într-un text filosofic apare o nouă tâlcuire a unui concept deja impus, asta nu înseamnă că acea tâlcuire n-a fost deja anticipată în altă parte. Iar dacă uneori se izbutește fixarea aproximativă a datei anumitor scrieri, abia din primele secole după Hristos, e aproape cu neputință de stabilit cronologia ideilor filosofice înseși.",
+       "Cuvântul din Satapatha-Brahmana cu care manualul deschide secțiunea, spus deodată cu titlu de glorie și de resemnare: „omul se naște într-o lume confecționată de el însuși”.",
+       "Ce înseamnă vedanta: literal, „sfârșitul Vedei”, și desemna Upanișadele, care cronologic vin după textele vedice.",
+       "Cum s-a îngustat termenul: deși la început Vedanta privea ansamblul doctrinelor upanișadice, mai târziu, mai precis în primele secole după Hristos, noțiunea desemna sistemul filosofic cu același nume dintre cele șase. E vorba de Vedanta presistematică sau presankariană, de dinainte de marele filosof Șankara, din secolul al VIII-lea, care are meritul neîndoielnic de a fi sistematizat această doctrină.",
+       "Cea mai veche lucrare păstrată: textele Brahma-sutra, atribuite lui Badarayana și redactate pe la începutul erei creștine. Nu poate fi însă și prima din această categorie, fiindcă Badarayana citează numele și concepțiile altor numeroși predecesori ai săi.",
+       "Cele trei teorii despre raportul dintre sufletele individuale și Sinele universal, pe care Badarayana le amintește cu numele celor care le-au lansat. Întâia: atman și Brahman sunt identici dintotdeauna și pentru totdeauna.",
+       "A doua: atman și Brahman sunt, până la eliberare, cu totul deosebiți și despărțiți. A treia: sufletele individuale sunt de esență divină, dar nu identice cu Brahman.",
+       "Ce urmărea Badarayana: probabil conturarea unei doctrine după care Brahman reprezenta cauza materială și eficientă a tot ce există și, totodată, temei al atmanilor individuali.",
+       "Cum e exprimată această interrelație paradoxală dintre creație și Absolutul anonim, ascuns înlăuntrul unor învelișuri pieritoare: deseori în „ghicitori” și „strofe enigmatice” care amintesc de poeziile obișnuite pentru copii. De pildă: „Orbul a găsit giuvaerul; cel fără degete l-a ridicat; cel fără grumaz și l-a pus la gât; și cel fără glas i-a adus laude.”",
+       "Cealaltă problemă de temelie a perioadei presankariene: raportul dintre Brahman, creație și maya.",
+       "Ce se schimbă: mai vechiul concept legat de creația cosmică, ca manifestare a forței magice a lui Brahman, iese din uz, iar o precumpănire deosebită capătă maya ca iluzie individuală. În această perioadă maya primește mai degrabă înțelesul de „ignoranță”, „neștiință”, avidya, și e asemănată cu visul.",
+       "Ce urmează: „realitățile” multiforme din lumea de afară reprezintă expresia aceleiași iluzii, ca și cuprinsul visurilor. Se conturează tot mai apăsat tendința de a muta tot ce e socotit aparent real spre Absolutul nediferențiat și indivizibil, spre Unul-Tot.",
+       "Concluzia neînduplecată: dacă Brahman însuși e veșnica Unitate-Totalitate, înseamnă că nu doar cosmosul, adică multiplicitatea obiectelor, e iluzoriu, ci și multiplicitatea sau pluralitatea sufletelor individuale.",
+       "Ce afirma Gaudapada, maestru vedantin cu multă vreme înainte de Șankara: că pluralitatea sufletelor individuale e un simplu produs al iluziei. De fapt nu există decât o singură Realitate, o singură Ființă, Brahman, iar când sannyasinul aflat în meditație trăiește propriul său atman, el trăiește în fond lumina extatică a unui veșnic prezent.",
+       "Cum e Brahman față de ce ni se întâmplă: e autorul real al tuturor faptelor, dar totodată nepătimitor față de tot ce i se întâmplă oricărui individ, în suferință sau bucurie. „Realitățile” traumatizante sau exuberante pe care le trăiește cineva nu sunt pentru Brahman decât simple „nume”, „cuvinte”, fără ca prin asta el să se simtă atins cu ceva.",
+       "Textul din Taittiriya-Aranyaka care o spune: „Cuvinte, doar cuvinte, nimic altceva decât cuvinte, sunt în mine. Nu sunt om, și totuși sunt bărbat și femeie; sunt înrădăcinat în pământ, și totuși mă mișc nestingherit; săvârșesc acum sacrificii, am săvârșit sacrificii și voi săvârși sacrificii. Ființele vii, pentru mine, săvârșesc sacrificii; ființele vii sunt animalele mele de sacrificiu; și totuși eu sunt animalul de sacrificiu, legat cu frânghia, umplând întreaga lume.”",
+       "Ce face doctrina vedantină presankariană cu jertfa, și e consecința cea mai tăioasă: adevăratul autor principal al jertfelor și al tuturor celorlalte acte făcute de orice creatură nu e altul decât Brahman însuși, Absolutul anonim și atoateprezent.",
+       "Cât de departe merge: el nu e doar făptuitorul jertfei, ci e prezent și în toate uneltele folosite la ea; se identifică și cu „animalul de sacrificiu”, adică victima legată de stâlp și pregătită să fie ucisă. Deci Brahman e deodată jertfitorul și uneltele de jertfă, principiul atoateprezent, atoatepătrunzător, universal, însuflețitor al întregii existențe fenomenale.",
+       "Textul din Bhagavadgita: „Brahman este aducerea ofrandei, Brahman este ofranda jertfită de Brahman; cel care meditează la sacrificiul lui Brahman trebuie să intre în Brahman.” Sacerdotul slujitor, jertfa însăși, zeii cărora i se aduce și uneltele folosite nu erau decât forme fenomenale asumate de Brahman.",
+       "Ce presupune o asemenea viziune: o depreciere sau chiar o desființare a individului, o nesocotire aproape totală a evoluției individuale, a însușirilor unice ale diferiților bărbați și femei care alcătuiesc nucleul societății. Idealul râvnit de civilizația brahmană viza tocmai desființarea propriei realități, anularea de sine: fiecare era totul și nimic.",
+       "Șankara, personalitatea cea mai reprezentativă a sistemului, trăitor cam între 780 și 820: meritul lui e de a fi sistematizat întreaga doctrină a predecesorilor săi.",
+       "Ce a scris: comentarii complete la Upanișade, la Bhagavadgita și la Vedanta-sutra lui Badarayana, dar și lucrări care îi aparțin cu totul, prin noutatea doctrinelor din ele: Upadesa-sahasri, „Învățătura în o mie de versuri”, Atma-bodha, „Luminarea în atman”, Vivekacudamani, „Diadema discernământului”.",
+       "Ce a izbutit: să tragă ultimele consecințe metafizice pe marginea misticii atman-Brahman și să creeze astfel un sistem teologic cu o puternică amprentă monistă, panenteistă.",
+       "Advaita, conceptul lui de temelie: „non-dualitatea”, nediferențierea și non-distincția lui Brahman absolut. Acest principiu universal e impersonal și necalificabil, iar toate atributele pe care încercăm să i le dăm nu sunt altceva decât simple negații ale finitudinii.",
+       "Ce e pluralitatea lumii aparente: rodul iluziei, maya, noțiune întâlnită chiar în cele mai vechi Upanișade și în Vedanta presankariană.",
+       "Care e pricina primordială a acestei iluzii: avidya, „ignoranța”, „necunoașterea”, care ține sufletele individuale în prinsoarea ciclului reîncarnărilor.",
+       "Unde își are rădăcinile ignoranța, după Șankara: în ultimă instanță în însuși Brahman, în Parameșvara, „Stăpânul suprem”, desemnat în accepțiunea upanișadică drept mayavin, „Vrăjitorul”.",
+       "Cine se poate socoti eliberat: toți cei care ajung să perceapă iluzia lumii fenomenale atât de diversificate și non-dualitatea, advaita, adevăratului Sine; ei se vor contopi după moarte cu acesta.",
+       "Cum e Brahman în gândirea sankariană: singura realitate pură, existentă în sine și prin sine; există fără calificare, nirguna, fără specificare, nirvisesa, într-o stare izolată, kevala, de orice formă particulară.",
+       "Ce e el pentru lume: fiind substratul unic, comun oricărei realități, e sinele, atman, imanent oricărei ființe psihice; e și substratul întregului Univers, pe care îl creează prin prefacere, vivarta, nu prin evoluție, parinama, trecând lumii fenomenale propria-i realitate.",
+       "Ce urmează din izolarea lui: pentru că e izolat, în unicitatea sa, de pluralitatea lucrurilor, rămâne necontenit transcendent față de această lume, care tocmai din pricina izolării de substratul oricărei existențe nu are, în materie de existență, decât aparență și se reduce la o simplă iluzie.",
+       "De unde pornește Șankara: de la celebra formulă upanișadică tat tvam asi, „Acela ești tu”. El socotește Sinele drept unica realitate și prețuiește toate celelalte lucruri drept produsul fantasmagoric al neștiinței.",
+       "Ce e cosmosul și ce e eul: cosmosul însuși, în ansamblu, e un efect al ignoranței, ca și „eul” lăuntric, ahamkara, identificat totdeauna greșit cu Sinele. Iluzia derutează necontenit facultățile noastre de percepție, cunoaștere și intuiție.",
+       "Ce se întâmplă când Sinele e cunoscut cu adevărat: nu mai există niciun fel de ignoranță sau iluzie, nu mai există vreo deosebire între macrocosm și microcosm, între individualitate și totalitate, deci nu mai există lume.",
+       "Textul lui Șankara din Atmapancaka: „Eu nu m-am născut; cum să existe atunci naștere sau moarte pentru mine? Eu sunt aerul vital; cum să existe atunci foame sau sete pentru mine?”",
+       "Ce nu e avidya: un principiu exclusiv negativ. E și o forță pozitivă, șakti, care produce iluzia lumii și cele „cinci învelișuri” ale acesteia.",
+       "Cele cinci învelișuri sau straturi psihosomatice suprapuse, cum le dă Vedantasara a călugărului Sadananda, din secolul al XV-lea: învelișul făcut din hrană, adică materia grosieră; învelișul format din forțele vitale; învelișul făcut din minte și simțiri; învelișul făcut din înțelegere; și învelișul făcut din fericire.",
+       "Cum lucrează avidya în cele două sensuri: sub aspectul negativ maschează Sinele, „întocmai cum un petic de nor maschează soarele”; ca principiu pozitiv proiectează pluralitatea existentă în cosmos, agitându-ne simțurile și capacitățile mentale, prilejuind suferință și fascinându-ne conștiința cu tot felul de nimicuri trecătoare și fără substanță.",
+       "Imaginea lui Șankara pentru înlăturarea învelișurilor: Sinele acoperit de cele cinci învelișuri nu strălucește, ca apa dintr-un rezervor acoperit de mase compacte de rogoz; când rogozul e înlăturat cu totul, apa limpede devine văzută, potolește chinurile setei și împarte fericire în cel mai înalt grad.",
+       "Paradoxul pe care îl semnalează Zimmer: adevărul acesta despre ignoranță nu poate fi cunoscut. Atâta vreme cât cineva rămâne în limitele ignoranței, aceasta însăși e orizontul limitativ al gândirii lui; iar așa-numiții înțelepți știutori nu-l pot cunoaște nici ei, fiindcă de îndată ce conștiința lor devine identică cu Brahman, ignoranța, cel puțin pentru el, nu mai există.",
+       "Ce urmează: se poate spune că necunoașterea, împreună cu lumea ei, există și totodată nu există; rămâne o enigmă, un mister, chiar într-o măsură mai mare decât însuși Brahman.",
+       "De ce e cu totul de neexplicat: prin însăși natura ei nu poate fi dovedită prin raționament, iar raționamentul însuși nu poate fi despărțit niciodată de ignoranță. Orice încercare de a o analiza prin raționament seamănă cu căutarea întunericului cu ajutorul întunericului.",
+       "Nici prin cunoaștere nu poate fi dovedită, rațională ori intuitivă, fiindcă odată cu trezirea cunoașterii nu mai există necunoaștere. Filosoful vedantin Suresvara: „Caracteristica propriu-zisă a ignoranței este pura ei inteligibilitate. Ea nu poate suporta nicio probă; dacă ar putea, ar fi un lucru real.”",
+       "Ce e ea, dimpotrivă: o impresie falsă, bhranti. Același filosof: „Această falsă impresie nu are suport real și este contradictorie față de orice raționament. Ea nu poate rezista acțiunii raționamentului, după cum nici întunericul acțiunii soarelui.”",
+       "Jivanmukta, omul „eliberat în timpul vieții”: trăsăturile lui sunt descrise în multe texte vedantine și conturează profilul idealului suprem al „omului divin pe pământ”.",
+       "Cu ce l-ar putea compara cineva din istoria omenirii: cu idealul patriarhului evreu, al filosofului-atlet grec, al stoicului-soldat roman, al cavalerului din Evul Mediu, al gentlemanului din secolul al XVIII-lea, al omului de știință obiectiv, al monahului, războinicului, regelui sau înțeleptului erudit confucianist.",
+       "Cum se purta, după Vedantasara a lui Sadananda: asemenea unuia care asistă la un spectacol de magie, știind că totul e un scenariu, o iluzie a simțirilor, făurită de arta magică. Dacă totuși vede ceva, nu socotește că e ceva real.",
+       "Ce nu face: nu percepe și nu se străduiește să perceapă ce se întâmplă în jurul său, fiindcă știe că nimic nu e de văzut și că orice sforțare în acest sens îl duce pe o linie greșită.",
+       "Paradoxul lui: deși își percepe propria individualitate, în deplină libertate, în lumea aparent reală, nu-și observă nici măcar propriul trup, nici lumea din care face parte, fiindcă e deplin încredințat că amândouă sunt iluzorii, simple trucuri fenomenale ale raționamentului.",
+       "Ce izbutește: să se desprindă deopotrivă de propria personalitate și de toate cele cu care vine în atingere, neidentificându-se niciodată pe sine cu sine însuși sau cu orice altceva din câte i se pare că vede. „Deși are ochi, este asemenea cuiva fără ochi; deși are urechi, el este asemenea cuiva fără urechi.”",
+       "Alt text care îl descrie: „Cel care nu vede nimic în stare de veghe, e ca și cum ar fi în somn fără vise; care, deși percepând dualitatea, o experimentează ca nonduală; care, deși angajat în activitate, este inactiv; acela, și nimeni altul, cunoaște Sinele. Acesta este adevărul.”",
+       "Ce îi mai rămâne de făcut: nimic altceva decât să ducă la bun sfârșit experimentul efectelor karmei adunate din existențele anterioare. Le trăiește ca pe un capitol terminal al biografiei sale fenomenale, realmente, dar fără să se identifice cu trupul, mintea și simțămintele care le sunt suport.",
+       "Cum își trăiește viața: își percepe viața actuală, propria istorie, purtându-se asemenea unui martor nepătimitor, nesimțitor față de tot ce i se întâmplă, față de tot ce se petrece în personalitatea sa fenomenală. Sinele său joacă rolul de luminător al personalității de care tocmai s-a desprins, doar în scopul întreținerii trupului, nu ca să dobândească vreun bine, vreo plăcere a simțirilor sau vreun alt scop vremelnic.",
+       "Cum se încheie: primește această ipostază ingrată până în clipa în care efectele karmice anterioare se epuizează. După aceea, „respirația vitală se dizolvă în Supremul Brahman, care este Fericire Lăuntrică”.",
+       "Ce se desființează în acel moment: nu mai există nicio formă de ignoranță, nici efectele ei, dispare orice temei al vreunui eu iluzoriu. Sunt nimicite toate funcțiile simțirilor care duc impresiile obiectelor din afară, dispare iluzia conștiinței de sine, fiindcă e absorbită cu totul relația eu-tu, ieșită din raportarea necontenită a unui eu iluzoriu la un tu la fel de iluzoriu.",
+       "Starea finală: lumea fenomenală a distincțiilor a fost desființată. De acum sinele individual se regăsește pe de-a-ntregul în Sinele absolut, și-a descoperit „izolarea și integrarea supremă”, parama-kaivalya, în lumea non-dualității, întrucât el e totalitatea; iar de aici înainte rămâne pentru totdeauna în această stare."
+      ],
+      "extra": [
+       "Sursa: Nicolae Achimescu, India. Religie și filosofie, capitolul III, secțiunile 4.5, 4.5.1.1 și 4.5.1.2, paginile 157–167.",
+       "Observația de metodă cea mai folositoare: cele șase darshane nu sunt școli care se combat, cum ar fi în Apus, ci sunt socotite șase puncte de vedere complementare asupra aceluiași adevăr, chiar dacă fiecare cuprinde argumente împotriva celorlalte. Dacă ți se cere să le prezinți, spune-o de la început, altfel vei da impresia că hinduismul are șase filosofii care se ceartă.",
+       "Deosebirea de teologia ortodoxă e aici mai adâncă decât oriunde în carte, fiindcă nu e doar despre Dumnezeu, ci despre lume și despre om. La Șankara lumea nu e creată, e proiectată de ignoranță, iar persoana e un „eu” iluzoriu care trebuie desființat; eliberarea e descoperirea că nu există nici lume, nici eu. În teologia ortodoxă lumea e făcută din nimic de un Dumnezeu personal, și e bună, iar persoana nu e iluzie, ci chip al lui Dumnezeu, care se mântuiește rămânând ea însăși. Nepătimirea pe care o descrie jivanmukta seamănă cu apatheia Părinților, dar e altceva: la Părinți nepătimirea e vindecarea iubirii, nu desprinderea de o lume socotită inexistentă.",
+       "Formula din Satapatha-Brahmana, „omul se naște într-o lume confecționată de el însuși”, spusă deodată cu titlu de glorie și de resemnare, e cel mai bun rezumat al întregii secțiuni."
+      ],
+      "termeni": [
+       [
+        "darshana",
+        "„Punct de vedere”; numele sanscrit al unui sistem filosofic, de la dri, a vedea."
+       ],
+       [
+        "Vedanta",
+        "Literal „sfârșitul Vedei”; la început Upanișadele, apoi sistemul filosofic."
+       ],
+       [
+        "Brahma-sutra",
+        "Cea mai veche lucrare vedantină păstrată, atribuită lui Badarayana."
+       ],
+       [
+        "advaita",
+        "„Non-dualitatea”; conceptul de temelie al lui Șankara."
+       ],
+       [
+        "avidya",
+        "Ignoranța, pricina primordială a iluziei; și forță pozitivă, șakti."
+       ],
+       [
+        "mayavin",
+        "„Vrăjitorul”; nume upanișadic al lui Parameșvara, Stăpânul suprem."
+       ],
+       [
+        "nirguna, nirvisesa, kevala",
+        "Fără calificare, fără specificare, în stare izolată; cum există Brahman."
+       ],
+       [
+        "vivarta, parinama",
+        "Prefacerea și evoluția: Brahman creează prin cea întâi, nu prin a doua."
+       ],
+       [
+        "ahamkara",
+        "„Eul” lăuntric, identificat greșit cu Sinele."
+       ],
+       [
+        "bhranti",
+        "Impresia falsă; ce este, de fapt, ignoranța."
+       ],
+       [
+        "jivanmukta",
+        "Omul eliberat în timpul vieții."
+       ],
+       [
+        "parama-kaivalya",
+        "„Izolarea și integrarea supremă”, starea finală."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt cele șase darshane și cum sunt privite?",
+        "Vedanta, Mimamsa, Samkhya, Yoga, Nyaya și Vaiseshika, socotite „ortodoxe”, adică mergând pe linia hinduismului clasic. Numele vine de la darshana, „punct de vedere, înțelegere, mod de a privi lucrurile”, de la rădăcina dri, a vedea, fiindcă sanscrita nu are un cuvânt pentru „filosofie”. Deși aparent se contrazic, și fiecare cuprinde argumente împotriva celorlalte, sunt privite ca șase aspecte ale unei tradiții unice, expresii complementare ale adevărului unic pe diverse planuri ale conștiinței. Întemeietorii, Kapila, Patanjali, Jaimini, Vyasa, Gautama și Kanada, ar trebui priviți mai degrabă ca școli, fiindcă în afara numelor nu se știe nimic despre ei."
+       ],
+       [
+        "Ce este Vedanta presankariană?",
+        "Vedanta înseamnă „sfârșitul Vedei” și desemna Upanișadele, iar din primele secole creștine numele trece la sistemul filosofic. Cea mai veche lucrare păstrată e Brahma-sutra, atribuită lui Badarayana, care citează însă predecesori, deci nu e cea mai veche. El amintește trei teorii despre raportul atman-Brahman: că sunt identici dintotdeauna; că sunt cu totul despărțiți până la eliberare; și că sufletele sunt de esență divină, dar nu identice cu Brahman. Badarayana urmărea o doctrină în care Brahman e cauza materială și eficientă a tot ce există și temei al atmanilor. Maya se schimbă din forță magică a lui Brahman în iluzie individuală, apropiată de avidya și de vis, iar Gaudapada afirmă că și pluralitatea sufletelor e produs al iluziei. Jertfa însăși îl are ca autor pe Brahman, care e deodată jertfitorul, uneltele și victima."
+       ],
+       [
+        "Ce este advaita lui Șankara?",
+        "Șankara, cam între 780 și 820, a sistematizat doctrina, scriind comentarii la Upanișade, la Bhagavadgita și la Vedanta-sutra, dar și lucrări proprii, Upadesa-sahasri, Atma-bodha, Vivekacudamani. Conceptul lui de temelie e advaita, non-dualitatea, nediferențierea lui Brahman absolut, principiu impersonal și necalificabil, ale cărui atribute nu sunt decât negații ale finitudinii. Pluralitatea lumii e rodul iluziei, maya, iar pricina ei e avidya, care, după el, își are rădăcinile în însuși Brahman, în Parameșvara, numit mayavin, Vrăjitorul. Brahman e singura realitate pură, fără calificare, nirguna, fără specificare, nirvisesa, izolat, kevala, substrat al oricărei realități și al Universului, pe care îl creează prin prefacere, vivarta, nu prin evoluție, parinama. Pornind de la tat tvam asi, el socotește cosmosul și eul, ahamkara, efecte ale neștiinței; iar când Sinele e cunoscut, nu mai există nici iluzie, nici lume."
+       ],
+       [
+        "Ce rol are avidya și de ce este de neexplicat?",
+        "Nu e doar un principiu negativ, ci și o forță pozitivă, șakti, care produce iluzia lumii și cele cinci învelișuri: cel din hrană, cel din forțele vitale, cel din minte și simțiri, cel din înțelegere și cel din fericire. Negativ, maschează Sinele ca un petic de nor soarele; pozitiv, proiectează pluralitatea și ne agită simțurile. Paradoxul, semnalat de Zimmer, e că adevărul despre ea nu poate fi cunoscut: cine e în ignoranță o are ca orizont al gândirii, iar cine s-a identificat cu Brahman nu o mai are. Deci necunoașterea există și nu există, rămânând o enigmă mai mare decât Brahman. Nu poate fi dovedită prin raționament, fiindcă raționamentul nu e despărțit de ea, și e ca și căutarea întunericului cu întunericul; nici prin cunoaștere, fiindcă odată cu ea ignoranța piere. Suresvara spune că e o impresie falsă, bhranti, care nu rezistă raționamentului, cum nici întunericul soarelui."
+       ],
+       [
+        "Cum este omul eliberat în timpul vieții?",
+        "Jivanmukta e idealul suprem al „omului divin pe pământ”, comparabil cu patriarhul evreu, filosoful-atlet grec, stoicul-soldat roman, cavalerul medieval, gentlemanul, omul de știință obiectiv, monahul sau înțeleptul confucianist. Se purta ca unul care asistă la un spectacol de magie, știind că totul e iluzie: nu se străduiește să perceapă nimic, fiindcă nimic nu e de văzut, și nu-și observă nici trupul, nici lumea. Deși are ochi, e asemenea cuiva fără ochi; deși e angajat în activitate, e inactiv. Nu-i rămâne decât să ducă la capăt efectele karmei adunate, trăindu-le ca pe un capitol terminal al biografiei fenomenale, ca martor nepătimitor. Când acele efecte se epuizează, respirația vitală se dizolvă în Supremul Brahman, care e Fericire Lăuntrică: piere ignoranța, piere iluzia conștiinței de sine, iar sinele se regăsește în Sinele absolut, în parama-kaivalya."
+       ]
+      ],
+      "test": [
+       [
+        "Cuvântul darshana vine de la rădăcina dri, care înseamnă:",
+        [
+         "a gândi",
+         "a vedea, a contempla",
+         "a vorbi"
+        ],
+        1
+       ],
+       [
+        "Cele șase darshane sunt privite de hinduși ca:",
+        [
+         "școli care se combat",
+         "șase aspecte complementare ale unei tradiții unice",
+         "trepte succesive"
+        ],
+        1
+       ],
+       [
+        "Conceptul de temelie al lui Șankara este:",
+        [
+         "advaita",
+         "ahimsa",
+         "bhakti"
+        ],
+        0
+       ],
+       [
+        "Brahman creează lumea, după Șankara:",
+        [
+         "prin evoluție, parinama",
+         "prin prefacere, vivarta",
+         "prin jertfă"
+        ],
+        1
+       ],
+       [
+        "Rădăcinile ignoranței, după Șankara, se află:",
+        [
+         "în om",
+         "în însuși Brahman, în Parameșvara",
+         "în zei"
+        ],
+        1
+       ],
+       [
+        "Jivanmukta înseamnă:",
+        [
+         "omul eliberat în timpul vieții",
+         "întemeietorul școlii",
+         "cel care cunoaște Vedele"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "34. Mimamsa și Samkhya",
+      "intro": "Două sisteme cât se poate de deosebite. Mimamsa e știința sacerdotală a jertfei, care ajunge să reducă zeii la simple nume și să pună totul pe puterea ritualului. Samkhya, „doctrina numerelor”, e un dualism care așază față în față spiritul și materia primordială, și susține că există atâția purusha câți oameni.",
+      "retine": "Pentru Mimamsa, Veda nu e o simplă știință, o sumă de prescripții rituale, ci o entitate veșnică, deci necreată, care există de la sine și prin sine. Iar Samkhya așază două principii veșnice și potrivnice: purusha, spiritul, martor izolat și nepătimitor, și prakriti, materia primordială, necontenit dinamică și creatoare, cu cele trei guna: sattva, rajas și tamas.",
+      "ob": [
+       "să arăți ce urmărește Mimamsa și ce metodă folosește",
+       "să explici de ce Mimamsa reduce zeii la nume și ce face cu jertfa",
+       "să dai cele două principii ale Samkhyei și trăsăturile lui purusha",
+       "să explici cele trei guna și evoluția din prakriti"
+      ],
+      "puncte": [
+       "Ce urmărește sistemul Mimamsa: să lămurească însemnătatea aspectului liturgic al Vedelor; e un fel de știință sacerdotală scolastică, ce hotărnicește tiparele „ortodoxe” ale vieții liturgice brahmanice.",
+       "Ce înseamnă numele: literal „cugetare adâncă, considerație, reflecție, expunere”, iar aplicat la filosofie, „reflecție despre sau expunere a Vedelor”. De aici cele două mari direcții din același sistem: purva-mimamsa, „întâia reflecție”, sau karma-mimamsa, „studiul acțiunii rituale”, și uttara-mimamsa, „a doua reflecție”, sau brahma-mimamsa, „contemplarea lui Brahman”.",
+       "Întâia prezentare generală: Mimamsa-Sutra a lui Jaimini, din perioada 200 înainte de Hristos – 200 după Hristos.",
+       "Ce nu urmărea la început: niciun fel de învățătură privind eliberarea omului; abia de pe la secolele VII–VIII după Hristos apar în sistem idei legate de această problemă.",
+       "Ce e Veda pentru Mimamsa: nu o simplă știință, sumă a prescripțiilor rituale, ci o entitate veșnică, deci necreată, existând de la sine și prin sine.",
+       "Ce urmează din asta: toate speculațiile și criticile apărute pe parcurs încep doar după ce a fost primit postulatul vedic, și nu se exercită decât asupra împlinirii ritualurilor și a tâlcuirii amănuntelor lor; deci orice comentariu, orice tâlcuire capătă un caracter dirijat.",
+       "Cum e construită discuția: cuprinde enunțul obiectului său, visaya, cel al îndoielii care poate veni, samsaya, cel al unei întâi poziții socotite a obiectorului, purvapaksa, cel al unui răspuns, uttarapaksa, și, la urmă, concluzia, siddhanta.",
+       "Apropierea pe care o face Zimmer: metoda folosită de Mimamsa seamănă metodei scolastice a lui Toma d'Aquino.",
+       "Adhikarana, „rubrica”, unitatea elementară, cu cinci părți: întâi se enunță o propoziție; apoi e respinsă îndoiala legată de corectitudinea ei; al treilea, sunt scoase în evidență metodele de tratare; al patrulea, acestea sunt respinse; și la urmă e scoasă în prim-plan situația reală, ca o concluzie de neocolit a întregii discuții.",
+       "Pilda din Sutra I, care arată cum lucrează metoda: se enunță două propoziții, că studiul Vedelor e absolut obligatoriu pentru cele trei caste superioare, și că dharma e un subiect de studiu potrivit. Întâiul enunț stă în preceptele vedice: „Trebuie să studiezi Veda” și „Trebuie să săvârșești ritualul băii finale după studierea Vedei”.",
+       "Cum se desfășoară: apare îndoiala dacă ritualul îmbăierii trebuie săvârșit îndată după învățarea Vedelor, încheindu-se astfel stadiul de ucenicie. Într-o primă instanță s-ar crede că da. Dar vine replica: studierea reală a Vedelor nu poate fi făcută printr-o simplă citire a textului. De aici soluția finală: baia rituală trebuie amânată până când studiul Vedelor îl maturizează îndeajuns pe cel ce se iniciază, până când ucenicul ajunge la un stadiu de desăvârșire.",
+       "Cât de mare e lucrarea lui Jaimini: Mimamsa-Sutra cuprinde vreo cincisprezece asemenea rubrici, redactate în douăsprezece cărți.",
+       "Ce susțin filosofii Mimamsa despre Veda: infailibilitatea textelor vedice și o teorie a însemnătății lor ca inerentă în sunet.",
+       "Cum privesc sanscrita: limba sacră a Vedelor, cumva asemenea limbii arabe a Coranului, nu e nici pe departe o limbă istorică întemeiată pe o convenție, ci o emanație a Absolutului, a Ființei, sat, în sunet, șabda. Așa se explică puterea mantrelor sacre și a imnurilor vedice de a ajunge la adevăr și de a avea efecte magice.",
+       "De unde vin efectele jertfei, după ei: din aceeași putere, nu din intervenția vreunor divinități, fiindcă, deși ofrandele se aduc unor zei, zeii înșiși sunt la rândul lor susținuți de forța jertfei însăși.",
+       "Ce se poate spune despre Dumnezeu la Mimamsa: că sistemul nesocotește existența unui Dumnezeu, dar faptul acesta se amestecă aici, ca și în celelalte sisteme hinduse, cu credința în diferite ființe supranaturale atât de prezente în credința populară indiană.",
+       "Ce rămâne totuși: deși Mimamsa dă tot mai puțină luare-aminte zeilor vedici, există mai departe o reciprocitate de servicii între ei și oameni; se poate chiar spune că această reciprocitate hotărnicește dharma, ordinea socio-cosmică de care sunt răspunzători mai ales brahmanii. Divinitățile atârnă de fumul ofrandelor aruncate în foc, iar ele trimit, la rândul lor, ploaia atât de trebuincioasă lumii.",
+       "Paradoxul: tocmai de aceea e cumva paradoxal că filosofii Mimamsa ajung să micșoreze rolul zeilor până la a vedea în ei doar niște simple „nume” și să pună accentul pe jertfă.",
+       "Ce devine jertfa la ei: dobândește înțelesul unei tehnici care asigură fericirea în cer și pe pământ, după cum Yoga asigură eliberarea. E limpede că Mimamsa schimbă înțelesul jertfei clasice tocmai ca să-i asigure supraviețuirea.",
+       "Ce resping: instituția „renunțării”, sannyasa, și orice formă de religie devoțională, bhakti, tocmai pentru că îi golesc pe zeii vedici de orice realitate, punând paradoxal pe primul plan riturile de jertfă.",
+       "Judecata pe care o dă M. Biardeau asupra lor: idealul de umanitate pe care îl propun e în fond destul de sărac, aproape caricatural, prin faptul că se încăpățânează să respingă orice transcendență. Pe ei nu-i interesează decât omul, dar e vorba de omul societății lor, al bunei societăți brahmanice, al castei brahmanice superritualizante, omul așa cum există în ei înșiși, și nu așa cum ar trebui să fie.",
+       "Ce mai resping: nu doar existența zeilor, reduși la simple nume convenționale, ci și ideea creației și a nimicirii periodice a lumii. Există un proces constant de devenire și nimicire, dar niciun temei pentru sistematizarea lui în genul ciclurilor de evoluție și involuție presupuse de dharma și de samsara cosmică.",
+       "Împotriva cui argumentează: și împotriva școlii nihiliste Sunyavada din budismul Mahayana, afirmând cu tărie realitatea lumii.",
+       "Ce înseamnă samkhya: literal „doctrina numerelor”, făcând aluzie la caracterul dualist, respectiv pluralist, al acestui sistem.",
+       "Întâia sistematizare: apare prin secolul al V-lea după Hristos și îi aparține lui Ișvara Krishna, autorul cunoscutului tratat Samkhya-karika, „Versurile memoriale – Samkhya”.",
+       "Cât de veche e terminologia: deși redactarea sistematică e târzie, terminologia e atestată deja în Katha-Upanișad, adică în secolul al IV-lea înainte de Hristos.",
+       "Comentariile de mai târziu: cel mai interesant e Samkhya-tattva-kaumudi al lui Vacaspati Mișra, din secolul al IX-lea; un alt text important e Samkhya-pravacana-sutra, probabil din secolul al XIV-lea, cu comentariile lui Aniruddha, secolul al XV-lea, și Vijñanabhiksu, secolul al XVI-lea.",
+       "Cine ar fi întemeietorul: se spune că filosofia ar fi fost întemeiată de un sfânt semi-mitic, Kapila, rămas în afara adunării tradiționale a sfinților vedici, ca un „iluminat” de sine stătător. Numele lui, „Cel roșu”, e un epitet al soarelui și al lui Vishnu, iar dacă se ține seama de înrâurirea lui în vremea lui Mahavira și a lui Buddha, se poate presupune că a trăit înainte de secolul al VI-lea înainte de Hristos.",
+       "Ce e Samkhya presistematică, cum poate fi reconstituită din pasaje din Moksa-dharma: un fel de gnoză eliberatoare, alături de Yoga, care e o tehnică eminamente practică. Nu e altceva decât o continuare a filosofiei upanișadice, punând un accent precumpănitor pe rolul hotărâtor al cunoașterii în eliberarea individuală.",
+       "În ce stă originalitatea primilor maeștri: în convingerea lor că adevărata cunoaștere rezultă din analiza riguroasă a structurilor și dinamicilor Naturii, prakriti, a vieții și a activității psihomentale, pe de o parte, însoțită de experiența prezenței Sinelui universal, a Spiritului absolut, purusha, pe de alta.",
+       "Unde trebuie căutată, foarte probabil, originea sistemului: în analiza părților omului, cu scopul de a deosebi între elementele de care omul se desprinde în clipa morții și cele „nemuritoare”, adică acelea care însoțesc sufletul dincolo de mormânt. Mai exact, originile Samkhyei țin de o problemă strict mistică: ce subzistă din om după moarte, ce alcătuiește adevăratul și nepieritorul Sine, elementul veșnic al oricărui individ.",
+       "Cele două principii universale potrivnice: pe de o parte spiritul, purusha, numit și monada vitală, atman, „sinele”, „omul” în sine; pe de alta materia primordială, prakriti. Amândouă sunt veșnice.",
+       "Ce e purusha: entitatea vie mascată îndărătul și înlăuntrul tuturor metamorfozelor vieții noastre. În lăuntrul fiecărui individ, monada vitală autoradiantă luminează toate procesele materiei grosiere sau subtile, adică procesele vieții și ale conștiinței, pe măsură ce se desfășoară în organism.",
+       "Ce nu are: nici formă, nici cuprins; nu are însușiri și particularități, fiindcă acestea țin de materie. Nu are început sau sfârșit, e veșnică și fără părți sau diviziuni, fiindcă tot ce e compus e supus devenirii și nimicirii.",
+       "Cum e față de lume: neatașat și fără atingere, absolut nepătimitor, neinteresat și neimplicat, și de aceea niciodată efectiv în dependență, niciodată într-adevăr eliberat, dar veșnic liber, întrucât eliberarea ar presupune o stare dinainte de dependență.",
+       "Ce urmează: se poate spune că orice om are o libertate reală necontenită, veșnic prezentă, dar aceasta nu e efectiv realizată, din pricina condiției lui turbulente, iluzorii.",
+       "Cum e exprimat: ca atman din Upanișade, purusha e absolut de nespus. Expresia neti, neti, „Nu așa! Nu așa!”, din Brihadaranyaka-Upanișad se regăsește în Samkhya-Sutra. Toate atribuțiile pe care încercăm să i le dăm capătă un caracter negativ.",
+       "Ce e el totuși: cel care vede, „martorul”, saksin, dar un martor totdeauna „izolat”, kaivalyam, „neutru”, un simplu spectator inactiv. Autonomia și nepătimirea spiritului sunt epitete tradiționale, repetate constant în texte.",
+       "De ce nu are inteligență: fiind ireductibil și lipsit de calități, nirgunatvat, purusha nu are „inteligență”, ciddharma, fiindcă e lipsit de dorințe. Dorințele nu sunt veșnice, deci nu aparțin spiritului; spiritul e veșnic liber, iar stările de conștiință, fluxul vieții psihomentale, îi sunt cu totul străine.",
+       "De ce ne apare totuși ca un fel de „agent”: din pricina iluziei omenești, maya, și a unei „apropieri” sui generis numită yogyata, care înseamnă un fel de armonie prestabilită între cele două realități diametral opuse, sinele, purusha, și inteligența, buddhi, aceasta din urmă nefiind decât un produs foarte subtil al materiei primordiale.",
+       "Ce e acea yogyata, după Eliade: nu o corelație spațială sau temporală între Sine și inteligență, ci o corespondență de ordin metafizic între purusha și produsul cel mai subtil al Substanței, buddhi. Această „apropiere”, fundamentală pentru întreaga filosofie indiană, e asemănată de Samkhya și Yoga instinctului teleologic al materiei primordiale, care, involuntar și neconștient, „lucrează” pentru eliberarea lui purusha.",
+       "Deosebirea față de atman vedantin: după Samkhya, purusha nu cunoaște nici fericirea, nici puterea de a lucra drept cauză materială ori eficientă. Nu înseamnă cunoașterea a ceva, e necreativ și nu se întinde, nu se preface și nu produce nimic; nu e deloc copărtaș la suferințele, avuțiile sau simțămintele omenești, ci prin însăși natura lui e „absolut izolat”, kevala.",
+       "De ce pare totuși implicat în viață: din pricina aparentei lui asocieri cu „atributele condiționate și limitative”, upadhi, care alcătuiesc trupurile grosiere și subtile prin care se oglindește în spațiu și timp. Din pricina lor purusha e asemănat unei ființe vii, jiva, părând înzestrat cu receptivitate și spontaneitate, respirație și toate celelalte procese organice, dar în cele din urmă rămâne absolut nepătimitor și de neatins.",
+       "Teza paradoxală a Samkhyei: nesocotind mecanismul vedantin, susține că există tot atâția purusha câți oameni.",
+       "Ce urmează: fiecare purusha e o monadă cu totul izolată, întrucât adevăratul Sine nu poate avea niciun fel de atingere nici cu lumea din jur, derivată din prakriti, nici cu celelalte spirite. Universul e plin de acești purusha veșnici, liberi, nemișcați, iar între aceste monade e exclusă orice comunicare.",
+       "Ce zice Vedanta despre asta: că o asemenea concepție nu se justifică, iar pluralitatea sinelui e o iluzie. Manualul recunoaște că e o concepție tragică și paradoxală asupra spiritului, deosebit nu doar de lumea fenomenală, ci și de orice sine eliberat.",
+       "De ce ține totuși Samkhya la pluralitate: fiindcă dacă ar exista doar un Spirit universal, unul și neîndoielnic, eliberarea ar fi avut cu totul alte urmări: întâiul om eliberat ar fi antrenat cu sine eliberarea întregii specii omenești. Existența unui unic Spirit universal ar fi exclus existența deodată a altor spirite eliberate și a spiritelor aservite; mai mult, nici moartea, nici viața, nici deosebirea de sexe și de acțiuni nu ar mai fi putut coexista.",
+       "Ce e prakriti: la fel de reală și veșnică precum spiritul, dar, în contrast cu purusha, necontenit dinamică și creatoare.",
+       "Cele trei guna, modalități de existență ale materiei primordiale, deși aceasta e desăvârșit de omogenă: sattva, ca lumină și înțelepciune; rajas, ca energie motrice și activitate mentală; tamas, ca inerție și obscuritate psihomentală.",
+       "Ce dublu caracter au: obiectiv, întrucât se alcătuiesc în fenomene ale luminii din afară, și subiectiv, fiindcă susțin, hrănesc și condiționează fluxul psihomental.",
+       "Mahat, „cel mare”: după ce trece de starea sa primordială de echilibru desăvârșit, alinga, avyakta, și capătă calificative hotărâte de „instinctul său teleologic”, materia originară apare sub forma unei mase energetice.",
+       "Ahamkara: prinsă în procesul evoluției, parinama, ea se mută din ipostaza de masă energetică în cea de masă unitară aperceptivă, lipsită totuși de o experiență „personală”, dar având conștiința propriului „eu”, aham.",
+       "Cele două direcții ale evoluției, având ca temei această masă aperceptivă: una duce spre lumea fenomenală obiectivă, cealaltă spre cea subiectivă, adică lumea sensibilă și psihomentală. Ahamkara se preface calitativ după stăpânirea uneia sau alteia dintre cele trei guna.",
+       "Lanțul desfășurării, din Samkhya-Sutra: prakriti e starea de echilibru dintre sattva, rajas și tamas; din prakriti vine mahat; din mahat, ahamkara; din ahamkara, cele cinci tanmatra și cele două serii de organe senzoriale; din tanmatra vin sthulabhutani, adică elementele materiale, moleculele.",
+       "Ce înseamnă toate acestea: ca toate celelalte sisteme indiene, Samkhya dă o însemnătate deosebită principiului individuației prin „conștiința de sine”. Din această perspectivă, creația lumii nu e altceva decât un act cvasi-psihic.",
+       "De ce: fenomenele obiective și cele psihofiziologice au o origine comună, iar ce le deosebește e doar formula gunelor. Sattva, lumina și înțelepciunea, precumpănește în fenomenele psihomentale; rajas, energia motrice, în cele psihofiziologice, adică patimi și activitate senzorială; iar fenomenele lumii materiale sunt rodul tot mai des și inert al lui tamas, adică atomii, organismele vegetale și animale.",
+       "Ce urmează din această concepție: Samkhya socotește că orice experiență psihică e, de fapt, un simplu proces mental, iar viziunea aceasta are urmări și în planul moral."
+      ],
+      "extra": [
+       "Sursa: Nicolae Achimescu, India. Religie și filosofie, capitolul III, secțiunile 4.5.2 și 4.5.3, Mimamsa și Samkhya, paginile 167–176.",
+       "Apropierea dintre metoda Mimamsa și metoda scolastică a lui Toma d'Aquino, pe care o face Zimmer, se leagă direct de ce ai învățat la Apologetică, modulele 21–23: și acolo scolastica ajunge la o cunoaștere condiționată de autoritatea unui text și la o procedură de dispută în pași fixați. Dacă ți se cere o legătură între materii, e cea mai bună pe care o poți face.",
+       "Teza Mimamsei despre sanscrita ca emanație a Absolutului în sunet, nu limbă istorică întemeiată pe convenție, e paralela indiană a doctrinei islamice despre Coranul necreat, și manualul însuși o spune. Reține deosebirea față de credința creștină: la noi Cuvântul e Persoană, Logosul întrupat, nu o putere impersonală a sunetului, iar Scriptura nu e necreată, ci e scrisă de oameni purtați de Duhul Sfânt.",
+       "La Samkhya, nu te încurca în termeni. Ține minte doar schema: două principii veșnice, spiritul care doar privește și materia care face totul; trei guna care dau calitatea oricărui lucru; și un lanț de desfășurare, prakriti, mahat, ahamkara, tanmatra, elemente. Iar paradoxul de reținut e că spiritul e veșnic liber, dar nu știe asta, și că tot ce face materia îl face ca să-l elibereze pe el."
+      ],
+      "termeni": [
+       [
+        "mimamsa",
+        "„Cugetare adâncă, expunere”; aplicat la filosofie, expunerea Vedelor."
+       ],
+       [
+        "purva-mimamsa, uttara-mimamsa",
+        "Întâia reflecție, studiul acțiunii rituale; a doua, contemplarea lui Brahman."
+       ],
+       [
+        "adhikarana",
+        "„Rubrica”, unitatea elementară a metodei, cu cinci părți."
+       ],
+       [
+        "șabda",
+        "Sunetul; Ființa, sat, emanată în sunet, de unde puterea mantrelor."
+       ],
+       [
+        "sannyasa",
+        "„Renunțarea”, pe care Mimamsa o respinge."
+       ],
+       [
+        "samkhya",
+        "„Doctrina numerelor”, după caracterul dualist și pluralist al sistemului."
+       ],
+       [
+        "purusha",
+        "Spiritul, monada vitală; martorul izolat, saksin, nepătimitor."
+       ],
+       [
+        "prakriti",
+        "Materia primordială, veșnică, dinamică și creatoare."
+       ],
+       [
+        "guna",
+        "Cele trei modalități: sattva, rajas, tamas."
+       ],
+       [
+        "yogyata",
+        "Armonia prestabilită între purusha și buddhi, inteligența."
+       ],
+       [
+        "kevala",
+        "„Absolut izolat”; starea proprie a lui purusha."
+       ],
+       [
+        "upadhi",
+        "Atributele condiționate și limitative, care alcătuiesc trupurile."
+       ],
+       [
+        "mahat, ahamkara, tanmatra",
+        "Masa energetică, masa unitară aperceptivă, și cele cinci elemente subtile."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce urmărește Mimamsa și ce metodă folosește?",
+        "Caută să lămurească însemnătatea aspectului liturgic al Vedelor, fiind un fel de știință sacerdotală scolastică, care hotărnicește tiparele ortodoxe ale vieții liturgice brahmanice; întâia prezentare e Mimamsa-Sutra a lui Jaimini, între 200 înainte și 200 după Hristos. Numele înseamnă expunere a Vedelor, de unde cele două direcții, purva-mimamsa, studiul acțiunii rituale, și uttara-mimamsa, contemplarea lui Brahman. Discuția are cinci pași: obiectul, visaya, îndoiala, samsaya, poziția obiectorului, purvapaksa, răspunsul, uttarapaksa, și concluzia, siddhanta; unitatea se numește adhikarana, iar Zimmer aseamănă metoda cu cea scolastică a lui Toma d'Aquino. La început sistemul nu urmărea nicio învățătură despre eliberare; aceasta apare abia în secolele VII–VIII."
+       ],
+       [
+        "De ce reduce Mimamsa zeii la nume?",
+        "Fiindcă susține că Veda e o entitate veșnică, necreată, existentă de la sine, deci infailibilă, și că însemnătatea ei e inerentă în sunet: sanscrita nu e limbă istorică întemeiată pe convenție, ci o emanație a Ființei, sat, în sunet, șabda, de unde puterea mantrelor. De aceea efectele jertfei vin din această putere, nu din intervenția zeilor, iar zeii înșiși sunt susținuți de forța jertfei. Rămâne totuși o reciprocitate de servicii, zeii atârnând de fumul ofrandelor și trimițând ploaia, iar reciprocitatea aceasta hotărnicește dharma. Paradoxul e că, reducându-i la nume, sistemul pune totul pe jertfă, care devine o tehnică ce asigură fericirea în cer și pe pământ, cum Yoga asigură eliberarea. Mimamsa respinge și renunțarea, sannyasa, și bhakti, și ideea creației și nimicirii periodice a lumii, și școala nihilistă Sunyavada, afirmând realitatea lumii."
+       ],
+       [
+        "Care sunt cele două principii ale Samkhyei și ce este purusha?",
+        "Samkhya, „doctrina numerelor”, sistematizată în secolul al V-lea de Ișvara Krishna în Samkhya-karika, dar cu terminologie atestată în Katha-Upanișad, așază două principii veșnice: purusha, spiritul, și prakriti, materia primordială. Purusha e entitatea vie mascată îndărătul metamorfozelor vieții, fără formă, fără cuprins, fără început și sfârșit, fără părți. E neatașat, absolut nepătimitor, deci niciodată cu adevărat în dependență și niciodată eliberat, ci veșnic liber, numai că libertatea nu e realizată, din pricina condiției turbulente a omului. E martorul, saksin, izolat, kaivalyam, spectator inactiv; fiind lipsit de calități, nu are inteligență, fiindcă e lipsit de dorințe. Pare agent doar din pricina iluziei și a unei armonii prestabilite, yogyata, cu buddhi, inteligența."
+       ],
+       [
+        "De ce susține Samkhya că există mai mulți purusha?",
+        "Fiindcă, dacă ar exista doar un Spirit universal, cum zice Vedanta, eliberarea întâiului om eliberat ar fi antrenat eliberarea întregii specii; ar fi fost exclusă existența deodată a spiritelor eliberate și a celor aservite, și nici moartea, nici viața, nici deosebirea de sexe și de acțiuni nu ar mai fi putut coexista. De aceea există tot atâția purusha câți oameni, fiecare o monadă cu totul izolată, fără atingere nici cu lumea derivată din prakriti, nici cu celelalte spirite; universul e plin de purusha veșnici, liberi și nemișcați, între care orice comunicare e exclusă. Vedanta socotește că pluralitatea sinelui e iluzie, iar manualul recunoaște că e o concepție tragică și paradoxală."
+       ],
+       [
+        "Ce sunt cele trei guna și cum are loc evoluția din prakriti?",
+        "Prakriti, deși desăvârșit de omogenă, are trei modalități de existență: sattva, lumina și înțelepciunea; rajas, energia motrice și activitatea mentală; tamas, inerția și obscuritatea psihomentală. Au dublu caracter, obiectiv, ca fenomene ale luminii din afară, și subiectiv, fiindcă susțin fluxul psihomental. Evoluția, parinama: după ce trece de echilibrul primordial, materia apare ca masă energetică, mahat; din mahat iese ahamkara, masa unitară aperceptivă, cu conștiința propriului eu, aham; din ahamkara cele cinci tanmatra și cele două serii de organe senzoriale; din tanmatra elementele materiale. Ahamkara se preface după care guna stăpânește, de unde cele două direcții, spre lumea obiectivă și spre cea psihomentală. Deci creația e un act cvasi-psihic: sattva precumpănește în fenomenele psihomentale, rajas în cele psihofiziologice, tamas în lumea materială."
+       ]
+      ],
+      "test": [
+       [
+        "Pentru Mimamsa, Veda este:",
+        [
+         "o sumă de prescripții rituale",
+         "o entitate veșnică, necreată, existentă de la sine",
+         "opera înțelepților"
+        ],
+        1
+       ],
+       [
+        "Metoda Mimamsa este asemănată de Zimmer cu cea a:",
+        [
+         "lui Platon",
+         "lui Toma d'Aquino",
+         "lui Aristotel"
+        ],
+        1
+       ],
+       [
+        "Samkhya înseamnă:",
+        [
+         "doctrina numerelor",
+         "calea eliberării",
+         "studiul acțiunii"
+        ],
+        0
+       ],
+       [
+        "Purusha este, în Samkhya:",
+        [
+         "creatorul lumii",
+         "martorul izolat, spectator inactiv",
+         "materia primordială"
+        ],
+        1
+       ],
+       [
+        "Cele trei guna sunt:",
+        [
+         "mahat, ahamkara, tanmatra",
+         "sattva, rajas, tamas",
+         "visaya, samsaya, siddhanta"
+        ],
+        1
+       ],
+       [
+        "Samkhya susține că purusha:",
+        [
+         "este unul singur",
+         "sunt tot atâția câți oameni",
+         "nu există"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "35. Yoga: origini, tipuri, cele opt trepte, eliberarea finală",
+      "intro": "Cuvântul yoga vine de la rădăcina yuj, „a lega laolaltă”, „a pune la jug”, același etimon cu latinescul iungere. Modulul dă sistemul clasic al lui Patanjali, cele opt trepte, de la înfrânări până la samadhi, și apoi ce înseamnă eliberarea finală și puterile miraculoase, siddhi. Mare parte din paginile acestea îți vor suna cunoscut dacă ai citit despre rugăciunea isihastă, și tocmai de aceea trebuie citite cu luare-aminte.",
+      "retine": "Patanjali recunoaște singur că nu e nici creatorul filosofiei Yoga, nici născocitorul tehnicilor: n-a făcut decât să revizuiască și să publice tradiția. Iar din punct de vedere teoretic nu face decât să reia filosofia Samkhya, subordonată unui teism destul de superficial, înălțând valoarea practică a meditației. Yoga nu poate fi însușită singur, ci totdeauna sub îndrumarea unui maestru, guru, fiindcă are o structură inițiatică.",
+      "ob": [
+       "să explici etimologia și felurile de Yoga",
+       "să arăți ce aduce Patanjali și ce raport are Yoga cu Samkhya",
+       "să dai cele opt trepte, cu înțelesul fiecăreia",
+       "să explici eliberarea finală, deosebirea dintre samadhi și transa hipnotică, și tehnica întoarcerii în urmă"
+      ],
+      "puncte": [
+       "Etimologia: yoga vine din rădăcina yuj, „a lega laolaltă”, „a ține strâns”, „a înhăma”, „a pune la jug”, care e și etimonul latinescului iungere, iugum, și al englezescului yoke.",
+       "Ce desemnează: în genere orice tehnică de asceză, orice tehnică de meditație care presupune o strădanie îndelungată și se alcătuiește într-un fel de „jug” pe care practicantul și-l asumă singur.",
+       "Ce existase mai înainte: în Vede se vorbește deja de anumiți asceți și extatici care stăpâneau o serie de tehnici parayoghine și aveau tot felul de „puteri miraculoase”, siddhi. Această Yoga presistematică și panindiană merge paralel cu Yoga-darshana, Yoga clasică.",
+       "O părere potrivnică, pe care manualul o dă: Jean Filliozat socotește că Yoga nu e, așa cum s-a vrut, o tehnică din timpuri protoistorice, dintr-un fond șamanic imemorial, cum crede de pildă Fr. Heiler. Pentru Filliozat, practicile șamanice au doar asemănări foarte depărtate cu antrenamentul pentru controlul trupului și al spiritului, care singur se numește Yoga; iar poziția șezând a unei divinități de pe sigiliile din mileniul al II-lea înainte de Hristos nu e o postură codificată din tehnica Yoga.",
+       "Ce recunoaște Patanjali despre sine: că nu e nici creatorul filosofiei Yoga, nici născocitorul tehnicilor. El mărturisește că nu face decât să revizuiască și să publice tradițiile doctrinare și tehnice; dintre rețetele păstrate de tradiție a consemnat doar pe acelea credibile prin îndelungata istorie pe care o parcurseseră.",
+       "Ce se știe despre el: foarte puțin, iar cele mai multe știri sunt legendare și contradictorii. E identificat, pe de o parte, cu gramaticianul Patanjali, autorul „Marelui Comentariu”, Mahabhasya, la „Glosa critică” asupra gramaticii lui Panini; pe de alta, e privit ca o reîncarnare a regelui-șarpe Șesa, cel ce înconjoară și devine suportul Universului. Cercetătorii pendulează între secolele II înainte de Hristos și V după Hristos.",
+       "Cât de mică e contribuția lui teoretică: din punct de vedere teoretic și metafizic, minimă. Nu face decât să reia, în liniile mari, filosofia Samkhya, „pe care o subordonează unui teism destul de superficial, exaltând valoarea practică a meditației”.",
+       "Ce deosebire face față de Samkhya: își însușește aproape în întregime dialectica Samkhya, dar în opinia lui cunoașterea metafizică singură nu-l poate duce pe om la eliberarea finală. Gnoza nu are alt rol decât să pregătească terenul pentru eliberare, mokșa, iar adevărata eliberare se poate face doar cu ajutorul unei tehnici ascetice și al unei metode contemplative.",
+       "Care e scopul: ca și la Samkhya, înlăturarea conștiinței normale în favoarea unei conștiințe calitativ deosebite, care să poată pătrunde deplin adevărul metafizic. Spre deosebire de Samkhya însă, Yoga propune aceasta printr-o tehnică fiziologică, față de care tehnica strict psihologică e subsidiară.",
+       "Cum definește Patanjali Yoga: ca o „suprimare a stărilor de conștiință”. Textul spune: „La început, ceea ce este de suprimat este fluxul continuu de gândire, sentimente, reprezentări ce dispersează conștiința. După suprimarea acestora, se blochează oscilația între obiectul de concentrare și reprezentările parazitare.” Deci tehnica presupune cunoașterea experimentală a tuturor stărilor care agită o conștiință normală, profană, neluminată.",
+       "Ce e la fel de important ca latura practică: structura inițiatică. De aceea Yoga nu poate fi însușită de unul singur, ci totdeauna sub îndrumarea unui maestru, guru. În India și celelalte darshane, ca orice cunoștințe tradiționale, sunt predate de maeștri, fiind în această privință niște inițieri, transmise oral și cu caracter confidențial.",
+       "Cum începe ucenicia, după Eliade: discipolul yoghin începe prin părăsirea lumii profane, familie, societate, și, îndrumat de guru, încearcă să treacă treptat dincolo de purtările și valorile proprii condiției omenești. Practic, yoghinul dorește să „moară față de această viață”, ca să renască la un alt mod de existență, dobândit prin eliberare.",
+       "Cum se numește renașterea inițiatică: accesul la un nou mod de existență, neprofan, metafizic și de nedescris, pe care școlile indiene îl numesc mokșa, Nirvana, asamskrita.",
+       "Cât de departe a mers: doctrina Yoga a devenit temelia tehnicii de meditație atât în jainism, cât și în budism și hinduism.",
+       "Felurile de Yoga, după accentele pe care le capătă acest sistem psihotehnic. Hatha-Yoga, „Yoga agresiv, dur”, care cultivă exercițiile fizice și a creat un întreg sistem fiziologic. Bhakti-Yoga, „Yoga devoțional”, care pune accentul pe iubirea devoțională față de un Dumnezeu personal, Ișvara.",
+       "Mantra-Yoga, care accentuează invocarea numelui divin. Karma-Yoga, care se întemeiază pe fapta morală. Jnana-Yoga, care se concentrează pe experiența mistică.",
+       "Raja-Yoga, „Yoga regal”, care leagă Bhakti, Karma și Jnana-Yoga și dă o luare-aminte deosebită meditației. Și Layakriya-Yoga, „realizarea unirii”, care își propune unirea mistică dintre eul individual, jiva, și Sinele divin universal, atman, prin actul sexual.",
+       "Cele opt „membre”, anga, care sunt deodată tehnici și trepte ale drumului ascetic: înfrânările, yama; disciplinele, niyama; atitudinile și pozițiile trupului, asana; disciplinarea respirației, pranayama; deconectarea simțurilor de la lumea din afară, pratyahara; concentrarea, dharana; meditația, dhyana; și contemplația, samadhi.",
+       "Yama, cele cinci porunci morale neapărat trebuincioase. Întâia, ahimsa, „să nu ucizi”: nonviolența asupra niciunei creaturi, prin nicio mijlocire și niciodată.",
+       "A doua, satya, „să nu minți”: a-ți pune în acord cuvântul și gândirea cu faptele; cuvântul și gândul trebuie să corespundă totdeauna cu ceea ce a fost văzut, auzit sau dedus.",
+       "A treia, asteya, „să nu furi”: nu doar oprirea de la furt, ci nimicirea oricărei dorințe de a fura.",
+       "A patra, brahmacarya, „abstinența sexuală”: are drept scop păstrarea forței generatoare, a energiei nervoase. Yoga dă o însemnătate deosebită forțelor secrete ale facultății generatoare, care, consumate, epuizează cea mai prețioasă energie, slăbesc capacitatea cerebrală și fac grea concentrarea; stăpânite, înlesnesc contemplația.",
+       "Cât de departe merge această cerință: abstinența nu înseamnă doar lipsirea de acte sexuale, ci și nimicirea oricărei forme de ispită trupească. Instinctul nu trebuie să rămână subteran, difuz în subconștient, nici să fie „sublimat”, ci pur și simplu nimicit, „dezrădăcinat” din conștiință și din simțuri.",
+       "A cincea, aparigraha, „să nu fii avar”.",
+       "Niyama, cele cinci discipline, din care practicanții preferă, după fire și karma, pe aceea care li se potrivește, deși e de dorit, cel puțin până la maturizarea duhovnicească, să fie practicate toate cinci: puritatea, sauca; mulțumirea sau împăcarea, samtosa; asceza, tapas; cunoașterea de sine, svadhyaya; și dăruirea totală Stăpânului Divin, Ișvara-pranidhana.",
+       "Ce înseamnă sauca: curățirea lăuntrică a organelor, astfel că reziduurile alimentare și toxinele sunt înlăturate prin purgații artificiale, asupra cărora insistă mai ales Hatha-Yoga; Vyasa precizează că sauca cuprinde totodată curățirea spiritului.",
+       "Asana: Yoga propriu-zisă începe cu a treia treaptă, cu poziția-lotus, definită în Yoga-Sutra ca fiind „stabilă și agreabilă”, sthirasukham. Se învață de la un guru, nu din cărți, și dă trupului o stabilitate rigidă, reducând totodată la minimum efortul fizic.",
+       "Ce se petrece la început și ce după un antrenament îndelungat: la început poziția e foarte incomodă, chiar de nesuportat, dar după aceea piere senzația iritantă de oboseală și de surescitare nervoasă a anumitor părți ale corpului, se rânduiesc procesele fiziologice, iar atenția se poate concentra exclusiv asupra substratului fluid al conștiinței.",
+       "Ce se câștigă: o anume neutralitate a simțurilor, conștiința nu mai e atinsă de prezența propriului trup și de lumea din afară. În acel moment vine izolarea conștiinței, în sensul că legăturile de comunicare cu propria activitate senzorială au început să fie nimicite.",
+       "De ce e asana întâiul pas: pentru desființarea modalităților proprii existenței omenești. La nivelul trupului, asana e o concentrare într-un singur punct, și pune astfel capăt mobilității. Toate tehnicile yoghine se împacă în acest punct, fiindcă toate arată aceeași tendință de unificare și totalizare, propunându-și desființarea condiției omenești obișnuite, ca rezultat al refuzului de a ceda înclinațiilor firești.",
+       "Ce pretenzii terapeutice se fac: că pozițiile ar întări trupul și ar avea funcții tămăduitoare. Utthitapadmasana ar da viziuni supranaturale și ar vindeca afecțiuni ale căilor respiratorii; yoga-asana ar înlătura insomniile; surya-bhedana-asana ar vindeca afecțiunile oftalmologice; dhastrica-asana ar rândui temperatura corpului, ar înlătura febra, ar stimula digestia și ar curăți sângele; gupta-anga-asana ar vindeca impotența; manduka-asana ar face trupul nevăzut.",
+       "Ce spune manualul despre ele: medicina modernă rămâne foarte rezervată față de pretinsele efecte tămăduitoare. Pe de altă parte, foarte mulți oameni în India susțin sus și tare că și-au redobândit sănătatea prin practici Yoga, iar există centre care pretind că folosesc mijloace strict terapeutice, fără conotație religioasă. Din păcate, unii yoghini împing până la imagini grotești binefacerile exercițiului Yoga, iar în locuri frecventate de turiști pun în scenă „scene terapeutice” doar ca să adune câțiva bănuți de la vizitatori prea impresionați.",
+       "Pranayama: dacă asana e refuzul mobilității, pranayama e disciplinarea respirației, adică refuzul de a respira ca majoritatea oamenilor, aritmic.",
+       "De ce contează: respirația omului obișnuit se face fie după împrejurări, fie după tensiunea psihomentală, iar această aritmie are ca efect o fluiditate psihică neprevăzută și, prin urmare, instabilitatea și împrăștierea necontrolată a atenției. Poți izbuti să te concentrezi, dar cu o sforțare, iar orice sforțare presupune o exteriorizare, ceea ce e împotriva tehnicii înseși.",
+       "Legătura pe care susțin yoghinii din cele mai vechi timpuri: că există totdeauna o legătură strânsă între ritmul respirației și stările de conștiință. Textul spune: „controlând respirația se controlează mentalul”; fiind o legătură atât de intimă, mintea urmează respirația în ciclurile ei, la fiecare inspirație fiind o ieșire în afară a minții și la fiecare expirație o retragere înăuntru a ei.",
+       "Ce izbutește yoghinul prin asta: ritmându-și respirația și încetinind-o treptat, pătrunde și verifică experimental anumite stări de conștiință care în starea de veghe sunt de neajuns, mai ales stările proprii somnului. Fiindcă ritmul respirației în somn e mai lent, prin pranayama yoghinul realizează ritmul respirator din somn și pătrunde, lucid și conștient, stările mentale proprii somnului.",
+       "Cele trei momente ale ritmului: inspirația, puraka, reținerea aerului, kumbhaka, și expirația, recaka. Acest control al suflului pricinuiește de bunăvoie suspendarea respirației care se vede des, petrecută spontan, în atenție și efort.",
+       "Ce rol avea prana mai înainte: era socotită „sursa vieții”, care pătrunde întreg trupul, identificată uneori chiar cu sinele, atman; toate mișcările lăuntrice ale corpului se atribuie mișcării lui prana. De aceea controlul asupra acestei forțe centrale e unul dintre scopurile principale ale oricărui yoghin.",
+       "Ce susțin maeștrii: că controlul absolut presupune o micșorare a ritmului respirator, până acolo că practicantul ajunge la neperceperea ei, deși spiritul e deplin conștient. După ce ating această treaptă, spun ei, yoghinii pot fi îngropați câteva zile sau chiar săptămâni, supraviețuind fără prea multe probleme.",
+       "Care ar fi taina: yoghinul își micșorează foarte mult trebuința de oxigen, în sensul că prin concentrarea intensivă a spiritului se desprinde de toate angoasele care înlesnesc consumul excesiv de oxigen, iar puținul aer care străbate pământul îi este de ajuns.",
+       "Cazul pe care îl consemnează K. Klostermaier: un yoghin ar fi primit să facă experimentul în fața unei comisii de medici, stând douăzeci și una de zile sub pământ și apoi o săptămână sub apă, fără niciun ajutor. După o perioadă atât de lungă de încercări, acela are nevoie de mult timp ca să redevină deplin conștient, dar oricum n-au apărut afecțiuni fizice sau psihice secundare. Manualul adaugă că s-au creat adevărate legende, dar că medicina modernă nu le dă niciun credit.",
+       "Pratyahara: ce trebuie suprimat mai întâi e fluxul neîntrerupt de gânduri, simțăminte și reprezentări care împrăștie conștiința.",
+       "De ce e nevoie: în concepția hindusă mintea, citta, se află prin însăși natura ei într-o necontenită agitație; se preface necontenit în formele obiectelor de care devine conștientă, iar substanța ei subtilă asimilează formele și culorile a tot ce îi dau simțurile, imaginația, memoria și emoțiile. De aceea are o capacitate de metamorfoză care nu cunoaște nici margini, nici odihnă.",
+       "Ce trebuie să facă yoghinul: să oprească absolut toate impulsurile senzoriale venite din afară, ca și pe cele din lăuntru, amintiri, patimi emoționale și imaginative.",
+       "Cum se leagă treptele: prin pranayama, „valul”, avarana, al întunericului, acela care stă în calea luminii, prakasa, piere, în sensul că mintea devine capabilă, yogyata, de concentrare, dharana. Astfel yoghinul își poate verifica statornic calitatea concentrării prin introvertirea simțurilor.",
+       "Ce se întâmplă atunci: deși simțurile nu mai sunt îndreptate spre lumea din afară, iar lucrarea lor e nimicită, mintea totuși nu-și pierde capacitatea de „înțelepciune”, prajña, de gnoză, cunoscând „toate lucrurile, așa cum sunt ele”. Din acest moment ascetul nu mai e distras de simțuri.",
+       "De ce omul obișnuit nu poate dobândi această libertate: fiindcă spiritul lui e tot timpul tulburat, agresat de activitatea senzorială, de subconștient și de atașamentul său față de ce se află în jur.",
+       "Ce nu se desființează însă: autonomia dobândită nu presupune și nimicirea fenomenelor. Deși trăiește experiența desprinderii de fenomene, yoghinul urmează să le contemple, dar nu le mai cunoaște prin forme, rupa, și prin stările mentale, ci contemplă direct esența, tattva, tuturor obiectelor. Nu le mai atinge senzorial, ci le percepe mistic.",
+       "Dharana: deși e consemnată ca a șasea treaptă, e de fapt o ekagrata, „fixarea într-un singur punct”, și e punctul de pornire al meditației Yoga.",
+       "Asupra cui se face concentrarea: de obicei asupra centrului, cakra, ombilicului, în lotusul inimii, asupra porțiunii dintre sprâncene, a vârfului nasului, asupra unui obiect luminos, asupra unui gând, adică a unui adevăr metafizic, sau asupra lui Ișvara, „Domnul”. Toți yoghinii sunt de acord că nu se poate face nicio concentrare fără ajutorul unui obiect asupra căruia să se fixeze gândul.",
+       "Ce precizează Yoga-Sutra: prezența fizică a obiectului e, în acest stadiu, doar un pretext pentru legarea minții; mintea nu se sprijină pe obiect, ci pe ea însăși, iar obiectul e cu totul mental, forma pe care mintea o îmbracă pentru a se putea aduna.",
+       "Ce urmărește ekagrata: înlăturarea iute și conștientă a tuturor automatismelor mentale care stăpânesc și alcătuiesc conștiința omului obișnuit. Căzând pradă aventurilor sale senzoriale, individul își petrece timpul copleșit de o mulțime de întâmplări disparate și exterioare sieși.",
+       "Ce cere ea: controlul asupra celor două izvoare ale fluxului mental, activitatea senzorială, indriya, și cea a subconștientului, samskara, deci capacitatea de a interveni, de bunăvoie și prompt, în desfășurarea lor.",
+       "Ce poate un yoghin: să realizeze discontinuitatea conștiinței, adică să-și concentreze în orice moment și oriunde atenția asupra unui singur punct, nesimțitor la orice alt stimul senzorial sau mnemonic. Prin asta dobândește o voință autentică, adică forța de a îndrepta un compartiment foarte însemnat al activității psihosomatice.",
+       "Dhyana, meditația: Patanjali spune că în ea „conținutul mental este unic și mintea curge continuu spre el”. Nu e o apropiere dinspre periferie spre centru, ci o pătrundere în adâncul aceluiași obiect.",
+       "Cum se mișcă mintea în ea: deși conținutul mental rămâne același, mintea nu e oprită, ci rămâne dinamică, fiecare moment, ksana, repetând același conținut din momentele de dinainte și de după. Tocmai de aceea „meditația este realmente o călătorie înlăuntrul obiectului, înspre miezul său ce rămâne mereu neatins, dar mereu prezent”.",
+       "Prin ce se deosebește de meditația profană: actul de pătrundere în miezul obiectelor e aproape de neexplicat, fiindcă nu trebuie înțeles nici în formele imaginației poetice, nici în acelea ale unei intuiții de tip bergsonian. Ce îi dă nota distinctă e coerența și luciditatea pe care o impune: yoghinul controlează desăvârșit conținutul mental pe care îl trăiește.",
+       "De ce meditația obișnuită nu poate ajunge acolo: niciun continuum mental nu poate dobândi densitatea și puritatea pe care le dă dhyana. Meditația profană se blochează fie asupra formei exterioare a obiectelor, fie asupra valorii lor, pe când dhyana îngăduie însăși pătrunderea lor, asimilarea lor magică.",
+       "Pe ce nu se sprijină niciodată: pe asocieri necontrolate, analogii, simboluri, ci face apel totdeauna la experiența directă, la percepția mistică. Rămâne un instrument de pătrundere în esența lucrurilor, de luare în stăpânire, de asimilare a realității.",
+       "Samadhi: din momentul în care yoghinul a realizat dharana și dhyana, ajunge fără probleme la samadhi, „enstaza”, care e deodată rezultatul final și apogeul tuturor sforțărilor.",
+       "Ce înseamnă cuvântul: „unire”, „totalitate”, „absorbire în”, „concentrare totală a spiritului”, „conjuncție”. De obicei se traduce prin „concentrare”, dar atunci s-ar putea încurca cu dharana, de aceea unii preferă „enstază”, „stază” sau „conjuncție”.",
+       "Ce e în înțelesul gnoseologic: acea stare contemplativă în care gândirea percepe spontan forma obiectului asupra căruia se concentrează, fără ajutorul categoriilor raționale sau al imaginației, kalpana; obiectul se descoperă în însăși ființa lui, „în sine”, svarupa, ca și cum ar fi golit de sine.",
+       "Ce nu mai face yoghinul: desprins de propria imaginație, nu mai face deosebire între actul meditației și obiectul ei; obiectul nu se mai prezintă conștiinței în relațiile care îl definesc și îl mărginesc ca fenomen. Prin samadhi ascetul nimicește iluzia și imaginația, cărora omul obișnuit rămâne necontenit prizonier.",
+       "De ce nu e o transă hipnotică, în ciuda unor semne asemănătoare: psihologia indiană cunoaște hipnoza și o pune pe seama unei stări de concentrare ocazionale și vremelnice, visipta. În tratatul său Spanda-Karika, Bhatta Kallata arată limpede deosebirile.",
+       "Care sunt: transa hipnotică nu e decât o paralizie, de origine emoțională și volitivă, a fluxului mental, și nu trebuie încurcată cu samadhi, care se face exclusiv prin concentrarea asupra unui punct fix, ekagrata, adică după nimicirea mulțimii de stări mentale. Manualul adaugă că S. Lindquist a scris o carte întreagă ca să dovedească, dimpotrivă, caracterul hipnotic al experiențelor yoghine, lucru contestat de Eliade.",
+       "Cele două feluri de samadhi. Samprajñata samadhi: când e realizată cu ajutorul unui obiect sau al unei idei, prin fixarea minții într-un punct din spațiu sau asupra unei idei; e o conjuncție „cu suport” sau „diferențiată” între subiect și obiect.",
+       "Asamprajñata samadhi: când e dobândită prin nesocotirea oricărui tip de relație exterioară sau mentală, deci când yoghinul realizează o împreunare în care nu există nicio „alteritate”, ci e pur și simplu o înțelegere mistică și deplină a ființei; e „enstaza nediferențiată”.",
+       "De unde pornește toată problema eliberării: din premisa, comună întregii filosofii indiene, că toată existența e străbătută structural de suferință, dukkha, și că prin cunoaștere se ajunge la înlăturarea pricinilor ei, urmată de eliberarea spiritului.",
+       "De ce suferă omul, după aceste sisteme: nu din pricina vreunei pedepse divine, ca în alte religii, nici a unui păcat originar, ci din necunoaștere, avidya. Și nu orice ignoranță, ci aceea pricinuită de necunoașterea reală a spiritului, care ne face să-l încurcăm cu experiența psihomentală și să dăm însușiri acestui principiu veșnic și autonom. E deci o ignoranță de ordin metafizic, iar nimicirea ei nu se poate face decât printr-o cunoaștere de ordin metafizic.",
+       "Deosebirea dintre cele două sisteme: Samkhya recomandă eliberarea exclusiv prin gnoză, pe când Yoga socotește neapărat trebuincioase asceza și meditația. Amândouă văd originea suferinței în iluzie, maya, care face omul să încurce viața sa psihomentală cu spiritul, fără să-și dea seama că cele două realități sunt absolut autonome și opuse.",
+       "Ce raport e între ele: între experiențele psihice, obiecte și ființele vii există doar deosebiri de grad, fiindcă toate sunt produse ale lui prakriti; dar între stările psihice și Sinele absolut există deosebiri ontologice, fiindcă aparțin unor moduri deosebite ale ființei.",
+       "Când se petrece eliberarea: în momentul în care acest adevăr a fost înțeles, când adeptul își dă seama, spontan și brusc, de adevărata realitate, de nevăzut până atunci. În acel moment spiritul și-a recăpătat libertatea primordială.",
+       "Ce înlocuiește Yoga lui Patanjali: își propune desființarea oricărui tip de experiență ieșită din eroarea logică și chiar metafizică, înlocuind-o cu o experiență enstatică, suprasenzorială și suprarațională.",
+       "Ce se petrece la capăt: prin samadhi ascetul trece definitiv dincolo de condiția omenească, izvorâtă și consumată în suferință, dobândind libertatea totală. Realizează enstaza vacuității totale; desprins de orice conținut senzorial sau structură intelectuală, dobândește o stare necondiționată, care nu mai e pură experiență, ci un fel de revelație, fiindcă nu mai există nicio legătură între conștiință și lume.",
+       "Ce se întâmplă cu intelectul: buddhi și-a încheiat misiunea; de acum se retrage, se depărtează de Purusha și se reintegrează în prakriti. Sinele rămâne liber, autonom, contemplându-se exclusiv pe el însuși, iar așa-numita conștiință omenească e suprimată, părțile ei resorbindu-se în materia primordială.",
+       "Cum e yoghinul eliberat: se poartă asemenea unui „mort în viață”, fiindcă nu mai întreține nicio legătură cu lumea. Nu mai trăiește sub constrângerea timpului, ci în afara lui, într-un fel de prezent veșnic, într-o veșnicie continuă.",
+       "Ce își propun toate filosofiile și misticile indiene: vindecarea omului de suferința existenței în timp, prin „arderea” sau „consumarea” efectelor karmice și anularea până și a ultimului germen al unei vieți viitoare.",
+       "Tehnica întoarcerii în urmă, pratiloman, „în răspăr”: un parcurs înapoi, ca să ajungi la origini, la prima existență care, izbucnind în lume, a declanșat timpul, și să atingi acel moment paradoxal dincolo de care timpul nu există, fiindcă nimic nu se manifestase încă.",
+       "Ce înseamnă să-ți retrăiești viețile anterioare: mai întâi, a consuma efectele karmice adunate în timp, adică „a arde păcatele”, întreaga sumă a actelor făcute sub stăpânirea ignoranței. Mai însemnat e însă că ascetul ajunge la începutul timpului și pătrunde în starea de non-temporalitate, acel prezent veșnic care a premers experiența temporală întemeiată de prima existență omenească decăzută.",
+       "Cum o spune Eliade: „cel care știe este cel care-și amintește începutul: mai exact, cel care a devenit contemporanul nașterii lumii, când existența și Timpul s-au manifestat pentru prima oară. «Vindecarea» radicală a suferinței existențiale se obține făcând drumul înapoi până la illud tempus initial, ceea ce implică abolirea Timpului profan.” Vamadeva, autorul unui imn rigvedic, spune despre sine: „aflându-mă în materie, am cunoscut toate nașterile zeilor”, iar Krishna spune că el cunoștea toate existențele."
+      ],
+      "extra": [
+       "Sursa: Nicolae Achimescu, India. Religie și filosofie, capitolul III, secțiunile 4.5.4, 4.5.4.1, 4.5.4.2 și 4.5.4.3, paginile 182–200.",
+       "Aici e locul unde trebuie să fii cel mai limpede, fiindcă asemănările cu rugăciunea isihastă sunt izbitoare și tocmai de aceea înșelătoare. Și acolo e nevoie de un povățuitor, de o poziție a trupului, de legarea rugăciunii cu respirația, de adunarea minții în inimă, de luptă cu gândurile și cu patimile, și de o vedere care nu mai e prin simțuri. Sfântul Grigorie Palama apără anume metoda trupească, împotriva lui Varlaam care o lua în râs.",
+       "Deosebirea e în ce se caută și în Cine lucrează. În Yoga, scopul e suprimarea stărilor de conștiință, desființarea condiției omenești și izolarea desăvârșită a spiritului, care se contemplă pe sine și nu mai are nicio legătură cu lumea; conștiința omenească se desface, iar intelectul se întoarce în materie. În rugăciunea isihastă, mintea se adună în inimă ca să cheme un Nume, și ce se primește nu e izolare, ci întâlnire: lumina e necreată, a unui Dumnezeu personal, iar omul rămâne persoană, în comuniune, și se întoarce la lume mai iubitor, nu „mort în viață”. Tehnica nu mântuiește nimic de la sine; harul vine de la Hristos, iar nevoința doar pregătește inima.",
+       "Un lucru pe care îl poți spune cinstit și care îți arată măsura: manualul însuși e rezervat față de pretențiile terapeutice și față de legendele despre yoghinii îngropați, și notează că unii pun în scenă „scene terapeutice” pentru turiști. Nu trebuie nici să dispretuiești Yoga, nici să o idealizezi: judec-o după ce își propune, iar ce își propune e altceva decât ce căutăm noi."
+      ],
+      "termeni": [
+       [
+        "yuj",
+        "Rădăcina lui yoga: a lega laolaltă, a pune la jug; etimonul lui iungere."
+       ],
+       [
+        "siddhi",
+        "Puterile miraculoase ale asceților."
+       ],
+       [
+        "Yoga-Sutra",
+        "Tratatul lui Patanjali, temelia tuturor felurilor de Yoga."
+       ],
+       [
+        "anga",
+        "„Membrele”, cele opt trepte ale Yoga."
+       ],
+       [
+        "yama, niyama",
+        "Înfrânările și disciplinele, primele două trepte."
+       ],
+       [
+        "ahimsa",
+        "„Să nu ucizi”; nonviolența față de orice creatură."
+       ],
+       [
+        "asana",
+        "Poziția trupului, „stabilă și agreabilă”."
+       ],
+       [
+        "pranayama",
+        "Disciplinarea respirației, cu puraka, kumbhaka și recaka."
+       ],
+       [
+        "pratyahara",
+        "Deconectarea simțurilor de la lumea din afară."
+       ],
+       [
+        "ekagrata",
+        "„Fixarea într-un singur punct”; ce este dharana."
+       ],
+       [
+        "dhyana",
+        "Meditația ca pătrundere în adâncul aceluiași obiect."
+       ],
+       [
+        "samadhi",
+        "„Enstaza”; concentrarea totală, apogeul drumului."
+       ],
+       [
+        "samprajñata, asamprajñata",
+        "Enstaza diferențiată, cu suport, și cea nediferențiată."
+       ],
+       [
+        "dukkha",
+        "Suferința care străbate structural toată existența."
+       ],
+       [
+        "pratiloman",
+        "„În răspăr”; tehnica întoarcerii în urmă, la origini."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce înseamnă yoga și care sunt felurile ei?",
+        "Vine de la rădăcina yuj, „a lega laolaltă”, „a pune la jug”, același etimon cu latinescul iungere, și desemnează orice tehnică de asceză și meditație care cere strădanie îndelungată și e un fel de jug asumat. Există o Yoga presistematică, panindiană, de care vorbesc deja Vedele, cu asceți ce aveau puteri miraculoase, siddhi, și Yoga clasică a lui Patanjali. Felurile: Hatha-Yoga, cu exerciții fizice și un sistem fiziologic; Bhakti-Yoga, cu iubirea devoțională față de Ișvara; Mantra-Yoga, cu invocarea numelui divin; Karma-Yoga, pe fapta morală; Jnana-Yoga, pe experiența mistică; Raja-Yoga, care le leagă pe trei dintre ele și pune accentul pe meditație; și Layakriya-Yoga, care urmărește unirea dintre jiva și atman prin actul sexual."
+       ],
+       [
+        "Ce aduce Patanjali și cum se raportează Yoga la Samkhya?",
+        "Patanjali recunoaște singur că nu e nici creatorul filosofiei, nici născocitorul tehnicilor, ci doar a revizuit și publicat tradiția, alegând rețetele credibile prin vechimea lor; despre el se știe foarte puțin, iar datarea pendulează între secolele II înainte și V după Hristos. Contribuția lui teoretică e minimă: reia filosofia Samkhya, subordonată unui teism destul de superficial, înălțând valoarea practică a meditației. Deosebirea e că, pentru el, cunoașterea metafizică singură nu duce la eliberare; gnoza doar pregătește terenul, iar eliberarea se face prin tehnică ascetică și metodă contemplativă. Scopul e același, suprimarea conștiinței normale, dar calea e fiziologică, nu doar psihologică. Yoga are și o structură inițiatică: nu poate fi învățată singur, ci de la un guru."
+       ],
+       [
+        "Care sunt cele opt trepte ale Yoga?",
+        "Yama, înfrânările: ahimsa, să nu ucizi; satya, să nu minți; asteya, să nu furi, până la nimicirea dorinței; brahmacarya, abstinența, cu nimicirea oricărei ispite trupești, nu doar lipsire de acte; aparigraha, să nu fii avar. Niyama, disciplinele: puritatea, mulțumirea, asceza, cunoașterea de sine și dăruirea totală lui Ișvara. Asana, poziția trupului, stabilă și agreabilă, învățată de la un guru, care dă neutralitate simțurilor. Pranayama, disciplinarea respirației, cu inspirație, reținere și expirație, prin care se pătrund stările proprii somnului. Pratyahara, oprirea tuturor impulsurilor senzoriale și lăuntrice. Dharana, concentrarea, care e de fapt ekagrata, fixarea într-un singur punct. Dhyana, meditația ca pătrundere în adâncul obiectului. Și samadhi, enstaza."
+       ],
+       [
+        "Ce este samadhi și prin ce se deosebește de transa hipnotică?",
+        "Samadhi înseamnă unire, totalitate, absorbire în, concentrare totală, și se traduce de obicei „enstază”, ca să nu se încurce cu dharana. Gnoseologic, e starea în care gândirea percepe spontan forma obiectului fără ajutorul categoriilor raționale sau al imaginației, kalpana, iar obiectul se descoperă în însăși ființa lui, svarupa, ca golit de sine; yoghinul nu mai deosebește între act și obiect. Deosebirea de hipnoză, pe care psihologia indiană o cunoaște și o pune pe o concentrare vremelnică, visipta, e arătată de Bhatta Kallata: transa hipnotică e doar o paralizie emoțională și volitivă a fluxului mental, pe când samadhi se face prin ekagrata, după nimicirea stărilor mentale. Există două feluri: samprajñata, cu suport, diferențiată, și asamprajñata, nediferențiată, fără nicio alteritate."
+       ],
+       [
+        "Cum are loc eliberarea finală?",
+        "Toată filosofia indiană pornește de la premisa că existența e străbătută de suferință, dukkha, pricinuită nu de o pedeapsă divină sau de un păcat originar, ci de avidya, necunoașterea reală a spiritului, care ne face să-l încurcăm cu experiența psihomentală. Fiind o ignoranță metafizică, se nimicește printr-o cunoaștere metafizică: Samkhya o cere prin gnoză, Yoga prin asceză și meditație. Eliberarea vine în clipa în care adeptul își dă seama, spontan și brusc, că spiritul și viața psihomentală sunt autonome și opuse. Prin samadhi ascetul trece dincolo de condiția omenească și realizează enstaza vacuității totale; buddhi se retrage și se reintegrează în prakriti, iar Sinele rămâne liber, contemplându-se pe sine. Yoghinul eliberat e ca un mort în viață, în afara timpului. La asta ajută și tehnica întoarcerii în urmă, pratiloman, prin care se ard efectele karmice și se ajunge la illud tempus, la non-temporalitate."
+       ]
+      ],
+      "test": [
+       [
+        "Rădăcina yuj înseamnă:",
+        [
+         "a cunoaște",
+         "a lega laolaltă, a pune la jug",
+         "a se elibera"
+        ],
+        1
+       ],
+       [
+        "Patanjali, despre sine, recunoaște că:",
+        [
+         "a creat filosofia Yoga",
+         "nu face decât să revizuiască și să publice tradiția",
+         "a primit-o prin revelație"
+        ],
+        1
+       ],
+       [
+        "A treia treaptă Yoga, de la care începe Yoga propriu-zisă, este:",
+        [
+         "yama",
+         "asana",
+         "dharana"
+        ],
+        1
+       ],
+       [
+        "Dharana este, de fapt:",
+        [
+         "respirația ritmată",
+         "ekagrata, fixarea într-un singur punct",
+         "enstaza"
+        ],
+        1
+       ],
+       [
+        "Enstaza nediferențiată se numește:",
+        [
+         "samprajñata samadhi",
+         "asamprajñata samadhi",
+         "ekagrata"
+        ],
+        1
+       ],
+       [
+        "Suferința, după aceste sisteme, vine din:",
+        [
+         "pedeapsă divină",
+         "avidya, necunoașterea spiritului",
+         "păcatul originar"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "36. Vaiseshika și Nyaya",
+      "intro": "Ultimele două darshane sunt cele care seamănă cel mai mult cu filosofia apuseană: Vaiseshika împarte lumea în categorii și o explică prin atomi, iar Nyaya construiește un silogism în cinci pași și se ceartă cu budiștii pe tema certitudinii. Amândouă au o notă aparte în filosofia indiană: afirmă existența lui Dumnezeu, Ișvara, iar Nyaya dezvoltă chiar o doctrină a harului.",
+      "retine": "Sistemul Nyaya nu se ocupă de principiile logicii de dragul logicii, ci de dragul eliberării. Logica e, din acest punct de vedere, mai întâi de toate o cale de eliberare: își propune să arate deosebirea dintre adevăr și eroare. Iar o notă aparte a școlii Nyaya și a Vaiseshikăi e existența lui Dumnezeu, Ișvara, care nu se găsește în celelalte sisteme indiene.",
+      "ob": [
+       "să dai cele șase categorii ale Vaiseshikăi și de unde își ia numele sistemul",
+       "să arăți atomismul Vaiseshikăi și deosebirea față de budism",
+       "să dai cele patru izvoare ale cunoașterii la Nyaya și silogismul în cinci pași",
+       "să arăți cum stau Nyaya și Vaiseshika față de Dumnezeu și față de har"
+      ],
+      "puncte": [
+       "Autorul legendar al Vaiseshikăi: Kanada, care se presupune că a trăit cândva între anii 200 și 400 după Hristos. E cunoscut și sub numele de Kanabhaksa și Kanabhuj, toate trei însemnând „mâncător de atomi”, probabil o poreclă legată de faptul că sistemul atribuit lui e o doctrină atomistă.",
+       "Cele șase categorii, padartha, pe care tratatul său Vaiseshika-Sutra le deosebește în natură. Întâia, substanța, dravya: pământ, apă, foc, aer, eter, timp, spațiu, spirit, atman, și mintea, manas.",
+       "A doua, calitatea, guna: culoarea, gustul, mirosul, pipăitul, numărul, întinderea, individualitatea, conexiunea, separarea, prioritatea, posterioritatea, cunoașterea, bucuria, suferința, dorința, aversiunea și voința.",
+       "A treia, mișcarea și acțiunea, karma. A patra, asocierea, samanya. A cincea, diferența sau separarea, visesa. A șasea, inerența, samavaya, adică „relația intimă care unește substanța cu atributele ei și este ea însăși un atribut al substanței”.",
+       "De unde își ia numele sistemul: de la categoria a cincea, visesa, „diferență” sau „separare”.",
+       "Precizarea de care trebuie ținut seama: noțiunea atman de aici desemnează monada vitală, asemenea lui jiva din jainism și lui purusha din Samkhya, și nu trebuie încurcată cu atman din Upanișade, din Bhagavadgita sau din Vedanta.",
+       "Ce s-a adăugat mai târziu: comentatorii au mai adăugat o a șaptea categorie, non-existența, abhava, iar în veacul al VI-lea apar consemnate chiar zece categorii, ultimele trei fiind potențialitatea, non-potențialitatea și generalitatea.",
+       "Ce e interesant la aceste adăugiri: inserarea unor categorii negative. Textul spune: „Non-existența apriorică nu este veșnică, pentru că ea se contrapune produselor substanțelor, însușirilor și activităților. Non-existența posterioară, non-existența asociativă și non-existența absolută sunt veșnice, fiindcă ele nu sunt anulate de substanțe. Non-existența naturală nu este nici veșnică, nici temporală.”",
+       "Ce fel de doctrină e: fundamental pluralistă, diversitatea și distincția lucrurilor fiind trăsătura ei de bază. Probabil își are originile în perioada prebudistă.",
+       "Deosebirea de fond față de budism, deși sunt multe asemănări de amănunt: învățătura budistă contestă „lucrurile în sine” și încearcă să explice toate fenomenele pe baza unui condiționism universal, pratityasamutpada, care face ca ele să se dezintegreze până nu mai rămâne nimic din ele, în vreme ce Vaiseshika susține existența reală a lucrurilor. O altă deosebire mare e concepția despre cauzalitate.",
+       "Unde se așază: rămâne pe linia tradițională a realismului filosofic, astfel că în anumite puncte s-ar putea face o paralelă între ideile lui Kanada și Aristotel.",
+       "Atomismul ei: un fel de atomism în genul celui mărturisit de Democrit. Există chiar păreri care încearcă să susțină că Kanada s-ar fi inspirat din filosofia atomistă a lui Democrit, deși cercetarea critică n-a putut da nicio dovadă limpede; oricum, cele două sisteme au puncte comune.",
+       "Ce susține: toate lucrurile cu care intrăm în atingere prin senzații și percepții nu sunt continue, ci discrete, nu sunt unități, ci alcătuite din particule infime, nedespărțite, dar limpede deosebite una de alta. De aceea lucrurile sunt produse ale procesului de devenire, nu veșnice.",
+       "Ce e veșnic și ce nu: elementele primordiale, precum pământul, apa, focul și aerul, sunt în parte veșnice și în parte vremelnice, iar doar eterul e absolut veșnic. Atomii, veșnici și indivizibili, sunt temeiurile din urmă ale lucrurilor.",
+       "Argumentul împotriva divizibilității la infinit: dacă și atomii ar fi divizibili la infinit, atunci fiecare lucru ar fi alcătuit din număr infinit de particule, și nu s-ar mai putea explica de ce dilatarea diferitelor lucruri e deosebită.",
+       "Câți atmani există: nenumărați, iar ei nu pot fi deosebiți decât pe baza „diferenței”, visesa, proprie fiecăruia. Omul obișnuit nu poate percepe această deosebire decât cu ajutorul actelor și însușirilor specifice fiecăruia; doar yoghinul o percepe nemijlocit.",
+       "Cum e atman în acest sistem: veșnic și atoateprezent. Cu toate acestea, gândurile, simțămintele și actele volitive ale unui atman se reduc la organismul fizic cu care e unit în momentul respectiv.",
+       "Ce e cunoașterea, jñana: doar un accident al lui atman, nu însăși natura lui, fiindcă în somnul fără vise nu e prezentă nicio cunoaștere. Tot așa simțămintele și voința sunt simple accidente, deci spiritul nu e ceva substanțial, ci pur accidental.",
+       "Ce e rațiunea, manas: doar un instrument al fiecărui atman, care nu scoate la lumină nimic nou din sine însuși; dar conlucrarea ei e neapărat trebuincioasă.",
+       "Ce e mokșa în Vaiseshika: o stare de desprindere a lui atman de orice atribute. Nu e vorba de o stare de așa-zisă fericire adăugată, ci de o izolare a lui de toți ceilalți factori de aderență, de atașament față de ceva, care l-ar preface în propriul său prizonier; e o stare în care a fost trecută dincolo inclusiv cunoașterea.",
+       "Când e liber spiritul: numai când se regăsește în propria sa natură, când s-a desprins de orice condiționări exterioare, când s-a lepădat de orice fel de atribute.",
+       "Ce pricinuiește activitatea egoistă: se întemeiază și e pricinuită de ignoranță, avidya. Când omul înțelege că lucrurile sunt nestatornice, că nu sunt decât combinații de atomi ai unor elemente separate, îi piere orice atașament sau non-atașament față de ceva.",
+       "Când se eliberează: în clipa în care vine adevărata cunoaștere privitoare la atman, adică atunci când cineva înțelege că acesta e deosebit de toate formele care i se dau și că, după natura lor, toți atmanii sunt la fel; omul acela se eliberează de orice egocentrism și de orice activitate egoistă.",
+       "Ce face dharma, în concepția Vaiseshika, și aici e afirmația cea mai surprinzătoare: ordinea tradițională nu poate decât să prelungească ciclul karmei și al reîncarnărilor. Doar în momentul în care încetează dharma poate începe mokșa.",
+       "De ce: rodul unei fapte vrednice nu e niciodată veșnic și, cu atât mai puțin, un izvor de bucurie. Inclusiv Brahma, creatorul, nu are parte de o bucurie veșnică după ce a desăvârșit actul creației, fiindcă aceasta va degenera, va trebui nimicită de Șiva, ca apoi să renască, să fie reconsacrată, în momentul în care s-a produs absorbția universului în cauza primordială.",
+       "Concluzia: dharma nu-l poate duce pe om spre fericirea veșnică; singură cunoașterea, jñana, a adevăratei naturi a lucrurilor îl poate duce spre eliberarea finală.",
+       "Adrișta, „invizibilul”: dharma și adharma îi conturează omului, pe parcursul existențelor sale, un fel de destin, iar acesta întreține ciclul karmic și silește necontenit pe atman să rămână prizonier.",
+       "Unde se află rădăcinile logicii indiene: nucleul logicii, tarka-sastra, și al „artei dezbaterii” se găsește deja în dialogurile upanișadice, unde în foarte multe situații se lucrează cu argumente vădit logice. Sutrele lui Gautama folosesc o terminologie epistemologică deja existentă și precizată, folosită și astăzi de logicienii adepți ai Nyaya din India.",
+       "Cele patru izvoare ale cunoașterii pe care le susține Nyaya: percepția, pratyaksa; inferența, anumana; analogia, upamana; și mărturia credibilă, șabda.",
+       "Ce e percepția: cunoașterea ieșită din atingerea simțurilor cu obiectul; e determinată și de nespus în cuvinte.",
+       "Ce e inferența, cel mai credibil mijloc folosit de cunoașterea filosofică, și cele trei feluri ale ei: inferența de la cauză la efect, purvavat; inferența de la efect la cauză, sesavat; și raționamentul de la percepție la principiul abstract, samanyato-drișta. Altfel spus: apriorică, aposteriorică și cea făcută pe baza lucrurilor comune.",
+       "Ce e analogia: cunoașterea unui lucru ca urmare a cunoașterii altui lucru, asemenea lui și deja cunoscut. Iar mărturia credibilă e încredințarea din partea unei persoane vrednice de crezare.",
+       "Cele trei cauze pe care le primește sistemul în procesul logic, cu pilda covorului. Cauza materială sau inerentă, upadana-karana: firele covorului. Cauza formală sau noninerentă, asamavayi-karana: aranjarea și înnodarea firelor. Cauza efectivă sau instrumentală, nimitta-karana: uneltele țesătorului.",
+       "Silogismul în cinci părți. Întâia, propoziția, pratijña: pe munte este un foc. A doua, cauza, hetu: pentru care muntele fumegă. A treia, exemplificarea, drishtanta: unde e fum, există și foc, ca de pildă în vatra casei. A patra, recapitularea cauzei, upanaya: muntele fumegă. A cincea, concluzia, nigamana: există un foc pe muntele amintit.",
+       "Ce e cu adevărat interesant la Nyaya: că nu se ocupă de principiile logicii exclusiv de dragul logicii, ci de dragul eliberării. Logica e, din acest punct de vedere, mai întâi de toate o cale de eliberare; își propune arătarea deosebirii dintre adevăr și eroare și a metodei care poate duce de-a dreptul spre adevăr.",
+       "Când se atinge mokșa: în momentul în care cineva a izbutit să se desprindă de toți factorii pricinuitori de eroare, suferință, naștere, activitate, aflați într-o desăvârșită succesiune inversă.",
+       "Care sunt obiectele cunoașterii logice, corecte: atman, trupul, senzațiile, obiectele senzațiilor, intelectul, spiritul, activitatea, eroarea, renașterile, suferința și eliberarea. Cunoașterea diferitelor obiecte nu are alt scop decât acela al desprinderii de ele, printr-o distincție logică și reală.",
+       "Ce arată analiza pornită de la premisa îndoielii asupra realității: realismul critico-epistemologic al sistemului. Sunt analizate pricinile îndoielii, astfel că filosofii acestui sistem se pun împotriva scepticismului general budist, care spune că omul nu poate cunoaște nimic cu certitudine.",
+       "Cum argumentează: certitudinea logică a cunoașterii exclude orice îndoială, iar îndoiala există doar când temeiul cunoașterii e nesatisfăcător. Nyaya polemizează în principal cu budismul, dar mai cu seamă cu școala Sunyavada, cu adepții nihilismului indian, și încearcă să-i dezarmeze pe budiști folosind chiar argumentele lor privind „vacuitatea” universală, sunyata, și neputința cunoașterii adevăratei realități.",
+       "Care e scopul: tocmai acela de a dovedi că printr-o cunoaștere adevărată a realității se poate face însăși eliberarea.",
+       "Ce observă manualul despre cititorul european: probabil că, în afara filosofilor avizați, cititorul de rând nu va da prea mare luare-aminte amănuntelor foarte sofisticate și cercetărilor deseori pedante ale școlii Nyaya; multe pot fi cunoscute doar de cel ce stăpânește tradiția filosofiei indiene, dialectica cu budismul și practica hermeneutică indiană.",
+       "Dar ce trebuie totuși ținut minte: că și în India există o școală critică de logică, nu doar un amalgam de curente mistice. Studiul logicii, tarka-sastra, e și acolo un studiu la fel de popular sau nepopular ca oriunde.",
+       "Un amănunt cu umor: unul dintre tratatele cele mai scurte și populare de logică, studiat încă astăzi în unele facultăți de filosofie, e „Tarka-Bhasa” al lui Kesava Mișra (1344–1419), și el se adresează, în general, studenților mediocri, care doresc să se inicieze într-o oarecare măsură în sistemul Nyaya.",
+       "Nota aparte a școlii Nyaya, dar și a Vaiseshikăi: existența lui „Dumnezeu”, Ișvara, pe care nu o găsim în alte sisteme indiene. Acest Dumnezeu are un caracter teist, dar nu e socotit totuși creatorul materiei.",
+       "Unde e prezentată această concepție: în Kusumanjali a lui Udayana, cam 950 după Hristos, și în alte lucrări de mai târziu.",
+       "Prin ce se deosebește de Ișvara al yoghinilor: Dumnezeul Nyaya are atributele atoateștiinței și atotputerniciei, care Îl califică pentru cârmuirea universului. Se deosebește de spiritele individuale prin faptul că e lipsit de atributele care duc la subjugarea celorlalte spirite în ciclul reîncarnărilor.",
+       "Doctrina „harului” pe care scolastica Nyaya o dezvoltă: Ișvara sprijină actele omului, în sensul că atunci când omul lucrează, meritul e mai întâi al lui Ișvara, iar când Ișvara nu intervine, faptele omului nu au niciun efect.",
+       "Ce observație de ansamblu face manualul: se vorbește astăzi foarte mult despre deosebirile dintre gândirea extrem-orientală, ciclică, și gândirea liniară și silogistică occidentală; cu toate acestea, trebuie subliniat că filosofii Nyaya gândesc abstract și absolut logic."
+      ],
+      "extra": [
+       "Sursa: Nicolae Achimescu, India. Religie și filosofie, capitolul III, secțiunile 4.5.5 și 4.5.6, Vaiseshika și Nyaya, paginile 202–210.",
+       "Doctrina harului din scolastica Nyaya e cel mai bun loc pentru o comparație cu teologia noastră, și e o comparație care cere precizie. Formula lor, că atunci când omul lucrează meritul e mai întâi al lui Ișvara, iar fără Ișvara faptele nu au efect, sună aproape sinergic. Dar Ișvara nu e Creatorul, nu a făcut materia, iar harul lui nu e împărtășire de viață dumnezeiască, ci o conlucrare la un proces care duce la izolarea spiritului. La noi harul e energie necreată a lui Dumnezeu, Care a făcut și materia, iar sinergia duce la comuniune, nu la izolare.",
+       "Afirmația Vaiseshikăi că dharma nu poate decât să prelungească ciclul karmei, și că doar atunci când încetează dharma poate începe mokșa, e una dintre cele mai radicale din tot capitolul. Reține argumentul: nici fapta bună nu dă veșnicie, și nici Brahma nu are bucurie veșnică după ce a creat lumea, fiindcă lumea va trebui nimicită. E un argument care arată, mai limpede decât orice, de ce în această religie binele făcut nu poate mântui.",
+       "Dacă ți se cere să arăți că India nu e doar mistică, Nyaya e răspunsul, și manualul însuși o spune: există acolo o școală critică de logică, iar filosofii Nyaya gândesc abstract și absolut logic, cu patru izvoare ale cunoașterii, trei cauze și un silogism în cinci pași."
+      ],
+      "termeni": [
+       [
+        "padartha",
+        "Categoriile din natură, șase la Kanada, mai târziu șapte și zece."
+       ],
+       [
+        "dravya, guna, karma, samanya, visesa, samavaya",
+        "Substanța, calitatea, mișcarea, asocierea, diferența și inerența."
+       ],
+       [
+        "abhava",
+        "Non-existența, a șaptea categorie adăugată mai târziu."
+       ],
+       [
+        "pratityasamutpada",
+        "Condiționismul universal budist, pe care Vaiseshika îl respinge."
+       ],
+       [
+        "adrișta",
+        "„Invizibilul”, destinul conturat de dharma și adharma."
+       ],
+       [
+        "tarka-sastra",
+        "Studiul logicii."
+       ],
+       [
+        "pratyaksa, anumana, upamana, șabda",
+        "Percepția, inferența, analogia și mărturia credibilă."
+       ],
+       [
+        "purvavat, sesavat, samanyato-drișta",
+        "Inferența de la cauză la efect, de la efect la cauză, și de la percepție la abstract."
+       ],
+       [
+        "pratijña, hetu, drishtanta, upanaya, nigamana",
+        "Cele cinci părți ale silogismului."
+       ],
+       [
+        "Ișvara",
+        "„Dumnezeu” la Nyaya și Vaiseshika, atoateștiutor și atotputernic, dar nu creator al materiei."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt categoriile Vaiseshikăi și de unde își ia numele sistemul?",
+        "Kanada, autorul legendar, care a trăit probabil între 200 și 400 după Hristos și e numit și „mâncător de atomi”, deosebește în Vaiseshika-Sutra șase categorii, padartha: substanța, dravya, cu pământ, apă, foc, aer, eter, timp, spațiu, spirit și minte; calitatea, guna, cu culoarea, gustul, mirosul, pipăitul, numărul și celelalte până la voință; mișcarea și acțiunea, karma; asocierea, samanya; diferența, visesa; și inerența, samavaya, relația care unește substanța cu atributele ei și e ea însăși un atribut. Numele sistemului vine de la a cincea categorie, visesa. Mai târziu s-a adăugat non-existența, abhava, iar în veacul al VI-lea chiar zece categorii."
+       ],
+       [
+        "Ce susține atomismul Vaiseshikăi și care e deosebirea față de budism?",
+        "Doctrina e fundamental pluralistă, cu un atomism în genul lui Democrit, deși nu s-a putut dovedi o înrâurire. Lucrurile pe care le percepem nu sunt continue, ci alcătuite din particule infime, nedespărțite dar deosebite, deci sunt produse ale devenirii, nu veșnice; pământul, apa, focul și aerul sunt în parte veșnice, doar eterul e absolut veșnic, iar atomii, veșnici și indivizibili, sunt temeiurile din urmă. Dacă ar fi divizibili la infinit, nu s-ar explica de ce dilatarea lucrurilor e deosebită. Față de budism deosebirea e de fond: budismul contestă lucrurile în sine și le explică prin condiționismul universal, pratityasamutpada, până nu rămâne nimic, iar Vaiseshika susține existența reală a lucrurilor, rămânând pe linia realismului filosofic, apropiat în unele puncte de Aristotel."
+       ],
+       [
+        "Ce este mokșa în Vaiseshika și ce rol are dharma?",
+        "Mokșa e desprinderea lui atman de orice atribute, nu o fericire adăugată, ci izolarea lui de toți factorii de atașament care l-ar preface în prizonier, o stare în care s-a trecut dincolo inclusiv de cunoaștere. Spiritul e liber doar când se regăsește în propria natură. Activitatea egoistă e pricinuită de avidya, iar eliberarea vine când omul înțelege că lucrurile sunt doar combinații de atomi și că toți atmanii sunt, după natura lor, la fel. Despre dharma, afirmația e radicală: ordinea tradițională nu poate decât să prelungească ciclul karmei, iar mokșa poate începe doar când încetează dharma, fiindcă rodul unei fapte vrednice nu e niciodată veșnic; nici Brahma nu are bucurie veșnică după creație, care va trebui nimicită. Doar jñana duce la eliberare. Dharma și adharma conturează un destin, adrișta, care întreține ciclul karmic."
+       ],
+       [
+        "Care sunt izvoarele cunoașterii la Nyaya și cum arată silogismul?",
+        "Patru izvoare: percepția, pratyaksa, ieșită din atingerea simțurilor cu obiectul, determinată și de nespus în cuvinte; inferența, anumana, cea mai credibilă, de trei feluri, de la cauză la efect, purvavat, de la efect la cauză, sesavat, și de la percepție la principiul abstract, samanyato-drișta; analogia, upamana, cunoașterea unui lucru prin altul asemenea și cunoscut; și mărturia credibilă, șabda. Trei cauze, cu pilda covorului: materială, firele; formală, înnodarea lor; instrumentală, uneltele țesătorului. Silogismul are cinci părți: propoziția, pe munte este un foc; cauza, pentru care muntele fumegă; exemplificarea, unde e fum e și foc, ca în vatra casei; recapitularea cauzei, muntele fumegă; concluzia, există un foc pe munte."
+       ],
+       [
+        "Cum stau Nyaya și Vaiseshika față de Dumnezeu și față de har?",
+        "Nota lor aparte, care nu se găsește în alte sisteme indiene, e existența lui Ișvara, „Dumnezeu”, cu caracter teist, dar nu socotit creator al materiei; concepția e în Kusumanjali a lui Udayana, cam 950. Față de Ișvara al yoghinilor, Dumnezeul Nyaya are atoateștiința și atotputernicia, care Îl califică pentru cârmuirea universului, și se deosebește de spiritele individuale fiind lipsit de atributele care duc la subjugarea lor în ciclul reîncarnărilor. Scolastica Nyaya dezvoltă chiar o doctrină a harului: Ișvara sprijină actele omului, astfel că atunci când omul lucrează meritul e mai întâi al lui Ișvara, iar când Ișvara nu intervine, faptele omului nu au niciun efect."
+       ]
+      ],
+      "test": [
+       [
+        "Numele sistemului Vaiseshika vine de la categoria:",
+        [
+         "dravya",
+         "visesa, diferența",
+         "samavaya"
+        ],
+        1
+       ],
+       [
+        "Kanada este numit și „mâncător de atomi” fiindcă:",
+        [
+         "postea",
+         "sistemul atribuit lui e o doctrină atomistă",
+         "era sărac"
+        ],
+        1
+       ],
+       [
+        "Singurul element absolut veșnic, în Vaiseshika, este:",
+        [
+         "pământul",
+         "eterul",
+         "focul"
+        ],
+        1
+       ],
+       [
+        "Silogismul Nyaya are:",
+        [
+         "trei părți",
+         "cinci părți",
+         "două părți"
+        ],
+        1
+       ],
+       [
+        "Nyaya se ocupă de logică:",
+        [
+         "de dragul logicii",
+         "de dragul eliberării",
+         "pentru dezbateri publice"
+        ],
+        1
+       ],
+       [
+        "Ișvara, la Nyaya, este:",
+        [
+         "creatorul materiei",
+         "atoateștiutor și atotputernic, dar nu creator al materiei",
+         "o simplă idee"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "37. Mistica bhakti",
+      "intro": "Aici e locul în care întâlnirea cu creștinismul se face față în față, iar manualul nu ocolește deosebirile. Bhakti e iubirea devoțională față de un Dumnezeu personal, accesibilă tuturor, femeilor și castei șudra, cu har, dăruire de sine și nemurire personală a sufletului, și are chiar o mistică a numelui care seamănă cu rugăciunea lui Iisus. Și totuși, spune cartea, bhakti și iubirea lui Dumnezeu din creștinism se deosebesc categoric.",
+      "retine": "Doctrina eliberării din Bhagavadgita nu e nicidecum o mistică a identității, ci o mistică imanentă: sufletul nu se contopește cu Dumnezeu, ci devine sălaș al Lui. Iar deosebirea de fond față de creștinism e că iubirea lui Dumnezeu trebuie să se materializeze necondiționat în iubirea față de aproapele, altfel e falsă, iar bhakti nu cunoaște o asemenea complementaritate.",
+      "ob": [
+       "să arăți cui se adresează bhakti și prin ce se deosebește de celelalte căi",
+       "să dai învățătura despre fapta desprinsă de rod și despre har",
+       "să explici de ce bhakti nu e o mistică a identității",
+       "să prezinți mistica numelui, japa și namakirtan, și deosebirile față de rugăciunea lui Iisus"
+      ],
+      "puncte": [
+       "Care e limita celorlalte căi: oferta religioasă a literaturii Dharmasastra mulțumește atât trebuințele duhovnicești ale omului de rând, cât și pe ale asceților, dar se adresează doar bărbaților din cele trei clase sociale superioare, deci sistemele filosofico-religioase erau căi de eliberare accesibile exclusiv unui segment redus al populației indiene.",
+       "Cui se adresează bhakti, și aici e deosebirea ei de fond: tuturor categoriilor populației, femeilor și celor din casta șudra inclusiv.",
+       "Care e scopul: tot eliberarea, mokșa, dar aceasta nu atârnă de acte sacrificiale complicate sau de speculații abstracte. Cea mai bună cale spre eliberarea din ciclul nesfârșit al reîncarnărilor stă în iubirea devoțională, bhakti, față de Dumnezeu.",
+       "Textul care o spune, din Bhagavadgita: „Nici prin Vede, nici prin asceză, nici prin danii și prin sacrificii, eu nu pot fi văzut precum m-ai văzut tu. Însă, printr-o dăruire unică, o Arjuna, eu pot fi cunoscut astfel, văzut cum sunt cu adevărat, și cuprins... Cel care săvârșește faptele întru mine, mă are pe mine ca ultim scop, dăruit mie, liber de înlănțuire, fără ură pentru toate ființele, acela merge la mine.”",
+       "Unde apare credința într-un Dumnezeu personal: uneori chiar în câteva dintre Upanișadele mai vechi, dar întâiul text pătruns în întregime de bhakti e Bhagavadgita. Mai târziu doctrina va fi dezvoltată în literatura puranică și în multe lucrări sectare, bhakti fiind socotită treptat de numeroasele secte hinduse drept mijlocul cel mai lucrător pentru dobândirea eliberării.",
+       "Ce cere bhakti de la fiecare om: să-și împlinească toate îndatoririle, dharma, cât poate de bine, adică să se achite de absolut toate obligațiile care îi revin după statutul grupei sociale sau al castei căreia îi aparține prin naștere.",
+       "Care e preocuparea centrală: aceea de a lucra totdeauna desprins de orice interes pentru rodul propriilor fapte. „Săvârșește deci fapta ce trebuie făcută, mereu desprins de ea, căci omul care făptuiește desprins ajunge la culme.”",
+       "Ce anume leagă: nu faptele în sine, care creează efecte karmice și samsara, ci dorința de răsplată care însoțește de obicei orice act al omului. Nu e vorba deci de inactivitate și pasivitate absolută, ci de desprinderea de rodul faptelor.",
+       "Textul: „Încredințându-mi mie toate faptele, cu mintea la sinele Suprem, fiind fără dorințe și lipsit de gândul «al meu», luptă, scăpat de zbuciumul îndoielii. Oamenii care urmează această învățătură eternă a mea, cu credință și fără să cârtească, aceia se eliberează de fapte.”",
+       "Ce urmează practic: împlinindu-și îndatoririle, omul de rând poate nădăjdui în eliberare. Chiar un om rău se poate elibera dacă se dăruiește lui Dumnezeu, fiindcă iubirea față de Dumnezeu îl va duce repede pe calea cea dreaptă.",
+       "Ce păstrează Bhagavadgita din practica veche: recomandă mai departe jertfele tradiționale și alte acte sacre, dar cu condiția să fie săvârșite fără vreo dorință de răsplată.",
+       "Ce loc are cunoașterea: e primită și ea ca mijloc de eliberare. Dacă cineva meditează asupra lui Brahman și trăiește identitatea sa cu el, se socotește că ajunge la Dumnezeu.",
+       "De ce e totuși bhakti mai bună: fiindcă pentru omul obișnuit e greu să mediteze asupra lui Brahman, prea abstract pentru el. De aceea Bhagavadgita recomandă bhakti ca metodă mult mai accesibilă, deși oricine poate folosi și cunoașterea ca mijloc de contemplare a adevăratei ființe a lui Dumnezeu.",
+       "Ce caracter capătă totuși și bhakti: deși se adresează oamenilor din toate straturile sociale, capătă totodată un pronunțat caracter mistic, o mistică accesibilă doar celor înaintați duhovnicește, asceților dăruiți cu adevărat lui Dumnezeu.",
+       "Textul care arată asta: „Astfel, ți-am împărtășit Cunoașterea, care-i mai tainică decât orice taină... Ascultă, încă o dată, supremul meu cuvânt, cel mai tainic dintre toate... Acest cuvânt nu trebuie împărtășit vreodată celui care nu e ascet, nu-i dăruit, care nu-i în ascultare, care cârtește împotriva-mi.”",
+       "Cum se dobândește eliberarea: nu poate fi dobândită decât prin devotamentul credinciosului față de „Stăpânul Divin” și prin „îndurarea”, printr-un anume „har” pe care Acesta i-l dă în schimbul actului devoțional.",
+       "Textul harului: „Stăpânul Divin stă în lăcașul din inima tuturor ființelor..., la el să cauți adăpost, cu toată ființa ta, o Bharata. Prin îndurarea lui vei dobândi liniștea supremă, locul cel veșnic.”",
+       "Ce fel de Dumnezeu e Acesta: nu unul impersonal, nu Brahmanul fără atribute, ci „Stăpânul” sau „Sublimul”, Bhagavat, personal, Cel ce se adresează oamenilor și le împărtășește din propria Sa iubire.",
+       "Ce apropiere pare să existe cu Vedanta: faptul că Bhagavadgita amintește chiar de intrarea ascetului într-o brahma-nirvana și de prefacerea lui în Brahman. „Numai cel care are fericirea lăuntrică, bucuria lăuntrică, precum și lumina lăuntrică, acel yoghin devenit una cu Brahman, ajunge la stingerea în Brahman.”",
+       "Dar afirmația hotărâtoare a manualului: doctrina propriu-zisă a eliberării din Bhagavadgita nu e nicidecum o mistică a identității, ci o mistică imanentă. Sufletul nu se contopește cu Dumnezeu, ci devine sălaș al Lui.",
+       "Textul care o întemeiază: „Eu sunt la fel pentru toate ființele; pentru mine nu-i nimeni pe care să-l plac sau să-l urăsc; cei care mi se dăruiesc cu dragoste se află în mine, și eu mă aflu în ei.”",
+       "Teama de un Deus absconditus, pe care autorul poemului pare să o fi cunoscut: Arjuna îl roagă pe Krishna să-l lase să-l contemple în toată strălucirea lui divină, iar acela îi dăruiește un „ochi divin” și îl lasă să-l contemple în întreaga lui infinitudine și măreție.",
+       "Ce se întâmplă atunci: Arjuna e copleșit de teamă față de acest Dumnezeu care i se descoperă în ipostaze pe care nu le mai poate percepe, și îl imploră să i se redescopere sub același chip antropomorfic obișnuit.",
+       "Ce nemurire urmează din credința într-un Dumnezeu eliberator personal: o nemurire personală a sufletului. Viața veșnică nu înseamnă pentru practicantul bhakti contopirea cu infinitul Brahman, ci venirea în împărăția Stăpânului divin, realizarea păcii depline care e în Acesta, veșnica sălășluire în prezența Lui.",
+       "Ce are cel eliberat: părtășie pentru totdeauna de prezența lui Dumnezeu, părtășie pe care o trăiește încă din timpul existenței sale actuale de pe pământ. E vorba de un fel de pregustare a veșniciei încă din timpul acestei vieți.",
+       "Cui e accesibilă această cale: membrilor tuturor castelor, dar și adepților tuturor cultelor și religiilor. Textul: „Oricare ar fi forma divinităților pe care fiecare adorator dorește să o venereze cu credință, eu sunt cel care pune în fiecine acea credință neclintită. Unit prin acea credință, el urmărește îmbunarea acestei divinități și-și atinge dorințele; cel care i le împlinește însă, eu sunt.”",
+       "Mistica numelui, la care s-a ajuns alături de modalitățile tradiționale de meditație: japa și namakirtan. Japa înseamnă repetarea neîncetată, a numelui lui Dumnezeu sau a unor mantre, iar namakirtan înseamnă cântarea repetată, în comun, a numelui lui Dumnezeu.",
+       "Ce socotesc misticii bhakti: că numele în sine exprimă însăși ființa celui numit; pe baza doctrinei despre mantre, numele lucrează prin el însuși, iar prin mijlocirea numelui se poate face orice.",
+       "Cum se practică: se cunosc litanii cu o mie de nume ale lui Vishnu sau Krishna, dar în practica zilnică adepții se mărginesc la câteva, pe care le invocă sau le cântă necontenit. În anumite așezăminte bhakti există sute de oameni angajați sau plătiți în acest scop, care cântă în cor numele lui Dumnezeu, pe fondul unui acompaniament de timpan și țambal: Hare Krishna, Hare Rama, Hare Krishna, Radhe-Syam, Radha Govinda, Gopala Krishna.",
+       "Cine le cântă: unii cântă numele pe drum sau pe câmp, iar alții se adună cu anumite ocazii festive în case private, practicând împreună namakirtan la anumite ore din zi sau din noapte.",
+       "Apropierea pe care o face manualul anume: invocarea repetată a numelui divinității ne aduce aminte, mai întâi de toate, de „rugăciunea lui Iisus” din mistica creștină răsăriteană, în care practica invocării neîncetate a numelui lui Iisus duce, la sfârșit, la unirea ascetului cu Hristos Însuși.",
+       "Ce cere mistica bhakti: numele invocat trebuie să exprime divinitatea supremă; ascetul trebuie iniciat în această tehnică de către un guru și să ducă o viață sfântă.",
+       "Prin ce se deosebește totuși: această mistică accentuează anume cântarea melodică a numelui, cu inima curată și plină de iubire. Melodiile diferite corespund diferitelor „sfere”, iar trebuie aleasă de fiecare dată melodia potrivită sferei respective; fiecare melodie e socotită o esență vie, care capătă viață în sfera proprie ei.",
+       "Cum privesc hindușii creștinismul: îl numesc cu plăcere o formă de bhakti, dar o socotesc inferioară față de complicata lor bhaktimarga.",
+       "Ce asemănări aparente de doctrină există: învățătura despre „har”, „iubire”, „dăruire de sine”, „Dumnezeu personal”.",
+       "Dar ce spune manualul limpede: cu toate acestea, bhakti și iubirea lui Dumnezeu din creștinism se deosebesc categoric.",
+       "Întâia deosebire: bhakti e doar în aparență o formă de altruism, pentru că în fond nu înseamnă altceva decât a te simți copleșit de o emoție estetico-erotică. Se știe foarte bine ce oroare au cei mai mulți dintre adepții bhakti față de imaginea lui Hristos Cel răstignit.",
+       "A doua, cea mai grea: iubirea lui Dumnezeu din creștinism trebuie să se materializeze necondiționat în iubirea față de aproapele, altfel e falsă. Bhakti nu cunoaște o asemenea complementaritate.",
+       "Ce există totuși la ei: un anume tip de slujire a aproapelui ca premisă a bhakti, dar ea nu-l vizează pe semen în accepțiunea creștină propriu-zisă, ci stă pur și simplu în împlinirea unei prescripții pozitive după reguli pozitive.",
+       "Întâia urmare practică a faptului că bhakti se întemeiază exclusiv pe emoții subiective, nu pe reguli obiective: o împărțire necontenită a spiritualității indiene în nenumărate secte. În India coexistă necontenit mai multe zeci de întrupări ale aceleiași divinități, într-o concurență acerbă.",
+       "A doua urmare: prin faptul că Dumnezeu e reprezentat prea concret, cu o formă foarte exactă a trupului, o anume culoare a pielii, o anume îmbrăcăminte și diferite podoabe, se ajunge chiar la devalorizarea noțiunii de Dumnezeu în sine, iar lui Dumnezeu i se substituie realmente o simplă statuie."
+      ],
+      "extra": [
+       "Sursa: Nicolae Achimescu, India. Religie și filosofie, capitolul III, secțiunea 4.6, Mistica bhakti, paginile 211–217.",
+       "Dacă ți se cere comparația dintre bhakti și rugăciunea lui Iisus, dă-o în ordinea aceasta, fiindcă e cea care se ține. Asemănările sunt reale: un Dumnezeu personal, harul, dăruirea de sine, trebuința unui povățuitor, viața sfântă, invocarea neîncetată a numelui, și credința că numele exprimă însăși ființa celui numit. Deosebirile, așa cum le dă manualul: bhakti accentuează cântarea melodică și sferele melodiilor; se întemeiază pe emoție subiectivă, de unde împărțirea în nenumărate secte; și nu are complementaritatea iubirii față de aproapele, fără care iubirea lui Dumnezeu e falsă în creștinism.",
+       "Observația despre oroarea adepților bhakti față de icoana Crucii e cea mai lămuritoare din tot capitolul, dacă vrei să arăți unde se despart cele două iubiri. O devoțiune care nu poate privi un Dumnezeu răstignit nu e aceeași iubire, oricât ar semăna cuvintele. Iar faptul că hindușii socotesc creștinismul o formă inferioară de bhakti arată că nu noi facem comparația întâi.",
+       "Reține și partea favorabilă, fiindcă e cinstit: bhakti e singura cale de eliberare deschisă tuturor, femeilor și castei șudra inclusiv, și singura în care eliberarea nu e contopire, ci sălășluire a lui Dumnezeu în suflet, cu o nemurire personală și o pregustare a veșniciei încă din viața aceasta. Dintre toate învățăturile indiene, e cea mai apropiată de noi."
+      ],
+      "termeni": [
+       [
+        "bhakti",
+        "Iubirea devoțională față de un Dumnezeu personal; cale de eliberare deschisă tuturor."
+       ],
+       [
+        "Bhagavat",
+        "„Stăpânul”, „Sublimul”; Dumnezeul personal al bhakti."
+       ],
+       [
+        "brahma-nirvana",
+        "„Stingerea în Brahman”, pomenită în Bhagavadgita."
+       ],
+       [
+        "mistică imanentă",
+        "Sufletul nu se contopește cu Dumnezeu, ci devine sălaș al Lui."
+       ],
+       [
+        "japa",
+        "Repetarea neîncetată a numelui lui Dumnezeu sau a unor mantre."
+       ],
+       [
+        "namakirtan",
+        "Cântarea repetată, în comun, a numelui lui Dumnezeu."
+       ],
+       [
+        "bhaktimarga",
+        "Calea bhakti, pe care hindușii o socotesc superioară creștinismului."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Cui se adresează bhakti și prin ce se deosebește de celelalte căi?",
+        "Celelalte căi, cele din literatura Dharmasastra și sistemele filosofico-religioase, se adresau doar bărbaților din cele trei clase superioare, deci erau accesibile unui segment redus. Bhakti se adresează tuturor categoriilor populației, femeilor și castei șudra inclusiv, și adepților tuturor cultelor și religiilor. Scopul rămâne mokșa, dar nu atârnă de acte sacrificiale complicate sau de speculații abstracte, ci de iubirea devoțională față de Dumnezeu. Credința într-un Dumnezeu personal apare uneori în Upanișadele mai vechi, dar întâiul text cu totul pătruns de bhakti e Bhagavadgita, iar doctrina e dezvoltată apoi în Purana și în lucrările sectare."
+       ],
+       [
+        "Ce învață bhakti despre faptă și despre har?",
+        "Fiecare trebuie să-și împlinească toate îndatoririle după casta în care s-a născut, dar lucrând totdeauna desprins de interesul pentru rodul faptelor: fapta trebuie făcută, mereu desprins de ea, căci cel care făptuiește desprins ajunge la culme. Nu faptele leagă, ci dorința de răsplată, deci nu e vorba de pasivitate, ci de desprindere. Jertfele tradiționale rămân recomandate, dar fără dorință de răsplată, iar cunoașterea e primită și ea, deși pentru omul obișnuit Brahman e prea abstract. Eliberarea nu se dobândește însă decât prin devotament față de Stăpânul Divin și prin îndurarea, printr-un har pe care Acesta îl dă în schimbul actului devoțional: Stăpânul stă în lăcașul din inima tuturor ființelor, iar prin îndurarea Lui se dobândește liniștea supremă."
+       ],
+       [
+        "De ce bhakti nu este o mistică a identității?",
+        "Pentru că, deși Bhagavadgita amintește de intrarea ascetului într-o brahma-nirvana și de prefacerea lui în Brahman, ceea ce ar părea o apropiere de Vedanta, doctrina propriu-zisă a eliberării e o mistică imanentă: sufletul nu se contopește cu Dumnezeu, ci devine sălaș al Lui, după textul „cei care mi se dăruiesc cu dragoste se află în mine, și eu mă aflu în ei”. Dumnezeul acesta nu e Brahmanul fără atribute, ci Bhagavat, Stăpânul personal, Care se adresează oamenilor și le împărtășește din iubirea Sa. De aici și o nemurire personală a sufletului: viața veșnică nu e contopirea cu infinitul Brahman, ci venirea în împărăția Stăpânului și veșnica sălășluire în prezența Lui, pregustată încă din viața aceasta."
+       ],
+       [
+        "Ce este mistica numelui și cum se raportează la rugăciunea lui Iisus?",
+        "Alături de meditația tradițională s-a ajuns la japa, repetarea neîncetată a numelui lui Dumnezeu sau a unor mantre, și la namakirtan, cântarea repetată în comun. Misticii bhakti socotesc că numele exprimă însăși ființa celui numit și că, pe baza doctrinei mantrelor, lucrează prin el însuși. Există litanii cu o mie de nume ale lui Vishnu, dar în practică se folosesc câteva, cântate în cor cu timpan și țambal: Hare Krishna, Hare Rama, Radha Govinda. Manualul însuși apropie practica de rugăciunea lui Iisus din mistica răsăriteană, unde invocarea neîncetată duce la unirea cu Hristos, și arată asemănările: numele trebuie să exprime divinitatea supremă, ascetul trebuie iniciat de un guru și să ducă viață sfântă. Deosebirea stă în accentul pe cântarea melodică, pe melodii potrivite fiecărei sfere, fiecare melodie fiind socotită o esență vie."
+       ],
+       [
+        "Care sunt deosebirile dintre bhakti și iubirea lui Dumnezeu din creștinism?",
+        "Hindușii numesc cu plăcere creștinismul o formă de bhakti, dar inferioară bhaktimargăi lor, și există asemănări aparente: harul, iubirea, dăruirea de sine, Dumnezeul personal. Manualul spune însă limpede că se deosebesc categoric. Întâi, bhakti e doar în aparență altruism, fiindcă în fond e a te simți copleșit de o emoție estetico-erotică, iar cei mai mulți adepți au oroare față de imaginea lui Hristos Cel răstignit. A doua, iubirea lui Dumnezeu din creștinism trebuie să se materializeze necondiționat în iubirea față de aproapele, altfel e falsă, iar bhakti nu cunoaște această complementaritate: slujirea aproapelui există ca premisă, dar e doar împlinirea unei prescripții după reguli pozitive. Iar fiindcă se întemeiază pe emoții subiective, duce la împărțirea în nenumărate secte și, prin reprezentarea prea concretă a lui Dumnezeu, la înlocuirea Lui cu o simplă statuie."
+       ]
+      ],
+      "test": [
+       [
+        "Bhakti se adresează:",
+        [
+         "doar bărbaților din castele superioare",
+         "tuturor, femeilor și castei șudra inclusiv",
+         "doar brahmanilor"
+        ],
+        1
+       ],
+       [
+        "Dumnezeul bhakti este numit:",
+        [
+         "Brahman fără atribute",
+         "Bhagavat, Stăpânul personal",
+         "Ișvara al yoghinilor"
+        ],
+        1
+       ],
+       [
+        "Doctrina eliberării din Bhagavadgita este:",
+        [
+         "o mistică a identității",
+         "o mistică imanentă: sufletul devine sălaș al lui Dumnezeu",
+         "o gnoză"
+        ],
+        1
+       ],
+       [
+        "Namakirtan înseamnă:",
+        [
+         "repetarea în taină a numelui",
+         "cântarea repetată, în comun, a numelui lui Dumnezeu",
+         "jertfa de dimineață"
+        ],
+        1
+       ],
+       [
+        "Deosebirea cea mai grea față de creștinism, după manual, este:",
+        [
+         "lipsa harului",
+         "lipsa complementarității iubirii față de aproapele",
+         "lipsa unui Dumnezeu personal"
+        ],
+        1
+       ],
+       [
+        "Hindușii socotesc creștinismul:",
+        [
+         "o religie fără legătură cu bhakti",
+         "o formă de bhakti, dar inferioară",
+         "superior bhaktimargăi"
         ],
         1
        ]
