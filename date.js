@@ -21621,6 +21621,171 @@ window.PLATFORMA = {
         1
        ]
       ]
+     },
+     {
+      "titlu": "37. Rânduiala slujbelor ceasurilor: începuturi, încheieri și numerele",
+      "intro": "De ce nu toate slujbele încep cu „Binecuvântat este Dumnezeul nostru”, de unde vine „Pentru rugăciunile sfinților părinților noștri”, de ce Pavecernița și Miezonoptica nu au ectenie mare, cum s-au grupat cele șapte laude, și de ce „Doamne miluiește” se zice de trei, de douăsprezece sau de patruzeci de ori.",
+      "retine": "„Pentru rugăciunile sfinților părinților noștri” e un fel de politețe sfântă sau salut, care vine dintr-un protocol curat monahal: „Părinți” nu se referă la Sfinții Părinți ai Bisericii, ci la părinții-monahi de față, ale căror rugăciuni le cheamă cel care rostește fraza.",
+      "ob": [
+       "să arăți când nu se începe cu „Binecuvântat este Dumnezeul nostru” și de ce",
+       "să explici ce e „Pentru rugăciunile” și de unde vine",
+       "să arăți de ce Pavecernița și Miezonoptica nu au ectenie mare",
+       "să arăți cum s-au grupat cele șapte laude și unde se pun rugăciunile începătoare",
+       "să explici numerele de la „Doamne miluiește”"
+      ],
+      "puncte": [
+       "Ce nu e cu totul adevărat în presupunerea obișnuită: că fiecare slujbă începe cu „Binecuvântat este Dumnezeul nostru” și se încheie cu „Pentru rugăciunile”. În practica mănăstirească, de unde vin și Pavecernița Mare și „Pentru rugăciunile”, nici slujbele nu încep totdeauna așa, nici „Pentru rugăciunile” nu se folosește numai ca încheiere.",
+       "Întâi, când nu încep slujbele cu „Binecuvântat este Dumnezeul nostru”: atunci când nu ia parte la ele un preot, ceea ce nu e atât de rar; la chilii, de pildă, slujba se face foarte des fără preot, iar atunci, la începerea ei, în loc de „Binecuvântat este Dumnezeul nostru” se zice „Pentru rugăciunile” — la începutul slujbei, nu la sfârșitul ei.",
+       "Unde se mai zice: foarte des în mănăstiri, la masă și în viața de zi cu zi a monahilor, ca un fel de arătare a cinstirii în formă de rugăciune, cu felurite variante, „Pentru rugăciunile sfinților părinților noștri”, „ale sfântului părintelui nostru”, „ale sfântului stăpânului nostru”.",
+       "Ce înseamnă „Părinți” aici, și aceasta e cheia: „Pentru rugăciunile sfinților părinților noștri” e un fel de politețe sfântă sau salut, venit dintr-un protocol curat monahal, iar „Părinți” nu se referă la Sfinții Părinți ai Bisericii, ci la părinții-monahi de față, ale căror rugăciuni le cheamă cel care le adresează fraza.",
+       "Al doilea caz: când o slujbă se leagă de alta, ea începe îndată cu „Veniți să ne închinăm” de trei ori, care e un îndemn la închinare și rugăciune și un semn al începerii noii slujbe; așa se face la Ceasul I, care e legat de Utrenie, și la Ceasul al VI-lea, care se leagă de Ceasul al III-lea.",
+       "Al treilea caz: „Pentru rugăciunile” se zice de către preot la unele slujbe mănăstirești ca o binecuvântare directă, atunci când e chemat de citeț să binecuvinteze poporul, „Întru numele Domnului binecuvintează, părinte”, în locul binecuvântării din Psalmi „Dumnezeule, milostivește-Te spre noi”.",
+       "Când se petrece aceasta: sistematic, la unirea a două sau mai multe slujbe semi-independente; de pildă când Ceasul al IX-lea se leagă de Fericiri și de Obedniță, în Postul Mare, și când slujba învierii „se întreiește” în Săptămâna Luminată.",
+       "Ce se face atunci: la sfârșitul Ceasului al IX-lea se spune „Pentru rugăciunile”, iar „Dumnezeule, milostivește-Te spre noi” se mută mai departe, cu Fericirile.",
+       "Care e numărul slujbelor în tipicul mănăstiresc: șapte, în potrivire cu numărul sfânt al deplinătății și cu cuvintele psalmului „de șapte ori în zi Te-am lăudat pentru judecățile dreptății Tale”, psalmul 118, 164; sunt cele „șapte laude” sau șapte „vremi potrivite rugăciunii”, care la început se săvârșeau despărțite.",
+       "Ce s-a petrecut mai târziu: din pricini practice, prin iconomie, s-au alcătuit trei grupe de slujbe, tot în potrivire cu un număr sfânt și cu cuvintele psalmului „seara și dimineața și la amiazăzi”.",
+       "Unde se pun, deci, rugăciunile începătoare: nu înaintea fiecărei slujbe, ci înaintea unui grup de slujbe, al cărui cap e Miezonoptica, sau Ceasul al III-lea, sau Ceasul al IX-lea, sau Pavecernița.",
+       "Care slujbe sunt legate totdeauna de cea de dinaintea lor: Ceasul I de Utrenie, Ceasul al VI-lea de Ceasul al III-lea, Vecernia de Ceasul al IX-lea, iar mijloceasurile de Ceasurile lor; de aceea nu se pun înaintea lor rugăciunile începătoare, ci ele încep îndată cu începutul lor firesc, adică cu „Veniți să ne închinăm”.",
+       "Ce urma firesc din asta: când tipicul vechi prevedea întreruperea slujbei după Utrenie și după Ceasul al III-lea, sau săvârșirea de sine a fiecărui Ceas, cum se face la Ceasurile împărătești sau mari, fiecare Ceas, chiar și Ceasurile I și VI, începea cu rugăciunile începătoare, așa cum sunt ele puse în Triod și în mineele pe decembrie și ianuarie.",
+       "Ce e, de fapt, „Să ne rugăm” de la Pavecerniță și Miezonoptică: el împlinește lipsa ecteniei mari la aceste două slujbe, de aceea cuprinde tocmai cererile ecteniei mari, ușor schimbate, lucru care se vede la o simplă punere alături a celor două texte.",
+       "De ce nu se zice la Vecernie: fiindcă Vecernia are ectenie mare, așa că a-l zice ar însemna o dublare a aceluiași element al slujbei.",
+       "De ce sunt lipsite cele două slujbe de ectenie mare: cea mai probabilă lămurire vine din caracterul individual pe care trebuie să-l fi avut la început, din care pricină și participarea unui preot la ele, față de Vecernie și Utrenie, se arată mult mai mică.",
+       "Ce se știe anume despre Pavecerniță: în mănăstirea Sfântului Sava, care a avut un rol hotărâtor în fasonarea slujbelor bisericești, ea se cânta „la chilii”, deci individual, fără preot. O mărturisesc și prevederile din Triod, la slujba Lunii Curate: „Iar slujba Pavecerniței în mănăstirea Lavrei nu se cântă în biserică, ci fiecare o citește la chilie.”",
+       "Ce urmează de aici: e vădit că „Să ne rugăm” nu e un element al tradiției savaite, câtă vreme el presupune o sinaxă și rugăciune obștească în fața unui preot. Elementul de la început al slujbei Sfântului Sava trebuie să fi fost rugăciunea „Pe cei ce ne urăsc”, care cuprinde aceleași cereri cu ectenia „Să ne rugăm”, venită dintr-o altă tradiție.",
+       "Ce prevedere din Ceasloave arată caracterul individual: „Mergând la chiliile noastre, zicem acolo și această rugăciune: «Pe cei ce ne urăsc»”.",
+       "Cum s-a lucrat la întâlnirea celor două tradiții: e vorba de o dedublare sau de o contopire; în faza de la început, dacă era de față un preot se zicea „Să ne rugăm”, iar dacă nu era se rostea rugăciunea „Pe cei ce ne urăsc” — lucru mărturisit limpede și de codicele Vatopedi 1235, din secolul al XVI-lea.",
+       "De ce nu se pot înțelege unele lucruri din cultul dumnezeiesc fără felul de a gândi al oamenilor din vechime: pentru că astăzi numerele nu mai au însemnătatea pe care o aveau atunci; ele nu ne mai înrâuresc faptele și credința în măsura în care înrâureau oamenii acum aproape două mii de ani, când s-au pus la temelia practicii noastre liturgice.",
+       "Ce moștenire se vede aici: pitagoreii dezvoltaseră o întreagă teologie a numerelor, al cărei ecou se află și în tradiția creștină; atât în Vechiul, cât și în Noul Testament, mai ales în Apocalipsa lui Ioan, precum și în teologia creștină și în credința poporului, unele numere erau încărcate cu un cuprins și un simbolism sfânt deosebite, cum sunt 1, 3, 4, 7, 8, 12 și 40.",
+       "Ce a rămas până astăzi: numărul 3 își păstrează sfințenia, ca simbol al Sfintei Treimi, iar 13 e socotit de mulți un număr nenorocos; să ne amintim și de tulburarea creată în jurul numărului 666.",
+       "Cum îndreptățește Sfântul Marcu Eugenicul cele douăsprezece „Doamne miluiește” de după Rugăciunea Domnească: ele se fac „întru chipul Apostolilor, cărora li s-a transmis întâi această rugăciune dumnezeiască”.",
+       "Cum îndreptățește cele patruzeci: fiindcă e „cinstit numărul, de vreme ce Dumnezeu, prin postirea noastră de atâtea zile, Își potolește mânia” — în „Explicarea slujbei bisericești”, la Miezonoptică.",
+       "Cum le îndreptățește Sfântul Simeon al Tesalonicului: „«Doamne, miluiește» de douăsprezece ori se zice pentru cele douăsprezece ceasuri ale zilei și douăsprezece ceasuri ale nopții, spre sfințirea noastră și spre curățirea de greșelile făcute în ele.”",
+       "Ce ne dau acești doi Părinți: nu numai înțelesul care s-a dat mai târziu, ca să se îndreptățească preferința pentru aceste numere, ci și pe cel care a născut alegerea lor.",
+       "Care e neregula de la troparele Ceasurilor din Postul Mare: în vreme ce Ceasul I are numai un singur tropar, al Născătoarei de Dumnezeu, Ceasurile al III-lea, al VI-lea și al IX-lea au câte trei.",
+       "Cum se face schimbarea, cu toate stângăciile ei: troparul Născătoarei de la Ceasul I, „Pe cea cu mult mai cinstită”, e înlocuit miercurea și vinerea cu cel al Crucii-Născătoarei, „Degrab să ne ajuți”, după Ceaslov, dar nu și după Triod; cel de la Ceasul al III-lea, „Nădejdea și apărarea”, nu e înlocuit în zilele Crucii; cel al Crucii-Născătoarei de la Ceasul al IX-lea, „Pe Mielul și Păstorul”, nu lasă locul celui al Născătoarei în zilele de luni, marți și joi; iar la Ceasul al VI-lea, „Ceea ce ești izvorul milei” e înlocuit cu „Preaproslăvită” numai miercurea și vinerea.",
+       "Care e părerea celui care a întrebat: că Ceasurile au temele lor proprii, ale Crucii sau nu, și deci e de prisos schimbarea cu troparele Născătoarei de Dumnezeu, care nici nu sunt în număr deplin pentru toate Ceasurile.",
+       "Ce răspunde Foundoulis, și aceasta e judecata de ținut minte: edițiile tipărite nu înfățișează întotdeauna tradiția cea mai exactă; ele au fost făcute din edițiile de dinainte, iar repetatele diortosiri fie le-au îmbunătățit, fie le-au stricat mai mult.",
+       "Ce s-a întâmplat totuși: acestea au creat o tradiție care, la urmă, bine sau rău, s-a impus; astfel Tipicele mai noi sau chiar puțin mai vechi, chiar și Tipicele de la Sfântul Munte, s-au potrivit la rânduiala păstrată în Ceaslovul tipărit."
+      ],
+      "extra": [
+       "Sursa: Ioannis Foundoulis, „Dialoguri liturgice”, volumele IV și V, întrebările 401, 475, 498, 501, 502 și 517.",
+       "Lucrul cel mai de folos practic din tot modulul e înțelesul lui „Pentru rugăciunile sfinților părinților noștri”: nu e o invocare a Sfinților Părinți ai Bisericii, ci o politețe sfântă adresată părinților-monahi de față. De aceea se zice și la masă, și în viața de fiecare zi, și de aceea ia locul binecuvântării preotului când nu e preot. Cine știe asta nu se mai miră că Pavecernița Mare are „Pentru rugăciunile” de mai multe ori: ele nu sunt încheieri, ci cuviințe la trecerea de la o slujbă la alta.",
+       "Schema cu cele șapte laude și cele trei grupe lămurește o mulțime de nedumeriri de tipic deodată: rugăciunile începătoare nu se pun la fiecare slujbă, ci la capul grupului, adică la Miezonoptică, la Ceasul al III-lea, la Ceasul al IX-lea sau la Pavecerniță, iar slujbele legate de cea de dinainte — Ceasul I de Utrenie, Ceasul al VI-lea de al III-lea, Vecernia de al IX-lea, mijloceasurile de Ceasurile lor — încep îndată cu „Veniți să ne închinăm”. Când însă Ceasurile se slujesc de sine, ca Ceasurile împărătești, fiecare își ia rugăciunile începătoare.",
+       "Lămurirea pentru Pavecerniță și Miezonoptică e un model de felul în care originea unei slujbe explică forma ei: ele nu au ectenie mare pentru că la început erau slujbe de chilie, citite de fiecare singur, iar Triodul o spune pentru Lavra Sfântului Sava cu cuvinte limpezi. „Să ne rugăm” e peticul pus mai târziu, din altă tradiție, ca să nu lipsească cererile ecteniei mari; iar rugăciunea savaită de la început era „Pe cei ce ne urăsc”. Codicele Vatopedi 1235 arată chiar cum se alegea între ele: cu preot „Să ne rugăm”, fără preot „Pe cei ce ne urăsc”.",
+       "Partea despre numere nu e curiozitate, e metodă: Foundoulis nu îndreptățește numerele cu simboluri scornite acum, ci arată ce au înțeles prin ele Părinții care le-au moștenit — douăsprezece pentru cei doisprezece Apostoli, după Sfântul Marcu Eugenicul, sau pentru cele douăsprezece ceasuri ale zilei și ale nopții, după Sfântul Simeon, și patruzeci pentru zilele postului care potolesc mânia lui Dumnezeu. Iar observația de la urmă e cea mai curajoasă din tot volumul: cărțile tipărite nu păstrează întotdeauna tradiția cea mai exactă, diortosirile repetate au stricat uneori mai mult decât au dres, dar au făcut o tradiție care s-a impus, până acolo că și Tipicele Sfântului Munte s-au potrivit după Ceaslovul tipărit."
+      ],
+      "termeni": [
+       [
+        "„Pentru rugăciunile”",
+        "Politețe sfântă monahală; „Părinți” = monahii de față, nu Sfinții Părinți."
+       ],
+       [
+        "cele șapte laude",
+        "Cele șapte slujbe ale ciclului zilnic, după Psalmul 118, 164."
+       ],
+       [
+        "rugăciunile începătoare",
+        "Se pun la capul unui grup de slujbe, nu la fiecare slujbă."
+       ],
+       [
+        "mijloceasuri",
+        "Slujbe scurte legate de Ceasurile lor; nu au rugăciuni începătoare."
+       ],
+       [
+        "„Să ne rugăm”",
+        "Împlinește lipsa ecteniei mari la Pavecerniță și Miezonoptică."
+       ],
+       [
+        "„Pe cei ce ne urăsc”",
+        "Rugăciunea savaită de chilie, cu aceleași cereri."
+       ],
+       [
+        "Obedniță",
+        "Slujba legată, în Postul Mare, de Ceasul al IX-lea și de Fericiri."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Când nu începe o slujbă cu „Binecuvântat este Dumnezeul nostru”?",
+        "În trei situații. Întâi, când nu ia parte la ea un preot, lucru nu atât de rar, fiindcă la chilii slujba se face foarte des fără preot; atunci, în locul binecuvântării, se zice „Pentru rugăciunile” la începutul slujbei, nu la sfârșit. Al doilea, când o slujbă se leagă de alta: ea începe îndată cu „Veniți să ne închinăm” de trei ori, care e îndemn la închinare și semn al începerii noii slujbe — așa la Ceasul I, legat de Utrenie, și la Ceasul al VI-lea, legat de al III-lea. Al treilea, „Pentru rugăciunile” se zice de preot ca binecuvântare directă, când e chemat de citeț cu „Întru numele Domnului binecuvintează, părinte”, în locul binecuvântării din Psalmi „Dumnezeule, milostivește-Te spre noi”; aceasta se face sistematic la unirea a două sau mai multe slujbe semi-independente, de pildă când Ceasul al IX-lea se leagă de Fericiri și de Obedniță în Postul Mare, sau când slujba învierii „se întreiește” în Săptămâna Luminată — atunci la sfârșitul Ceasului al IX-lea se zice „Pentru rugăciunile”, iar „Dumnezeule, milostivește-Te spre noi” se mută cu Fericirile."
+       ],
+       [
+        "Ce este „Pentru rugăciunile sfinților părinților noștri”?",
+        "Un fel de politețe sfântă sau salut, care vine dintr-un protocol curat monahal. „Părinți” nu se referă la Sfinții Părinți ai Bisericii, ci la părinții-monahi de față, ale căror rugăciuni le cheamă cel care le adresează fraza. De aceea se folosește și astăzi des în mănăstiri, fie la plural, fie la singular, după caz — „Pentru rugăciunile sfântului părintelui nostru”, „ale sfântului stăpânului nostru” — și nu numai la slujbă, ci și la masă și în viața de zi cu zi a monahilor, ca o arătare a cinstirii în formă de rugăciune. Tocmai pentru că nu e doar o încheiere, el poate sta și la începutul unei slujbe, când lipsește preotul, și poate fi rostit de preot ca binecuvântare la trecerea dintre slujbe."
+       ],
+       [
+        "De ce Pavecernița și Miezonoptica nu au ectenie mare?",
+        "Cea mai probabilă lămurire vine din caracterul individual pe care trebuie să-l fi avut la început aceste două slujbe, din care pricină și participarea unui preot la ele, față de Vecernie și Utrenie, se arată mult mai mică. Despre Pavecerniță se știe anume că în mănăstirea Sfântului Sava, care a avut rol hotărâtor în fasonarea slujbelor, ea se cânta „la chilii”, deci individual; Triodul o spune la slujba Lunii Curate: „Iar slujba Pavecerniței în mănăstirea Lavrei nu se cântă în biserică, ci fiecare o citește la chilie”, iar Ceasloavele au la început prevederea „Mergând la chiliile noastre, zicem acolo și această rugăciune: «Pe cei ce ne urăsc»”. Urmează că „Să ne rugăm” nu e element savait, de vreme ce presupune o sinaxă și rugăciune obștească în fața unui preot: el a venit din altă tradiție și împlinește lipsa ecteniei mari, cuprinzând tocmai cererile ei ușor schimbate, iar elementul savait de la început era rugăciunea „Pe cei ce ne urăsc”, cu aceleași cereri. Codicele Vatopedi 1235, din secolul al XVI-lea, arată chiar cum se alegea între ele: cu preot de față se zicea „Să ne rugăm”, fără preot „Pe cei ce ne urăsc”. La Vecernie „Să ne rugăm” nu se zice, fiindcă Vecernia are ectenie mare și ar fi o dublare a aceluiași element."
+       ],
+       [
+        "Cum s-au grupat cele șapte laude și unde se pun rugăciunile începătoare?",
+        "Tipicul mănăstiresc are șapte slujbe, în potrivire cu numărul sfânt al deplinătății și cu psalmul „de șapte ori în zi Te-am lăudat pentru judecățile dreptății Tale”, 118, 164 — cele „șapte laude” sau șapte „vremi potrivite rugăciunii” — care la început se săvârșeau despărțite, dar din pricini practice, prin iconomie, s-au alcătuit mai târziu în trei grupe, tot în potrivire cu un număr sfânt și cu cuvintele „seara și dimineața și la amiazăzi”. De aceea rugăciunile începătoare nu se pun înaintea fiecărei slujbe, ci înaintea unui grup, al cărui cap e Miezonoptica, Ceasul al III-lea, Ceasul al IX-lea sau Pavecernița; iar slujbele legate totdeauna de cea de dinaintea lor — Ceasul I de Utrenie, Ceasul al VI-lea de al III-lea, Vecernia de al IX-lea, mijloceasurile de Ceasurile lor — încep îndată cu începutul lor firesc, „Veniți să ne închinăm”. Urmarea firească: când tipicul vechi prevedea întreruperea slujbei după Utrenie și după Ceasul al III-lea, sau săvârșirea de sine a fiecărui Ceas, cum e la Ceasurile împărătești, fiecare Ceas, chiar și I și VI, începea cu rugăciunile începătoare, așa cum stau în Triod și în mineele pe decembrie și ianuarie."
+       ],
+       [
+        "De ce „Doamne miluiește” se zice de trei, de douăsprezece sau de patruzeci de ori?",
+        "Unele lucruri din cult nu se pot înțelege fără felul de a gândi al oamenilor din vechime: astăzi numerele nu mai au însemnătatea pe care o aveau atunci, când s-au pus la temelia practicii liturgice. Pitagoreii dezvoltaseră o întreagă teologie a numerelor, al cărei ecou se află și în tradiția creștină; în Vechiul și în Noul Testament, mai ales în Apocalipsă, ca și în teologia creștină și în credința poporului, numerele 1, 3, 4, 7, 8, 12 și 40 erau încărcate cu simbolism sfânt — iar până astăzi 3 își ține sfințenia ca simbol al Treimii, 13 e socotit nenorocos, și se poate aminti tulburarea din jurul numărului 666. Pentru „Doamne miluiește”, Sfântul Marcu Eugenicul îndreptățește cele douăsprezece de după Rugăciunea Domnească prin faptul că se fac „întru chipul Apostolilor, cărora li s-a transmis întâi această rugăciune dumnezeiască”, iar cele patruzeci fiindcă e „cinstit numărul, de vreme ce Dumnezeu, prin postirea noastră de atâtea zile, Își potolește mânia”; Sfântul Simeon al Tesalonicului spune că cele douăsprezece se zic „pentru cele douăsprezece ceasuri ale zilei și douăsprezece ceasuri ale nopții, spre sfințirea noastră și spre curățirea de greșelile făcute în ele”. Acești doi Părinți ne dau nu numai înțelesul dat mai târziu ca să se îndreptățească preferința, ci și pe cel care a născut alegerea numerelor."
+       ],
+       [
+        "Ce arată neregula de la troparele Ceasurilor?",
+        "În forma de astăzi, așa cum e pusă în Ceasloave, rânduiala nu e cu totul firească: Ceasul I are numai un tropar al Născătoarei de Dumnezeu, iar Ceasurile al III-lea, al VI-lea și al IX-lea au câte trei; „Pe cea cu mult mai cinstită” de la Ceasul I e înlocuit miercurea și vinerea cu „Degrab să ne ajuți”, după Ceaslov, dar nu după Triod; „Nădejdea și apărarea” de la Ceasul al III-lea nu e înlocuit în zilele Crucii; „Pe Mielul și Păstorul” de la Ceasul al IX-lea nu lasă locul celui al Născătoarei luni, marți și joi; iar la Ceasul al VI-lea schimbarea se face numai miercurea și vinerea. Observația că Ceasurile au temele lor proprii și că schimbarea cu troparele Născătoarei e de prisos, mai ales că ele nici nu sunt în număr deplin, e dreaptă. Răspunsul lui Foundoulis e mai larg: edițiile tipărite nu înfățișează întotdeauna tradiția cea mai exactă, fiind făcute din edițiile de dinainte, iar repetatele diortosiri fie le-au îmbunătățit, fie le-au stricat mai mult; ele au creat însă o tradiție care, bine sau rău, s-a impus, până acolo că Tipicele mai noi, și chiar cele de la Sfântul Munte, s-au potrivit după rânduiala din Ceaslovul tipărit."
+       ]
+      ],
+      "test": [
+       [
+        "„Pentru rugăciunile sfinților părinților noștri” se referă la:",
+        [
+         "Sfinții Părinți ai Bisericii",
+         "părinții-monahi de față, ale căror rugăciuni se cheamă",
+         "părinții trupești"
+        ],
+        1
+       ],
+       [
+        "Ceasul I și Ceasul al VI-lea nu au rugăciuni începătoare pentru că:",
+        [
+         "sunt scurte",
+         "sunt legate de slujba de dinaintea lor",
+         "se citesc la chilie"
+        ],
+        1
+       ],
+       [
+        "Pavecernița nu are ectenie mare pentru că:",
+        [
+         "a pierdut-o prin diortosire",
+         "era la început o slujbă de chilie, citită individual",
+         "e înlocuită de Miezonoptică"
+        ],
+        1
+       ],
+       [
+        "Rugăciunea savaită de la început, cu cererile ecteniei mari, este:",
+        [
+         "„Să ne rugăm”",
+         "„Pe cei ce ne urăsc”",
+         "„Dumnezeule, milostivește-Te spre noi”"
+        ],
+        1
+       ],
+       [
+        "Cele douăsprezece „Doamne miluiește” se tâlcuiesc, după Sfântul Marcu Eugenicul:",
+        [
+         "pentru cele douăsprezece seminții",
+         "întru chipul Apostolilor, cărora li s-a dat întâi Rugăciunea Domnească",
+         "pentru ceasurile nopții"
+        ],
+        1
+       ],
+       [
+        "Despre edițiile tipărite, Foundoulis spune că:",
+        [
+         "păstrează totdeauna tradiția cea mai exactă",
+         "nu o păstrează totdeauna, dar au creat o tradiție care s-a impus",
+         "trebuie părăsite"
+        ],
+        1
+       ]
+      ]
      }
     ]
    }
