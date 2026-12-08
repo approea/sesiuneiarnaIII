@@ -16038,7 +16038,7 @@ window.PLATFORMA = {
     ]
    },
    "materie": {
-    "sursa": "Module scrise direct din Pr. Prof. Ene Braniște, „Liturgica generală”, volumul I, capitol cu capitol, în ordinea temelor de seminar. Sunt scrise paginile 23–206 (Liturgica privită ca disciplină, cultul, persoanele liturgice, calendarul și anul bisericesc) , 261–269 (Paștile și data lor) , 417–471 (primele locașuri de cult, bazilicile și stilul bizantin) și 571–603 (părțile unei biserici ortodoxe). Modulul 16 este așezat după arhitectură doar fiindcă a fost scris mai târziu; ca materie, ține de calendar. Nu înlocuiesc manualul.",
+    "sursa": "Module scrise direct din Pr. Prof. Ene Braniște, „Liturgica generală”, volumul I, capitol cu capitol, în ordinea temelor de seminar. Sunt scrise paginile 23–206 (Liturgica privită ca disciplină, cultul, persoanele liturgice, calendarul și anul bisericesc) , 261–269 (Paștile și data lor) , 417–471 (primele locașuri de cult, bazilicile și stilul bizantin), 571–603 (părțile unei biserici ortodoxe) și 475–570 (stilurile apusene, arhitectura bisericească la români și locașurile de cult secundare). Modulul 16 este așezat după arhitectură doar fiindcă a fost scris mai târziu; ca materie, ține de calendar. Nu înlocuiesc manualul.",
     "capitole": [
      {
       "titlu": "1. Liturgica, disciplină teologică",
@@ -19678,6 +19678,601 @@ window.PLATFORMA = {
          "fără preț artistic"
         ],
         1
+       ]
+      ]
+     },
+     {
+      "titlu": "26. Locașuri de cult secundare. Cimitirele și catacombele",
+      "intro": "Pe lângă bisericile propriu-zise, viața religioasă creștină a cerut și alte locașuri de cult, de o însemnătate secundară: cimitirele, martiriile, baptisteriile, paraclisele și clopotnițele. Modulul dă cel întâi dintre ele, cimitirul, și arată de ce chiar numele lui mărturisește credința în înviere.",
+      "retine": "Credința creștină în veșnicia sufletului și în învierea morților a făcut să se dea grijii față de cei morți o însemnătate mai mare în creștinism decât la păgâni și chiar decât la evrei. Moartea era pentru creștini doar un somn, și de aceea locul de îngropare se numește cimitir, de la a dormi, adică loc de dormit, de odihnă. Sfântul Ioan Gură de Aur: „De aceea se și cheamă locul acesta cimitir, ca să știți că cei răposați și depuși aici nu sunt morți, ci sunt culcați și dorm.”",
+      "ob": [
+       "să numeri locașurile de cult secundare și să arăți care au fost proprii Bisericii vechi",
+       "să explici de unde vine numele de cimitir și ce credință mărturisește",
+       "să dai cele două categorii de morminte paleocreștine și cele două forme ale celor subterane",
+       "să descrii catacombele Romei, cu numerele și pricina lor",
+       "să arăți cum s-a schimbat locul cimitirelor, de la Tablele romane până astăzi"
+      ],
+      "puncte": [
+       "Ce a cerut desfășurarea vieții religioase creștine, pe lângă bisericile sau locașurile principale și propriu-zise de adunare și de cult, în care se săvârșește în chip obișnuit cultul oficial public al Bisericii: zidirea altor locașuri de cult, de o însemnătate secundară, ajutătoare bisericilor, folosite pentru săvârșirea unor anumite acte de cult sau pentru împlinirea unor trebuințe deosebite, statornice ori vremelnice, din viața religioasă a obștilor întregi sau a unor grupuri de credincioși.",
+       "Care sunt acestea: cimitirele, martiriile, adică bisericile martirilor, baptisteriile, paraclisele și clopotnițele.",
+       "Care au fost proprii cultului Bisericii vechi: martiriile și baptisteriile; celelalte sunt folosite până astăzi.",
+       "Ce rol au jucat cimitirele: după bisericile propriu-zise, dintre locurile de cult, rolul cel mai de seamă l-au jucat în istoria vieții religioase creștine, mai ales în epoca paleocreștină, cimitirele sau locurile de îngropare și feluritele monumente funerare de care se leagă atât cultul morților în general, cât și cultul sfinților și îndeosebi al martirilor.",
+       "Ce a făcut credința creștină în veșnicia sufletului și în învierea morților: a făcut să se dea grijii față de cei morți o însemnătate mai mare în creștinism decât la păgâni și chiar decât la evrei.",
+       "Ce era moartea pentru creștini: doar un somn, după cuvântul din Ioan 11, 11–13, din care cei „adormiți” se vor deștepta la trâmbița Arhanghelului, care va vesti a doua Venire a Domnului, după 1 Tesaloniceni 4, 13 și următoarele.",
+       "Unde se oglindește această concepție: în însuși termenul care arată, în limbajul creștin, locul de îngropare: cimitir, de la koimasthai, a dormi, în latină coemeterium, accubitorium, sepulcrum, care la început însemnează loc de dormit, de odihnă, dormitor; în germană Friedhof, loc de pace.",
+       "Cum o spune Sfântul Ioan Gură de Aur: „De aceea se și cheamă locul acesta cimitir, ca să știți că cei răposați și depuși aici nu sunt morți, ci sunt culcați și dorm.” Iar Fericitul Ieronim: la creștini, moartea nu e moarte, ci adormire și se numește somn.",
+       "Ce urmează de aici: grija deosebită pe care creștinii au arătat-o de la început față de trupurile morților și cu care împlineau riturile funebre, deoarece trupul, după concepția creștină, e copărtaș cu sufletul atât în viața aceasta, cât și la răsplata ori osânda de după învierea de obște.",
+       "Cum au procedat creștinii în privința pregătirii trupurilor, a riturilor funerare și a zidirii locașurilor de veșnică odihnă: au urmat ca și cei dinaintea lor, primind obiceiurile păgâne ori iudaice cu care erau deprinși, afară de arderea morților.",
+       "Ce urmează din aceasta: monumentele funerare creștine sunt și cele mai vechi care ni s-au păstrat; ele trec, în mare parte, procedeele de zidire și de împodobire, formele și concepțiile artei funerare păgâne, de origine străveche.",
+       "Cum erau mormintele creștinilor la început: ca și cele ale păgânilor, de două feluri, familiale și particulare. Se aflau de o parte și de alta a drumurilor, în afara zidurilor de incintă ale cetăților, sau în cuprinsul proprietăților particulare, iar stăpânii primeau să fie îngropați pe terenurile lor hărăzite pentru aceasta, numite areae sau cariere de nisip, și alți coreligionari, care nu făceau parte din familiile lor.",
+       "Ce a făcut să apară cimitirele comune: traiul în comun al celor întâi creștini și apoi înmulțirea numărului martirilor în vremea prigoanelor; ele vor ajunge regulă generală în creștinism.",
+       "Cum erau mai înainte: existau și mai înainte, însă mai mult pentru săraci și pentru robi; dar în cursul perioadei paleocreștine se înmulțesc și se fac, fără deosebire de clasă socială, în jurul mormintelor de martiri sau în jurul unor cimitire particulare mai vechi, purtând uneori multă vreme numele stăpânului de la început.",
+       "Sub ce ocrotire erau: atât mormintele particulare, cât și cele comune erau puse sub ocrotirea legilor romane, care socoteau orice mormânt un locus sacer, loc sfânt, sau religiosus, devenit prin aceasta neatins; de aici și numele de sacrarium sau sanctuarium, dat uneori și cimitirelor creștine, mai ales celor cu morminte de martiri. De acest privilegiu legal s-au folosit și creștinii din vremea prigoanelor, zidind, pe cât era cu putință, morminte și cimitire proprii, despărțite de cele ale păgânilor.",
+       "În câte categorii se împart mormintele paleocreștine, după felul zidirii: în două mari categorii, morminte și cimitire subterane, hipogee, care nu se văd la suprafața solului, și morminte și cimitire sub divo, adică necropole săpate în pământ, la suprafața solului și acoperite în felurite chipuri.",
+       "Care sunt cele două forme de căpătâi ale mormintelor subterane particulare: loculus și arcosolium.",
+       "Ce e loculus: o nișă orizontală, paralelă cu suprafața solului, de formă dreptunghiulară și săpată în sensul lungimii într-un perete subteran vertical. Forma și dimensiunile erau cele ale trupurilor respective, care erau așezate pe spate. Singura latură deschisă a nișei se astupa cu o placă de marmură sau cu cărămizi, prinse pe margine cu mortar, închizând mormântul ermetic; pe placă se săpa de obicei inscripția funerară care arăta numele mortului și vârsta.",
+       "Cum erau mormintele iudaice din grădini sau proprietăți particulare: aici mormintele aveau de obicei forma unui cuptor, fiind săpate pe trei din laturile unei încăperi pătrate sau dreptunghiulare, cubiculum, săpată în stâncă. Această încăpere slujea pentru ospețele și prinoasele funerare, având pe latura liberă scara de acces din trepte tăiate în stâncă, iar uneori și un mic vestibul pentru riturile funerare, intrarea fiind închisă de o piatră rotundă care se putea înlătura prin rostogolire. Uneori se săpa în pereții camerei un fel de bancă sau postament, pe care se așeza trupul mortului, învelit în giulgiu.",
+       "Ce înfățișare trebuie să fi avut mormântul Mântuitorului, săpat de Iosif Arimateianul într-o grădină apropiată de locul răstignirii: una asemenea; deși cuprindea un singur loc, el trebuie să fi avut dimensiuni destul de mari, după Matei 27, 59–60, Marcu 15, 46 și Ioan 19, 40–42. Asemenea necropole tăiate în stâncă au fost descoperite în vremea din urmă în preajma Ierusalimului, unele datând chiar din epoca apostolică.",
+       "Ce sunt catacombele: cele mai numeroase și mai bine cunoscute cimitire subterane; numele vine de la ad catacumbas, la adâncitură, vâlcea, și desemnează acele rețele de galerii subpământene, pline de morminte, săpate de creștini mai ales în vremea prigoanelor, pentru îngroparea morților lor; numai în treacăt au slujit uneori și ca loc de refugiu și de săvârșire a cultului.",
+       "Unde sunt cele mai multe: cele săpate de groparii creștini, fossores, în subsolul terenului din jurul Romei, alcătuit dintr-o rocă granuloasă, tuf vulcanic, lesne de tăiat și de cioplit, dar destul de trainică. În jurul Romei se află cam 35–40 de catacombe creștine cunoscute până acum.",
+       "De ce sunt în afara cetății: fiindcă legea romană a celor douăsprezece table nu îngăduia îngroparea în interiorul orașelor: „Omul mort să nu fie îngropat, nici ars în cetate.” De aceea se întind pe un vast perimetru din afara zidurilor de incintă ale vechii cetăți, zidul lui Aurelian, de-a lungul căilor de acces în Roma.",
+       "Ce nume purtă: în general numele stăpânilor creștini cărora au aparținut la început terenurile, ori numele martirilor principali îngropați în ele: Catacomba Priscillei, a Lucinei, a Domitillei, a lui Pretextat, Catacomba „San Sebastiano”, care a adăpostit o vreme moaștele Sfinților Apostoli Petru și Pavel, și Catacomba lui Calixt. Toate treceau cu vremea în proprietatea obștilor creștine.",
+       "Cum arată: ca lungi coridoare subterane, ambulacri, de obicei strâmte, rareori trecând lărgimea de un metru, unele mai scunde, altele mai înalte, tăiate vertical în pereții de stâncă, la felurite adâncimi, de la patru-opt metri până la zece-cincisprezece metri sub pământ, încrucișându-se unele cu altele, iar uneori suprapunându-se la niveluri deosebite, în aceeași catacombă, ca un uriaș și încurcat labirint.",
+       "Cât măsoară: lungimea totală a coridoarelor cunoscute până acum atinge cam 1.000 de kilometri, iar suprafața lor aproape 250 de hectare.",
+       "Cum se lumina: o scară de acces cu trepte ducea la aceste coridoare; deasupra lor, din loc în loc, sunt străpungeri strâmte, care dau în suprafața solului, pentru luminarea și aerisirea interiorului, numite luminaria sau lucernaria.",
+       "Cum sunt mormintele: de-a lungul coridoarelor, pe amândouă laturile, se înșiră morminte săpate în stâncă, sub formă de loculus sau arcosolium, suprapuse unele peste altele în șiruri orizontale, ca sertarele unui dulap, uneori până la patrusprezece rânduri.",
+       "Câte trupuri cuprind: de obicei fiecare nișă cuprinde un trup, dar sunt și firide în care, pentru economisirea spațiului, se așezau două sau mai multe trupuri și care se numesc loculus bisomus, cu două trupuri, trisomus, cu trei, quadrisomus, cu patru; pentru cele cu mai mult de patru, arheologii folosesc numele de polyandrum.",
+       "Cum sunt făcute: firidele cu un singur trup sunt de obicei mai largi spre cap și mai strâmte la picioarele mortului, iar cele cu două trupuri sunt dreptunghiulare, trupurile fiind așezate unul cu capul spre picioarele celuilalt.",
+       "Câți morți s-au socotit: cam șapte milioane de trupuri îngropate în catacombele Romei, dintre care cam un milion și jumătate ar fi de martiri.",
+       "Cum au fost folosite catacombele în vremea prigoanelor: numai ca cimitire, locuri de îngropare, mai rar ca locuri de refugiu sau de adunare pentru cult.",
+       "Ce s-a petrecut după biruința creștinismului: ele urmează încă o bucată de vreme să fie folosite ca gropnițe, din dorința multora de a fi îngropați aproape de sfinții martiri, ad sanctos, ad martyres, ad catacumbas, ca să se folosească și ei de rugăciunile și slujbele sfinte care se făceau la mormintele martirilor.",
+       "Ce s-a făcut cu ele: multe au fost drese, întărite și împodobite, ajungând locuri de pelerinaj pentru cercetarea și cinstirea moaștelor de martiri pe care le cuprindeau; un merit deosebit și-a câștigat în acest înțeles Papa Damasus, 366–384.",
+       "Ce s-a zidit la intrările lor: capelele dinlăuntru, din cubicula, ajungând neîncăpătoare pentru mulțimile de pelerini, se zidesc acum, mai ales la intrările catacombelor principale, biserici cimiteriale mai mari, închinate martirilor cinstiți mai mult, ca Sfântul Pavel, Sfântul Laurențiu, Sfânta Agnese; când aceste biserici se înalță deasupra mormintelor de martiri, ele iau numele de confessio sau martyrium. În jurul lor se vor face cu vremea cimitire noi, la suprafața pământului.",
+       "Ce s-a petrecut în secolele VI–VIII: catacombele sunt jefuite și stricate de barbarii care năvăleau asupra Romei. În secolele VIII–IX, o mare parte dintre osemintele de martiri îngropate în ele au fost luate și duse în bisericile dinăuntrul cetății sau în altele, nou zidite, în diferite părți ale creștinătății.",
+       "Cum au fost uitate și regăsite: cu vremea sunt uitate și lăsate în părăsire, până în secolul al XVI-lea, când interesul general pentru antichitățile clasice le repune în luarea-aminte a cercetătorilor, dintre care s-a deosebit mai ales Antonio Bosio, mort în 1629, cu lucrarea lui Roma sotterranea, Roma subterană. În secolul al XIX-lea s-a închinat acestui studiu mai ales Giovanni Battista de Rossi, mort în 1894, privit cu adevărat ca părintele arheologiei creștine.",
+       "Unde se mai află catacombe: și în alte părți ale lumii creștine, în afară de Roma: în Italia, la Neapole, Catacomba „San Gennaro”, cu morminte în formă de puț, săpate în paviment; în Sicilia, la Siracusa, Catacomba „San Giovanni”, cu camere sepulcrale în formă de clopot; la Palermo, Agrigento, Catania; în insula Malta, catacombe din secolele IV–VI, cu morminte în formă de cuptor, de înrâurire oriental-iudaică, cea mai însemnată fiind „San Paolo”; în Grecia, în insula Milos, cimitir subteran cu cam 1000 de morminte; în Africa de Nord, la Sallakta și Hadrumet, în Tunisia, la Cyrene, în Libia, la Karmuz, lângă Alexandria; în Palestina, o necropolă subterană în fața Grotei Nașterii de la Betleem; la Palmyra, o catacombă semitică; la Cinci Biserici în Ungaria, la Kerci în Crimeea, și în Franța, la Marsilia, Cripta „Sfântul Victor”.",
+       "Ce s-a descoperit la noi: un fel de necropole subterane, hipogee, în cadrul complexului arheologic de la Basarabi, unde o parte din galeriile săpate în dealul de cretă în decursul secolului al X-lea cuprind morminte.",
+       "Ce alt fel de cimitire subterane comune sunt: cavourile sau criptele de sub unele biserici mănăstirești, prefăcute uneori în paraclise funerare sau cimiteriale, în care se păstrează osemintele călugărilor răposați ori chiar ale unor personalități de seamă, episcopi, laici cu merite bisericești, și unde se fac slujbele funebre pentru pomenirea morților. O astfel de peșteră renumită e cea a Lavrei de la Kiev.",
+       "Când există cimitire la suprafața pământului: încă din vremea prigoanelor, mai ales în ținuturile unde nu puteau fi săpate catacombe ori hipogee, dar ele încep să se înmulțească din secolul al IV-lea, de când catacombele încetează să mai fie locuri de îngropare.",
+       "Cum sunt ele: avem atât morminte izolate, particulare sau familiale, cât și cimitire comune. Cele mai multe sunt alcătuite din morminte individuale, dar unele, mai ales la Roma, sunt săpate și în formă de puț în adâncimea solului, cu mai multe locuri așezate în etaje, ca și în catacombe, și zidite în cărămidă; astfel de morminte se numeau formae sau loculi intra formas.",
+       "Din ce se făceau sicriele: din lemn, metal, adică plumb, și piatră sau marmură, adică sarcofage. Uneori găsim sarcofage așezate la suprafața solului, unele adăpostite de un mic acoperiș în formă de baldachin, sprijinit pe mici coloane sau stâlpișori de piatră și numite tegurium sau ciborium.",
+       "Ce preț au unele: unele dintre aceste vechi sarcofage sunt monumente însemnate ale sculpturii în piatră, prin măiestria cu care sunt împodobite, ca Mausoleul Liviei Primitiva din Cimitirul Vaticanului, din secolul al II-lea, azi la Muzeul Luvru din Paris, sau cel al lui Iunius Bassus, găsit în criptele vaticane, din secolul al IV-lea.",
+       "Unde se află cimitire vechi la noi: mai ales în Dobrogea: la Mangalia, vechea Callatis, cimitir din secolele IV–V; la Piatra-Frecăței, fosta cetate grecească Berrhoe, imens cimitir din secolele III–XI, cu o bazilică cimiterială; pe dealul Draca de la Satul Nou, lângă Ostrov, județul Constanța, cimitir antic din secolul al IV-lea; apoi cimitirele românești de lângă Suceava din secolele XV–XVI, necropola daco-romană de la Izvoru, județul Giurgiu, din secolul al VIII-lea, și cimitirul de la Ciumbrud, Aiud, din secolul al X-lea.",
+       "Unde se fac cimitirele comune la început: tot în afara orașelor, deoarece vechea oprire a Tablelor romane, de a îngropa înăuntrul orașelor, rămâne încă în putere, fiind înnoită de Adrian, Dioclețian și Iustinian.",
+       "Cum pătrund totuși în orașe: pe încetul, pe urma moaștelor de martiri; în secolul al VI-lea găsim cimitire în incinta Romei. Către anul 800, împăratul Leon desființează orice îngrădire în alegerea locului de îngropare sau în așezarea cimitirelor, care pot fi atât în interiorul, cât și în afara orașelor, tam intra civitatem quam extra.",
+       "Ce îngăduie Apusul: cel întâi sinod din Braga, în Spania, la anul 563, îngăduie îngroparea în jurul bisericilor parohiale și chiar în atriumul sau porticul lor.",
+       "Cum s-a petrecut în Răsărit: deși Iustinian înnoiește oprirea de a îngropa morții în biserici, pe urma martirilor începură a fi îngropați în biserici mai întâi împărații, apoi episcopii, iar mai târziu clericii în general, ctitorii bisericilor, stareții de mănăstiri și chiar laicii cu felurite merite bisericești.",
+       "Pilda cea mai însemnată: Biserica „Sfinții Apostoli” din Constantinopol a fost gropnița împăraților bizantini și a patriarhilor constantinopolitani din secolele IV–XV, începând cu Sfântul Constantin cel Mare, cel întâi împărat care, cu încuviințarea Bisericii, a cerut să fie îngropat în această biserică.",
+       "Ce căutau ceilalți credincioși: să fie îngropați măcar aproape de biserică, și de aceea mai toate cimitirele vechi se fac în jurul bisericilor.",
+       "De ce au rămas cimitirele comune regulă generală: ele au urmat a se face și a se dezvolta mai departe în jurul bisericilor, dată fiind dorința creștinilor de a fi îngropați cât mai aproape de locul pe care se aduce necurmat Sfânta Jertfă atât pentru vii, cât și pentru cei morți; astfel, cercetarea mormintelor, aducerea aminte de cei morți și înălțarea rugăciunilor de mijlocire pentru ei era înlesnită celor care veneau la locașul sfânt.",
+       "Cum erau ocrotite: legi civile și bisericești au asigurat în Evul Mediu neatingerea mormintelor și a cimitirelor. Împărații au întins, în vechime, dreptul de azil al bisericilor și la cimitire, iar călcarea mormintelor era privită ca sacrilegiu și pedepsită aspru, atât de legile civile, cât și de canoanele bisericești, precum canonul 66 al Sfântului Vasile cel Mare și canonul 7 al Sfântului Grigorie de Nyssa.",
+       "Ce s-a petrecut cu arderea morților: în Apus, Carol cel Mare a oprit arderea cadavrelor, care mai rămăsese în uz în unele locuri. Dar, începând din a doua jumătate a secolului al XVIII-lea, arderea a fost restatornicită, întrucât cârmuirea cimitirelor și a obiceiurilor funerare a trecut din grija numai a Bisericii în cea a autorităților de stat.",
+       "Unde sunt mutate cimitirele: ele încep a fi din nou mutate la marginea orașelor, urmând a rămâne în jurul bisericilor mai mult în așezările de la sate.",
+       "Prin ce s-au deosebit cimitirele orășenești: prin grija cu care au fost rânduite și împodobite mormintele personalităților ilustre îngropate în ele, eroi naționali, oameni de cultură și de știință, oameni politici. Dorința de a păstra amintirea acestora a făcut ca mormintele lor să fie însemnate și împodobite cu felurite monumente comemorative, mausolee, mici paraclise cimiteriale, statui sau grupuri statuare, cruci memoriale, dintre care unele sunt opere de preț ale artei funerare creștine, datorate unor sculptori celebri.",
+       "Ce au ajuns unele: încadrate în spații verzi și flori, au făcut din cimitirele respective adevărate parcuri de odihnă și muzee de artă în aer liber: Cimitirul Campo Santo din Genova, Campo Santo din Milano, Cimitirul Père-Lachaise din Paris, ridicat în 1804, iar la noi Cimitirul Bellu din București.",
+       "Ce rămâne cimitirul pentru noi: un loc vrednic de cinstire, locul unde odihnesc morții noștri și în care noi ne împlinim datoriile religioase sau rituale și tradiționale față de ei.",
+       "De unde se mai vede caracterul lui de loc de cult: din aceea că în unele Biserici există și o slujbă de sfințire a cimitirului nou, mai întâi în Apus, apoi în Răsărit, la ruși, ruteni, polonezi, tălmăcită și la noi, dar încă neașezată oficial în Evhologhiu sau Molitfelnic."
+      ],
+      "extra": [
+       "Sursa: Pr. Prof. Ene Braniște, „Liturgica generală”, volumul I, capitolele IX–X, Locașuri de cult secundare (auxiliare), în vechime și astăzi, secțiunea 1, Cimitirele, paginile 528–541.",
+       "Argumentul de temei al modulului e etimologia, și el e cea mai scurtă apologie a învierii pe care o poți folosi: păgânii numeau locul necropolă, adică cetatea morților, iar creștinii l-au numit cimitir, adică dormitor. Cuvântul Sfântului Ioan Gură de Aur merită știut pe de rost, fiindcă îl poți spune la orice priveghi: cei răposați și depuși aici nu sunt morți, ci sunt culcați și dorm. De aici vine și tot restul: grija pentru trup, oprirea arderii morților, pomenirile — fiindcă trupul e copărtaș cu sufletul și la răsplată, deci nu e un înveliș de aruncat.",
+       "Reține mișcarea istorică a locului de îngropare, fiindcă se cere la examen și explică de ce la noi cimitirul e lângă biserică: la început, oprirea Tablelor romane îi scoate pe morți afară din cetate, de aici catacombele de-a lungul drumurilor; apoi, pe urma moaștelor de martiri, cimitirul pătrunde în cetate, în secolul al VI-lea e deja în Roma, iar la anul 800 Leon desființează orice îngrădire; Braga, la 563, îngăduie îngroparea în jurul bisericii parohiale și chiar în pridvor. Iar motivul pe care îl dă Braniște e cel bun: creștinii voiau să fie îngropați aproape de locul pe care se aduce necurmat Sfânta Jertfă pentru vii și pentru morți.",
+       "Cifrele catacombelor se cer la seminar și sunt lesne de ținut minte: 35–40 de catacombe cunoscute la Roma, cam 1.000 de kilometri de coridoare, 250 de hectare, până la 14 rânduri de firide suprapuse, și cam șapte milioane de morți, dintre care un milion și jumătate martiri. Reține și cei doi cercetători: Antonio Bosio, cu Roma sotterranea, care le readuce în atenție în secolul al XVI-lea, și Giovanni Battista de Rossi, numit părintele arheologiei creștine. Iar amănuntul de reținut pentru praznicele Sfinților Petru și Pavel: Catacomba „San Sebastiano” a adăpostit o vreme moaștele lor."
+      ],
+      "termeni": [
+       [
+        "cimitir",
+        "De la koimasthai, a dormi; loc de dormit, de odihnă; germ. Friedhof, loc de pace."
+       ],
+       [
+        "hipogeu",
+        "Mormânt sau cimitir subteran, nevăzut la suprafața solului."
+       ],
+       [
+        "sub divo",
+        "Mormintele și cimitirele de la suprafața solului."
+       ],
+       [
+        "loculus",
+        "Nișa orizontală dreptunghiulară, săpată în perete, închisă cu placă."
+       ],
+       [
+        "arcosolium",
+        "Cea de a doua formă a mormintelor subterane particulare."
+       ],
+       [
+        "cubiculum",
+        "Încăperea săpată în stâncă, pentru ospețele și prinoasele funerare."
+       ],
+       [
+        "fossores",
+        "Groparii creștini, care au săpat catacombele."
+       ],
+       [
+        "luminaria (lucernaria)",
+        "Străpungerile pentru luminarea și aerisirea coridoarelor."
+       ],
+       [
+        "loculus bisomus / trisomus",
+        "Firidele cu două sau trei trupuri; peste patru, polyandrum."
+       ],
+       [
+        "locus sacer",
+        "Loc sfânt, neatins; așa socotea legea romană orice mormânt."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt locașurile de cult secundare?",
+        "Pe lângă bisericile sau locașurile principale și propriu-zise de adunare și de cult, în care se săvârșește în chip obișnuit cultul oficial public al Bisericii, desfășurarea vieții religioase creștine a cerut și zidirea altor locașuri de cult, de o însemnătate secundară, ajutătoare bisericilor, folosite pentru săvârșirea unor anumite acte de cult sau pentru împlinirea unor trebuințe deosebite, statornice ori vremelnice. Acestea sunt cimitirele, martiriile adică bisericile martirilor, baptisteriile, paraclisele și clopotnițele; unele dintre ele, martiriile și baptisteriile, au fost proprii cultului Bisericii vechi, iar celelalte sunt folosite până astăzi. După bisericile propriu-zise, rolul cel mai de seamă l-au jucat cimitirele, mai ales în epoca paleocreștină, cu feluritele monumente funerare de care se leagă atât cultul morților, cât și cultul sfinților și îndeosebi al martirilor."
+       ],
+       [
+        "De unde vine numele de cimitir și ce credință mărturisește?",
+        "Credința creștină în veșnicia sufletului și în învierea morților a făcut să se dea grijii față de cei morți o însemnătate mai mare în creștinism decât la păgâni și chiar decât la evrei: moartea era pentru creștini doar un somn, după Ioan 11, 11–13, din care cei adormiți se vor deștepta la trâmbița Arhanghelului. Această concepție se oglindește în însuși termenul care arată locul de îngropare: cimitir, de la koimasthai, a dormi, în latină coemeterium, care la început însemnează loc de dormit, dormitor; în germană Friedhof, loc de pace. Sfântul Ioan Gură de Aur spune: „De aceea se și cheamă locul acesta cimitir, ca să știți că cei răposați și depuși aici nu sunt morți, ci sunt culcați și dorm”; iar Fericitul Ieronim, că la creștini moartea nu e moarte, ci adormire și se numește somn. De aici vine și grija deosebită față de trupurile morților, deoarece trupul e copărtaș cu sufletul atât în viața aceasta, cât și la răsplata ori osânda de după învierea de obște."
+       ],
+       [
+        "Care sunt categoriile și formele mormintelor paleocreștine?",
+        "După felul zidirii, mormintele se împart în două mari categorii: morminte și cimitire subterane, hipogee, care nu se văd la suprafața solului, și morminte și cimitire sub divo, adică necropole săpate la suprafața solului și acoperite în felurite chipuri. Mormintele subterane particulare aveau două forme de căpătâi: loculus, o nișă orizontală dreptunghiulară, săpată în sensul lungimii într-un perete subteran vertical, pe măsura trupului așezat pe spate, cu singura latură deschisă astupată cu o placă de marmură sau cu cărămizi prinse cu mortar și cu inscripția funerară săpată pe placă; și arcosolium. La iudei, mormintele din grădini aveau de obicei forma unui cuptor, săpate pe trei laturi ale unui cubiculum tăiat în stâncă, încăpere care slujea pentru ospețele funerare, cu scara de acces din trepte tăiate în stâncă și intrarea închisă de o piatră rotundă care se putea rostogoli; o astfel de înfățișare trebuie să fi avut și mormântul Mântuitorului, săpat de Iosif Arimateianul."
+       ],
+       [
+        "Cum sunt catacombele Romei?",
+        "Numele vine de la ad catacumbas, la adâncitură; sunt rețele de galerii subpământene pline de morminte, săpate de creștini mai ales în vremea prigoanelor pentru îngroparea morților, și numai în treacăt folosite ca loc de refugiu sau de cult. Cele mai multe au fost săpate de groparii creștini, fossores, în tuful vulcanic din jurul Romei, și sunt cam 35–40 cunoscute până acum, așezate în afara zidului lui Aurelian, de-a lungul căilor de acces, fiindcă legea celor douăsprezece table nu îngăduia îngroparea în cetate. Purtau numele stăpânilor creștini ai terenurilor sau ale martirilor îngropați: Priscillei, Lucinei, Domitillei, a lui Pretextat, „San Sebastiano”, care a adăpostit o vreme moaștele Sfinților Petru și Pavel, a lui Calixt. Arată ca lungi coridoare, ambulacri, rareori mai largi de un metru, la adâncimi de la patru-opt până la zece-cincisprezece metri, încrucișate ca un labirint, cu o lungime totală de cam 1.000 de kilometri și o suprafață de 250 de hectare, luminate prin străpungeri numite luminaria. De-a lungul lor se înșiră firide suprapuse până la patrusprezece rânduri, ca sertarele unui dulap, de obicei cu un trup, dar și bisomus, trisomus, quadrisomus sau polyandrum. S-au socotit cam șapte milioane de trupuri, dintre care cam un milion și jumătate de martiri."
+       ],
+       [
+        "Ce s-a petrecut cu catacombele după biruința creștinismului?",
+        "Au urmat încă o vreme să fie folosite ca gropnițe, din dorința multora de a fi îngropați aproape de martiri, ad sanctos, ad martyres, ca să se folosească de rugăciunile și slujbele făcute la mormintele lor; multe au fost drese, întărite și împodobite, ajungând locuri de pelerinaj, un merit deosebit având Papa Damasus, 366–384. Capelele din cubicula ajungând neîncăpătoare, s-au zidit la intrările catacombelor principale biserici cimiteriale mai mari, închinate martirilor cinstiți mai mult, iar când se înălțau deasupra mormintelor lor luau numele de confessio sau martyrium, și în jurul lor s-au făcut cimitire noi la suprafață. În secolele VI–VIII catacombele sunt jefuite de barbari, în secolele VIII–IX o mare parte a osemintelor de martiri sunt duse în biserici din cetate sau din alte părți ale creștinătății, apoi sunt uitate până în secolul al XVI-lea, când Antonio Bosio le readuce în atenție prin Roma sotterranea, iar în secolul al XIX-lea Giovanni Battista de Rossi, părintele arheologiei creștine, le închină studiul său."
+       ],
+       [
+        "Cum s-a schimbat locul cimitirelor?",
+        "La început cimitirele comune se fac tot în afara orașelor, deoarece vechea oprire a Tablelor romane rămâne în putere, fiind înnoită de Adrian, Dioclețian și Iustinian; dar ele pătrund pe încetul înăuntrul orașelor pe urma moaștelor de martiri, iar în secolul al VI-lea găsim cimitire în incinta Romei. Către anul 800, împăratul Leon desființează orice îngrădire, iar în Apus cel întâi sinod din Braga, la 563, îngăduie îngroparea în jurul bisericilor parohiale și chiar în atriumul sau porticul lor. În Răsărit, deși Iustinian înnoiește oprirea, au început a fi îngropați în biserici mai întâi împărații, apoi episcopii, clericii, ctitorii, stareții și chiar laicii cu merite bisericești: Biserica „Sfinții Apostoli” din Constantinopol a fost gropnița împăraților și patriarhilor din secolele IV–XV, începând cu Sfântul Constantin cel Mare. Ceilalți credincioși căutau să fie îngropați măcar aproape de biserică, dorind să fie cât mai aproape de locul pe care se aduce necurmat Sfânta Jertfă pentru vii și pentru morți. Din a doua jumătate a secolului al XVIII-lea, când cârmuirea cimitirelor a trecut de la Biserică la stat, arderea morților a fost restatornicită, iar cimitirele au început a fi mutate la marginea orașelor, rămânând în jurul bisericilor mai mult la sate."
+       ]
+      ],
+      "test": [
+       [
+        "Locașurile de cult secundare sunt:",
+        [
+         "trei",
+         "cimitirele, martiriile, baptisteriile, paraclisele și clopotnițele",
+         "doar paraclisele și clopotnițele"
+        ],
+        1
+       ],
+       [
+        "Numele „cimitir” înseamnă, la origine:",
+        [
+         "cetatea morților",
+         "loc de dormit, de odihnă",
+         "loc sfânt"
+        ],
+        1
+       ],
+       [
+        "Nișa orizontală dreptunghiulară săpată în perete se numește:",
+        [
+         "arcosolium",
+         "loculus",
+         "cubiculum"
+        ],
+        1
+       ],
+       [
+        "Catacombele au fost săpate de:",
+        [
+         "călugări",
+         "groparii creștini, fossores",
+         "soldați romani"
+        ],
+        1
+       ],
+       [
+        "Lungimea totală a coridoarelor catacombelor Romei atinge:",
+        [
+         "100 km",
+         "cam 1.000 km",
+         "cam 10.000 km"
+        ],
+        1
+       ],
+       [
+        "Giovanni Battista de Rossi este numit:",
+        [
+         "părintele arheologiei creștine",
+         "autorul Romei subterane",
+         "papă al catacombelor"
+        ],
+        0
+       ]
+      ]
+     },
+     {
+      "titlu": "27. Martiriile și baptisteriile",
+      "intro": "Două locașuri de cult au fost proprii Bisericii vechi și au pierit odată cu rânduielile care le ceruseră: martiriile, ridicate peste mormintele mucenicilor, și baptisteriile, zidite pentru vremea în care mii de catehumeni se botezau de două-trei ori pe an. Modulul le dă pe amândouă, cu arhitectura, rostul și soarta lor.",
+      "retine": "Martiriile erau bisericuțe, paraclise sau cripte, ridicate în cinstea și spre pomenirea sfinților mucenici, fie peste mormintele lor, pe care le cuprindeau în ele, fie peste sarcofagul cu moaștele martirice, când acestea fuseseră duse în alt loc decât cel al morții sau al îngropării. Baptisteriile s-au zidit ca să se păzească sfințenia bisericii, în care nu era îngăduită intrarea celor nebotezați.",
+      "ob": [
+       "să arăți ce erau martiriile, cu numele lor, și unde trebuie căutat începutul lor",
+       "să dai formele arhitecturale ale martiriilor și rolul lor în istoria cultului",
+       "să arăți de ce și când s-au zidit baptisterii, cu numirile lor",
+       "să dai arhitectura baptisteriului, cele două părți și bazinul",
+       "să explici cum s-a făcut despărțirea sexelor și cum au pierit baptisteriile"
+      ],
+      "puncte": [
+       "Ce rol au jucat martiriile: unul deosebit de însemnat, în istoria vieții religioase și a artei paleocreștine din secolele IV–VI.",
+       "Cu ce nume: martyria, martyrium, confessio, memorium, basilica martyrum.",
+       "Ce erau: bisericuțe, paraclise sau cripte, ridicate în cinstea și spre pomenirea sfinților mucenici, fie peste mormintele lor, pe care le cuprindeau în ele, fie peste sarcofagul cu moaștele martirice, în cazul când acestea fuseseră duse în alt loc decât cel al morții sau al îngropării.",
+       "Pentru ce: în jurul lor se adunau creștinii ca să-și aducă prinosul de cinstire pomenirii mucenicilor, atât în zilele pomenirii anuale a muceniciei lor, genethlia, natalitia, cât și cu alte prilejuri legate de cultul sfinților martiri.",
+       "Unde trebuie căutat începutul martiriilor: în acele altare fixe de pe mormintele martirilor mai însemnați, îngropați în catacombe, altare numite arcosolia, și în camerele funerare scobite ori zidite în jurul acestora, numite martyrium, titulus sau confessio, rânduite ori prefăcute cu vremea în adevărate bisericuțe subterane, de felurite forme, cunoscute de obicei sub numele de cripte.",
+       "Unde s-au descoperit asemenea cripte: multe în catacombele Romei, începând cu cele mai vechi, așa-numita Capella graeca din Catacomba Priscillei și Cripta Sfântului Ianuarie din Catacomba Pretextat, amândouă din secolul al II-lea, și urmând cu altele din secolele următoare, ca cele din Catacomba lui Calixt, cele ale Sfinților Ianuarie, Agripin și Laurențiu din Catacomba Sfântului Ianuarie de la Neapole, Capela Sfinților Probus și Bassus din Vatican, Cripta Sfinților Petru și Marcelin de pe Via Labicana din Roma, și cele din catacomba Abu-El-Achun de lângă Alexandria, secolul al III-lea.",
+       "Care sunt martyria în înțelesul strict al cuvântului: cele ridicate la suprafața pământului, sub divo.",
+       "Când s-au zidit: au început să se zidească răzleț încă dinainte de încetarea prigoanelor, dar cele mai multe apar după pacea Bisericii, când cultul martirilor ia un deosebit avânt.",
+       "Unde: la început numai în afara orașelor, extra muros, iar mai târziu, după ce osemintele martirice au început a fi dezgropate și aduse în orașele mari, au pătruns și în interiorul orașelor, intra muros.",
+       "Cine a făcut începutul: Sfântul împărat Constantin cel Mare, care a zidit în Constantinopol mai multe biserici-martirii.",
+       "Ce se numeau tot martyria: și locașurile de pomenire ridicate de Constantin și de urmașii săi pe locurile sfinte legate de amintirea vieții și lucrării Mântuitorului, a Sfintei Fecioare și a Sfântului Ioan Botezătorul, între care se numără Martiriul Mântuitorului, al Sfântului Mormânt sau al Învierii, ridicat de Sfântul Constantin la Ierusalim, pe Golgota.",
+       "Cum se numeau bisericile ridicate în amintirea Apostolilor ori a Profeților: apostoleion, respectiv profeteion.",
+       "Ce imitau martiriile, ca fel de zidire: planurile și formele, foarte felurite, ale vechilor mausolee antice, heroa.",
+       "Ce plan aveau cele mai multe: planul central, rotonde și octogoane acoperite cu cupolă, răspândit în Asia Mică, în Siria, Mesopotamia și Egipt.",
+       "Ce alte forme erau: unele în formă de simplă absidă, ca un fel de baldachin ocrotitor deasupra mormântului, acestea fiind cele mai vechi; altele cu plan pătrat sau dreptunghiular; altele cu plan treflat sau triconc, cu trei abside; și foarte multe, cele mai noi, cu planul de cruce greacă.",
+       "Cum erau cele mari: de mari dimensiuni, cu două etaje, cel de jos adăpostind mormântul martiric, închis uneori într-o criptă, iar cel de sus slujind ca sală de adunare pentru credincioși.",
+       "Unde era altarul: deasupra mormântului sau cât mai aproape de el se afla masa sau altarul de jertfă, mobil, apoi fix, pe care se săvârșea Sfânta Euharistie.",
+       "Ce rol au jucat în istoria cultului creștin: unul însemnat în epoca de aur a Bisericii, secolele IV–VI. Multe au ajuns locuri vestite de pelerinaj, ca cele din Palestina, luând cu vremea, ca și marile bazilici, înfățișarea unor adevărate mănăstiri sau complexe arhitectonice, mereu mărite prin noi zidiri-anexe, hărăzite pentru săvârșirea slujbelor, pentru locuințele numeroșilor clerici și pentru adăpostirea și găzduirea pelerinilor.",
+       "Unde se pot vedea asemenea complexe: la Kalat-Seman, lângă Antiohia, în jurul Martiriului Sfântului Simeon Stâlpnicul, sau la Karm-Abu-Mina, în Egipt, în jurul Martiriului egiptean al Sfântului Mina.",
+       "Ce s-a format în jurul multora: dată fiind dorința vechilor creștini de a fi îngropați cât mai aproape de martiri, ad sanctos, în jurul multor martyria s-au făcut treptat adevărate cimitire, mai ales în Dalmația și în Africa de Nord.",
+       "Ce s-a petrecut cu ele: cu vremea, cele mai mari și mai însemnate dintre cele zidite în orașe se amestecă cu bazilicile sau bisericile parohiale, ajungând locașuri obișnuite și statornice de cult, iar cele mai vechi, din afara orașelor, au ajuns bazilici cimiteriale. Și unele, și altele au împrumutat bisericilor de mai târziu unele din formele lor arhitectonice: planul central, poligonal sau circular, cupola sau bolta.",
+       "Ce s-a păstrat din ele: amintirea unora se păstrează doar în pomenirile ori descrierile literare din secolele IV–VI; din unele se mai păstrează numai rămășițe vrednice de cinstire, încadrate în zidiri de mai târziu, cum e cazul cu Martiriul constantinian de pe Golgota; altele dăinuie în stare de ruine, impresionante încă prin măreția lor, ca cele din jurul stâlpului de pomenire al Sfântului Simeon Stâlpnicul de la Kalat-Seman; iar cele mai multe își scot abia în zilele noastre la iveală rămășițele acoperite de pământ și de uitare, prin săpături arheologice.",
+       "Ce martirii au fost ridicate pe pământul românesc de astăzi: cel al Sfinților Chiril, Filip, Chindeu și Tasie sau Dasie, de la Axiopolis, lângă Cernavodă.",
+       "Care se mai păstrează în stare bună: dintre martiriile paleocreștine din secolul al IV-lea, numai cel al Sfântului Iacov din Nisibi, în Mesopotamia, se mai păstrează până azi într-o stare relativ bună și chiar în forma de la început, un turn masiv de formă pătrată, cu ziduri foarte înalte, căruia i s-a alipit, tot în epoca paleocreștină, o biserică și un baptisteriu; și cel al Sfântului Gheorghe din Ezra, în Siria, o zidire octogonală din anul 515.",
+       "Cum se săvârșea Botezul la început: în aer liber, în orice fel de apă și în orice loc, mai ales în râuri, adică în ape curgătoare, iar uneori și în casele particulare, în care aveau loc adunările vechilor creștini pentru predică și pentru cult.",
+       "Când s-au zidit locașuri anume: cu vremea, și mai ales începând din secolul al IV-lea, locașuri hărăzite anume pentru săvârșirea Botezului, numite în general baptisterii; cuvântul însemna la păgâni cadă sau bazin de baie.",
+       "Ce alte numiri aveau, date fiind asemănarea dintre botez și baie: numiri poetice care arătau mai ales lucrarea curățitoare a Botezului: kolymbethra, spălător sau scăldătoare; loutron, baie; phiale, rezervor, fântână; pege hieron namaton, izvorul revărsărilor sfinte, la Sfântul Ioan Gură de Aur; lavacrum, natatorium, bazin de înot; fons sau fontes, piscina, tinctorium, alveus, balneum, colymbus; mai rar nymphon sau nymphaeum, cameră nupțială, mai ales la gnosticii valentinieni; câteodată basilica baptisterii.",
+       "Cum se mai numea, fiindcă Botezul era numit și luminare: photisterion, adică luminător.",
+       "Unde se pare că au apărut cele mai vechi: încă din vremea prigoanelor, din secolul al II-lea înainte, în catacombe, ca cele din Cimitirul Ostrianum de pe Via Nomentana, din Catacomba Priscillei, din Catacomba lui Ponțian, din Cimitirul lui Pretextat și al lui Calixt din Roma, din Catacomba Sfântului Ianuarie din Neapole și din unele catacombe din Alexandria, deși nu toți arheologii și istoricii de artă primesc existența baptisteriilor în catacombe.",
+       "Când a ajuns trebuitoare existența lor: mai ales după încetarea prigoanelor, în vremea de convertire în masă a păgânilor la creștinism și de înflorire a disciplinei catehumenatului, secolele IV–V, când botezul nu se făcea decât de două sau trei ori pe an, la anumite date statornicite, Crăciun sau Epifanie, Paști și Rusalii, la care se adunau deci mulțimi mari de candidați, care se numărau uneori cu miile.",
+       "Care e pricina de temei: ca să se păzească sfințenia bisericii, în care nu era îngăduită intrarea celor nebotezați, s-au zidit baptisteriile ca locașuri anume pentru săvârșirea Botezului.",
+       "Cum erau așezate: la început s-au zidit ca locașuri despărțite de biserici, de sine stătătoare și de obicei apropiate de ele, dar uneori și la mari depărtări, zidirea lor fiind legată de existența unor izvoare firești de apă trebuitoare pentru Botez.",
+       "Unde au luat ființă cele întâi: în epoca și în ținuturile în care săvârșirea mirungerii de după botez rămăsese un drept numai al episcopilor, ca în Apus, cele întâi baptisterii au luat ființă pe lângă bisericile din centrele episcopale, pentru ca mai târziu să se răspândească și în alte centre, mai ales la orașe.",
+       "Ce formă aveau: foarte felurită, copiind în general pe aceea a termelor sau băilor publice greco-romane. Cea mai obișnuită era însă zidirea de plan central, octogonală sau circulară; se pare că cea din urmă, rotonda, a biruit în cele din urmă, mai ales în Apus, pe când în Răsărit forma preferată era cea de turn patrulater, pătrat sau dreptunghi, în Siria, sau de cruce treflată, în Asia Mică.",
+       "Ce plan era de asemenea des întâlnit: mai ales în Siria, Asia Mică și în Apus, planul patrulater în care e înscris un octogon, pe patru din laturile căruia se scobea înăuntru câte o mică absidă, dând interiorului forma de cruce treflată, ca la baptisteriile din Ravenna și la „Sfântul Gheorghe” din Ezra, în Siria.",
+       "Care sunt cele două părți ale marilor baptisterii, după arătările Sfântului Chiril al Ierusalimului: una din afară, pridvorul sau tinda, proaulion oikon, care avea forma unui portic, adică o galerie deschisă sprijinită pe coloane, și alta dinlăuntru, partea principală a edificiului, esoteron oikon.",
+       "Ce se făcea în fiecare: în cea întâi aveau loc lepădările și mărturisirea de credință a catehumenilor, iar în cea de a doua se săvârșea botezul propriu-zis.",
+       "Cum era acoperișul: de cele mai multe ori în formă de turlă sau cupolă hemisferică, cu sau fără tambur, ori un simplu baldachin, ciborium, ca la Aquileea.",
+       "Cum erau zidurile: de obicei înalte, cu ferestre așezate la mare înălțime, cu uși monumentale, sculptate în lemn sau bronz, la intrare și în partea din față la ieșire, iar pe frontispiciul de deasupra ușilor de la intrare erau săpate ori pictate inscripții, monogramul lui Hristos, sau erau așezate statui, în Apus.",
+       "Ce alcătuia partea centrală a sălii botezului: bazinul cu apa botezului, numit de obicei kolymbethra, bazin, baie; piscina, în care înoată cei botezați, asemănați cu niște peștișori; fons, concha; mai rar hyponomos, lac, sau natatorium, loc de înot. Era zidit de obicei din marmură.",
+       "Cum se făcea despărțirea sexelor, obligatorie atât în biserică la rugăciune, cât și la botez: în baptisteriile cu o singură piscină, cele mai numeroase, botezul se făcea ori pe rând, venind întâi bărbații și apoi femeile, ori se împărțea piscina în două părți, una pentru bărbați, alta pentru femei, despărțite prin plăci subțiri de marmură sau metal, ori prin perdele prinse de vergele susținute de stâlpi.",
+       "Ce era în cele mai mari: două piscine deosebite, una pentru bărbați, alta pentru femei, despărțite în același fel, iar când era cu putință se zideau chiar baptisterii deosebite pentru fiecare sex. La Autun, în Franța de azi, erau trei baptisterii: al Sfântului Ioan Botezătorul pentru bărbați, al Sfântului Ioan Evanghelistul pentru femei și al Sfântului Andochie pentru copii.",
+       "Ce legătură aveau cu martirii: ca și cele întâi biserici, unele din vechile baptisterii, mai ales în Apus, se zideau pe locurile de pătimire sau de îngropare ale martirilor, ori cuprindeau oseminte de martiri, puse la temelia lor în clipa sfințirii. De aceea fiecare era închinat unui sfânt, cele mai multe Sfântului Ioan Botezătorul sau Sfântului Ștefan, iar unele chiar Mântuitorului. Era oprită intrarea păgânilor și a catehumenilor neînscriși la Botez, în baptisterii, ca și în biserici.",
+       "Cum era împodobit interiorul: bogat, cu picturi în frescă sau în mozaic, înfățișând felurite persoane biblice, scene istorice ori chipuri simbolice în legătură cu Taina Botezului.",
+       "Ce preînchipuiri din Vechiul Testament se înfățișau de preferință: corabia lui Noe plutind pe apele potopului, trecerea israeliților prin valurile despărțite ale Mării Roșii, Moise lovind cu toiagul stânca din care țâșnește apa.",
+       "Ce scene din Noul Testament: minunea vindecării slăbănogului în scăldătoarea de la Vitezda, Sfântul Ioan Botezătorul botezând în apele Iordanului la Salem, și, nelipsită niciodată, Botezul Domnului în Iordan.",
+       "Ce reprezentări simbolice, pe care le găsim la început în pictura catacombelor și care dăinuie mai mult în iconografia baptisteriilor decât în cea a bisericilor: cerbul însetat de izvoarele apelor, simbol al creștinului doritor de baia Botezului; peștele și delfinul, simbol al lui Hristos și al neofiților, renăscuți prin apa Botezului; Mielul și Păstorul cel Bun, simboluri ale Mântuitorului; și porumbelul zburând peste apele potopului cu ramura de măslin în cioc, închipuind pogorârea Sfântului Duh peste cei botezați.",
+       "Cum erau pereții și geamurile: fața dinlăuntru a pereților, și uneori și cea din afară, era acoperită cu plăci de marmură, iar geamurile erau din sticle colorate, vitralii, care dădeau interiorului o lumină multicoloră.",
+       "Ce erau baptisteriile-anexe: deodată cu baptisteriile de sine stătătoare au existat, mai ales în ținuturile de la marginea Imperiului Roman și în centrele mai puțin însemnate, și baptisterii-anexe ale bazilicilor paleocreștine, care aveau forma unor simple încăperi, în general de mici dimensiuni, alipite edificiului principal al bisericii, de obicei în partea de apus, aproape de intrare, și legate cu atriul și cu nartica, ori zidite în imediata apropiere, înăuntrul incintei.",
+       "Ce baptisterii-anexe aveau bazilicile dobrogene: biserica cu transept de la Adamclisi și bazilicile de la Callatis, Argamum și Axiopolis, precum și cea de la Cenad, Morisena.",
+       "Când încetează zidirea baptisteriilor: după desființarea disciplinei catehumenatului și generalizarea botezului copiilor, adică din secolele VII–VIII înainte, baptisteriile noi, despărțite de biserici, își micșorează treptat dimensiunile, apoi nu se mai zidesc deloc, ajungând de prisos, mai ales de când Botezul a început să fie săvârșit pentru fiecare în parte și în tot cursul anului, iar nu numai la cele trei sau patru date tradiționale de până atunci.",
+       "Ce a mai contribuit în Apus: practica, generalizată cu vremea, a săvârșirii Botezului prin turnare sau stropire; în sudul Franței și în Italia baptisteriile izolate de biserici se păstrează ceva mai mult.",
+       "Ce s-a petrecut cu cele existente: au urmat să fie folosite și mai departe, unele fiind chiar prefăcute în biserici, ca cel de la Florența, iar lucrarea lor o preiau acum în general bisericile.",
+       "Unde se mută piscina: în pridvorul bisericilor, păstrându-se deocamdată forma de bazin fix, fons baptismalis, fontes, apoi fiind prefăcută în colimvitra, adică cristelnița mobilă din bisericile ortodoxe de azi, ori în vasul de botez din bisericile catolice.",
+       "Care baptisterii s-au păstrat cel mai bine: cele mai multe în Italia: la Verona, lângă catedrală; la Florența, lângă dom, zidit în secolul al VII-lea, cu porțile de bronz împodobite cu sculpturi de Andrea Pisano în secolul al XIV-lea și de Lorenzo Ghiberti în secolul al XV-lea; la Pisa, în fața domului romanic, cu frumoase podoabe sculpturale la exterior, din epoca Renașterii; la Aquileea, secolul al IX-lea; la Torcello, Baptisteriul Sfântului Fosca din secolul al XI-lea, în formă de cruce greacă, cu cupolă și absidă spre răsărit. În Franța: baptisteriul din Riez, cu plan din secolul al VII-lea, în formă de octogon, Baptisteriul „Sfântul Ioan” din Poitiers și baptisteriul din Fréjus, amândouă din epoca merovingiană.",
+       "Ce s-a întâmplat cu cele mai multe: au pierit, ca și martiriile, în cursul vremii. Despre unele ne mai amintesc numai izvoarele literare din vremea zidirii lor, ca cel de lângă bazilica episcopului Paulin din Tir, cel de lângă bazilica constantiniană din Antiohia, cel de lângă Biserica Sfântului Mormânt din Ierusalim, ori cel zidit de Sfântul Grigorie, episcopul din Tours, în Galia, în secolul al VI-lea. Puține se mai păstrează în stare de ruine, ca cele de la Kalat-Seman și de la Karm-Abu-Mina, iar altele ies la lumină prin săpături arheologice, pe mai tot întinsul lumii creștine de altădată."
+      ],
+      "extra": [
+       "Sursa: Pr. Prof. Ene Braniște, „Liturgica generală”, volumul I, capitolele IX–X, secțiunile 2 și 3, Martiriile (bisericile martirilor) și Baptisteriile, paginile 541–556.",
+       "Pricina de temei pentru care s-au zidit baptisterii trebuie știută exact, fiindcă e un argument de disciplină bisericească, nu de arhitectură: ca să se păzească sfințenia bisericii, în care nu era îngăduită intrarea celor nebotezați. De aici urmează tot restul: locaș despărțit, cu cele două părți, pridvorul pentru lepădări și mărturisirea de credință și sala dinlăuntru pentru botezul însuși. Și de aceea ele au pierit odată cu catehumenatul: când s-a generalizat botezul copiilor și botezul a început să se facă pentru fiecare în parte, tot anul, locașul deosebit a ajuns de prisos.",
+       "Iconografia baptisteriului e cel mai frumos lucru din acest modul și se cere ținută minte ca o listă, fiindcă arată cum gândea Biserica veche despre Botez: corabia lui Noe pe apele potopului, trecerea Mării Roșii, Moise lovind stânca, slăbănogul de la Vitezda, Botezul Domnului în Iordan nelipsit niciodată, iar dintre simboluri cerbul însetat de izvoarele apelor, peștele și delfinul, Mielul și Păstorul cel Bun, porumbelul cu ramura de măslin. Toate sunt despre apă care trece de la moarte la viață; ai aici catehismul botezal al Bisericii vechi, pictat pe perete, pentru oameni care nu citeau.",
+       "Observă firul care leagă cele două locașuri: ele nu au fost desființate, ci absorbite de biserică. Martiriile cele mai mari s-au amestecat cu bisericile parohiale și le-au lăsat moștenire planul central, poligonal sau circular, și cupola; iar baptisteriile și-au mutat piscina în pridvorul bisericii, de unde a ieșit cristelnița noastră de astăzi. De aceea, când binecuvântezi apa în colimvitră, stai la capătul unui drum care a început într-o rotondă cu două piscine despărțite prin perdele. Și reține amănuntul pentru noi: bazilicile dobrogene de la Adamclisi, Callatis, Argamum și Axiopolis aveau baptisterii-anexe, iar la Axiopolis era și martiriul Sfinților Chiril, Filip, Chindeu și Dasie."
+      ],
+      "termeni": [
+       [
+        "martyrium (confessio, memorium)",
+        "Bisericuță ridicată peste mormântul sau moaștele unui mucenic."
+       ],
+       [
+        "natalitia (genethlia)",
+        "Ziua pomenirii anuale a muceniciei."
+       ],
+       [
+        "heroa",
+        "Vechile mausolee antice, al căror plan imitau martiriile."
+       ],
+       [
+        "apostoleion",
+        "Biserică ridicată în amintirea Apostolilor; profeteion, a Profeților."
+       ],
+       [
+        "baptisteriu",
+        "Locaș anume pentru săvârșirea Botezului; la păgâni, cadă sau bazin de baie."
+       ],
+       [
+        "photisterion",
+        "„Luminător”, nume al baptisteriului, fiindcă Botezul se numea luminare."
+       ],
+       [
+        "proaulion / esoteron oikon",
+        "Pridvorul, unde se făceau lepădările, și sala dinlăuntru, unde se botezau."
+       ],
+       [
+        "kolymbethra (piscina)",
+        "Bazinul cu apa botezului, de obicei din marmură."
+       ],
+       [
+        "colimvitra (cristelnița)",
+        "Forma de azi a piscinei baptismale, mobilă, în bisericile ortodoxe."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce erau martiriile și unde trebuie căutat începutul lor?",
+        "Erau bisericuțe, paraclise sau cripte, ridicate în cinstea și spre pomenirea sfinților mucenici, fie peste mormintele lor, pe care le cuprindeau în ele, fie peste sarcofagul cu moaștele martirice, când acestea fuseseră duse în alt loc decât cel al morții sau al îngropării; se numeau martyria, martyrium, confessio, memorium, basilica martyrum, și în jurul lor se adunau creștinii ca să aducă prinosul lor de cinstire mucenicilor, atât în zilele pomenirii anuale a muceniciei, natalitia, cât și cu alte prilejuri. Începutul lor trebuie căutat în altarele fixe de pe mormintele martirilor mai însemnați îngropați în catacombe, numite arcosolia, și în camerele funerare scobite ori zidite în jurul acestora, numite martyrium, titulus sau confessio, prefăcute cu vremea în adevărate bisericuțe subterane, cunoscute sub numele de cripte, multe descoperite în catacombele Romei, ca Capella graeca din Catacomba Priscillei și Cripta Sfântului Ianuarie din Catacomba Pretextat, amândouă din secolul al II-lea."
+       ],
+       [
+        "Ce formă aveau martiriile propriu-zise?",
+        "Martyria în înțelesul strict sunt cele ridicate la suprafața pământului, care au început să se zidească răzleț încă dinainte de încetarea prigoanelor, dar cele mai multe apar după pacea Bisericii; la început numai extra muros, iar mai târziu, după ce osemintele au fost aduse în orașe, și intra muros, începutul făcându-l Sfântul Constantin cel Mare, care a zidit în Constantinopol mai multe biserici-martirii. Tot martyria se numeau și locașurile de pomenire de pe locurile sfinte, între care Martiriul Mântuitorului, al Sfântului Mormânt sau al Învierii, ridicat de Sfântul Constantin pe Golgota. Ca fel de zidire imitau planurile vechilor mausolee antice, heroa: cele mai multe aveau plan central, rotonde și octogoane cu cupolă, răspândit în Asia Mică, Siria, Mesopotamia și Egipt; altele, cele mai vechi, aveau forma unei simple abside, ca un baldachin ocrotitor deasupra mormântului; altele plan pătrat sau dreptunghiular, altele treflat sau triconc, iar foarte multe, cele mai noi, planul de cruce greacă. Cele mari aveau două etaje, cel de jos adăpostind mormântul, cel de sus slujind ca sală de adunare, iar deasupra mormântului sau cât mai aproape de el se afla altarul de jertfă pe care se săvârșea Sfânta Euharistie."
+       ],
+       [
+        "Ce rol au jucat martiriile și ce s-a petrecut cu ele?",
+        "Un rol însemnat în epoca de aur a Bisericii, secolele IV–VI: multe au ajuns locuri vestite de pelerinaj, ca cele din Palestina, luând înfățișarea unor adevărate mănăstiri sau complexe arhitectonice, mereu mărite cu zidiri-anexe pentru slujbe, pentru locuințele clericilor și pentru găzduirea pelerinilor, cum se vede la Kalat-Seman lângă Antiohia, în jurul Martiriului Sfântului Simeon Stâlpnicul, și la Karm-Abu-Mina în Egipt. Din dorința creștinilor de a fi îngropați ad sanctos, în jurul multora s-au făcut treptat cimitire, mai ales în Dalmația și Africa de Nord. Cu vremea, cele mai mari din orașe s-au amestecat cu bazilicile sau bisericile parohiale, iar cele vechi din afara orașelor au ajuns bazilici cimiteriale, și unele și altele împrumutând bisericilor de mai târziu planul central, poligonal sau circular, și cupola. Cele mai multe au pierit; pe pământul românesc a fost ridicat cel al Sfinților Chiril, Filip, Chindeu și Dasie, de la Axiopolis, iar dintre cele din secolul al IV-lea se mai păstrează în stare bună doar cel al Sfântului Iacov din Nisibi și cel al Sfântului Gheorghe din Ezra, în Siria, din anul 515."
+       ],
+       [
+        "De ce și când s-au zidit baptisterii?",
+        "La început Botezul se săvârșea în aer liber, în orice fel de apă și în orice loc, mai ales în râuri, iar uneori și în casele particulare în care se adunau vechii creștini. Cu vremea, și mai ales din secolul al IV-lea, s-au zidit locașuri anume, numite baptisterii, cuvânt care la păgâni însemna cadă sau bazin de baie, cu numiri poetice ce arătau lucrarea curățitoare a Botezului: kolymbethra, scăldătoare, loutron, baie, phiale, fântână, izvorul revărsărilor sfinte la Sfântul Ioan Gură de Aur, lavacrum, piscina; iar fiindcă Botezul se numea și luminare, baptisteriul se numea și photisterion, luminător. Cele mai vechi se pare că au apărut încă din vremea prigoanelor în catacombe, deși nu toți arheologii primesc aceasta. Existența lor a ajuns trebuitoare mai ales după încetarea prigoanelor, în vremea convertirii în masă și a înfloririi catehumenatului, secolele IV–V, când botezul se făcea doar de două-trei ori pe an, la Crăciun sau Epifanie, Paști și Rusalii, și se adunau mulțimi de candidați, uneori cu miile. Pricina de temei: ca să se păzească sfințenia bisericii, în care nu era îngăduită intrarea celor nebotezați."
+       ],
+       [
+        "Cum era alcătuit un baptisteriu?",
+        "Forma era foarte felurită, copiind pe aceea a termelor sau băilor publice greco-romane, dar cea mai obișnuită era zidirea de plan central, octogonală sau circulară, rotonda biruind mai ales în Apus, pe când în Răsărit forma preferată era turnul patrulater, în Siria, sau crucea treflată, în Asia Mică; des era și planul patrulater în care e înscris un octogon cu patru mici abside scobite înăuntru, ca la Ravenna. După arătările Sfântului Chiril al Ierusalimului, la marile baptisterii se deosebeau două părți: una din afară, pridvorul sau tinda, în formă de portic sprijinit pe coloane, unde aveau loc lepădările și mărturisirea de credință a catehumenilor, și alta dinlăuntru, partea principală, unde se săvârșea botezul propriu-zis. Acoperișul era de obicei turlă sau cupolă hemisferică, ori un baldachin, ciborium. Partea centrală a sălii o alcătuia bazinul cu apa botezului, kolymbethra sau piscina, în care înoată cei botezați, asemănați cu niște peștișori, zidit de obicei din marmură. Interiorul era bogat împodobit cu frescă sau mozaic, cu preînchipuirile Botezului din Vechiul Testament, scene din viața Mântuitorului, nelipsind niciodată Botezul în Iordan, și simboluri ca cerbul însetat, peștele, delfinul, Mielul, Păstorul cel Bun și porumbelul cu ramura de măslin."
+       ],
+       [
+        "Cum se făcea despărțirea sexelor și cum au pierit baptisteriile?",
+        "Despărțirea sexelor era obligatorie atât în biserică la rugăciune, cât și la botez: în baptisteriile cu o singură piscină, cele mai numeroase, botezul se făcea ori pe rând, venind întâi bărbații și apoi femeile, ori se împărțea piscina în două părți despărțite prin plăci subțiri de marmură sau metal, ori prin perdele prinse de vergele; în cele mai mari erau două piscine deosebite, iar când era cu putință se zideau baptisterii deosebite pentru fiecare sex — la Autun erau trei, al Sfântului Ioan Botezătorul pentru bărbați, al Sfântului Ioan Evanghelistul pentru femei și al Sfântului Andochie pentru copii. După desființarea catehumenatului și generalizarea botezului copiilor, din secolele VII–VIII înainte, baptisteriile noi își micșorează dimensiunile, apoi nu se mai zidesc deloc, ajungând de prisos, mai ales de când Botezul se săvârșea pentru fiecare în parte și tot anul; în Apus a contribuit și botezul prin turnare sau stropire. Cele existente au urmat să fie folosite, unele prefăcute în biserici, ca cel de la Florența, iar piscina s-a mutat în pridvorul bisericilor, păstrând la început forma de bazin fix, apoi fiind prefăcută în colimvitra, cristelnița mobilă de azi."
+       ]
+      ],
+      "test": [
+       [
+        "Martiriile erau ridicate:",
+        [
+         "peste mormintele sau moaștele mucenicilor",
+         "numai în catacombe",
+         "pe locul baptisteriilor"
+        ],
+        0
+       ],
+       [
+        "Planul cel mai des al martiriilor era:",
+        [
+         "bazilical",
+         "central, rotonde și octogoane cu cupolă",
+         "de cruce latină"
+        ],
+        1
+       ],
+       [
+        "Baptisteriile s-au zidit pentru că:",
+        [
+         "botezul nu se putea face în biserică din lipsă de spațiu",
+         "nu era îngăduită intrarea celor nebotezați în biserică",
+         "episcopii cereau locașuri proprii"
+        ],
+        1
+       ],
+       [
+        "Cele două părți ale marelui baptisteriu erau:",
+        [
+         "altarul și naosul",
+         "pridvorul, pentru lepădări, și sala dinlăuntru, pentru botez",
+         "piscina bărbaților și cea a femeilor"
+        ],
+        1
+       ],
+       [
+        "Scena nelipsită din iconografia baptisteriului este:",
+        [
+         "corabia lui Noe",
+         "Botezul Domnului în Iordan",
+         "Păstorul cel Bun"
+        ],
+        1
+       ],
+       [
+        "Piscina baptisteriului s-a prefăcut, la noi, în:",
+        [
+         "fântâna din curtea bisericii",
+         "colimvitra, adică cristelnița",
+         "vasul pentru aghiasmă"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "28. Paraclisele și clopotnițele",
+      "intro": "Numele paraclisului vine de la „lângă biserică” sau „în loc de biserică”. Istoria lui oglindește lupta neîncetată dintre cultul particular și cultul public al obștii, iar canoanele care l-au îngrădit se cer știute. Modulul încheie locașurile secundare cu paraclisele și cu clopotnițele.",
+      "retine": "Istoria paracliselor oglindește una dintre laturile luptei neîncetate dintre cultul particular, personal, înlesnit de pornirile individualiste ale unora dintre credincioși, și cultul public sau oficial al obștii creștine, privegheat și povățuit de autoritatea bisericească. Menite să slujească trebuința firească a rugăciunii particulare, paraclisele au făcut uneori serioasă concurență bisericilor publice.",
+      "ob": [
+       "să explici numele, începutul și vechimea paracliselor",
+       "să arăți ce trebuință împlineau și cine le-a îndemnat",
+       "să dai primejdiile pe care le-au adus și măsurile canonice luate",
+       "să numeri categoriile de paraclise, cu pilde de la noi",
+       "să dai felurile clopotnițelor, în Apus și în Răsărit"
+      ],
+      "puncte": [
+       "De unde vine numele: paraclis, de la para-ekklesia, lângă biserică sau în loc de biserică.",
+       "Ce sunt: bisericile mai mici, care au slujit ca locașuri de rugăciune și de cult nu pentru trebuințele religioase ale unei obști creștine, adică ale unei parohii, ci ale unor anumite persoane și grupuri strâmte de credincioși, adică instituții.",
+       "Cum se mai numesc: capele, de la latinescul capella, folosit probabil mai întâi pentru paraclisul din palatul regilor merovingieni ai Franței, în care se păstra, ca o relicvă sfântă, cappa, adică mantaua purtată de Sfântul Martin de Tours, ocrotitorul Franței; de aici și numele de capelan, folosit în Apus pentru slujitorul sau îngrijitorul unei capele.",
+       "Ce alte numiri aveau în vechime: eukterion sau proseukterion, oikos proseuches, oratorium, domus orationis, adică casă de rugăciune, basilicula privata, bisericuță particulară, și basilicula, bisericuță.",
+       "Unde trebuie căutat începutul lor: destul de vechi, în străvechea instituție a altarelor private, sacella, cella, care existau în mai toate casele și grădinile particulare greco-romane și în jurul cărora se împlineau ceremoniile tradiționale ale cultului strămoșilor ori al dumnezeilor ocrotitori ai casei, Manii, Larii, Penații.",
+       "Ce a înlesnit păstrarea acestei datini în creștinism: faptul că, în cele întâi trei secole, cultul creștin public a fost săvârșit mai mult în case particulare. O parte dintre acestea au urmat a fi folosite ca locașuri de adunare și de rugăciune de către grupuri mai mici sau mai mari de credincioși, chiar după ce au început a se zidi biserici anume hărăzite cultului public.",
+       "De ce nu ajungeau bisericile: cele din urmă, oricât de numeroase, erau încă neîndestulătoare pentru marele număr al celor întorși la creștinism în secolele IV–V, număr care sporea mereu, până la creștinarea deplină a populației Imperiului Roman; cu atât mai mult cu cât în această vreme mergerea la biserică în zilele de duminici și sărbători era o rânduială pe care aproape toți creștinii o păzeau.",
+       "Cărei trebuințe răspundeau, de altfel: și unei trebuințe psihologice, adânc și general simțită atunci, aceea de a se ruga neîncetat, iar nu numai în zilele de sărbători.",
+       "Cum se rugau vechii creștini: rugăciunea particulară era mult mai des și mai cu putere lucrată de creștinii antici decât de cei de azi. Ei se rugau mai mult și mai des decât noi, meritând cu prisosință numele de popor al rugăciunii, care li s-a dat adesea.",
+       "Ce împlineau, deci, bisericuțele improvizate în casele particulare mai mari: dorința și setea vechilor creștini de a sta în neîntreruptă legătură cu Dumnezeu prin rugăciune, fără totuși a lipsi de la îndatoririle mergerii la cultul public, puse oricărui creștin.",
+       "Ce făcea autoritatea bisericească: pentru a înlesni cât mai mult înmulțirea locașurilor de cult trebuitoare, a căror lipsă se simțea mai ales la sate, ea însăși îndemna, uneori oficial, la zidirea sau rânduirea de paraclise.",
+       "Ce îndemna Sfântul Ioan Gură de Aur, în Răsărit: pe credincioșii bogați să-și zidească bisericuțe în casele lor de la țară, să le înzestreze și să aibă pentru ele preoți și diaconi, care să facă slujbă în fiecare zi, să le învețe copiii, să le binecuvânteze masa și să le ocrotească familiile prin rugăciunile lor.",
+       "Ce a făcut Sfântul Ambrozie al Mediolanului, în Apus: aflându-se din întâmplare la Roma, a slujit el însuși Sfânta Liturghie în casa unei evlavioase matroane, care locuia „dincolo de Tibru”.",
+       "Ce întărește Sfântul Chiril al Alexandriei, în Egipt: dreptul pe care îl aveau preoții din părțile acelea de a săvârși uneori Sfânta Liturghie în case particulare.",
+       "Ce amintește canonul 6 al Sinodului IV Ecumenic, la 451: despre biserici din orașe și din sate, despre martyria și despre paraclise din mănăstiri.",
+       "Ce oglindește istoria paracliselor: una dintre laturile luptei neîncetate dintre cultul particular, personal, înlesnit de pornirile individualiste ale unora dintre credincioși, și cultul public sau oficial al obștii creștine, privegheat și povățuit de autoritatea bisericească.",
+       "Ce primejdie au adus: menite să slujească mai ales trebuința firească a rugăciunii particulare, paraclisele au făcut uneori serioasă concurență bisericilor publice, enoriale sau eparhiale.",
+       "Ce abateri se făceau: slujitorii lor făceau uneori abuzuri, scoțându-se de sub autoritatea legiuită a episcopilor eparhioți și făcând înnoiri în cult, iar cei care le foloseau nu păzeau adesea datoria de obște a mergerii la cultul public, pusă tuturor creștinilor, alcătuind astfel mici ecclesiole, adică bisericuțe cu porniri separatiste, în mijlocul enoriilor.",
+       "Ce se mai primejduia: unitatea și uniformitatea cultului, atât de trebuitoare în epoca veche, când numeroase erezii își făceau cale în credința și în viața religioasă prin mijlocirea formelor de cult.",
+       "Ce măsuri s-au luat în Apus: în secolele IV–V, Fericitul Augustin îngrădește dreptul folosirii paracliselor numai pentru rugăciuni și psalmi. Un sinod ținut la Orléans în 511 lămurește că toate capelele stau de drept sub cârmuirea episcopilor în ale căror eparhii se află.",
+       "Ce oprește sinodul de la Vaison, 529: prin canonul 2, săvârșirea Botezului, a Spovedaniei și predica în capele, îngăduind în schimb săvârșirea Liturghiei, dar numai în zilele de lucru, pentru ca în zilele de sărbătoare toți credincioșii să ia parte la Liturghia din bisericile parohiale.",
+       "Ce face sinodul de la Orléans din 541: pune pe slujitorii capelelor sub controlul aspru al episcopilor eparhioți, din toate punctele de vedere, canonic, financiar și liturgic.",
+       "Cum s-a rânduit cu vremea: s-a rânduit mai limpede și uniform problema paracliselor, dându-se, atât în Răsărit, începând cu Leon Înțeleptul, în secolul al X-lea, cât și în Apus, dreptul săvârșirii tuturor slujbelor dumnezeiești, Botezul și Sfânta Liturghie inclusiv, în paraclise.",
+       "Cu ce condiții: să fie zidite cu încuviințarea episcopului eparhiot și cu împlinirea tuturor regulilor cerute în general pentru biserici, adică să păzească stilul și formele tradiționale de zidire și de împodobire, la noi stilul bizantin, să aibă toate cele trebuitoare pentru săvârșirea cultului și îndeosebi a Sfintei Liturghii, și să fie sfințite după toată rânduiala ortodoxă, având sfinte moaște sub altar și antimis sfințit de arhiereu pe Sfânta Masă.",
+       "Ce rânduiește dreptul nostru de astăzi: nu se poate face slujba dumnezeiască în paraclisele particulare fără știrea și încuviințarea episcopului eparhiot, după articolul 24 din Regulamentul de procedură.",
+       "Cine își zidea paraclise mai întâi: cei care aveau mijloacele materiale trebuitoare, începând cu împărații. Sfântul Constantin cel Mare avea, în palatul său de la Bizanț, un paraclis strălucit împodobit, în care el și membrii familiei sale își împlineau cu râvnă datoriile religioase, citind cărțile sfinte, cugetând, cântând psalmi ori rugându-se, cu toată curtea lui.",
+       "Ce capelă mobilă avea: una în formă de cort, în care își făcea rugăciunile când mergea cu armatele și în care preoții slujeau Sfânta Liturghie pentru el.",
+       "Ce s-a spus despre Teodosie cel Mic, în secolul al V-lea: că palatul său semăna cu o mănăstire, în care el cânta zilnic psalmi cu surorile lui.",
+       "Ce însemnătate au avut paraclisele din palatul împărătesc de la Bizanț: una mare în viața religioasă și chiar politică și artistică a imperiului, deoarece fastul, luxul, eticheta și măreția hieratică a ceremoniilor solemne care se desfășurau acolo, la unele sărbători religioase, la încoronările împăraților, la vizitele solemne, la cununii și botezuri, au fost copiate în mare parte în rânduiala slujbelor dumnezeiești, în decorul artistic al bisericilor și în costumul liturgic al arhiereilor și al clerului ortodox.",
+       "Cine ne descrie aceste ceremonii: împăratul Constantin Porfirogenetul, în secolele IX–X, și un dregător împărătesc de mai târziu, Gheorghios Codinos Curopalates, din secolul al XIV-lea.",
+       "Cum arătau paraclisele în epoca paleocreștină: potrivit stilului arhitectonic predominant atunci, aveau forma de mici bazilici private, zidite înlăuntrul locuințelor particulare ale unor creștini care făceau parte din aristocrația societății de atunci. Existența acestor bazilici destul de numeroase în epoca veche, alături de cele publice, e întărită atât de izvoarele literare, cât și de săpăturile arheologice din vremea noastră; o astfel de bazilică din secolele V–VI a fost descoperită și pe pământul țării noastre, în Dobrogea.",
+       "Ce constată diaconul sirian Paul de Alep în secolul al XVII-lea, în însemnările lui de călătorie în Valahia și Moldova: că mai toate curțile boierești de atunci aveau câte un paraclis frumos împodobit, la care slujeau preoți anume rânduiți și în care boierii și slujitorii se închinau când plecau la luptă și luau parte la slujbele din sărbători.",
+       "Ce se putea face cu ele: făcând parte din moșia respectivă, după concepția feudală a vremii, ele se puteau vinde și cumpăra, sub titlul de mănăstiri, ca orice proprietate privată, odată cu terenul pe care erau clădite, trecând din mână în mână, așa cum făceau în Apus seniorii feudali încă din secolul al VII-lea; concepția s-a păstrat până târziu la germani pentru bisericile particulare, Eigenkirchen.",
+       "Cine mai lua parte la slujbele din ele: la unele puteau lua parte și țăranii de pe moșiile sau din satele respective, care, din pricina sărăciei, nu-și puteau zidi o biserică a lor.",
+       "Ce au ajuns, de aceea, cele mai multe: biserici parohiale sau de enorie, mai toate fiind în același timp prețioase monumente de artă: biserica „Sfântul Gheorghe” din Mogoșoaia, fostă paraclis al curții de acolo a Sfântului Constantin Brâncoveanu înainte de a ajunge domn, biserica din Doicești-Dâmbovița, ctitorie a aceluiași, biserica din comuna Arbore, biserica din Golești, județul Argeș, fostă biserică de curte a boierilor Golești, paraclisul din fostul palat al Ghiculeștilor de la Teiul-Doamnei din București, una dintre bisericile din comuna Sângeru, Prahova, și biserica de la Ipotești a căminarului Eminovici, tatăl poetului Mihai Eminescu.",
+       "Ce paraclise s-au zidit de timpuriu în locuințele episcopale: în afară de bisericile-catedrale, la care slujeau de obicei sau luau parte la slujbă chiriarhii, recrutați precum se știe dintre călugări, aceștia au avut totdeauna, pentru împlinirea pravilei călugărești de rugăciune zilnică, și bisericuțe mai mici înăuntrul palatelor lor, în care își făceau rugăciunea zilnică sau slujeau ei înșiși uneori și se împărtășeau, făceau hirotonii și hirotesii, mai ales când catedralele erau departe de locuințele lor.",
+       "Ce pilde se dau: o astfel de capelă mică e pomenită încă din secolul al V-lea la locuința episcopului din Lateran, la Roma, iar despre Patriarhul Ioan cel Milostiv al Alexandriei, în secolul al VI-lea, actele Sinodului VI Ecumenic spun că săvârșea Jertfa Sfântă în paraclisul său particular.",
+       "Ce s-a păstrat din cele chiriarhale: puține au ajuns până la noi, unele fiind adevărate podoabe ale artei noastre bisericești din trecut, ca paraclisul actualului Palat Patriarhal din București, ctitoria Mitropoliților Teodosie și Daniil ai Țării Românești, din secolele XVII–XVIII, restaurat în 1960 de Comisia Monumentelor Istorice.",
+       "Ce sunt paraclisele mănăstirești, pomenite în Apus încă din secolul al VI-lea, în Regulile monahale ale Sfântului Benedict de Nursia: biserici mai mici, care se zideau odinioară la noi de obicei printre clădirile care alcătuiau incinta înconjurătoare a bisericii mari a mănăstirii, catholiconul: chilii, trapeză, stăreție, arhondărie.",
+       "Pentru ce slujeau: în ele se săvârșeau slujbele pe timp de iarnă, la prilejuri deosebite, ori stăteau numai la îndemâna ctitorilor, cât erau în viață, dacă aceștia locuiau în mănăstiri. La noi, în Moldova, cele din afara mănăstirii propriu-zise purtau de obicei numele de sihăstrie, ca la Neamț și la Secu.",
+       "Ce paraclise sunt în cimitire: ele sunt zidite pentru depunerea morților și prohodirea lor, precum și pentru slujbele funebre de pomenire și mijlocire pentru morți, la sâmbetele pentru pomenirea de obște a morților ori la soroacele îndătinate pentru pomenirile individuale. Pot fi socotite ca o prelungire a bazilicilor cimiteriale din antichitate.",
+       "Ce categorie aparte alcătuiesc: paraclisele din instituțiile publice cu caracter laic, școli, spitale, cazărmi, închisori. Dintre acestea cele mai însemnate, mai vechi și care răspundeau unei trebuințe adevărate erau cele din vechile spitale, menite pentru împlinirea trebuințelor religioase ale bolnavilor.",
+       "Ce s-a păstrat la noi: cele care s-au mai păstrat sunt azi simple monumente de artă, ca cel din curtea spitalului Pantelimon de lângă București, ctitoria Ghiculeștilor, din secolul al XVIII-lea, ori sunt folosite ca biserici de enorie, ca Biserica Colțea din București, fostă paraclis al spitalului cu același nume. Dintre celelalte, paraclisul fostului Institut Pompilian din București, rămas astăzi paraclis-anexă al Mănăstirii Antim.",
+       "Cum stau astăzi: ca și baptisteriile și martiriile de odinioară, paraclisele aparțin mai mult trecutului, deși s-au păstrat mult mai mult decât acelea.",
+       "Cine împlinește azi lucrarea lor: bisericile de enorie, mult mai numeroase, mai la îndemâna oricui și mai puțin aglomerate decât în trecutul îndepărtat.",
+       "Cum dăinuie totuși tradiția din care își trag obârșia: aceea a altarelor casnice din antichitatea greco-romană, menite să împlinească trebuințele cultului particular, familial sau casnic, se păstrează și astăzi sub forma icoanelor care sunt în orice casă de creștin, în fața cărora se face rugăciunea particulară zilnică și care, mai ales în Ortodoxia rusească, sunt atât de multe și de cinstite, alcătuind acele colțuri ale icoanelor, nelipsite din nicio casă de credincios și alcătuind adevărate altare ale cultului particular și familial.",
+       "Ce a făcut trebuitoare zidirea clopotnițelor: introducerea clopotelor în folosința cultului a cerut zidirea de încăperi anume pentru așezarea lor, numite clopotnițe sau campanarii, în grecește kampanaria, kodonostasia; în latinește campanaria, campanilla; în rusește kolokolnia.",
+       "Cum arătau când erau clădiri despărțite de edificiul bisericii, dar totdeauna în apropierea ei: aveau de obicei forma de turnuri circulare sau poligonale, pătrate, hexagonale, octogonale, mai rar dreptunghiulare, făcute din zid, piatră sau cărămidă, ori din lemn.",
+       "Cum erau înălțate: de cele mai multe ori erau înalte, cu mai multe etaje, clopotele fiind așezate de obicei în etajul cel mai de sus, la cât mai mare înălțime, pentru ca sunetul lor să fie auzit până la mari depărtări; de aceea camera lor are, în general, forma de foișor deschis din toate părțile, ori zidurile străpunse de goluri în fiecare latură.",
+       "Unde apar cele mai vechi: în Apus, unde folosirea clopotelor în cult a fost și cunoscută mai întâi: lângă bazilica paleocreștină a Sfântului Martin de Tours, în Franța, zidită la 470, și la bazilicile „San Apollinare” Nuovo și „San Apollinare” in Classe, amândouă în Ravenna, zidite în secolele V–VI, turnuri circulare, înalte, de mai târziu decât bazilicile respective; cel de azi de la „San Apollinare” in Classe e din secolul al XI-lea.",
+       "Ce a zidit Papa Ștefan al II-lea, în secolele VIII–IX: lângă vechea bazilică „Santa Maria” din Roma, o clopotniță în care a așezat trei clopote.",
+       "Ce s-a petrecut mai târziu în Apus: la bisericile de stil romanic și gotic, secolele X–XIV, clopotnițele nu mai sunt despărțite de biserici, ci sunt așezate într-unul din cele două turnuri, de obicei pătrate, de la fațadă, deasupra narticii, ori în turnul de la mijlocul bisericii, deasupra chorului sau a transeptului.",
+       "Care sunt clopotnițele apusene mai cunoscute ca monumente de artă: clopotnița, campanila, domului din Florența, vestită prin sculpturile ei decorative, făcute de Donatello, în secolul al XV-lea. Însemnate sunt și clopotnițele bisericilor normande din arta romanică, prin eleganța și proporțiile lor, ca și prin arcaturile alungite cu care sunt împodobite; cele mai multe se sfârșesc prin turnuri piramidale, cu vârfuri ascuțite și foarte înalte, care vestesc goticul, ca la Catedrala „Saint-Front” din Périgueux, la catedrala din Chartres, zidită la 1145, și la vechea stăreție a mănăstirii din Vendôme.",
+       "Când au fost introduse clopotele în Răsărit: abia în secolul al IX-lea.",
+       "Unde se așază acolo: când în turnul-clopotniță, de felurite forme, de deasupra pronaosului sau a pridvorului bisericii, la care duce o scară dinlăuntru sau din afară, când în clopotnițe despărțite de corpul bisericii, dar totdeauna în imediata ei apropiere, de obicei la intrarea în curtea bisericii, ca la mănăstiri, ori lângă fațada principală.",
+       "Când apar cele despărțite și cum arată: cele mai vechi apar în Răsărit pe la începutul mileniului al doilea și au de obicei forma de turnuri alcătuite din două părți: o bază pătrată sau dreptunghiulară, peste care se ridică turnul propriu-zis, de formă circulară, rectangulară, hexagonală sau octogonală, alcătuit uneori din mai multe etaje suprapuse, în cel mai de sus fiind așezate clopotele.",
+       "Care sunt monumentele mai cunoscute de acest fel: turnul-clopotniță al Mănăstirii „Sfântul Ioan” Rilski din Bulgaria, zidit în anul 1335, de formă rectangulară; turnurile-clopotnițe mai mici și de aspect romanic din fața bisericii Mitropoliei, de la începutul secolului al XIV-lea, din Mistra, și a bisericii Pantanassa, rezidită în secolul al XV-lea, din același oraș, în sudul Greciei.",
+       "Care sunt cele de la noi: turnurile-clopotnițe mănăstirești ale bisericilor moldovene zidite de Sfântul Ștefan cel Mare în ultimii ani ai secolului al XV-lea, din care se mai păstrează cel de la Mănăstirea Bistrița și cel de la Biserica „Sfântul Ioan” din Piatra Neamț; iar dintre cele muntene, cel de la Mănăstirea Snagov, secolele XV–XVI, cel de la fosta Mănăstire Tutova din județul Argeș, secolul al XVI-lea, și cele ale mănăstirilor zidite sau înnoite de Matei Basarab și de Sfântul Constantin Brâncoveanu, în secolele XVII–XVIII: Brebu în Prahova, Plumbuita din București, Hurezi în Oltenia.",
+       "Care sunt cele rusești vestite: cel de la Biserica Mântuitorului din Nereditî, lângă Novgorod, secolul al XII-lea, și cel numit „Ivan cel Mare” din Kremlinul Moscovei, zidit în secolul al XVI-lea, înalt de 90 de metri și cuprinzând 35 de clopote mari și mici.",
+       "Cum arată clopotnițele rusești: de obicei turnuri masive și înalte, pătrate, poligonale, mai ales octogonale, ori circulare, cu mai multe etaje, a căror lățime sau circumferință se micșorează treptat spre vârf; sunt încoronate de un tambur ascuțit, conic, ori de o calotă în formă de bulb de ceapă, având în vârf o cruce."
+      ],
+      "extra": [
+       "Sursa: Pr. Prof. Ene Braniște, „Liturgica generală”, volumul I, capitolele IX–X, secțiunile 4 și 5, Paraclisele (Capelele) și Clopotnițele, paginile 556–570. Cu acest modul se încheie paginile anunțate pentru examen, 475–570.",
+       "Partea cea mai de folos pentru viitorul preot e diagnosticul pe care îl pune Braniște: paraclisul e locul unde se vede lupta dintre cultul particular și cultul public. Abuzurile pe care le numește sunt exact cele pe care le vei întâlni și astăzi, cu alte forme: slujitori care se scot de sub autoritatea episcopului, înnoiri în cult, și credincioși care, având unde se ruga aproape, nu mai vin la Liturghia parohiei, alcătuind mici ecclesiole cu porniri separatiste în mijlocul enoriei. Răspunsul Bisericii nu a fost desființarea, ci rânduiala: canonul 2 de la Vaison îngăduie Liturghia în capelă doar în zilele de lucru, ca duminica toți să fie la biserica parohială.",
+       "Reține și cele trei condiții de astăzi, fiindcă se cer la examen și le vei folosi la primul paraclis pe care va fi să-l sfințești: încuviințarea episcopului eparhiot, păzirea stilului și a formelor tradiționale, la noi bizantin, și sfințirea după toată rânduiala, cu sfinte moaște sub altar și antimis sfințit de arhiereu pe Sfânta Masă. Iar din dreptul nostru: nu se poate face slujbă în paraclisele particulare fără știrea și încuviințarea chiriarhului.",
+       "Observația cea mai frumoasă a capitolului e cea de la sfârșit: altarul casnic greco-roman nu a dispărut, s-a prefăcut în colțul cu icoane din casa creștinului, în fața căruia se face rugăciunea de fiecare zi. Adică lucrul cel mai vechi din tot modulul e și singurul care a rămas viu. Iar pentru cultură: paraclisele palatului de la Bizanț au înrâurit rânduiala slujbelor, decorul bisericilor și veșmântul arhieresc — fastul curții împărătești a trecut în slujba Bisericii, ceea ce se cere cântărit cu dreaptă socotință, nu primit fără cercetare."
+      ],
+      "termeni": [
+       [
+        "paraclis",
+        "De la para-ekklesia, lângă biserică sau în loc de biserică."
+       ],
+       [
+        "capela / capelan",
+        "De la cappa, mantaua Sfântului Martin de Tours, păstrată în paraclisul regilor merovingieni."
+       ],
+       [
+        "sacella (cella)",
+        "Altarele private greco-romane, începutul paracliselor."
+       ],
+       [
+        "ecclesiole",
+        "Bisericuțele cu porniri separatiste din mijlocul enoriilor."
+       ],
+       [
+        "Eigenkirchen",
+        "Bisericile particulare, care se puteau vinde și cumpăra, la germani."
+       ],
+       [
+        "sihăstrie",
+        "Numele paraclisului din afara mănăstirii, în Moldova; la Neamț și Secu."
+       ],
+       [
+        "campanarii (kodonostasia)",
+        "Clopotnițele; în rusește kolokolnia."
+       ],
+       [
+        "„Ivan cel Mare”",
+        "Clopotnița din Kremlin, secolul al XVI-lea, 90 de metri, 35 de clopote."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce sunt paraclisele și unde trebuie căutat începutul lor?",
+        "Numele vine de la para-ekklesia, lângă biserică sau în loc de biserică, și desemnează bisericile mai mici care au slujit ca locașuri de rugăciune și de cult nu pentru trebuințele religioase ale unei parohii, ci ale unor anumite persoane și grupuri strâmte de credincioși, adică instituții; se mai numesc capele, de la latinescul capella, folosit probabil mai întâi pentru paraclisul regilor merovingieni, în care se păstra cappa, mantaua Sfântului Martin de Tours, de unde și numele de capelan. În vechime se mai numeau eukterion, oikos proseuches, oratorium, domus orationis, basilicula privata. Începutul lor trebuie căutat în străvechea instituție a altarelor private, sacella, cella, din mai toate casele și grădinile particulare greco-romane, în jurul cărora se împlineau ceremoniile cultului strămoșilor ori al dumnezeilor casei, Manii, Larii, Penații; păstrarea acestei datini în creștinism a fost înlesnită de faptul că în cele întâi trei secole cultul public s-a săvârșit mai mult în case particulare."
+       ],
+       [
+        "Cărei trebuințe răspundeau paraclisele și cine le-a îndemnat?",
+        "Bisericile publice, oricât de numeroase, erau neîndestulătoare pentru marele număr al celor întorși la creștinism în secolele IV–V, cu atât mai mult cu cât mergerea la biserică duminica și în sărbători era o rânduială pe care aproape toți creștinii o păzeau. Răspundeau însă și unei trebuințe psihologice, adânc simțită atunci, aceea de a se ruga neîncetat, iar nu numai în zilele de sărbători: rugăciunea particulară era mult mai des și mai cu putere lucrată de creștinii antici decât de cei de azi, meritând numele de popor al rugăciunii care li s-a dat. De aceea autoritatea bisericească însăși îndemna, uneori oficial, la zidirea de paraclise: Sfântul Ioan Gură de Aur îndemna pe credincioșii bogați să-și zidească bisericuțe în casele de la țară, să le înzestreze și să aibă preoți și diaconi care să slujească zilnic, să le învețe copiii și să le binecuvânteze masa; Sfântul Ambrozie a slujit el însuși Liturghia în casa unei matroane din Roma; Sfântul Chiril al Alexandriei întărește dreptul preoților de a sluji uneori în case particulare; iar canonul 6 al Sinodului IV Ecumenic amintește despre paraclise din mănăstiri."
+       ],
+       [
+        "Ce primejdii au adus paraclisele și ce măsuri s-au luat?",
+        "Istoria lor oglindește una dintre laturile luptei neîncetate dintre cultul particular, înlesnit de pornirile individualiste ale unora, și cultul public al obștii, privegheat de autoritatea bisericească: paraclisele au făcut uneori serioasă concurență bisericilor publice, slujitorii lor scoțându-se de sub autoritatea episcopilor și făcând înnoiri în cult, iar cei care le foloseau nu păzeau datoria mergerii la cultul public, alcătuind mici ecclesiole cu porniri separatiste; totodată era primejduită unitatea cultului, atât de trebuitoare în vremea în care numeroase erezii își făceau cale prin mijlocirea formelor de cult. Fericitul Augustin îngrădește folosirea lor numai la rugăciuni și psalmi; sinodul de la Orléans din 511 le pune sub cârmuirea episcopilor eparhioți; cel de la Vaison din 529 oprește, prin canonul 2, Botezul, Spovedania și predica în capele, îngăduind Liturghia numai în zilele de lucru, ca duminica toți să fie la biserica parohială; iar cel de la Orléans din 541 pune slujitorii capelelor sub control aspru canonic, financiar și liturgic. Cu vremea, atât în Răsărit, de la Leon Înțeleptul, cât și în Apus, s-a dat dreptul săvârșirii tuturor slujbelor în paraclise, cu condiția zidirii lor cu încuviințarea episcopului, a păzirii stilului tradițional și a sfințirii după toată rânduiala, cu sfinte moaște sub altar și antimis pe Sfânta Masă."
+       ],
+       [
+        "Care sunt categoriile de paraclise?",
+        "Întâi cele împărătești: Sfântul Constantin cel Mare avea în palatul de la Bizanț un paraclis strălucit împodobit și o capelă mobilă în formă de cort pentru campanii, iar despre Teodosie cel Mic se spunea că palatul său semăna cu o mănăstire; paraclisele palatului au avut mare însemnătate, fiindcă fastul ceremoniilor de acolo a fost copiat în rânduiala slujbelor, în decorul bisericilor și în costumul liturgic al arhiereilor. Apoi cele boierești: Paul de Alep constată în secolul al XVII-lea că mai toate curțile boierești aveau câte un paraclis frumos împodobit, cu preoți anume rânduiți; ele se puteau vinde și cumpăra ca orice proprietate, iar cele mai multe au ajuns biserici parohiale, ca „Sfântul Gheorghe” din Mogoșoaia, Doicești, Arbore, Golești, Teiul-Doamnei și biserica de la Ipotești a tatălui lui Eminescu. Apoi cele chiriarhale, din locuințele episcopale, pentru pravila călugărească zilnică, ca paraclisul Palatului Patriarhal din București, ctitoria Mitropoliților Teodosie și Daniil. Apoi cele mănăstirești, zidite printre chilii, trapeză și stăreție, pentru slujbele de iarnă, numite în Moldova sihăstrii. Apoi cele din cimitire, pentru depunerea și prohodirea morților, prelungire a bazilicilor cimiteriale antice. Și, ca o categorie aparte, cele din instituțiile publice laice, școli, spitale, cazărmi, închisori, dintre care cele mai însemnate erau cele din vechile spitale, ca Biserica Colțea din București."
+       ],
+       [
+        "Cum stau astăzi paraclisele?",
+        "Ca și baptisteriile și martiriile de odinioară, ele aparțin mai mult trecutului, deși s-au păstrat mult mai mult decât acelea, iar lucrarea lor de altădată o împlinesc azi cu prisosință bisericile de enorie, mult mai numeroase, mai la îndemâna oricui și mai puțin aglomerate decât în trecutul îndepărtat. Tradiția străveche din care își trag obârșia, aceea a altarelor casnice din antichitatea greco-romană, menite să împlinească trebuințele cultului particular și familial, se păstrează însă și astăzi sub forma icoanelor care sunt în orice casă de creștin, în fața cărora se face rugăciunea particulară zilnică și care, mai ales în Ortodoxia rusească, sunt atât de multe și de cinstite, alcătuind acele colțuri ale icoanelor, nelipsite din nicio casă de credincios și fiind adevărate altare ale cultului particular și familial."
+       ],
+       [
+        "Cum sunt clopotnițele în Apus și în Răsărit?",
+        "Introducerea clopotelor în cult a cerut zidirea de încăperi anume, numite clopotnițe sau campanarii. Când erau clădiri despărțite de biserică, dar totdeauna în apropierea ei, aveau de obicei forma de turnuri circulare sau poligonale, din zid ori din lemn, înalte, cu mai multe etaje, clopotele fiind în cel mai de sus, pentru ca sunetul să se audă departe; de aceea camera lor are forma de foișor deschis din toate părțile. Cele mai vechi apar în Apus, unde clopotele au fost cunoscute mai întâi: lângă bazilica Sfântului Martin de Tours, zidită la 470, și la „San Apollinare” Nuovo și in Classe din Ravenna; Papa Ștefan al II-lea a zidit lângă „Santa Maria” din Roma o clopotniță cu trei clopote. Mai târziu, la bisericile romanice și gotice, clopotnițele nu mai sunt despărțite, ci așezate într-unul din turnurile de la fațadă ori în cel de la mijloc; vestită e campanila domului din Florența, cu sculpturile lui Donatello. În Răsărit, unde clopotele au fost introduse abia în secolul al IX-lea, ele se așază când în turnul-clopotniță de deasupra pronaosului sau a pridvorului, când în clopotnițe despărțite, de obicei la intrarea în curtea bisericii; cele mai vechi despărțite apar pe la începutul mileniului al doilea, cu o bază pătrată peste care se ridică turnul propriu-zis. La noi se păstrează cele ale bisericilor moldovene ale lui Ștefan cel Mare, de la Bistrița și de la „Sfântul Ioan” din Piatra Neamț, și cele muntene de la Snagov, Tutova, Brebu, Plumbuita și Hurezi. Cele rusești, ca „Ivan cel Mare” din Kremlin, înalt de 90 de metri și cu 35 de clopote, sunt turnuri masive cu mai multe etaje care se îngustează spre vârf, încoronate de un tambur conic ori de o calotă în formă de bulb de ceapă, cu o cruce în vârf."
+       ]
+      ],
+      "test": [
+       [
+        "Numele „paraclis” vine de la:",
+        [
+         "cappa, mantaua Sfântului Martin",
+         "para-ekklesia, lângă biserică sau în loc de biserică",
+         "oratorium, casă de rugăciune"
+        ],
+        1
+       ],
+       [
+        "Începutul paracliselor trebuie căutat în:",
+        [
+         "baptisterii",
+         "altarele private greco-romane, sacella",
+         "martirii"
+        ],
+        1
+       ],
+       [
+        "Sinodul de la Vaison, 529, îngăduie în capele Liturghia:",
+        [
+         "în zilele de sărbătoare",
+         "numai în zilele de lucru",
+         "deloc"
+        ],
+        1
+       ],
+       [
+        "Paul de Alep constată, în secolul al XVII-lea, că la noi:",
+        [
+         "nu existau paraclise",
+         "mai toate curțile boierești aveau câte un paraclis",
+         "paraclisele erau doar în mănăstiri"
+        ],
+        1
+       ],
+       [
+        "Clopotele au fost introduse în Răsărit:",
+        [
+         "în secolul al V-lea",
+         "abia în secolul al IX-lea",
+         "odată cu Sfântul Constantin"
+        ],
+        1
+       ],
+       [
+        "Clopotnița „Ivan cel Mare” din Kremlin are:",
+        [
+         "90 de metri și 35 de clopote",
+         "50 de metri și 12 clopote",
+         "trei clopote"
+        ],
+        0
        ]
       ]
      }
