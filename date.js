@@ -13848,6 +13848,467 @@ window.PLATFORMA = {
         1
        ]
       ]
+     },
+     {
+      "titlu": "48. Non-teismul budist. Problema lui Dumnezeu",
+      "intro": "Buddha a trăit într-o vreme în care brahmanii vorbeau despre un Creator atotputernic, Părintele tuturor celor născute. El a luat atitudine critică față de această idee, iar tăcerea lui asupra problemelor metafizice a rămas trăsătura budismului până astăzi. Modulul adună ce spune manualul despre această chestiune, cea mai însemnată pentru un teolog.",
+      "retine": "Budiștii șovăie să dea un nume Realității absolute, transcendente, deși viața lor religioasă e străbătută de o credință cu caracter transcendent. Această șovăire duhovnicească e caracteristică pentru întreg budismul în ansamblul său: își are începutul în tăcerea lui Buddha privitoare la „problemele metafizice”, vine dinspre budismul primordial și s-a păstrat pe tot parcursul istoriei milenare a budismului.",
+      "ob": [
+       "să arăți ce idee despre Creator era în vremea lui Buddha și cum a răspuns el",
+       "să explici cum lămurește Buddha de unde vine ideea de Creator",
+       "să dai răspunsurile felurite ale budiștilor la întrebarea despre Dumnezeu",
+       "să arăți cum judecă budologii dacă budismul e ateu"
+      ],
+      "puncte": [
+       "Contextul în care trebuie așezată chestiunea: cel religios din vremea în care a trăit Buddha; în acea vreme erau multe curente de gândire cu caracter teist.",
+       "Ce credeau, de pildă, unii brahmani: într-un creator al lumii, numit Prajapati: „Maha-Brahma, Biruitorul, Stăpânul suprem, Atotputernicul, Stăpânul lumii, Creatorul, Făcătorul, Artizanul destinului, Părintele tuturor celor născute și al tuturor celor ce se vor naște.”",
+       "Ce a făcut Buddha: în multe din predicile sale a luat o atitudine critică față de ideea existenței unui Creator atotputernic.",
+       "Ce susține totuși: că acest „Creator” nu e întotdeauna ceva curat închipuit, ci mai degrabă o idee falsă, conturată de diferiți înțelepți la capătul unor experiențe greșit înțelese.",
+       "Pilda pe care o dă: un ascet care a lucrat multă vreme virtuțile și exercițiile mentale poate să se nască în forma unui Brahma, iar acest Brahma, după ce a trăit ani îndelungați de strălucire și putere, ajunge la încheierea că existența sa e veșnică, că el e atotputernic și că el e creatorul tuturor ființelor vii.",
+       "Cum se adaugă al doilea: în acest timp, un alt ascet, care și-a cultivat cu stăruință facultățile extrasenzoriale, văzând cu ajutorul puterii sale vizionare lunga viață a acestui Brahma, încheie că el e veșnic, nemuritor și atotputernic și că e autorul a tot ce există.",
+       "Ce neagă budismul: că un asemenea Brahma ar putea fi hotărât ca Absolut, că ar putea fi „Creatorul” atotputernic, atoateștiutor, veșnic, pentru că aceste însușiri nu au nicio însemnătate precisă în plan doctrinar.",
+       "Ce rămân aceste epitete pentru Buddha: simple epitete; ele nu au decât un sens relativ și niciodată un sens absolut.",
+       "Cum a rămas chestiunea pentru budiști: în ciuda celor însemnate de Buddha, problema legată de existența lui Dumnezeu rămâne pentru budiști o problemă foarte încurcată și îndelung dezbătută.",
+       "Pilda cea mai limpede: când budiștii din Indonezia, cu mai mulți ani în urmă, au fost siliți să se rostească asupra acestei chestiuni, întrucât Constituția țării cerea credința obligatorie în Dumnezeu, ei au dat răspunsuri felurite.",
+       "Întâiul răspuns: unii au spus că, pentru ei, „Dumnezeu” e Nirvana, Cel cu totul altfel, Transcendentul.",
+       "Al doilea: alții spuneau că „Dumnezeu” nu poate fi decât Adibuddha, acel Buddha primordial, din care au apărut ceilalți Buddha.",
+       "Al treilea: alții l-au identificat pe „Dumnezeu” cu Sunyata, „vacuumul” absolut, așa cum făcuse și mistica medievală islamică din Java, care i-a dat lui Allah denumirea budistă de Kesunyataan.",
+       "Al patrulea: în fine, alții l-au identificat pe „Dumnezeu” cu dharma.",
+       "Ce e în realitate dharma: ea desemnează principiul suprem al ordinii cosmice, adică regularitatea întregului proces cosmic; e învățătura lui Buddha, potrivită acestei legi cosmice, dar și fiecare element al existenței, care, împreunat cu celelalte, alcătuiește laolaltă cosmosul în întregul său.",
+       "Întrebarea pe care o pune cunoscutul budolog de neam german Edward Conze, într-una din lucrările sale renumite: „Este budismul ateist?”",
+       "Cum deosebește el: distinge trei înțelesuri ale noțiunii de Dumnezeu. Spune că în budism nu există un Dumnezeu personal, care a creat lumea.",
+       "Ce spune însă despre al doilea înțeles, care-L gândește pe Dumnezeu ca o divinitate ce nu poate fi înțeleasă nici ca impersonală, nici ca suprapersonală: „Dacă comparăm însușirile divinității, așa cum le înțelege tradiția mistică creștină, cu acelea ale Nirvanei, găsim în fond cu greutate vreo deosebire.”",
+       "Ce spune Christmas Humphreys, deosebind cele două puncte de vedere, teist și ateu: socotește limpede budismul ca având un caracter ateu, după care însă adaugă: „Doctrina budistă despre Dumnezeu, în sensul unei Realități ultime, nu e nici agnostică, așa cum se pretinde uneori, nici vagă, ci clară și logică. Indiferent de însemnătatea care se dă acestei Realități, ea depășește puterea de concepere a intelectului finit.”",
+       "Cum se poartă budiștii cu noțiunea de Dumnezeu: nu arareori arată o atitudine de rezervă sau chiar de respingere față de ea.",
+       "Ce se vede însă în viața lor: deși viața lor religioasă e străbătută de o credință cu caracter transcendent, ei șovăie să dea un nume Realității absolute, transcendente.",
+       "Ce e această șovăire: una de ordin duhovnicesc, caracteristică pentru întreg budismul în ansamblul său.",
+       "De unde își are începutul: din tăcerea lui Buddha privitoare la „problemele metafizice”; vine dinspre budismul primordial și s-a păstrat pe parcursul întregii istorii milenare a budismului."
+      ],
+      "extra": [
+       "Sursa: Nicolae Achimescu, India. Religie și filosofie, capitolul V, secțiunea 5.1, Non-teismul hinayanist, paginile 311–313.",
+       "Acesta e modulul în care se hotărăște tot. Nu te lăsa înșelat de apropierea pe care o face Conze între Nirvana și apofatismul mistic creștin, fiindcă e o apropiere numai de vocabular. Părinții tac despre Dumnezeu pentru că Îl cunosc ca Persoană și știu că ființa Lui covârșește cuvântul, iar tăcerea lor vine după mărturisirea Treimii și după Întrupare: Dionisie Areopagitul tace despre Cel pe Care Îl numește Treime mai înainte de a tăcea. Buddha tace pentru că socotește întrebarea fără folos, iar tăcerea lui nu e vârful unei cunoașteri, ci ocolirea ei. Același cuvânt, două lucruri cu totul deosebite.",
+       "Pune bine la minte argumentul lui Buddha împotriva Creatorului, fiindcă e un argument genetic, nu unul propriu-zis: el nu arată că nu există un Creator, ci explică de unde ar fi putut răsări ideea, din două experiențe extatice prost citite. Răspunsul teologic e simplu: o explicație a felului cum cineva ar putea crede ceva nu spune nimic despre adevărul lucrului crezut. Iar mai departe, dacă însușirile de atotputernic, atoateștiutor și veșnic „nu au nicio însemnătate precisă în plan doctrinar”, aceasta e o afirmație despre limitele doctrinei budiste, nu despre Dumnezeu.",
+       "Episodul indonezian e cel mai elocvent din tot capitolul și se cere ținut minte: patru răspunsuri deosebite la aceeași întrebare, Nirvana, Adibuddha, Sunyata, dharma, adică Transcendentul, o persoană, golul absolut și o lege impersonală. Un sistem în care numele lui Dumnezeu poate fi deopotrivă o Persoană și vacuumul absolut arată limpede că nu are un răspuns, ci un loc gol unde ar trebui să fie răspunsul. Aici e deosebirea cu creștinismul, unde Dumnezeu nu e o concluzie la care ajungem, ci Cineva Care S-a făcut cunoscut."
+      ],
+      "termeni": [
+       [
+        "Prajapati",
+        "Creatorul lumii în care credeau unii brahmani din vremea lui Buddha."
+       ],
+       [
+        "Adibuddha",
+        "Buddha primordial, din care au apărut ceilalți Buddha."
+       ],
+       [
+        "Sunyata",
+        "„Vacuumul” absolut; în Java, Kesunyataan, nume dat lui Allah."
+       ],
+       [
+        "dharma",
+        "Principiul suprem al ordinii cosmice; și învățătura lui Buddha; și fiecare element al existenței."
+       ],
+       [
+        "Edward Conze",
+        "Budologul german care întreabă dacă budismul e ateist și deosebește trei înțelesuri ale noțiunii de Dumnezeu."
+       ],
+       [
+        "Christmas Humphreys",
+        "Socotește budismul ateu, dar spune că doctrina lui despre Realitatea ultimă e clară și logică."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Cum a răspuns Buddha ideii de Creator atotputernic?",
+        "Chestiunea trebuie așezată în contextul religios al vremii lui, în care erau multe curente de gândire cu caracter teist: unii brahmani credeau într-un creator al lumii numit Prajapati, Maha-Brahma, Biruitorul, Stăpânul suprem, Atotputernicul, Creatorul, Făcătorul, Artizanul destinului, Părintele tuturor celor născute. În multe din predicile sale Buddha a luat o atitudine critică față de ideea existenței unui Creator atotputernic. Budismul neagă că un asemenea Brahma ar putea fi hotărât ca Absolut ori ca Creator atotputernic, atoateștiutor și veșnic, pentru că aceste însușiri nu au nicio însemnătate precisă în plan doctrinar; pentru Buddha, aceste epitete rămân simple epitete, având doar un sens relativ și niciodată unul absolut."
+       ],
+       [
+        "Cum lămurește Buddha de unde vine ideea de Creator?",
+        "Susține că acest Creator nu e întotdeauna ceva curat închipuit, ci mai degrabă o idee falsă, conturată de diferiți înțelepți la capătul unor experiențe greșit înțelese. Dă pilda unui ascet care, lucrând multă vreme virtuțile și exercițiile mentale, se poate naște în forma unui Brahma; acest Brahma, după ani îndelungați de strălucire și putere, ajunge la încheierea că existența sa e veșnică, că el e atotputernic și creatorul tuturor ființelor vii. În acest timp un alt ascet, care și-a cultivat cu stăruință facultățile extrasenzoriale, văzând cu puterea sa vizionară lunga viață a acestui Brahma, încheie că el e veșnic, nemuritor, atotputernic și autorul a tot ce există."
+       ],
+       [
+        "Ce răspunsuri au dat budiștii din Indonezia la întrebarea despre Dumnezeu?",
+        "Problema existenței lui Dumnezeu rămâne pentru budiști foarte încurcată și îndelung dezbătută, iar când budiștii din Indonezia, cu mai mulți ani în urmă, au fost siliți să se rostească, întrucât Constituția țării cerea credința obligatorie în Dumnezeu, au dat răspunsuri felurite. Unii au spus că pentru ei Dumnezeu e Nirvana, Cel cu totul altfel, Transcendentul. Alții, că nu poate fi decât Adibuddha, acel Buddha primordial din care au apărut ceilalți Buddha. Alții l-au identificat cu Sunyata, vacuumul absolut, așa cum făcuse mistica medievală islamică din Java, care i-a dat lui Allah denumirea budistă de Kesunyataan. În fine, alții l-au identificat cu dharma, care în realitate desemnează principiul suprem al ordinii cosmice, adică regularitatea întregului proces cosmic, dar și învățătura lui Buddha, și fiecare element al existenței, care împreunat cu celelalte alcătuiește cosmosul."
+       ],
+       [
+        "Cum judecă budologii dacă budismul e ateist?",
+        "Edward Conze, budolog de neam german, pune întrebarea „Este budismul ateist?” și deosebește trei înțelesuri ale noțiunii de Dumnezeu: spune că în budism nu există un Dumnezeu personal care a creat lumea, dar pentru al doilea înțeles, care-L gândește ca o divinitate ce nu poate fi înțeleasă nici ca impersonală, nici ca suprapersonală, spune că dacă punem față în față însușirile divinității, așa cum le înțelege tradiția mistică creștină, cu acelea ale Nirvanei, găsim în fond cu greutate vreo deosebire. Christmas Humphreys, deosebind punctul de vedere teist de cel ateu, socotește limpede budismul ca ateu, dar adaugă că doctrina budistă despre Dumnezeu, în sensul unei Realități ultime, nu e nici agnostică, nici vagă, ci clară și logică, iar oricare ar fi însemnătatea dată acestei Realități, ea depășește puterea de concepere a intelectului finit."
+       ],
+       [
+        "De unde vine șovăirea budiștilor de a numi Realitatea absolută?",
+        "Nu arareori budiștii arată o atitudine de rezervă sau chiar de respingere față de noțiunea de Dumnezeu, iar deși viața lor religioasă e străbătută de o credință cu caracter transcendent, ei șovăie să dea un nume Realității absolute, transcendente. Această șovăire e de ordin duhovnicesc și e caracteristică pentru întreg budismul în ansamblul său: își are începutul în tăcerea lui Buddha privitoare la problemele metafizice, vine dinspre budismul primordial și s-a păstrat pe tot parcursul istoriei milenare a budismului."
+       ]
+      ],
+      "test": [
+       [
+        "Creatorul în care credeau unii brahmani din vremea lui Buddha se numea:",
+        [
+         "Adibuddha",
+         "Prajapati",
+         "Sunyata"
+        ],
+        1
+       ],
+       [
+        "Pentru Buddha, epitetele „atotputernic” și „veșnic”:",
+        [
+         "se potrivesc lui Brahma",
+         "rămân simple epitete, cu sens doar relativ",
+         "sunt numele dharmei"
+        ],
+        1
+       ],
+       [
+        "Budiștii din Indonezia au identificat pe „Dumnezeu” cu:",
+        [
+         "un singur răspuns, Nirvana",
+         "răspunsuri felurite: Nirvana, Adibuddha, Sunyata, dharma",
+         "Prajapati"
+        ],
+        1
+       ],
+       [
+        "Edward Conze spune că în budism:",
+        [
+         "există un Dumnezeu personal creator",
+         "nu există un Dumnezeu personal care a creat lumea",
+         "Dumnezeu e dharma"
+        ],
+        1
+       ],
+       [
+        "Șovăirea budiștilor de a numi Realitatea absolută își are începutul în:",
+        [
+         "conciliul de la Vaisali",
+         "tăcerea lui Buddha asupra problemelor metafizice",
+         "influența islamului"
+        ],
+        1
+       ],
+       [
+        "Dharma desemnează, în realitate:",
+        [
+         "pe Buddha primordial",
+         "principiul suprem al ordinii cosmice",
+         "vacuumul absolut"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "49. Cosmologia budistă",
+      "intro": "Întrebat dacă universul e veșnic și dacă are vreo margine, Buddha a răspuns că asemenea păreri sunt un hățiș, un deșert și un circ de păreri, care nu duc la liniște și nici la înțelepciunea desăvârșită. Totuși budismul are o cosmologie întreagă, moștenită din hinduism, cu munte central, ceruri și iaduri, iar locul zeilor hinduși în ea spune mai mult decât orice argument.",
+      "retine": "Budiștii nu recunosc niciun zeu atotputernic care s-ar afla în ipostaza de Creator și stăpân al lumii. În concepția budistă, toți zeii sunt supuși ordinii cosmice, ca toate celelalte fenomene cosmice; ei se bucură de un statut divin datorită faptelor lor meritorii din existențele anterioare, iar în cosmologia budistă se găsesc în regiunea cea mai de jos și în sferele de dedesubt ale celei de-a doua regiuni.",
+      "ob": [
+       "să arăți de ce Buddha nu s-a îndeletnicit cu începutul și sfârșitul lumii, cu cele două pilde",
+       "să descrii alcătuirea unui sistem planetar budist",
+       "să dai cele trei regnuri și legătura lor cu meditația",
+       "să arăți ce loc au zeii hinduși în cosmologia budistă și ce urmează din asta"
+      ],
+      "puncte": [
+       "Cum s-a purtat Buddha cu întrebarea: n-a arătat nicio îndeletnicire legată de începutul, existența și sfârșitul lumii, socotind că toate acestea nu prezintă niciun interes pentru eliberarea individului.",
+       "Era conștient că pot fi puse ca probleme, dar, în concepția sa, cel care stăruie să dobândească răspunsuri în această privință își pierde vremea.",
+       "Pilda cu care răspunde: asemenea celui care, rănit de o săgeată otrăvită, ar căuta să afle știri despre săgeată și despre cel care l-a rănit, fără a lăsa pe nimeni să intervină ca să scoată săgeata și să vindece rana.",
+       "Cum a răspuns brahmanului Vacchagottha, care l-a cercetat ca să-l întrebe dacă universul e veșnic și dacă are vreo margine: nu i-a vorbit despre nefolosința acestor întrebări, cum făcuse în alte dăți, ci a lămurit de ce nu împărtășește niciuna din părerile care se purtau pe această temă.",
+       "Cuvântul lui: „O, Vaccha, a avea o părere potrivit căreia universul e veșnic sau una cum că universul nu e veșnic înseamnă să alergi la păreri speculative; ele sunt un hățiș de păreri, un deșert de păreri, un circ de păreri, o zarvă de păreri, un lanț de păreri, care sunt însoțite de tristețe, de mâhnire, de necazuri, de durere, dar care nu duc nici la dezgust, nici la detașare, nici la stingere, nici la liniște, nici la cunoaștere, nici la înțelepciunea desăvârșită, nici la Nirvana.”",
+       "Cum e lumea, totuși, după cosmologia budistă: nu un singur sistem organizat, ci alcătuită din nenumărate unități, loka-dhatu, care corespund fiecare unui sistem solar deosebit.",
+       "Cum sunt acestea: toate aceste sisteme solare au calități și mărimi deosebite; unele sunt mai mici, altele de mărime mijlocie, iar altele foarte mari. Există astfel mii de sisteme planetare.",
+       "Cu ce se aseamănă această cosmologie: ne amintește în multe privințe de cea hinduistă. Fiecare din sistemele planetare care alcătuiesc universul e întocmit după același principiu.",
+       "Punctul central al pământului: muntele Meru. În jurul lui Meru, înconjurate de mare, se află șapte lanțuri muntoase.",
+       "Ce e dincolo: în mare, în spatele celui de-al șaptelea lanț muntos, se află cele patru mari continente, dintre care e amintit numele celui din partea de la amiază, Jambudipa, în sanscrită Jambudvipa. Acest continent e locuit de oameni.",
+       "Deasupra pământului: cele șase ceruri ale zeilor. În cel mai de jos locuiesc cei patru ocrotitori ai lumilor. Următorul e „cerul celor treizeci și trei”, unde locuiesc treizeci și trei de zei împreună cu Sakka, în sanscrită Sakra, adică Indra, care e conducătorul.",
+       "Al patrulea cer, Tusita: aici poposește Buddha înainte de a se reîncarna pe pământ.",
+       "Al șaselea cer: aici se află despotul Mara.",
+       "Deasupra acestor ceruri: încă un strat de sus, al așa-numitelor lumi ale lui Brahma.",
+       "Sub pământ: cele opt iaduri, cel mai renumit fiind al optulea, numit Avici.",
+       "Cum se mai împarte fiecare sistem planetar: în trei subunități sau regnuri.",
+       "Întâia regiune: aici locuiesc ființele supuse plăcerilor, kama, adică oamenii și animalele, ca și zeii celor șase ceruri divine.",
+       "A doua regiune, cea „materială”, rupa: e împărțită în mai multe sfere, unde locuiesc zeii eliberați de plăceri. În sfera cea mai de jos a acestei regiuni se află zeul Brahma împreună cu suita sa.",
+       "Regiunea cea mai de sus, cea „imaterială”, arupa: stă din patru sfere și e locul de ședere al ființelor divine duhovnicești, nemateriale.",
+       "Cum se ajunge la regiunile de sus: doar prin exerciții și meditații. De fapt, sferele regiunii materiale și imateriale corespund diferitelor stadii sau trepte ale meditației.",
+       "Ce se vede limpede de aici: că budiștii recunosc existența marilor zei hinduși, întrucât le dau un anumit loc în propria lor mitologie.",
+       "Dar cât îi prețuiesc: nu le dau considerația pe care le-o dau hinduiștii, și faptul acesta iese la iveală din așezarea lor în cosmologia budistă. Zeii hinduși se găsesc în regiunea cea mai de jos și în sferele de dedesubt ale celei de-a doua regiuni.",
+       "Ce nu recunosc budiștii: niciun zeu atotputernic care s-ar afla în ipostaza de Creator și stăpân al lumii. În concepția budistă, toți zeii sunt supuși ordinii cosmice, ca toate celelalte fenomene cosmice; ei se bucură de un statut divin datorită faptelor lor meritorii din existențele anterioare.",
+       "Ființele de sus care se bucură de o luare-aminte deosebită din partea budiștilor: acei Buddhași, adică cei ce au dobândit deja iluminarea.",
+       "Când apar: pe parcursul unei ere cosmice există perioade fericite în care apar asemenea Buddhași. Numărul lor se schimbă, dar niciodată nu pot apărea în același timp mai mulți Buddhași.",
+       "Ce consemnează izvoarele: mai mulți predecesori ai lui Buddha istoric, cu numele lor.",
+       "Cine va fi viitorul Buddha: se numește Metteyya, în sanscrită Maitreya, și trăiește acum ca bodhisattva printre zeii din cerul Tusita.",
+       "De ce stă în acel cer: viața în el e foarte scurtă față de aceea din regiunile de sus; tocmai de aceea, înainte de venirea sa pe pământ, un viitor Buddha locuiește în acest cer de jos, ca lumea să nu fie nevoită să aștepte prea mult după venirea sa.",
+       "De la ce premisă pornește cosmologia budistă, ca și cea hindusă: de la existența unui mers ciclic al istoriei lumii, a unor perioade de apariție a lumii, a unor evoluții și catastrofe cosmice limpede hotărâte și repetabile, după care urmează o nouă apariție a lumii sau renaștere cosmică.",
+       "Cu ce e asemenea, la scară mică: în principiu, la nivel cosmic, e vorba de același lucru cu ceea ce cunoaștem legat de șirul apariției, existenței și dispariției factorilor de sine ai existenței în spații de vreme de neînchipuit de scurte, și cu ceea ce vedem în cazul șirului nașterii, vieții și morții unei ființe din lumea noastră."
+      ],
+      "extra": [
+       "Sursa: Nicolae Achimescu, India. Religie și filosofie, capitolul V, secțiunea 5.2, Cosmologia, paginile 314–316.",
+       "Răspunsul cu săgeata otrăvită e cel mai des citat argument budist și merită un răspuns limpede. El are putere într-o urgență: cine sângerează nu face cercetări. Dar întrebarea despre începutul lumii nu e o întrebare de urgență, ci tocmai întrebarea care hotărăște ce e rana și dacă există cineva care s-o vindece. Dacă lumea e făcută de Cineva, atunci rana nu e structurală, iar leacul nu e desprinderea, ci împăcarea cu Făcătorul. Buddha scoate din discuție exact întrebarea care hotărăște dacă răspunsul lui e cel bun.",
+       "Așezarea zeilor în această cosmologie e lucrul cel mai de folos de ținut minte, fiindcă arată limpede strategia budismului față de religia dinainte: nu îi neagă zeii, îi primește, dar îi mută la etajul de jos, supuși legii și ajunși zei prin faptele bune din viețile trecute. E o înghițire politicoasă, nu o respingere. Creștinismul nu a procedat așa cu zeii păgâni, pentru că nu putea: Dumnezeu nu e cel mai mare dintre cei de același fel, ci Cel ce este, iar ceilalți nu sunt deloc.",
+       "Pentru examen reține schema: nenumărate loka-dhatu, fiecare cu muntele Meru la mijloc, șapte lanțuri muntoase, cele patru continente, Jambudipa locuit de oameni; deasupra șase ceruri, cu Tusita al patrulea, de unde coboară Buddha și unde stă acum Maitreya, și Mara în al șaselea; mai sus lumile lui Brahma; dedesubt opt iaduri, cel mai greu Avici. Apoi cele trei regnuri: kama al plăcerilor, rupa cel material, arupa cel nematerial, iar sferele celor două de sus corespund treptelor meditației."
+      ],
+      "termeni": [
+       [
+        "loka-dhatu",
+        "Unitățile lumii, fiecare un sistem solar deosebit; sunt mii."
+       ],
+       [
+        "Meru",
+        "Muntele din punctul central al pământului."
+       ],
+       [
+        "Jambudipa",
+        "Continentul de la amiază, locuit de oameni."
+       ],
+       [
+        "Tusita",
+        "Al patrulea cer, unde poposește un Buddha înainte de a coborî."
+       ],
+       [
+        "Mara",
+        "Despotul din al șaselea cer."
+       ],
+       [
+        "Avici",
+        "Cel mai renumit dintre cele opt iaduri de sub pământ."
+       ],
+       [
+        "kama, rupa, arupa",
+        "Cele trei regnuri: al plăcerilor, cel material, cel nematerial."
+       ],
+       [
+        "Metteyya (Maitreya)",
+        "Viitorul Buddha, acum bodhisattva în cerul Tusita."
+       ]
+      ],
+      "intrebari": [
+       [
+        "De ce nu s-a îndeletnicit Buddha cu începutul și sfârșitul lumii?",
+        "N-a arătat nicio îndeletnicire legată de începutul, existența și sfârșitul lumii, socotind că acestea nu prezintă niciun interes pentru eliberarea individului; era conștient că pot fi puse ca probleme, dar cel care stăruie să afle răspunsuri își pierde vremea, asemenea celui rănit de o săgeată otrăvită care ar căuta știri despre săgeată și despre cel care l-a rănit, fără a lăsa pe nimeni să scoată săgeata și să vindece rana. Brahmanului Vacchagottha, care l-a întrebat dacă universul e veșnic și dacă are margine, nu i-a vorbit de nefolosința întrebărilor, ci a lămurit de ce nu împărtășește niciuna din păreri: a avea o părere că universul e veșnic sau că nu e înseamnă să alergi la păreri speculative, care sunt un hățiș, un deșert, un circ, o zarvă, un lanț de păreri, însoțite de tristețe, mâhnire, necazuri și durere, dar care nu duc nici la detașare, nici la liniște, nici la cunoaștere, nici la înțelepciunea desăvârșită, nici la Nirvana."
+       ],
+       [
+        "Cum e alcătuit un sistem planetar budist?",
+        "Lumea nu e un singur sistem organizat, ci stă din nenumărate unități, loka-dhatu, fiecare corespunzând unui sistem solar deosebit, cu calități și mărimi felurite; sunt mii de sisteme planetare. Cosmologia aceasta amintește în multe privințe de cea hinduistă, și fiecare sistem e întocmit după același principiu: în punctul central al pământului e muntele Meru, în jurul lui, înconjurate de mare, șapte lanțuri muntoase, iar în mare, în spatele celui de-al șaptelea, cele patru mari continente, dintre care cel de la amiază, Jambudipa, e locuit de oameni. Deasupra pământului sunt cele șase ceruri ale zeilor: în cel mai de jos cei patru ocrotitori ai lumilor, apoi cerul celor treizeci și trei, cu Sakka adică Indra drept conducător, al patrulea Tusita, unde poposește Buddha înainte de a se reîncarna, iar în al șaselea despotul Mara. Deasupra lor, lumile lui Brahma; sub pământ, cele opt iaduri, cel mai renumit fiind Avici."
+       ],
+       [
+        "Care sunt cele trei regnuri și cum se leagă de meditație?",
+        "Fiecare sistem planetar se mai împarte în trei subunități sau regnuri. În întâia locuiesc ființele supuse plăcerilor, kama, adică oamenii, animalele și zeii celor șase ceruri divine. A doua, cea materială, rupa, e împărțită în mai multe sfere, unde locuiesc zeii eliberați de plăceri, iar în sfera cea mai de jos se află Brahma cu suita sa. Regiunea cea mai de sus, cea imaterială, arupa, stă din patru sfere și e locul de ședere al ființelor divine duhovnicești, nemateriale. Spre regiunile de sus se ajunge doar prin exerciții și meditații, iar de fapt sferele regiunii materiale și imateriale corespund diferitelor stadii sau trepte ale meditației."
+       ],
+       [
+        "Ce loc au zeii hinduși în cosmologia budistă?",
+        "Budiștii recunosc existența marilor zei hinduși, întrucât le dau un anumit loc în propria lor mitologie, dar nu le dau considerația pe care le-o dau hinduiștii, și aceasta iese la iveală tocmai din așezarea lor: zeii hinduși se găsesc în regiunea cea mai de jos și în sferele de dedesubt ale celei de-a doua regiuni. Budiștii nu recunosc niciun zeu atotputernic care s-ar afla în ipostaza de Creator și stăpân al lumii; în concepția budistă toți zeii sunt supuși ordinii cosmice, ca toate celelalte fenomene, și se bucură de statut divin datorită faptelor lor meritorii din existențele anterioare. Ființele de sus prețuite de budiști sunt Buddhașii, cei ce au dobândit iluminarea, care apar în perioadele fericite ale unei ere cosmice, niciodată mai mulți în același timp."
+       ],
+       [
+        "Ce se știe despre viitorul Buddha?",
+        "Izvoarele consemnează mai mulți predecesori ai lui Buddha istoric, cu numele lor, și e cunoscut și numele viitorului Buddha: se numește Metteyya, în sanscrită Maitreya, și trăiește acum ca bodhisattva printre zeii din cerul Tusita. Viața în acest cer e foarte scurtă față de aceea din regiunile de sus, și tocmai de aceea, înainte de venirea sa pe pământ, un viitor Buddha locuiește în acest cer de jos, ca lumea să nu fie nevoită să aștepte prea mult după venirea sa. Cosmologia budistă pornește, ca și cea hindusă, de la un mers ciclic al istoriei lumii, cu perioade de apariție, evoluții și catastrofe cosmice repetabile, urmate de o nouă renaștere cosmică — același lucru, la scară cosmică, cu șirul nașterii, vieții și morții unei ființe din lumea noastră."
+       ]
+      ],
+      "test": [
+       [
+        "Pilda cu săgeata otrăvită arată că:",
+        [
+         "lumea e veșnică",
+         "întrebările despre începutul lumii sunt o pierdere de vreme",
+         "Buddha nu știa răspunsul"
+        ],
+        1
+       ],
+       [
+        "În punctul central al pământului se află:",
+        [
+         "Jambudipa",
+         "muntele Meru",
+         "cerul Tusita"
+        ],
+        1
+       ],
+       [
+        "Viitorul Buddha se numește:",
+        [
+         "Sakka",
+         "Metteyya",
+         "Mara"
+        ],
+        1
+       ],
+       [
+        "Zeii hinduși sunt așezați, în cosmologia budistă:",
+        [
+         "mai sus decât Buddhașii",
+         "în regiunea cea mai de jos și în sferele de dedesubt",
+         "în afara sistemelor planetare"
+        ],
+        1
+       ],
+       [
+        "Cele trei regnuri sunt:",
+        [
+         "Meru, Jambudipa, Avici",
+         "kama, rupa, arupa",
+         "Tusita, Brahma, Mara"
+        ],
+        1
+       ],
+       [
+        "Un zeu atotputernic Creator și stăpân al lumii este:",
+        [
+         "Brahma",
+         "nerecunoscut de budiști",
+         "Indra"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "50. Legea karmică și reîncarnarea în budism",
+      "intro": "Fără suflet care să treacă dintr-un trup în altul, cum se mai poate vorbi de reîncarnare? Modulul arată soluția budistă, legătura dintre intenție și roadă, ce răspunde budismul celor care o înțeleg determinist, și pilda fulgerului care lovește copacul potrivit fără să aibă vreo conștiință.",
+      "retine": "Nu actul sau fapta în sine, ci atitudinea și dispoziția duhovnicească a săvârșitorului e hotărâtoare pentru reîncarnare: nu împlinirea faptei, ci intenția de a o săvârși întocmește forma de mai târziu de existență. Se poate ca cineva să fie împiedicat de împrejurări din afara lui să săvârșească o faptă, și totuși intenția de a o săvârși e de ajuns ca să producă efectul karmic potrivit.",
+      "ob": [
+       "să arăți cum erau părerile despre karma în India prebudistă și ce aduce nou budismul",
+       "să explici cum se face reîncarnarea fără suflet",
+       "să răspunzi la înțelegerea deterministă a legii karmice",
+       "să dai pilda oului de rândunică și pilda fulgerului"
+      ],
+      "puncte": [
+       "Cum stăteau lucrurile în India prebudistă: părerile despre efectele legii karmice erau destul de încurcate, iar concepțiile de atunci se amestecă cu învățăturile budiste de temei în această privință, fără să fie însă primite cu temei în ele.",
+       "Pildele de amestec: într-o istorioară despre un mirean numit Citta se subliniază că ceea ce hotărăște poziția oricărui individ în viața viitoare e dorința rostită de el pe patul de moarte, iar într-un alt text e vorba de ideea stăruitoare care l-a frământat pe cineva pe tot parcursul vieții sale.",
+       "Și mai departe: în alte texte, soarta de mai târziu a fiecăruia e pricinuită de un act răzleț săvârșit în timpul vieții, pe când în alte locuri se face trimitere la o anumită dispoziție mentală cu efect îndelungat.",
+       "Ce au în comun toate: doar atât, că în fiecare apare o pricină morală pentru starea în care se află individul, și anume propriile sale fapte de mai înainte.",
+       "Ce socotea lumea de obicei: că legătura dintre cele două vieți ar fi o entitate subțire, sufletul, care după moarte părăsește trupul și intră în altul.",
+       "Ce spune însă budismul: nu există suflet, ci doar pofta existentă la moartea unui trup face să apară noul complex de „agregate”, skandha, adică acea sinteză psiho-fizică, cu aptitudinile mentale și puterile sale.",
+       "Cu ce se leagă ciclul reîncarnărilor, ca în tot spațiul indian: cu legea karmică, adică cu efectul cauzal al faptelor, kamma-vipaka.",
+       "Ce e reîncarnarea în concepția budistă: o continuitate de acțiuni și de re-acțiuni, cu actele curat mentale inclusiv, întrucât acestea sunt cele care dau energie, fiind într-un fel merindea trebuitoare, pentru reîncarnările de mai târziu.",
+       "Ce urmează: fiecare se reîncarnează într-o stare care e rodul faptelor săvârșite în existențele anterioare.",
+       "Cum lucrează faptele una peste alta: toate actele noastre de acum, mentale sau fizice, tind să nască acte asemenea, într-un șir neîntrerupt. Cele bune au ca rod întărirea năzuinței omului de a face fapte bune, în vreme ce cele rele îi stârnesc pornirea de a face mai departe fapte rele.",
+       "Când rodesc: orice karma săvârșită cu intenție sau fără intenție va rodi mai curând sau mai târziu. Unele fapte își arată efectele în aceeași viață în care au fost săvârșite, altele în viața imediat următoare, iar altele în cadrul unor existențe mult mai depărtate.",
+       "Ce e orice individ în clipa de față: produsul unor pricini multe din existențele sale anterioare, și e strâns legat de celelalte pricini din lume, fiindcă, după învățătura budistă despre legea karmică, există o legătură desăvârșită între individ și univers.",
+       "Care e temeiul legii karmice în înțelesul budist: faptul că ea dă o pricină morală a lucrurilor.",
+       "Ce a lepădat Buddha și ce a pus în loc: a lepădat teoria existenței, în trupul omului, a unui suflet care să cunoască o viață despărțită și veșnică, statornicind în schimb o nouă identitate între indivizi, adică principiul dreptății lucrate și aplicate în relațiile omenești.",
+       "Cum a fost înțeleasă legea karmică uneori în lumea europeană: determinist, în sensul că ființei reîncarnate pe temeiul vechilor ei acte îi este predeterminat și felul de a gândi, deci nu mai are nicio libertate de voință și faptă.",
+       "De ce e greșită această înțelegere: multe din spusele lui Buddha arată că e greșită.",
+       "Ce hotărăsc, deci, faptele: faptele, sau mai precis intențiile, statornicesc sfera reîncarnării, mediul de viață, chipul fizic și aptitudinile mentale ale ființei care se va reîncarna, dar nu gândirea și lucrarea acesteia.",
+       "Ce libertate rămâne: în marginile caracterului său, fiecare are libertatea de a-și alege el însuși intențiile care statornicesc viitorul său karmic. Fiecare își stăpânește propriul viitor, chiar dacă spațiul de hotărâre, condiționat de sfera de existență în care trăiește, e mai larg sau mai strâmt.",
+       "De ce e trebuitoare această lămurire, din punct de vedere budist: fără ea, oamenii s-ar simți jertfe ale unui arbitrar îngrozitor.",
+       "Ce mai aduce: îi dă celui ce suferă un simțământ de mângâiere, întrucât atunci când suferă simte că are de ispășit o vină mai veche; iar pe cel fericit îl face să fie smerit, fiindcă știe că trebuie să facă mai departe binele, ca să merite acest bine.",
+       "Potrivnicia aparentă între trebuința faptelor bune și atârnarea de ciclul reîncarnărilor, pricinuită tocmai prin aceste fapte: ea e numai aparentă.",
+       "De ce: pentru că nu actul sau fapta în sine, ci atitudinea și dispoziția duhovnicească a săvârșitorului e hotărâtoare pentru reîncarnare; nu împlinirea faptei, ci intenția de a o săvârși întocmește forma de mai târziu de existență.",
+       "Pilda care o arată: se poate întâmpla ca cineva, printr-un șir de împrejurări din afara lui, să fie împiedicat în săvârșirea unei fapte; cu toate acestea, intenția de a o săvârși e de ajuns ca să producă efectul karmic potrivit.",
+       "Cine nu poate fi înlănțuit de faptele sale: cel ce caută desăvârșirea, dacă le săvârșește eliberat de dorință sau poftă, lobha sau raga, de ură, dosa, și de iluzie, moha.",
+       "Ce greutăți ocolește noțiunea de karma: unele dintre greutățile comune teoriilor asemănătoare despre soartă, providență și predestinare.",
+       "Ce cuprinde karma: două idei deosebite, fapta în sine și efectele ei în privința schimbării caracterului și a vieții celui ce a săvârșit-o. Budiștii spun că acest efect subiectiv se continuă după moarte, în viața de mai târziu.",
+       "Pilda oului de rândunică: „Din oul de rândunică nu poate ieși o ciocârlie, din pricina deosebirii de ereditate; nenumăratele înrâuriri care i-au atins pe strămoșii acelui ou și nenumăratele acțiuni împlinite sub acele înrâuriri sunt însă într-un fel tainic înmagazinate în ou și trebuie să-și nască propriul rod și nu un altul.”",
+       "Ce precizare se face: budiștii nu se referă la ereditate când folosesc cuvântul karma. Karma nu exprimă acele lucruri pe care omul le moștenește de la strămoșii săi, ci acele lucruri pe care le moștenește de la el însuși, din stările anterioare ale propriei existențe. Dar, cu această deosebire, doctrina budistă și teoria științifică a eredității par foarte asemănătoare.",
+       "Cum vede Irving Babbit karma: o așază în sfera inconștientului și o înțelege ca pe niște impresii, rod al vieților de acum și dinainte, „care rămân ascunse în ceea ce psihologul modern ar numi inconștient și care tind să dea o înclinare anume caracterului și atitudinii individului, atât acum, cât și în viitor”. Privită astfel, karma e un fel de soartă, dar o soartă al cărei autor e omul însuși și care nu poate în nicio clipă să-i ascundă cu totul libertatea morală.",
+       "Ce e limpede, oricum: că istoria unui individ nu începe cu nașterea, în înțelesul budist. El a trecut deja prin eoni nenumărați și nu se poate despărți de trecut, nici măcar o clipă.",
+       "Pilda fulgerului, pentru primirea noului germene: în cadrul lungului ciclu al reîncarnărilor, primirea noului germene în pântecele unei noi mame se face fără vreo conștiință și cu aceeași spontaneitate și năvală cu care fulgerul lovește, într-o noapte întunecoasă, într-un anume obiect umed potrivit. Fulgerul își găsește drumul fără să aibă vreo conștiință și trebuie să lovească exact în copacul în care lovește.",
+       "Cum se aplică: la fel, la moarte, când ne vom lepăda de trupul de acum și odată cu asta vom intra într-o „noapte” de adâncă neconștiență, având în vedere că deodată cu trupul piere și orice conștiință, vom fi duși spre un asemenea germene care ne potrivește cel mai bine.",
+       "Ce hotărăște, așadar, calitatea noii existențe: strict calitatea și felul instinctelor și înclinărilor omului. Dacă instinctele cuiva sunt animalice, ele vor fi împinse spre un germene animalic și se vor dezvolta acolo.",
+       "Alte pilde: dacă cineva are instinctul de luptă, ură și invidie, energia care se eliberează din el prin moarte se poate arăta apoi într-o stare de conștiință care corespunde celor din lumea Asura, a demonilor războinici. Dacă cineva s-a arătat zgârcit, nemulțumit și poftitor, se poate reîncarna ca un preta, ca un spirit mereu nemulțumit. Iar dacă cineva a arătat o conștiință binefăcătoare, prietenoasă, de mulțumire și înțelepciune, el poate primi o existență în așa-numita lume a zeilor.",
+       "Cum se închide: pentru om, concret, ciclul reîncarnărilor începe odată cu nașterea și se sfârșește odată cu moartea, pentru ca apoi să se facă din nou."
+      ],
+      "extra": [
+       "Sursa: Nicolae Achimescu, India. Religie și filosofie, capitolul V, secțiunea 5.3, Legea karmică și reîncarnarea, paginile 316–321.",
+       "Punctul cel mai folositor pentru teologie e ce rămâne după ce scoți sufletul. Budismul păstrează răsplata faptelor, dar scoate pe cel răsplătit: pofta rămasă la moartea unui trup face să apară un nou mănunchi de agregate, care nu e eu, dar culege ce am semănat eu. Obiecția e simplă și nu are răspuns în sistem: o dreptate în care cel pedepsit nu e cel ce a greșit nu e dreptate, ci numai o lege de legătură. Învierea morților e singurul fel în care faptele și făptuitorul rămân împreună.",
+       "Observă totuși cât de aproape e de Părinți mutarea greutății de la faptă la intenție. Manualul spune limpede că nu împlinirea faptei, ci intenția de a o săvârși întocmește forma de mai târziu, și că cel care caută desăvârșirea nu e înlănțuit de faptele sale dacă le face eliberat de poftă, ură și iluzie. Ai aici și gândul despre păcatul cu gândul, și nepătimirea, și cele trei patimi de temei, într-un vocabular aproape răsăritean. Deosebirea stă în ce urmează: la Părinți fapta curată se face din dragoste și e primită de Cineva, aici e doar o faptă care nu mai leagă.",
+       "Argumentul de mângâiere e cel mai des folosit în apologia karmei și trebuie știut și răspunsul. Manualul îl dă cinstit: fără explicația karmică oamenii s-ar simți jertfe ale unui arbitrar îngrozitor, iar cel ce suferă află mângâiere știind că are de ispășit o vină mai veche. Dar pe un copil bolnav acest gând îl condamnă pentru o faptă pe care nu o ține minte și pe care nu a săvârșit-o el, iar pe cel sănătos îl scutește de milă. Hristos răspunde la fel întrebării: nici el, nici părinții lui n-au păcătuit, ci ca să se arate lucrările lui Dumnezeu."
+      ],
+      "termeni": [
+       [
+        "kamma-vipaka",
+        "Efectul cauzal al faptelor; rodirea karmei."
+       ],
+       [
+        "skandha",
+        "„Agregatele”; sinteza psiho-fizică nouă, apărută din pofta celui mort."
+       ],
+       [
+        "lobha / raga, dosa, moha",
+        "Pofta, ura și iluzia, de care trebuie eliberată fapta."
+       ],
+       [
+        "Asura",
+        "Lumea demonilor războinici."
+       ],
+       [
+        "preta",
+        "Spirit mereu nemulțumit, în care se reîncarnează cel zgârcit și poftitor."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Cum erau părerile despre karma în India prebudistă?",
+        "Destul de încurcate, iar concepțiile de atunci se amestecă cu învățăturile budiste de temei fără să fie primite cu temei în ele. Într-o istorioară despre mireanul Citta se spune că poziția în viața viitoare e hotărâtă de dorința rostită pe patul de moarte, iar într-un alt text e vorba de ideea stăruitoare care a frământat pe cineva toată viața; în alte texte soarta viitoare e pricinuită de un act răzleț, pe când în alte locuri se vorbește de o dispoziție mentală cu efect îndelungat. Toate au în comun doar atât, că apare o pricină morală pentru starea individului, și anume faptele sale de mai înainte. Temeiul legii karmice, în înțelesul budist, e tocmai faptul că ea dă o pricină morală a lucrurilor: Buddha a lepădat teoria unui suflet cu viață despărțită și veșnică, statornicind în schimb principiul dreptății lucrate în relațiile omenești."
+       ],
+       [
+        "Cum se face reîncarnarea fără suflet?",
+        "Lumea socotea de obicei că legătura dintre cele două vieți ar fi o entitate subțire, sufletul, care după moarte părăsește trupul și intră în altul; în budism, dimpotrivă, nu există suflet, ci doar pofta existentă la moartea unui trup face să apară noul complex de agregate, skandha, adică acea sinteză psiho-fizică, cu aptitudinile mentale și puterile sale. Ciclul se leagă, ca în tot spațiul indian, cu legea karmică, adică efectul cauzal al faptelor, kamma-vipaka: reîncarnarea e o continuitate de acțiuni și re-acțiuni, inclusiv acte curat mentale, care dau energia trebuitoare pentru reîncarnările de mai târziu, și fiecare se reîncarnează într-o stare care e rodul faptelor din existențele anterioare. Primirea noului germene se face fără vreo conștiință, cu aceeași năvală cu care fulgerul lovește într-o noapte întunecoasă obiectul umed potrivit: fulgerul își găsește drumul fără conștiință și trebuie să lovească exact în copacul în care lovește."
+       ],
+       [
+        "Este legea karmică deterministă?",
+        "În lumea europeană a fost înțeleasă uneori astfel, în sensul că ființei reîncarnate pe temeiul vechilor ei acte i-ar fi predeterminat și felul de a gândi, deci nu mai are nicio libertate de voință și faptă; dar multe din spusele lui Buddha arată că această înțelegere e greșită. Faptele, sau mai precis intențiile, statornicesc sfera reîncarnării, mediul de viață, chipul fizic și aptitudinile mentale, dar nu gândirea și lucrarea ființei; în marginile caracterului său, fiecare are libertatea de a-și alege el însuși intențiile care statornicesc viitorul său karmic, și fiecare își stăpânește propriul viitor, chiar dacă spațiul de hotărâre, condiționat de sfera de existență în care trăiește, e mai larg sau mai strâmt. Fără această lămurire, din punct de vedere budist, oamenii s-ar simți jertfe ale unui arbitrar îngrozitor; pe lângă asta, ea îi dă celui ce suferă mângâierea că ispășește o vină mai veche, iar pe cel fericit îl face smerit, fiindcă trebuie să facă mai departe binele ca să-l merite."
+       ],
+       [
+        "Cum se împacă trebuința faptelor bune cu atârnarea de ciclul reîncarnărilor?",
+        "Potrivnicia e numai aparentă, pentru că nu actul sau fapta în sine, ci atitudinea și dispoziția duhovnicească a săvârșitorului e hotărâtoare pentru reîncarnare: nu împlinirea faptei, ci intenția de a o săvârși întocmește forma de mai târziu de existență. Se poate ca cineva, printr-un șir de împrejurări din afara lui, să fie împiedicat în săvârșirea unei fapte, și totuși intenția e de ajuns ca să producă efectul karmic potrivit. Iar cel ce caută desăvârșirea nu poate fi înlănțuit de propriile fapte, dacă le săvârșește eliberat de dorință sau poftă, lobha sau raga, de ură, dosa, și de iluzie, moha."
+       ],
+       [
+        "Ce arată pilda oului de rândunică?",
+        "Karma cuprinde două idei deosebite, fapta în sine și efectele ei în privința schimbării caracterului și a vieții săvârșitorului, iar budiștii spun că acest efect subiectiv se continuă după moarte. Pilda: din oul de rândunică nu poate ieși o ciocârlie, din pricina deosebirii de ereditate, fiindcă nenumăratele înrâuriri care i-au atins pe strămoșii acelui ou și acțiunile împlinite sub ele sunt într-un fel tainic înmagazinate în ou și trebuie să-și nască propriul rod și nu un altul. Se face însă precizarea că budiștii nu se referă la ereditate: karma nu exprimă ce moștenește omul de la strămoșii săi, ci ce moștenește de la el însuși, din stările anterioare ale propriei existențe; cu această deosebire, doctrina budistă și teoria științifică a eredității par foarte asemănătoare. Irving Babbit așază karma în sfera inconștientului, ca niște impresii care dau o înclinare anume caracterului: un fel de soartă, dar o soartă al cărei autor e omul însuși și care nu-i poate ascunde cu totul libertatea morală."
+       ]
+      ],
+      "test": [
+       [
+        "În budism, legătura dintre cele două vieți este:",
+        [
+         "sufletul",
+         "pofta care face să apară noul complex de agregate",
+         "conștiința"
+        ],
+        1
+       ],
+       [
+        "Hotărâtoare pentru reîncarnare este:",
+        [
+         "împlinirea faptei",
+         "intenția de a o săvârși",
+         "dorința rostită pe patul de moarte"
+        ],
+        1
+       ],
+       [
+        "Faptele statornicesc:",
+        [
+         "și gândirea ființei care se reîncarnează",
+         "sfera reîncarnării, mediul, chipul fizic și aptitudinile, dar nu gândirea",
+         "doar durata vieții"
+        ],
+        1
+       ],
+       [
+        "Karma exprimă ce moștenește omul:",
+        [
+         "de la strămoșii săi",
+         "de la el însuși, din stările anterioare ale propriei existențe",
+         "de la zei"
+        ],
+        1
+       ],
+       [
+        "Cel zgârcit, nemulțumit și poftitor se poate reîncarna ca:",
+        [
+         "asura",
+         "preta",
+         "zeu"
+        ],
+        1
+       ],
+       [
+        "Primirea noului germene se face:",
+        [
+         "cu deplină conștiință",
+         "fără vreo conștiință, ca fulgerul care lovește copacul potrivit",
+         "la alegerea celui mort"
+        ],
+        1
+       ]
+      ]
      }
     ]
    }
