@@ -20760,6 +20760,169 @@ window.PLATFORMA = {
         1
        ]
       ]
+     },
+     {
+      "titlu": "32. Sfintele Taine în practică: Botezul, Cununia, Maslul și aghiasma",
+      "intro": "Întrebări venite de la preoți de parohie, cu răspunsuri care lămuresc gesturi pe care le facem fără să știm de unde vin: stropirea pruncului după botez, înconjurul cristelniței, numele Treimii rostit o dată sau de trei ori, făina de la Maslu și deosebirea dintre cele două aghiasme.",
+      "retine": "Calea dreaptă de lămurire a cultului nu trece nici prin felul în care evlavia poporului a înțeles un act sfințitor, nici prin tâlcuiri teologice care impun teorii gândite mai înainte, ci duce la lămurirea cultului chiar prin mijlocirea cultului: prin textele rugăciunilor preoțești, prin prevederile diaconești și de tipic, care arată „scopul Bisericii”, după cuvântul Sfântului Simeon al Tesalonicului.",
+      "ob": [
+       "să explici ce e stropirea de după botez și de ce nu e un botez prin stropire",
+       "să arăți cum trebuie privite obiceiurile liturgice locale, cu pilda înconjurului cristelniței",
+       "să explici de ce la Botez numele Treimii se rostește o dată, iar la Cununie de trei ori",
+       "să arăți de unde vine făina de la Maslu",
+       "să dai deosebirea dintre aghiasma mare și cea mică, și temeiul ei din tipic"
+      ],
+      "puncte": [
+       "Ce nu e stropirea cu apă de după rugăciunile de slobozire a pruncului, când preotul zice „Îndreptatu-te-ai, luminatu-te-ai”: ea nu are nicio legătură cu „botezul la mare nevoie” ori cu „botezul celor grav bolnavi”, care se făcea și se face prin stropire sau prin vărsarea apei peste cel botezat și care, mai târziu, s-a generalizat pentru toți cei botezați în Biserica Romano-Catolică.",
+       "De ce: cel nou-luminat e deja botezat canonic prin întreita afundare în cristelniță, în momentul în care se spun cuvintele „Se botează robul lui Dumnezeu... în numele Tatălui”. Prin urmare nu e vorba de un botez prin stropire, iar punerea în paralel cu botezul apusenilor e neîntemeiată.",
+       "Ce e, atunci: o rămășiță din slujba „de după baie” sau „de după spălare” de la Sfântul Botez, care se făcea de obicei în a opta zi de la botez, așa cum e scris și astăzi în Evhologhiile noastre.",
+       "Ce se făcea atunci: îl aduceau pe noul botezat, care în toată această vreme nu își schimba hainele și nu se spăla, în biserică, la baptisteriu sau la schevofilax, după prevederile manuscriselor, și îi scăldau întreg trupul și îi spălau hainele luminoase.",
+       "Pentru ce se făcea: pentru cinstirea materiilor Tainei Sfântului Botez și a ungerii, care în timpul acestor șapte zile rămâneau pe corpul celui botezat; izvoarele subliniază sfințenia acestor elemente și cer ca apa să se verse la loc curat și osebit, iar scutecele în care a fost înfășat pruncul în acele șapte zile să fie spălate iarăși osebit, după cum spune Sfântul Simeon al Tesalonicului.",
+       "Cum s-a schimbat practica: încet-încet, preotul a început să citească rugăciunile spălării îndată după botez și să o înceapă prin spălarea mădularelor trupului ori chiar numai prin stropirea pruncului, iar mamele se îngrijeau de celelalte, în parte și pentru că nu era cu putință ca pruncul să rămână nespălat timp de opt zile.",
+       "Ce e, deci, gestul de astăzi: stropirea neofitului ori ștergerea frunții sale e o rămășiță a gestului mai vechi al spălării. Spălarea a trecut treptat prin anumite etape de evoluție, care au dus-o la o tipizare, așa cum s-a întâmplat și cu dezlegarea cununilor de nuntă în ziua a opta.",
+       "Cum trebuie privite obiceiurile liturgice locale: ele sunt vrednice de o luare-aminte deosebită, deoarece de multe ori păstrează tradiții foarte vechi și aduc lumină asupra evoluției istorice și a căii de formare a tipurilor noastre liturgice.",
+       "Ce se întâmplă uneori: sunt situații când tradițiile locale sunt mai drepte decât cele care, din felurite pricini, s-au impus; iarăși, uneori se întâmplă și invers.",
+       "Ce urmează: poziționarea noastră față de aceste tradiții nu e un lucru lesnicios; e nevoie de multă cercetare și de cunoașterea istoriei, a izvoarelor și a înțelesurilor tipurilor liturgice.",
+       "Ce primejdie arată Foundoulis: cunoștințele de la suprafață și îngâmfarea unora au distrus de multe ori tradiții foarte vrednice de cinstire și foarte drepte și le-au înlocuit cu altele de o exactitate îndoielnică, în numele unei uniformități liturgice prost înțelese.",
+       "Cum se aplică la înconjurul cristelniței: faptul că peste tot s-a impus să se facă de trei ori înconjurul colimvitrei, în timp ce se cântă „Câți în Hristos v-ați botezat”, nu însemnează neapărat că numai această practică e cea dreaptă, sau singura dreaptă, iar înconjurarea o singură dată, păstrată în Ciclade, trebuie neapărat să lase locul celei întreite.",
+       "Ce e „Câți în Hristos v-ați botezat”: astăzi imnul care se cântă la Liturghiile baptismale ale marilor praznice împărătești, în locul cântării „Sfinte Dumnezeule”.",
+       "De ce se repetă de trei ori anumite cuvinte, fraze sau gesturi în cultul dumnezeiesc: lucrul e foarte des întâlnit, iar cea mai simplă lămurire e că se face după chipul și în cinstea Sfintei Treimi.",
+       "Care sunt pildele: se repetă de trei ori „Sfânt” la cântarea de biruință și la cântările care o imită, „Sfânt, Sfânt, Sfânt, Domnul Savaot”, Isaia 6, 3; ori „Amin”, „Doamne, miluiește”, „Aliluia”; de aici, prin întindere, avem întreite binecuvântări, întreită însemnare cu semnul Sfintei Cruci, întreita afundare a crucii în apă la sfințirea apei, întreita mărturisire de credință la Botez, și întreita repetare a imnelor treimice, cum ar fi „Sfinte Dumnezeule” sau „În numele Tatălui”.",
+       "Ce se vede în manuscrise la Cununie: formula se rostea o singură dată, ca și tipurile asemănătoare din manuscrisele mai vechi: „Se încununează robul lui Dumnezeu cutare cu roaba lui Dumnezeu cutare în numele Tatălui. Amin. Și al Fiului. Amin. Și al Sfântului Duh. Amin.”",
+       "Unde se află forma de astăzi: numai în cărțile tipărite, care prevăd și repetarea de trei ori, fapt care se poate tălmăci ca un accent pe care evlavia populară a vrut să-l dea unui moment atât de mișcător al slujbei nunții.",
+       "Ce îndreptățește, se pare, tradiția manuscrisă: rezerva pe care o arată cel ce întreabă, punând față în față nenumăratele repetări de la logodnă și nuntă cu simplitatea dorică vrednică de cinstire a invocării unice a Sfintei Treimi din timpul botezului.",
+       "Cine e de acord cu aceasta: mitropolitul de Cezareea Ambrozie Stavrinos, în lucrarea sa „Slujba nunții”, Constantinopol 1923, care, în modelul viitor al slujbei nunții alcătuit de el după cercetarea manuscriselor, propune ca în locul rostirii întreite și de prisos a cuvintelor „Se cunună”, rostirea lor să se facă o singură dată, după care să se cânte „Doamne Dumnezeul nostru”.",
+       "Ce adaugă Foundoulis: întoarcerea la ceea ce e drept e însă foarte greu de făcut.",
+       "Ce înțeles are folosirea făinei la Maslu: e actualizarea unui obicei vechi, mărturisit deja de manuscrisele din secolul al XIII-lea și de mai târziu.",
+       "Ce prevăd acele manuscrise: pe masă se punea un vas, lighean sau tăbliță, care cuprindea grâu, iar în mijlocul grâului fixau candela cu untdelemn.",
+       "Care era întâia pricină practică: candela se fixa, și în caz că era mișcată din greșeală, uleiul nu se pierdea, ci rămânea în vasul cu grâu.",
+       "La ce mai slujea: prin întindere, îl foloseau și ca pe un sfeșnic de mână, mai ales că Maslul se săvârșea destul de des acasă; în el fixau și șapte lumânări, după numărul preoților, pe care le aprindeau în jurul candelei; iar preoții, după folosire, aprindeau și înfigeau în grâu fitilul, ca să nu fie întinat.",
+       "De ce grâu: era o materie care exista în toate casele din acea vreme, după cum e astăzi făina, care l-a înlocuit. Astăzi, din acest grâu fac prescuri pentru Dumnezeiasca Liturghie, cum probabil făceau și atunci.",
+       "Ce e, mai întâi, lămurirea cuvintelor: „aghiasma mare” e apa sfințită de la Bobotează, care se săvârșește o singură dată în an, în ziua Teofaniei, sau, după rânduiala mai nouă, de două ori, în ajun și în ziua praznicului; iar „aghiasma mică” e sfințirea apei obișnuită, care se săvârșește la începutul lunilor sau în orice altă împrejurare de nevoie.",
+       "Care e greșeala obișnuită: uneori se folosește foarte greșit termenul „aghiasmă mică” pentru a arăta aghiasma din ajun, care nu e altceva decât aghiasma mare a Bobotezei, a cărei săvârșire, mai mult din pricini practice, s-a impus a se face de două ori.",
+       "Se pot trage hotare limpezi în astfel de chestiuni: nu întru totul, oricât de mult ar cere-o logica noastră practică. În cultul dumnezeiesc avem multe practici sfințitoare care dau credincioșilor harul dumnezeiesc și, după primirea și credința lor, le dăruiesc felurite daruri duhovnicești, sfințire, curățire, sănătate sufletească și trupească, binecuvântare, iertare de păcate, putere, într-un cuvânt mântuire.",
+       "Ce fel de lucrare ar fi hotărnicirea exactă: a hotărî exact ce anume aduce fiecare și în ce se deosebește una de alta e o treabă scolastică și străină de judecățile duhovnicești care călăuzesc încercarea Bisericii de a sfinți mădularele ei.",
+       "Ce întrebări asemenea s-ar putea pune, fără putință de răspuns limpede: în ce se deosebește harul sfințitor al anafurei de harul litiei, al înălțării Panaghiei sau al pâinii binecuvântate pentru cei bolnavi? Ce aduce folosirea untdelemnului de la litie ori de la candela sfântului, și cu ce e mai bun unul față de altul?",
+       "Unde nu trebuie căutat răspunsul: nici în felul în care evlavia poporului a înțeles fiecare act sfințitor, lucru care poate duce la înțelegeri greșite, să îl suprasolicite ori să îl pună în legătură cu arătări din afara creștinismului; nici încredințându-ne cu totul tâlcuirilor teologice, care poate sunt frumoase și drepte dogmatic, dar încearcă să impună teorii gândite mai înainte asupra tipurilor cultului.",
+       "Care e calea dreaptă: ea duce la lămurirea cultului chiar prin mijlocirea cultului, adică prin textele rugăciunilor preoțești, prin prevederile diaconești și de tipic, care arată „scopul Bisericii”, după cum spune în tâlcuirile lui Sfântul Simeon al Tesalonicului: „din ceea ce este lăudat putem pricepe aceasta..., acesta fiind scopul Bisericii”, Erminia 94.",
+       "Ce se vede, deci, din texte: în principiu asemănarea celor două slujbe e vădită, de vreme ce în amândouă se face sfințirea apei, și se știe din istoria cultului nostru că sfințirea apei de la Bobotează a înrâurit morfologic slujba aghiasmei mici. Cea întâi are un pronunțat caracter împărătesc, fiindcă se face întru pomenirea botezului Domnului, iar cea de a doua un caracter legat de Maica Domnului.",
+       "Ce arată prevederile tipiconale, și aici e temeiul cel mai tare: aghiasma mică se săvârșește după sfârșirea Dumnezeieștii Liturghii și după împărțirea și gustarea din anafură, adică după sfârșirea, prin gustarea din anafură, a postului euharistic.",
+       "Când se săvârșește aghiasma mare: după rugăciunea amvonului și se bea înainte de împărțirea și gustarea din anafură, adică înainte de sfârșirea postului euharistic.",
+       "Ce prevedere veche o arată: codicele Sinai 1096, din secolul al XII-lea, spune că după împărtășirea cu Dumnezeieștile Taine nu se dă anafură, nici psalm nu se citește, ci se dau lumânări fraților, se cântă troparele, se iese la luminător, adică la baptisteriu, toți cei botezați sunt stropiți și beau din apă, apoi intră în biserică cântând „În Iordan botezându-Te Tu, Doamne”, după care preotul zice rugăciunea amvonului, apoi psalmul, și abia atunci se ia anafură.",
+       "Ce spune Tipicul mănăstirii Everghetidos, din același secol: că după rugăciunea amvonului nu se dă nici binecuvântarea, nu se pune nici psalmul obișnuit, „Bine voi cuvânta pe Domnul”, ci ies toți afară la baie, toți sfințindu-se și împărtășindu-se din gustarea și stropirea aghiasmei, apoi intră în biserică și îndată se dă binecuvântarea, zicând psalmul 33.",
+       "Ce arată aceasta: chiar și tipicele de astăzi, care, vădit din neluare-aminte, mută aghiasma mare după „Fie numele Domnului”, rămân credincioase tradiției vechi, care exprimă astfel, în practică, întâietatea aghiasmei mari față de anafură.",
+       "Care e încheierea: recursul la textele și la prevederile tipiconale ale celor două slujbe a arătat limpede „scopul Bisericii” în legătură cu ele. În ciuda asemănărilor, se vede întâietatea aghiasmei de la Bobotează față de aghiasma de la începutul lunilor, astfel încât se îndreptățește numirea tradițională a celei întâi ca aghiasmă „mare” și a celeilalte ca „mică”."
+      ],
+      "extra": [
+       "Sursa: Ioannis Foundoulis, „Dialoguri liturgice”, volumele IV și V, întrebările 418, 420, 457, 462 și 465.",
+       "Metoda lui Foundoulis e lucrul cel mai de preț din acest modul și merită însușită, fiindcă e metoda oricărei cercetări liturgice serioase: nu întreba ce crede poporul despre un gest, nici ce teorie teologică i s-ar potrivi, ci citește textul rugăciunii și prevederea de tipic, fiindcă acolo se vede „scopul Bisericii”. Dovada cea mai frumoasă e la aghiasmă: deosebirea dintre mare și mică nu se dovedește cu argumente despre har, ci cu o prevedere de tipic — aghiasma mare se bea înainte de anafură, deci înainte de sfârșitul postului euharistic, iar cea mică după. Un amănunt de rânduială cântărește mai mult decât o pagină de teorie.",
+       "Ține minte și avertismentul despre obiceiurile locale, fiindcă îl vei avea de aplicat în prima parohie: cunoștințele de la suprafață și îngâmfarea au distrus de multe ori tradiții vrednice de cinstire, în numele unei uniformități liturgice prost înțelese. Un obicei care ți se pare greșit poate fi mai vechi și mai drept decât cel pe care l-ai învățat la seminar; pilda dată e înconjurul cristelniței o singură dată, păstrat în Ciclade. Regula e simplă: cercetează înainte de a îndrepta.",
+       "Pentru întrebările practice reține trei lucruri, fiindcă vei fi întrebat: stropirea de după botez nu e botez prin stropire, ci rămășița slujbei spălării din ziua a opta, când se spăla trupul sfințit de Mir, iar apa se vărsa la loc osebit; făina de la Maslu era la început grâu, în care se fixa candela ca să nu se verse uleiul și se înfigeau cele șapte lumânări, iar din grâu se făceau apoi prescuri; și formula Cununiei se rostea în manuscrise o singură dată, repetarea de trei ori fiind din cărțile tipărite, Ambrozie Stavrinos propunând întoarcerea la rostirea unică."
+      ],
+      "termeni": [
+       [
+        "„de după baie”",
+        "Slujba din ziua a opta de la botez, din care a rămas stropirea de astăzi."
+       ],
+       [
+        "colimvitră",
+        "Cristelnița; înconjurul ei se face de trei ori, iar în Ciclade o singură dată."
+       ],
+       [
+        "„Câți în Hristos v-ați botezat”",
+        "Imnul Liturghiilor baptismale, în locul „Sfinte Dumnezeule”."
+       ],
+       [
+        "aghiasmă mare",
+        "Apa sfințită de la Bobotează; se bea înainte de anafură."
+       ],
+       [
+        "aghiasmă mică",
+        "Sfințirea apei obișnuită, la începutul lunilor; după anafură."
+       ],
+       [
+        "„scopul Bisericii”",
+        "Criteriul de tâlcuire, după Sfântul Simeon al Tesalonicului, Erminia 94."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce este stropirea cu apă de după botez?",
+        "Ea nu are nicio legătură cu botezul la mare nevoie ori cu cel al bolnavilor grav, care se făcea prin stropire sau prin vărsarea apei și care s-a generalizat mai târziu la romano-catolici: cel nou-luminat e deja botezat canonic prin întreita afundare în cristelniță, când se rostesc cuvintele „Se botează robul lui Dumnezeu”, așa că punerea în paralel cu botezul apusenilor e neîntemeiată. Stropirea e o rămășiță din slujba „de după baie” sau „de după spălare”, care se făcea de obicei în a opta zi de la botez, cum e scris și astăzi în Evhologhii: atunci îl aduceau pe noul botezat, care în toată acea vreme nu își schimba hainele și nu se spăla, la baptisteriu sau la schevofilax, și îi scăldau întreg trupul și îi spălau hainele luminoase, pentru cinstirea materiilor Botezului și ale ungerii, care rămâneau pe trupul lui; apa se vărsa la loc curat și osebit, iar scutecele se spălau osebit, cum spune Sfântul Simeon al Tesalonicului. Încet-încet preotul a început să citească rugăciunile spălării îndată după botez, spălând doar mădularele ori numai stropind pruncul, fiindcă nu era cu putință să rămână nespălat opt zile; stropirea sau ștergerea frunții de astăzi e rămășița acelui gest."
+       ],
+       [
+        "Cum trebuie privite obiceiurile liturgice locale?",
+        "Ele sunt vrednice de luare-aminte deosebită, fiindcă de multe ori păstrează tradiții foarte vechi și aduc lumină asupra evoluției istorice a tipurilor noastre liturgice; uneori tradițiile locale sunt mai drepte decât cele care s-au impus, iar alteori e și invers, așa că poziționarea față de ele nu e lesnicioasă și cere multă cercetare și cunoașterea istoriei, a izvoarelor și a înțelesurilor. Cunoștințele de la suprafață și îngâmfarea unora au distrus de multe ori tradiții foarte vrednice de cinstire și le-au înlocuit cu altele de exactitate îndoielnică, în numele unei uniformități liturgice prost înțelese. De aceea, faptul că peste tot s-a impus înconjurul de trei ori al colimvitrei, în timp ce se cântă „Câți în Hristos v-ați botezat”, nu însemnează că numai aceasta e practica dreaptă, nici că înconjurarea o singură dată, păstrată în Ciclade, trebuie neapărat să lase locul celei întreite."
+       ],
+       [
+        "De ce la Botez numele Treimii se rostește o dată, iar la Cununie de trei ori?",
+        "Întreita repetare a unor cuvinte, fraze sau gesturi e foarte des întâlnită în cult, iar cea mai simplă lămurire e că se face după chipul și în cinstea Sfintei Treimi: se repetă de trei ori „Sfânt” la cântarea de biruință, „Amin”, „Doamne, miluiește”, „Aliluia”, iar prin întindere avem întreite binecuvântări, întreita însemnare cu Crucea, întreita afundare a crucii la sfințirea apei, întreita mărturisire de credință la Botez și întreita repetare a imnelor treimice. În manuscrise însă, formula Cununiei se rostea o singură dată: „Se încununează robul lui Dumnezeu cutare cu roaba lui Dumnezeu cutare în numele Tatălui. Amin. Și al Fiului. Amin. Și al Sfântului Duh. Amin.” Forma de astăzi, cu repetarea de trei ori, se află numai în cărțile tipărite și se poate tălmăci ca un accent pe care evlavia populară a vrut să-l dea unui moment atât de mișcător. Tradiția manuscrisă îndreptățește deci rezerva celui ce întreabă, care pune față în față nenumăratele repetări de la logodnă și nuntă cu simplitatea dorică vrednică de cinstire a invocării unice a Treimii la Botez; cu aceasta e de acord și mitropolitul Ambrozie Stavrinos, care propune rostirea o singură dată, deși Foundoulis adaugă că întoarcerea la ceea ce e drept e foarte greu de făcut."
+       ],
+       [
+        "De unde vine făina de la Maslu?",
+        "E actualizarea unui obicei vechi, mărturisit deja de manuscrise din secolul al XIII-lea și de mai târziu, după care pe masă se punea un vas, lighean sau tăbliță, cu grâu, iar în mijlocul grâului se fixa candela cu untdelemn. Întâia pricină era practică: candela stătea fixată, iar dacă era mișcată din greșeală, uleiul nu se pierdea, ci rămânea în grâu. Prin întindere, vasul era folosit și ca sfeșnic de mână, mai ales că Maslul se săvârșea des acasă, iar în grâu se fixau și cele șapte lumânări, după numărul preoților, aprinse în jurul candelei; preoții înfigeau apoi în grâu fitilul, ca să nu fie întinat. Grâul era o materie care exista în toate casele din acea vreme, cum e astăzi făina, care l-a înlocuit; din grâul acela se făceau apoi prescuri pentru Dumnezeiasca Liturghie, cum probabil se făcea și atunci."
+       ],
+       [
+        "Care e deosebirea dintre aghiasma mare și cea mică?",
+        "Aghiasma mare e apa sfințită de la Bobotează, săvârșită o dată în an, în ziua Teofaniei, sau, după rânduiala mai nouă, de două ori, în ajun și în ziua praznicului; aghiasma mică e sfințirea obișnuită a apei, la începutul lunilor sau la orice nevoie — iar e o greșeală obișnuită să se numească „aghiasmă mică” apa din ajun, care e tot aghiasma mare. Nu se pot trage hotare cu totul limpezi în astfel de chestiuni, fiindcă a hotărî exact ce aduce fiecare act sfințitor e o treabă scolastică și străină de judecățile duhovnicești ale Bisericii; și nu trebuie căutat răspunsul nici în felul în care evlavia poporului a înțeles gestul, nici în tâlcuiri care impun teorii gândite mai înainte, ci în textele rugăciunilor și în prevederile de tipic, care arată „scopul Bisericii”. Din ele se vede că cea întâi are un pronunțat caracter împărătesc, fiind pomenirea botezului Domnului, iar cea de a doua un caracter legat de Maica Domnului; iar mai ales că aghiasma mică se săvârșește după sfârșirea Liturghiei și după gustarea din anafură, adică după sfârșitul postului euharistic, pe când aghiasma mare se săvârșește și se bea înainte de anafură, adică înainte de sfârșitul lui. Codicele Sinai 1096 și Tipicul Everghetidos, amândouă din secolul al XII-lea, arată limpede această rânduială, iar chiar tipicele de astăzi, care din neluare-aminte mută aghiasma mare după „Fie numele Domnului”, rămân credincioase tradiției vechi: așa se îndreptățește numirea celei întâi ca „mare” și a celeilalte ca „mică”."
+       ]
+      ],
+      "test": [
+       [
+        "Stropirea de după botez este:",
+        [
+         "un botez prin stropire, ca la romano-catolici",
+         "rămășița slujbei spălării din ziua a opta",
+         "o binecuvântare a mamei"
+        ],
+        1
+       ],
+       [
+        "Înconjurul colimvitrei o singură dată, păstrat în Ciclade:",
+        [
+         "trebuie neapărat înlocuit cu cel întreit",
+         "nu trebuie neapărat să lase locul celui întreit",
+         "e o greșeală modernă"
+        ],
+        1
+       ],
+       [
+        "Formula „Se cunună...” se rostea, în manuscrise:",
+        [
+         "de trei ori",
+         "o singură dată",
+         "de șapte ori"
+        ],
+        1
+       ],
+       [
+        "Făina de la Maslu a înlocuit:",
+        [
+         "tămâia",
+         "grâul, în care se fixa candela",
+         "untdelemnul"
+        ],
+        1
+       ],
+       [
+        "Aghiasma mare se bea:",
+        [
+         "după gustarea din anafură",
+         "înainte de anafură, adică înainte de sfârșitul postului euharistic",
+         "numai acasă"
+        ],
+        1
+       ],
+       [
+        "Criteriul de tâlcuire a cultului este, după Foundoulis:",
+        [
+         "evlavia poporului",
+         "textele rugăciunilor și prevederile de tipic, care arată „scopul Bisericii”",
+         "teologia dogmatică"
+        ],
+        1
+       ]
+      ]
      }
     ]
    }
