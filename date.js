@@ -22267,6 +22267,179 @@ window.PLATFORMA = {
         1
        ]
       ]
+     },
+     {
+      "titlu": "41. Slujba Cununiei: imnografia, ziua, gesturile și apolisul",
+      "intro": "De ce Cununia nu are imnografie proprie, unde se rostește „Binecuvântată este împărăția”, dacă se pot face nunți sâmbăta și la Înălțarea Crucii, și de ce se pomenește Sfântul Procopie la apolis — patru întrebări care lămuresc deodată istoria și pastorala acestei slujbe.",
+      "retine": "Cununia nu are imnografie proprie fiindcă e o slujbă întru totul de enorie: slujbele monahale se deosebesc prin mulțimea troparelor puse în ele de sfinții imnografi, care au fost mai ales monahi, iar tema nunții rămânea firesc în afara temelor care îi interesau; slujbele de enorie au aproape numai psalmi sau imne foarte scurte, pe care poporul le poate înțelege, le poate ține minte și le poate cânta.",
+      "ob": [
+       "să explici de ce nu există imnografie proprie pentru nuntă",
+       "să numești podoaba biblică a slujbei",
+       "să arăți unde se rostește „Binecuvântată este împărăția” și de ce",
+       "să arăți ce spun canoanele despre ziua nunții",
+       "să explici pomenirea Sfântului Procopie la apolis"
+      ],
+      "puncte": [
+       "Ce lipsește, de fapt: nu există o imnografie deosebită pentru nuntă.",
+       "Cum se lămurește istoric, și acesta e miezul: prin structura liturgică și proveniența acestei slujbe, care e întru totul de enorie. Slujbele monahale se deosebesc prin mulțimea troparelor puse în ele de sfinții imnografi, care au fost mai ales monahi, iar lucrurile nunții rămâneau firesc ca problematica nunții să rămână în afara temelor care îi interesau.",
+       "Ce au slujbele de enorie: aproape numai psalmi sau niște imne foarte scurte și ușoare, pe care poporul le poate înțelege, le poate ține minte lesne și le poate cânta.",
+       "Ce are din destul slujba Cununiei: tocmai astfel de elemente, chiar dacă unele dintre ele și-au pierdut astăzi puterea; dacă sunt prețuite, dau destulă podoabă biblică.",
+       "Care sunt ele: psalmul de intrare, 127, „Fericiți toți cei ce se tem de Domnul”, cu refrenul sărbătoresc foarte scurt „Slavă Ție, Dumnezeul nostru, slavă Ție”; frumosul stih „Doamne Dumnezeul nostru, cu slavă și cu cinste încununează-i pe ei”, din Psalmul 8, 6; prochimenul, din Psalmul 20, 4–5; aliluiarul, din Psalmul 11, 8; și chinonicul Maicii Domnului „Paharul mântuirii voi lua”, din Psalmul 115, 4.",
+       "De ce s-au introdus totuși tropare: impunerea troparelor la celelalte slujbe a creat o familiaritate și o alipire a poporului de ele; iar nevoia de a se acoperi anumite goluri de la Cununie, cum ar fi sărutarea cununilor și mergerea în procesiune la casa mirilor, a adus tropare, mai ales ale Născătoarei de Dumnezeu, împrumutate de la alte slujbe, fiindcă nu existau tropare proprii pentru nuntă.",
+       "Care s-au impus: cele trei care însoțesc dansul sfânt, „Isaia, dănțuiește”, „Sfinților mucenici” și „Slavă Ție, Hristoase Dumnezeule”.",
+       "Care se folosesc felurit, după loc și epocă, în manuscrise și în practica de astăzi: „Chipul Crucii Tale”, „Constantin astăzi”, „Cuvine-se cu adevărat”, „De tine se bucură”, „Pe ceea ce este slava a toată lumea”, „În Marea Roșie” și altele.",
+       "Ce socotește Foundoulis despre scrierea unor tropare noi, și e un răspuns cumpănit: nici psalmodierea multor tropare care să nu aibă legătură directă cu Taina săvârșită nu ar fi foarte folositoare, între altele pentru că ar lungi slujba.",
+       "Unde se rostea „Binecuvântată este împărăția” când Taina nunții era legată de Liturghie: la Sfânta Masă, deasupra căreia se puneau și cununiile, cu mișcarea Evangheliei în semnul crucii, după cum se obișnuiește.",
+       "Ce s-a schimbat după despărțirea de Liturghie: slujba se face, ca și astăzi, în mijlocul bisericii, iar Sfânta Masă a fost înlocuită de o masă obișnuită, pe care se așază acum cununiile și Evanghelia.",
+       "Ce nu are rost să se caute: mărturii în manuscrisele mai noi despre unde se rostea sau unde trebuie rostită binecuvântarea.",
+       "Care e părerea lui Foundoulis: gestul cel mai potrivit și mai pe potriva tradiției ar fi să se rostească deasupra mesei obștești, care are și cununiile, adică înlocuitoarea Sfintei Mese, mai degrabă decât deasupra capetelor mirilor, oricât ar fi de mișcătoare această a doua variantă.",
+       "Ce se poate face după aceea: Evanghelia se poate da mirilor și nașilor să o sărute, cum se face după citirea pericopei evanghelice, potrivit unui obicei străvechi.",
+       "Ce canoane opresc nunta, și ce nu opresc: nu există canoane care să oprească săvârșirea nunților sâmbăta și la praznicul Înălțării Cinstitei Cruci.",
+       "Ce spune canonul 52 al sinodului local din Laodiceea, din mijlocul secolului al IV-lea: „nu trebuie să se săvârșească nunți sau zile de naștere în Postul Mare”, deoarece, după cum comentează foarte drept Pidalionul, „sunt nepotrivite cu tânguirea și postul Păresimilor”.",
+       "Cum se aplică mai departe: canonul se referă la Postul Mare, dar prin extindere se aplică și la celelalte posturi, chiar și la cele de miercuri și vineri din fiecare săptămână.",
+       "Ce hotărăște canonul 23 al Sfântului Timotei al Alexandriei, de la sfârșitul secolului al IV-lea: ca soții „în mod necesar trebuie să se abțină sâmbăta și Duminica, pentru jertfa duhovnicească care este adusă în aceste zile Domnului”; se înțelege că, după obiceiul epocii, ei urmau să se împărtășească la Liturghie.",
+       "Ce a adus legarea celor două canoane: potrivit tendințelor ascetice care au fost de la început în Biserica Răsăritului, oprirea nunților și în timpul marilor praznice, încă din ajunul lor, ba chiar și sâmbăta și duminica.",
+       "Cum judecă Foundoulis această extindere: se întâmpla oarecum ca o cutumă și, cel mai degrabă, în practică nu se aplica întotdeauna, cel puțin în toată întinderea pe care pare să i-o dea Sfântul Nicodim în Pidalion; era, în orice caz, o exagerare evlavioasă.",
+       "Ce sfătuia Sfântul Cosma Etolianul: ca creștinii să-și facă nunțile „în orice zi a săptămânii” vor, nu însă duminica — și aceasta „nu pentru că o împiedică Legea, ci pentru neorânduielile care se întâmplă”, și mai ales pentru lipsa de la Liturghie a celor care urmau să se căsătorească și a rudelor lor.",
+       "Ce arată practica: până nu demult cele mai multe nunți se făceau cel mai adesea în Duminici, fără să lipsească și nunți în zile de rând; vinerea se săvârșeau chiar nunțile oficiale împărătești.",
+       "Ce s-a petrecut în anii din urmă: a început să se obișnuiască și să se răspândească, ca un fel de „modă”, săvârșirea nunților sâmbăta, pentru pricini practice și sociale care, cu siguranță, există.",
+       "Ce observă Foundoulis despre o eventuală împotrivire: dacă ar fi existat o pricină duhovnicească serioasă, Biserica ar fi trebuit să se împotrivească la timp și peste tot, fiindcă altfel s-ar ajunge la situația absurdă ca într-un loc să nu se facă nunți sâmbăta, iar în parohia, orașul sau episcopia învecinată să se facă; iar acum e foarte târziu chiar și să se gândească cineva la o încercare sortită de dinainte eșecului.",
+       "Ce sfătuiește, și aici e partea cea mai de folos duhovnicesc: canonul Sfântului Timotei e bine să fie ținut de creștini, numai să aibă grijă să nu cadă într-o cursă și mai rea a satanei, adică să se socotească pe ei înșiși drepți, iar pe ceilalți, care își fac nunțile sâmbăta, păcătoși.",
+       "Ce le cere preoților care binecuvintează nunțile sâmbăta: să aibă eroismul de a se socoti pe ei înșiși împreună-vinovați pentru încălcarea canonului și a obiceiurilor ascetice ale Bisericii; cea mai zadarnică faptă a lor ar fi să amintească mirilor canonul 23, spălându-se pe mâini și rămânând cu simțământul fals că mută răspunderile pe umerii noilor soți.",
+       "Ce socotește despre Înălțarea Cinstitei Cruci: că rămâne în putere întru totul oprirea canonului din Laodiceea, fiindcă Înălțarea Cinstitei Cruci e o a doua Vinere Mare, orice zi a săptămânii ar cădea.",
+       "Cine poartă răspunderea aici: ea cade hotărâtor asupra preoților și e grea și de neiertat, iar lucrul îl pot înțelege și cei ce urmează să se căsătorească, bine catehizați, și care vor o cununie religioasă.",
+       "Ce deosebire face față de sâmbete: în ziua Înălțării nu sunt pricini practice și sociale ca sâmbăta; Înălțarea e numai o singură zi din an, iar sâmbetele sunt cincizeci și două.",
+       "Ce spune despre ajun: cel puțin de la săvârșirea Vecerniei ne aflăm liturgic în ziua praznicului, pentru care e în putere, prin extindere, canonul din Laodiceea; iar dacă nu voim să ne ascundem fariseic în spatele ceasului Vecerniei, nu ar fi exagerat să socotim și ajunul ca zi în care nu se poate face nuntă.",
+       "Ce criteriu s-a folosit la alegerea pericopelor sfinților, și de aici pornește ultima întrebare: și numele sfântului. Așa se alege pericopa din II Corinteni 6 pentru Sfânta Eufimia, pentru cuvintele „prin defăimare și laudă”; Efeseni 6, 10–17 pentru Sfântul Eustatie, pentru „să puteți sta împotrivă, să stați în picioare, stați deci”; I Corinteni 16, 13–24 și Matei 24, 42–48 pentru Sfântul Grigorie Luminătorul, pentru „privegheați”.",
+       "Unde se vede și mai mult: în imnografie, care e plină de aliterații și jocuri de cuvinte cu numele sfinților, când acestea se pretează; iar distihurile iambice de la sinaxare, alcătuite de Hristofor patriciul din Mitilene, aproape sistematic „se joacă” cu numele sfinților. Aceasta e latura cărturărească a temei.",
+       "Ce a făcut poporul, în felul său: a pus în legătură numele sfântului cu anumite însușiri date lui, fie că aveau temei în întâmplări din viața sa, fie nu. Așa se cheamă Sfântul Elefterie pentru ușurarea durerilor la naștere, Sfântul Fanurie pentru aflarea lucrurilor pierdute, Sfântul Achindin sau Sfântul Sozont pentru scăparea din primejdii, Sfântul Terapont sau Sfântul Ioan pentru vindecarea bolilor, Sfântul Iacov pentru bolile de urechi.",
+       "Unde se vede în cărți această înrâurire: la alcătuitorii unor rugăciuni din Molitfelnic, de pildă rugăciunea „la copii deocheați”, unde e chemat Apostolul Matia, prin aliterație cu verbul „a învăța”, și mucenicii Agapit, Procopie și Filit.",
+       "Cât de departe merge înrâurirea la Cununie: influențele evlaviei populare sunt mai multe, din pricina firii slujbei, dar se mărginesc la elementele ei târzii — la rugăciunile mai noi, la tropare și la apolis.",
+       "Care sunt rugăciunile mai noi: cele două rugăciuni lungi ale nunții și a doua rugăciune prelungă a logodnei, introduse după ruperea nunții de Liturghie; în ele sunt pomenite nume de perechi mai ales din Vechiul Testament, dar și „cununile” Sfinților patruzeci de mucenici.",
+       "Ce se cântă din obișnuință ca tropare: cele ale sfinților „de-Dumnezeu-încununaților” împărați Constantin și Elena.",
+       "De ce apolisul se schimbă cel mai lesne: fiindcă de obicei se zice din memorie; acolo se pomenesc nu numai Sfinții Constantin și Elena, ci și Sfântul Procopie, iar apolisul apare astfel atât în cărți, cât și în manuscrise izolate, deja din secolul al XIII-lea, codicele Atena 670; din obicei, în unele locuri, se pomenește și Sfântul Ștefan.",
+       "Cum se lămuresc aceste pomeniri: pomenirea celor doi împărați și a Sfântului Ștefan se explică din legătura cu adjectivul care îi însoțește totdeauna pe cei întâi, „de-Dumnezeu-încununați”, iar la al doilea chiar din numele lui, care înseamnă cunună.",
+       "Cum se lămurește Sfântul Procopie: el se înfățișează, după numele lui, ca un fel de întrupare a sporirii, a „pricopselii”, și ca rugăciune pentru spor; ceea ce se spune prin cuvinte în rugăciunea de pe urmă de binecuvântare, „Treimea cea întru tot sfântă să vă dea vouă spor în viață și credință”, se zice în apolis într-un fel mai intuitiv și mai popular, prin pomenirea numelui Sfântului sporirii.",
+       "Ce răspunde Foundoulis celui care găsește lucrul prea laic: cultul dumnezeiesc nu e întru totul lipsit de legătură cu elementul popular; el nu e rânduit numai pentru cei învățați, ci și pentru poporul cel mult al lui Dumnezeu, iar există părți pe care cei mai învățați le pot privi cu mai multă îngăduință și înțelegere.",
+       "Ce face situația Sfântului Procopie deosebită și foarte mișcătoare: după sinaxar, numele „Procopie” i-a fost dat de Domnul în vremea arătării Sale la mucenicie: „Nu vei mai fi tu Neania, ci Procopie vei fi chemat cu numele în chip potrivit cu lucrarea. Deci fii tare și rabdă bărbătește, căci sporind vei spori.”",
+       "Cum îl laudă imnografii: ca „sporind în Dumnezeu”, în slava de la Laude, „întru credință sporind”, în condac și icos, și „sporindu-te după purtarea numelui”, în exapostilarie; iar în cea întâi idiomelă a Laudelor e pus grăitor în legătură cu sporirea credincioșilor: „ca unul ce ai sporit în Dumnezeu roagă-te, purtătorule de chinuri, să sporim toți întru aceasta”."
+      ],
+      "extra": [
+       "Sursa: Ioannis Foundoulis, „Dialoguri liturgice”, volumele IV și V, întrebările 409, 463, 496, 497 și 519.",
+       "Lămurirea lipsei de imnografie la nuntă e dintre cele care se țin minte toată viața, fiindcă deschide o deosebire mai mare: slujbele monahale sunt încărcate de tropare, pentru că imnografii au fost monahi, iar slujbele de enorie — Liturghia, Botezul, Cununia — au psalmi și imne scurte, pe care poporul le poate cânta. Când cineva se plânge că nunta nu are cântări frumoase, răspunsul nu e să se scrie altele, ci să fie prețuite cele biblice care sunt deja acolo: psalmul 127 cu „Slavă Ție, Dumnezeul nostru, slavă Ție”, stihul „cu slavă și cu cinste încununează-i pe ei”, prochimenul, aliluiarul și chinonicul Maicii Domnului.",
+       "Răspunsul despre „Binecuvântată este împărăția” e un bun exemplu de judecată liturgică împotriva emoției: masa din mijlocul bisericii ține locul Sfintei Mese, fiindcă acolo se puneau cununiile când nunta era unită cu Liturghia, așa că binecuvântarea se rostește deasupra ei, nu deasupra capetelor mirilor, „oricât ar fi de mișcătoare această a doua variantă”. Iar gestul vechi care rămâne de făcut e altul: să se dea Evanghelia mirilor și nașilor să o sărute.",
+       "Partea despre ziua nunții e cea mai de folos pastoral din tot modulul, și merită ținută întreagă, cu toate cele trei trepte: canonul 52 din Laodiceea oprește nunțile în Postul Mare, și prin extindere în celelalte posturi; canonul 23 al Sfântului Timotei cere soților înfrânare sâmbăta și duminica, pentru jertfa adusă în acele zile; iar din legarea lor s-a născut, ca o cutumă, oprirea nunților și la praznice și sâmbăta — „o exagerare evlavioasă”, spune Foundoulis. Sfatul lui e cumpănit și curajos deodată: canonul e bine să fie ținut, dar fără a cădea „într-o cursă și mai rea a satanei”, adică a se socoti cineva drept și pe ceilalți păcătoși; iar preotul care binecuvintează nunta sâmbăta să aibă eroismul de a se socoti împreună-vinovat, nu să amintească mirilor canonul spălându-se pe mâini.",
+       "Despre Înălțarea Crucii verdictul lui e fără ocolișuri și e cel mai tare din tot răspunsul: „Înălțarea Cinstitei Cruci este o a doua Vinere Mare, orice zi a săptămânii ar cădea.” Deosebirea față de sâmbete o face singur: acolo sunt pricini practice și sociale, și sâmbetele sunt cincizeci și două; Înălțarea e una. Iar despre ajun spune că, dacă nu vrem să ne ascundem fariseic în spatele ceasului Vecerniei, nu e exagerat să fie socotit și el zi fără nuntă.",
+       "Pomenirea Sfântului Procopie la apolisul Cununiei e o bucată de teologie a numelui, și merită știută așa cum o pune Foundoulis: criteriul numelui lucrează și la alegerea pericopelor sfinților, și în imnografie, și în distihurile lui Hristofor din Mitilene, iar poporul a făcut același lucru în felul lui — Elefterie pentru ușurare, Fanurie pentru cele pierdute, Sozont pentru scăpare. Procopie e chemat pentru „pricopseală”, adică pentru spor, ceea ce rugăciunea de binecuvântare spune oricum în cuvinte. Iar temeiul nu e numai popular: după sinaxar, numele i-a fost dat de Domnul însuși la mucenicie — „nu vei mai fi tu Neania, ci Procopie vei fi chemat… căci sporind vei spori” — și imnografii îl laudă tocmai așa. Observația de la urmă e cea care încheie modulul: cultul nu e rânduit numai pentru cei învățați, ci și pentru poporul cel mult al lui Dumnezeu."
+      ],
+      "termeni": [
+       [
+        "slujbă de enorie (asmatică)",
+        "Cu psalmi și imne scurte, cântate de popor; Liturghia, Botezul, Cununia."
+       ],
+       [
+        "dansul sfânt",
+        "Înconjurarea mesei, însoțită de cele trei tropare."
+       ],
+       [
+        "masa cununiilor",
+        "Ține locul Sfintei Mese de când nunta s-a despărțit de Liturghie."
+       ],
+       [
+        "canonul 52 Laodiceea",
+        "Oprește nunțile în Postul Mare; extins la celelalte posturi."
+       ],
+       [
+        "canonul 23 al Sf. Timotei",
+        "Cere înfrânare sâmbăta și duminica, pentru jertfa acelor zile."
+       ],
+       [
+        "„de-Dumnezeu-încununați”",
+        "Adjectivul Sfinților Constantin și Elena, de unde pomenirea lor la apolis."
+       ],
+       [
+        "Procopie",
+        "„Sporire”, „pricopseală”; numele dat de Domnul mucenicului Neania."
+       ]
+      ],
+      "intrebari": [
+       [
+        "De ce nu există imnografie proprie pentru nuntă?",
+        "Pentru că slujba e întru totul de enorie. Slujbele monahale se deosebesc prin mulțimea troparelor puse în ele de sfinții imnografi, care au fost mai ales monahi, iar lucrurile nunții rămâneau firesc ca problematica nunții să rămână în afara temelor care îi interesau; slujbele de enorie au aproape numai psalmi sau imne foarte scurte și ușoare, pe care poporul le poate înțelege, ține minte și cânta. Cununia are din destul astfel de elemente, chiar dacă unele și-au pierdut astăzi puterea, și dacă sunt prețuite dau destulă podoabă biblică: psalmul de intrare 127, „Fericiți toți cei ce se tem de Domnul”, cu refrenul scurt „Slavă Ție, Dumnezeul nostru, slavă Ție”, stihul „Doamne Dumnezeul nostru, cu slavă și cu cinste încununează-i pe ei” din Psalmul 8, prochimenul din Psalmul 20, aliluiarul din Psalmul 11 și chinonicul Maicii Domnului „Paharul mântuirii voi lua” din Psalmul 115. Troparele de astăzi s-au introdus ca să se acopere anumite goluri — sărutarea cununilor, mergerea în procesiune la casa mirilor — împrumutate de la alte slujbe; s-au impus cele trei ale dansului sfânt, iar celelalte se folosesc felurit, după loc și epocă. Cât despre scrierea unor tropare noi, Foundoulis observă cumpănit că nici psalmodierea multor tropare fără legătură directă cu Taina nu ar fi foarte folositoare, între altele pentru că ar lungi slujba."
+       ],
+       [
+        "Unde se rostește „Binecuvântată este împărăția” la nuntă?",
+        "Când Taina nunții era legată de Liturghie, binecuvântarea și mișcarea Evangheliei în semnul crucii se făceau la Sfânta Masă, deasupra căreia se puneau și cununiile. După despărțirea de Liturghie, slujba s-a mutat în mijlocul bisericii, iar Sfânta Masă a fost înlocuită de o masă obișnuită, pe care se așază acum cununiile și Evanghelia; a căuta în manuscrisele mai noi mărturii despre unde se rostea binecuvântarea ar fi fără rost. Foundoulis socotește că gestul cel mai potrivit și mai pe potriva tradiției e să se rostească deasupra mesei obștești, care are și cununiile, adică înlocuitoarea Sfintei Mese, mai degrabă decât deasupra capetelor mirilor, oricât ar fi de mișcătoare această a doua variantă; iar după aceea Evanghelia se poate da mirilor și nașilor să o sărute, cum se face după citirea pericopei, potrivit unui obicei străvechi."
+       ],
+       [
+        "Ce spun canoanele despre ziua în care se face nunta?",
+        "Nu există canoane care să oprească nunțile sâmbăta sau la Înălțarea Crucii. Canonul 52 al sinodului din Laodiceea, din mijlocul secolului al IV-lea, spune că „nu trebuie să se săvârșească nunți sau zile de naștere în Postul Mare”, fiindcă, după Pidalion, „sunt nepotrivite cu tânguirea și postul Păresimilor”, iar prin extindere se aplică și celorlalte posturi, chiar și miercurilor și vinerilor. Canonul 23 al Sfântului Timotei al Alexandriei cere soților să se abțină sâmbăta și duminica, „pentru jertfa duhovnicească care este adusă în aceste zile Domnului”, de vreme ce după obiceiul epocii urmau să se împărtășească. Din legarea celor două, potrivit tendințelor ascetice ale Răsăritului, s-a ajuns la oprirea nunților și la praznice, din ajunul lor, ba și sâmbăta și duminica — dar aceasta se întâmpla ca o cutumă și în practică nu se aplica întotdeauna, cel puțin în toată întinderea pe care pare să i-o dea Sfântul Nicodim în Pidalion; era, spune Foundoulis, o exagerare evlavioasă. Sfântul Cosma Etolianul sfătuia nunți în orice zi a săptămânii, dar nu duminica, „nu pentru că o împiedică Legea, ci pentru neorânduielile care se întâmplă” și pentru lipsa de la Liturghie a mirilor și a rudelor. Până nu demult cele mai multe nunți se făceau duminica, iar nunțile oficiale împărătești se făceau vinerea; moda nunților de sâmbătă e din anii din urmă, din pricini practice și sociale care există cu adevărat."
+       ],
+       [
+        "Ce sfat dă Foundoulis pentru nunțile de sâmbătă și pentru Înălțarea Crucii?",
+        "Pentru sâmbete, observă întâi că dacă ar fi existat o pricină duhovnicească serioasă Biserica ar fi trebuit să se împotrivească la timp și peste tot, fiindcă altfel s-ar ajunge la absurditatea ca într-un loc să nu se facă nunți sâmbăta și în episcopia învecinată să se facă; iar acum e foarte târziu pentru o încercare sortită eșecului. Canonul Sfântului Timotei e bine să fie ținut de creștini, dar cu grijă „să nu cadă într-o cursă și mai rea a satanei, adică să se socotească pe ei înșiși drepți, iar pe ceilalți, care își fac nunțile sâmbăta, păcătoși”; iar preoții care binecuvintează nunțile sâmbăta „să aibă eroismul să se socotească pe ei înșiși împreună-vinovați”, fiindcă cea mai zadarnică faptă ar fi să amintească mirilor canonul spălându-se pe mâini, cu simțământul fals că mută răspunderea pe umerii lor. Pentru Înălțare, dimpotrivă, oprirea rămâne întru totul în putere: „Înălțarea Cinstitei Cruci este o a doua Vinere Mare, orice zi a săptămânii ar cădea”, răspunderea cade hotărâtor asupra preoților și e grea și de neiertat, iar aici nu sunt pricinile practice de la sâmbete — Înălțarea e o singură zi din an, sâmbetele sunt cincizeci și două. Cât despre ajun, de la Vecernie ne aflăm liturgic în ziua praznicului, iar dacă nu vrem să ne ascundem fariseic în spatele ceasului Vecerniei, nu e exagerat să fie socotit și el zi fără nuntă."
+       ],
+       [
+        "De ce se pomenește Sfântul Procopie la apolisul Cununiei?",
+        "Numele sfântului a fost un criteriu și la alegerea pericopelor — II Corinteni 6 pentru Sfânta Eufimia, pentru „prin defăimare și laudă”; Efeseni 6 pentru Sfântul Eustatie, pentru „să stați în picioare”; „privegheați” pentru Sfântul Grigorie — și cu atât mai mult în imnografie, plină de aliterații, și în distihurile iambice ale lui Hristofor patriciul din Mitilene. Poporul a făcut același lucru în felul său, legând numele cu însușiri: Elefterie pentru ușurarea nașterii, Fanurie pentru cele pierdute, Achindin și Sozont pentru scăparea din primejdii, Terapont și Ioan pentru boli, Iacov pentru urechi; iar înrâurirea se vede și în Molitfelnic, la rugăciunea „la copii deocheați”. La Cununie aceste influențe se mărginesc la elementele târzii: rugăciunile mai noi, troparele Sfinților Constantin și Elena, și apolisul, momentul cel mai lesne de schimbat, fiindcă se zice din memorie — acolo apar, deja în secolul al XIII-lea, în codicele Atena 670, atât „de-Dumnezeu-încununații” împărați, cât și Sfântul Procopie, iar în unele locuri și Sfântul Ștefan, al cărui nume înseamnă cunună. Procopie e chemat ca un fel de întrupare a sporirii, a „pricopselii”: ceea ce rugăciunea de binecuvântare spune în cuvinte, „spor în viață și credință”, apolisul o spune mai intuitiv, prin numele Sfântului sporirii. Iar temeiul nu e doar popular: după sinaxar, numele i-a fost dat de Domnul la mucenicie — „Nu vei mai fi tu Neania, ci Procopie vei fi chemat… căci sporind vei spori” — și imnografii îl laudă ca „sporind în Dumnezeu”. Foundoulis încheie că cultul dumnezeiesc nu e rânduit numai pentru cei învățați, ci și pentru poporul cel mult al lui Dumnezeu."
+       ]
+      ],
+      "test": [
+       [
+        "Cununia nu are imnografie proprie pentru că:",
+        [
+         "s-a pierdut",
+         "e o slujbă de enorie, iar imnografii au fost monahi",
+         "a fost oprită de canoane"
+        ],
+        1
+       ],
+       [
+        "„Binecuvântată este împărăția” se rostește, după Foundoulis:",
+        [
+         "deasupra capetelor mirilor",
+         "deasupra mesei cu cununiile, înlocuitoarea Sfintei Mese",
+         "la Sfânta Masă din altar"
+        ],
+        1
+       ],
+       [
+        "Canonul 52 al sinodului din Laodiceea oprește nunțile:",
+        [
+         "sâmbăta",
+         "în Postul Mare",
+         "la Înălțarea Crucii"
+        ],
+        1
+       ],
+       [
+        "Despre Înălțarea Cinstitei Cruci, Foundoulis spune că e:",
+        [
+         "o zi ca oricare alta",
+         "o a doua Vinere Mare, orice zi a săptămânii ar cădea",
+         "zi de praznic cu dezlegare la nuntă"
+        ],
+        1
+       ],
+       [
+        "Preotul care binecuvintează nunta sâmbăta ar trebui, după Foundoulis:",
+        [
+         "să amintească mirilor canonul și să se spele pe mâini",
+         "să se socotească pe sine împreună-vinovat",
+         "să refuze slujba"
+        ],
+        1
+       ],
+       [
+        "Sfântul Procopie e pomenit la apolisul Cununiei pentru că:",
+        [
+         "a fost căsătorit",
+         "numele lui înseamnă sporire, „pricopseală”",
+         "e ocrotitorul nașilor"
+        ],
+        1
+       ]
+      ]
      }
     ]
    }
