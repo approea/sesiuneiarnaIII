@@ -21957,6 +21957,316 @@ window.PLATFORMA = {
         1
        ]
       ]
+     },
+     {
+      "titlu": "39. Vohodul, trisaghionul și urmele dezvoltării Liturghiei",
+      "intro": "Două ciudățenii ale Liturghiei de astăzi — „Domnului să ne rugăm” înaintea unui ecfonis căruia nu urmează nicio rugăciune, și sfârșitul „Și în vecii vecilor” rostit de diacon — sunt urmele pe care le-au lăsat fazele dezvoltării acestui moment al Liturghiei. Modulul desfășoară toată istoria lor, din secolul al V-lea până astăzi.",
+      "retine": "Amândouă aceste ciudățenii sunt urmele pe care le-au lăsat fazele succesive de dezvoltare ale acestui moment al Dumnezeieștii Liturghii. Cine le vede așa nu mai caută un simbolism pentru fiecare, ci le citește ca pe straturile unei zidiri: fiecare fază a lăsat ceva care nu s-a mai scos.",
+      "ob": [
+       "să arăți ce pune în lumină îndemnul „Domnului să ne rugăm” în acel loc",
+       "să urmărești fazele intrării trisaghionului în Liturghie",
+       "să arăți ce s-a mutat și ce a rămas la locul său",
+       "să explici de unde vine gestul diaconului cu orarul",
+       "să numești lucrarea lui Trembelas și ce dovedește ea"
+      ],
+      "puncte": [
+       "Ce scot la iveală cele două întrebări: două ciudățenii ale practicii noastre liturgice, care nu ne mai impresionează pentru că ne-am obișnuit cu ele, dar care nasc întrebări foarte firești celor care citesc cu luare-aminte textul Liturghiei.",
+       "Care e cea întâi: înaintea ecfonisului „Că sfânt ești, Dumnezeul nostru” diaconul sau preotul spune „Domnului să ne rugăm”, deși nu urmează nicio rugăciune.",
+       "Care e cea de a doua: sfârșitul ecfonisului rugăciunii trisaghionului, „Și în vecii vecilor”, e rostit de diacon, în vreme ce la toate celelalte ecfonise preotul spune singur ecfonisul întreg.",
+       "Ce face de obicei îndemnul „Domnului să ne rugăm”: introduce în chip foarte logic rugăciunile preotului sau cererile diaconești; și rugăciunile și ecteniile aduc lui Dumnezeu cererile obștii bisericești sau pun în gura poporului temele rugăciunii.",
+       "Ce se petrece însă aici: în locul unei rugăciuni sau al unei ectenii se introduce un ecfonis care slăvește pe Dumnezeu cel sfânt, fără să fie vreo cerere pentru care să ne rugăm.",
+       "Ce lămurire ar putea părea la îndemână: că punerea înainte a cuvintelor „Domnului să ne rugăm” a venit dintr-un fel de obicei sfânt, cum se vede într-o epocă mai târzie la îmbrăcarea sfintelor veșminte și la Proscomidie, unde prin aceste cuvinte-formulă se introduc stihuri din psalmi, „Bucura-se-va sufletul meu”, „Acoperă-ne pe noi”, fără legătură directă cu ele. Dar nu e vorba despre așa ceva.",
+       "Ce se petrece de obicei cu ecfonisul: în toate cazurile sfârșitul doxologic al rugăciunilor se spune de preot împreună cu încheierea lui stereotipă, „acum și pururea și în vecii vecilor”, întreg, fără să intre diaconul ca să preia sfârșitul.",
+       "Unde se află totuși ceva asemenea: la depunerea rămășițelor Cinstitelor Daruri la proscomidiar, sau în vechime la diaconicon, cu forma mai deplină „Totdeauna, acum și pururea și în vecii vecilor”, dar numai de către preot; și, ca un refren, iarăși fără legătură, la îmbrăcarea fiecărui veșmânt. Nici acestea nu au legătură cu subiectul.",
+       "Ce sunt, deci, amândouă: urmele pe care le-au lăsat fazele succesive de dezvoltare ale acestui moment al Liturghiei.",
+       "Faza întâi, din secolul al V-lea: trisaghionul se folosea ca tropar de procesiune. Această folosire a supraviețuit până astăzi la slujba înmormântării și la trisaghioanele largi, asmatice, legate de procesiuni, de la sfârșitul doxologiei din Sâmbăta Mare și de la praznicele Cinstitei Cruci.",
+       "Faza a doua, din secolul al VI-lea: trisaghionul se află la începutul Liturghiei ca imn de intrare, adică imn al vohodului, tot ca tropar de procesiune, fie că aceasta se făcea, fie că nu; cântarea lui însoțea stihologia unui psalm, probabil al 79-lea, iar Liturghia începea îndată după aceea, fără ectenie, fără ecfonis și fără rugăciunea trisaghionului; cele trei antifoane nu fuseseră încă introduse.",
+       "Unde se vede până astăzi acest caracter de imn de intrare: la Liturghia arhierească, în timpul căreia arhiereul își ia tronul în vremea cântării „Sfinte Dumnezeule”.",
+       "Faza a treia, în secolele VI–VII: se introduce înaintea trisaghionului al treilea antifon cu un tropar, ca imn de intrare; trisaghionul rămâne la locul lui, dar e precedat de ectenia mare, de rugăciunea trisaghionului și de ecfonisul ei.",
+       "Unde s-a păstrat această fază: în vechea Liturghie a Sfântului Iacov și în slujba schimei mari; de altfel, vechile Liturghii ale Sfântului Vasile legate cu Vecernia, din ajunul Crăciunului și al Bobotezei, din Joia Mare și din Sâmbăta Mare, încep și astăzi cu cântarea „Sfinte Dumnezeule”, cele de dinainte fiind ale Vecerniei.",
+       "Faza a patra, din secolul al VII-lea până în al X-lea: se adaugă înaintea antifonului al treilea încă două antifoane, iar proscomidia se face în timpul acestora; ectenia mare rămâne însă în vechea ei poziție, adică înaintea trisaghionului.",
+       "Faza a cincea, din secolul al XI-lea până în al XIII-lea, cu trei mutări deodată: proscomidia se mută înaintea începutului Liturghiei și devine de sine stătătoare; ectenia mare se mută înaintea antifonului întâi; iar rugăciunea trisaghionului, care se spunea între ectenie și ecfonis, începe să se spună pe dos, în timpul cântării trisaghionului.",
+       "Ce a rămas din vechea ectenie, și aceasta e dezlegarea întrebării întâi: cuvintele ei de început, „Domnului să ne rugăm”, care introduceau fie rugăciunea trisaghionului, dacă aceasta se mai zicea înainte de trisaghion, fie numai ecfonisul, dacă rugăciunea fusese mutată — lucru care s-a și impus la urmă.",
+       "Ce s-a petrecut într-una din fazele de trecere: au stat în paralel două ectenii mari, cea de la început, de dinaintea trisaghionului, și una mai nouă, înaintea antifonului întâi; cu alte cuvinte, în această fază ectenia mare se spunea de două ori.",
+       "Ce caz paralel avem astăzi: în forma de acum a Liturghiei, din pricini istorice asemenea, ectenia cererilor, „Să plinim”, e prevăzută de două ori, după Vohodul mare și înainte de „Tatăl nostru”.",
+       "Ce făcea diaconul când a doua ectenie mare era omisă: ca un maestru de ceremonii, dădea un semn stranei ca să înceapă trisaghionul îndată după tropare.",
+       "Cum se făcea semnul: fie arătând simplu cu orarul către popor, fie, dintr-o înțelegere greșită, însemnând poporul cu semnul crucii, fie însoțind arătarea orarului cu ecfonisul „Și în vecii vecilor”.",
+       "Când era neapărat trebuitoare această intrare a diaconului: în cazurile în care se sărea cu totul peste ectenie, chiar și peste începutul ei, și în care nu numai rugăciunea trisaghionului, ci și ecfonisul ei se spuneau în taină, în timpul cântării.",
+       "Ce formă s-a îndătinat la urmă, și aceasta e dezlegarea întrebării a doua: una de mijloc — diaconul rostește numai începutul ecteniei, „Domnului să ne rugăm”, și sfârșitul ecfonisului, „Și în vecii vecilor”, întorcându-se către popor și arătându-i orarul; astfel îl înștiințează, chiar dacă între timp s-a uitat pricina, despre omiterea ecteniei și îi dă semn că începe trisaghionul, adică „vremea trisaghionului”.",
+       "Cine a cercetat amănunțit această istorie: profesorul Panaiotis Trembelas, în cartea sa monumentală „Cele trei Liturghii după codicii existenți în Atena”, Atena 1935, paginile 40–45, care desfășoară evoluția intrării imnului trisaghion în Liturghie și fazele ei, cu trimiteri la mărturiile din izvoare și din manuscrise, ajungând la ipoteza dreaptă despre proveniența formei de astăzi."
+      ],
+      "extra": [
+       "Sursa: Ioannis Foundoulis, „Dialoguri liturgice”, volumul IV, întrebările 472 și 473, răspunse împreună.",
+       "Acest modul merită citit nu pentru cele două amănunte, ci pentru metodă: Foundoulis nu caută un simbolism pentru „Domnului să ne rugăm” acolo unde nu urmează nicio rugăciune, ci întreabă ce a fost mai înainte în locul acela. Răspunsul e că a fost o ectenie mare, din care au rămas numai cuvintele de început. Așa se citește o slujbă veche: nu fiecare cuvânt are un înțeles de sine, unele sunt resturi de la o rânduială de dinainte.",
+       "Șirul fazelor e cel mai bun rezumat al istoriei începutului Liturghiei și merită reținut pe scurt: secolul V, trisaghionul e tropar de procesiune; secolul VI, e imn de intrare, cu un psalm, și Liturghia începe îndată după el; secolele VI–VII, se pune înaintea lui al treilea antifon, iar trisaghionul primește ectenia mare, rugăciunea și ecfonisul; secolele VII–X, se adaugă încă două antifoane, iar proscomidia se face în timpul lor; secolele XI–XIII, proscomidia iese afară și devine slujbă de sine, ectenia mare se mută la început, iar rugăciunea trisaghionului se mută după ecfonis. Fiecare mutare a lăsat o urmă.",
+       "Dovada că nu e o teorie e faptul că fazele vechi se mai văd slujite: Liturghia Sfântului Iacov și slujba schimei mari păstrează faza a treia, iar Liturghiile Sfântului Vasile unite cu Vecernia — din ajunul Crăciunului și al Bobotezei, din Joia Mare și din Sâmbăta Mare — încep și astăzi cu „Sfinte Dumnezeule”, fiindcă tot ce e înainte aparține Vecerniei. La Liturghia arhierească se vede și faza a doua, când arhiereul își ia tronul în vremea trisaghionului, ca la o intrare.",
+       "Gestul diaconului cu orarul la „Și în vecii vecilor” e o pildă bună de felul în care un semn practic se preschimbă în ceremonie: la început era semnalul dat stranei că ectenia s-a omis și că vine vremea trisaghionului; pricina s-a uitat, gestul a rămas, iar într-o ramură a tradiției s-a stricat chiar în binecuvântarea poporului cu semnul crucii, ceea ce Foundoulis numește limpede o înțelegere greșită."
+      ],
+      "termeni": [
+       [
+        "trisaghion",
+        "„Sfinte Dumnezeule”; la început tropar de procesiune, apoi imn de intrare."
+       ],
+       [
+        "imn de intrare (al vohodului)",
+        "Troparul cântat la intrarea în biserică, la începutul Liturghiei."
+       ],
+       [
+        "ecfonis",
+        "Sfârșitul doxologic, rostit cu glas, al unei rugăciuni."
+       ],
+       [
+        "trisaghion asmatic",
+        "Forma largă, legată de procesiuni; la înmormântare, în Sâmbăta Mare."
+       ],
+       [
+        "orar",
+        "Fâșia purtată de diacon, cu care dădea semnul stranei."
+       ],
+       [
+        "schima mare",
+        "Slujba marii schime monahale, care păstrează o fază veche."
+       ],
+       [
+        "Trembelas",
+        "Panaiotis Trembelas, „Cele trei Liturghii după codicii existenți în Atena”, 1935."
+       ]
+      ],
+      "intrebari": [
+       [
+        "De ce se zice „Domnului să ne rugăm” înaintea ecfonisului „Că sfânt ești, Dumnezeul nostru”, deși nu urmează nicio rugăciune?",
+        "Pentru că e ultima rămășiță a unei ectenii mari care stătea odinioară exact acolo. Îndemnul diaconesc introduce de obicei, în chip foarte logic, rugăciunile preotului sau cererile diaconești, fiindcă și rugăciunile și ecteniile aduc lui Dumnezeu cererile obștii; aici însă, în locul lor, se introduce un ecfonis care slăvește pe Dumnezeu cel sfânt, fără nicio cerere. Nu e nici vorba de un obicei sfânt, cum se vede mai târziu la îmbrăcarea veșmintelor și la Proscomidie, unde aceleași cuvinte introduc stihuri din psalmi fără legătură cu ele. Explicația e istorică: până în secolul al XI-lea ectenia mare stătea înaintea trisaghionului, urmată de rugăciunea trisaghionului și de ecfonisul ei; când ectenia s-a mutat înaintea antifonului întâi și rugăciunea s-a mutat ca să fie zisă în timpul cântării, au rămas numai cuvintele de început ale ecteniei, care acum introduc singur ecfonisul."
+       ],
+       [
+        "Prin ce faze a trecut intrarea trisaghionului în Liturghie?",
+        "Cinci, pe scurt. Din secolul al V-lea trisaghionul era tropar de procesiune, folosire care supraviețuiește la înmormântare și la trisaghioanele asmatice de la doxologia Sâmbetei Mari și de la praznicele Crucii. Din secolul al VI-lea îl găsim la începutul Liturghiei ca imn de intrare, însoțind stihologia unui psalm, probabil al 79-lea, iar Liturghia începea îndată după el, fără ectenie, ecfonis și rugăciune, cele trei antifoane nefiind încă introduse. În secolele VI–VII se pune înaintea lui al treilea antifon cu un tropar, ca imn de intrare, iar trisaghionul, rămas la locul lui, e precedat de ectenia mare, de rugăciunea trisaghionului și de ecfonisul ei. Din secolul al VII-lea până în al X-lea se adaugă încă două antifoane înaintea celui de al treilea, iar proscomidia se face în timpul lor, ectenia mare rămânând înaintea trisaghionului. Din secolul al XI-lea până în al XIII-lea se petrec trei mutări: proscomidia iese înaintea Liturghiei și devine de sine stătătoare, ectenia mare trece înaintea antifonului întâi, iar rugăciunea trisaghionului începe să se zică după ecfonis, în timpul cântării."
+       ],
+       [
+        "Unde se mai văd slujite fazele vechi?",
+        "Caracterul de imn de intrare se păstrează la Liturghia arhierească, unde arhiereul își ia tronul în timpul cântării „Sfinte Dumnezeule”. Faza a treia, cu trisaghionul precedat de ectenia mare, de rugăciune și de ecfonis, se păstrează în vechea Liturghie a Sfântului Iacov și în slujba schimei mari. Iar Liturghiile Sfântului Vasile legate cu Vecernia — din ajunul Crăciunului și al Bobotezei, din Joia Mare și din Sâmbăta Mare — încep și astăzi cu cântarea „Sfinte Dumnezeule”, fiindcă tot ce stă înaintea ei aparține Vecerniei. Vechea folosire a trisaghionului ca tropar de procesiune se vede la slujba înmormântării și la trisaghioanele largi, asmatice, legate de procesiuni."
+       ],
+       [
+        "De ce sfârșitul ecfonisului e rostit de diacon, și de unde vine gestul cu orarul?",
+        "Într-una din fazele de trecere au stat în paralel două ectenii mari: cea veche, de dinaintea trisaghionului, și una mai nouă, înaintea antifonului întâi, așa că ectenia mare se spunea de două ori — un caz paralel se vede și astăzi, unde ectenia cererilor, „Să plinim”, e prevăzută de două ori, după Vohodul mare și înainte de „Tatăl nostru”. Când a doua ectenie mare era omisă, diaconul, ca un maestru de ceremonii, dădea semn stranei să înceapă trisaghionul îndată după tropare: fie arătând cu orarul către popor, fie, dintr-o înțelegere greșită, însemnând poporul cu semnul crucii, fie însoțind arătarea orarului cu ecfonisul „Și în vecii vecilor”. Intrarea lui era neapărat trebuitoare când se sărea cu totul peste ectenie și când și rugăciunea și ecfonisul se spuneau în taină. La urmă s-a îndătinat o formă de mijloc: diaconul rostește numai începutul ecteniei și sfârșitul ecfonisului, întors către popor și arătându-i orarul, înștiințându-l astfel — chiar dacă pricina s-a uitat — că ectenia s-a omis și că a venit vremea trisaghionului."
+       ],
+       [
+        "Ce dovedește cercetarea lui Trembelas?",
+        "Panaiotis Trembelas, în cartea sa monumentală „Cele trei Liturghii după codicii existenți în Atena”, Atena 1935, paginile 40–45, desfășoară amănunțit evoluția intrării imnului trisaghion în Liturghie și fazele pe care le-a urmat, cu trimiteri la mărturiile din izvoare și din manuscrise, și ajunge la ipoteza dreaptă despre proveniența formei de astăzi. Însemnătatea lucrării pentru întrebările noastre e că ea arată, din manuscrise, că amândouă ciudățeniile — „Domnului să ne rugăm” fără rugăciune și „Și în vecii vecilor” rostit de diacon — nu sunt nici greșeli, nici simboluri, ci urmele pe care le-au lăsat fazele succesive de dezvoltare ale acestui moment al Liturghiei."
+       ]
+      ],
+      "test": [
+       [
+        "„Domnului să ne rugăm” înaintea ecfonisului „Că sfânt ești” este:",
+        [
+         "un obicei sfânt, ca la îmbrăcarea veșmintelor",
+         "rămășița ecteniei mari care stătea odinioară acolo",
+         "o greșeală a edițiilor tipărite"
+        ],
+        1
+       ],
+       [
+        "În secolul al VI-lea trisaghionul era:",
+        [
+         "cântat după Evanghelie",
+         "imn de intrare, cu stihologia unui psalm, Liturghia începând îndată după el",
+         "zis numai în taină"
+        ],
+        1
+       ],
+       [
+        "Proscomidia a devenit slujbă de sine stătătoare:",
+        [
+         "în secolul al V-lea",
+         "între secolele XI și XIII",
+         "după căderea Constantinopolului"
+        ],
+        1
+       ],
+       [
+        "Liturghiile Sfântului Vasile unite cu Vecernia încep cu „Sfinte Dumnezeule” pentru că:",
+        [
+         "așa cere Triodul",
+         "tot ce e înainte aparține Vecerniei, iar Liturghia începea cu trisaghionul",
+         "se omite ectenia mare"
+        ],
+        1
+       ],
+       [
+        "Gestul diaconului cu orarul era, la început:",
+        [
+         "o binecuvântare a poporului",
+         "semnalul dat stranei că ectenia s-a omis și vine vremea trisaghionului",
+         "un semn de cinstire a arhiereului"
+        ],
+        1
+       ],
+       [
+        "Cele două ciudățenii ale acestui moment sunt, după Foundoulis:",
+        [
+         "simboluri ale Treimii",
+         "urmele fazelor succesive de dezvoltare a Liturghiei",
+         "adaosuri slave târzii"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "40. Agnețul și miridele: ce se sfințește pe disc",
+      "intro": "Se preschimbă în Trupul lui Hristos tot ce e pe disc, Agnețul și miridele, sau numai Agnețul? Modulul urmărește tradiția de la Sfântul Simeon al Tesalonicului încolo și, mai ales, adaosul lui needitat din codicele Zagora 23, în care el înșiră toate dovezile luate din rânduiala slujbei.",
+      "retine": "Numai Agnețul se sfințește, numai acesta se înalță, iar preotul, ca și poporul, se împărtășește numai din Agneț, nu din miride, deoarece acestea se sfințesc prin participare, atunci când sunt aruncate în Sfântul Potir, fără însă să se schimbe în Trupul lui Hristos.",
+      "ob": [
+       "să dai răspunsul limpede la întrebarea despre miride",
+       "să arăți cine sunt martorii tradiției și de când",
+       "să arăți ce aduce adaosul din codicele Zagora 23",
+       "să înșiri dovezile luate de Sfântul Simeon din rânduiala slujbei",
+       "să arăți care sunt urmările practice"
+      ],
+      "puncte": [
+       "Care e răspunsul, limpede: numai Agnețul se sfințește, numai acesta se înalță, iar preotul, ca și poporul, se împărtășește numai din Agneț, și nu din miride, deoarece acestea se sfințesc prin participare, atunci când sunt aruncate în Sfântul Potir, fără însă să se schimbe în Trupul lui Hristos.",
+       "Ce urmări practice are tema, și de aceea nu e o chestiune teoretică: înălțarea întregului disc sau numai a Agnețului, și împărtășirea preotului și a poporului din merida sau din Agneț.",
+       "Cine e cel întâi care se ocupă de tema sfințirii totale a miridelor: Simeon, arhiepiscopul Tesalonicului, mort în 1429; miridele fuseseră introduse în practica liturgică bizantină foarte curând înainte, prin secolul al XIII-lea.",
+       "Cine mai scrie în același sens: Teofil Kampanias, Gavriil Sevir al Filadelfiei și cuviosul Nicodim Aghioritul; mărturiile sunt uniforme și se potrivesc întru totul cu cele scrise de Sfântul Simeon.",
+       "Ce mărturii sunt neclare: cea a Sfântului Gherman al Constantinopolului și o referire la miride, tot așa de nedefinită, a Sfântului Nicolae Cabasila.",
+       "Ce hotărâri înclină în partea cealaltă: hotărârile sinoadelor uniate și ale papei Benedict al XIV-lea, 1740–1758, care susțin că și miridele se preschimbă în Trupul lui Hristos; hotărârile papale, spune Foundoulis, nu ne privesc și nu ne interesează pe noi ortodocșii.",
+       "De ce s-a încurcat lucrul: poate că neclaritatea celor două mărturii și trimiterea la practica uniților de rit grec au încurcat lucrurile și au născut întrebarea.",
+       "Ce manuscris aduce lumina nouă: un codex din secolul al XV-lea, păstrat în Zagora din Pilios, care a fost al patriarhului Calinic al III-lea al Constantinopolului și cuprinde lucrări needitate până mai de curând ale Sfântului Simeon — codicele Bibliotecii Comunității Zagora numărul 23.",
+       "Care e valoarea lui deosebită: faptul că însuși Simeon l-a corectat.",
+       "Ce se află acolo: la capitolul 94 al Dialogului, în jurul filelor 34–35, Sfântul Simeon adaugă o completare lungă la cele pe care le scrie despre miride; adaosul a fost publicat de David Balfour în 1981, împreună cu alte lucrări needitate ale lui Simeon.",
+       "Unde se face inserția: exact în punctul unde se sfârșește fragmentul din Dialog cunoscut până atunci, după cuvintele „și să ia cu linguriță din Dumnezeiescul Trup”.",
+       "Ce scrie Simeon în textul care circulase, cu moderația lui obișnuită: „Și e adevărat că toate miridele s-au împărtășit de Trupul și Sângele lui Hristos fiind introduse în potir, și dimpreună cu acestea unite, se împărtășește cel ce se cuminecă cu Trupul și cu Sângele; totuși cel mai bine este, după cum mi se pare, ca preotul să se păzească și să ia cu linguriță din Dumnezeiescul Trup.”",
+       "Ce s-a petrecut din pricina acestei formulări: fie nu s-a înțeles bine poziția limpede a lui Simeon, fie, din expresiile lui „și e adevărat, pe de o parte” și „după cum mi se pare”, cele scrise au fost socotite păreri subiective, personale, neîntemeiate îndeajuns pe tradiția Bisericii.",
+       "Pe cine au încurajat: pe cei care, fie pentru că credeau că și miridele se preschimbă, fie din nebăgare de seamă, îi împărtășeau pe credincioși și din acestea, fără deosebire.",
+       "Ce face Simeon în adaosul său: prin cunoscutul său fel ciclic de a gândi, revine asupra părerilor de mai înainte și, lăsând la o parte orice moderație și pază, le completează, le desfășoară și le întărește cu dovezi luate din tradiția și practica liturgică a Bisericii, „chiar dacă acestea nu sunt o culme dogmatică”.",
+       "Ce accentuează în repetate rânduri: că ele arată tradiția „cea mai veche” și „cea dintru început” a Bisericii și „urmează pururea obiceiurilor Bisericii, așa cum este propovăduit de aceasta”.",
+       "Care e dovada lui cea întâi, din predanie: împărtășirea se transmite așa cum Domnul a predat-o și cum am primit-o de la Sfinții Părinți; Apostolii s-au împărtășit și cu Trupul și cu Sângele Domnului, iar slujitorii, chiar dacă mai înainte s-a făcut unirea Sângelui și a Trupului, se împărtășesc despărțit cu Cinstitul Trup și cu Sângele; așa se împărtășeau și credincioșii, iar linguriță a fost introdusă mai târziu de părinți „pentru anumite întâmplări ulterioare”.",
+       "Cum pune Simeon starea miridelor: ele se unesc cu Cinstitul Sânge și Trup, care a fost făcut „întru părți mici”; și câtă vreme sunt unite „cu totul” și sunt pline de Trupul și Sângele Domnului, împreună cu acestea credinciosul se împărtășește și cu Trupul și Sângele Domnului.",
+       "Ce adaugă totuși numaidecât: că nu trebuie să se facă așa, ci preotul să ia cu linguriță și însuși Trupul și să îl dea celor ce se împărtășesc împreună cu Cinstitul Sânge, așa cum cere dumnezeiasca tradiție; iar pricina e că miridele, aduse în cinstea sfinților și spre iertarea celor vii și a celor adormiți, nu se preschimbă în Trupul lui Hristos, ci numai Agnețul.",
+       "Dovada din proscomidie: la proscomidie se aduce „întru pomenirea Domnului” numai un singur artos; din acesta se scoate Agnețul și se face unirea potirului, iar după aceea, din alte prescuri, se scot și se aduc ofrandă miridele.",
+       "Dovada de la Liturghia Darurilor: când urmează să se săvârșească Liturghia Darurilor, se aduc și alte prescuri, după numărul liturghiilor care urmează, se scot Agnețe, se face unirea, și abia după aceea se scot miridele; numai artosurile sunt aduse „întru pomenirea Domnului”.",
+       "Dovada de la anafură: numai artosul care s-a înălțat și din care s-a scos Agnețul se taie în bucăți și se împarte ca anafură; celelalte prescuri din care s-au scos miridele sfinților nu se numesc anafură. Aceasta e rânduiala veche exactă, iar Simeon amintește că se împărțea ca anafură și prescura din care fusese scoasă părticica Născătoarei de Dumnezeu, „pentru cinstea ei”.",
+       "Dovada din cuvintele sfințirii: la „desăvârșire”, adică la sfințire, preotul zice „și fă pâinea aceasta”, nu „pâinile acestea”, deși pe disc sunt și miride; iar când pe disc sunt mai multe Agnețe, pentru Liturghia Darurilor, atunci zice „pâinile acestea”. După practica de astăzi fraza se spune întotdeauna la singular; Simeon are în vedere o altă tradiție.",
+       "Dovada de la înălțare: preotul înalță numai Agnețul, nu și miridele; iar când sunt mai multe Agnețe, pentru Liturghia Darurilor, le înalță pe toate, dar nu și miridele.",
+       "Dovada de la frângere: când preotul rupe artosul în bucățele, pune în potir „partea de sus” a lui, și nu din miride.",
+       "Dovada de la împărtășire: se împărtășește el, și apoi dă diaconilor părți din Agneț, și nu din miride.",
+       "Dovada de la păstrare: pentru săvârșirea Liturghiei Darurilor mai înainte sfințite se păstrează un artos întreg, nu miride; la fel se face și în Joia Mare, când se păstrează un Agneț întreg, nu miride.",
+       "Dovada de la hirotonie: la hirotonia de preot, arhiereul predă în mâna celui nou hirotonit, ca pe un odor de mare preț, un Agneț întreg."
+      ],
+      "extra": [
+       "Sursa: Ioannis Foundoulis, „Dialoguri liturgice”, volumul V, întrebarea 518, care întregește răspunsurile mai vechi de la întrebările 180, 181 și 182.",
+       "Răspunsul la întrebare se ține minte în trei vorbe și e bine să nu fie amestecat: numai Agnețul se preschimbă; miridele se sfințesc prin participare, când sunt puse în potir; nu se împărtășește nimeni din miride. Deosebirea dintre „a se sfinți prin participare” și „a se preschimba” e toată miezul, și cine o pierde ajunge, cum spune Foundoulis, să împărtășească poporul din miride fără deosebire.",
+       "Felul în care Sfântul Simeon dovedește lucrul e lecția cea mai de folos din tot modulul, fiindcă nu pleacă de la o definiție, ci de la rânduiala slujbei: un singur artos se aduce „întru pomenirea Domnului”; numai din el se scoate Agnețul și se face unirea potirului; numai el se taie ca anafură; la sfințire se zice „pâinea aceasta”, la singular, deși pe disc sunt și miride; numai Agnețul se înalță; numai din Agneț se împărtășesc preotul și diaconii; numai un Agneț întreg se păstrează pentru Liturghia Darurilor și pentru Joia Mare; și un Agneț întreg primește în mână cel nou hirotonit. Toate dovezile sunt de rânduială, iar Simeon o spune cinstit: „chiar dacă acestea nu sunt o culme dogmatică”. Rânduiala nu e dogmă, dar mărturisește ce crede Biserica.",
+       "Povestea codicelui Zagora 23 e și o lecție de filologie: textul Dialogului care a circulat se oprea după cuvintele „și să ia cu linguriță din Dumnezeiescul Trup”, iar formulările moderate ale lui Simeon — „și e adevărat, pe de o parte”, „după cum mi se pare” — au făcut să i se citească poziția ca părere personală. Adaosul, publicat de David Balfour abia în 1981 dintr-un manuscris corectat de Simeon însuși, arată că el o întemeiase pe tradiție și o socotea „cea mai veche” și „cea dintru început”. O singură lipsă de text a ținut veacuri o nedumerire în viață.",
+       "Observația despre linguriță merită reținută pentru orice discuție despre împărtășire: la început slujitorii și credincioșii se împărtășeau despărțit, cu Trupul și apoi cu Sângele, cum s-au împărtășit Apostolii, iar linguriță a fost introdusă mai târziu de părinți „pentru anumite întâmplări ulterioare”. Simeon nu o leapădă, dar cere ca prin ea să se dea și însuși Trupul, nu numai Sângele cu miridele unite în el."
+      ],
+      "termeni": [
+       [
+        "Agneț (Amnos)",
+        "Pecetea scoasă din artosul adus „întru pomenirea Domnului”; numai el se preschimbă."
+       ],
+       [
+        "miride",
+        "Părticelele scoase pentru sfinți, vii și adormiți; introduse prin secolul al XIII-lea."
+       ],
+       [
+        "sfințire prin participare",
+        "Starea miridelor după ce sunt puse în potir: sfințite, dar nepreschimbate."
+       ],
+       [
+        "unirea potirului",
+        "Punerea vinului și a apei, făcută după scoaterea Agnețului."
+       ],
+       [
+        "anafură",
+        "Numai artosul din care s-a scos Agnețul; prescurile miridelor nu se numesc așa."
+       ],
+       [
+        "„desăvârșire”",
+        "Momentul sfințirii, la care se zice „și fă pâinea aceasta”."
+       ],
+       [
+        "codicele Zagora 23",
+        "Manuscris din secolul al XV-lea, corectat de Sfântul Simeon însuși."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Se preschimbă în Trupul lui Hristos tot ce e pe disc?",
+        "Nu. Numai Agnețul se sfințește, numai acesta se înalță, iar preotul, ca și poporul, se împărtășește numai din Agneț, și nu din miride, deoarece acestea se sfințesc prin participare, atunci când sunt aruncate în Sfântul Potir, fără însă să se schimbe în Trupul lui Hristos. Deosebirea dintre a se sfinți prin participare și a se preschimba e miezul întregii teme, iar urmările practice sunt limpezi: la „Sfintele Sfinților” se înalță numai Agnețul, nu discul întreg, și preotul se împărtășește din Agneț, nu din merida lui."
+       ],
+       [
+        "Cine sunt martorii tradiției și de când?",
+        "Cel întâi care se ocupă de tema sfințirii totale a miridelor e Simeon, arhiepiscopul Tesalonicului, mort în 1429 — miridele fuseseră introduse în practica liturgică bizantină foarte curând înainte, prin secolul al XIII-lea. După el scriu în același sens Teofil Kampanias, Gavriil Sevir al Filadelfiei și cuviosul Nicodim Aghioritul, iar mărturiile sunt uniforme și se potrivesc întru totul cu ale lui Simeon. Neclare rămân mărturia Sfântului Gherman al Constantinopolului și o referire tot așa de nedefinită a Sfântului Nicolae Cabasila. În partea cealaltă înclină hotărârile sinoadelor uniate și ale papei Benedict al XIV-lea, 1740–1758, care susțin că și miridele se preschimbă — despre care Foundoulis spune limpede că hotărârile papale nu ne privesc și nu ne interesează pe noi ortodocșii. Neclaritatea celor două mărturii și trimiterea la practica uniților de rit grec sunt, probabil, ce a încurcat lucrurile."
+       ],
+       [
+        "Ce aduce adaosul din codicele Zagora 23?",
+        "În Zagora din Pilios se păstrează un codex din secolul al XV-lea, care a fost al patriarhului Calinic al III-lea al Constantinopolului și cuprinde lucrări needitate ale Sfântului Simeon — codicele Bibliotecii Comunității Zagora numărul 23 — a cărui valoare deosebită stă în faptul că însuși Simeon l-a corectat. La capitolul 94 al Dialogului, în jurul filelor 34–35, el adaugă o completare lungă la cele scrise despre miride, publicată de David Balfour în 1981. Inserția se face exact unde se sfârșea fragmentul cunoscut până atunci, după cuvintele „și să ia cu linguriță din Dumnezeiescul Trup”; textul care circulase se încheia cu o formulare moderată — „Și e adevărat că toate miridele s-au împărtășit de Trupul și Sângele lui Hristos fiind introduse în potir… totuși cel mai bine este, după cum mi se pare, ca preotul să se păzească și să ia cu linguriță din Dumnezeiescul Trup” — iar expresiile „și e adevărat, pe de o parte” și „după cum mi se pare” au făcut să i se socotească poziția părere personală, neîntemeiată pe tradiție, lucru care a încurajat pe cei care împărtășeau poporul și din miride. În adaos, prin felul lui ciclic de a gândi, Simeon revine, lasă la o parte orice moderație și pază, și întărește cele scrise cu dovezi din tradiția și practica liturgică, „chiar dacă acestea nu sunt o culme dogmatică”, accentuând că ele arată tradiția „cea mai veche” și „cea dintru început” a Bisericii."
+       ],
+       [
+        "Care sunt dovezile luate de Sfântul Simeon din rânduiala slujbei?",
+        "Cea întâi e din predanie: împărtășirea se transmite cum Domnul a predat-o și cum am primit-o de la Sfinții Părinți, iar Apostolii s-au împărtășit și cu Trupul și cu Sângele; slujitorii, chiar după unirea Sângelui și a Trupului, se împărtășesc despărțit, și așa se împărtășeau și credincioșii, linguriță fiind introdusă mai târziu „pentru anumite întâmplări ulterioare”. Urmează dovezile de rânduială: la proscomidie se aduce „întru pomenirea Domnului” numai un singur artos, din care se scoate Agnețul și se face unirea potirului, iar miridele se scot pe urmă, din alte prescuri; la Liturghia Darurilor se scot mai multe Agnețe și se face unirea înainte de miride; numai artosul din care s-a scos Agnețul se taie ca anafură, prescurile miridelor nefiind numite anafură; la sfințire se zice „și fă pâinea aceasta”, la singular, deși pe disc sunt și miride, și numai când sunt mai multe Agnețe se zice „pâinile acestea”; la înălțare preotul înalță numai Agnețul, sau toate Agnețele, nu miridele; la frângere pune în potir „partea de sus” a artosului; se împărtășește el și dă diaconilor părți din Agneț; pentru Liturghia Darurilor și pentru Joia Mare se păstrează un artos sau un Agneț întreg, nu miride; iar la hirotonia de preot arhiereul predă în mâna celui nou hirotonit, ca pe un odor de mare preț, un Agneț întreg."
+       ],
+       [
+        "Care sunt urmările practice ale răspunsului?",
+        "Trei, și toate țin de felul în care se slujește. Întâi, la „Sfintele Sfinților” se înalță numai Agnețul, nu discul întreg. Al doilea, preotul se împărtășește din Agneț, nu din merida lui, și dă diaconilor părți din Agneț. Al treilea, credincioșii nu se împărtășesc din miride: ele se sfințesc prin participare, fiind unite cu Trupul și Sângele din potir, dar nu se preschimbă, iar Sfântul Simeon cere ca preotul să ia cu linguriță și însuși Trupul și să îl dea celor ce se împărtășesc împreună cu Cinstitul Sânge, așa cum cere dumnezeiasca tradiție. Tocmai nebăgarea de seamă aici, sau credința greșită că și miridele se preschimbă, i-a făcut pe unii să împartă credincioșilor din miride fără deosebire."
+       ]
+      ],
+      "test": [
+       [
+        "Pe disc se preschimbă în Trupul lui Hristos:",
+        [
+         "tot ce se află acolo",
+         "numai Agnețul; miridele se sfințesc prin participare",
+         "Agnețul și părticica Născătoarei"
+        ],
+        1
+       ],
+       [
+        "Miridele au fost introduse în practica liturgică bizantină:",
+        [
+         "din vremea apostolică",
+         "prin secolul al XIII-lea",
+         "după căderea Constantinopolului"
+        ],
+        1
+       ],
+       [
+        "Cel întâi care se ocupă de tema sfințirii miridelor este:",
+        [
+         "Sfântul Nicolae Cabasila",
+         "Sfântul Simeon al Tesalonicului",
+         "Sfântul Gherman al Constantinopolului"
+        ],
+        1
+       ],
+       [
+        "La sfințire preotul zice „și fă pâinea aceasta”, la singular, pentru că:",
+        [
+         "e o prescurtare",
+         "numai artosul din care s-a scos Agnețul se preschimbă, deși pe disc sunt și miride",
+         "miridele se sfințesc mai târziu"
+        ],
+        1
+       ],
+       [
+        "Anafură se numește, după rânduiala veche exactă:",
+        [
+         "orice prescură adusă",
+         "numai artosul din care s-a scos Agnețul (și, pentru cinstea ei, cea a Născătoarei)",
+         "prescurile miridelor"
+        ],
+        1
+       ],
+       [
+        "Adaosul lui Simeon despre miride a fost publicat:",
+        [
+         "în edițiile tipărite ale Dialogului",
+         "de David Balfour în 1981, din codicele Zagora 23",
+         "de Nicodim Aghioritul"
+        ],
+        1
+       ]
+      ]
      }
     ]
    }
