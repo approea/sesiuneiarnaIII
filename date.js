@@ -14309,6 +14309,462 @@ window.PLATFORMA = {
         1
        ]
       ]
+     },
+     {
+      "titlu": "51. Meditația budistă: experiența directă și personală",
+      "intro": "Ca să încheie cu viața plină de suferință și iluzie, Buddha ia tehnicile yogine din vechea cultură indiană și le îndreaptă. Modulul dă condițiile meditației, legătura dintre „a cunoaște” și „a vedea”, și cuvântul ehipassika, „vino și vezi”, cu tot ce urmează din el pentru înțelesul credinței în budism.",
+      "retine": "În budism, adevăr înseamnă ehipassika: ehi înseamnă „vino!”, iar passa înseamnă „vezi!”. Nu poate fi vorba de o credință în sensul de „a crede că...”, „a primi că...”, ci de un singur lucru, și anume a se angaja la ceva. Cine cunoaște adevărul doar din auzite nu-l cunoaște deloc; doar cel ce a parcurs drumul din el l-a trăit.",
+      "ob": [
+       "să arăți de unde ia Buddha tehnicile meditative și ce face cu ele",
+       "să dai condițiile meditației: singurătate, poziție, respirație",
+       "să explici ce e meditația budistă și ce nu e",
+       "să explici ehipassika și ce înseamnă akalika"
+      ],
+      "puncte": [
+       "Pentru ce folosește Buddha meditația: ca să încheie definitiv cu această viață plină de suferință și iluzie și ca să facă o renaștere pentru viața mistică, care înlesnește apropierea de Nirvana, el recomandă și folosește tehnicile yogine.",
+       "Ce face cu ele: luându-le din vechea cultură și duhovnicie indiană, le îndreaptă și le întregește doar printr-o adâncă „forțare” a noțiunii.",
+       "Ce reiese limpede din scrierile budiste: că încrederea în puterea meditației era deja foarte puternică atunci când a apărut budismul, practica fiind urmată chiar de învățătorii lui Buddha. E cu putință ca Buddha să fi primit tehnicile de meditație de la dascălul său Alara Kalama.",
+       "Ce arată cele mai vechi știri despre practicile meditative: că totdeauna acestea erau lucrate în singurătate. La începuturile budismului, asceții trăiau în locuri izolate și singuratice.",
+       "Textul care o spune: „El își alege vreun loc singuratic, cum ar fi în pădure, lângă un copac, pe un deal, într-o văioagă de munte, într-o peșteră, într-un osuar sau pe o grămadă de paie în câmp deschis și, după ce se întoarce cu blidul de la cerșit și mănâncă ceva, se așază cu picioarele încrucișate, păstrându-și corpul drept și mintea ageră și adunată.”",
+       "Care sunt, deci, întâile condiții pentru meditație: liniștea dinlăuntru desăvârșită și o singurătate netulburată.",
+       "A doua condiție: poziția nemișcată și liniștită a trupului. Ascetul ia o poziție de contemplare, cu privirea cu luare-aminte înainte.",
+       "A treia fază pregătitoare: disciplinarea respirației, care presupune o stăpânire cu luare-aminte și cu știință asupra inspirației și expirației.",
+       "Cum se face: prin supravegherea mișcării abdomenului sau a cursului respirației pe nări, expirația și inspirația îl ajută pe ascet să nu mai respire doar din întâmplare, ci în chip regulat și știut.",
+       "Care e limita: totdeauna respirația trebuie să se desfășoare liber și fără silire. Sunt oprite exercițiile de oprire a respirației din Yoga. Nu e vorba de schimbare, ci doar de o supraveghere știută a respirației.",
+       "Cum se spune în text: „atunci când inspiră prelung, el recunoaște: eu inspir prelung; când inspiră scurt, el recunoaște: eu inspir scurt”.",
+       "Ce nu e meditația budistă: nu are nimic de-a face cu hipnoza sau sugestia și nici nu stă în părăsirea voinței proprii în folosul voinței altuia.",
+       "Ce e, dimpotrivă: o stare duhovnicească făcută în chip știut, în care gândurile nu apar și nu pier cum și când vor ele, ci sunt disciplinate cu știință.",
+       "Prin ce se caracterizează mai ales: prin aceea că luarea-aminte și îndeletnicirea se adună asupra unui singur gând sau asupra unui singur punct; acum e lucrătoare doar o singură imagine, și tocmai de aceea, cu cât izbutim să cugetăm, să păstrăm și să înțelegem mai temeinic acest gând și această imagine, cu atât mai puțin ne tulbură și ne apasă alte gânduri și imagini.",
+       "De ce trebuie dusă mai departe în toată ziua: ca meditația să ajungă la cea mai mare lucrare, trebuie ca această percepere să fie continuată în toate îndeletnicirile zilnice, așa încât nicio concepție greșită să nu străbată din afară asupra conștiinței și să atingă în vreun fel curăția minții.",
+       "Cuvântul care o rezumă: „În ce se vede, trebuie să fie numai ce se vede; în ce se aude, trebuie să fie numai ce se aude; în ce se simte, ca miros, gust sau pipăit, trebuie să fie numai ce se simte; în ce gândește, trebuie să fie numai ce gândește.”",
+       "Cum era Buddha însuși: foarte statornic în această privință. Se spune că, în viața sa de zi cu zi, „mergând să cerșească din casă în casă, păzindu-și poarta simțurilor, bine înfrânat, își umplea iute blidul, cu luare-aminte, gânditor”.",
+       "Teza de temei despre cunoaștere: dacă nu e legată de experiențe personale, orice cunoaștere e la suprafață. Oricâtă cunoaștere ar dovedi cineva vreodată, ea trebuie să izvorască din experiența sa proprie, iar experiență înseamnă „a vedea”.",
+       "Ce a legat mereu Buddha: pe „a cunoaște”, nana sau jnana, cu „a vedea”, passa sau pasya, pentru că „a cunoaște” fără „a vedea” e ceva fără sprijin, fără adâncime.",
+       "Ce înseamnă „a vedea”: „a trăi”, adică a vedea lucrurile așa cum sunt ele, tathata, în ceea ce sunt ele.",
+       "De unde vine toată filosofia lui Buddha: din această vedere, din această experiență.",
+       "Cum se numește ea: „experiența iluminării”, întrucât a fost făcută de Buddha după șapte ani de meditație și cugetare adâncă, și practic tot ce a lucrat el mai târziu pe parcursul întregii sale vieți izvora tocmai din această experiență dinlăuntru făcută de el atunci.",
+       "Ce e metoda experimentală: metoda care face cunoașterea directă, înțeleasă ca o putere de percepere intuitivă.",
+       "Cine nu poate fi socotit ucenic al lui Buddha: cine a primit doar adevărul. Cel ce n-a descoperit el însuși adevărul se socotește că l-a înțeles greșit: el a tratat adevărul ca pe o „dogmă”, ca pe o doctrină căreia trebuie să subscrie îndată și fără condiții, ca pe o simplă tradiție ce trebuie respectată.",
+       "Ce înseamnă adevăr în budism, după cum arată Buddha: ehipassika. Ehi înseamnă „vino!”, iar passa înseamnă „vezi!”. Prin urmare, adevărul înseamnă „vino și vezi!”.",
+       "Ce nu poate fi vorba aici: de o credință, în sensul de „a crede că...”, „a primi că...”. Aici e vorba de un singur lucru, și anume de a se angaja la ceva; toate celelalte vin de la sine.",
+       "Încheierea: cine cunoaște adevărul doar din auzite nu-l cunoaște deloc. Doar cel ce a parcurs drumul din el l-a trăit.",
+       "Ce însemnătate are experiența religioasă în spațiul budisto-hinduist: a unei prefaceri, a unei schimbări a propriei conștiințe.",
+       "Ce nu e experiența: un eveniment sau o întâmplare care se desfășoară în fața ochilor mei și cu mine, ci un eveniment care are loc în mine, o prefacere în propria mea ființă, în lucrarea mea duhovnicească.",
+       "Ce urmează din aceasta: experiența nu poate fi transmisă mai departe doar ca simplă învățătură; ea trebuie făcută în chip cu totul personal. Ce înseamnă prefacerea conștiinței poate înțelege doar acela care trăiește în sine însuși această prefacere.",
+       "Cum numește Buddha învățătura și adevărul său: atemporale, akalika.",
+       "Ce înseamnă aceasta, în vederea lui: nu e vorba de experiențe care au loc doar în anumite vremi, pentru ca în celelalte, când nu au loc, să fie transmise prin mijlocirea credinței. Adevărul e akalika, el însoțește orice vreme și pe fiecare om.",
+       "Ce urmează din acest punct de vedere: budistul de astăzi nu se află, în principiu, nici mai departe și nici mai aproape, în timp, de Nirvana, de Absolut, decât contemporanul lui Buddha, al lui Patanjali sau al lui Șankara.",
+       "Încheierea cea mai însemnată: „adevărul” înseamnă prefacerea conștiinței aici și acum, și nu un eveniment de la începutul unei anume istorii a mântuirii, de la mijlocul sau de la sfârșitul veacurilor."
+      ],
+      "extra": [
+       "Sursa: Nicolae Achimescu, India. Religie și filosofie, capitolul V, secțiunea 5.4, Meditația: experiența directă și personală, paginile 321–325.",
+       "Ultima propoziție a secțiunii e cea mai importantă din tot capitolul pentru un teolog, și manualul a așezat-o acolo anume: adevărul e prefacerea conștiinței aici și acum, nu un eveniment de la începutul, de la mijlocul sau de la sfârșitul istoriei mântuirii. Aceasta e, spus în cuvinte proprii, negarea Întrupării. Creștinismul stă sau cade pe faptul că adevărul S-a petrecut într-un anume an, sub Ponțiu Pilat, și că de atunci lumea e alta. Budistul de astăzi e la aceeași depărtare de Nirvana ca cel din vremea lui Buddha; creștinul de astăzi nu e la aceeași depărtare de Dumnezeu ca omul dinainte de Hristos, fiindcă între ele s-a pus Crucea și Învierea.",
+       "Observă și capcana lui ehipassika, fiindcă e cuvântul cu care budismul se laudă cel mai mult în fața creștinismului: la noi credință, la ei vino și vezi, deci la ei verificare și la noi supunere. Răspunsul e că „vino și vezi” e un cuvânt evanghelic, al lui Filip către Natanael și al lui Hristos către cei doi ucenici, iar Toma a fost chemat să pipăie. Deosebirea nu e între a crede și a vedea, ci în ce vezi: la ei o prefacere a propriei conștiințe, pe care doar tu o poți verifica și nimeni altul; la noi un Om înviat, pe Care L-au văzut cinci sute de frați deodată și despre Care se poate da mărturie. Credința creștină se sprijină pe mărturie, nu în locul vederii, ci pentru că cele văzute s-au petrecut în afara noastră.",
+       "Pentru partea tehnică, reține paralela cu rugăciunea isihastă și, mai ales, locul unde se despart. Comune sunt: locul singuratic, poziția nemișcată a trupului, luarea-aminte la respirație fără silire, adunarea minții într-un singur punct, păzirea simțurilor și ducerea stării din vremea rugăciunii în toată ziua. Deosebirea stă în ce se pune în acel singur punct: aici o imagine sau un gând, în isihasm numele lui Iisus Hristos. Acolo mintea se adună în ea însăși, aici se adună înaintea Cuiva; de aceea, oricât de asemenea ar fi mijloacele, lucrarea nu e aceeași."
+      ],
+      "termeni": [
+       [
+        "Alara Kalama",
+        "Dascălul de la care Buddha a primit probabil tehnicile de meditație."
+       ],
+       [
+        "ehipassika",
+        "„Vino și vezi”; felul budist de a înțelege adevărul."
+       ],
+       [
+        "nana (jnana) / passa (pasya)",
+        "„A cunoaște” și „a vedea”, legate mereu de Buddha."
+       ],
+       [
+        "tathata",
+        "A vedea lucrurile așa cum sunt ele, în ceea ce sunt ele."
+       ],
+       [
+        "akalika",
+        "Atemporal; felul în care Buddha numește învățătura și adevărul său."
+       ]
+      ],
+      "intrebari": [
+       [
+        "De unde ia Buddha tehnicile meditative și ce face cu ele?",
+        "Ca să încheie definitiv cu viața plină de suferință și iluzie și ca să facă o renaștere pentru viața mistică, care înlesnește apropierea de Nirvana, el recomandă și folosește tehnicile yogine, luându-le din vechea cultură și duhovnicie indiană și îndreptându-le și întregindu-le doar printr-o adâncă forțare a noțiunii. Din scrierile budiste reiese limpede că încrederea în puterea meditației era deja foarte puternică atunci când a apărut budismul, practica fiind urmată chiar de învățătorii lui Buddha; e cu putință ca el să fi primit tehnicile de la dascălul său Alara Kalama."
+       ],
+       [
+        "Care sunt condițiile meditației?",
+        "Cele mai vechi știri arată că practicile erau lucrate totdeauna în singurătate, iar la începuturile budismului asceții trăiau în locuri izolate: își alege un loc singuratic, în pădure, lângă un copac, pe un deal, într-o văioagă, într-o peșteră, într-un osuar sau pe o grămadă de paie în câmp deschis și, întors cu blidul de la cerșit, se așază cu picioarele încrucișate, păstrându-și corpul drept și mintea ageră și adunată. Întâile condiții sunt deci liniștea dinlăuntru desăvârșită și o singurătate netulburată; a doua e poziția nemișcată a trupului, cu privirea cu luare-aminte înainte; a treia fază pregătitoare e disciplinarea respirației, cu stăpânire cu luare-aminte asupra inspirației și expirației, prin supravegherea mișcării abdomenului sau a cursului respirației pe nări. Respirația trebuie însă să se desfășoare liber și fără silire, iar exercițiile de oprire a respirației din Yoga sunt oprite: nu e vorba de schimbare, ci doar de supraveghere știută."
+       ],
+       [
+        "Ce este și ce nu este meditația budistă?",
+        "Nu are nimic de-a face cu hipnoza sau sugestia și nici nu stă în părăsirea voinței proprii în folosul voinței altuia; e, dimpotrivă, o stare duhovnicească făcută cu știință, în care gândurile nu apar și nu pier cum și când vor ele, ci sunt disciplinate. Se caracterizează mai ales prin aceea că luarea-aminte se adună asupra unui singur gând sau punct, fiind lucrătoare doar o singură imagine, și cu cât izbutim să cugetăm și să înțelegem mai temeinic acest gând, cu atât mai puțin ne tulbură alte gânduri. Ca să ajungă la cea mai mare lucrare, perceperea trebuie continuată în toate îndeletnicirile zilnice, așa încât nicio concepție greșită să nu atingă curăția minții: în ce se vede trebuie să fie numai ce se vede, în ce se aude numai ce se aude, în ce se simte numai ce se simte, în ce gândește numai ce gândește. Buddha însuși era statornic: mergând să cerșească din casă în casă, își păzea poarta simțurilor, bine înfrânat."
+       ],
+       [
+        "Ce înseamnă ehipassika?",
+        "Dacă nu e legată de experiențe personale, orice cunoaștere e la suprafață; Buddha a legat mereu pe „a cunoaște”, nana, cu „a vedea”, passa, fiindcă a cunoaște fără a vedea e ceva fără sprijin și fără adâncime, iar a vedea înseamnă a trăi, a vedea lucrurile așa cum sunt ele, tathata. Cine a primit doar adevărul nu poate fi socotit ucenic al lui Buddha: cel ce nu l-a descoperit el însuși se socotește că l-a înțeles greșit, tratându-l ca pe o dogmă căreia trebuie să subscrie îndată și fără condiții. Adevărul înseamnă ehipassika: ehi, „vino!”, și passa, „vezi!”, deci „vino și vezi!”. Nu poate fi vorba de o credință în sensul de „a crede că...”, ci de un singur lucru, a se angaja la ceva; toate celelalte vin de la sine. Cine cunoaște adevărul doar din auzite nu-l cunoaște deloc."
+       ],
+       [
+        "Ce înseamnă că adevărul e akalika?",
+        "În spațiul budisto-hinduist, experiența religioasă are însemnătatea unei prefaceri a propriei conștiințe: nu un eveniment care se desfășoară în fața ochilor mei, ci unul care are loc în mine, o prefacere în propria mea ființă, de unde urmează că nu poate fi transmisă ca simplă învățătură, ci trebuie făcută în chip cu totul personal. Buddha numește învățătura și adevărul său atemporale, akalika: nu e vorba de experiențe care au loc doar în anumite vremi, pentru ca în celelalte să fie transmise prin credință, ci adevărul însoțește orice vreme și pe fiecare om. Din acest punct de vedere, budistul de astăzi nu se află nici mai departe, nici mai aproape, în timp, de Nirvana, de Absolut, decât contemporanul lui Buddha, al lui Patanjali sau al lui Șankara: adevărul înseamnă prefacerea conștiinței aici și acum, și nu un eveniment de la începutul unei anume istorii a mântuirii, de la mijlocul sau de la sfârșitul veacurilor."
+       ]
+      ],
+      "test": [
+       [
+        "Exercițiile de oprire a respirației din Yoga sunt, în meditația budistă:",
+        [
+         "cerute",
+         "oprite",
+         "lăsate la alegere"
+        ],
+        1
+       ],
+       [
+        "Ehipassika înseamnă:",
+        [
+         "„crede și te vei mântui”",
+         "„vino și vezi”",
+         "„taci și ascultă”"
+        ],
+        1
+       ],
+       [
+        "„A cunoaște” fără „a vedea” este, după Buddha:",
+        [
+         "de ajuns",
+         "ceva fără sprijin și fără adâncime",
+         "lucrarea dascălului"
+        ],
+        1
+       ],
+       [
+        "Akalika înseamnă:",
+        [
+         "sfânt",
+         "atemporal",
+         "tainic"
+        ],
+        1
+       ],
+       [
+        "Pentru budism, adevărul este:",
+        [
+         "un eveniment din istoria mântuirii",
+         "prefacerea conștiinței aici și acum",
+         "o dogmă primită de la Buddha"
+        ],
+        1
+       ],
+       [
+        "Buddha a primit probabil tehnicile de meditație de la:",
+        [
+         "Ananda",
+         "dascălul său Alara Kalama",
+         "Nagasena"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "52. Mahayana: înțelepciunea antinomică. Ontologie și antiontologie",
+      "intro": "Textele Prajnaparamita afirmă și neagă în același timp același lucru. Modulul arată de ce: nu încearcă să descrie „lucrul în sine”, ci să-i arate irealitatea ființială. De aici ies „ontologia iluzionistă” a Mahayanei și identitatea dintre ciclul reîncarnărilor și Nirvana pentru cel luminat.",
+      "retine": "Toate acele dharma există doar ca entități aparente, ca de altfel tot ce există în general; în esență însă ele sunt „goale”, ireale și iluzorii. Inclusiv cei „luminați” nu sunt altceva decât iluzie și aparență. Aceasta e „ontologia iluzionistă” sau „antiontologia” budismului Mahayana.",
+      "ob": [
+       "să dai cele două feluri de cunoaștere ale mahayaniștilor",
+       "să explici ce înseamnă tathata în hinayana și ce în mahayana",
+       "să arăți ce e antiontologia și unde ajunge ea",
+       "să explici de ce ciclul reîncarnărilor și Nirvana sunt identice pentru cel luminat"
+      ],
+      "puncte": [
+       "Câte feluri de cunoaștere recunosc mahayaniștii: două.",
+       "Întâiul, jnana: de ordin rațional, stând în stăpânirea tuturor învățăturilor logice și raționale, și a fost luat din cărțile budiste hinayaniste. Miezul acestor învățături îl reprezintă constatarea neexistenței unui „eu”, a unui suflet, în cele cinci grupe componente, skandha, ale ființei omenești.",
+       "Al doilea, prajna: de ordin experimental; e ceva trăit, ceva care se trăiește cu întreaga ființă.",
+       "Cum e hotărâtă înțelepciunea mântuitoare în Yogacarabhumi: prajna, ca trăire a unei realități transfenomenale unitare și care covârșește totodată orice limbaj și gândire, e hotărâtă cu același termen întâlnit în budismul hinayana, tathata.",
+       "Ce înseamna tathata în canonul pali: ea caracteriza „existența condiționată”, acel condiționism absolut ca pe o lege universal-valabilă, căreia îi e supusă întreaga lume fenomenală. Mai târziu avea să caracterizeze adevărata ființă a „non-eului”, anatta, a „non-sineității”, nairatmiya.",
+       "Ce înseamnă tathata în vederea mahayanistă: realitatea a tot ce există și e închipuit. Fiind nehotărât, el nu se lasă prins în noțiuni de gândirea discursivă: gândirea rațională nu are apropiere la înțelepciune.",
+       "Ce e, prin urmare, acest „loc”: locul unde rațiunea, gândirea deosebitoare și analitică sunt covârșite și începe să se arate lumea „vacuumului”, sunyata, adică aceea a „sinelui amorf”.",
+       "Cum arată o asemenea lume: în ea nu există nici subiectivitate de sine izolată, nici o obiectivitate care să se afle față în față cu aceasta.",
+       "Cum se poate spune altfel: că acum, în lumea „vacuumului”, tot ce există își găsește propria identitate cu totul altfel, în chip antinomic, adică prin autodepășire, prin desprinderea de sine însuși. Cine nu se atașează de nimic devine liber, adică își face propriu felul primordial de existență al realității.",
+       "Ce fac, deci, textele Prajnaparamita când afirmă și neagă în același timp același lucru: nu încearcă să descrie „lucrul în sine”, ci mai degrabă să-i arate irealitatea ființială, sau „aparenta” sa irealitate ființială, și Absolutul.",
+       "Ce spune Buddha către Subhuti, în acest înțeles: „Cel desăvârșit, tatha gata, Subhuti, această expresie e un sinonim al lui tathata. Cel ce ar afirma, Subhuti, că cel desăvârșit a cunoscut în chip plenar supremul, iluminarea desăvârșită, acela ar grăi un neadevăr și m-a înțeles fals, pentru că pledează pentru ceva neexistent.”",
+       "Cum urmează: „Nu există, Subhuti, vreo dharma, o realitate singularizată, un adevăr parțial, pe care cel desăvârșit a cunoscut-o ca pe ceva suprem, ca pe o iluminare desăvârșită. În acea dharma, adevăr absolut, învățătură, pe care cel desăvârșit a cunoscut-o și a înfățișat-o pe deplin, nu mai există nici adevăr, nici eroare, întrucât ea covârșește orice antinomii.”",
+       "Și încheierea cuvântului: „De aceea învață cel desăvârșit: toate acele dharma, realități, sunt dharma, cuprinsuri de învățătură, ale lui Buddha. Și de ce acest lucru? Toate acele dharma, realități, Subhuti, au fost propovăduite de cel desăvârșit ca non-dharma, non-realități în înțelesul Adevărului absolut. De aceea, toate aceste dharma sunt numite dharma ale lui Buddha.”",
+       "Ce încheiere se desprinde din acest text: de fapt, „ontologia iluzionistă” sau „antiontologia” budismului Mahayana.",
+       "Cum anume: toate acele dharma există doar ca entități aparente, ca de altfel tot ce există în general; în esență însă ele sunt „goale”, ireale și iluzorii. Inclusiv cei „luminați” nu sunt altceva decât iluzie și aparență.",
+       "Cu ce se leagă acest iluzionism: cu învățătura hinayanistă despre „non-sineitatea” și non-substanțialitatea tuturor componentelor existențiale.",
+       "Ce se schimbă totuși în mahayana: tathata nu mai e hotărât doar ca o „non-sineitate” a componentelor existențiale, ci ca o non-ființialitate a lor, dharma-nairatmiya.",
+       "Ce înseamnă aceasta, mai departe: în măsura în care tathata e hotărât ca non-ființialitate a factorilor existențiali, el înseamnă totodată negarea lumii, „încetarea ei înainte de a exista”.",
+       "Până unde merge: de fapt, acest lucru înseamnă inclusiv negarea stării finale de desăvârșire, Nirvana.",
+       "Ce urmează pentru ciclul reîncarnărilor și Nirvana: din această perspectivă, ciclul reîncarnărilor și Nirvana, adică pluralitatea și unitatea, se deosebesc doar în vederea celui nedesăvârșit, întrucât pentru cel luminat ele sunt cu totul identice. Ele sunt ființial „goale”, sunya.",
+       "Care e deosebirea dintre cei doi: în vreme ce omul nedesăvârșit trăiește „vacuitatea”, sunyata, tuturor lucrurilor ca pe o însușire negativă, cel desăvârșit o privește ca pe tathata, ca pe ceva adevărat și real de la sine și pentru sine, ca pe realitatea lumii, dharmata, și ca pe starea de Buddha, buddhata, a celor ce au dobândit luminarea.",
+       "Ce trăiește înțeleptul în această „vacuitate”: toate ființele și pe cei luminați ca pe o unitate ființială și eliberată.",
+       "Ce urmează, practic: nu există nicio deosebire prea mare între omul obișnuit din lume și Buddha.",
+       "Unde stă atunci deosebirea: față de Buddha, care e conștient de firea sa de luminat, cel neluminat trăiește neconștient de starea sa ființială de buddha.",
+       "De ce suferă acesta: întrucât dă prea mare însemnătate unei existențe care se reduce, în arătarea ei, la un aspect curat evenimențial și lipsit de esență, socotindu-se, drept urmare, neeliberat."
+      ],
+      "extra": [
+       "Sursa: Nicolae Achimescu, India. Religie și filosofie, capitolul V, secțiunea 6.1, Înțelepciunea antinomică: ontologie și antiontologie, paginile 325–328.",
+       "Modulul acesta e cel mai greu din capitol și merită citit de două ori, fiindcă aici se vede până unde merge logica budistă dacă e dusă la capăt: negarea lumii, negarea celui luminat și, la urmă, negarea însăși a Nirvanei. Manualul o spune verde: tathata ca non-ființialitate înseamnă negarea lumii, încetarea ei înainte de a exista, și inclusiv negarea stării finale de desăvârșire. Un sistem care, ca să fie coerent, trebuie să-și nege și scopul, se mănâncă singur.",
+       "Nu confunda apofatismul mahayanist cu cel creștin, deși limbajul seamănă până la înșelare: și Dionisie spune că Dumnezeu covârșește orice noțiune, și Prajnaparamita afirmă și neagă deodată același lucru. Deosebirea e în ce rămâne după negare. La Părinți rămâne Persoana, pe Care mintea nu o cuprinde, dar cu Care te poți împărtăși; aici nu rămâne nimic, fiindcă negația nu e un semn de respect față de o taină, ci afirmația că nu e nimic de respectat. Apofatismul creștin e tăcere înaintea Cuiva; antiontologia e tăcere pentru că nu e nimeni.",
+       "Teza că nu există nicio deosebire prea mare între omul obișnuit și Buddha, ci doar aceea că unul e conștient de firea sa de luminat și celălalt nu, e cea mai răspândită idee budistă din Occidentul de astăzi, și o întâlnești în toate cărțile de dezvoltare personală: ești deja ce cauți, doar nu o știi. Răspunsul creștin nu e că omul e josnic, ci că omul e chip al lui Dumnezeu care trebuie să ajungă la asemănare, adică are ceva de primit, nu doar ceva de recunoscut. Dacă e de ajuns să-ți dai seama, nu mai e nevoie nici de pocăință, nici de Mântuitor."
+      ],
+      "termeni": [
+       [
+        "jnana",
+        "Întâia cunoaștere, de ordin rațional, luată din cărțile hinayaniste."
+       ],
+       [
+        "prajna",
+        "A doua cunoaștere, de ordin experimental, trăită cu întreaga ființă."
+       ],
+       [
+        "tathata",
+        "În pali, existența condiționată; în mahayana, realitatea a tot ce există și e închipuit."
+       ],
+       [
+        "sunyata",
+        "„Vacuumul”, lumea „sinelui amorf”."
+       ],
+       [
+        "dharma-nairatmiya",
+        "Non-ființialitatea factorilor existențiali."
+       ],
+       [
+        "dharmata, buddhata",
+        "Realitatea lumii și starea de Buddha a celor luminați."
+       ],
+       [
+        "tatha gata",
+        "„Cel desăvârșit”, sinonim al lui tathata."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt cele două feluri de cunoaștere ale mahayaniștilor?",
+        "Întâiul e jnana, de ordin rațional, stând în stăpânirea tuturor învățăturilor logice și raționale; a fost luat din cărțile budiste hinayaniste, iar miezul lui e constatarea neexistenței unui eu, a unui suflet, în cele cinci grupe componente, skandha, ale ființei omenești. Al doilea e prajna, de ordin experimental: ceva trăit, ceva care se trăiește cu întreaga ființă. În Yogacarabhumi, prajna, ca trăire a unei realități transfenomenale unitare care covârșește totodată orice limbaj și gândire, e hotărâtă cu același termen întâlnit în hinayana, tathata."
+       ],
+       [
+        "Ce înseamnă tathata în hinayana și ce în mahayana?",
+        "În canonul pali, tathata caracteriza „existența condiționată”, acel condiționism absolut ca lege universal-valabilă căreia îi e supusă întreaga lume fenomenală, iar mai târziu avea să caracterizeze adevărata ființă a non-eului, anatta, a non-sineității, nairatmiya. În vederea mahayanistă, tathata însemnează realitatea a tot ce există și e închipuit; fiind nehotărât, nu se lasă prins în noțiuni de gândirea discursivă, fiindcă gândirea rațională nu are apropiere la înțelepciune. E locul unde rațiunea și gândirea deosebitoare și analitică sunt covârșite și începe să se arate lumea vacuumului, sunyata, aceea a sinelui amorf, în care nu există nici subiectivitate de sine izolată, nici o obiectivitate față în față cu ea: acolo tot ce există își găsește identitatea în chip antinomic, prin autodepășire, prin desprinderea de sine, iar cine nu se atașează de nimic devine liber."
+       ],
+       [
+        "Ce este antiontologia budismului Mahayana?",
+        "Când textele Prajnaparamita afirmă și neagă deodată același lucru, ele nu încearcă să descrie lucrul în sine, ci mai degrabă să-i arate irealitatea ființială și Absolutul. Buddha spune către Subhuti că „cel desăvârșit”, tatha gata, e un sinonim al lui tathata, și că cine ar afirma că cel desăvârșit a cunoscut în chip plenar supremul ar grăi un neadevăr, pentru că pledează pentru ceva neexistent; nu există vreo dharma pe care cel desăvârșit să o fi cunoscut ca pe ceva suprem, iar în acea dharma pe care a cunoscut-o și a înfățișat-o nu mai există nici adevăr, nici eroare. Încheierea e „ontologia iluzionistă” sau antiontologia: toate acele dharma există doar ca entități aparente, ca tot ce există în general, dar în esență sunt goale, ireale și iluzorii, iar inclusiv cei luminați nu sunt altceva decât iluzie și aparență. În mahayana tathata nu mai e doar non-sineitate, ci non-ființialitate, dharma-nairatmiya, iar aceasta înseamnă totodată negarea lumii, încetarea ei înainte de a exista, și inclusiv negarea stării finale de desăvârșire, Nirvana."
+       ],
+       [
+        "De ce sunt identice, pentru cel luminat, ciclul reîncarnărilor și Nirvana?",
+        "Din perspectiva antiontologică, ciclul reîncarnărilor și Nirvana, adică pluralitatea și unitatea, se deosebesc doar în vederea celui nedesăvârșit, întrucât pentru cel luminat ele sunt cu totul identice: ele sunt ființial goale, sunya. Deosebirea dintre cei doi oameni e aceasta: în vreme ce omul nedesăvârșit trăiește vacuitatea tuturor lucrurilor ca pe o însușire negativă, cel desăvârșit o privește ca pe tathata, ca pe ceva adevărat și real de la sine și pentru sine, ca pe realitatea lumii, dharmata, și ca pe starea de Buddha, buddhata, a celor ce au dobândit luminarea. În această vacuitate, înțeleptul trăiește toate ființele și pe cei luminați ca pe o unitate ființială și eliberată."
+       ],
+       [
+        "Care e deosebirea dintre omul obișnuit și Buddha?",
+        "Practic, nu există nicio deosebire prea mare între omul obișnuit din lume și Buddha. Față de Buddha, care e conștient de firea sa de luminat, cel neluminat trăiește neconștient de starea sa ființială de buddha. Acesta suferă întrucât dă prea mare însemnătate unei existențe care se reduce, în arătarea ei, la un aspect curat evenimențial și lipsit de esență, socotindu-se, drept urmare, neeliberat."
+       ]
+      ],
+      "test": [
+       [
+        "Cunoașterea de ordin experimental, trăită cu întreaga ființă, se numește:",
+        [
+         "jnana",
+         "prajna",
+         "dharma"
+        ],
+        1
+       ],
+       [
+        "În canonul pali, tathata caracteriza:",
+        [
+         "Nirvana",
+         "existența condiționată",
+         "pe Buddha"
+        ],
+        1
+       ],
+       [
+        "„Ontologia iluzionistă” înseamnă că:",
+        [
+         "doar lumea e iluzorie",
+         "și cei luminați nu sunt altceva decât iluzie și aparență",
+         "Nirvana e singura realitate"
+        ],
+        1
+       ],
+       [
+        "Tathata ca non-ființialitate înseamnă:",
+        [
+         "afirmarea lumii",
+         "negarea lumii și inclusiv a Nirvanei",
+         "identitatea cu atman"
+        ],
+        1
+       ],
+       [
+        "Pentru cel luminat, ciclul reîncarnărilor și Nirvana sunt:",
+        [
+         "opuse",
+         "cu totul identice",
+         "trepte succesive"
+        ],
+        1
+       ],
+       [
+        "„Cel desăvârșit”, tatha gata, este:",
+        [
+         "un nume al lui Brahma",
+         "un sinonim al lui tathata",
+         "numele școlii Yogacara"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "53. Credința în Mahayana. Cele trei giuvaiere",
+      "intro": "Fiindcă adevărata înțelepciune cere o putere de adunare pe care, după budiști, o are doar o mică parte a oamenilor, Mahayana propune celorlalți calea credinței. Modulul arată ce înseamnă această credință, ce nu înseamnă, și cele trei giuvaiere la care se adăpostește credinciosul simplu.",
+      "retine": "Nu e vorba despre o credință într-o revelație, dogme sau adevăruri întărite din punct de vedere intelectual, după cum nu e vorba nici de credința într-o persoană supremă, într-un Dumnezeu, sau de anumite momente succesive ale credinței, așa cum se întâmplă, de pildă, în creștinism sau în alte religii. Sraddha nu desemnează un act curat intelectual, o primire rațională a ceva, ci o atitudine dinlăuntru de încredere față de cineva.",
+      "ob": [
+       "să arăți de ce Mahayana propune calea credinței și pentru cine",
+       "să explici ce nu e și ce e credința budistă",
+       "să arăți de ce ea e o credință strict experimentală și cum nu e doar negativă",
+       "să dai cele trei giuvaiere și rolul fiecăruia"
+      ],
+      "puncte": [
+       "De ce se naște nevoia unei alte căi: adevărata înțelepciune, ca mijloc de desăvârșire, presupune o anumită putere de adunare, condiție care, după concepția și experiența budistă, nu poate fi împlinită decât doar de o mică parte a oamenilor.",
+       "Ce propune Mahayana pentru ceilalți: calea credinței, sraddha, pe care o pot parcurge și cei mai puțin înzestrați din punct de vedere intelectual.",
+       "Cum stau lucrurile cu înțelegerea ei: în ciuda materialului existent din belșug în această privință, însemnătatea adevărată a credinței budiste are multe necunoscute.",
+       "De ce, mai ales: pentru că nu e vorba despre o credință într-o revelație, dogme sau adevăruri întărite din punct de vedere intelectual, după cum nu e vorba nici de credința într-o persoană supremă, într-un Dumnezeu, sau de anumite momente succesive ale credinței, așa cum se întâmplă, de pildă, în creștinism sau în alte religii.",
+       "Ce înseamnă mai mult cuvântul sanscrit sraddha decât lasă să se înțeleagă noțiunea „credință”: el nu desemnează un act curat intelectual, o primire rațională a ceva, ci o atitudine dinlăuntru de încredere față de cineva, iar în cazul de față față de cei ce au dobândit deja luminarea.",
+       "Cu ce e sinonimă, din acest punct de vedere: cu bhakti, care înseamnă devotamentul plin de credință și încredere față de o ființă. De aceea, în planul de desăvârșire a omului, calea credinței devine și o cale a devotamentului față de cineva.",
+       "Când apare credința: în clipa în care cineva se îndreaptă spre drumul eliberării și află întâiul „adevăr” despre caracterul de suferință al întregii existențe.",
+       "Care e izvorul credinței budiste: tot experiența; e ceva trăit. Budistul nu crede în adevăruri abstracte, ci le trăiește.",
+       "Ce a lepădat Buddha: credința într-o autoritate, oricare ar fi firea ei.",
+       "Ce a cerut chiar de la ucenicii săi: totdeauna să nu prefacă învățătura sa într-o dogmă și nici persoana sa într-o autoritate.",
+       "Ce nu dorea: ca ucenicii săi să creadă pur și simplu în cuvintele sale; mai mult decât atât, ei trebuiau să le înțeleagă și să le socotească drept punct de plecare pentru propriile lor hotărâri și experiențe.",
+       "Teza budistă: cunoașterea cea mai înaltă nu poate ajuta la nimic, dacă n-a fost făcută prin strădanii proprii.",
+       "Ce urmează de aici: că în budism avem de-a face cu o credință strict experimentală, o credință trăită și totodată cu putință de trăit.",
+       "Dar de ce nu e numai negativă, având în vedere caracterul universal de suferință al existenței: credinciosul nu se „cufundă” fără nădejde în durerea pricinuită de suferința universală, ci în vreme ce gândește și cugetă asupra întâiului dintre cele patru „adevăruri nobile”, el face deja întâiul pas pe drumul desăvârșirii.",
+       "Cum se leagă celelalte adevăruri: cele despre apariția și nimicirea suferinței, ca și despre calea care duce la nimicirea acesteia, sunt nedespărțit legate de întâiul „adevăr”, care statornicește caracterul universal al suferinței.",
+       "Ce e foarte însemnat pentru înțelegerea credinței mahayaniste: „adăpostirea” la așa-numitele „Trei giuvaiere” ale credinței, adică Buddha, dharma, învățătura, și samgha, comunitatea.",
+       "Ce e fiecare dintre ele: un obiect al credinței, iar pe lângă aceasta ele au un loc deosebit în cult. Multe expresii și afirmații ale credinței budiste pot fi privite ca dezvoltări ale acestor giuvaiere.",
+       "Despre ce e vorba, de fapt: de o „adăpostire” a credinciosului simplu, care se vede mai cu seamă în formele de cult și în formele obișnuite de arătare a credinței.",
+       "Întâiul adăpost, la Buddha: s-a lărgit după aceea și s-a mărit prin cinstirea lui Buddha, o cinstire care a căpătat mai târziu forme felurite; în acest înțeles se amintește în primul rând cinstirea acelui Buddha istoric.",
+       "Ce s-a petrecut odată cu îndumnezeirea lui Sakyamuni: s-a întărit și s-a adâncit încrederea adepților săi în persoana sa.",
+       "Al doilea adăpost, dharma, învățătura lui Buddha: e vorba de cuvântul lui Buddha, așa cum a fost el însemnat în textele de învățătură și în scrierile budiste.",
+       "Cum se apropie budistul de el: cu credință de cuvântul Dascălului, „el ascultă învățătura și cercetează lucrurile pe care le purta în spiritul său și îi face plăcere”.",
+       "Ce nu lipsește din istoria budismului: pildele mișcătoare privitoare la cinstirea scrierilor sacre; transcrierea plină de evlavie a unei sutre e socotită o faptă vrednică de plată.",
+       "Al treilea adăpost, samgha, comunitatea: capătă și el un rol mijlocitor în trăirea credinței budiste.",
+       "De ce: budiștii au fost totdeauna încredințați că desăvârșirea poate fi făcută cel mai bine în sânul comunității.",
+       "Ce s-a petrecut în Mahayana: în ciuda „revoluției” organizatorice, comunitatea a rămas la fel de însemnată și în Mahayana. Samgha joacă un rol foarte însemnat în mijlocirea experiențelor de temei de credință.",
+       "Ce urmează: există deci o comuniune interumană a experiențelor de credință, ca și o comuniune în credință. Această comuniune pe orizontală apare ca o urmare a credinței budiste în comunitate, sau mai bine zis în rolul și lucrarea acestei comunități în planul de desăvârșire a omului.",
+       "Cum stă lucrul cu teologia comunității: firește, până acum nu se poate consemna o „teologie” prea bogată a comunității, dar totuși samgha se numără printre factorii de temei ai mijlocirii eliberării credinciosului și, prin urmare, are un loc însemnat în practica religioasă budistă."
+      ],
+      "extra": [
+       "Sursa: Nicolae Achimescu, India. Religie și filosofie, capitolul V, secțiunea 6.2, Credință și experiență, paginile 328–331.",
+       "Manualul face aici singur comparația cu creștinismul și o face limpede: nu e vorba de credință într-o revelație, în dogme, în adevăruri verificate intelectual, nici de credință într-o persoană supremă, într-un Dumnezeu. Reține negațiile acestea în ordinea lor, fiindcă sunt exact răspunsul la întrebarea de examen despre deosebirea dintre credința budistă și cea creștină. Sraddha e o atitudine de încredere față de cineva care a ajuns la luminare, deci față de un om reușit, nu față de Dumnezeu Care S-a descoperit.",
+       "Comparația cea mai folositoare e cea dintre cele trei giuvaiere și ce ar fi corespondentul creștin, cu grija de a nu face o echivalență falsă. La Buddha, dharma și samgha răspund Hristos, Evanghelia și Biserica, dar fiecare în alt fel: Buddha e un dascăl pe care cinstirea l-a îndumnezeit după moarte, Hristos e Dumnezeu Care S-a făcut om; dharma e învățătura unui înțelept, Evanghelia e Cuvântul lui Dumnezeu; samgha e o obște de nevoitori care se ajută, Biserica e Trupul lui Hristos, în care primim harul, nu doar sprijinul. Observă și cinstea adusă sutrei copiate de mână: evlavia pentru textul sfânt e o pornire omenească adâncă, pe care o găsești și la noi în cinstirea Evangheliei de pe Sfânta Masă.",
+       "Nota despre îndumnezeirea lui Sakyamuni e însemnată pentru istoria religiilor: un om care a lepădat orice autoritate, care le-a cerut ucenicilor să nu facă din persoana lui o autoritate și din învățătura lui o dogmă, a fost făcut zeu de cei ce l-au urmat, iar încrederea în persoana sa s-a adâncit tocmai prin asta. Arată că trebuința omului de a se închina cuiva nu se poate stinge prin hotărâre, ci își găsește obiectul oricum. De aceea întrebarea nu e dacă omul se va închina, ci Cui."
+      ],
+      "termeni": [
+       [
+        "sraddha",
+        "Credința ca atitudine dinlăuntru de încredere față de cineva; nu act intelectual."
+       ],
+       [
+        "bhakti",
+        "Devotamentul plin de credință și încredere față de o ființă; sinonim al credinței aici."
+       ],
+       [
+        "cele Trei giuvaiere",
+        "Buddha, dharma și samgha, adăposturile credinciosului."
+       ],
+       [
+        "dharma",
+        "Al doilea giuvaier: învățătura, cuvântul lui Buddha din scrierile budiste."
+       ],
+       [
+        "samgha",
+        "Al treilea giuvaier: comunitatea, mijlocitoare a eliberării credinciosului."
+       ],
+       [
+        "Sakyamuni",
+        "Numele lui Buddha istoric, cinstit și apoi îndumnezeit de adepți."
+       ]
+      ],
+      "intrebari": [
+       [
+        "De ce propune Mahayana calea credinței și pentru cine?",
+        "Pentru că adevărata înțelepciune, ca mijloc de desăvârșire, presupune o anumită putere de adunare, condiție care, după concepția și experiența budistă, nu poate fi împlinită decât de o mică parte a oamenilor. Pentru ceilalți, care nu au acest mijloc de desăvârșire, Mahayana propune calea credinței, sraddha, pe care o pot parcurge și cei mai puțin înzestrați din punct de vedere intelectual. În ciuda materialului existent din belșug, însemnătatea adevărată a credinței budiste are multe necunoscute."
+       ],
+       [
+        "Ce nu este și ce este credința budistă?",
+        "Nu e vorba despre o credință într-o revelație, în dogme sau în adevăruri întărite din punct de vedere intelectual, după cum nu e vorba nici de credința într-o persoană supremă, într-un Dumnezeu, sau de anumite momente succesive ale credinței, așa cum se întâmplă, de pildă, în creștinism sau în alte religii. Cuvântul sanscrit sraddha înseamnă mai mult decât lasă să se înțeleagă noțiunea „credință”: nu desemnează un act curat intelectual, o primire rațională a ceva, ci o atitudine dinlăuntru de încredere față de cineva, iar aici față de cei ce au dobândit deja luminarea. Din acest punct de vedere e sinonimă cu bhakti, devotamentul plin de credință și încredere față de o ființă, iar calea credinței devine și o cale a devotamentului față de cineva."
+       ],
+       [
+        "De ce e credința budistă strict experimentală și de ce nu e doar negativă?",
+        "Credința apare în clipa în care cineva se îndreaptă spre drumul eliberării și află întâiul adevăr despre caracterul de suferință al întregii existențe, iar izvorul ei e tot experiența: budistul nu crede în adevăruri abstracte, ci le trăiește. Buddha a lepădat credința într-o autoritate, oricare ar fi firea ei, și a cerut chiar de la ucenici să nu prefacă învățătura sa într-o dogmă și nici persoana sa într-o autoritate; nu dorea să creadă pur și simplu în cuvintele sale, ci să le înțeleagă și să le socotească punct de plecare pentru propriile hotărâri și experiențe, fiindcă cunoașterea cea mai înaltă nu ajută la nimic dacă n-a fost făcută prin strădanii proprii. De aici urmează o credință trăită și totodată cu putință de trăit; iar ea nu e doar negativă, fiindcă credinciosul nu se cufundă fără nădejde în durerea suferinței universale, ci, cugetând asupra întâiului dintre cele patru adevăruri nobile, face deja întâiul pas pe drumul desăvârșirii, celelalte adevăruri fiind nedespărțit legate de el."
+       ],
+       [
+        "Care sunt cele trei giuvaiere?",
+        "Buddha, dharma, adică învățătura, și samgha, adică comunitatea. Fiecare e un obiect al credinței și are un loc deosebit în cult, iar multe expresii ale credinței budiste pot fi privite ca dezvoltări ale acestor giuvaiere; e vorba de o adăpostire a credinciosului simplu, văzută mai cu seamă în formele de cult. Întâiul adăpost, la Buddha, s-a lărgit prin cinstirea lui, în primul rând a lui Buddha istoric, iar odată cu îndumnezeirea lui Sakyamuni s-a întărit și adâncit încrederea adepților în persoana sa. Al doilea e dharma, cuvântul lui Buddha așa cum a fost însemnat în textele de învățătură, de care budistul se apropie cu credință, ascultând învățătura și cercetând lucrurile pe care le purta în spiritul său; transcrierea plină de evlavie a unei sutre e socotită faptă vrednică de plată."
+       ],
+       [
+        "Ce rol are samgha?",
+        "Comunitatea capătă un rol mijlocitor în trăirea credinței budiste, fiindcă budiștii au fost totdeauna încredințați că desăvârșirea poate fi făcută cel mai bine în sânul comunității. În ciuda revoluției organizatorice, comunitatea a rămas la fel de însemnată și în Mahayana, iar samgha joacă un rol foarte însemnat în mijlocirea experiențelor de temei de credință. Urmează deci o comuniune interumană a experiențelor de credință, ca și o comuniune în credință; această comuniune pe orizontală apare ca o urmare a credinței budiste în comunitate, sau mai bine zis în rolul și lucrarea acestei comunități în planul de desăvârșire a omului. Până acum nu se poate consemna o teologie prea bogată a comunității, dar samgha se numără printre factorii de temei ai mijlocirii eliberării credinciosului."
+       ]
+      ],
+      "test": [
+       [
+        "Calea credinței e propusă de Mahayana pentru:",
+        [
+         "călugări",
+         "cei mai puțin înzestrați intelectual, care nu pot ajunge la înțelepciune",
+         "mireni bogați"
+        ],
+        1
+       ],
+       [
+        "Credința budistă este, după manual:",
+        [
+         "credință într-o revelație și în dogme",
+         "o atitudine dinlăuntru de încredere față de cineva, nu un act intelectual",
+         "credința într-o persoană supremă"
+        ],
+        1
+       ],
+       [
+        "Sraddha e sinonimă cu:",
+        [
+         "prajna",
+         "bhakti",
+         "jnana"
+        ],
+        1
+       ],
+       [
+        "Cele trei giuvaiere sunt:",
+        [
+         "Buddha, Nirvana, karma",
+         "Buddha, dharma, samgha",
+         "jnana, prajna, sraddha"
+        ],
+        1
+       ],
+       [
+        "Buddha le-a cerut ucenicilor:",
+        [
+         "să creadă în cuvintele sale",
+         "să nu facă din învățătura lui o dogmă, nici din persoana lui o autoritate",
+         "să-l cinstească drept zeu"
+        ],
+        1
+       ],
+       [
+        "Desăvârșirea poate fi făcută cel mai bine, după budiști:",
+        [
+         "în singurătate deplină",
+         "în sânul comunității",
+         "la curtea regelui"
+        ],
+        1
+       ]
+      ]
      }
     ]
    }
