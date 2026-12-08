@@ -20275,6 +20275,326 @@ window.PLATFORMA = {
         0
        ]
       ]
+     },
+     {
+      "titlu": "29. Rugăciunile și ecfonisele Liturghiei. Citirea în taină sau cu glas tare",
+      "intro": "Modulele care urmează sunt scrise din „Dialogurile liturgice” ale lui Ioannis Foundoulis, răspunsuri la întrebări puse de preoți de parohie. Întâiul ia cea mai de temei dintre ele: ce este o rugăciune, ce este un ecfonis, unde trebuie spusă rugăciunea și dacă se citește în taină sau în auzul poporului.",
+      "retine": "Între rugăciuni și ecfonise există o legătură de nedesfăcut: rugăciunea formulează cererea, iar ecfonisul slăvește pe Dumnezeul Treimic cu privire la cererea rugăciunii. Nicolae Cabasila numește ecfonisul „pricina” sau „motivația” rugăciunii. Locul drept și cel de la început al rugăciunilor e tocmai înaintea fiecărui ecfonis, care logic, organic și nedespărțit îi aparține.",
+      "ob": [
+       "să explici legătura dintre rugăciune și ecfonis, cu temeiul din Cabasila",
+       "să arăți ce este ecfonisul și de ce se numește așa",
+       "să arăți cum s-au mutat rugăciunile de la locul lor și de ce e o greșeală",
+       "să dai starea dezbaterii despre citirea în taină sau cu glas tare",
+       "să arăți ce se poate îndrepta de îndată, și ce nu e nicicum îngăduit"
+      ],
+      "puncte": [
+       "Care e legătura dintre rugăciuni și ecfonise: una de nedesfăcut. Lucrul se vede limpede din punerea față în față a cuprinsului fiecărei rugăciuni cu ecfonisul ei, care arată tocmai unitatea ei.",
+       "Cum lucrează fiecare: rugăciunea formulează cererea, iar ecfonisul slăvește pe Dumnezeul Treimic cu privire la cererea rugăciunii.",
+       "Ce spune Fericitul Nicolae Cabasila, în Tălcuirea Dumnezeieștii Liturghii, urmărind să arate tocmai această legătură: numește ecfonisul „pricina” sau „motivația” rugăciunii: „Adaugă și pricina pentru care el, preotul, cere acestea și Dumnezeu le dăruiește cele cerute în chip drept”; ori: „adaugă o pricină foarte potrivită... și această motivație”, „săvârșind rugăciunea, această motivație, că fiind, ecfonisul, parte de final, este și doxologie”.",
+       "Când are dreptate: cel puțin în cazurile în care ecfonisul are caracter cauzal și începe cu particula de legătură „că” ori cu expresia „căci Tu ești” și cele asemenea.",
+       "Cum se mai vede legătura: uneori cuvintele ecfonisului amintesc textul rugăciunii, ca de pildă în a unsprezecea rugăciune a Utreniei, în rugăciunea de la Sfinte Dumnezeule, în rugăciunea de la ectenia morților și în multe altele.",
+       "Ce cuprinde titlul rugăciunii: „Rugăciunea ecteniei mari”, „Rugăciunea punerii înainte”, „Rugăciunea heruvicului” nu se referă numai la rugăciune, ci cuprinde și ecfonisul care o încheie.",
+       "Ce înseamnă, atunci, cuvântul „ecfonis” pus între cele două: nu că de aici încolo e ceva despărțit de rugăciune, ci arată modul rostirii lui, care va fi deosebit de modul citirii rugăciunii.",
+       "Ce e, deci, ecfonisul: un epilog doxologic al fiecărei rugăciuni, care se rostește melodic; ek-fonos însemnează „din” sau „cu glas mai înalt”.",
+       "Ce fel de termen e: se poate socoti un fel de termen muzical, asemenea termenului „psalmodie sau cântare ecfonetică”, care arată modul de citire melodică a textelor sfinte.",
+       "Ce e, dimpotrivă, rugăciunea: corpul principal al textului, și se citește fie „în auzul” poporului, după rânduiala mai veche, care e încă în putere și astăzi la Sfintele Taine, afară de Dumnezeiasca Liturghie, fie „în taină”, cum s-a impus mai târziu să se facă la rugăciunile Liturghiei și ale altor câtorva slujbe, adică Vecernia și Utrenia.",
+       "De unde se mai vede că așa stau lucrurile: din acele rugăciuni care fie se citesc în întregime în auzul poporului, rugăciunea amvonului, a litiei, rugăciunile nunții, ale maslului, fie se citesc în întregime în taină, rugăciunea „vremii”, a imnului heruvic, a vohodului, cea din timpul ecteniei mari a Botezului; în ele rugăciunea și ecfonisul alcătuiesc un text neîntrerupt, care nu e tăiat de arătarea „cu glas tare” ori „ecfonis”, tocmai pentru că sfârșitul rugăciunii e ecfonisul.",
+       "Cum s-au unit cărțile: când au început cărțile diaconești și preoțești să se unească într-un singur text liturgic, de obicei rugăciunile intră după cel întâi îndemn diaconesc, „În pace Domnului să ne rugăm” ori „Încă și încă”, iar după textul rugăciunii urmează cererile diaconești obișnuite, apoi ecfonisul, de vreme ce într-un fel sau altul preotul ar citi rugăciunea în același timp cu cele diaconești și ar aștepta să sfârșească diaconul ca să spună rugăciunea.",
+       "Ce greutate și mai mare era când preotul slujea singur, fără diacon: zicea singur și cele ale diaconului, iar rugăciunile potrivite fie le muta în vremea cântării antifoanelor ori a trisaghionului, fie a chinonicului.",
+       "Ce s-a petrecut prin asta: s-a spart unitatea organică a rugăciunii cu ecfonisul ei. Ecfonisul, ca un moment foarte puternic înrădăcinat, și-a păstrat locul său de la început; rugăciunea însă, fiindcă se spunea în taină, s-a micșorat și a început să caute sprijin ici și colo, cu toate că ea e elementul de temei și principal al ierurgiei.",
+       "Ce au urmat edițiile tipărite: tradiția alterată a manuscriselor mai noi. În anii din urmă s-a făcut o încercare vrednică de laudă, în edițiile oficiale de la Apostoliki Diakonia, de întoarcere la ordinea cea veche și dreaptă, și s-au retipărit rugăciunile cu ecfonisele lor.",
+       "Ce încheiere trage Foundoulis: acolo trebuie să rămână în edițiile următoare și acolo trebuie să se rostească în timpul săvârșirii Dumnezeieștii Liturghii. Mutarea rugăciunilor de la locul lor drept e ceva care trebuie să încetăm a mai face: ea distruge fără leac structura Sfintei Taine. Locul drept și cel de la început al rugăciunilor e tocmai înaintea fiecărui ecfonis, care logic, organic și nedespărțit îi aparține.",
+       "Cum stă dezbaterea despre citirea în taină sau cu glas tare: ea a stârnit în vremurile din urmă reacții și polarizări, care nu ajută la cercetarea ei fără prejudecăți și cu seriozitate.",
+       "Cum e judecată de Foundoulis: subiectul a rămas încurcat în mărunte poziții opuse, și ne jucăm cu el acolo unde nu e loc de joacă. E totuși liniștitor faptul că însuși patriarhul ecumenic a subliniat de curând nevoia studierii lui: cu alte cuvinte, nu e un subiect „închis” și nu atârnă de vreo preferință sau poziționare religioasă.",
+       "Care e observația cea mai cinstită pe care o face: faptul că citirea rugăciunilor cu glas tare a fost primită în Grecia de clerici care aparțineau unor organizații religioase apărute în veacul acesta a vătămat, dintr-un punct de vedere, întreaga chestiune; adică a stârnit poziționări potrivnice ale altora, având ca singură pricină faptul că acest fel de citire era propriu organizațiilor religioase.",
+       "Care era totuși scopul lor: evident și sfânt, adică să ia parte poporul la cele ce se săvârșesc, apropiindu-se de-a dreptul de textul sfânt al rugăciunilor, fie auzindu-le, fie citindu-le din cărțile ajutătoare potrivite.",
+       "Ce s-a schimbat astăzi: datorită răspândirii largi a mijloacelor tehnice, e cu putință să se audă textele care se citesc în chip normal, chiar dacă există toți acei factori potrivnici care în vechime făceau lucrul cu neputință. De ceva vreme s-au introdus și în biserici microfoane și boxe, care, dacă nu se exagerează cu ele, ușurează simțitor participarea poporului.",
+       "Ce stă totuși împotrivă: s-a făcut de veacuri o tradiție în legătură cu citirea în taină a rugăciunilor, iar aceasta e astăzi general impusă în toată rânduiala Bisericii Ortodoxe.",
+       "Care e piedica cea mai serioasă: nu teama de reacții potrivnice, și cu atât mai puțin argumentul lipsit de seriozitate că preoții vor avea greutăți în citirea rugăciunilor, ci neputința unei abordări generale și panortodoxe a problemei, astfel încât să se ocolească o nedorită despărțire în practica de cult a Bisericilor Ortodoxe.",
+       "Ce răspunde el argumentului cu greutatea citirii: chiar și în vremile de necultură, deontologia liturgică cerea slujitorilor să citească în auzul poporului texte foarte grele, cum sunt rugăciunile Aghiasmei Mari și ale plecării genunchilor de la Cincizecime, care se spuneau o singură dată în an, în vreme ce Liturghia Sfântului Ioan Hrisostom se săvârșește în fiecare zi; de altfel, s-a îmbunătățit simțitor nu numai nivelul de învățătură al poporului, ci și al clerului.",
+       "Ce se poate face, totuși, de îndată: cateheza liturgică sistematică și tălmăcirea rugăciunilor Liturghiei în predici, în omilii, în prelegeri și în cateheze, lucru neapărat trebuitor și de la sine înțeles, fie că rugăciunile se citesc în taină, fie cu glas tare.",
+       "Ce ajută de asemenea: folosirea culegerilor de texte liturgice, cu tălmăcire ori numai cu textul original; e de ajuns însă ca folosirea lor să fie vremelnică, astfel încât credincioșii să se poată la un moment dat lepăda de ele, ca să nu se prefacă spațiul bisericii în sală de lectură și, în loc să se unească în vremea cultului, credincioșii să se însingureze.",
+       "Care e totuși pasul cel mai serios de îndreptare: să se spună rugăciunile la locul lor, adică înaintea ecfoniselor lor, lucru făcut deja în edițiile mai noi ale Liturghierelor.",
+       "Cum să se citească: cu luarea-aminte cuvenită și în ritm normal, fără ca preotul să fie cuprins de grija dacă vremea în care citește poate fi acoperită de cântăreț sau nu. Mulți slujitori buni fac aceasta cu izbândă: citesc rugăciunile cu ton scăzut și își înalță puțin glasul atunci când cântărețul sfârșește cântarea, astfel încât să nu se facă o pauză goală și cuvintele rugăciunii să se audă.",
+       "Ce nu e nicicum îngăduit: să se treacă cu vederea rugăciunile, nici să se zică în grabă, nici să se zică în timpul Apostolului, al Crezului, al rugăciunii domnești sau la chinonic. Această neorânduială lipsită de credință e distrugătoare pentru săvârșirea cuviincioasă și cu bună rânduială a cultului dumnezeiesc.",
+       "Cum încheie: fără fapte pripite și necercetate, fără opriri sau îndemnuri, tradiția își va găsi treptat drumul propriu; în clipa de față trecem printr-o perioadă de stări și de căutări de trecere.",
+       "Cum se împart rugăciunile la Liturghia în sobor: după prevederile mai noi ale Liturghierului, pentru ecfonise nu e nicio problemă, prevederile tipiconale lămurind lucrul.",
+       "Cine ține binecuvântările cele mai însemnate: protosul, nu ca să-și arate întâietatea față de preoții împreună slujitori, ci după rânduială. Afară de „Binecuvântată este împărăția” de la începutul Liturghiei, el binecuvintează neapărat și intrarea, „Binecuvântată este intrarea sfinților Tăi”, scaunul cel de sus, „Binecuvântat ești Cel de pe scaunul slavei”, și binecuvintează poporul înainte de Evanghelie, la „Și să fie milele” și la apolis. Celelalte binecuvântări de la mijloc e bine să fie împărțite celorlalți preoți slujitori.",
+       "Ce temei dă pentru împărțirea lor: Sfântul Simeon al Tesalonicului, foarte acrivic în privința rânduielii liturgice, arată că la Liturghia arhierească pe cititorul pericopei apostolice, înainte și după citire, nu îl binecuvintează arhiereul, ci al doilea arhiereu, dacă este unul."
+      ],
+      "extra": [
+       "Sursa: Prof. dr. Ioannis Foundoulis, „Dialoguri liturgice. Răspunsuri la probleme liturgice”, volumele IV și V, întrebările 410, 551, 553, 554 și 570.",
+       "Modulul acesta e cel mai de folos dintre toate pentru slujirea de fiecare zi, fiindcă așază o regulă de care vei avea nevoie la fiecare Liturghie: rugăciunea se spune înaintea ecfonisului ei, nu oriunde apuci. Motivul e teologic, nu de rânduială: ecfonisul e doxologia care încheie cererea, deci cele două alcătuiesc un singur act. Când muți rugăciunea la antifoane sau la chinonic ca să-ți iasă vremea, ai rupt cererea de slăvirea ei; Foundoulis spune că asta distruge fără leac structura Tainei. Edițiile noi de Liturghier au îndreptat lucrul, deci nu ai nici măcar scuza cărții.",
+       "Felul în care tratează chestiunea citirii cu glas tare merită luat ca pildă de cumpătare. El nu dă verdict, ci deosebește limpede: scopul celor care au început citirea cu glas tare era sfânt, adică participarea poporului; piedica adevărată nu e că preoților le-ar fi greu, ci că o schimbare într-o singură Biserică locală ar face despărțire în practica panortodoxă; iar între timp se poate face catehizare liturgică și se pot folosi cărțile ajutătoare. Ține minte și observația lui despre cărți: dacă rămân pentru totdeauna în mâna credincioșilor, biserica ajunge sală de lectură și oamenii se însingurează tocmai acolo unde ar trebui să se unească.",
+       "Reține pentru examen cele patru opriri cu care încheie, fiindcă sunt formulate ca o regulă: rugăciunile nu se trec cu vederea, nu se zic în grabă, nu se zic în timpul Apostolului sau al Crezului, și nu se zic la rugăciunea domnească sau la chinonic. Iar pentru Liturghia în sobor reține care binecuvântări rămân la protos: Binecuvântată este împărăția, intrarea, scaunul cel de sus, înainte de Evanghelie, Și să fie milele, și apolisul; restul se împart."
+      ],
+      "termeni": [
+       [
+        "ecfonis",
+        "De la ek-fonos, „cu glas mai înalt”; epilogul doxologic al rugăciunii, rostit melodic."
+       ],
+       [
+        "rugăciune",
+        "Corpul principal al textului liturgic, care formulează cererea."
+       ],
+       [
+        "citire în taină (mistikos)",
+        "Felul impus mai târziu la Liturghie, Vecernie și Utrenie."
+       ],
+       [
+        "citire în auzul poporului (ekfonos)",
+        "Rânduiala mai veche, păstrată și azi la Sfintele Taine."
+       ],
+       [
+        "Nicolae Cabasila",
+        "Numește ecfonisul „pricina” sau „motivația” rugăciunii."
+       ],
+       [
+        "protos",
+        "Cel întâi dintre preoții slujitori, care ține binecuvântările cele mai însemnate."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care este legătura dintre rugăciune și ecfonis?",
+        "Una de nedesfăcut, care se vede din punerea față în față a cuprinsului fiecărei rugăciuni cu ecfonisul ei: rugăciunea formulează cererea, iar ecfonisul slăvește pe Dumnezeul Treimic cu privire la cererea rugăciunii. Fericitul Nicolae Cabasila, în Tălcuirea Dumnezeieștii Liturghii, numește ecfonisul „pricina” sau „motivația” rugăciunii, spunând că preotul adaugă pricina pentru care cere acestea și Dumnezeu le dăruiește în chip drept; are dreptate cel puțin acolo unde ecfonisul are caracter cauzal și începe cu „că” sau „căci Tu ești”. Uneori cuvintele ecfonisului amintesc chiar textul rugăciunii, ca în a unsprezecea rugăciune a Utreniei sau în rugăciunea de la Sfinte Dumnezeule. Titlul „Rugăciunea ecteniei mari” sau „Rugăciunea punerii înainte” nu se referă doar la rugăciune, ci cuprinde și ecfonisul care o încheie; cuvântul „ecfonis” pus între ele nu arată o despărțire, ci felul rostirii."
+       ],
+       [
+        "Ce este ecfonisul?",
+        "Un epilog doxologic al fiecărei rugăciuni, care se rostește melodic: ek-fonos înseamnă „din” sau „cu glas mai înalt”. Se poate socoti un fel de termen muzical, asemenea termenului „cântare ecfonetică”, care arată modul de citire melodică a textelor sfinte. Rugăciunea, dimpotrivă, e corpul principal al textului și se citește fie în auzul poporului, după rânduiala mai veche, încă în putere la Sfintele Taine, fie în taină, cum s-a impus mai târziu la Liturghie, Vecernie și Utrenie. Că așa stau lucrurile se vede din rugăciunile care se citesc în întregime într-un singur fel — a amvonului, a litiei, ale nunții și ale maslului cu glas tare, iar cea a vremii, a heruvicului, a vohodului în taină — în care rugăciunea și ecfonisul alcătuiesc un text neîntrerupt."
+       ],
+       [
+        "Cum s-au mutat rugăciunile de la locul lor?",
+        "Când cărțile diaconești și preoțești au început să se unească într-un singur text, rugăciunile intrau de obicei după cel întâi îndemn diaconesc, apoi urmau cererile și ecfonisul. O greutate mai mare era când preotul slujea singur, fără diacon: zicea și cele ale diaconului, iar rugăciunile potrivite le muta în vremea cântării antifoanelor, a trisaghionului sau a chinonicului. Prin asta s-a spart unitatea organică a rugăciunii cu ecfonisul ei: ecfonisul, puternic înrădăcinat, și-a păstrat locul, iar rugăciunea, fiindcă se spunea în taină, s-a micșorat și a început să caute sprijin ici și colo, deși ea e elementul de temei al ierurgiei. Edițiile tipărite au urmat tradiția alterată a manuscriselor mai noi, iar în anii din urmă edițiile oficiale de la Apostoliki Diakonia s-au întors la ordinea cea veche, retipărind rugăciunile cu ecfonisele lor. Mutarea rugăciunilor de la locul lor drept trebuie să încetăm a o face, fiindcă distruge fără leac structura Sfintei Taine: locul drept e tocmai înaintea fiecărui ecfonis, care logic, organic și nedespărțit îi aparține."
+       ],
+       [
+        "Cum stă chestiunea citirii rugăciunilor în taină sau cu glas tare?",
+        "Ea a stârnit în vremurile din urmă reacții și polarizări care nu ajută la cercetarea fără prejudecăți, iar subiectul a rămas încurcat în poziții opuse, deși nu e un subiect închis, însuși patriarhul ecumenic subliniind nevoia studierii lui. Foundoulis observă cinstit că citirea cu glas tare a fost primită în Grecia de clerici din organizații religioase apărute în veacul acesta, lucru care a stârnit poziționări potrivnice având ca singură pricină acest fapt, deși scopul lor era sfânt: participarea poporului la cele ce se săvârșesc. Astăzi mijloacele tehnice, microfoanele și boxele, dacă nu se exagerează cu ele, ușurează simțitor auzirea textelor; dar s-a făcut de veacuri o tradiție a citirii în taină, general impusă în toată Ortodoxia, iar piedica serioasă nu e teama de reacții, nici argumentul lipsit de seriozitate că preoților le-ar fi greu să citească, ci neputința unei abordări panortodoxe, ca să nu se facă despărțire în practica de cult. Chiar în vremile de necultură, deontologia liturgică cerea slujitorilor să citească cu glas tare texte foarte grele, ca rugăciunile Aghiasmei Mari și ale plecării genunchilor."
+       ],
+       [
+        "Ce se poate îndrepta de îndată și ce nu este îngăduit?",
+        "Se pot face cateheza liturgică sistematică și tălmăcirea rugăciunilor în predici, omilii, prelegeri și cateheze, lucru trebuitor oricum s-ar citi rugăciunile, și se pot folosi culegerile de texte liturgice, dar numai vremelnic, ca să nu se prefacă biserica în sală de lectură și credincioșii să se însingureze tocmai unde ar trebui să se unească. Pasul cel mai serios de îndreptare e să se spună rugăciunile la locul lor, înaintea ecfoniselor, cum s-a făcut deja în edițiile noi, și să se citească cu luare-aminte și în ritm normal; mulți slujitori buni citesc cu ton scăzut și își înalță puțin glasul când cântărețul sfârșește, ca să nu se facă pauză goală. Nu e însă nicicum îngăduit să se treacă cu vederea rugăciunile, să se zică în grabă, ori să se zică în timpul Apostolului, al Crezului, al rugăciunii domnești sau la chinonic: această neorânduială lipsită de credință e distrugătoare pentru săvârșirea cuviincioasă a cultului."
+       ],
+       [
+        "Cum se împart rugăciunile și binecuvântările la Liturghia în sobor?",
+        "Edițiile mai noi ale Liturghierului au prevederi amănunțite pentru Liturghia în sobor, bine să fie ținute cu exactitate, ca să se ocolească neorânduiala și micile neînțelegeri omenești dintre preoții slujitori; pentru ecfonise nu e nicio problemă, fiind lămurite de prevederile tipiconale. Protosul ține binecuvântările cele mai însemnate, nu ca să-și arate întâietatea: afară de „Binecuvântată este împărăția” de la început, el binecuvintează intrarea, scaunul cel de sus, poporul înainte de Evanghelie, la „Și să fie milele” și la apolis; celelalte binecuvântări de la mijloc e bine să fie împărțite celorlalți preoți. Temei pentru împărțire dă Sfântul Simeon al Tesalonicului, care arată că la Liturghia arhierească pe cititorul Apostolului nu îl binecuvintează arhiereul, ci al doilea arhiereu, dacă este unul."
+       ]
+      ],
+      "test": [
+       [
+        "Ecfonisul este numit de Nicolae Cabasila:",
+        [
+         "doxologia finală",
+         "„pricina” sau „motivația” rugăciunii",
+         "epilogul diaconului"
+        ],
+        1
+       ],
+       [
+        "Ek-fonos înseamnă:",
+        [
+         "în taină",
+         "cu glas mai înalt",
+         "la sfârșit"
+        ],
+        1
+       ],
+       [
+        "Locul drept al rugăciunii este:",
+        [
+         "la antifoane, ca să iasă vremea",
+         "înaintea ecfonisului ei",
+         "după ecfonis"
+        ],
+        1
+       ],
+       [
+        "Rugăciunile se citesc și astăzi în auzul poporului:",
+        [
+         "la Dumnezeiasca Liturghie",
+         "la Sfintele Taine",
+         "la Utrenie"
+        ],
+        1
+       ],
+       [
+        "Piedica serioasă pentru citirea cu glas tare este, după Foundoulis:",
+        [
+         "greutatea preoților de a citi",
+         "neputința unei abordări panortodoxe, ca să nu se facă despărțire în practica de cult",
+         "oprirea patriarhului"
+        ],
+        1
+       ],
+       [
+        "La Liturghia în sobor, binecuvântarea intrării și a scaunului celui de sus se dă de:",
+        [
+         "oricare preot, pe rând",
+         "protos",
+         "diacon"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "30. Îngenuncherea la sfințirea Darurilor. Duminicile și Penticostarul",
+      "intro": "Unii îngenunchează la „Ale Tale dintru ale Tale”, alții nu; unii înainte și după sfințire, alții numai înainte. La o Liturghie în sobor se văd uneori toate cele trei variante deodată. Modulul dă răspunsul lui Foundoulis, cu istoria acestui obicei și cu cele două canoane ecumenice care hotărăsc chestiunea.",
+      "retine": "Canonul 20 de la Niceea: „Pentru că există unii care își pleacă genunchii în zi de Duminică și în zilele Cincizecimii, pentru ca să se păzească toate în orice parohie, părutu-s-a Sfântului Sinod că este bine ca în picioare să se aducă lui Dumnezeu rugăciunile.” Canonul 90 Trulan: „Primit-am pe calea canoanelor de la Părinții de Dumnezeu purtători ca în Duminici să nu plecăm genunchii, cinstind astfel învierea lui Hristos.”",
+      "ob": [
+       "să arăți care e starea de fapt și de ce Foundoulis a ocolit mult vreme subiectul",
+       "să arăți ce se făcea în bisericile de mir și la Sfântul Munte înainte de ivirea acestei chestiuni",
+       "să urmărești de unde a venit obiceiul îngenuncherii",
+       "să dai cele două canoane ecumenice și tâlcuirea Sfântului Nicodim",
+       "să răspunzi argumentului că îngenuncherea e un semn de evlavie"
+      ],
+      "puncte": [
+       "Care e întrebarea, în două părți: dacă e în putere, în chip deosebit pentru Duminici și pentru vremea Penticostarului, oprirea îngenuncherii, rostită foarte hotărât de sfintele canoane, ori dacă, prin excepție, ea e îngăduită în timpul sfințirii Cinstitelor Daruri; iar pentru celelalte zile ale anului, dacă această îngenunchere se socotește mai degrabă impusă.",
+       "Când s-a ivit tema: acum aproape cincizeci de ani, și s-au scris multe lucruri de mulți, cu semnătură sau anonim; s-au susținut cu destulă acreală cele mai opuse păreri de personalități teologice însemnate ale acelei vremi, cum ar fi profesorul Panaghiotis Trembelas, Hristos Enislidis, arhimandritul Sofronie Papakiriakos și preotul Ioannis Adamopoulos.",
+       "Cum stau lucrurile în practică: domnește mai degrabă încurcătură, sau cel puțin o dublă practică. În timpul aceleiași adunări unii îngenunchează la sfințire, alții nu; la fel fac și preoții, sau și mai rău, unii îngenunchează înainte și după sfințire, alții numai înainte sau numai după; iar la o Liturghie în sobor nu e rar să se vadă deodată amândouă variantele, ori chiar toate trei.",
+       "De ce a ocolit Foundoulis subiectul până atunci: ca să nu dea prilej unor certuri care nu zidesc, ci se fac pricină să se răcească dragostea, care e, după cuvântul Apostolului, „legătura desăvârșirii”, Coloseni 3, 14, lanțul care unește mădularele Sfintei Biserici. Cercetarea o face, spune el, pe cât se poate obiectiv, „fără frică și fără patimă”.",
+       "Ce se făcea în bisericile noastre înainte de ivirea acestei chestiuni: creștinii nu îngenuncheau, afară de momentul plecării genunchilor de la Cincizecime, în timpul citirii rugăciunilor Vecerniei.",
+       "De unde se vede cât de deosebit era acel moment: din însuși numele de „Vecernia plecării genunchilor” și din numele popular dat Duminicii Cincizecimii, „Duminica îngenuncherii”.",
+       "Ce făceau, deci, creștinii: metanii în Postul Mare, cădeau la pământ la Vohodul Liturghiei Darurilor, după o practică străveche, iar unii mai evlavioși, mai ales femeile și copiii, îngenuncheau lângă Evanghelie în timpul citirii ei sau la Vohodul mare.",
+       "Cum era privit acest din urmă obicei: e un obicei vechi, mărturisit și de Părinții care au tălmăcit Dumnezeiasca Liturghie; unii îl osândeau, socotindu-l o înțelegere greșită, împrumutată de la Vohodul Liturghiei Darurilor mai înainte sfințite, iar alții îl primeau, ca o arătare a evlaviei credincioșilor mai simpli.",
+       "Ce nu exista: despre îngenuncherea în timpul sfințirii Cinstitelor Daruri nu poate fi vorba, deoarece un astfel de obicei nu era. Credincioșii „se plecau” adânc, ca și preoții, dar nu îngenuncheau.",
+       "Ce se face până astăzi la Sfântul Munte, unde se păzesc cu credincioșie și acrivie vechile tradiții liturgice: nici preoții slujitori nu își pleacă genunchii la sfințirea Darurilor, chiar dacă, după prevederea tipiconală, „se roagă aplecați” adânc, nici monahii, care coboară din strane și, descoperindu-și capetele, se înclină adânc, fără însă să îngenuncheze.",
+       "Ce observă Foundoulis: monahii cunosc în chip sigur atât rânduiala, cât și tradiția, și sunt, în orice caz, mai evlavioși decât noi toți.",
+       "Ce nu vrea să facă: să idealizeze vechile stări, dar e datornic să fie obiectiv: credincioșii urmau vechea tradiție a poziției drepte, chiar dacă nu aveau toți cunoștința sfințeniei acelui moment, ori dacă bărbații plecau după citirea Evangheliei, ori dacă femeile nu încetau să vorbească între ele.",
+       "Ce comparație făceau creștinii simpli bătrâni, care trăiau pe atunci alături de musulmani și de romano-catolici: puneau în opoziție rugăciunea în genunchi, în poziția robului, a celor întâi, cu poziția bărbătească a creștinilor, și făceau un joc de cuvinte: „ortodox” e cel care se roagă în biserică drept, orthos, iar „catolic” e cel care se roagă așezat, kathistos.",
+       "Ce arată acest joc de cuvinte: cum înțelegeau ei poziția în rugăciune ca o arătare a credinței și a dogmei, și cum poziția în picioare era pentru ei poziția tradițională a cultului ortodox. Un arhiereu bătrân, foarte evlavios și tradiționalist, mustra cu asprime pe cei ce îngenuncheau, socotind că astfel prefac Biserica Ortodoxă în geamie sau în biserică catolică; sfântă simplitate, zice Foundoulis.",
+       "Când a intrat obiceiul: când a început, mai ales în primele decenii ale veacului trecut, o încercare de catehizare sistematică a poporului prin predici, comentarii catehetice, cărți și reviste religioase, cu laturi foarte vrednice de laudă privitoare la cultul dumnezeiesc, venirea mai deasă la biserică, la spovedanie și la împărtășanie, rămânerea în biserică pe toată durata slujbei, mărginirea mersului și a vorbitului în biserică.",
+       "Ce s-a subliniat atunci: însemnătatea momentului în care se sfințesc Cinstitele Daruri, iar un mod de scoatere în vileag a acestui moment, lesne de ținut minte de popor, a fost îngenuncherea.",
+       "Cine îngenunchea: creștinii catehizați, care veneau mai ales de marile praznice, îngenuncheau la „Ale Tale dintru ale Tale”, iar credincioșii mai simpli de la sate, când întrebau pricina, primeau de obicei răspunsul că „se deschid cerurile” ori că „se pogoară Sfântul Duh”; îngenuncheau și teologii predicatori și clericii, iar după puțină vreme și preoții tineri de la sate, prin imitare sau pentru că așa fuseseră învățați în seminarii.",
+       "De unde vine, de fapt, acest obicei: n-a fost o născocire evlavioasă din Grecia, nici nu se datorează înrâuririi de-a dreptul a practicii romano-catolice; ea fusese introdusă de multă vreme în Biserica Rusă, nu numai la sfințirea Darurilor, ci și în alte momente însemnate ale Liturghiei.",
+       "Ce rol a jucat practica de palat: se pare unul hotărâtor, întrucât în noul stat grec ea a fost înrâurită de foarte evlavioasa împărăteasă a Rusiei, Olga; profesorul Trembelas însuși, la sfârșitul cărții sale „Îngenuncherea în Duminici”, Atena 1948, duce practica din paraclisele palatelor împărătești până în vremea acelei împărătese și o pune pe seama tradiției ruse, propunând-o drept îndreptățire a îngenuncherii și drept ceva de imitat.",
+       "Cum a intrat în Rusia: în vremea lui Petru cel Mare, din pricina încercărilor de europenizare a tradiției ruse făcute de acel domnitor, au intrat în cultul ortodox rus elemente romano-catolice, cum ar fi cântarea polifonică, mentalul „european” și modul „modern” de zugrăvire a icoanelor, și foarte probabil și îngenuncherea.",
+       "Ce arată istoria apuseană: îngenuncherea nu era nici în tradiția dintâi a Bisericii Apusene; avem mărturii că a fost impusă de papii Honorius al III-lea și Grigorie al X-lea, într-o vreme de necultură generală, ca un fel de mijloc practic și lesne de înțeles de scoatere în vileag a momentului prefacerii, al împărtășaniei, și chiar al cuvintelor din Crez despre pogorârea și întruparea Fiului.",
+       "Cum își apără Foundoulis cercetarea: cele scrise nu vin din neîngăduință religioasă și nu sunt dictate de fanatism național sau religios; el crede pur și simplu că sunt istoria adevărată a acestei practici, fiindcă există multe înrâuriri reciproce în cultul dumnezeiesc.",
+       "Care e răspunsul la întâia parte a întrebării: limpede, iar putințele de contraargumentare sunt foarte slabe. Numai existența a două canoane ale Sinoadelor Ecumenice, Sinodul întâi de la Niceea, 325, și Sinodul Trulan, 691, ar fi de ajuns ca să pună capăt oricărui comentariu.",
+       "Canonul 20 de la Niceea: „Pentru că există unii care își pleacă genunchii în zi de Duminică și în zilele Cincizecimii, pentru ca să se păzească toate în orice parohie, părutu-s-a Sfântului Sinod că este bine ca în picioare să se aducă lui Dumnezeu rugăciunile.”",
+       "Canonul 90 de la Sinodul Trulan: „Primit-am pe calea canoanelor de la Părinții de Dumnezeu purtători ca în Duminici să nu plecăm genunchii, cinstind astfel învierea lui Hristos; deci, ca să nu nesocotim ceea ce este lămurit spus în această observație, facem limpede credincioșilor ca după intrarea slujitorilor în altar din timpul Vecerniei de sâmbătă, după obiceiul îndătinat, nimeni să nu-și mai plece genunchii până în seara Duminicii.”",
+       "Ce spune Sfântul Nicodim Aghioritul: în Pidalion dă un comentariu minunat și foarte exact la aceste două canoane, mai ales la cel întâi, precum și în Symfonia sa, cu referințe la întreaga literatură canonică și patristică legată de acest subiect.",
+       "Ce trebuie subliniat din canonul Sinodului I: e limpede că el cunoaște existența unei practici deosebite în anumite locuri; sinodul intervine, rânduind lucrurile și urmărind impunerea practicii de obște în diferitele parohii, în momentul pe care îl socotea impus și drept, pe temeiul tradiției exacte și al învățăturii teologice a Bisericii. Poziția e foarte limpede și categorică.",
+       "Care e temeiul teologic: îngenuncherea înfățișează căderea și robia, iar starea în picioare înfățișează ridicarea de jos și slobozirea din robie. Dumnezeiasca Liturghie, în orice zi a săptămânii ar cădea, e Paștele Bisericii, pomenirea învierii din morți a Biruitorului morții și al iadului, Care a fost mort și a trăit și acum este viu în vecii vecilor, Apocalipsă 2, 8. De aceea nici nu se săvârșește, nu „încape” săvârșirea ei în zilele de tristețe și de zdrobire de inimă ale Postului Mare.",
+       "Ce argument se mai aduce: că îngenuncherea de la sfințirea Darurilor n-are caracter de rugăciune de cerere și de tristețe, ci de evlavie față de Taină, adică se face „ca un salut, ca o închinare adusă”.",
+       "De unde vine această expresie: dintr-un canon îndoielnic, pus pe seama Sfântului Nichifor Mărturisitorul, 829. Textul, destul de tulbure din punctul de vedere al tradiției manuscrise, îngăduie, sau mai degrabă cere, plecarea genunchilor în zi de Duminică și în întreaga vreme a Cincizecimii, dar nu îngăduie și să se îngenuncheze în aceste zile potrivit obiceiului.",
+       "Cum trebuie înțeles acest canon: nu de sine, nici despărțit de cele două canoane sinodale și de întreaga tradiție a Bisericii. Chiar dacă e autentic, nu se înțelege cum un părinte-alcătuitor al unui canon ar grăi împotriva canoanelor celor 318 părinți ai Sinodului I Ecumenic și ale celor 227 sau 240 de părinți ai Sinodului Trulan.",
+       "Cum îl tălmăcește Sfântul Nicodim: că nu se referă la rugăciunea în genunchi, oprită oricum de sfintele canoane în zilele învierii, ci la metanii, care sunt îngăduite atunci când se fac „ca un salut, ca o închinare de salut”, adică pe post de salutare a sfintelor icoane ori a persoanelor vrednice de cinstire, dar sunt oprite atunci când se fac pentru a arăta pocăința și tristețea, cum sunt cele din Postul Mare.",
+       "Se poate îndreptăți prin acest canon îngenuncherea de la sfințirea Darurilor, adică socotită că se face „ca un salut”: în chip limpede nu.",
+       "De ce: îngenuncherea se leagă de cuvintele rugăciunii anaforalei, care, prin întreita repetare a unui cuvânt cu același înțeles, la Liturghia Sfântului Ioan Hrisostom „și Te rugăm și cerem și la Tine cădem”, iar la cea a Sfântului Vasile „Ție ne rugăm și de la Tine cerem”, arată rugăciunea cu putere; deci e rugăciune de cerere, nu salut.",
+       "Care e argumentul din urmă, cel mai tăios: dacă stăruim a numi îngenuncherea din acel moment o arătare spontană și trebuitoare de evlavie față de acel moment cu adevărat înalt al Tainei, atunci ce poziție ar mai trebui să găsim pentru a arăta evlavia noastră în momentul la fel de înalt al apropierii de Taină, adică la împărtășire? Și totuși, noi ne împărtășim cu Trupul și Sângele Domnului în picioare, slăvind pe Hristos Cel înviat, pricina propriei noastre învieri."
+      ],
+      "extra": [
+       "Sursa: Ioannis Foundoulis, „Dialoguri liturgice”, volumul V, întrebările 547 și 548, despre îngenuncherea la sfințirea Cinstitelor Daruri.",
+       "Argumentul care încheie răspunsul e cel mai puternic și merită ținut minte întreg, fiindcă se poate spune în două propoziții oricui te întreabă în parohie: dacă îngenunchem la „Ale Tale dintru ale Tale” din evlavie față de clipa cea mai înaltă, ce facem atunci la împărtășire, care e tot atât de înaltă? Și totuși ne împărtășim stând în picioare, pentru că slăvim pe Hristos Cel înviat. Starea în picioare nu e lipsă de evlavie, ci mărturisirea învierii; îngenuncherea înfățișează robia, starea dreaptă slobozirea.",
+       "Observă cu ce cumpătare lucrează Foundoulis, fiindcă e un model pentru orice chestiune aprinsă din parohie: spune de la început că a ocolit subiectul ca să nu răcească dragostea; recunoaște că scopul celor care au început îngenuncherea era bun, adică să scoată în vileag momentul sfințirii pentru un popor needucat; nu îi osândește pe cei ce îngenunchează, ci arată că obiceiul e nou, venit prin Rusia și prin practica de palat, și că stă împotriva a două canoane ecumenice. Un răspuns pastoral nu e cel care are dreptate, ci cel care are dreptate fără să rupă dragostea.",
+       "Reține pentru examen cele două canoane cu numerele lor, fiindcă se cer exact: canonul 20 al Sinodului I de la Niceea și canonul 90 Trulan. Și reține tâlcuirea Sfântului Nicodim la canonul pus pe seama Sfântului Nichifor Mărturisitorul: acela nu îngăduie rugăciunea în genunchi duminica, ci doar metaniile făcute ca salut, adică cele cu care săruți icoana sau cinstești un om, nu cele de pocăință. Deosebirea dintre metanie ca salut și metanie ca pocăință îți va fi de folos și la alte întrebări."
+      ],
+      "termeni": [
+       [
+        "Vecernia plecării genunchilor",
+        "Singurul moment în care se îngenunchea; de aici „Duminica îngenuncherii”."
+       ],
+       [
+        "canonul 20 Niceea",
+        "În picioare să se aducă lui Dumnezeu rugăciunile, duminica și în Cincizecime."
+       ],
+       [
+        "canonul 90 Trulan",
+        "De la vohodul Vecerniei de sâmbătă până în seara Duminicii nu se pleacă genunchii."
+       ],
+       [
+        "metanie ca salut",
+        "Închinarea cu care cinstești icoana sau un om; îngăduită, după Sfântul Nicodim."
+       ],
+       [
+        "„se roagă aplecați”",
+        "Prevederea tipiconală pentru preoți la sfințirea Darurilor; nu îngenunchere."
+       ],
+       [
+        "Panaghiotis Trembelas",
+        "Autorul cărții „Îngenuncherea în Duminici”, Atena 1948."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care e starea de fapt și de ce a ocolit Foundoulis subiectul?",
+        "Tema s-a ivit acum aproape cincizeci de ani și s-au susținut cu destulă acreală cele mai opuse păreri de personalități teologice însemnate, ca Panaghiotis Trembelas, Hristos Enislidis, arhimandritul Sofronie Papakiriakos și preotul Ioannis Adamopoulos. În practică domnește mai degrabă încurcătură, sau cel puțin o dublă practică: în timpul aceleiași adunări unii îngenunchează la sfințire, alții nu; la fel fac și preoții, sau mai rău, unii îngenunchează înainte și după sfințire, alții numai înainte sau numai după, iar la o Liturghie în sobor se văd uneori deodată toate variantele. Foundoulis a ocolit subiectul ca să nu dea prilej unor certuri care nu zidesc, ci se fac pricină să se răcească dragostea, care e, după Apostol, legătura desăvârșirii, lanțul ce unește mădularele Bisericii; iar când îl cercetează, o face pe cât se poate obiectiv, „fără frică și fără patimă”."
+       ],
+       [
+        "Ce se făcea înainte de ivirea acestei chestiuni?",
+        "În bisericile de mir creștinii nu îngenuncheau, afară de momentul plecării genunchilor de la Cincizecime, în timpul citirii rugăciunilor Vecerniei; chiar numele de „Vecernia plecării genunchilor” și cel popular, „Duminica îngenuncherii”, arată cât de deosebit era acel moment. Creștinii făceau metanii în Postul Mare, cădeau la pământ la Vohodul Liturghiei Darurilor, după o practică străveche, iar unii mai evlavioși, mai ales femeile și copiii, îngenuncheau lângă Evanghelie în timpul citirii ei sau la Vohodul mare — obicei vechi, pe care unii Părinți tălmăcitori îl osândeau ca înțelegere greșită împrumutată de la Vohodul Darurilor, iar alții îl primeau ca arătare a evlaviei celor simpli. Despre îngenuncherea la sfințirea Darurilor nu poate fi vorba, fiindcă un astfel de obicei nu exista: credincioșii se plecau adânc, ca și preoții, dar nu îngenuncheau. Așa se face până astăzi și la Sfântul Munte, unde nici preoții, deși „se roagă aplecați” adânc după prevederea tipiconală, nici monahii, care coboară din strane și își descoperă capetele, nu îngenunchează."
+       ],
+       [
+        "De unde a venit obiceiul îngenuncherii?",
+        "Când a început, în primele decenii ale veacului trecut, o încercare de catehizare sistematică a poporului prin predici, cărți și reviste religioase, cu laturi foarte vrednice de laudă, s-a subliniat și însemnătatea momentului sfințirii Darurilor, iar un mod de scoatere în vileag a lui, lesne de ținut minte de popor, a fost îngenuncherea: creștinii catehizați îngenuncheau la „Ale Tale dintru ale Tale”, iar celor simpli li se spunea că „se deschid cerurile” sau că „se pogoară Sfântul Duh”. Obiceiul nu a fost însă o născocire evlavioasă din Grecia, nici înrâurire de-a dreptul romano-catolică: fusese introdus de multă vreme în Biserica Rusă, iar în noul stat grec a venit prin practica de palat, înrâurită de evlavioasa împărăteasă a Rusiei, Olga, lucru pe care Trembelas însuși îl recunoaște la sfârșitul cărții sale. În Rusia a intrat în vremea lui Petru cel Mare, odată cu alte elemente romano-catolice, ca cântarea polifonică și zugrăvirea „modernă” a icoanelor. Iar în Apus nu era nici ea în tradiția dintâi, fiind impusă de papii Honorius al III-lea și Grigorie al X-lea, într-o vreme de necultură, ca mijloc practic de scoatere în vileag a momentului prefacerii."
+       ],
+       [
+        "Care sunt cele două canoane ecumenice și cum le tâlcuiește Sfântul Nicodim?",
+        "Canonul 20 de la Niceea: „Pentru că există unii care își pleacă genunchii în zi de Duminică și în zilele Cincizecimii, pentru ca să se păzească toate în orice parohie, părutu-s-a Sfântului Sinod că este bine ca în picioare să se aducă lui Dumnezeu rugăciunile.” Canonul 90 Trulan: „Primit-am pe calea canoanelor de la Părinții de Dumnezeu purtători ca în Duminici să nu plecăm genunchii, cinstind astfel învierea lui Hristos; deci... facem limpede credincioșilor ca după intrarea slujitorilor în altar din timpul Vecerniei de sâmbătă, după obiceiul îndătinat, nimeni să nu-și mai plece genunchii până în seara Duminicii.” Sfântul Nicodim Aghioritul dă în Pidalion un comentariu minunat și foarte exact la amândouă. Din canonul Sinodului I se vede că el cunoaște existența unei practici deosebite în unele locuri și intervine rânduind lucrurile, pe temeiul tradiției exacte și al învățăturii teologice a Bisericii, cu o poziție foarte limpede și categorică. Temeiul teologic: îngenuncherea înfățișează căderea și robia, starea în picioare ridicarea și slobozirea, iar Dumnezeiasca Liturghie, în orice zi ar cădea, e Paștele Bisericii, pomenirea învierii Biruitorului morții."
+       ],
+       [
+        "Ce se răspunde argumentului că îngenuncherea e un semn de evlavie?",
+        "Se aduce argumentul că ea n-are caracter de rugăciune de cerere și de tristețe, ci de evlavie față de Taină, făcându-se „ca un salut, ca o închinare adusă” — expresie care vine dintr-un canon îndoielnic pus pe seama Sfântului Nichifor Mărturisitorul, text tulbure în tradiția manuscrisă, care cere plecarea genunchilor duminica și în Cincizecime, dar nu îngăduie îngenuncherea potrivit obiceiului. Acest canon nu se poate înțelege despărțit de cele două canoane sinodale și de întreaga tradiție, iar chiar dacă e autentic, nu se înțelege cum un părinte ar grăi împotriva canoanelor celor 318 părinți de la Niceea și ale celor peste 227 de la Sinodul Trulan; Sfântul Nicodim îl tâlcuiește ca referindu-se nu la rugăciunea în genunchi, oprită în zilele învierii, ci la metanii, îngăduite când se fac ca salut, adică la sărutarea icoanelor sau cinstirea persoanelor, dar oprite când arată pocăință și tristețe. Îngenuncherea la sfințirea Darurilor nu poate fi socotită salut, fiindcă se leagă de cuvintele anaforalei, care prin întreita repetare — „și Te rugăm și cerem și la Tine cădem”, ori „Ție ne rugăm și de la Tine cerem” — arată rugăciune cu putere. Iar argumentul din urmă: dacă îngenuncherea e arătarea trebuitoare de evlavie la cel mai înalt moment, ce poziție ne mai rămâne la momentul tot atât de înalt al împărtășirii? Și totuși ne împărtășim în picioare, slăvind pe Hristos Cel înviat, pricina învierii noastre."
+       ]
+      ],
+      "test": [
+       [
+        "Canonul 20 de la Niceea hotărăște că duminica și în Cincizecime:",
+        [
+         "se pleacă genunchii la sfințire",
+         "în picioare să se aducă lui Dumnezeu rugăciunile",
+         "se fac metanii"
+        ],
+        1
+       ],
+       [
+        "Canonul 90 Trulan arată că nu se pleacă genunchii:",
+        [
+         "numai duminica dimineață",
+         "de la vohodul Vecerniei de sâmbătă până în seara Duminicii",
+         "în toată vremea Postului Mare"
+        ],
+        1
+       ],
+       [
+        "La Sfântul Munte, la sfințirea Darurilor, monahii:",
+        [
+         "îngenunchează",
+         "se înclină adânc, fără să îngenuncheze",
+         "stau așezați"
+        ],
+        1
+       ],
+       [
+        "Obiceiul îngenuncherii la sfințire a venit în Grecia:",
+        [
+         "de la romano-catolici, de-a dreptul",
+         "prin Biserica Rusă și practica de palat",
+         "din Sfântul Munte"
+        ],
+        1
+       ],
+       [
+        "Sfântul Nicodim tâlcuiește canonul Sfântului Nichifor ca referindu-se la:",
+        [
+         "rugăciunea în genunchi",
+         "metanii făcute ca salut, nu ca pocăință",
+         "plecarea capului"
+        ],
+        1
+       ],
+       [
+        "Ne împărtășim cu Trupul și Sângele Domnului:",
+        [
+         "în genunchi",
+         "în picioare, slăvind pe Hristos Cel înviat",
+         "cu fața la pământ"
+        ],
+        1
+       ]
+      ]
      }
     ]
    }
