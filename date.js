@@ -13170,6 +13170,684 @@ window.PLATFORMA = {
         1
        ]
       ]
+     },
+     {
+      "titlu": "44. Cele patru adevăruri nobile. Existența ca suferință",
+      "intro": "Buddha vorbește ca un medic: pune diagnosticul, află pricina, spune că boala se poate vindeca și dă tratamentul. Modulul dă cele patru adevăruri nobile, așa cum au fost rostite în predica de la Benares, și apoi învățătura despre efemeritate, din care crește tot restul budismului.",
+      "retine": "Nu efemeritatea și nestatornicia sunt pricina suferinței omului, ci atașamentul față de lucruri, dorința lui, voința lui posesivă, „setea” lui existențială, tanha. De aceea adevărata fericire stă chiar în viața obișnuită a fiecăruia, cu condiția să înțeleagă că lucrurile nu sunt veșnice și să se bucure de ele doar dacă există, fără a se atașa de ele.",
+      "ob": [
+       "să dai cele patru adevăruri nobile, cu termenii lor",
+       "să explici de ce întreaga existență e socotită suferință și cele trei forme ale setei",
+       "să arăți că nu există existență, ci numai devenire",
+       "să explici în ce stă adevărata fericire, după budism"
+      ],
+      "puncte": [
+       "Care e teza de pornire: în concepția lui Buddha întreaga existență se identifică cu suferința, e străbătută structural de suferință.",
+       "Cât de departe merge: era ferm încredințat că suferința din viața omului trece atât de mult bucuriile și mulțumirile, încât ar fi fost de preferat ca omul să nu se fi născut.",
+       "Unde e sintetizată concepția lui: în cele patru „adevăruri nobile”, ariya-sacca, în care se vorbește despre suferință, dukkha, apariția suferinței, samudaya, înlăturarea suferinței, nirodha, și calea care duce la dispariția ei, magga.",
+       "Cum le dă: după iluminare, asemenea unui medic, el oferă în întâia sa predică, cea de la Benares, întregii lumi și existențe, pornind de la ideea că „a fi în lume” înseamnă suferință, un diagnostic.",
+       "Întâiul adevăr sfânt, despre suferință: „Nașterea este suferință, bătrânețea este suferință, boala este suferință, moartea este suferință, îngrijorarea, plânsul, durerea, tristețea și disperarea sunt suferință, unirea cu ceea ce nu iubești înseamnă suferință, despărțirea de ceea ce iubești înseamnă suferință, a nu obține ceea ce dorești este suferință. Pe scurt, cele cinci elemente, khandha, ale ființei umane, care provoacă atașarea de existență, sunt suferință.”",
+       "Al doilea adevăr, despre pricina suferinței: „Este setea de existență care duce din renaștere în renaștere, însoțită de plăcere și de pofta lacomă care-și găsește ici și colo plăcerea.”",
+       "Cele trei forme ale setei: setea de plăcere, kama-tanha; setea de existență, bhava-tanha; și setea de impermanență, vibhava-tanha.",
+       "Ce pricinuiesc aceste sete: toate suferințele care apar în viață și în cursul reîncarnărilor; ele sunt pricinile îmbătrânirii și morții, durerilor, tânguirilor, grijilor și dezamăgirilor pe care le trăiesc toți oamenii.",
+       "Dar și ele sunt supuse suferinței: fiindcă și ele sunt pricinuite și hotărâte, la rândul lor, ca tot ce există în lume.",
+       "Cât de cuprinzătoare e suferința: orice formă de viață e trecătoare și cuprinde suferință; chiar existența în sine e asemenea unui șoc, orice respirație e suferință, orice gând înseamnă sau duce spre suferință.",
+       "Ce e bucuria, pentru înțelept: nu altceva decât o dispoziție trecătoare, care, fiind pricinuită la rândul ei de ceva trecător, nu poate avea decât un caracter trecător.",
+       "Cum împarte Buddha suferința, el care dorea să descopere tuturor oamenilor esența relativității și finitudinii lor proprii: în trei grupe. Întâia e suferința fizică, boala și moartea inclusiv; a doua e de natură psihică și cuprinde toate eșecurile și dezamăgirile din viață, ca și neputința de a-ți împlini toate dorințele; a treia e suferința existențială, care stă în aceea că necontenit ne simțim și suntem condiționați și atârnători de tot ce cunoaștem, casă, prieteni, propria noastră personalitate, și nu îndrăznim să întâmpinăm necunoscutul. Unii oameni nu trăiesc niciodată această a treia categorie, iar alții, dimpotrivă, le trăiesc pe toate trei.",
+       "Ce socotea el despre sine, înfățișând realitatea suferinței: că nu e nicidecum pesimist, ci dimpotrivă obiectiv și realist. Dorea ca oamenii să descopere ei înșiși încătușarea lor proprie, ca să recunoască adevărata realitate a vieții și existenței ca ceva universal, care nu are nimic de-a face cu speculația. Nu e vorba de un pesimism filosofico-ontologic sau teologic, ci mai degrabă de unul existențial, propriu doar budismului.",
+       "Afirmația cea mai însemnată despre existență: după învățătura lui Buddha, nu se poate vorbi de „existență”, ci doar de devenire. Orice materie înseamnă energie, orice substanță e mișcare.",
+       "Cum e viața individului: nepermanentă, hotărâtă temporal și supusă unei schimbări sigure. Nu există nicio substanță cu caracter permanent și veșnic, iar suferința e identică cu această instabilitate și deșertăciune.",
+       "De unde vine suferința, în acest plan: pofta sau dorința naște suferință, întrucât ceea ce ne dorim și ne propunem are un caracter nepermanent, schimbător și trecător; din pricina impermanenței și a relativității lucrurilor, dorințele pricinuiesc de fiecare dată tristețe și dezamăgire.",
+       "Ce socotește budismul despre fericirea pământească: orice fericire pământească, cum ar fi căsătoria, familia, bogăția, prestigiul și chiar bucuria de a trăi, e fără sens, fiindcă toate sunt trecătoare și fiindcă pricinuiesc necazuri și suferință.",
+       "Care e întrebarea care se naște firesc: care ar putea fi adevărata fericire, dintr-o atare perspectivă, care să nu mai fie niciodată premisă și condiție pentru suferință?",
+       "Răspunsul budist: adevărata fericire stă chiar în viața obișnuită a fiecărui om, cu condiția ca acesta să înțeleagă și să trăiască formele de existență și de manifestare ale acestei lumi așa cum sunt ele „în realitate”, adică să înțeleagă iluzia și aparența lumii din jur, dar totodată să izbutească să simtă o stare de bucurie lăuntrică oricând și în orice situație, inclusiv atunci când suferă.",
+       "Când e lucrul acesta cu putință: doar atunci când va înțelege că lucrurile nu sunt veșnice, când va învăța să renunțe la ele, când va învăța că nu trebuie să și le dorească, ci să se bucure de ele doar dacă acestea există, fără a se atașa de ele.",
+       "Concluzia limpede care urmează: nu impermanența și efemeritatea sunt pricina suferinței sale, ci atașamentul față de lucruri, dorința sa, voința sa posesivă, „setea” sa existențială, tanha.",
+       "Ce nu există dincolo de ființe: nimic substanțial, nicio entitate; iar dincolo de lucruri nu există niciun „lucru în sine”. Ființele și lucrurile sunt simple fenomene și, prin urmare, sunt ireale.",
+       "Unde se face ciclul reîncarnărilor: în singura lume existentă, adică în această lume fenomenală mereu în schimbare. Tocmai această prefacere și schimbare neîntreruptă alcătuiește viața, fiindcă viața nu e existență, ci o necontenită devenire și prefacere în altceva.",
+       "Ce urmează din faptul că budismul nu primește existența unui Absolut sau a unei realități dincolo de fenomene, cum se întâmplă în alte religii: practic nu există nicio legătură unitară care să străbată totul.",
+       "Cum arată atunci lumea: nenumăratele fenomene fără viață se desfășoară deodată, se schimbă unele pe altele când intră în coliziune, se combină și nasc prin aceasta noi fenomene, care la rândul lor iau locul altora mai vechi.",
+       "Care e singura constantă: lumea e pluralistă, iar singura constantă în acest curs fenomenal e legea după care se face acest proces de fluctuație, adică condiționismul absolut, paticcasamuppada.",
+       "Ce nu primește Buddha: existența vreunei persoane divine sau substanțe metafizice; dimpotrivă, el explică substanțele, lucrurile și spiritele prin puteri, mișcări, funcțiuni și procese, având doar o concepție dinamică despre lume și realitate.",
+       "Ce e viața, în viziunea lui: nimic altceva decât o succesiune de fenomene, alcătuită din apariții și dispariții succesive, un proces în necontenită devenire. Iluzia obișnuită despre existența de sine a unui „eu” trebuie depășită: viața și „eul” sunt sub acest aspect o iluzie, maya."
+      ],
+      "extra": [
+       "Sursa: Nicolae Achimescu, India. Religie și filosofie, capitolul V, secțiunile 4, 4.1 și 4.2, paginile 295–302.",
+       "La întrebarea dacă budismul e pesimism sau realism, pe care manualul o pune chiar în titlul secțiunii, răspunsul cinstit e că depinde de unde privești. Diagnosticul e în mare parte realist: nașterea, boala, bătrânețea, moartea, despărțirea de ce iubești, neîmplinirea dorințelor sunt într-adevăr suferință, iar Ecclesiastul spune lucruri asemănătoare despre deșertăciune. Pesimismul stă în două locuri: în concluzia că ar fi fost mai bine să nu te fi născut, și în a socoti fără sens căsătoria, familia și bucuria de a trăi. Teologia ortodoxă pleacă de la Facere: a văzut Dumnezeu că toate sunt bune foarte. Suferința e intrată în lume prin păcat, nu structurală, iar leacul nu e desprinderea de o lume ireală, ci învierea.",
+       "Observă cu luare-aminte unde pune Buddha pricina suferinței, fiindcă aici e cel mai aproape de Părinți: nu lucrurile sunt vinovate, ci atașamentul, dorința, voința posesivă, setea. E foarte aproape de învățătura despre patimi ca iubire rău îndreptată, și de nepătimirea Părinților. Deosebirea: la Buddha lucrurile sunt ireale, deci desprinderea e o recunoaștere a adevărului; la Părinți lucrurile sunt reale și bune, iar desprinderea e eliberare a iubirii ca să poată fi dată lui Dumnezeu și aproapelui. De aceea budistul se desprinde ca să nu mai sufere, iar creștinul ca să poată iubi.",
+       "Reține formula care rezumă tot: nu există existență, ci numai devenire. Orice materie e energie, orice substanță e mișcare. Nimic nu e substanțial, iar singura constantă e legea condiționării. Din ea cresc toate celelalte module despre budism."
+      ],
+      "termeni": [
+       [
+        "ariya-sacca",
+        "Cele patru „adevăruri nobile”."
+       ],
+       [
+        "dukkha",
+        "Suferința; întâiul adevăr."
+       ],
+       [
+        "samudaya",
+        "Apariția suferinței; al doilea adevăr."
+       ],
+       [
+        "nirodha",
+        "Înlăturarea suferinței; al treilea adevăr."
+       ],
+       [
+        "magga",
+        "Calea care duce la dispariția suferinței; al patrulea adevăr."
+       ],
+       [
+        "khandha",
+        "Cele cinci elemente ale ființei omenești, care nasc atașarea de existență."
+       ],
+       [
+        "kama-tanha, bhava-tanha, vibhava-tanha",
+        "Setea de plăcere, de existență și de impermanență."
+       ],
+       [
+        "tanha",
+        "Setea existențială, pricina adevărată a suferinței."
+       ],
+       [
+        "paticcasamuppada",
+        "Condiționismul absolut, singura constantă a lumii fenomenale."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt cele patru adevăruri nobile?",
+        "Ele sintetizează concepția lui Buddha despre existență și sunt rostite ca un diagnostic de medic, în predica de la Benares: suferința, dukkha; apariția suferinței, samudaya; înlăturarea suferinței, nirodha; și calea care duce la dispariția ei, magga. Întâiul adevăr: nașterea, bătrânețea, boala, moartea, îngrijorarea, plânsul, durerea, tristețea și disperarea sunt suferință; unirea cu ce nu iubești și despărțirea de ce iubești sunt suferință; a nu obține ce dorești e suferință; pe scurt, cele cinci khandha ale ființei omenești, care nasc atașarea de existență, sunt suferință. Al doilea adevăr: pricina e setea de existență care duce din renaștere în renaștere, însoțită de plăcere și de pofta lacomă."
+       ],
+       [
+        "Care sunt cele trei forme ale setei și de ce e toată existența suferință?",
+        "Setea de plăcere, kama-tanha; setea de existență, bhava-tanha; și setea de impermanență, vibhava-tanha. Ele pricinuiesc toate suferințele din viață și din reîncarnări, fiind pricinile îmbătrânirii și morții, durerilor, tânguirilor și dezamăgirilor; dar și ele sunt supuse suferinței, fiindcă și ele sunt pricinuite, ca tot ce există. Suferința e cuprinzătoare: orice formă de viață e trecătoare, existența însăși e asemenea unui șoc, orice respirație e suferință, orice gând duce spre suferință, iar bucuria e doar o dispoziție trecătoare, pricinuită de ceva trecător. Pofta naște suferință fiindcă ce ne dorim e nepermanent; din pricina impermanenței și relativității lucrurilor, dorințele aduc totdeauna tristețe."
+       ],
+       [
+        "Ce înseamnă că nu există existență, ci numai devenire?",
+        "Că orice materie e energie și orice substanță e mișcare, iar viața individului e nepermanentă, hotărâtă temporal și supusă schimbării sigure; nu există nicio substanță cu caracter permanent și veșnic, iar suferința e identică cu această instabilitate și deșertăciune. Dincolo de ființe nu e nimic substanțial, iar dincolo de lucruri nu e niciun lucru în sine: ființele și lucrurile sunt simple fenomene, deci ireale. Ciclul reîncarnărilor se face în singura lume existentă, cea fenomenală, mereu în schimbare, iar tocmai această prefacere alcătuiește viața, fiindcă viața nu e existență, ci necontenită devenire în altceva. Buddha nu primește nicio persoană divină sau substanță metafizică, explicând totul prin puteri, mișcări și procese."
+       ],
+       [
+        "În ce stă adevărata fericire, după budism?",
+        "Fiindcă orice fericire pământească, căsătoria, familia, bogăția, prestigiul și chiar bucuria de a trăi, e socotită fără sens, se naște întrebarea care ar putea fi fericirea care să nu mai fie premisă a suferinței. Răspunsul: ea stă chiar în viața obișnuită a fiecăruia, cu condiția să înțeleagă și să trăiască formele acestei lumi așa cum sunt ele în realitate, adică să înțeleagă iluzia și aparența lumii, dar totodată să simtă o bucurie lăuntrică oricând și în orice situație, chiar când suferă. Lucrul e cu putință doar când înțelege că lucrurile nu sunt veșnice, învață să renunțe la ele și să nu și le dorească, bucurându-se de ele doar dacă există, fără a se atașa. De aici concluzia: nu efemeritatea e pricina suferinței, ci atașamentul, dorința, voința posesivă, setea existențială, tanha."
+       ],
+       [
+        "De ce nu există o legătură unitară care să străbată lumea?",
+        "Fiindcă budismul nu primește existența unui Absolut sau a unei realități dincolo de fenomene, cum fac alte religii. Nenumăratele fenomene fără viață se desfășoară deodată, se schimbă unele pe altele când intră în coliziune, se combină și nasc fenomene noi, care iau locul celor mai vechi. Lumea e deci pluralistă, iar singura constantă în acest curs fenomenal e legea după care se face procesul de fluctuație, adică condiționismul absolut, paticcasamuppada. De aceea și iluzia obișnuită despre existența de sine a unui eu trebuie depășită: viața și eul sunt, sub acest aspect, o iluzie."
+       ]
+      ],
+      "test": [
+       [
+        "Cele patru adevăruri nobile se numesc:",
+        [
+         "khandha",
+         "ariya-sacca",
+         "tanha"
+        ],
+        1
+       ],
+       [
+        "Setea de existență se numește:",
+        [
+         "kama-tanha",
+         "bhava-tanha",
+         "vibhava-tanha"
+        ],
+        1
+       ],
+       [
+        "Pricina adevărată a suferinței este, după budism:",
+        [
+         "efemeritatea lucrurilor",
+         "atașamentul, setea existențială",
+         "zeii"
+        ],
+        1
+       ],
+       [
+        "Despre existență, Buddha spune că:",
+        [
+         "este veșnică",
+         "nu există existență, ci numai devenire",
+         "este creată"
+        ],
+        1
+       ],
+       [
+        "Singura constantă în lumea fenomenală este:",
+        [
+         "atman",
+         "legea condiționismului absolut",
+         "karma albă"
+        ],
+        1
+       ],
+       [
+        "Bucuria este, pentru înțelept:",
+        [
+         "scopul vieții",
+         "o dispoziție trecătoare, pricinuită de ceva trecător",
+         "un dar al zeilor"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "45. Non-eul, anatta, și condiționismul absolut",
+      "intro": "Un filosof budist îi arată regelui grec Menandru că nu există niciun Nagasena, așa cum nu există niciun car: desfă carul în oiște, ax și roți și nu mai găsești carul; desfă omul în senzații, percepții și conștiință și nu mai găsești omul. Modulul dă învățătura despre non-eu și lanțul celor douăsprezece verigi ale condiționării, pe care stă tot budismul.",
+      "retine": "Punctul-cheie al condiționismului absolut nu stă în faptul că un suflet cu caracter veșnic ar părăsi trupul mort ca să se întrupeze în pântecele unei mame, ci în aceea că un individ „nou” și aparent continuă în chip regulat cursul conștient al combinațiilor de factori ai existenței, care până acolo se manifestase în cel mort. De aceea trebuie exclusă o gândire de felul „eu mă voi reîncarna”.",
+      "ob": [
+       "să explici de ce, după Buddha, nu poate exista un eu, și să dai pilda carului",
+       "să arăți ce face Buddha cu noțiunea de atman și de ce",
+       "să explici cum se înțelege continuitatea reîncarnărilor fără un suflet permanent",
+       "să dai cele douăsprezece verigi ale condiționării"
+      ],
+      "puncte": [
+       "Raționamentul de la care pornește: dacă numai ceva permanent, constant, stabil ar putea fi numit „eu” sau atman, iar aceasta, după învățătura lui Buddha, nu există, fiindcă totul e devenire, impermanent și instabil, înseamnă că nu poate fi vorba de niciun eu ca entitate cu caracter veșnic. Totul e „non-eu”, anatta.",
+       "Textul care o spune: „Ceea ce este efemer are caracter de suferință; ceea ce are caracter de suferință este anatta; ceea ce este anatta înseamnă: aceasta nu-mi aparține, aceasta nu sunt eu, aceasta nu este sinele meu.”",
+       "Pilda cea mai sugestivă, din dialogul înțeleptului Nagasena cu regele Menandru, cam 100 înainte de Hristos: folosindu-se de imaginea unui car, înțeleptul îi arată că noțiunea de „car” e doar o ficțiune, întrucât carul se împarte în nenumărate părți, iar abia acele părți alcătuiesc carul ca întreg.",
+       "Cum începe dialogul: întrebat cine este, Nagasena a spus: după nume sunt cunoscut ca Nagasena, însă acesta e doar un nume, o denumire, o determinare obișnuită, întrucât prin el nu e înțeleasă o persoană.",
+       "Ce a obiectat regele: dacă nu există nicio persoană, atunci cine e cel ce vă va da vouă îmbrăcăminte și mâncare, sau cine e cel ce se folosește de ele? Asta înseamnă că nu mai există fapte bune și fapte rele, nici răsplată karmică pentru ele.",
+       "Ce a întrebat mai departe: cine e, deci, acest Nagasena? Sunt oare Nagasena părul, dinții, oasele, sau sunt simțământul, percepția, puterile instinctuale, conștiința? Sau sunt Nagasena toate acestea la un loc? Ori poate există un Nagasena în afara celor cinci grupe de factori existențiali, adică un suflet care să fie posesorul acestor lucruri?",
+       "Ce a răspuns înțeleptul: „nu” la toate aceste întrebări. Iar regele a încheiat: înseamnă deci că nu există niciun Nagasena.",
+       "Cum a întors-o filosoful: l-a întrebat pe rege dacă oiștea, axul, roțile sunt carul, sau dacă toate laolaltă alcătuiesc carul, ori dacă există un car în afara părților sale componente. Nu există, deci, niciun car.",
+       "Ce a înțeles regele: că independent de oiște, ax, roți apare numele, denumirea, noțiunea de „car”.",
+       "Concluzia lui Nagasena, identică cu cea trasă mai înainte de călugărița Vajira în prezența lui Buddha însuși: „După cum atunci când sunt conexate anumite părți componente se folosește cuvântul «car», tot la fel atunci când se conexează cele cinci grupe de factori ai existenței se folosește denumirea convențională de «persoană».”",
+       "Cât de departe merge comparația, cu precizarea pe care o face manualul: ea nu poate fi înțeleasă decât în privința dependenței de un număr de componente absolut diferite, și nimic mai mult. Nu se pot compara nici roțile cu conștiința, nici axul cu senzațiile; dar se poate spune că acolo unde există roți, ax și celelalte, poate apărea carul, după cum acolo unde există senzații, percepții, conștiință, se poate vorbi de un om sau de o persoană.",
+       "Ce evidenția Buddha în predica de la Benares, în fața celor cinci asceți: imperceptibilitatea unui suflet.",
+       "Ce era pentru el persoana, eul, sufletul cu caracter veșnic sau atmanul hinduist: doar o iluzie.",
+       "De ce lua atitudine față de ideea tradițională de atman: fiindcă între timp atmanul își pierduse însemnătatea sa primordială dinamică și degenerase într-o abstracție metafizică rigidă.",
+       "Ce punea în loc: noțiunea de anatta, pornind de la premisa că nu există nicio realitate în forma vreunui „sine” sau „eu”, ca și de la faptul că în lume n-ar exista absolut nimic care să apară din sine sau să existe prin sine însuși.",
+       "Ce urmează: toate formele de viață, toate lucrurile și fenomenele se află într-o totală relație de interdependență reciprocă, astfel încât individul devine punctul de intersecție a tuturor liniilor de forță ale universului.",
+       "Cum e înțeles de obicei „sinele”: ca o unitate permanentă, neschimbabilă, care părăsește trupul și intră într-un altul, trăind atâtea vieți până ce se curăță definitiv; și ca subiect al simțămintelor, trăirilor, gândurilor și percepțiilor.",
+       "Ce susține budismul: că, după modul obișnuit de gândire, noi credem totdeauna că ar exista două lucruri distincte, subiectul care vede și obiectul văzut, subiectul care gândește și gândul, într-o relație subiect-obiect; în general, nu există niciun subiect fără obiect, după cum nu există niciun obiect fără subiect.",
+       "Dar ce sunt amândouă: rezultatele unor procese abstracte, rezultatele unui anumit proces de devenire, care e, firește, condiționat, asemenea tuturor celorlalte.",
+       "Ce e existența noastră individuală: ca întreaga existență din cosmos, doar o succesiune de evenimente procesuale la care lucrează reciproc fenomene fizice și duhovnicești, un eveniment care subzistă din timpuri imemoriale și care se va perpetua într-un viitor nehotărât.",
+       "Ce înseamnă „a fi” din această perspectivă: procesul hotărât de legea cauzalității al unui așa-numit „eveniment”, care apare și dispare în tot momentul. Ceea ce noi numim ființă vie nu e nimic altceva decât o verigă, o singularitate în marele imperiu al acestui proces evenimențial, „o flacără în această mare de foc”.",
+       "Ce urmează: nu există nimic cu caracter veșnic, nimic neschimbabil, totul e fără substanță.",
+       "Cum trebuie privită fiecare ființă fenomenală: ca un flux de particule care în sine sunt trecătoare. Prin prefacerile nașterii, creșterii, bătrâneții și prin ciclul neîntrerupt al reîncarnărilor, așa-numitul individ nu e nimic altceva decât vârtejul unei asemenea succesiuni cauzale, niciodată întocmai ce era cu o clipă înainte sau ce e tocmai pe cale să fie, dar nici cu totul deosebit.",
+       "Pilda flăcării: în timpul primului, al celui de-al doilea și al ultimului sfert din noapte, flacăra lămpii nu e aceeași flacără, dar nici una deosebită.",
+       "Ce problemă se ridică pentru fapte: dacă cel ce culege roadele faptelor anterioare ar fi cu totul altul decât săvârșitorul lor, atunci înseamnă că autorul lor real a dispărut, a intrat în neființă prin moarte.",
+       "Răspunsul lui Buddha: între identitatea deplină a persoanelor renăscute, pe de o parte, și non-identitatea lor cu ceea ce au fost în existențele anterioare, pe de alta, nu există nicio contradicție. Fiecare condiționează prin faptele sau intențiile sale renașterea „sa” viitoare, fără a se identifica cu totul cu ființa nouă care va apărea prin aceasta.",
+       "Ce gândire trebuie exclusă: „Eu mă voi reîncarna.” Dimpotrivă, continuitatea se explică astfel: lanțul reîncarnărilor se face pe baza faptelor, karma; toți indivizii empirici care ies din ele trăiesc din nou experiența eului, fără ca acest eu empiric să fie ceva veșnic, un suflet, ceva identic și permanent într-o preexistență și postexistență. Eul e doar un fenomen experimental, nimic substanțial, nicio entitate.",
+       "Unde văd budiștii condiționismul: pretutindeni în cosmos; el e legea care cârmuiește totul, fără nicio excepție.",
+       "Ce înseamnă aceasta: tot ce cunoaștem, tot ce aparține acestei lumi a apărut în chip condiționat, nimic nu există fără pricină; dar totodată nimic nu-și are temeiul doar într-o singură pricină, ci totdeauna într-o succesiune de pricini, în care ceea ce există se încorporează ca efect și totodată ca o nouă pricină.",
+       "Ce se vede dacă raportăm perspectiva la propria persoană: că trăim și ne mișcăm într-o lume alcătuită doar din convenții, care hotărăsc simțămintele, gândurile și faptele noastre, și în care suntem încătușați ca într-o mreajă. Ele își au rădăcina în conștiința și faptele noastre, iar noi suntem prizonierii lor, întrucât le socotim ca pe ceva real.",
+       "Cum se prezintă teoria în chip concret, pe scurt: suferim din pricina lipsei de cunoaștere, iar prin cunoaștere înlăturăm suferința. Între cele două extreme, doctrina budistă așază un număr de „puncte intermediare”, astfel că formula completă cuprinde douăsprezece componente.",
+       "Întâia verigă, condiția fundamentală a existenței, dar nu în sensul unei cauze metafizice, și prin asta a suferinței: necunoașterea, avidya.",
+       "A doua: în dependență de ignoranță apare dorința de a lucra, impulsul sau instinctul de creație, de realizare a ceva; acest instinct e imaginația, samkhara sau samskara, o forță imaginativă de natură karmică. Noțiunea desemnează intențiile de acțiune, care premerg totdeauna realizarea unui act, iar ele pot fi bune, rele sau neutrale.",
+       "A treia: calității intențiilor acționale îi corespunde automat conștiința, vinnana.",
+       "Ce face conștiința astfel conturată: e factorul care face atingerea condiționată cu viitoarea formă de existență, prin aceea că declanșează apariția unui embrion, adică a noii ființe, în pântecele unei femei, fără însă să se prefacă ea însăși în acel embrion. Lucrează ca un catalizator, care într-un proces chimic devine de neidentificat.",
+       "A patra, nama-rupa, „nume și trup”: termenul budist pentru noua ființă, pentru noua individualitate psiho-fizică, unde „numele” desemnează părțile nefizice, duhovnicești, iar „trupul” pe cele fizice.",
+       "A cincea, sal-ayatana: în dependență de noua individualitate apare domeniul celor șase organe senzitive, în care gândirea e socotită al șaselea simț. Prin acest domeniu se înțeleg sferele obiectuale care se prezintă celor șase simțuri, oftalmic, auditiv, olfactiv, gustativ, tactil și rațional.",
+       "A șasea, phassa: activitatea senzitivă e condiția apariției impresiei conștiente sau a atingerii simțurilor cu obiectele lumii din jur.",
+       "A șaptea, vedana: prin aceasta se ajunge la simțământ.",
+       "A opta, tanha: în dependență de simțământ apare dorința, pofta, adică setea după ceva, voința conștientă sau neconștientă.",
+       "A noua, upadana: aceasta duce din nou la atașament față de ceva.",
+       "A zecea, bhava: și prin asta la „devenire”, la prefacere, adică la existență.",
+       "A unsprezecea, jati: aceasta condiționează iarăși nașterea.",
+       "A douăsprezecea, jara-marana: și la urmă bătrânețea și moartea, ca și întreaga experiență a suferinței, prin grijă, lamentări, durere, tristețe și disperare.",
+       "Punctul-cheie al condiționismului absolut, care încheie secțiunea: nu stă în faptul că un suflet cu caracter veșnic ar părăsi trupul mort ca să se întrupeze în pântecele unei mame, ci în aceea că un individ „nou” și aparent continuă în chip regulat cursul conștient al combinațiilor de factori ai existenței, care până acolo se manifestase în cel mort."
+      ],
+      "extra": [
+       "Sursa: Nicolae Achimescu, India. Religie și filosofie, capitolul V, secțiunile 4.3 și 4.4, Non-eul și Condiționismul absolut, paginile 302–311.",
+       "Aici e punctul în care budismul se despărțește cel mai radical nu doar de creștinism, ci și de hinduism, și tocmai de aceea trebuie prins exact. Hinduismul spune că eul individual e o iluzie fiindcă e, în adâncul lui, Sinele universal; budismul spune că e o iluzie fiindcă nu e nimic, nici individual, nici universal. Buddha înlocuiește atman cu anatta, și o face anume, pentru că atmanul degenerase într-o abstracție metafizică rigidă.",
+       "Pentru teologia ortodoxă, aici cade totul, și merită să poți spune de ce în două propoziții. Dacă nu există persoană, nu există nici cine să iubească, nici cine să fie iubit, nici cine să învieze; obiecția regelui Menandru, că atunci nu mai există nici fapte bune, nici fapte rele, nici cine să le răsplătească, rămâne întreagă. Creștinismul spune exact contrariul: omul e ipostas, persoană unică și veșnică, chip al lui Dumnezeu, iar mântuirea nu desface eul, ci îl preaslăvește, fiindcă Hristos a înviat cu trupul Lui și ne cheamă pe noi, nu niște combinații de factori care ne-ar urma.",
+       "Pilda carului e cel mai bun lucru de învățat pe de rost din acest modul, fiindcă e scurtă și arată singură toată logica: desfă carul în părți și carul dispare; deci carul e un nume. Dar reține și limita pe care manualul o pune anume: comparația ține doar în privința dependenței de părți, nu se pot compara roțile cu conștiința. Iar răspunsul creștin stă tocmai în această limită: un car e ansamblul părților lui, dar un om nu e suma senzațiilor lui, fiindcă are un ipostas care le poartă."
+      ],
+      "termeni": [
+       [
+        "anatta",
+        "„Non-eul”; negarea oricărui eu ca entitate veșnică."
+       ],
+       [
+        "Nagasena",
+        "Înțeleptul care, în dialogul cu regele Menandru, dă pilda carului."
+       ],
+       [
+        "avidya",
+        "Necunoașterea, întâia verigă a condiționării."
+       ],
+       [
+        "samkhara",
+        "Imaginația, forța imaginativă karmică; intențiile de acțiune."
+       ],
+       [
+        "vinnana",
+        "Conștiința, a treia verigă; lucrează ca un catalizator."
+       ],
+       [
+        "nama-rupa",
+        "„Nume și trup”, noua individualitate psiho-fizică."
+       ],
+       [
+        "sal-ayatana",
+        "Domeniul celor șase organe senzitive, cu gândirea ca al șaselea simț."
+       ],
+       [
+        "phassa, vedana",
+        "Atingerea simțurilor cu obiectele, și simțământul."
+       ],
+       [
+        "upadana, bhava, jati, jara-marana",
+        "Atașamentul, devenirea, nașterea, bătrânețea și moartea."
+       ]
+      ],
+      "intrebari": [
+       [
+        "De ce nu poate exista un eu și ce arată pilda carului?",
+        "Dacă doar ceva permanent și stabil ar putea fi numit eu sau atman, iar aceasta nu există, fiindcă totul e devenire, urmează că nu e vorba de niciun eu veșnic: totul e anatta. Textul spune că ce e efemer are caracter de suferință, ce are caracter de suferință e anatta, iar ce e anatta înseamnă: aceasta nu-mi aparține, aceasta nu sunt eu, aceasta nu e sinele meu. Nagasena îi arată regelui Menandru că numele său e doar o denumire, prin care nu se înțelege o persoană; întrebat dacă e părul, oasele, simțământul, percepția, conștiința, toate la un loc, ori ceva în afara celor cinci factori, răspunde „nu” la toate. Dar îl întreabă apoi dacă oiștea, axul și roțile sunt carul, ori dacă există un car în afara părților: nu există niciun car, deși din părți apare numele de car. Așa și cuvântul „persoană”, când se conexează cele cinci grupe de factori."
+       ],
+       [
+        "Ce face Buddha cu noțiunea de atman?",
+        "O înlocuiește cu anatta, și o face anume: lua atitudine față de ideea tradițională de atman fiindcă acesta își pierduse între timp însemnătatea primordială dinamică și degenerase într-o abstracție metafizică rigidă. Pornește de la premisa că nu există nicio realitate în forma vreunui sine sau eu și că în lume nu e absolut nimic care să apară din sine sau să existe prin sine. De aici: toate formele de viață și toate fenomenele sunt într-o totală interdependență, iar individul devine punctul de intersecție a tuturor liniilor de forță ale universului. Chiar subiectul și obiectul sunt rezultate ale unor procese abstracte, condiționate ca toate celelalte, iar existența noastră e doar o succesiune de evenimente, o verigă, „o flacără în această mare de foc”."
+       ],
+       [
+        "Cum se înțelege continuitatea reîncarnărilor fără un suflet permanent?",
+        "Fiecare ființă e un flux de particule trecătoare: prin naștere, creștere, bătrânețe și ciclul reîncarnărilor, individul e vârtejul unei succesiuni cauzale, niciodată întocmai ce era cu o clipă înainte, dar nici cu totul altceva, ca flacăra lămpii, care în sferturile nopții nu e aceeași, dar nici una deosebită. Problema e că, dacă cel ce culege roadele faptelor ar fi cu totul altul, atunci autorul lor a intrat în neființă. Buddha răspunde că între identitatea deplină și non-identitate nu e contradicție: fiecare condiționează prin faptele sale renașterea „sa”, fără a se identifica cu ființa nouă. De aceea gândirea „eu mă voi reîncarna” trebuie exclusă: lanțul se face pe baza karmei, iar indivizii empirici trăiesc din nou experiența eului, fără ca acest eu să fie ceva veșnic. Punctul-cheie: nu un suflet veșnic trece într-un alt trup, ci un individ nou continuă cursul conștient al combinațiilor de factori care se manifestase în cel mort."
+       ],
+       [
+        "Care sunt cele douăsprezece verigi ale condiționării?",
+        "Formula scurtă e: suferim din lipsă de cunoaștere, iar prin cunoaștere înlăturăm suferința; între cele două se așază punctele intermediare. Întâi necunoașterea, avidya; apoi imaginația, samkhara, forța imaginativă karmică, adică intențiile de acțiune, bune, rele sau neutrale; apoi conștiința, vinnana, care corespunde calității intențiilor și care, ca un catalizator, declanșează apariția embrionului fără să se prefacă în el; apoi nama-rupa, noua individualitate psiho-fizică, nume și trup; apoi sal-ayatana, domeniul celor șase organe senzitive, cu gândirea ca al șaselea simț; apoi phassa, atingerea simțurilor cu obiectele; apoi vedana, simțământul; apoi tanha, dorința, setea; apoi upadana, atașamentul; apoi bhava, devenirea, adică existența; apoi jati, nașterea; și la urmă jara-marana, bătrânețea și moartea, cu toată suferința prin grijă, durere, tristețe și disperare."
+       ],
+       [
+        "Ce înseamnă că lumea e alcătuită din convenții?",
+        "Că, raportând perspectiva budistă la propria persoană, se vede că trăim și ne mișcăm într-o lume făcută doar din convenții, care hotărăsc simțămintele, gândurile și faptele noastre, și în care suntem încătușați ca într-o mreajă. Ele își au rădăcina în conștiința și în faptele noastre, iar noi suntem prizonierii lor tocmai pentru că le socotim ceva real. Budiștii văd condiționismul pretutindeni în cosmos, ca lege ce cârmuiește totul fără excepție: tot ce cunoaștem a apărut condiționat, nimic nu există fără pricină, dar nimic nu are temeiul într-o singură pricină, ci într-o succesiune, în care ceea ce există intră deodată ca efect și ca nouă pricină."
+       ]
+      ],
+      "test": [
+       [
+        "Anatta înseamnă:",
+        [
+         "sinele universal",
+         "non-eul",
+         "suferința"
+        ],
+        1
+       ],
+       [
+        "Pilda carului este dată de:",
+        [
+         "Buddha",
+         "Nagasena, în dialogul cu Menandru",
+         "călugărița Vajira"
+        ],
+        1
+       ],
+       [
+        "Întâia verigă a condiționării este:",
+        [
+         "dorința",
+         "necunoașterea, avidya",
+         "conștiința"
+        ],
+        1
+       ],
+       [
+        "Nama-rupa desemnează:",
+        [
+         "cele șase simțuri",
+         "noua individualitate psiho-fizică",
+         "setea de existență"
+        ],
+        1
+       ],
+       [
+        "Conștiința, în lanțul condiționării, lucrează:",
+        [
+         "ca un suflet care trece dintr-un trup în altul",
+         "ca un catalizator care devine de neidentificat",
+         "ca o pricină unică"
+        ],
+        1
+       ],
+       [
+        "Gândirea „eu mă voi reîncarna”:",
+        [
+         "e corectă în budism",
+         "trebuie exclusă",
+         "e învățătura hinduistă și budistă deopotrivă"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "46. Literatura sacră budistă: canonul pali, mahayanist și vajrayanist",
+      "intro": "Nicio lucrare din uriașa literatură budistă nu vine de la Buddha însuși. Modulul arată cum s-a alcătuit canonul, ce cuprind „cele trei coșuri”, ce adaugă mahayana și ce adaugă tantrismul budist.",
+      "retine": "Niciuna din lucrările literaturii budiste nu provine de la Buddha însuși; doar o parte din cuprinsul scrierilor canonice vine cu certitudine de la el, iar comentatorii înșiși nu fac un secret din faptul că în scrierile canonice găsim un cu totul alt material în locul propriilor cuvinte ale lui Buddha. Singurul canon complet pe care îl avem e canonul hinayanist al școlii Theravada, scris în pali.",
+      "ob": [
+       "să explici de ce nu avem un canon primordial și în ce limbi s-a păstrat literatura budistă",
+       "să dai cele trei părți ale canonului pali și cuprinsul fiecăreia",
+       "să dai cele cinci nikaya și lucrările cele mai cunoscute",
+       "să arăți ce adaugă literatura mahayanistă și cea vajrayanistă"
+      ],
+      "puncte": [
+       "Punctul de pornire, care trebuie știut bine: nicio lucrare din foarte vasta literatură budistă transmisă nu provine de la Buddha însuși.",
+       "Ce au făcut cele mai vechi comunități: după moartea lui Buddha, prin secolul al V-lea înainte de Hristos, au adunat, probabil, cuvântările și predicile sale, transmițându-le prin dialectul magadhi, limba vorbită în ținuturile unde lucrase Buddha.",
+       "Ce nu avem: niciun asemenea canon primordial.",
+       "Ce avem, așadar, ca izvoare: scrierile sacre ale diferitelor școli budiste, păstrate în limbile pali și sanscrită, ori cele traduse în chineză și tibetană.",
+       "Ce e hinayana: denumirea comună pentru cele mai vechi școli budiste. Fiecare din ele își avea canonul propriu, care cuprindea cuvintele sau capitolele lui Buddha, și la care s-a adăugat o serie de lucrări necanonice, comentarii și tratate doctrinare sistematice.",
+       "Singurul canon complet pe care-l avem: canonul hinayanist al școlii Theravada, scris în pali. Scrierile canonice ale acestei școli sunt astăzi autoritatea supremă a budiștilor din Sri Lanka, Birmania și Thailanda.",
+       "Când a fost redactat, după tradiție: în Sri Lanka, în primul secol înainte de Hristos.",
+       "Cât din el vine de la Buddha: doar o parte din cuprinsul acestor scrieri canonice provine cu certitudine de la el. În decursul vremii, prelucrările poetice și schimbările făcute la redactarea definitivă au dat o altă formă celor propovăduite de Buddha. Comentatorii înșiși nu fac în lucrările lor niciun secret din faptul că în scrierile canonice găsim un cu totul alt material în locul propriilor cuvinte ale lui Buddha.",
+       "Tradiția despre limbă și de ce nu se susține: există tradiția că limba pali ar fi identică cu magadhi, limba maternă a lui Buddha, părere care ar dori să dovedească faptul că pasajele despre care se crede că ar fi însăși cuvintele lui ar fi exprimate chiar în limba sa. Dar pali nu e identică cu magadhi, fiindcă în pali nu găsim trăsăturile caracteristice limbii magadhi: pali are multe trăsături comune cu limbile central-apusene, în vreme ce magadhi e o limbă central-răsăriteană.",
+       "Cum se numește canonul pali: Tipitaka, „cele trei coșuri”, și cuprinde trei grupe principale de texte: Vinaya-Pitaka, Sutta-Pitaka și Abhidhamma-Pitaka.",
+       "Vinaya-Pitaka: cuprinde diferite reguli valabile pentru ordinul monahal. Cea mai veche parte e, în chip cert, o colecție de 227 prescripții disciplinare, patimokkha. Ele privesc toate normele serioase sau mai puțin serioase de purtare, apoi înșiră pedepsele disciplinare pentru călcarea unora din ele; fiecărei reguli i se alătură o povestire și un comentariu.",
+       "Sutta-Pitaka: cuprinde cuvântări, predici și aforisme ale lui Buddha sau ale ucenicilor săi; din aceste texte tragem încheierile privitoare la învățătura lui Buddha. Vinaya se adresează doar monahilor, iar Sutta, dimpotrivă, are o însemnătate deosebită pentru toți budiștii, călugări sau mireni.",
+       "Cele cinci colecții, nikaya, ale Sutta-Pitaka: Digha-Nikaya, cu 34 de texte „lungi”; Majjhima-Nikaya, cu 152 de texte de „lungime medie”; Samyutta-Nikaya, cu 2889 de texte mult mai scurte, rânduite după cuprins în 56 de grupe; Anguttara-Nikaya, grupată în 11 capitole după numărul temelor tratate în cele 2308 texte; și Khuddaka-Nikaya, care cuprinde 15 lucrări de sine stătătoare.",
+       "Lucrarea cea mai tradusă din literatura budistă, din cele 15: Dhammapada, care cuprinde 423 de aforisme metrice.",
+       "Alte lucrări renumite din aceeași colecție: Udana, aforisme cu caracter festiv ale lui Buddha, în formă metrică, la care sunt anexate povestiri în proză; Sutta-Nipata, o colecție de texte doctrinare scurte; Thera- și Therigatha, două colecții de versuri atribuite unor călugări și călugărițe cu totul deosebiți; Jataka, o colecție de povestiri despre existențele anterioare ale lui Buddha, din care însă doar versurile din mai bine de 500 de povestiri sunt socotite canonice; Apadana, o colecție de legende în versuri despre sfinți sau sfinte budiste; și Buddhavamsa, relatări despre Buddha și cei 24 de predecesori ai săi.",
+       "Abhidhamma-Pitaka: cuprinde șapte lucrări, care cercetează și rânduiesc noțiunile de temei ale învățăturii lui Buddha; cele mai cunoscute sunt Dhammasangani și Kathavatthu.",
+       "Comentariile: din canonul pali face parte și o serie de comentarii însemnate, scrise fie în pali, fie în anumite dialecte, între care canonul școlii Theravada ține locul de frunte, adică în singaleză, birmaneză și siameză. Cele mai vechi sunt din secolul al IV-lea, iar tradiția acestor comentarii s-a continuat până în zilele noastre.",
+       "De ce prețuiesc atât comentariile pali: nu doar pentru că vechii tâlcuitori dau expresie concepției lor proprii despre învățătura lui Buddha sau a contemporanilor lor, ci și pentru că folosesc material din comentarii mult mai vechi, care s-au pierdut.",
+       "Cine le-a scris: trei bărbați învățați din secolele IV–V, care comentează cea mai mare parte a lucrărilor canonice; au crescut în India, dar și-au petrecut o parte a vieții în Mahavihara, o mănăstire renumită din Anuradhapura, în Sri Lanka.",
+       "Cel mai însemnat dintre ei: Buddhaghosa, socotit de toți autorul unei duzini de comentarii clasice, între care comentariile la primele patru nikaya, la Vinaya-Pitaka și la Sutta-Pitaka. Buddhadatta a scris un comentariu la Buddhavamsa, iar Dhammapala a comentat, între altele, Udana și Thera- și Therigatha.",
+       "Manualele: literatura pali cuprinde și multe manuale, care au drept scop sintetizarea și sistematizarea învățăturii lui Buddha, răspândită prin multe lucrări canonice. Nettipakarana și Petakopadesa sunt două introduceri mult prețuite în doctrina lui Buddha; budiștii din Birmania le socotesc canonice și ar fi din secolul I după Hristos.",
+       "Milindapanha: aici sunt înfățișate puncte doctrinare însemnate în cadrul unui dialog între călugărul budist Nagasena și regele Milinda, identic cu marele rege grec Menandru, care în secolul al II-lea înainte de Hristos stăpânea mari ținuturi din nordul Indiei. Versiunea pali transmisă e totuși cu câteva sute de ani mai nouă.",
+       "Cea mai însemnată înfățișare sistematică a învățăturii lui Buddha: Visuddhimagga, făcută de același Buddhaghosa.",
+       "Cronicile: cele două cronici în pali, Dipavamsa și Mahavamsa, sunt izvoare prețioase pentru studiul istoriei budismului în India și în Sri Lanka. Dipavamsa a apărut, probabil, la sfârșitul secolului al IV-lea, iar Mahavamsa la începutul secolului al VI-lea; autorii lor au folosit material din vechile comentarii, astăzi pierdute.",
+       "Canonul în sanscrită: alte vechi școli budiste aveau la îndemână un canon redactat în sanscrită, dar nu s-a transmis niciun canon complet în această limbă; există doar un număr mic de lucrări sau fragmente, de pildă din Vinaya-Pitaka a școlilor sarvastivadine și mulasarvastivadine, și mai multe colecții de legende, dintre care Avadanasataka și Divyavadana.",
+       "Mahavastu: cea mai mare parte a cuprinsului ei o alcătuiesc legende și relatări privitoare la existențele anterioare ale lui Buddha și la cursul întregii sale vieți.",
+       "Cum s-au păstrat părți însemnate din literatura canonică sanscrită: cu ajutorul traducerilor chineze și tibetane; celor patru nikaya din Sutta-Pitaka a canonului pali le corespund patru Agama.",
+       "Când apare Mahayana: pe la începutul erei creștine a apărut în budism o nouă direcție, Mahayana. O mare parte a literaturii ei s-a păstrat fie în textele originale sanscrite, fie în traduceri chineze și tibetane.",
+       "Cum arată textele ei: cele mai multe texte doctrinare mahayaniste, Sutra, amintesc foarte mult, prin structura lor, de textele doctrinare ale celor mai vechi școli budiste.",
+       "Cele trei mari colecții Sutra: Prajnaparamita, Buddhavatamsaka și Ratnakuta, transmise integral doar în traducere chineză și tibetană.",
+       "Lucrări renumite: Vajracchedika, din întâia colecție, păstrată în sanscrită; Saddharmapundarika-Sutra, una din cele mai însemnate Sutra mahayaniste de sine stătătoare, care arată un stadiu timpuriu al doctrinei; Lalitavistara, care cuprinde material mai vechi și mai nou și relatează despre existența precedentă a lui Buddha și despre primele faze ale vieții lui Buddha istoric până la predica din Benares; Lankavatara-Sutra, care relatează o vizită a lui Buddha la regele demonilor Ravana, din Sri Lanka, și a cărei învățătură are multe trăsături comune cu doctrina școlii Yogacara; apoi Sukhavativyuha și Suvarnaprabhasa.",
+       "Ce pretind Sutrele mahayaniste și cum stau lucrurile: deși pretind că învățătura cuprinsă în ele ar fi fost propovăduită de Buddha însuși cu diferite prilejuri, ele sunt totuși mai noi decât textele doctrinare ale celor mai vechi școli budiste; cele mai multe au fost redactate, probabil, în jurul secolelor II–III după Hristos, întrucât cea mai mare parte a lor a fost tradusă în chineză în această vreme.",
+       "Ce mai cuprinde literatura mahayanistă: o lungă serie de lucrări scrise de personalități de renume, cu caracter sistematic sau de zidire duhovnicească.",
+       "Cei mai însemnați dascăli mahayaniști: Nagarjuna, cam 200 după Hristos, întemeietorul școlii Madhyamika, și Asanga, un exponent deosebit al școlii Yogacara din secolul al IV-lea. O altă personalitate cunoscută a școlii Yogacara e Vasubandhu, frate mai tânăr al lui Asanga, care, ca și fratele său, a fost la început adept al direcției hinayana.",
+       "Asvaghosha: nu se știe sigur dacă renumitul poet budist, care a trăit cândva în jurul anului 150 după Hristos, poate fi socotit adept al direcției mahayaniste; i se atribuie o carte doctrinară mahayanistă, cunoscută doar în traducere chineză, dar în celelalte lucrări ale sale nu se exprimă limpede nicio vedere mahayanistă, așa că e cu putință ca lucrarea să-i fi fost atribuită pe nedrept. Dintre lucrările sale trebuie amintită mai ales Buddhacarita, o biografie a lui Buddha în formă poetică, din care doar treisprezece din cele douăzeci și opt de cântări s-au păstrat în sanscrită, dar care e accesibilă integral în traducere tibetană și chineză.",
+       "A treia mare direcție budistă: curentele tantrice, cercetate deja la hinduism, apar și în budism; tantrismul budist alcătuiește a treia dintre marile direcții budiste, Vajrayana sau Mantrayana.",
+       "Din ce stă literatura ei: din scurte formule magice, dharani, și din ample lucrări tantrice, care înfățișează doctrina și ritualurile; la acestea se adaugă diferite manuale și comentarii sistematice. O parte s-au păstrat în sanscrită, dar cea mai mare parte se cunosc doar prin traducerile chineze și mai ales tibetane."
+      ],
+      "extra": [
+       "Sursa: Nicolae Achimescu, India. Religie și filosofie, capitolul V, secțiunea 1, Literatura sacră, cu subdiviziunile 1.1 Canonul hinayanist, 1.2 Canonul mahayanist și 1.3 Literatura vajrayanistă, paginile 276–283.",
+       "Pune lucrurile față în față, fiindcă aici deosebirea e de temei. În budism nu există Revelație, ci o învățătură a unui om, trecută prin gura ucenicilor și așezată pe hârtie după secole, și manualul spune limpede că în canon găsim un cu totul alt material în locul cuvintelor lui Buddha. În creștinism, Evangheliile sunt scrise de ucenici și de ucenicii lor în aceeași generație cu Hristos, iar Biserica primește canonul ca pe cuvântul lui Dumnezeu scris de oameni purtați de Duhul Sfânt. Nu e o chestiune de vechime a manuscriselor, ci de ce fel de lucru e cartea: la ei o rânduire de învățătură, la noi mărturia despre o Persoană care a înviat.",
+       "Pentru examen reține cele trei coșuri și ce e în fiecare: Vinaya regulile monahale, Sutta predicile, Abhidhamma sistematizarea noțiunilor. Și reține cele cinci nikaya cu numerele lor, fiindcă se cer de obicei: 34 de texte lungi, 152 de lungime medie, 2889 scurte, 11 capitole, 15 lucrări de sine stătătoare. Dhammapada cu cele 423 de aforisme e singura pe care un creștin cult o întâlnește oricum, fiindcă e cea mai tradusă din literatura budistă.",
+       "Observă și modul în care apar Sutrele mahayaniste: pretind că sunt cuvântul lui Buddha, rostit cu alte prilejuri, dar sunt cu cinci–șapte secole mai noi. E tiparul pe care-l întâlnești și în apocrifele creștine, iar răspunsul Bisericii a fost același: nu vechimea pretinsă face canonul, ci primirea lui de către obștea care a cunoscut pe martori."
+      ],
+      "termeni": [
+       [
+        "Tipitaka",
+        "Canonul pali, „cele trei coșuri”."
+       ],
+       [
+        "Vinaya-Pitaka",
+        "Regulile ordinului monahal, cu cele 227 patimokkha."
+       ],
+       [
+        "Sutta-Pitaka",
+        "Cuvântările și predicile; cele cinci nikaya."
+       ],
+       [
+        "Abhidhamma-Pitaka",
+        "Cele șapte lucrări care rânduiesc noțiunile doctrinei."
+       ],
+       [
+        "Dhammapada",
+        "423 de aforisme metrice; cea mai tradusă lucrare budistă."
+       ],
+       [
+        "Buddhaghosa",
+        "Cel mai însemnat comentator pali; autorul Visuddhimagga."
+       ],
+       [
+        "Milindapanha",
+        "Dialogul lui Nagasena cu regele Milinda, adică Menandru."
+       ],
+       [
+        "Nagarjuna, Asanga",
+        "Întemeietorul școlii Madhyamika și exponentul școlii Yogacara."
+       ],
+       [
+        "dharani",
+        "Scurtele formule magice ale literaturii vajrayaniste."
+       ]
+      ],
+      "intrebari": [
+       [
+        "De ce nu avem un canon budist primordial?",
+        "Pentru că nicio lucrare din vasta literatură budistă transmisă nu provine de la Buddha însuși. După moartea lui, prin secolul al V-lea înainte de Hristos, cele mai vechi comunități au adunat probabil cuvântările și predicile sale, transmițându-le prin dialectul magadhi, limba vorbită acolo unde lucrase el, dar un asemenea canon primordial nu ni s-a păstrat. Izvoarele de care dispunem sunt scrierile sacre ale diferitelor școli budiste, în pali și sanscrită, ori traduse în chineză și tibetană. Doar o parte din cuprinsul scrierilor canonice vine cu certitudine de la Buddha: prelucrările poetice și schimbările de la redactarea definitivă au dat o altă formă celor propovăduite de el, iar comentatorii înșiși nu fac un secret din faptul că în canon găsim un cu totul alt material în locul cuvintelor lui."
+       ],
+       [
+        "Care sunt cele trei părți ale canonului pali?",
+        "Canonul pali se numește Tipitaka, „cele trei coșuri”, și e singurul canon complet pe care-l avem, al școlii hinayaniste Theravada, autoritate supremă astăzi pentru budiștii din Sri Lanka, Birmania și Thailanda. Vinaya-Pitaka cuprinde regulile ordinului monahal, cu cea mai veche parte alcătuită din 227 prescripții disciplinare, patimokkha, fiecăreia alăturându-i-se o povestire și un comentariu. Sutta-Pitaka cuprinde cuvântările, predicile și aforismele lui Buddha sau ale ucenicilor săi, și din ea tragem încheierile despre învățătura lui; pe când Vinaya privește doar monahii, Sutta are însemnătate pentru toți budiștii, călugări sau mireni. Abhidhamma-Pitaka cuprinde șapte lucrări care cercetează și rânduiesc noțiunile de temei ale învățăturii."
+       ],
+       [
+        "Care sunt cele cinci nikaya și lucrările cele mai cunoscute?",
+        "Digha-Nikaya, cu 34 de texte lungi; Majjhima-Nikaya, cu 152 de texte de lungime medie; Samyutta-Nikaya, cu 2889 de texte mult mai scurte, rânduite în 56 de grupe; Anguttara-Nikaya, în 11 capitole, după numărul temelor tratate în cele 2308 texte; și Khuddaka-Nikaya, cu 15 lucrări de sine stătătoare. Din acestea, cea mai tradusă din literatura budistă e Dhammapada, cu 423 de aforisme metrice. Mai sunt renumite Udana, aforismele festive în formă metrică; Sutta-Nipata; Thera- și Therigatha, versuri atribuite unor călugări și călugărițe deosebiți; Jataka, povestiri despre existențele anterioare ale lui Buddha, din care doar versurile a peste 500 de povestiri sunt canonice; Apadana, legende în versuri despre sfinți budiști; și Buddhavamsa, despre Buddha și cei 24 de predecesori ai săi."
+       ],
+       [
+        "Ce adaugă literatura mahayanistă?",
+        "Mahayana apare pe la începutul erei creștine, iar literatura ei s-a păstrat în textele sanscrite ori în traduceri chineze și tibetane. Textele ei doctrinare, Sutra, amintesc prin structură de cele ale vechilor școli; cele trei mari colecții, Prajnaparamita, Buddhavatamsaka și Ratnakuta, s-au transmis integral doar în chineză și tibetană. Renumite sunt Vajracchedika, Saddharmapundarika-Sutra, Lalitavistara, care relatează despre primele faze ale vieții lui Buddha până la predica din Benares, și Lankavatara-Sutra. Deși pretind că învățătura lor ar fi fost propovăduită de Buddha însuși, ele sunt mai noi decât textele vechilor școli, redactate probabil în secolele II–III după Hristos. Pe lângă Sutre, literatura cuprinde lucrări ale unor personalități de renume, cei mai însemnați dascăli fiind Nagarjuna, întemeietorul școlii Madhyamika, și Asanga, al școlii Yogacara."
+       ],
+       [
+        "Ce este literatura vajrayanistă?",
+        "Curentele tantrice, cercetate deja la hinduism, apar și în budism, iar tantrismul budist alcătuiește a treia dintre marile direcții budiste, Vajrayana sau Mantrayana. Literatura tantrică budistă stă din scurte formule magice, dharani, și din ample lucrări tantrice care înfățișează doctrina și ritualurile, la care se adaugă manuale și comentarii sistematice. O parte s-au păstrat în sanscrită, dar cea mai mare parte se cunosc doar prin traducerile chineze și mai ales tibetane."
+       ]
+      ],
+      "test": [
+       [
+        "Tipitaka înseamnă:",
+        [
+         "cele trei adevăruri",
+         "cele trei coșuri",
+         "cele trei căi"
+        ],
+        1
+       ],
+       [
+        "Regulile ordinului monahal se află în:",
+        [
+         "Sutta-Pitaka",
+         "Vinaya-Pitaka",
+         "Abhidhamma-Pitaka"
+        ],
+        1
+       ],
+       [
+        "Cea mai tradusă lucrare din literatura budistă este:",
+        [
+         "Jataka",
+         "Dhammapada",
+         "Visuddhimagga"
+        ],
+        1
+       ],
+       [
+        "Singurul canon budist complet este cel al școlii:",
+        [
+         "Madhyamika",
+         "Theravada",
+         "Yogacara"
+        ],
+        1
+       ],
+       [
+        "Întemeietorul școlii Madhyamika este:",
+        [
+         "Asanga",
+         "Nagarjuna",
+         "Buddhaghosa"
+        ],
+        1
+       ],
+       [
+        "A treia mare direcție budistă se numește:",
+        [
+         "Theravada",
+         "Vajrayana sau Mantrayana",
+         "Yogacara"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "47. Budismul indian: conciliile, sectarizarea, Așoka și decăderea",
+      "intro": "Buddha nu a lăsat niciun urmaș în fruntea obștii sale, socotind că singura călăuză pentru monahi poate fi învățătura lăsată moștenire. Modulul urmărește cele patru concilii, despărțirile care au dus la hinayana și mahayana, domnia lui Așoka și pricinile adevărate ale pieirii budismului în India.",
+      "retine": "Convertirea regelui Așoka la învățătura budistă echivalează ca însemnătate pentru Orient cu convertirea lui Constantin cel Mare la creștinism pentru lumea creștină: oblăduirea sa împărătească a înălțat ceea ce începuse ca o doctrină întemeiată pe exerciții duhovnicești riguroase la poziția unei religii larg răspândite, înfloritoare și populare.",
+      "ob": [
+       "să dai cele patru concilii budiste, cu locul, vremea și rodul fiecăruia",
+       "să explici cum s-a ajuns la despărțirea hinayana–mahayana",
+       "să arăți însemnătatea lui Așoka și a lui Kanishka",
+       "să dai pricinile decăderii budismului în India"
+      ],
+      "puncte": [
+       "Cum a lăsat Buddha obștea: n-a numit niciun urmaș în fruntea obștii pe care o întemeiase, socotind că singura călăuză vrednică de crezare pentru monahii săi poate fi doar învățătura lăsată moștenire. De aceea îndatorirea de temei a oricărui călugăr era să păzească cu sfințenie tot ce propovăduise Buddha în viața sa.",
+       "Întâiul conciliu: după tradiție, la scurtă vreme după moartea sa, cam 480 înainte de Hristos, s-a ținut un conciliu la Rajagriha, chemat probabil de Mahakasyapa.",
+       "Ce s-a făcut acolo: după ce s-a lămurit asupra regulilor monahale, sfătuindu-se cu Upali, și asupra doctrinei, având discuții cu Ananda, Mahakasyapa a redactat Vinaya-Pitaka și Sutra-Pitaka.",
+       "Al doilea conciliu: cam o sută de ani după moartea lui Buddha, la Vaisali. Pricina ținerii lui a fost, după izvoare, faptul că monahii primiseră de la mirenii din Vaisali aur și argint.",
+       "Ce a urmat: după puțini ani de la acest conciliu a apărut în obștea monahală o nouă schismă.",
+       "Cum s-au numit cele două tabere: cei socotiți „ortodocși” au fost numiți sthaviravadini, în pali theravadini; denumirea generică pentru toate școlile celor așa-numiți ortodocși e însă hinayana, „micul vehicul”. Adepții noii grupări, cu păreri deviaționiste, se numeau mahasanghikași, adepți ai școlii Mahasanghika.",
+       "Ce s-a petrecut și între „ortodocși”: deosebirile de păreri nu s-au oprit aici. În vremea regelui Așoka, 268–234 înainte de Hristos, s-a desprins din școala sthaviravadinilor o nouă grupare, a sarvastivadinilor.",
+       "Al treilea conciliu: tocmai această pricină i-a dat probabil lui Așoka prilejul de a chema un al treilea conciliu budist la Pataliputra, în jurul anului 250 înainte de Hristos.",
+       "Ce a ieșit: nu s-a putut ajunge la împăcarea celor două tabere. Școala Sthaviravada a fost declarată „ortodoxă”, iar schismaticii, sarvastivadinii, au trebuit să fugă în Kashmir. Tot la acest conciliu, după tradiție, a fost redactată în forma sa din urmă Abhidharma-Pitaka a sthaviravadinilor.",
+       "Ce înseamnă convertirea lui Așoka: ea echivalează ca însemnătate pentru Orient cu convertirea lui Constantin cel Mare la creștinism pentru lumea creștină. Oblăduirea sa împărătească a înălțat ceea ce începuse ca o doctrină întemeiată pe exerciții duhovnicești riguroase la poziția unei religii larg răspândite, înfloritoare și populare.",
+       "Cât a făcut pentru budism: se spune că întreținea șaizeci și patru de mii de călugări budiști; lui i se atribuie optzeci de mii de stupe și nenumărate mănăstiri. A ridicat coloane memoriale pe tot cuprinsul împărăției și a săpat pe ele edicte didactice.",
+       "Misiunile sale: au fost trimiși misionari până la cele mai depărtate hotare ale țărilor barbare, atât înlăuntrul regatului, cât și în țări străine. Folosindu-se de legăturile cu Apusul, Așoka a trimis profesori budiști pe lângă Antioh al II-lea al Siriei, Ptolemeu al II-lea al Egiptului, Magas din Cirene, Antigonos Gonatas al Macedoniei și Alexandru al II-lea al Epirului.",
+       "Cum se cântăresc: e greu de judecat puterea de străbatere a acestei mișcări către Apus, dar în Orient misiunile lui Așoka însemnează o vreme hotărâtoare de prefacere duhovnicească.",
+       "Cât cuprindea stăpânirea lui: cea mai mare parte a Indiei propriu-zise, precum și Afganistanul, sudul Hinducușului, Beluchistanul, Sindul, valea Kashmirului, Nepalul și Himalaya de jos.",
+       "Cum era cârmuită: drumurile erau bine întreținute, cu hanuri și fântâni ocrotite la depărtări hotărâte; erau livezi cu pomi roditori și artere plantate, grânare publice, ajutor medical pentru oameni și animale, dregători anume însărcinați să preîntâmpine întemnițarea și pedepsele nedrepte, să-i ajute pe părinții cu familii numeroase și să aibă grijă de cei vârstnici, curți de judecată deschise tuturor, iar împăratul însuși se îndeletnicea cu treburile poporului la orice ceas și oriunde.",
+       "Ce a urmat în veacurile de după el: o serie de noi schisme; s-au despărțit nu numai grupările liberale dinlăuntrul cercului ortodocșilor, ci au apărut sciziuni și în sânul noilor școli.",
+       "Dacă a slăbit sectarizarea budismul: se pare că nu. Dimpotrivă, monumentele budiste din vremea 200 înainte de Hristos – 200 după Hristos arată o lucrare budistă plină de viață în toate ținuturile Indiei, iar prigoanele împotriva budiștilor din vremea regelui Pushyamitra, cam 183–147 înainte de Hristos, au avut, cu siguranță, o mică întindere.",
+       "Unde a înaintat cel mai mult: în partea de nord-vest a Indiei, unde mai mulți principi greci, ca de pildă Menandru, au trecut la învățătura budistă.",
+       "Kanishka: regele indo-scit, care stăpânea la începutul secolului al II-lea după Hristos partea de nord-vest a Indiei, Kashmirul și Afganistanul, e socotit, alături de Așoka, unul dintre cei mai însemnați sprijinitori ai budismului. Cam 78–123 după Hristos, cel mai însemnat dintre regii kușanași, a fost la început adept al unei tradiții nebudiste, dar, asemenea lui Așoka, a trecut la budism.",
+       "Al patrulea conciliu: ținut sub cârmuirea lui, la Jalandhara sau Kundalavana. Privea probabil doar școala sarvastivadinilor, care avea nenumărați adepți în acea parte a Indiei; școala theravadinilor din Sri Lanka nu l-a recunoscut.",
+       "Ce a mai răsărit sub el: una dintre cele mai timpurii școli cunoscute de artă budistă, școala Gandhara, ai cărei promotori erau de neam grec.",
+       "Ce au adus cuceririle lui: au redeschis căile de uscat spre împărăția romană, iar o solie din India l-a vizitat pe Traian după intrarea lui în Roma, în anul 99 după Hristos; au redevenit umblate și drumurile nordice către China, prin Turkestan.",
+       "Din ce școală a ieșit Mahayana: nu e destul de limpede. Oricum, e cu putință să se fi desprins fie din școala mahasanghikașilor, fie din aceea a sarvastivadinilor.",
+       "Pricina apariției ei, după cei mai mulți cercetători: dorința de a împlini trebuințele religioase ale budiștilor mireni. Hinayana se adresa mai ales obștilor monahale, iar noua direcție încerca să ducă la eliberarea tuturor oamenilor.",
+       "Întâia școală mahayanistă: Madhyamika, întemeiată în jurul anului 200 după Hristos de filosoful Nagarjuna.",
+       "A doua: școala Yogacara, asupra întemeietorului căreia cercetătorii nu se învoiesc. După unele izvoare, adevăratul întemeietor va fi fost un oarecare Maitreyanatha, iar renumitul Asanga, care a trăit în secolul al IV-lea, i-a fost ucenic; unii îl socotesc pe Maitreyanatha o persoană istorică, iar alții îl văd pe Asanga drept întemeietor, socotind că numele Maitreyanatha n-ar fi altceva decât o poreclă a lui Asanga.",
+       "Ce ne spun pelerinii chinezi, care au poposit în India vreme îndelungată între anii 400–700: Fahsien, care a cercetat India între 399–413, povestește că budismul făcea pretutindeni sporuri. Două veacuri mai târziu lucrurile se schimbă: Hsüan-tsang, care a călătorit prin India între 629–645, povestește cu mâhnire că o mare parte a mănăstirilor budiste erau în ruină, iar decăderea e întărită și de I-tsing, care a fost în India între 671–695.",
+       "Ultima fază a budismului indian: mișcările tantrice, Vajrayana sau Mantrayana. Formule magice și ritualuri populare se găsesc, la un moment dat, chiar în Mahayana; din secolul al III-lea după Hristos se cunosc și traduceri chineze ale unor formule magice budiste, dar sistemele tantrice pe deplin alcătuite sunt din vreme mai târzie, iar evoluția lor începe în jurul secolului al VII-lea.",
+       "Ce a însemnat venirea cuceritorilor musulmani: decăderea definitivă a budismului, slăbit deja cu ceva vreme mai înainte. Musulmanii au prădat marile mănăstiri, au ars bibliotecile și i-au ucis pe călugării care n-au izbutit să fugă în Nepal sau în Tibet. Așa se face că după anul 1200 mai găsim în India doar câteva vestigii răzlețe care să amintească de budismul slăvit de odinioară.",
+       "Care e totuși pricina de temei a decăderii: ea trebuie căutată chiar înlăuntrul budismului, deși și prigoanele periodice au contribuit. Stadiile de mai târziu arată că reprezentanții acestei religii și-au pus în gând să facă doctrina budistă cât mai atrăgătoare pentru mulțime, și prin aceasta budismul se aseamănă, într-o privință, cu hinduismul.",
+       "Ce a urmat: fiindcă în acest chip budismul își pierduse o parte din propria identitate, pentru omul de rând a devenit mai lesnicios să treacă la hinduism decât să se pună în fața atitudinii dezaprobatoare a unei societăți care nu privea cu ochi buni o religie ce nu recunoștea autoritatea Vedelor, nici întâietatea castei brahmanilor.",
+       "Renașterea de astăzi: în anul 1891, Anagarika Dharmapala din Sri Lanka a întemeiat o societate budistă, Maha Bodhi Society, având drept scop lucrarea misionară budistă în India, iar în multe locuri a întemeiat școli, temple și biblioteci. În anul 1950, când conducătorul celor socotiți fără castă, B. R. Ambedkar, a trecut la budism, foarte mulți dintre adepții săi l-au urmat."
+      ],
+      "extra": [
+       "Sursa: Nicolae Achimescu, India. Religie și filosofie, capitolul V, secțiunea 3, Budismul indian. Sectarizarea comunității întemeiate de Buddha, paginile 289–295.",
+       "Comparația cu Constantin cel Mare e a manualului și merită cântărită cu grijă, fiindcă nu e aceeași așezare. Așoka a făcut din budism religia oblăduită a unei împărății, cu misionari trimiși până la curțile elenistice, ceea ce e într-adevăr paralel. Dar Constantin nu a redactat canoanele și nu a hotărât el dogma la Niceea: a chemat Sinodul, iar hotărârea a luat-o Biserica, pe când la Pataliputra regele e cel care declară o școală ortodoxă și-i trimite pe ceilalți în Kashmir. Deosebirea aceasta se cere spusă limpede când se pune întrebarea la examen.",
+       "Lucrul cel mai de folos pentru teologie e explicația decăderii, fiindcă manualul pune pricina de temei chiar înlăuntrul budismului: ca să placă mulțimii, și-a pierdut identitatea, apropiindu-se de hinduism, iar atunci omul de rând a aflat mai lesne să treacă de-a dreptul la hinduism. E avertismentul cel mai usturător pentru orice încercare de a face o religie mai atrăgătoare prin asemănarea cu lumea din jur: ce rămâne nu mai are de ce să fie ales.",
+       "Reține cele patru concilii în șir: Rajagriha, îndată după moartea lui Buddha, unde se redactează Vinaya și Sutra; Vaisali, la o sută de ani, cu pricina aurului primit de monahi; Pataliputra, sub Așoka, unde se desparte hinayana de mahasanghikași și se redactează Abhidharma; Jalandhara, sub Kanishka, nerecunoscut de theravadinii din Sri Lanka."
+      ],
+      "termeni": [
+       [
+        "Rajagriha",
+        "Întâiul conciliu, cam 480 î.Hr., unde se redactează Vinaya și Sutra."
+       ],
+       [
+        "Vaisali",
+        "Al doilea conciliu, la o sută de ani, pricinuit de aurul primit de monahi."
+       ],
+       [
+        "sthaviravadini / theravadini",
+        "Cei socotiți „ortodocși”; hinayana e numele generic al școlilor lor."
+       ],
+       [
+        "mahasanghikași",
+        "Gruparea cu păreri deviaționiste, de la care pornește despărțirea."
+       ],
+       [
+        "sarvastivadini",
+        "Școala desprinsă sub Așoka, fugită în Kashmir."
+       ],
+       [
+        "Așoka",
+        "268–234 î.Hr.; convertirea lui, paralelă cu cea a lui Constantin cel Mare."
+       ],
+       [
+        "Kanishka",
+        "Regele kușan, cam 78–123 d.Hr.; al patrulea conciliu, școala Gandhara."
+       ],
+       [
+        "Maha Bodhi Society",
+        "Societatea misionară budistă din India, întemeiată în 1891."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt cele patru concilii budiste?",
+        "Întâiul, la Rajagriha, cam 480 înainte de Hristos, la scurtă vreme după moartea lui Buddha, chemat probabil de Mahakasyapa, care, sfătuindu-se cu Upali asupra regulilor monahale și cu Ananda asupra doctrinei, a redactat Vinaya-Pitaka și Sutra-Pitaka. Al doilea, la Vaisali, cam o sută de ani mai târziu, pricinuit de faptul că monahii primiseră de la mirenii de acolo aur și argint. Al treilea, la Pataliputra, în jurul anului 250 înainte de Hristos, chemat de Așoka pentru neînțelegerea dintre sthaviravadini și sarvastivadini: nu s-a ajuns la împăcare, Sthaviravada a fost declarată ortodoxă, sarvastivadinii au fugit în Kashmir, iar atunci s-a redactat în forma din urmă Abhidharma-Pitaka. Al patrulea, sub Kanishka, la Jalandhara sau Kundalavana, privind probabil doar școala sarvastivadinilor și nerecunoscut de theravadinii din Sri Lanka."
+       ],
+       [
+        "Cum s-a ajuns la despărțirea hinayana–mahayana?",
+        "Buddha nu numise niciun urmaș, socotind că singura călăuză vrednică de crezare e învățătura lăsată moștenire. După al doilea conciliu a apărut o schismă: cei socotiți ortodocși s-au numit sthaviravadini sau theravadini, cu denumirea generică hinayana, „micul vehicul”, iar cei cu păreri deviaționiste mahasanghikași. Despărțirile au urmat și între ortodocși, cu desprinderea sarvastivadinilor sub Așoka, iar în veacurile următoare au apărut sciziuni și în sânul noilor școli. Nu e limpede din care veche școală a ieșit Mahayana, poate din mahasanghikași, poate din sarvastivadini; cei mai mulți cercetători socotesc că pricina apariției ei a fost dorința de a împlini trebuințele religioase ale budiștilor mireni, fiindcă hinayana se adresa mai ales obștilor monahale, iar noua direcție încerca să ducă la eliberarea tuturor oamenilor. Întâia școală mahayanistă, Madhyamika, a fost întemeiată în jurul anului 200 după Hristos de Nagarjuna."
+       ],
+       [
+        "Ce însemnătate are Așoka?",
+        "Convertirea lui echivalează ca însemnătate pentru Orient cu convertirea lui Constantin cel Mare la creștinism pentru lumea creștină: oblăduirea sa împărătească a înălțat ceea ce începuse ca o doctrină întemeiată pe exerciții duhovnicești riguroase la poziția unei religii larg răspândite, înfloritoare și populare. Se spune că întreținea șaizeci și patru de mii de călugări, i se atribuie optzeci de mii de stupe și nenumărate mănăstiri, a ridicat coloane memoriale pe tot cuprinsul împărăției cu edicte didactice săpate pe ele și a trimis misionari până la cele mai depărtate hotare, inclusiv profesori budiști pe lângă Antioh al II-lea al Siriei, Ptolemeu al II-lea al Egiptului, Magas din Cirene, Antigonos Gonatas al Macedoniei și Alexandru al II-lea al Epirului. Stăpânirea lui cuprindea cea mai mare parte a Indiei, Afganistanul, Beluchistanul, Sindul, valea Kashmirului, Nepalul, cu drumuri întreținute, hanuri, grânare publice, ajutor medical și curți de judecată deschise tuturor."
+       ],
+       [
+        "Care sunt pricinile decăderii budismului în India?",
+        "Pelerinii chinezi arată schimbarea: Fahsien, între 399–413, spune că budismul făcea pretutindeni sporuri, dar Hsüan-tsang, între 629–645, povestește cu mâhnire că o mare parte a mănăstirilor erau în ruină, iar I-tsing, între 671–695, întărește decăderea. Venirea cuceritorilor musulmani a însemnat decăderea definitivă a unui budism deja slăbit: au prădat marile mănăstiri, au ars bibliotecile și i-au ucis pe călugării care n-au izbutit să fugă în Nepal sau Tibet, așa că după 1200 mai găsim doar vestigii răzlețe. Dar pricina de temei trebuie căutată chiar înlăuntrul budismului: reprezentanții săi și-au pus în gând să facă doctrina cât mai atrăgătoare pentru mulțime, apropiindu-se astfel de hinduism; pierzându-și o parte din identitate, pentru omul de rând a devenit mai lesnicios să treacă de-a dreptul la hinduism decât să îndure dezaprobarea unei societăți care nu privea cu ochi buni o religie ce nu recunoștea autoritatea Vedelor, nici întâietatea castei brahmanilor."
+       ],
+       [
+        "Ce e renașterea budistă din India de astăzi?",
+        "În anul 1891, Anagarika Dharmapala din Sri Lanka a întemeiat o societate budistă, Maha Bodhi Society, având drept scop lucrarea misionară budistă în India, iar în multe locuri din India această societate a întemeiat școli, temple și biblioteci. În anul 1950, când conducătorul celor socotiți fără castă, B. R. Ambedkar, a trecut la budism, foarte mulți dintre adepții săi l-au urmat."
+       ]
+      ],
+      "test": [
+       [
+        "Buddha a lăsat în fruntea obștii:",
+        [
+         "pe Ananda",
+         "niciun urmaș, ci doar învățătura",
+         "pe Mahakasyapa"
+        ],
+        1
+       ],
+       [
+        "Al treilea conciliu budist a fost chemat de:",
+        [
+         "Kanishka",
+         "Așoka",
+         "Mahakasyapa"
+        ],
+        1
+       ],
+       [
+        "„Micul vehicul” este numele generic al:",
+        [
+         "școlilor mahayaniste",
+         "școlilor celor socotiți ortodocși",
+         "tantrismului budist"
+        ],
+        1
+       ],
+       [
+        "Convertirea lui Așoka este asemănată de manual cu:",
+        [
+         "botezul lui Clovis",
+         "convertirea lui Constantin cel Mare",
+         "edictul de la Milan"
+        ],
+        1
+       ],
+       [
+        "Pricina de temei a decăderii budismului în India a fost:",
+        [
+         "prigoanele musulmane",
+         "pierderea identității prin apropierea de hinduism",
+         "lipsa mănăstirilor"
+        ],
+        1
+       ],
+       [
+        "Maha Bodhi Society a fost întemeiată în:",
+        [
+         "1850",
+         "1891",
+         "1950"
+        ],
+        1
+       ]
+      ]
      }
     ]
    }
