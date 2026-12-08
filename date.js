@@ -14765,6 +14765,679 @@ window.PLATFORMA = {
         1
        ]
       ]
+     },
+     {
+      "titlu": "54. Omul desăvârșit. Bodhisattva",
+      "intro": "În mijlocul budismului Mahayana stă idealul de bodhisattva: cel luminat care se leapădă de intrarea sa neîntârziată în Nirvana, fiindcă nu și-a împlinit încă îndatorirea de temei, aceea de a propovădui tuturor oamenilor legea cea bună. Modulul dă acest ideal, legământul lui și cele două categorii de bodhisattva.",
+      "retine": "Legământul oricărui bodhisattva: „Iau asupra-mi povara tuturor suferințelor, sunt hotărât să o îndur. Nu dau înapoi, nu fug, nici nu tremur. Nu mă tem, nu renunț, nici nu ezit. Oare de ce? Fiindcă eliberarea tuturor ființelor îmi este legământ... Nu mă preocupă doar propria izbăvire. Trebuie să salvez toate aceste făpturi din oceanul samsarei cu vasul cunoașterii perfecte.”",
+      "ob": [
+       "să dai idealul de bodhisattva și împotriva cui a fost ridicat",
+       "să arăți prin ce se impune un bodhisattva și ce înseamnă a lua asupra-ți suferința lumii",
+       "să dai legământul și ce urmează din el pentru „eu” și „tu”",
+       "să deosebești bodhisattvașii pământești de cei cerești"
+      ],
+      "puncte": [
+       "Ce stă în mijlocul budismului Mahayana: idealul de bodhisattva, idealul omului luminat, care se leapădă de intrarea sa neîntârziată în Nirvana, dat fiind faptul că nu și-a împlinit încă pe deplin îndatorirea de temei, și anume aceea de a propovădui tuturor oamenilor „legea cea bună”.",
+       "Dacă ideea e doar mahayanistă: nu. Numele de bodhisattva apare deseori chiar în istoria budismului primar, anume pentru a-l desemna pe Gotama, pe Buddha, în viața sa anterioară și în vremea dinaintea dobândirii luminării.",
+       "Cine a dat doctrina bodhisattva și împotriva cui: a fost pusă înainte de câțiva conducători budiști ca un protest împotriva nelucrării duhovnicești și a nepromovării unui altruism în viața monahală din acea vreme.",
+       "Cum trebuie înțeles, prin urmare, idealul: ca un protest împotriva vechiului ordin monahal hinayanist, care era pe cât de „sfânt” și „liniștit”, pe atât de nelucrător și nepăsător față de viața semenilor. El a fost gândit ca o împotrivire la pornirea tot mai crescută din acea vreme spre o viață monahală de închidere și fără mișcare.",
+       "Prin ce se impune un bodhisattva în primul rând: prin lucrarea celor mai înalte virtuți, paramita.",
+       "În ce stau acestea: nu doar în ocolirea răului, ci și în cultivarea binelui, în jertfa de sine prin fapte de dragoste și „compasiune”, karuna, izvorâte din focul suferinței universale, în care suferințele altora sunt simțite ca și cum ar fi ale sale.",
+       "Cum învață: orice bodhisattva îi învață pe ceilalți dându-le propria sa pildă, urmându-și calea sa duhovnicească, fără a pierde vreodată din vedere fericirea și mulțumirea semenilor. În acest fel el împletește de fapt desăvârșirea proprie cu cea a celor din jurul său.",
+       "Ce caută toți bodhisattvașii: să ia asupra lor suferințele ciclului reîncarnărilor și ale lumii întregi.",
+       "Ce nu înseamnă aceasta: că un bodhisattva trebuie să caute cu tot dinadinsul această suferință și să-și facă sieși rău, să se chinuiască pe sine în credința că prin aceasta se curăță sau face pocăință.",
+       "Precizarea pe care o face manualul: a lua asupra-ți suferința lumii nu înseamnă că trebuie să o cauți ori să o slăvești ori să ți-o pui ca o formă de penitență, așa cum fac diferiți asceți hinduși sau creștini.",
+       "Ce nu e menirea unui bodhisattva: simpla ocolire negativă a suferinței.",
+       "De ce: dacă Buddha ar fi îndemnat la acest lucru, ar fi ales calea scurtă către eliberare, care l-ar fi scăpat de suferințele nenumăratelor reîncarnări. Dar el știa foarte bine că doar trecând prin focul curățitor al suferinței se poate ajunge la luminarea supremă, se poate dobândi puterea de a sluji lumea întreagă.",
+       "Ce urmărea calea îndemnată de el: nu să ocolească suferința, ci să o biruiască, să o covârșească, înfruntând-o cu mult curaj și privind-o nu numai ca o suferință personală, ci în întregul ei, ca soartă comună a tuturor ființelor vii.",
+       "Legământul oricărui bodhisattva, așa trebuie înțeles: „Iau asupra-mi povara tuturor suferințelor, sunt hotărât să o îndur. Nu dau înapoi, nu fug, nici nu tremur. Nu mă tem, nu renunț, nici nu ezit. Oare de ce? Fiindcă eliberarea tuturor ființelor îmi este legământ.”",
+       "Cum urmează: „Lucrez pentru ca tărâmul neasemuit al cunoașterii să fie înrădăcinat în toate făpturile. Nu mă preocupă doar propria izbăvire. Trebuie să salvez toate aceste făpturi din oceanul samsarei cu vasul cunoașterii perfecte.”",
+       "Ce urmează din doctrina bodhisattvică: fiecare om ar trebui să se pună pe „sine” însuși în locul „celorlalți”, după cum și invers. Nu există, practic, deosebire între sine însuși și ceilalți; există deci o strânsă legătură între oameni, între fiecare în parte și ceilalți.",
+       "Ce se petrece când un bodhisattva privește pe ceilalți ca pe sine însuși: se leapădă de ideile și categoriile de „eu” și „tu”, de „al meu” sau „al tău”.",
+       "Cum trăiește: trăiește și simte bucuriile și suferințele altora ca pe propriile sale bucurii și suferințe, fără a-și îndrepta luarea-aminte și grija spre propria sa suferință, în dauna fericirii semenilor săi. El iubește și ocrotește pe ceilalți așa cum se iubește și se ocrotește pe sine însuși.",
+       "Până unde merge: iubește toate ființele așa cum mama își iubește proprii ei copii; toate ființele le iubește chiar mai mult decât pe sine însuși, pe soția sau pe copiii săi. Iubirea sa e aceeași pentru toți. Se poartă ca o mamă, ca un tată, ca o rudă, ca un prieten, ca un slujitor și învățător pentru toate ființele.",
+       "Câte categorii de bodhisattvași se deosebesc în sutrele mahayaniste: două, pământești și cerești.",
+       "Cei „pământești”: practic oameni obișnuiți; ei sunt recunoscuți doar prin „compasiunea” și prin hotărârea lor de a interveni și de a ajuta la eliberarea celorlalte ființe. Orice om pe care îl întâlnim poate fi un bodhisattva.",
+       "Cei „cerești”: față de cei pământești, au mai multe putințe de a lucra pentru eliberarea celorlalte ființe; ei nu mai sunt supuși ciclului de reîncarnări, ci apar, după cum vor, cu un chip sau altul, așa cum cere starea de față, ca să poată interveni în sprijinul ființelor vii.",
+       "Întrebarea care se pune: orice bodhisattva depune un legământ de a elibera lumea din împărăția suferinței care o însemnează; dar cum și când poate face el acest lucru?",
+       "Întâiul răspuns: pentru budist nu există ceva precum „lume obiectivă”, întrucât putem vorbi doar despre lumea experienței noastre, o lume nedespărțită de subiectul care o trăiește, ba chiar identică cu el.",
+       "Al doilea răspuns: luminarea nu e o stare temporală, ci o trăire a unei dimensiuni de sus, așezată dincolo de timp, care covârșește spațiul și timpul.",
+       "Ce înseamnă aceasta: că, deși luminarea lui Gotama, de pildă, a avut loc la un moment dat în istoria omenirii, nu putem identifica procesul luminării cu acest moment în timp."
+      ],
+      "extra": [
+       "Sursa: Nicolae Achimescu, India. Religie și filosofie, capitolul V, secțiunea 6.3, Omul desăvârșit (bodhisattva), paginile 331–335.",
+       "Acesta e punctul în care budismul se apropie cel mai mult de creștinism, și de aceea trebuie prins exact, nu minimalizat. Un om care se leapădă de izbăvirea sa ca să rămână și să-i scoată pe ceilalți, care iubește toate ființele mai mult decât pe sine, ca o mamă, și care spune „nu mă preocupă doar propria izbăvire” — e o nobleță adevărată și nu are rost să ne temem de ea. Răspunsul nu e că e puțin, ci că e cu neputință fără har: Hristos nu doar Se leapădă de Sine, ci Se face jertfă, și nu doar arată calea, ci o deschide, fiindcă nimeni nu poate scoate pe altul din moarte dacă nu a biruit El însuși moartea.",
+       "Două deosebiri trebuie totuși spuse limpede. Întâi, bodhisattva ia asupra-și suferința lumii, dar nu o ia în locul nimănui: nimeni nu e iertat prin legământul lui, fiecare își duce karma. La Hristos jertfa e înlocuitoare, El ia păcatul nostru asupra Sa. Al doilea, în doctrina bodhisattvică nu există deosebire între sine și ceilalți, iar iubirea crește din lepădarea categoriilor de „eu” și „tu”. În creștinism iubirea cere tocmai doi: nu poți iubi dacă nu e cineva altul; dragostea e între persoane, și de aceea desființarea eului nu e temeiul iubirii, ci sfârșitul ei.",
+       "Observă și nota critică pe care o face manualul în treacăt, fiindcă e dreaptă și merită cântărită: a lua asupra-ți suferința lumii nu înseamnă să o cauți, să o slăvești sau să ți-o pui ca penitență, „așa cum fac diferiți asceți hinduși sau creștini”. Achimescu are aici în vedere exagerările, nu nevoința: asceza ortodoxă nu caută durerea pentru ea însăși, iar un post ținut ca să doară e deja o abatere. Criteriul Părinților e același: nevoința e pentru a slobozi iubirea, nu pentru a plăti."
+      ],
+      "termeni": [
+       [
+        "bodhisattva",
+        "Omul luminat care se leapădă de intrarea în Nirvana ca să propovăduiască legea cea bună."
+       ],
+       [
+        "paramita",
+        "Cele mai înalte virtuți prin care se impune un bodhisattva."
+       ],
+       [
+        "karuna",
+        "„Compasiunea”, în care suferințele altora sunt simțite ca ale sale."
+       ],
+       [
+        "samsara",
+        "Oceanul reîncarnărilor, din care bodhisattva voiește să scoată toate făpturile."
+       ],
+       [
+        "bodhisattvași pământești",
+        "Oameni obișnuiți, recunoscuți doar prin compasiune și hotărâre."
+       ],
+       [
+        "bodhisattvași cerești",
+        "Nemaisupuși reîncarnării, apar cu ce chip vor, când o cere nevoia."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce este idealul de bodhisattva și împotriva cui a fost ridicat?",
+        "În mijlocul budismului Mahayana stă idealul de bodhisattva, idealul omului luminat care se leapădă de intrarea sa neîntârziată în Nirvana, dat fiind că nu și-a împlinit încă pe deplin îndatorirea de temei, aceea de a propovădui tuturor oamenilor legea cea bună. Ideea nu e doar mahayanistă: numele apare deseori chiar în budismul primar, pentru a-l desemna pe Gotama în viața sa anterioară și înainte de luminare. Doctrina a fost pusă înainte de câțiva conducători budiști ca un protest împotriva nelucrării duhovnicești și a nepromovării unui altruism în viața monahală a vremii, deci ca un protest împotriva vechiului ordin monahal hinayanist, care era pe cât de sfânt și liniștit, pe atât de nelucrător și nepăsător față de viața semenilor, și ca o împotrivire la pornirea spre o viață monahală de închidere și fără mișcare."
+       ],
+       [
+        "Prin ce se impune un bodhisattva și ce înseamnă a lua asupra-ți suferința lumii?",
+        "Prin lucrarea celor mai înalte virtuți, paramita, care stau nu doar în ocolirea răului, ci și în cultivarea binelui, în jertfa de sine prin fapte de dragoste și compasiune, karuna, izvorâte din focul suferinței universale, în care suferințele altora sunt simțite ca ale sale; el îi învață pe ceilalți dându-le propria pildă, fără a pierde din vedere fericirea semenilor, împletind astfel desăvârșirea proprie cu cea a celor din jur. Toți bodhisattvașii caută să ia asupra lor suferințele ciclului reîncarnărilor și ale lumii întregi, dar aceasta nu înseamnă să caute cu tot dinadinsul suferința și să-și facă rău, chinuindu-se pe sine în credința că astfel se curăță: a lua asupra-ți suferința lumii nu înseamnă să o cauți, să o slăvești ori să ți-o pui ca formă de penitență, așa cum fac diferiți asceți hinduși sau creștini. Nici simpla ocolire negativă a suferinței nu e menirea lui, fiindcă Buddha știa că doar trecând prin focul curățitor al suferinței se ajunge la luminarea supremă; calea lui urmărea nu să ocolească suferința, ci să o biruiască, înfruntând-o cu curaj și privind-o ca soartă comună a tuturor ființelor vii."
+       ],
+       [
+        "Care e legământul bodhisattvei și ce urmează din el?",
+        "„Iau asupra-mi povara tuturor suferințelor, sunt hotărât să o îndur. Nu dau înapoi, nu fug, nici nu tremur. Nu mă tem, nu renunț, nici nu ezit. Oare de ce? Fiindcă eliberarea tuturor ființelor îmi este legământ... Lucrez pentru ca tărâmul neasemuit al cunoașterii să fie înrădăcinat în toate făpturile. Nu mă preocupă doar propria izbăvire. Trebuie să salvez toate aceste făpturi din oceanul samsarei cu vasul cunoașterii perfecte.” Din doctrina bodhisattvică urmează că fiecare om ar trebui să se pună pe sine însuși în locul celorlalți, și invers, fiindcă nu există practic deosebire între sine și ceilalți: când bodhisattva privește pe ceilalți ca pe sine, se leapădă de categoriile de eu și tu, de al meu și al tău, trăind bucuriile și suferințele altora ca pe ale sale. Iubește toate ființele cum mama își iubește copiii, chiar mai mult decât pe sine, pe soția sau pe copiii săi, cu aceeași iubire pentru toți, purtându-se ca o mamă, un tată, o rudă, un prieten, un slujitor și învățător pentru toate ființele."
+       ],
+       [
+        "Care sunt cele două categorii de bodhisattvași?",
+        "În sutrele mahayaniste se deosebesc bodhisattvași pământești și cerești. Cei pământești sunt practic oameni obișnuiți, recunoscuți doar prin compasiunea și prin hotărârea lor de a interveni și de a ajuta la eliberarea celorlalte ființe, așa că orice om pe care îl întâlnim poate fi un bodhisattva. Cei cerești au mai multe putințe de a lucra pentru eliberarea celorlalți: nu mai sunt supuși ciclului de reîncarnări, ci apar, după cum vor, cu un chip sau altul, așa cum cere starea de față, ca să poată interveni în sprijinul ființelor vii."
+       ],
+       [
+        "Cum și când poate bodhisattva să-și împlinească legământul?",
+        "Întrebarea se pune fiindcă orice bodhisattva depune un legământ de a elibera lumea din împărăția suferinței. Întâi, pentru budist nu există ceva precum „lume obiectivă”, întrucât putem vorbi doar despre lumea experienței noastre, o lume nedespărțită de subiectul care o trăiește, ba chiar identică cu el. Al doilea, luminarea nu e o stare temporală, ci o trăire a unei dimensiuni de sus, așezată dincolo de timp, care covârșește spațiul și timpul. Aceasta înseamnă că, deși luminarea lui Gotama a avut loc la un moment dat în istoria omenirii, nu putem identifica procesul luminării cu acest moment în timp."
+       ]
+      ],
+      "test": [
+       [
+        "Bodhisattva este cel care:",
+        [
+         "intră îndată în Nirvana",
+         "se leapădă de intrarea neîntârziată în Nirvana ca să propovăduiască",
+         "nu a ajuns încă la luminare"
+        ],
+        1
+       ],
+       [
+        "Doctrina bodhisattva a fost pusă înainte ca protest împotriva:",
+        [
+         "regilor budiști",
+         "nelucrării duhovnicești a vechiului ordin monahal hinayanist",
+         "tantrismului"
+        ],
+        1
+       ],
+       [
+        "Karuna înseamnă:",
+        [
+         "cunoaștere",
+         "compasiune",
+         "legământ"
+        ],
+        1
+       ],
+       [
+        "A lua asupra-ți suferința lumii înseamnă:",
+        [
+         "a o căuta și a o slăvi ca penitență",
+         "a o birui, nu a o căuta și nici a o ocoli",
+         "a o ocoli cu desăvârșire"
+        ],
+        1
+       ],
+       [
+        "Bodhisattvașii pământești sunt:",
+        [
+         "ființe cerești",
+         "oameni obișnuiți, recunoscuți prin compasiune și hotărâre",
+         "doar călugării"
+        ],
+        1
+       ],
+       [
+        "Când bodhisattva privește pe ceilalți ca pe sine, el:",
+        [
+         "își întărește eul",
+         "se leapădă de categoriile de „eu” și „tu”",
+         "intră în Nirvana"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "55. Nirvana: Absolutul sau Nimicul absolut?",
+      "intro": "În Apus, Nirvana e tălmăcită de obicei prin „a muri”, și de aici impresia că ar fi o dispariție. Învățații budiști spun însă că budismul a lepădat totdeauna năzuința după nimicire, și că budiștii nu năzuiesc după stingere, ci după veșnicie și nemurire. Modulul urmărește toată această dezbatere până la încheierea pe care o trage Achimescu însuși despre „Cel cu totul altfel”.",
+      "retine": "Expresia „Cel cu totul altfel” e mult mai potrivită pentru Nirvana decât pentru Dumnezeul creștin, Care Se află într-adevăr deasupra lumii, o covârșește, dar totuși o cârmuiește și stă într-o legătură neîntreruptă cu ea. Dacă Dumnezeu ar fi „Cel cu totul altfel”, El n-ar mai putea fi pentru suflet Cel ce-i dă harul, iar omul nu s-ar mai afla într-o legătură neîntreruptă cu El.",
+      "ob": [
+       "să arăți cum e tălmăcită greșit Nirvana în Apus și ce răspund învățații budiști",
+       "să explici legătura dintre Nirvana și non-existența unui „eu”, și de ce cade obiecția că Buddha ar fi un adept al nimicirii",
+       "să explici raportul dintre samsara și Nirvana, cu pilda bulei de săpun",
+       "să explici sunyata și „locul” Nimicului absolut",
+       "să dai încheierea manualului despre „Cel cu totul altfel”"
+      ],
+      "puncte": [
+       "Cum e tălmăcit de obicei termenul în Apus: prin „a muri”, adică „a muri” în mijlocul focului celor trei păcate de căpătâi, plăcerea simțurilor, ura și iluzia.",
+       "Ce impresie greșită naște această tălmăcire: că Nirvana ar însemna o dispariție sau o non-existență.",
+       "Ce spun, dimpotrivă, învățații budiști: că budismul a lepădat totdeauna hotărât năzuința după nimicire, în înțelesul de desființare sau non-existență.",
+       "Ce spun despre năzuința adevărată: budiștii nu năzuiesc după încetare și stingere, ci după veșnicie și nemurire. Cel nirvanizat nu mai e atins nici de viață, nici de moarte.",
+       "Ce fel de negativ e Nirvana: ceva negativ doar din punct de vedere noțional. Termenul era foarte prețuit de asceții și gânditorii din acele vremi, el însemnând starea ideală, și a fost preluat de budiști. Așadar, Nirvana e doar ca expresie o negație, un „neant”.",
+       "Cu ce se leagă, de fapt, foarte logic: cu învățătura despre non-existența unui „eu”.",
+       "Cum anume: dacă budismul ar susține existența unui suflet, ar trebui ca acesta să și supraviețuiască mai departe după moarte ca ceva veșnic, și în această situație Nirvana ar fi un fel de paradis, în care sufletul mântuit își găsește liniștea. Dar, din moment ce budismul afirmă non-sineitatea unei persoane, Nirvana e privită, firește, ca fiind „stingerea” definitivă a acesteia.",
+       "Obiecția împotriva lui Buddha și de ce cade: obiecția cum că ar fi un adept al nimicirii, venayika, că ar susține dispariția ființei existente, a persoanei, cade tocmai de aceea; căci, dacă Gautama a recunoscut întotdeauna persoana doar ca pe ceva empiric, și nu ca pe o unitate ființială, întrucât nu are în ea niciun „eu”, atunci în Nirvana nu poate fi vorba despre dispariția vreunei persoane.",
+       "Ce înseamnă, deci, „mântuirea”: nu dispariția unui „eu”, pe fondul dăinuirii lumii, ci o înțelegere a „eului” și a lumii, amândouă dovedindu-se la fel de iluzorii.",
+       "Argumentul cel mai subțire al secțiunii: o iluzie nu poate fi niciodată într-adevăr nimicită, întrucât tocmai aceasta ar presupune realitatea ei. Numai ceva real poate fi nimicit, dar niciodată o iluzie. Aceasta e înlăturată tocmai prin faptul că e percepută.",
+       "Cum e cel desăvârșit, dobândind starea de Nirvana, de „non-sineitate” absolută: se caracterizează printr-o nepăsare netulburată. Orice proces de apariție și dispariție, orice act de suferință i-a devenit străin, „non-eu”. De acum, pentru el, nu mai există nicio greutate și nimic apăsător. Mai există doar fenomene străine și nepotrivite lui, skandha, dar toate laolaltă au devenit pentru el fără însemnătate.",
+       "De ce nu-l mai poate speria nicio suferință: fiindcă, înțelegând non-sineitatea tuturor lucrurilor, a tot ce există, aceasta nu-l mai poate lega de existența individuală și nu-l mai așteaptă niciun fel de reîncarnare; de acum el trăiește de mai înainte „stingerea” deplină, parinirvana, din Nirvana transcendentă.",
+       "Cum stau lucrurile în vremea aceasta: chiar dacă cel desăvârșit „trăiește” în forma sa de acum de reîncarnare, samsara, el atinge și trăiește totuși Nirvana. Pentru cel înțelept, însă doar pentru el, nu mai există practic nicio deosebire între samsara și Nirvana.",
+       "În ce stă Nirvana dobândită: în aceea că el privește cele cinci componente ale existenței, skandha, ca pe ceva nepotrivit lui. Și întrucât ele i-au devenit străine, existența sau dispariția lor nu-l mai atinge cu nimic. Dispariția lor prin moartea trupului nu schimbă absolut nimic în privința Nirvanei, nimicirea lor e pentru el fără absolut nicio însemnătate.",
+       "Unde pot dispărea cu totul: acolo unde aceste componente sunt pe deplin percepute în însemnătatea lor și orice trimitere la ele a încetat, acolo ele au devenit fără sens și pot foarte bine să piară.",
+       "Ce fel de raport e cel dintre samsara și Nirvana: nu unul al două dimensiuni pe același plan, ci raportul dintre „aparență” și „existență”.",
+       "Pilda bulei de săpun: când o bulă de săpun plesnește, atunci se arată de fapt doar efemeritatea și nulitatea ei, existente deja mai înainte.",
+       "Ce înseamnă aceasta: că nimicirea stării de samsara nu e nimicirea a „ceva”, ci doar dispariția inexistentului. În Nirvana e nimicită samsara, întrucât aparența devine pe deplin de înțeles. O aparență poate fi nimicită cu totul doar prin cunoaștere, însă după aceea pentru totdeauna.",
+       "Ce înseamnă Nirvana în vederea lui K. Nishitani: „viață” în înțelesul adevărat, deoarece pentru ea încetează viața samsarică, ce e în miezul ei moarte.",
+       "Ce adaugă el: dacă urmărim până la capăt „ființialitatea” acestei vieți „reale”, acolo unde ea se desăvârșește, acolo unde ea se simte în plinătatea ei, apare viața „non-ființială” ca „Samsara-sive-Nirvana”. Viață înseamnă aici viață pur și simplu și, totodată, totuși, paradox desăvârșit; aici „ființialitate” înseamnă de fapt „non-ființialitate”, dacă avem în vedere ființa ei reală.",
+       "Când poate fi actualizată adevărata Nirvana: doar atunci când nu-i cădem „prizonieri”, adică în clipa în care Nirvana nu e Nirvana, în care Nirvana și samsara, adică „naștere-și-moarte”, sunt practic identice, în care „existența” și „non-existența”, „viața” și „moartea”, „finitudinea” și „infinitudinea”, „realitatea” și „irealitatea”, ba chiar „aparența” și „existența” vor fi devenit relative, convenționale și, tocmai de aceea, vor fi fost covârșite.",
+       "Ce e, în cazul „Samsara-sive-Nirvana”: o identitate negativă, care trebuie să-l elibereze pe om de orice reprezentări despre Nirvana, după care Nirvana ar mai fi doar „convertirea” samsarei și, prin urmare, ar rămâne totuși în domeniul conceptualului și al inteligibilului.",
+       "De ce se vorbește totdeauna negativ despre Nirvana: se folosește un fel de a vorbi mai ales negativ, dar tocmai acest fel de a vorbi oglindește înțelesul realității în budism.",
+       "De ce: noțiunile pozitive sunt folosite ca să statornicească o unicitate și, prin aceasta, să mărginească. Realitatea însă nu are margini, iar acolo unde se urmărește înlăturarea oricărei mărginiri...",
+       "Al doilea motiv: ființa celui desăvârșit e nemărginit de adâncă, așa încât rațiunea omenească, cu categoriile de hotărnicire de care dispune, nu poate măsura și istovi o asemenea adâncime.",
+       "Ce e, deci, Nirvana din acest punct de vedere: nu o dispariție, niciun „Nihil”, ci o „stare” transcendentă, o „realitate” care, firește, rămâne de nedescris.",
+       "De ce folosesc budiștii cuvântul sunyata: tocmai pentru că această „realitate” din urmă și necondiționată e de nedescris și, prin urmare, apofatică, iar pentru a o hotărî cumva catafatic ei folosesc cuvântul sunyata, „vacuum”, adică sunya, „gol”.",
+       "Cu ce se leagă totdeauna acest cuvânt: cu procesul de „mântuire” și eliberare a omului. Acest „vacuum” are într-adevăr înțelesurile lui reale în procesul eliberării, și ar fi cu totul greșit să fie privit doar ca o noțiune curat intelectuală, să fie „obiectivizat” sau să i se dea o însemnătate ontologică.",
+       "Ce primejdie rămâne: „Nimicul relativ” poate fi totuși ipostaziat într-un „Nimic absolut”, într-o non-existență a toate sau în negarea oricărei realități și a oricărei existențe.",
+       "Cum trebuie înțeles sunyata, ca să nu fie tălmăcit într-un înțeles vulgar-nihilist: „vacuumul” nu trebuie închipuit ca nimic din tot ce ar putea sta alături de „existență” și despărțit de ea. Prin urmare, el nu e pur și simplu „vacuum” ca „vacuum”, „Nimic gol”.",
+       "Ce e, atunci: un „vacuum absolut” și, înțeles astfel, el s-a golit de toate aceste feluri de a gândi un „vacuum”. Din acest motiv, sunyata e dintru început una cu „existența”, identic cu aceasta. Acolo, la începutul său, unde apare ca „existență”, „existența” apare totdeauna ca fiind una cu „vacuumul”. Acolo unde un „lucru” există deja, se deschide de asemenea „câmpul vacuumului”.",
+       "Ce reprezintă sunyata, în acest înțeles: nimic altceva decât „spiritul non-distincției”. Acest „spirit” e mai obiectiv decât orice e hotărât ca „obiectiv” și mai subiectiv decât orice e hotărât ca „subiectiv”.",
+       "Cum lucrează: în măsura în care covârșește asemenea hotărniciri, el dă totuși așa-zisului „obiectiv” obiectivitate și așa-zisului „subiectiv” subiectivitate. Aceasta nu e „obiectul” vreunei „contemplații”; dimpotrivă, el poate fi dobândit doar existențial, în înțelesul perceperii lui și, totodată, al unei descoperiri de la sine. Acum însăși „contemplația” s-a prefăcut în existență, iar orice lucrare „duhovnicească” e în realitate „distincția ca non-distincție”.",
+       "Ce problemă vizează „locul” sau „câmpul” vacuumului: de fapt, existența putinței unei unități din urmă între unul și multiplu, obiect și subiect, imanență și transcendență, afirmație și negație.",
+       "Cum ar putea fi hotărât acest „loc” în gândirea religioasă indiană: ca „locul unirii contrariilor” sau al „autoidentității absolut contradictorii”. Logica acestui „loc” stă în faptul că „locul” se hotărăște pe sine însuși ca „loc” în „autoidentitatea contradictorie” a unului și multiplului.",
+       "Cu ce e asemănat în Apus: dacă într-o logică obiectivă lucrurile contradictorii chiar nu se lasă identificate, în cadrul acestei logici e vorba despre descoperirea acelui „loc” în care se face „autoidentitatea contradictorie”, „autoidentitatea contrariului”, sau ceea ce în limbajul lui Nicolaus Cusanus, Hegel sau Wittgenstein se numește coincidentia oppositorum.",
+       "Ce e acest „loc”: acela în care categoriile logice și ontologice nu mai pot fi limpede deosebite. Un asemenea „loc”, dacă tot ce e vădit este, e „nimic”.",
+       "Despre ce Nimic e vorba: nu de un Nimic relativ existent față de tot ce există, ci de „Nimicul” absolut, un Nimic care cuprinde laolaltă tot ce există și deopotrivă Nimicul relativ. Și acest Nimic înseamnă nu numai contradicția, negația, ci totodată și afirmația absolută, așa încât în această logică a „locului” se unifică și cele două căi, „de la multiplu spre unu” și „de la unu spre multiplu”.",
+       "Ce se petrece în acest „loc”: e covârșită orice „întărire intelectuală”; când ceea ce își are „locul” său în Nimicul absolut e perceput, atunci nu se mai poate face nicio altă afirmație despre ceea ce a fost perceput.",
+       "Cum apare pe acest „câmp” cunoașterea noastră: orice cunoaștere din partea noastră apare ca o „cunoaștere a non-cunoașterii” și orice act al nostru ca un „act al non-actului”.",
+       "Ce e, în fine: „locul” unde lucrurile străbat în realitatea lor primordială și unde se descoperă așa cum sunt ele, tathata. Acum marginea cunoașterii și totodată a practicii a fost cu totul covârșită, totul alcătuind o „lume” ce ar putea fi hotărâtă probabil ca o „lume a intuiției mistice”, cu totul neajunsă la nivelul cuvintelor sau al gândirii.",
+       "Încheierea manualului, întâia parte: Nirvana în sine însăși poate fi îndreptățită doar psihologic; ea nu poate fi dovedită științific. Ea e contrariul diametral opus lumii, e ceva care nu aparține sub nicio formă lumii, ceva care nu se află în legătură cu lumea și nu lucrează asupra acesteia.",
+       "De aceea cum ar putea fi hotărâtă: pur și simplu ca „Cel cu totul altfel”, față de această lume care suferă din pricina diferitelor forme de neștiință.",
+       "Încheierea cea mai însemnată: această expresie e mult mai potrivită pentru Nirvana decât pentru Dumnezeul creștin, Care Se află într-adevăr deasupra lumii, o covârșește, dar totuși o cârmuiește și stă într-o legătură neîntreruptă cu ea.",
+       "Și argumentul care o încheie: dacă Dumnezeu ar fi „Cel cu totul altfel”, El n-ar mai putea fi pentru suflet Cel ce-i dă harul, iar omul nu s-ar mai afla într-o legătură neîntreruptă cu El."
+      ],
+      "extra": [
+       "Sursa: Nicolae Achimescu, India. Religie și filosofie, capitolul V, secțiunea 6.4, Nirvana: Absolutul sau Nimic-ul absolut?, paginile 335–342.",
+       "Ultimul alineat al secțiunii e răspunsul teologic al manualului însuși și e cel mai bun lucru de învățat pe de rost din tot capitolul: „Cel cu totul altfel” se potrivește Nirvanei, nu lui Dumnezeu, fiindcă dacă Dumnezeu ar fi cu totul altfel, n-ar mai putea da harul. Aici se vede că deosebirea dintre cele două religii nu stă în cât de înalt e Absolutul, ci în dacă El poate veni la noi. Un Absolut care nu lucrează asupra lumii e, pentru omul care suferă, egal cu neexistența.",
+       "Nu te lăsa purtat de limbajul apofatic, care în acest capitol e dus foarte departe: cunoașterea non-cunoașterii, actul non-actului, coincidentia oppositorum, Nimicul absolut care cuprinde și afirmația. Teologia noastră cunoaște și ea unirea contrariilor, dar numai într-un singur loc, în Hristos: Dumnezeu desăvârșit și om desăvârșit, nedespărțit și neamestecat. Deosebirea e că acolo contrariile se unesc într-un Ipostas real, iar aici într-un „loc” unde nu se mai poate spune nimic despre nimic. Unirea contrariilor creștină se poate mărturisi într-un Crez; aceasta nu.",
+       "Pentru examen reține cele trei lucruri care se cer de obicei: întâi, că tălmăcirea apuseană prin „a muri” e greșită, iar budiștii năzuiesc, după propria mărturie, spre veșnicie și nemurire, nu spre stingere; al doilea, argumentul că obiecția nimicirii cade de la sine, fiindcă nu există nicio persoană care să fie nimicită, și legat de el raționamentul că o iluzie nu poate fi nimicită, ci doar percepută; al treilea, pilda bulei de săpun, care arată că la plesnire nu se pierde nimic, ci doar se vede nimicnicia dinainte."
+      ],
+      "termeni": [
+       [
+        "Nirvana",
+        "Starea ideală; ca expresie o negație, dar năzuința e după veșnicie și nemurire."
+       ],
+       [
+        "venayika",
+        "„Adept al nimicirii”; obiecția adusă lui Buddha, care cade de la sine."
+       ],
+       [
+        "parinirvana",
+        "„Stingerea” deplină, din Nirvana transcendentă."
+       ],
+       [
+        "Samsara-sive-Nirvana",
+        "Identitatea negativă dintre reîncarnare și Nirvana, la K. Nishitani."
+       ],
+       [
+        "sunyata / sunya",
+        "„Vacuumul”, „golul”; hotărârea catafatică a realității de nedescris."
+       ],
+       [
+        "coincidentia oppositorum",
+        "Unirea contrariilor, cum o numesc Cusanus, Hegel sau Wittgenstein."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Cum e tălmăcită greșit Nirvana în Apus și ce răspund budiștii?",
+        "În Apus termenul e tălmăcit de obicei prin „a muri”, adică a muri în mijlocul focului celor trei păcate de căpătâi, plăcerea simțurilor, ura și iluzia, iar de aici naște impresia greșită că Nirvana ar însemna o dispariție sau o non-existență. Învățații budiști spun, dimpotrivă, că budismul a lepădat totdeauna hotărât năzuința după nimicire: budiștii nu năzuiesc după încetare și stingere, ci după veșnicie și nemurire, iar cel nirvanizat nu mai e atins nici de viață, nici de moarte. Nirvana e ceva negativ doar din punct de vedere noțional; termenul era foarte prețuit de asceții și gânditorii vremii, însemnând starea ideală, și a fost preluat de budiști, așa că e doar ca expresie o negație, un neant."
+       ],
+       [
+        "Cum se leagă Nirvana de non-existența unui eu și de ce cade obiecția nimicirii?",
+        "Dacă budismul ar susține existența unui suflet, acesta ar trebui să supraviețuiască după moarte ca ceva veșnic, și atunci Nirvana ar fi un fel de paradis în care sufletul mântuit își găsește liniștea; dar fiindcă budismul afirmă non-sineitatea persoanei, Nirvana e privită ca stingerea definitivă a acesteia. Obiecția că Buddha ar fi un adept al nimicirii, venayika, cade tocmai de aceea: dacă Gautama a recunoscut persoana doar ca pe ceva empiric, nu ca pe o unitate ființială, întrucât nu are în ea niciun eu, atunci în Nirvana nu poate fi vorba despre dispariția vreunei persoane. Mântuirea nu înseamnă dispariția unui eu pe fondul dăinuirii lumii, ci o înțelegere a eului și a lumii, amândouă dovedindu-se la fel de iluzorii; iar o iluzie nu poate fi nimicită, întrucât aceasta ar presupune realitatea ei, fiindcă numai ceva real poate fi nimicit, pe când iluzia e înlăturată tocmai prin faptul că e percepută."
+       ],
+       [
+        "Ce raport e între samsara și Nirvana?",
+        "Nu unul al două dimensiuni pe același plan, ci raportul dintre aparență și existență. Când o bulă de săpun plesnește, se arată de fapt doar efemeritatea și nulitatea ei, existente deja mai înainte: nimicirea stării de samsara nu e nimicirea a ceva, ci doar dispariția inexistentului, iar în Nirvana e nimicită samsara întrucât aparența devine pe deplin de înțeles; o aparență poate fi nimicită cu totul doar prin cunoaștere, însă după aceea pentru totdeauna. Chiar dacă cel desăvârșit trăiește în forma sa de acum de reîncarnare, el atinge și trăiește Nirvana, iar pentru cel înțelept, însă doar pentru el, nu mai există nicio deosebire între samsara și Nirvana: Nirvana dobândită stă în aceea că el privește cele cinci skandha ca pe ceva străin lui, așa că existența sau dispariția lor, inclusiv prin moartea trupului, nu-l mai atinge cu nimic."
+       ],
+       [
+        "Ce este sunyata și „locul” Nimicului absolut?",
+        "Tocmai pentru că realitatea din urmă și necondiționată e de nedescris și deci apofatică, budiștii folosesc, ca să o hotărască cumva catafatic, cuvântul sunyata, vacuum, adică sunya, gol, legat totdeauna de procesul de mântuire și eliberare a omului; ar fi cu totul greșit să fie privit ca noțiune curat intelectuală, obiectivizat sau înțeles ontologic, deși rămâne primejdia ca Nimicul relativ să fie ipostaziat într-un Nimic absolut, într-o negare a oricărei existențe. Ca să nu fie tălmăcit vulgar-nihilist, vacuumul nu trebuie închipuit ca ceva care stă alături de existență și despărțit de ea: e un vacuum absolut, golit de toate aceste feluri de a gândi un vacuum, și de aceea e dintru început una cu existența. În acest înțeles sunyata nu e nimic altceva decât spiritul non-distincției, mai obiectiv decât orice e hotărât ca obiectiv și mai subiectiv decât orice e hotărât ca subiectiv. „Locul” vacuumului ar putea fi hotărât ca locul unirii contrariilor sau al autoidentității absolut contradictorii, ceea ce la Nicolaus Cusanus, Hegel sau Wittgenstein se numește coincidentia oppositorum: acolo orice cunoaștere a noastră apare ca o cunoaștere a non-cunoașterii și orice act ca un act al non-actului, iar lucrurile se descoperă așa cum sunt, tathata, într-o lume a intuiției mistice, neajunsă de cuvinte sau gândire."
+       ],
+       [
+        "Care e încheierea manualului despre „Cel cu totul altfel”?",
+        "Nirvana în sine însăși poate fi îndreptățită doar psihologic, nu dovedită științific: e contrariul diametral opus lumii, ceva care nu aparține sub nicio formă lumii, care nu se află în legătură cu lumea și nu lucrează asupra acesteia. De aceea ar putea fi hotărâtă pur și simplu ca „Cel cu totul altfel”, față de această lume care suferă din pricina feluritelor forme de neștiință. Dar această expresie e mult mai potrivită pentru Nirvana decât pentru Dumnezeul creștin, Care Se află într-adevăr deasupra lumii și o covârșește, dar totuși o cârmuiește și stă într-o legătură neîntreruptă cu ea: dacă Dumnezeu ar fi „Cel cu totul altfel”, El n-ar mai putea fi pentru suflet Cel ce-i dă harul, iar omul nu s-ar mai afla într-o legătură neîntreruptă cu El."
+       ]
+      ],
+      "test": [
+       [
+        "Tălmăcirea apuseană a Nirvanei prin „a muri” naște impresia greșită că:",
+        [
+         "e un paradis",
+         "ar însemna dispariție sau non-existență",
+         "e o stare a trupului"
+        ],
+        1
+       ],
+       [
+        "Budiștii năzuiesc, după propria mărturie:",
+        [
+         "după stingere și încetare",
+         "după veșnicie și nemurire",
+         "după renaștere într-un cer"
+        ],
+        1
+       ],
+       [
+        "O iluzie, după argumentul budist:",
+        [
+         "poate fi nimicită ca orice lucru",
+         "nu poate fi nimicită, ci doar percepută",
+         "e tot una cu realitatea"
+        ],
+        1
+       ],
+       [
+        "Pilda bulei de săpun arată că:",
+        [
+         "ceva real se pierde",
+         "la plesnire se vede doar nimicnicia dinainte existentă",
+         "Nirvana e un loc"
+        ],
+        1
+       ],
+       [
+        "Expresia „Cel cu totul altfel” se potrivește, după manual:",
+        [
+         "Dumnezeului creștin",
+         "mai mult Nirvanei decât Dumnezeului creștin",
+         "deopotrivă amândurora"
+        ],
+        1
+       ],
+       [
+        "Dacă Dumnezeu ar fi „Cel cu totul altfel”:",
+        [
+         "ar fi mai presus de toate",
+         "n-ar mai putea fi pentru suflet Cel ce-i dă harul",
+         "ar fi tot una cu Nirvana"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "56. Comunitatea monahală și laicatul",
+      "intro": "Buddha nu s-a impus doar de pe poziția unui învățător strălucit, ci și ca un foarte bun organizator. Modulul dă alcătuirea obștii budiste, intrarea în monahism cu cele două trepte, viața monahilor, cele două sărbători de pocăință, rânduiala călugărițelor și primejdia care a venit din averi.",
+      "retine": "Comunitatea budistă e alcătuită din patru grupuri: monahii, bhikkhu, călugărițele, bhikkhuni, credincioșii laici, upasaka, și credincioasele laice, upasika. Pragmatic și înțelegător, budismul îi socotește și pe cei care s-au lepădat de lume și pe laici ca atare, lăsându-l pe fiecare la locul său după alegerea, chemarea și dorința sa.",
+      "ob": [
+       "să arăți ce a făcut Buddha deosebit de dascălii upanișadici și de la cine a luat modelul obștii",
+       "să dai cele patru grupuri ale obștii și cele două trepte ale intrării în monahism",
+       "să descrii viața monahilor, averea lor și cele două sărbători de pocăință",
+       "să dai rânduiala călugărițelor",
+       "să arăți ce primejdie a venit din averile mănăstirilor"
+      ],
+      "puncte": [
+       "Cu ce se deosebește Buddha de dascălii upanișadici: dacă aceștia își împărtășeau trăirile mistice doar ucenicilor lor apropiați, Buddha n-a făcut nicio deosebire sau alegere în această privință. El a împărtășit cunoașterea despre eliberarea dobândită lumii întregi, trimițându-și ucenicii să o propovăduiască tuturor.",
+       "Ce a fost pe lângă învățător: nu s-a impus doar de pe poziția unui învățător strălucit, ci și ca un foarte bun organizator.",
+       "De la cine a luat modelul: deși a preluat ca model pentru obștea sa monahală ordinul pre- și post-jainist Nirgrantha, felul în care a izbutit să-și organizeze propria obște arată limpede cât de însemnată a fost contribuția sa personală.",
+       "Cum e alcătuită obștea budistă: din patru grupuri, monahii, bhikkhu, călugărițele, bhikkhuni, credincioșii laici, upasaka, și credincioasele laice, upasika.",
+       "Cum îi socotește budismul: pragmatic și înțelegător, îi socotește și pe cei care s-au lepădat de lume și pe laici ca atare, lăsându-l pe fiecare la locul său după alegerea, chemarea și dorința sa.",
+       "Câte trepte are apropierea de obștea monahală: două deosebite, părăsirea căminului familial și lepădarea de lume, pabbajja, adică dobândirea rangului de novice, samanera, iar apoi consacrarea.",
+       "Ce face cel care cere întâia treaptă: își rade părul și barba, după care se îmbracă în roba galbenă, făcută mai dinainte. Apoi se închină la picioarele unui călugăr, salutând cu palmele lipite una de alta și rostind formula.",
+       "Formula: „Mă refugiez la Buddha, mă refugiez la învățătura sa, mă refugiez la comunitatea sa monahală, sangha.”",
+       "Cum se rostește: cel plecat o repetă de trei ori.",
+       "Cum se hotărăște primirea: e de ajuns un singur protest din partea călugărului care conduce ceremonialul ca să fie desființată cererea, întrucât tăcerea acestuia înseamnă totdeauna primirea.",
+       "Ce presupune ceremonialul consacrării, upasampada: prezența a cel puțin zece monahi mai în vârstă, thera, călugări care trebuie să fi împlinit cel puțin zece ani de la propria lor consacrare. Sunt însă și ținuturi unde e greu de găsit zece monahi care să împlinească această condiție, și de aceea e de ajuns și prezența a cinci călugări.",
+       "O condiție de temei: ca novicele să-și fi găsit mai înainte un maestru, upajjhaya, care să-l pună înainte călugărilor adunați spre consacrare.",
+       "Ce face atunci: se îndreaptă spre grupul de călugări, se închină și salută cu palmele lipite, rostind de trei ori: „Cinstiți stăpâni, implor sangha să mă consacre. Fie ca sangha să mă primească din compasiune!” Ca și la întâia formulă, dacă nu e niciun protest, el primește consacrarea.",
+       "Cât ține ucenicia: pentru un tânăr călugăr era foarte însemnat să fi urmat un stadiu de povățuire duhovnicească din partea unui maestru-monah, care se întinde pe o vreme de cel puțin cinci ani, deși de obicei acest stadiu ținea zece ani.",
+       "Ce se făcea cu cei mai puțin înzestrați: dacă tânărul arăta mai puține putințe intelectuale, urma să rămână chiar pe parcursul întregii sale vieți sub conducerea maestrului.",
+       "Ce legătură era între povățuitor și ucenic: una asemenea celei dintre tată și fiu; fiecare dintre cei doi se purta cu multă cuviință și cinstire față de celălalt.",
+       "Cum trăiau: câtă vreme trăiau împreună în aceeași mănăstire, tânărul locuia împreună cu învățătorul său în aceeași încăpere și avea starea unui fel de slujitor al acestuia.",
+       "Ce urmează după zece ani: tânărul călugăr devine el însuși un călugăr „mai în vârstă”, thera, și își poate aduna în jurul său proprii ucenici, ca povățuitor. După douăzeci de ani de călugărie, devine un „mare povățuitor”, mahathera.",
+       "Cât de greu era să pleci: în contrast cu intrarea în sangha, făcută prin ceremonialul și formulele arătate, părăsirea obștii monahale nu avea nicio greutate. Era de ajuns ca cineva să facă gestul lepădării robei galbene pe care o îmbrăcase la consacrare.",
+       "De ce pleca: uneori gestul venea ca un protest, dar de cele mai multe ori era urmarea unor pricini personale.",
+       "Ce urma: autoexcluderea din ordinul monahal nu atingea în vreun fel starea socială a celui în cauză. El putea, dacă voia, să se reintegreze oricând în obștea monahală, însă cu condiția de a fi din nou consacrat.",
+       "Din ce e alcătuită obștea monahală: din călugări cerșetori; ea nu are pământuri pe care să le lucreze monahii care fac parte din ea.",
+       "Ce avere are monahul: în afară de roba galbenă, doar un blid pentru a primi hrana cerșită, un ac de cusut și o sită pentru a îndepărta insectele din apa pe care o bea.",
+       "Cum s-a schimbat așezarea: la început monahii trăiau ca asceți rătăcitori, dar mai târziu așezămintele improvizate de ei pentru anotimpul ploios, vihara, au fost prefăcute în mănăstiri, arama, care aveau săli de întrunire, camere pentru conducătorii duhovnicești, cantine și băi.",
+       "Ce s-a păstrat totuși: cerșetoria. Tăcut, călugărul își ține blidul în fața ușilor caselor și primește în el mâncarea, fără să-l privească pe cel ce o dă.",
+       "Cum e hrana: slujită doar o dată pe zi, stă din legume, orez și apă; peștele și carnea, în general, pot fi mâncate cu îngrădiri, dar nu sunt lepădate niciodată cu totul.",
+       "Care e îndeletnicirea monahilor: numai meditația, citirea textelor sacre, discuțiile privitoare la doctrina despre eliberare și predica; la acestea s-a adăugat mai târziu, ca o trecere de la cultura orală la fixarea în scris a canonului, studiul textelor sacre.",
+       "Ce nu cunoaște obștea monahală mai veche: niciun fel de rugăciune comună; meditația se lucrează, de obicei, în singurătate.",
+       "Întâia adunare periodică: de două ori pe lună, la lună nouă și lună plină, monahii dintr-un anumit district se adună într-o peșteră sau într-o clădire ca să facă pocăință.",
+       "Cum se face: cel mai bătrân dintre cei de față citește litania pocăinței, în sanscrită pratimoksa, în pali patimokkha, „obligație”, și le cere celor ce au călcat vreo regulă să mărturisească acest lucru. Tăcerea din partea acestora presupune că n-au călcat niciuna din reguli.",
+       "A doua adunare: după încheierea anotimpului ploios, înainte de pornirea în pribegie, toți călugării unui district se reîntâlnesc.",
+       "Cum se face: cu mâinile lipite una de alta, așezați pe pământ, fiecare, de la cel mai în vârstă până la cel mai tânăr, îi roagă pe cei din jur să numească vreo greșeală pe care el a săvârșit-o în vremea cât au fost toți împreună, sau să amintească vreo bănuială pe care ar avea-o în legătură cu el. Această sărbătoare se numește „invitație”, în sanscrită pravarana, în pali pavarana.",
+       "Ce reguli au călugărițele: aceleași ca și monahii; ele purtau același nume de „cerșetoare”, bhikkhuni. Primesc aceeași consacrare, duc aceeași viață duhovnicească și au același fel de viață.",
+       "Ce le e oprit: să pribegească fiecare de una singură.",
+       "Cum stă obștea lor: se supune pe deplin obștii monahilor. De pildă, o călugăriță, oricâți ani în urmă ar fi fost consacrată, trebuie să se supună și să salute pe orice monah, chiar dacă ea ar fi fost consacrată cu o sută de ani în urmă, iar el ar fi primit consacrarea în aceeași zi în care s-au întâlnit pentru întâia oară.",
+       "Ce mai urmează din aceasta: călugărițele ascultă predica și fac pocăință în fața călugărilor. La încheierea anotimpului ploios, fiecare călugăriță trebuie să se adreseze ambelor obști monahale, de călugări și de călugărițe, ca să i se arate vreo greșeală săvârșită; cele care au făcut vreo greșeală trebuie să facă pocăință în fața ambelor obști. Inclusiv consacrarea trebuie cerută ambelor obști.",
+       "Ce nu urmează însă: în ciuda acestei supuneri din afară, călugărițele se bucură totuși de aceeași cinstire ca și călugării. Așa se lămurește faptul că o călugăriță poate parcurge, la fel de bine ca și un călugăr, calea spre eliberare și poate dobândi luminarea.",
+       "De unde a venit primejdia: urmărind să preîntâmpine părăsirea mănăstirilor și întoarcerea la viața laică, vechii regi au început să dea mănăstirilor pământuri și bogății.",
+       "Ce s-a petrecut, în chip ciudat: din pricina proprietății lor, călugării au ajuns uneori de sine stătători pe plan economic, iar această autonomie a fost vătămătoare atât pentru idealul lepădării de sine împărtășit de monahismul budist, cât și pentru viața religioasă în general.",
+       "Ce a urmat: unii intrau în obștea monahală ca să se folosească de bogățiile mănăstirilor, ceea ce ducea la scăderea acestora. Stăpânitorii budiști au „curățit”, pur și simplu, obștea, scoțându-i pe parveniți și uzurpatori.",
+       "Cum stau lucrurile și astăzi: dacă un monah nu dovedește chemare, laicii nu-l mai cinstesc și nu-i mai fac daruri; el nu mai poate rămâne în mănăstirea respectivă și trebuie să plece spre alta."
+      ],
+      "extra": [
+       "Sursa: Nicolae Achimescu, India. Religie și filosofie, capitolul V, secțiunea 7, Comunitatea monahală și laicatul, paginile 342–347.",
+       "Asemănările cu monahismul nostru sunt multe și nu trebuie ascunse, fiindcă ele arată că anumite forme cresc firesc din viața de nevoință: tunderea părului la intrare, haina schimbată, închinarea la picioarele unui călugăr, formula rostită de trei ori, povățuitorul cu care ucenicul stă în aceeași chilie și-i slujește, cei cel puțin zece ani până la treapta de thera, obștea fără avere personală, blidul, lucrul mâinilor lipsind în folosul rugăciunii și al citirii. Chiar și descoperirea greșelilor cerută de la cel mai bătrân la cel mai tânăr seamănă cu rânduielile de iertare din mănăstirile noastre.",
+       "Deosebirile sunt însă hotărâtoare, și acolo stă răspunsul la examen. Întâi, obștea mai veche nu cunoaște nicio rugăciune comună, iar meditația se face în singurătate: la noi inima vieții monahale e slujba de obște, fiindcă rugăciunea e către Cineva și se face împreună. Al doilea, voturile nu leagă: e de ajuns să lepezi roba, iar plecarea nu atinge nici starea socială, nici putința de a te întoarce; la noi făgăduința monahală e un legământ înaintea lui Dumnezeu, nu un contract care se desface prin gestul de a scoate haina. Al treilea, pocăința se face prin mărturisire în fața obștii, dar nu există iertare dată de Dumnezeu prin preot, fiindcă nu e nimeni care să ierte: e o rânduială de disciplină, nu o Taină.",
+       "Nota despre averi merită ținută minte, fiindcă e aceeași istorie pe care o cunoaștem și noi: regii dau pământuri ca să-i țină pe călugări în mănăstiri, mănăstirile se îmbogățesc, intră cei fără chemare pentru foloase, și urmează scăderea. Achimescu spune că autonomia economică a fost vătămătoare pentru idealul lepădării de sine. E argumentul care s-a purtat și în Răsărit, între cei care cereau mănăstiri sărace și cei care arătau că averea mănăstirească hrănește săracii; merită știut că problema nu e nouă și nici proprie unei singure religii."
+      ],
+      "termeni": [
+       [
+        "bhikkhu / bhikkhuni",
+        "Monahii și călugărițele, adică „cerșetorii” și „cerșetoarele”."
+       ],
+       [
+        "upasaka / upasika",
+        "Credincioșii laici și credincioasele laice."
+       ],
+       [
+        "pabbajja",
+        "Lepădarea de lume; întâia treaptă, rangul de novice, samanera."
+       ],
+       [
+        "upasampada",
+        "Consacrarea, cu cel puțin zece monahi thera de față."
+       ],
+       [
+        "upajjhaya",
+        "Maestrul care pune pe novice înainte călugărilor spre consacrare."
+       ],
+       [
+        "thera / mahathera",
+        "Călugărul „mai în vârstă”, după zece ani, și „marele povățuitor”, după douăzeci."
+       ],
+       [
+        "vihara / arama",
+        "Așezămintele pentru anotimpul ploios, prefăcute apoi în mănăstiri."
+       ],
+       [
+        "patimokkha",
+        "Litania pocăinței, citită la lună nouă și lună plină."
+       ],
+       [
+        "pavarana",
+        "„Invitația”, sărbătoarea de la încheierea anotimpului ploios."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce a făcut Buddha deosebit de dascălii upanișadici?",
+        "Dacă maeștrii duhovnicești din vremea Upanișadelor își împărtășeau trăirile mistice doar ucenicilor lor apropiați, Buddha n-a făcut nicio deosebire sau alegere: a împărtășit cunoașterea despre eliberarea dobândită lumii întregi, trimițându-și ucenicii să o propovăduiască tuturor. El nu s-a impus doar de pe poziția unui învățător strălucit, ci și ca un foarte bun organizator: deși a preluat ca model pentru obștea sa monahală ordinul pre- și post-jainist Nirgrantha, felul în care a izbutit să-și organizeze propria obște arată limpede cât de însemnată a fost contribuția sa personală."
+       ],
+       [
+        "Care sunt cele patru grupuri ale obștii și cele două trepte ale intrării în monahism?",
+        "Comunitatea budistă e alcătuită din monahii, bhikkhu, călugărițele, bhikkhuni, credincioșii laici, upasaka, și credincioasele laice, upasika; pragmatic și înțelegător, budismul îi socotește și pe cei care s-au lepădat de lume și pe laici ca atare, lăsându-l pe fiecare la locul său după alegerea, chemarea și dorința sa. Apropierea de obștea monahală are două trepte: lepădarea de lume, pabbajja, adică rangul de novice, samanera, când cel ce cere își rade părul și barba, se îmbracă în roba galbenă și, închinându-se la picioarele unui călugăr, rostește de trei ori „mă refugiez la Buddha, mă refugiez la învățătura sa, mă refugiez la comunitatea sa monahală”, iar un singur protest al călugărului care conduce desființează cererea, fiindcă tăcerea înseamnă primire. Apoi consacrarea, upasampada, care cere prezența a cel puțin zece monahi thera cu zece ani de la consacrarea lor, sau cinci acolo unde zece nu se găsesc, și cere ca novicele să-și fi găsit mai înainte un maestru, upajjhaya, care să-l pună înainte."
+       ],
+       [
+        "Cum e viața monahilor budiști?",
+        "Obștea e alcătuită din călugări cerșetori și nu are pământuri de lucrat; în afară de roba galbenă, monahul are ca avere doar un blid pentru hrana cerșită, un ac de cusut și o sită pentru a îndepărta insectele din apa pe care o bea. La început trăiau ca asceți rătăcitori, dar mai târziu așezămintele pentru anotimpul ploios, vihara, au fost prefăcute în mănăstiri, arama, cu săli de întrunire, camere pentru conducătorii duhovnicești, cantine și băi; cerșetoria s-a păstrat însă, iar călugărul, tăcut, își ține blidul în fața ușilor caselor și primește mâncarea fără să-l privească pe cel ce o dă. Hrana, slujită o dată pe zi, stă din legume, orez și apă, iar peștele și carnea pot fi mâncate cu îngrădiri, dar nu sunt lepădate cu totul. Îndeletnicirea lor e numai meditația, citirea textelor sacre, discuțiile despre doctrina eliberării și predica, la care s-a adăugat mai târziu studiul textelor. Obștea mai veche nu cunoaște niciun fel de rugăciune comună, iar meditația se lucrează de obicei în singurătate."
+       ],
+       [
+        "Care sunt cele două adunări periodice de pocăință?",
+        "Întâia: de două ori pe lună, la lună nouă și lună plină, monahii dintr-un district se adună într-o peșteră sau într-o clădire ca să facă pocăință; cel mai bătrân dintre cei de față citește litania pocăinței, pratimoksa sau patimokkha, „obligație”, și le cere celor ce au călcat vreo regulă să mărturisească, iar tăcerea lor presupune că n-au călcat niciuna. A doua: după încheierea anotimpului ploios, înainte de pornirea în pribegie, toți călugării unui district se reîntâlnesc și, cu mâinile lipite, așezați pe pământ, fiecare, de la cel mai în vârstă până la cel mai tânăr, îi roagă pe cei din jur să numească vreo greșeală pe care a săvârșit-o cât au fost împreună, sau vreo bănuială pe care ar avea-o în legătură cu el; această sărbătoare se numește „invitație”, pravarana sau pavarana."
+       ],
+       [
+        "Care e rânduiala călugărițelor?",
+        "Pentru ordinul călugărițelor sunt valabile aceleași reguli ca pentru monahi; ele purtau același nume de „cerșetoare”, primesc aceeași consacrare, duc aceeași viață duhovnicească și au același fel de viață. Le e oprit însă să pribegească fiecare de una singură, iar obștea lor se supune pe deplin obștii monahilor: o călugăriță, oricât de demult ar fi fost consacrată, trebuie să se supună și să salute pe orice monah, chiar dacă el ar fi primit consacrarea în ziua întâlnirii lor. Călugărițele ascultă predica și fac pocăință în fața călugărilor, iar la încheierea anotimpului ploios fiecare trebuie să se adreseze ambelor obști pentru a i se arăta vreo greșeală, cele vinovate făcând pocăință în fața ambelor, și inclusiv consacrarea trebuie cerută ambelor. În ciuda acestei supuneri din afară, călugărițele se bucură totuși de aceeași cinstire ca și călugării, și de aceea o călugăriță poate parcurge la fel de bine calea spre eliberare și poate dobândi luminarea."
+       ],
+       [
+        "Ce primejdie a venit din averile mănăstirilor?",
+        "Urmărind să preîntâmpine părăsirea mănăstirilor și întoarcerea la viața laică, vechii regi au început să dea mănăstirilor pământuri și bogății. În chip ciudat, din pricina proprietății lor, călugării au ajuns uneori de sine stătători pe plan economic, iar această autonomie a fost vătămătoare atât pentru idealul lepădării de sine al monahismului budist, cât și pentru viața religioasă în general: unii intrau în obște ca să se folosească de bogățiile mănăstirilor, ceea ce ducea la scăderea acestora, iar stăpânitorii budiști au curățit obștea, scoțându-i pe parveniți și uzurpatori. Chiar și astăzi, dacă un monah nu dovedește chemare, laicii nu-l mai cinstesc și nu-i mai fac daruri, iar el nu mai poate rămâne în mănăstirea respectivă și trebuie să plece spre alta."
+       ]
+      ],
+      "test": [
+       [
+        "Comunitatea budistă e alcătuită din:",
+        [
+         "două grupuri",
+         "patru grupuri: monahi, călugărițe, laici și laice",
+         "trei grupuri"
+        ],
+        1
+       ],
+       [
+        "Consacrarea, upasampada, cere prezența:",
+        [
+         "a unui singur maestru",
+         "a cel puțin zece monahi thera, sau cinci acolo unde nu se găsesc zece",
+         "a regelui"
+        ],
+        1
+       ],
+       [
+        "Averea monahului budist este:",
+        [
+         "o chilie și cărțile",
+         "roba galbenă, un blid, un ac de cusut și o sită",
+         "nimic, nici haina"
+        ],
+        1
+       ],
+       [
+        "Obștea monahală mai veche cunoaște:",
+        [
+         "rugăciune comună zilnică",
+         "nicio rugăciune comună; meditația se face în singurătate",
+         "slujbe de noapte"
+        ],
+        1
+       ],
+       [
+        "Părăsirea obștii monahale cerea:",
+        [
+         "o hotărâre a regelui",
+         "doar gestul lepădării robei galbene",
+         "o judecată a celor zece thera"
+        ],
+        1
+       ],
+       [
+        "Averile dăruite de regi mănăstirilor au fost:",
+        [
+         "de folos vieții religioase",
+         "vătămătoare pentru idealul lepădării de sine",
+         "refuzate de călugări"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "57. Morală și asceză în budism",
+      "intro": "Buddha a cerut lepădarea oricărei deosebiri între caste și a spus că deosebirea dintre oameni nu e decât în nume. Modulul dă cele cinci precepte morale, cele șase desăvârșiri mahayaniste, atitudinea față de femei, de bogăție și de bolnavi, și arată de ce în budism morala e supusă meditației.",
+      "retine": "În budism moralitatea nu e o dimensiune de sine, ci e supusă meditației, ca experiență personală și directă. Aceasta nu înseamnă însă că morala ar avea doar o însemnătate de al doilea rând, pentru că întotdeauna și în toate scrierile budiste fapta bună primește un caracter de laudă.",
+      "ob": [
+       "să arăți ce a cerut Buddha în privința castelor, cu cele două texte",
+       "să dai cele cinci precepte morale și cele cinci adăugate pentru călugări",
+       "să arăți cum înțelege budismul iubirea, cu pilda maicii și cu episodul celui bolnav",
+       "să dai cele șase desăvârșiri mahayaniste și locul moralei față de meditație",
+       "să arăți atitudinea budismului față de bogăție și deosebirea dintre budismul karmic și cel nirvanic"
+      ],
+      "puncte": [
+       "Ce socotea Buddha despre caste: că, în felul în care erau ele organizate în India, ar fi trebuit desființate. A stăruit pentru lepădarea oricărei deosebiri între caste, iar budismul a subliniat totdeauna, pe tot parcursul istoriei sale, egalitatea oamenilor din punct de vedere moral.",
+       "Cuvântul lui Buddha: „Viermii, șerpii, peștii, păsările și animalele au felurite semne care arată din ce specie fac parte. Între făpturile înzestrate cu trup se află așadar deosebiri, dar la oameni lucrurile nu stau așa: deosebirea dintre oameni nu e decât în nume.”",
+       "Și mai departe: „Ceea ce în această lume se cheamă «nume» și «familie» sunt doar cuvinte... ceea ce se cheamă «aici» și «acolo» pot fi înțelese astfel prin consimțământul tuturor.”",
+       "Cum a arătat însemnătatea virtuților omenești față de ordinea ierarhică a castelor: „Există patru clase: nobilii, brahmanii, oamenii de rând și sclavii. Uneori se întâmplă ca un nobil să ia viața unei ființe, să fure, să nu se păstreze neprihănit, să mintă, să-i defăimeze pe alții, să ocărască, să clevetească, să fie lacom ori răuvoitor sau să aibă păreri cu totul greșite.”",
+       "Cum urmează: „Astfel, noi vedem lucruri care sunt imorale și sunt socotite a fi imorale, care sunt de rușine și sunt socotite a fi de rușine. Iar pe acestea le putem vedea și la brahmani, și la oamenii de rând, și la sclavi.” La fel și pentru fapta bună: alteori se întâmplă ca un nobil să nu ucidă nicio făptură, să nu fure, să se păstreze neprihănit, să nu mintă, să nu clevetească, să nu fie lacom ori răuvoitor, iar acestea le putem vedea deopotrivă la brahmani, la oamenii de rând și la sclavi.",
+       "Ce s-a petrecut cu acest simțământ al egalității: s-a păstrat în cele mai multe ordine budiste încă de pe vremea lui Buddha și e astăzi puternic subliniat, ca argument pentru reforma socială răsăriteană, de către indienii care fac parte din castele de jos, disprețuite în societatea hindusă.",
+       "Cu ce se aseamănă educația ascetico-morală budistă: cere aceleași principii ca în jainism; însă idealul moral budist apare mult mai duhovnicit și dinlăuntru.",
+       "Întâiul precept: cel al „non-violenței”, ahimsa. Aceasta presupune nu doar faptul că cineva se leapădă să ucidă o ființă vie, ci și faptul că se împotrivește altuia care ar face un asemenea act.",
+       "Ce e mai însemnat decât această latură negativă: cea pozitivă, adică bunăvoința, iubirea, prietenia, în sanscrită maitri, în pali metta, față de toate ființele.",
+       "Ce urmează din lucrarea iubirii și a „compasiunii”, karuna, așa cum o înțelegeau budiștii: cine o cultivă nu primește să facă cuiva rău, după cum nu-i trece prin minte să-și facă rău sieși.",
+       "Ce se petrece astfel: simțământul sinelui și iubirea de sine se micșorează prin lărgirea granițelor a ceea ce omul socotește a fi „al său propriu”. Identificându-se cu toți ceilalți, el nimicește toate marginile care îl despart de ceilalți.",
+       "În ce se împlinește formula ideală de iubire, după încredințarea budiștilor dintru început: în iubirea maternă.",
+       "Textul: „La fel cum o mamă, primejduindu-și viața, își veghează copilul, tot așa, cu orice preț, fiecare să-și cultive spiritul cel fără de hotare al prieteniei pentru toate făpturile. Bunăvoința față de toate cele din lume și spiritul cel fără de hotare al prieteniei, omul să și le cultive și în sus și în jos, și în lung și în lat, fără opreliști, fără ură, fără dușmănie.”",
+       "Cum se încheie: „Stând în picioare, mergând, stând jos sau stând întins, atâta vreme cât e treaz, el să se dăruiască întrutotul acestui spirit; acest fel de a trăi se spune că e cel mai bun din această lume.” Din această perspectivă, chiar și dușmanii trebuie iubiți.",
+       "Episodul celui bolnav: în vremea lui Buddha, călugării dintr-o mănăstire nu făcuseră nimic pentru unul dintre frații lor, bolnav. Buddha însuși l-a spălat și l-a îngrijit cu propriile lui mâini pe cel aflat în suferință.",
+       "Ce le-a spus celorlalți călugări, nepăsători față de durerea celui bolnav, însă foarte doritori să-l slujească pe el, conducătorul lor duhovnicesc: „Oricine vrea să mă slujească pe mine, să le slujească celor bolnavi.” Afirmând identitatea sa cu întreaga omenire, Buddha socotea că îngrijirea celor bolnavi sau a celor lipsiți e în realitate chiar slujirea lui.",
+       "Virtutea dărniciei: foarte prețuită de budiști: „Celui ce dă, virtutea îi va spori.” Buddha subliniază că omul milostiv e iubit de toți, că prietenia lui e mult prețuită și că la moarte e liniștit și plin de bucurie. Tot el arată că totdeauna oamenii trebuie să fie „blânzi și miloși, iubitori în inimă și fără rea-voință pe dinlăuntrul lor”.",
+       "Al doilea precept: „a nu fura”, asteya; aceasta presupune nu doar lepădarea ispitei după bunurile altuia, ci și deplina dărnicie, așa cum se arată, de pildă, în atitudinea laicilor față de monahi.",
+       "Al treilea precept: desăvârșita „abstinență sexuală”, brahma-carya, pentru călugări și călugărițe, și ocolirea divorțurilor și a abuzurilor sexuale în cazul mirenilor.",
+       "De unde vine atitudinea misogină din canonul budist și cel jainist: nu din învățătura lui Buddha, ci e rodul obștii călugărilor de mai târziu.",
+       "Cum e, dimpotrivă, poziția lui Buddha față de femei: una darnică: o femeie mai în vârstă trebuie privită ca propria mamă, cea care e mai mare cu câțiva ani decât noi ca sora noastră mai mare, iar cea cu câțiva ani mai tânără ca surioara noastră mai mică.",
+       "Al patrulea precept: „a spune adevărul”, satya, în orice împrejurare. Ea nu are doar un sens negativ, „nu trebuie să minți”, ci și unul pozitiv, „trebuie să vorbești numai de bine despre aproapele tău”.",
+       "Ce trebuie să cugete fiecare, ca să cultive această atitudine: „Nu strâmbătatea altora, nu păcatele săvârșite sau nesăvârșite de ei, ci propriile lui fapte rele și propriile neajunsuri se cuvine să le vadă cel înțelept.”",
+       "Ce au însemnat budiștii: că e foarte lesne să vezi greșelile semenului, dar foarte greu să le vezi pe cele săvârșite de tine însuți: „Omul vântură greșelile vecinului său precum pleava, dar greșelile lui le ascunde, așa cum cel pus pe înșelătorii ascunde de ceilalți jucători zarul măsluit.”",
+       "Al cincilea precept: oprește călugărilor și laicilor băuturile alcoolice.",
+       "Cele cinci reguli adăugate pentru călugări și călugărițe, care pe laici îi privesc doar în vremile cu lună plină: să mănânce doar o dată pe zi; să nu ia parte la dansuri, muzică și spectacole; să nu folosească coronițe, parfumuri și bijuterii; să nu doarmă decât pe pământ; să nu aibă aur și argint.",
+       "Cum se înfățișează aceste cinci precepte: nu ca niște „porunci”, ci ca niște „laturi ale educației”, sikkhapada. Credincioșii laici primesc cu totul de bunăvoie să le păzească.",
+       "Ce cuprind predicile pentru laici: sfaturi pentru a ocoli faptele rele și pentru a cultiva pe cele bune.",
+       "Ce scopuri au laicii de rând în faptele bune: felurite; unii doresc să dobândească viață lungă, frumusețe, tăria trupului, alții bogăție, nume bun, mulțumire și, mai ales, să se nască într-o existență mai fericită.",
+       "Care e însă scopul de temei al budismului: să-i îndemne pe oameni să dobândească eliberarea de suferință în această viață.",
+       "Ce cuprind scrierile canonice: pe lângă învățăturile care stăruie asupra prețului faptelor bune, și altele care stăruie asupra lepădării de săvârșirea faptelor bune, în înțelesul desprinderii de rodurile fericite ale acestora.",
+       "Cum se numesc, în sociologie, cele două forme de religiozitate: pentru a le deosebi, sociologii vorbesc de un „budism karmic” și de un altul „nirvanic”; înrâurirea religioasă a acestor două niveluri de învățătură se găsește și în zilele noastre în societățile budiste.",
+       "Ce atitudine are budismul față de bogăție: deși călugărilor le e oprit cu asprime să se atingă de bani sau să ia parte la lucrările economice, budismul nu a osândit niciodată adunarea bogățiilor de către laici, ci dimpotrivă, a încurajat-o.",
+       "Deosebirea față de Apusul medieval: nu există nicio oprire de a primi dobândă la banii dați cu împrumut; dobânda e îndreptățită, iar datoriile trebuie plătite. Prin această atitudine, budismul ar fi putut deveni religia comercianților care începuseră să înflorească în vremea medievală, dacă n-ar fi venit năvălirea musulmană, care a nimicit comunitatea indiană.",
+       "Care e totuși singura margine: bogățiile nu trebuie adunate altfel decât prin mijloace drepte, care păzesc legea: „Decât să trăiești prin mijloace nepotrivite legii, e mai bine să mori din pricina unor fapte săvârșite prin mijloace drepte.”",
+       "Ce s-a petrecut cu morala în budismul mahayanist: din pricina precizării crescute, ea a cunoscut multe prefaceri; cu toate acestea, miezul preceptelor morale a rămas neschimbat în toate școlile mahayaniste.",
+       "Care sunt primite de orice formă sau școală budistă: primele patru precepte; ele alcătuiesc temeiul moral al ceea ce s-ar putea numi „umanismul budist”.",
+       "Pe ce se pune în școlile mahayaniste un accent deosebit: pe întâiul precept, cel al „non-violenței”. Orice ființă vie, potrivit firii sale, e neatinsă.",
+       "Cu ce se leagă acest precept: cu atitudinea de temei pentru orice budist, aceea a „compasiunii”, karuna.",
+       "Ce se spune despre această atitudine: ea covârșește, de fapt, domeniul moralei și ar putea fi pusă față în față cu iubirea creștină.",
+       "Câte virtuți sunt în Mahayana: șase virtuți budiste, care rezumă și întocmesc miezul moral al omului.",
+       "Cum se numesc: cele șase „desăvârșiri”, paramita, în spațiul chino-japonez având înțelesul de cele șase care ne duc spre „celălalt mal”, rokudo; își datorează acest nume legăturii lor nemijlocite cu dobândirea eliberării.",
+       "Lista cea mai însemnată dintre cele mai multe: „dărnicia”, dana; „educația morală”, sila; „răbdarea”, kanti; „bărbăția”, virya; „meditația”, dhyana; și „cunoașterea”, prajna.",
+       "Ce arată această listă: primele patru virtuți desemnează atitudinea morală, care e pregătitoare pentru treapta meditației și a luminării.",
+       "Ce lucru foarte interesant urmează de aici: că în budism moralitatea nu e o dimensiune de sine, ci e supusă meditației, ca experiență personală și directă.",
+       "Ce nu înseamnă aceasta: că în budism morala ar avea doar o însemnătate de al doilea rând, pentru că întotdeauna și în toate scrierile budiste fapta bună primește un caracter de laudă."
+      ],
+      "extra": [
+       "Sursa: Nicolae Achimescu, India. Religie și filosofie, capitolul V, secțiunea 8, Morală și asceză, paginile 347–352.",
+       "Modulul acesta are cele mai tulburătoare apropieri de Evanghelie din tot capitolul, și e mai cinstit să le recunoști decât să le ocolești. Buddha spală cu mâna lui pe fratele bolnav de care ceilalți nu s-au îngrijit și spune: oricine vrea să mă slujească pe mine, să slujească celor bolnavi, lucru foarte aproape de „întrucât ați făcut unuia dintr-acești prea mici, Mie Mi-ați făcut”. Iubirea e dată ca a maicii față de prunc, fără hotare, și chiar vrăjmașii trebuie iubiți. Iar la judecarea de sine: nu strâmbătatea altora, ci propriile fapte rele se cuvine să le vadă cel înțelept, și pilda cu greșelile vecinului vânturate ca pleava, aproape de bârna și paiul din Evanghelie.",
+       "Dar temeiul e cu totul altul, și acolo se hotărăște totul. La Buddha, iubirea crește din nimicirea marginilor dintre mine și ceilalți: simțământul sinelui se micșorează, și fiindcă nu mai e un „al meu”, nu mai e nici cineva de nedreptățit. La Hristos iubirea nu desființează pe nimeni, ci unește două persoane care rămân întregi, iar temeiul ei nu e identitatea, ci că fiecare e chip al lui Dumnezeu. De aceea și motivul deosebește: budistul nu face rău fiindcă nu există cineva distinct căruia să-i facă, creștinul nu face rău fiindcă celălalt e fratele lui, pentru care a murit Hristos.",
+       "Reține și cele două observații care se cer de obicei la examen. Întâi, misoginia din canon nu vine din Buddha, iar poziția lui față de femei e cuvioasă, cu cele trei grade de rudenie; e o precizare pe care Achimescu o face anume. Al doilea, formula cea mai importantă a secțiunii: în budism morala e supusă meditației, nu stă de sine. E deosebirea de temei față de creștinism, unde fapta bună nu e o pregătire pentru o stare de conștiință, ci întâlnirea cu Hristos în aproapele, deci are preț în ea însăși. Și reține că scrierile canonice cer apoi lepădarea de faptele bune, adică desprinderea de rodurile lor — de unde deosebirea sociologilor între budismul karmic și cel nirvanic."
+      ],
+      "termeni": [
+       [
+        "ahimsa",
+        "„Non-violența”; întâiul precept, subliniat mai ales în mahayana."
+       ],
+       [
+        "maitri (metta)",
+        "Bunăvoința, iubirea, prietenia față de toate ființele."
+       ],
+       [
+        "karuna",
+        "„Compasiunea”; covârșește domeniul moralei, pusă față în față cu iubirea creștină."
+       ],
+       [
+        "asteya, brahma-carya, satya",
+        "A nu fura, abstinența sexuală, a spune adevărul."
+       ],
+       [
+        "sikkhapada",
+        "„Laturi ale educației”; așa se înfățișează cele cinci precepte, nu ca porunci."
+       ],
+       [
+        "budism karmic / nirvanic",
+        "Cele două forme de religiozitate deosebite de sociologi."
+       ],
+       [
+        "cele șase paramita",
+        "Dana, sila, kanti, virya, dhyana, prajna; în chino-japonez rokudo."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce a cerut Buddha în privința castelor?",
+        "Socotea că, în felul în care erau organizate în India, castele ar fi trebuit desființate, a stăruit pentru lepădarea oricărei deosebiri între ele, iar budismul a subliniat totdeauna egalitatea oamenilor din punct de vedere moral. Cuvântul lui: viermii, șerpii, peștii, păsările și animalele au felurite semne care arată din ce specie fac parte, și între făpturile înzestrate cu trup se află deosebiri, dar la oameni lucrurile nu stau așa, fiindcă deosebirea dintre oameni nu e decât în nume; ceea ce în această lume se cheamă nume și familie sunt doar cuvinte. A arătat apoi însemnătatea virtuților față de ierarhia castelor: uneori se întâmplă ca un nobil să ucidă, să fure, să mintă, să clevetească, să fie lacom, iar acestea le putem vedea și la brahmani, și la oamenii de rând, și la sclavi; și la fel pentru fapta bună. Simțământul acesta al egalității s-a păstrat în cele mai multe ordine budiste și e astăzi puternic subliniat ca argument pentru reforma socială de către indienii din castele de jos."
+       ],
+       [
+        "Care sunt cele cinci precepte morale și cele cinci adăugate pentru călugări?",
+        "Întâiul e non-violența, ahimsa, care presupune nu doar lepădarea de a ucide o ființă vie, ci și împotrivirea față de altul care ar face asta, iar mai însemnată decât latura negativă e cea pozitivă, adică bunăvoința, iubirea, prietenia, maitri sau metta, față de toate ființele. Al doilea e a nu fura, asteya, care cere nu doar lepădarea ispitei după bunurile altuia, ci și deplina dărnicie. Al treilea e desăvârșita abstinență sexuală, brahma-carya, pentru călugări și călugărițe, și ocolirea divorțurilor și abuzurilor la mireni. Al patrulea e a spune adevărul, satya, cu sensul pozitiv că trebuie să vorbești numai de bine despre aproapele. Al cincilea oprește băuturile alcoolice. Călugării și călugărițele mai păzesc cinci reguli, care pe laici îi privesc doar la lună plină: să mănânce o dată pe zi; să nu ia parte la dansuri, muzică și spectacole; să nu folosească coronițe, parfumuri și bijuterii; să nu doarmă decât pe pământ; să nu aibă aur și argint. Ele nu se înfățișează ca porunci, ci ca laturi ale educației, sikkhapada, primite de bunăvoie."
+       ],
+       [
+        "Cum înțelege budismul iubirea?",
+        "Cine cultivă iubirea și compasiunea, karuna, nu primește să facă cuiva rău, după cum nu-i trece prin minte să-și facă rău sieși; astfel simțământul sinelui și iubirea de sine se micșorează prin lărgirea granițelor a ceea ce omul socotește al său propriu, iar identificându-se cu toți ceilalți el nimicește toate marginile care îl despart de ei. Formula ideală de iubire se împlinește, dintru început, în iubirea maternă: la fel cum o mamă, primejduindu-și viața, își veghează copilul, tot așa fiecare să-și cultive spiritul cel fără de hotare al prieteniei pentru toate făpturile, în sus și în jos, în lung și în lat, fără opreliști, fără ură, fără dușmănie, stând în picioare, mergând, stând jos sau întins, atâta vreme cât e treaz; din această perspectivă chiar și dușmanii trebuie iubiți. Când călugării dintr-o mănăstire nu făcuseră nimic pentru un frate bolnav, Buddha însuși l-a spălat și l-a îngrijit cu mâinile sale și le-a spus celor doritori să-l slujească pe el: oricine vrea să mă slujească pe mine, să le slujească celor bolnavi, socotind că îngrijirea bolnavilor și a lipsiților e chiar slujirea lui."
+       ],
+       [
+        "Care sunt cele șase desăvârșiri și ce loc are morala față de meditație?",
+        "În Mahayana sunt șase virtuți budiste, numite cele șase desăvârșiri, paramita, în spațiul chino-japonez cele șase care ne duc spre celălalt mal, rokudo, numite astfel pentru legătura lor nemijlocită cu dobândirea eliberării; lista cea mai însemnată cuprinde dărnicia, dana, educația morală, sila, răbdarea, kanti, bărbăția, virya, meditația, dhyana, și cunoașterea, prajna. Primele patru desemnează atitudinea morală, care e pregătitoare pentru treapta meditației și a luminării, iar de aici urmează un lucru foarte interesant: în budism moralitatea nu e o dimensiune de sine, ci e supusă meditației, ca experiență personală și directă. Aceasta nu înseamnă însă că morala ar avea doar o însemnătate de al doilea rând, pentru că întotdeauna și în toate scrierile budiste fapta bună primește un caracter de laudă. Primele patru precepte sunt primite de orice școală budistă și alcătuiesc temeiul moral al „umanismului budist”, iar în școlile mahayaniste se pune accent deosebit pe non-violență, legată de compasiune, care covârșește domeniul moralei și ar putea fi pusă față în față cu iubirea creștină."
+       ],
+       [
+        "Ce atitudine are budismul față de bogăție și ce sunt budismul karmic și cel nirvanic?",
+        "Deși călugărilor le e oprit cu asprime să se atingă de bani sau să ia parte la lucrările economice, budismul nu a osândit niciodată adunarea bogățiilor de către laici, ci a încurajat-o; spre deosebire de Apusul medieval, nu există nicio oprire de a primi dobândă la banii dați cu împrumut, dobânda e îndreptățită și datoriile trebuie plătite, astfel că budismul ar fi putut deveni religia comercianților care începuseră să înflorească în vremea medievală, dacă n-ar fi venit năvălirea musulmană, care a nimicit comunitatea indiană. Singura margine: bogățiile nu trebuie adunate altfel decât prin mijloace drepte, fiindcă decât să trăiești prin mijloace nepotrivite legii, e mai bine să mori din pricina unor fapte săvârșite prin mijloace drepte. Cât despre cele două forme de religiozitate: laicii de rând urmăresc prin faptele bune viață lungă, frumusețe, bogăție, nume bun și o naștere mai fericită, pe când scopul de temei al budismului e eliberarea de suferință în această viață; iar fiindcă scrierile canonice cuprind, pe lângă învățăturile despre prețul faptelor bune, și altele despre lepădarea de ele, în înțelesul desprinderii de rodurile lor fericite, sociologii vorbesc de un budism karmic și de un altul nirvanic."
+       ]
+      ],
+      "test": [
+       [
+        "Buddha a spus că deosebirea dintre oameni:",
+        [
+         "e dată de castă",
+         "nu e decât în nume",
+         "e dată de faptele din viețile trecute"
+        ],
+        1
+       ],
+       [
+        "„Oricine vrea să mă slujească pe mine, să le slujească celor bolnavi” a fost spus de:",
+        [
+         "Nagarjuna",
+         "Buddha, după ce a îngrijit el însuși un frate bolnav",
+         "Așoka"
+        ],
+        1
+       ],
+       [
+        "Atitudinea misogină din canonul budist vine din:",
+        [
+         "învățătura lui Buddha",
+         "obștea călugărilor de mai târziu",
+         "jainism"
+        ],
+        1
+       ],
+       [
+        "Cele cinci precepte se înfățișează ca:",
+        [
+         "porunci",
+         "laturi ale educației, sikkhapada",
+         "voturi monahale"
+        ],
+        1
+       ],
+       [
+        "În budism, moralitatea este:",
+        [
+         "o dimensiune de sine",
+         "supusă meditației, ca experiență personală și directă",
+         "fără însemnătate"
+        ],
+        1
+       ],
+       [
+        "Dobânda la banii dați cu împrumut este, în budism:",
+        [
+         "oprită, ca în Apusul medieval",
+         "îndreptățită, iar datoriile trebuie plătite",
+         "lăsată călugărilor"
+        ],
+        1
+       ]
+      ]
      }
     ]
    }
