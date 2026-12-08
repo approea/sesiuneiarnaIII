@@ -21082,6 +21082,194 @@ window.PLATFORMA = {
         1
        ]
       ]
+     },
+     {
+      "titlu": "34. Canoanele, irmoasele și catavasiile la Utrenie",
+      "intro": "La Utrenie unii cântă toate canoanele, alții numai peasna 1 și 3, alții le citesc, alții le omit. Modulul arată de ce s-a ajuns aici: canoanele sunt stihiri ale celor nouă Ode biblice, iar când Odele au căzut din practică, s-a prăbușit scheletul pe care era zidită slujba. Apoi dă rostul irmosului și al catavasiei, și sistemul care leagă praznicele între ele.",
+      "retine": "Canoanele sunt grupuri de tropare care au ca scop să împodobească cântarea celor nouă Ode biblice. Elementul biblic a fost și teoretic este coloana vertebrală a slujbei, iar troparul e o înfrumusețare trebuitoare. Când a lipsit elementul biblic de temei al Odelor și au rămas canoanele, a lipsit și echilibrul trebuitor între elementul biblic și cel imnografic și s-a distrus chiar scheletul pe care era clădită slujba.",
+      "ob": [
+       "să arăți ce sunt canoanele și cum lucrează față de Odele biblice",
+       "să dai rânduiala cântării pe douăsprezece stihuri",
+       "să explici de ce s-a prăbușit practica și ce propune Foundoulis",
+       "să dai cele două rosturi ale irmosului și când se cântă sau se omite",
+       "să explici ce e catavasia și sistemul care leagă praznicele"
+      ],
+      "puncte": [
+       "Cum se pune problema: la cântarea canoanelor de la Utrenie se vede o mare felurime; unii cântă toate canoanele, alții numai peasna 1 și 3, alții peasnele 1, 3 și 9, alții le citesc, alții le trec cu vederea.",
+       "Ce observă Foundoulis dintru început: și aici hotarul dintre canonic și necanonic e atât de amestecat, încât nu e cu putință să răspundă cineva la astfel de întrebări într-un chip hotărâtor și de pe urmă.",
+       "Ce deosebire trebuie făcută: în vreme ce în mănăstiri și în parohii rânduiala canonică e aceeași din punct de vedere teoretic, în practică ar fi în afara realității cel care, spunând care e rânduiala teoretică impusă în mănăstiri, ar avea simțământul fals că a dezlegat problema rânduielii din parohii.",
+       "Ce arată istoria: dacă s-ar face recurs la vechea tradiție a Bisericii, s-ar vedea existența a două tipice, un tipic monahal pentru mănăstiri și un tipic „pentru lume”, potrivit anume nevoilor parohiilor.",
+       "Ce nu trebuie totuși făcut: pogorăminte față de „anarhia” de astăzi din practica parohiilor, pentru că s-ar trece cu vederea deontologia dreaptă și fără îndoială exactă, hotărâtă de practica mănăstirilor.",
+       "Ce precizează însă de la început: această neorânduială, mai ales în parohii, nu se datorează lenevirii ori lipsei de grijă a celor răspunzători cu bunul mers al slujbei, nici neștiinței rânduielii drepte, și cu atât mai puțin lipsei de evlavie. Rădăcinile ei sunt mult mai adânci și mai de temei.",
+       "Ce sunt canoanele: niște grupuri de tropare care au ca scop să împodobească cântarea celor nouă Ode biblice și să potrivească subiectele lor cu praznicul sau cu pomenirea Sfântului prăznuit de Biserică.",
+       "Cum lucrează, deci: exact ca stihirile psalmilor de la Vecernie și ai Laudelor de la Utrenie.",
+       "Ce fel de tip imnografic sunt: ca și stihirile, canoanele sunt un tip imnografic curat monahal, după cum se vede și din desimea înțelesurilor lor și din felul de cântare.",
+       "Cum se cântă troparele pesnelor: ca stihiri ale Odelor biblice potrivite, cu zece stihuri, cu opt, cu șase sau patru, exact ca stihirile de la „Doamne, strigat-am” și de la psalmii Laudelor.",
+       "Cum se face: după cum acolo se cântă psalmii cu toate stihurile lor, iar la ultimele lor stihuri se introduc stihirile după cum arată Tipicul, exact la fel se cântă și cele nouă, adică opt, Ode, pe glasul celui întâi canon, iar la ultimele lor stihuri se introduc troparele pesnelor potrivite ale canoanelor, după rânduiala arătată de Tipic.",
+       "Unde se află Odele biblice: la sfârșitul Psaltirii și în Ceaslovul Mare, la slujba Utreniei.",
+       "Care e rânduiala cea mai exactă: troparele se cântă „pe doisprezece” stihuri, adică de două ori irmosul la începutul pesnei și înainte de începerea stihologiei, apoi zece tropare la ultimele zece stihuri ale odei, două la „Slavă” și la „Și acum”, iar la sfârșit catavasia; în total, la stihologia fiecărei Ode se introduc cincisprezece tropare.",
+       "Ce nu și-au putut închipui vreodată imnografii: că ar fi cu putință ca imnele lor să ajungă să se cânte cândva fără de ode, cu atât mai mult să le ia locul. Pentru că aceasta s-a întâmplat în realitate.",
+       "Care e teza de temei a lui Foundoulis: elementul biblic a fost și teoretic este coloana vertebrală a slujbei, iar troparul e o înfrumusețare trebuitoare.",
+       "Ce s-a petrecut: atunci când a lipsit elementul biblic de temei al Odelor și au rămas canoanele, a lipsit și echilibrul trebuitor și armonia dintre elementul biblic și cel imnografic, și s-a distrus chiar scheletul pe care era clădită slujba. Au rămas canoanele de la Utrenie de sine stătătoare față de Odele biblice, cum e cazul la canonul paraclis, la acatist și la miezonoptică.",
+       "Ce urmează: în teorie, Tipicul în putere încă stă, arătând cântarea tuturor canoanelor; practic însă, era firesc ca după prăbușirea cadrului susținător, cel al Odelor biblice, să urmeze alterările pe care le vedem în fiecare zi.",
+       "Cum se face astăzi: după vremea avută la îndemână și după gradul de conservatorism al preoților sau al cântăreților, canoanele fie se cântă sau se citesc în parte ori în întregime, fie se trec cu vederea cu desăvârșire.",
+       "Ce s-a păstrat, în miez: a urmat să se cânte numai canonul Paștelui, tricântările și canoanele din Săptămâna Mare. La celelalte praznice împărătești sau ale Născătoarei de Dumnezeu se cântă de obicei numai catavasiile și peasna a noua.",
+       "Ce soluție s-a găsit pentru celelalte pesne: citirea lor, soluție care scapă oarecum tipul liturgic al canoanelor și măcar aduce în auz înțelesul troparelor.",
+       "Ce obiecție ridică totuși: înțelesul și muzica sunt în atârnare unul de altul; nu e peste măsură a spune că prin citirea canoanelor se păgubește de temei slujba.",
+       "De ce: canoanele marilor praznice, mai ales, opere ale marilor imnografi și Părinți, sunt adevărate texte poetice și teologice, îmbrăcate într-un veșmânt muzical la fel de minunat. Omiterea ori chiar citirea lor lipsește poporul lui Dumnezeu de o frumusețe sfântă însemnată și, firește, și de învățătura legată de această frumusețe.",
+       "Ce reproș face Tipicului: trecând cu voia cu vederea realitatea cunoscută de toți a bisericilor de mir și stăruind să nu se cânte în ele toate canoanele prevăzute de rânduiala monahală, nu se știe dacă și în ce măsură amână sau, dimpotrivă, contribuie pe ocolite și încurajează inițiativele arbitrare și distrugătoare ale fiecăruia.",
+       "Ce s-ar putea învăța de la slujba înmormântării: acea inițiativă îndrăzneață a păgubit, pe de o parte, acea mare și strălucită slujbă, dar a scăpat-o de intervenții arbitrare și de o stricare și mai mare, dându-i o formă viabilă.",
+       "Ce hotărăște Tipicul în privința canoanelor: să se cânte de obicei trei canoane cu opt ode, adică exact 120 de tropare, așa cum e în rânduiala mănăstirilor.",
+       "Ce propune Foundoulis: dacă ar hotărî să se cânte una sau două ode de fiecare dată, aceleași sau la alegere, ca la tricântări, cu stihologia lor, ar fi mai aproape și de vechea și dreapta practică și de realitatea de astăzi; astfel ar mai fi nădejde ca practica parohială să intre pe un drum mai drept.",
+       "Ce prevede, altfel: fără să fie nimeni proroc, se poate vedea cum practica parohială de astăzi e silită să restrângă cântarea Odelor și a canoanelor de la Utrenie numai la cântarea catavasiilor.",
+       "Care sunt cele două rosturi ale irmoaselor: întâi, din punct de vedere al formei, ele sunt troparul-model, un fel de „automelă” pentru troparele fiecărei pesne a canonului, tropare care s-ar putea numi „prosomii”, adică făcute după asemănarea irmosului.",
+       "Cum se alcătuiesc troparele: pe temeiul irmoaselor se fac, cu același număr de versuri, silabe și accente, troparele proprii ale fiecărei pesne.",
+       "De ce se scrie întotdeauna începutul irmosului la începutul fiecărei pesne: atât pentru a se arăta modelul după care au fost făcute troparele, cât și din pricini practice, adică pentru a se arăta modul sau melodia în care trebuie cântate acestea.",
+       "Ce se întâmplă la troparele prosomii: la fel se pune înainte arătarea glasului și a automelei după care sunt făcute, iar automela arătată nu se cântă nicicând înainte de stihira prosomie, fiindcă se presupune cunoscut de cântăreț modul în care se cântă.",
+       "Care sunt excepțiile: situațiile rare în care automela e cel întâi tropar din șirul de stihiri, ca la Sfântul Gheorghe „Ca pe un viteaz între mucenici” sau la Sfinții Apostoli Petru și Pavel „Cu ce cununi de laudă”; la fel și la irmoase, când irmosul se identifică cu cel întâi tropar al pesnelor, ca la Crăciun, „Hristos se naște”, ori la Paști, „Ziua învierii”, iar atunci el e adăugat întreg, fiindcă se cântă ca cel întâi tropar al fiecărei pesne.",
+       "Care e al doilea rost: din punct de vedere al cuprinsului, irmosul e și el un tropar care atârnă de Oda biblică de care aparține, e însuflat din ea și e o prescurtare și o prelucrare poetică a ei.",
+       "Ce lucrare are, cu acest înțeles: e încorporat în slujba Utreniei ca un tropar al ei și lucrează ca un element de legătură între poezia biblică și cea bisericească; în multe situații lucrarea e organică, fiindcă face legătura între tema biblică a Odei și tema praznicului, cum se întâmplă mai ales la praznicele împărătești, la cele ale Cinstitei Cruci și, în parte, la cele ale Născătoarei de Dumnezeu.",
+       "Unde se introduce: în stihologia Odelor Psaltirii, la începutul celui întâi canon al zilei și, pentru a i se da însemnătatea cuvenită, e repetat de două ori și fără un stih al Odei. Urmează apoi troparele celui întâi canon, căruia îi aparține irmosul, precum și troparele celorlalte canoane ale zilei, prevăzute de Tipic.",
+       "Ce se face cu irmosul celui de al doilea sau al treilea canon: nu se cântă, ci numai se însemnează la începutul troparelor pentru a se arăta modul de cântare al acestora.",
+       "De ce nu se cântă nici celelalte irmoase: pentru că legătura dintre Oda Psaltirii și canon s-a făcut prin cel întâi irmos.",
+       "Care e excepția: se cântă irmoasele celui de al doilea canon al Crăciunului, al Bobotezei și al Cincizecimii, adică canoanele iambice, precum și al Adormirii Maicii Domnului.",
+       "Ce se face când în cărți e pus textul deplin al tuturor irmoaselor: în timpul cântării sau al citirii se trec cu vederea irmoasele de la mijloc.",
+       "De ce au păstrat irmoasele Canonul cel Mare și canonul Acatistului: fiindcă ele se cântă de obicei ca niște canoane ale Utreniei de joi și de sâmbătă din săptămâna a cincea a Postului Mare, iar mutarea lor la Pavecerniță în zilele de miercuri și vineri din aceeași săptămână, și cântarea pe părți la Pavecernițele din întâia săptămână, pentru Canonul cel Mare, și la Pavecernițele din vinerile primelor patru săptămâni, pentru Acatist, a avut ca urmare păstrarea și a irmoaselor pesnelor lor.",
+       "Cum se cântă canoanele paraclis ale Născătoarei de Dumnezeu: fără irmoase atunci când se cântă ca o slujbă de paraclis, dar cu irmoase atunci când, la sărbătorile sfinților mai însemnați, se cântă unul dintre acestea drept cel întâi canon la Utrenie; de aceea, în cărți, ele sunt tipărite cu textul deplin al irmoaselor la fiecare peasnă.",
+       "Ce se face când în zilele de rând nu se cântă catavasiile: după sfârșitul cântării sau al citirii pesnei a treia, a șasea, a opta și a noua se cântă irmosul pesnelor respective, însă nu al celui întâi canon, ci al celui din urmă, după cum e prevăzut de Tipic; de aceea, în cărți, la sfârșitul pesnelor respective, e adăugat textul deplin al irmoaselor celui din urmă canon.",
+       "Ce e, de fapt, catavasia: ea e în practica mănăstirească ceea ce era „troparul covârșitor”, perissos, în tipicul asmatic, și lucrează la fel la stihologia celor nouă, adică opt, ode și a troparelor lor.",
+       "Ce era „troparul covârșitor”: în vremea cântării antifoanelor asmatice, adică a psalmului sau a odei cu un refren reluat la fiecare stih, după „Slavă. Și acum” troparul se relua mai apăsat, poate chiar de amândouă stranele împreună, ca o încheiere a întregului antifon.",
+       "Unde dăinuie această practică astăzi: la cântarea lui „Să se îndrepteze” cu stihurile psalmului 140 la Liturghia Darurilor; la „Hristos a înviat” cu stihurile psalmului 67 de la Paști; la „În taină Te-ai născut în peșteră” și la „Răsărit-ai, Hristoase, din Fecioară”, cu psalmii 86 și 92 de la Vecernia Crăciunului, și la troparele asemenea din ajunul Bobotezei; și în parte la „Sfinte Dumnezeule” de la Liturghie, la care „Puternic” nu e altceva decât vechiul tropar covârșitor.",
+       "Care sunt excepțiile: situațiile în care ca tropar covârșitor nu se cântă troparul-refren al psalmului, ci un alt tropar; dăinuiri grăitoare se întâlnesc la al doilea și al treilea antifon al Liturghiei, unde locul troparului covârșitor îl țin „Unule-Născut, Fiule” la antifonul al doilea, iar la al treilea condacul care se cântă după vohod.",
+       "De unde vine numele: fie de la modul de cântare, după lămurirea obișnuită, că adică se coborau corurile în mijlocul bisericii și o cântau împreună mai cu emfază, fie ca termen echivalent cu „irmos”, după cum arată Sfântul Marcu Eugenicul, „pentru faptul că se pogoară spre el toate celelalte tropare”, și după cum pare să se înțeleagă din prevederi tipiconale vechi; pentru același motiv sunt numite catavasii în manuscrise și troparele Ceasurilor.",
+       "Ce ne interesează aici: numai faptul că aceste catavasii le cântau amândouă stranele împreună, mai apăsat și mai sărbătorește, ca o încheiere a stihologiei fiecărei Ode.",
+       "Ce era lucrul cel mai firesc: să se cânte irmosul canonului care se cânta, și anume al canonului din urmă, dacă erau mai multe. În vechile Tipice, când nu se vorbește despre catavasii, nu înseamnă că nu existau, ci că era de la sine înțeles că la sfârșitul fiecărei pesne se relua irmosul ei.",
+       "De ce la Schimbarea la Față și la Înălțare se cântă catavasiile Crucii și ale Cincizecimii, iar nu irmoasele praznicului: nu e o greșeală de tipic. Dacă avem în vedere și dovezile Tipicului Bisericii Învierii, se vede că cel puțin la Ierusalim catavasiile jucau un rol de legătură între diferite sărbători.",
+       "Cum anume: catavasiile Cincizecimii leagă praznicele Înălțării și Cincizecimii; catavasiile Crucii leagă Schimbarea la Față și Înălțarea Sfintei Cruci; iar catavasiile Crăciunului leagă Intrarea în Biserică și Crăciunul.",
+       "Ce temei are această legătură: e cunoscută legătura istorică și teologică a acestor trei perechi de sărbători, care se vede și din așezarea convențională a zilelor de prăznuire a celor din urmă două în calendar, patruzeci de zile sau aproape patruzeci de zile până la Înălțarea Sfintei Cruci și, respectiv, până la Crăciun.",
+       "Ce primejdie naște aceasta astăzi: fiindcă în bisericile de mir se cântă aproape numai catavasiile, devine mai vădit faptul că lăsăm la o parte praznicul care se desfășoară și ne îndeletnicim cu pregătirea unei alte sărbători care urmează să vină; lucrul acesta pare straniu, și poate nu fără dreptate.",
+       "Ce ar fi fost, dacă tipicul s-ar fi alcătuit cu premisele de astăzi ale bisericilor de mir: fără îndoială s-ar fi cântat drept catavasii irmoasele canoanelor sărbătorilor în curs, și nu ale celor care urmează.",
+       "Ce rol au, dimpotrivă, în practica mănăstirească: după ce se cântă fiecare peasnă a canonului praznicului și se cercetează în amănunt cuprinsul lui, vine catavasia să așeze praznicul în desfășurare în întregul cadru calendaristic și să deschidă perspectiva către o altă mare sărbătoare care se apropie.",
+       "Ce arată că nici practica mănăstirilor n-a rămas unitară: prevederile vechiului Tipic al Mănăstirii Dionisiou de la Sfântul Munte, care la odovania Schimbării la Față și în Duminica de după praznic nu prevede cântarea catavasiilor Crucii, ci a irmoaselor praznicului, „Cetele lui Israil”."
+      ],
+      "extra": [
+       "Sursa: Ioannis Foundoulis, „Dialoguri liturgice”, volumele IV și V, întrebările 468, 469, 585, 586 și 587.",
+       "Lucrul care trebuie prins bine, fiindcă schimbă felul în care vei privi Utrenia tot restul vieții: canoanele nu sunt o slujbă de sine, ci stihiri ale celor nouă Ode biblice, așa cum stihirile de la „Doamne, strigat-am” sunt stihiri ale psalmilor. Cântarea deplină însemna Oda cântată stih cu stih, iar troparele puse la ultimele stihuri. Când Odele au ieșit din practică, canoanele au rămas atârnate în aer, fără scheletul pe care fuseseră gândite; de aici vine toată neorânduiala de astăzi. Reține teza lui: elementul biblic e coloana vertebrală a slujbei, iar troparul e înfrumusețarea.",
+       "Ține minte și propunerea lui, fiindcă e înțeleaptă și arată cum se îndreaptă o practică: nu cerând celor din parohii să cânte 120 de tropare, lucru cu neputință, nici lăsând fiecăruia libertatea de a tăia ce vrea, ci hotărând în Tipic una sau două ode cu stihologia lor, ca la tricântări. Aceasta ar fi deopotrivă mai aproape de practica veche și de ce se poate face astăzi. Iar avertismentul lui s-a împlinit: unde Tipicul cere ce nu se poate face, practica ajunge să cânte doar catavasiile.",
+       "Pentru examen reține cele două rosturi ale irmosului, fiindcă e întrebarea cea mai des pusă: ca formă, e troparul-model după care s-au făcut, cu același număr de versuri, silabe și accente, toate troparele pesnei, de unde și obiceiul de a i se scrie începutul la începutul pesnei; ca cuprins, e prescurtarea poetică a Odei biblice și face legătura între Odă și praznic. De aici urmează regula practică: se cântă numai irmosul celui întâi canon, de două ori, fiindcă legătura cu Oda s-a făcut deja prin el; irmoasele canoanelor următoare se scriu doar ca indicație de melodie. Excepțiile de știut: canoanele iambice ale Crăciunului, Bobotezei și Cincizecimii, și al Adormirii."
+      ],
+      "termeni": [
+       [
+        "Odele biblice",
+        "Cele nouă cântări de la sfârșitul Psaltirii, pe care canoanele le împodobesc."
+       ],
+       [
+        "canon",
+        "Grup de tropare, stihiri ale Odelor biblice; tip imnografic curat monahal."
+       ],
+       [
+        "pe doisprezece stihuri",
+        "Rânduiala deplină: irmosul de două ori, zece tropare, Slavă și Și acum, catavasia."
+       ],
+       [
+        "irmos",
+        "Troparul-model al pesnei și prescurtarea poetică a Odei biblice."
+       ],
+       [
+        "prosomie / automelă",
+        "Troparul făcut după asemănarea unui model, și modelul însuși."
+       ],
+       [
+        "catavasia",
+        "Troparul reluat de amândouă stranele la sfârșitul pesnei; „troparul covârșitor”."
+       ],
+       [
+        "perissos",
+        "„Troparul covârșitor” din tipicul asmatic; „Puternic” de la trisaghion e urma lui."
+       ],
+       [
+        "canoane iambice",
+        "Cele de al doilea canoane ale Crăciunului, Bobotezei și Cincizecimii, cu irmoase cântate."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce sunt canoanele și cum lucrează față de Odele biblice?",
+        "Sunt grupuri de tropare care au ca scop să împodobească cântarea celor nouă Ode biblice și să potrivească subiectele lor cu praznicul sau cu pomenirea sfântului prăznuit, lucrând exact ca stihirile psalmilor de la Vecernie și ai Laudelor de la Utrenie; ca și stihirile, sunt un tip imnografic curat monahal, cum se vede din desimea înțelesurilor și din felul de cântare. Troparele pesnelor se cântă deci ca stihiri ale Odelor potrivite, cu zece, opt, șase sau patru stihuri: după cum la „Doamne, strigat-am” se cântă psalmii cu toate stihurile, iar la ultimele se introduc stihirile, exact la fel se cântă cele nouă, adică opt, Ode, pe glasul celui întâi canon, iar la ultimele stihuri se introduc troparele canoanelor. Odele biblice se află la sfârșitul Psaltirii și în Ceaslovul Mare, la slujba Utreniei."
+       ],
+       [
+        "Care e rânduiala deplină a cântării canoanelor?",
+        "După cea mai exactă rânduială, troparele se cântă „pe doisprezece” stihuri: irmosul de două ori la începutul pesnei, înainte de începerea stihologiei, apoi zece tropare la ultimele zece stihuri ale Odei, două la „Slavă” și la „Și acum”, iar la sfârșit catavasia — în total cincisprezece tropare la stihologia fiecărei Ode. Tipicul hotărăște să se cânte de obicei trei canoane cu opt ode, adică exact 120 de tropare, așa cum e în rânduiala mănăstirilor."
+       ],
+       [
+        "De ce s-a prăbușit practica și ce propune Foundoulis?",
+        "Imnografii nu și-au putut închipui vreodată că imnele lor vor ajunge să se cânte fără de ode, cu atât mai mult să le ia locul, dar aceasta s-a întâmplat: elementul biblic a fost și teoretic este coloana vertebrală a slujbei, iar troparul o înfrumusețare trebuitoare, așa că atunci când a lipsit elementul biblic al Odelor și au rămas canoanele, a lipsit echilibrul și armonia dintre biblic și imnografic și s-a distrus chiar scheletul pe care era clădită slujba. Tipicul cere încă în teorie cântarea tuturor canoanelor, dar practic, după prăbușirea cadrului susținător, au urmat alterările de fiecare zi: canoanele se cântă sau se citesc în parte, ori se trec cu vederea; au rămas în miez numai canonul Paștelui, tricântările și canoanele Săptămânii Mari, iar la celelalte praznice se cântă doar catavasiile și peasna a noua. Citirea celorlalte scapă oarecum tipul liturgic, dar înțelesul și muzica atârnă unul de altul, așa că prin citire slujba se păgubește de temei, iar poporul e lipsit de frumusețea și de învățătura canoanelor marilor praznice. Foundoulis propune ca Tipicul să hotărască cântarea uneia sau a două ode de fiecare dată, cu stihologia lor, ca la tricântări: ar fi mai aproape deopotrivă de vechea practică și de realitatea de astăzi; altfel practica parohială va fi silită să restrângă totul la catavasii."
+       ],
+       [
+        "Care sunt cele două rosturi ale irmosului și când se cântă?",
+        "Întâi, ca formă, irmosul e troparul-model, un fel de automelă pentru troparele pesnei, care se pot numi prosomii: pe temeiul lui se fac, cu același număr de versuri, silabe și accente, troparele proprii ale pesnei, de aceea la începutul fiecărei pesne se scrie întotdeauna începutul irmosului, atât pentru a arăta modelul, cât și pentru a arăta melodia. Al doilea, ca cuprins, irmosul e un tropar care atârnă de Oda biblică, e însuflat din ea și e o prescurtare și prelucrare poetică a ei, lucrând ca element de legătură între poezia biblică și cea bisericească, mai ales la praznicele împărătești. De aici regula: el se introduce la începutul celui întâi canon al zilei și se repetă de două ori, fără stih al Odei, iar irmosul celui de al doilea sau al treilea canon nu se cântă, ci doar se însemnează ca indicație de melodie, fiindcă legătura cu Oda s-a făcut deja prin cel întâi irmos. Fac excepție irmoasele celui de al doilea canon al Crăciunului, al Bobotezei și al Cincizecimii, canoanele iambice, și al Adormirii. Canonul cel Mare și Acatistul și-au păstrat irmoasele fiindcă au fost mutate la Pavecerniță și cântate pe părți; canoanele paraclis se cântă fără irmoase ca paraclis, dar cu irmoase când slujesc drept cel întâi canon al Utreniei; iar când în zilele de rând nu se cântă catavasiile, după pesnele a treia, a șasea, a opta și a noua se cântă irmosul canonului din urmă."
+       ],
+       [
+        "Ce este catavasia și ce sistem leagă praznicele?",
+        "În practica mănăstirească, catavasia e ceea ce era „troparul covârșitor”, perissos, în tipicul asmatic: la cântarea antifoanelor, după „Slavă. Și acum”, troparul-refren se relua mai apăsat, poate de amândouă stranele împreună, ca încheiere a antifonului. Practica dăinuie astăzi la „Să se îndrepteze” cu psalmul 140 la Liturghia Darurilor, la „Hristos a înviat” cu psalmul 67, la troparele Vecerniei Crăciunului și ale ajunului Bobotezei, și în parte la „Sfinte Dumnezeule”, unde „Puternic” nu e altceva decât vechiul tropar covârșitor; iar unde ca tropar covârșitor se cântă un alt tropar, urmele sunt „Unule-Născut, Fiule” la antifonul al doilea și condacul la al treilea. Numele vine fie de la modul de cântare, corurile coborând în mijlocul bisericii, fie e echivalent cu „irmos”, după Sfântul Marcu Eugenicul, „pentru faptul că se pogoară spre el toate celelalte tropare”. Firescul era să se cânte irmosul canonului din urmă. Faptul că la Schimbarea la Față și la Înălțare se cântă catavasiile Crucii și ale Cincizecimii nu e greșeală de tipic: la Ierusalim catavasiile jucau un rol de legătură între sărbători, cele ale Cincizecimii legând Înălțarea și Cincizecimea, cele ale Crucii legând Schimbarea la Față și Înălțarea Crucii, cele ale Crăciunului legând Intrarea în Biserică și Crăciunul, perechi înrudite istoric și teologic, așezate la patruzeci de zile una de alta. Dar fiindcă astăzi în bisericile de mir se cântă aproape numai catavasiile, devine vădit că lăsăm la o parte praznicul în desfășurare și ne îndeletnicim cu pregătirea altuia; în mănăstiri, unde se cântă toate pesnele, catavasia își păstrează rolul de a așeza praznicul în cadrul calendaristic și de a deschide perspectiva spre cel care vine."
+       ]
+      ],
+      "test": [
+       [
+        "Canoanele sunt, de fapt:",
+        [
+         "o slujbă de sine stătătoare",
+         "stihiri ale celor nouă Ode biblice",
+         "tropare ale Laudelor"
+        ],
+        1
+       ],
+       [
+        "Rânduiala deplină cere cântarea troparelor:",
+        [
+         "pe patru stihuri",
+         "pe doisprezece stihuri, cu cincisprezece tropare la fiecare Odă",
+         "numai la peasna a noua"
+        ],
+        1
+       ],
+       [
+        "Coloana vertebrală a slujbei este, după Foundoulis:",
+        [
+         "canonul",
+         "elementul biblic",
+         "catavasia"
+        ],
+        1
+       ],
+       [
+        "Se cântă irmosul:",
+        [
+         "al tuturor canoanelor",
+         "numai al celui întâi canon, de două ori",
+         "numai al celui din urmă canon"
+        ],
+        1
+       ],
+       [
+        "„Puternic” de la „Sfinte Dumnezeule” este:",
+        [
+         "o adăugire târzie",
+         "vechiul „tropar covârșitor”",
+         "un refren al psalmului"
+        ],
+        1
+       ],
+       [
+        "Catavasiile Crucii se cântă la Schimbarea la Față pentru că:",
+        [
+         "e o greșeală de tipic",
+         "catavasiile leagă între ele perechi de praznice înrudite",
+         "irmoasele praznicului s-au pierdut"
+        ],
+        1
+       ]
+      ]
      }
     ]
    }
