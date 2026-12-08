@@ -6632,7 +6632,7 @@ window.PLATFORMA = {
     "Fișa model are trei rubrici: A. idei principale; B. un aspect care mi-a atras atenția; C. observații din seminar."
    ],
    "materie": {
-    "sursa": "Modulele 1–5, despre India, sunt alcătuite din rezumatul de test al lecturilor (Achimescu, „India. Religie și filosofie”; M. Itu; M. Handoca). Modulele 6–15, despre religia grecilor, sunt scrise direct din Pr. Nicolae Achimescu, „Religii ale lumii antice”, paginile anunțate pentru examen: 282–291, 294–309 și 318–334. Modulele 16–20 sunt scrise din „India. Religie și filosofie”, paginile 118–156 (lecturile temelor T8 și T9). Modulele 21–28 sunt scrise capitol cu capitol din aceeași carte, capitolul al II-lea, Vedismul și postvedismul, paginile 24–88. Modulele 29–41 sunt scrise din capitolul al III-lea, Hinduismul, de la un capăt la altul, paginile 89–254. Nu înlocuiesc cartea",
+    "sursa": "Modulele 1–5, despre India, sunt alcătuite din rezumatul de test al lecturilor (Achimescu, „India. Religie și filosofie”; M. Itu; M. Handoca). Modulele 6–15, despre religia grecilor, sunt scrise direct din Pr. Nicolae Achimescu, „Religii ale lumii antice”, paginile anunțate pentru examen: 282–291, 294–309 și 318–334. Modulele 16–20 sunt scrise din „India. Religie și filosofie”, paginile 118–156 (lecturile temelor T8 și T9). Modulele 21–28 sunt scrise capitol cu capitol din aceeași carte, capitolul al II-lea, Vedismul și postvedismul, paginile 24–88. Modulele 29–41 sunt scrise din capitolul al III-lea, Hinduismul, de la un capăt la altul, paginile 89–254. Modulul 42 e scris din capitolul al IV-lea, Jainismul, paginile 256–272, iar modulele 43–59 din capitolul al V-lea, Budismul, de la un capăt la altul, paginile 276–360. Cu modulul 59 cartea e acoperită în întregime. Nu înlocuiesc cartea",
     "capitole": [
      {
       "titlu": "1. Orientul și Occidentul",
@@ -15434,6 +15434,338 @@ window.PLATFORMA = {
          "oprită, ca în Apusul medieval",
          "îndreptățită, iar datoriile trebuie plătite",
          "lăsată călugărilor"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "58. Vajrayana, budismul tantric",
+      "intro": "A treia mare direcție budistă se numește „vehiculul de diamant”. Ea nu mai pune accentul nici pe mănăstire, ca hinayana, nici pe credința în bodhisattva, ca mahayana, ci pe legătura nemijlocită dintre maestru și ucenic: nicio doctrină nu poate fi dată dacă nu e rodul inițierii primite de la un maestru. Modulul dă această direcție, ritualurile ei și dezbaterea asupra cultului sexualității.",
+      "retine": "Vajrayana socotește că orice învățătură trebuie să treacă prin legătura nemijlocită de la maestru la ucenic: nicio doctrină nu poate fi transmisă dacă nu e rodul inițierii dată de un maestru, iar cartea însăși, tantra, nu poate fi citită cu folos decât dacă maestrul îl inițiază ritualic pe ucenic în înțelesurile ei. De aceea, în textele tantrice, lauda adusă tuturor buddhașilor și bodhisattvașilor se îmbogățește cu un al treilea destinatar, uneori cel mai însemnat, și anume guru.",
+      "ob": [
+       "să arăți când a apărut budismul tantric, de unde vine și cum se numește",
+       "să explici înțelesul cuvântului tantra și de ce s-a schimbat terminologia",
+       "să dai temeiul teoretic al școlilor tantrice și rolul meditației",
+       "să dai elementele rituale: mantra, bija, mudra, mandala",
+       "să înfățișezi dezbaterea asupra cultului sexualității, cu argumentul lui Govinda"
+      ],
+      "puncte": [
+       "Când a apărut budismul tantric: pe la mijlocul mileniului I după Hristos.",
+       "Ce desemnează: anumite sisteme de practici religioase, de cele mai multe ori cu caracter ezoteric. Adepții săi trebuiau să se supună unor ritualuri deosebite de inițiere.",
+       "Unde s-a dezvoltat la început: în hinduism, cel budist având multe asemănări cu felul de gândire hindus.",
+       "Cum se numește: Vajrayana, „vehiculul de diamant”, sau Mantrayana, „vehiculul formulelor sacre”.",
+       "Ce înseamnă noțiunea tantra: „urzeală a unei țesături”, cu înțelesurile derivate de „filiație”, adică doctrină, și de „carte”.",
+       "Ce face în acest din urmă înțeles: face concurență vechiului termen sutra, „fir”, desemnând o revelație mai înaltă decât cea transmisă prin mijlocirea obișnuită a sutrelor, fie acestea chiar ale budismului Mahayana.",
+       "De ce s-a schimbat terminologia: ca să arate noua transmitere, fiindcă însuși felul în care se face aceasta e deosebit de cele două etape de dinainte.",
+       "Cum erau cele dinainte: hinayana cerea apropierea de obștea monahală ca să se dobândească eliberarea; mahayana, prin credința în bodhisattvași, dăduse o nouă dimensiune religiozității laicatului.",
+       "Ce socotește Vajrayana: că orice învățătură trebuie să treacă prin legătura nemijlocită de la maestru la ucenic. Nicio doctrină nu poate fi transmisă dacă nu e rodul inițierii dată de un maestru, iar cartea însăși, tantra, nu poate fi citită cu folos decât dacă maestrul îl inițiază ritualic pe ucenic în înțelesurile ei.",
+       "Ce urmează din aceasta: lauda solemnă adusă de scrierile canonice tuturor buddhașilor și bodhisattvașilor se îmbogățește în textele tantrice cu un al treilea destinatar, uneori cel mai însemnat, și anume guru.",
+       "Până unde duce el vechiul precept, în legăturile cu ucenicii: până la urmările sale din urmă: învățătura lui Buddha e potrivită după puterile ființelor care o primesc.",
+       "Cât cântărește această întâlnire: întâlnirea dintre acești doi poli ai transmisiei e la fel de hotărâtoare cum era altădată întâlnirea credinciosului cu acel buddha sau bodhisattva care îl îndemna spre năzuința dobândirii luminării și eliberării.",
+       "Ce alcătuiește temeiul teoretic al școlilor tantrice budiste: filosofia mahayanistă.",
+       "Ce stă la mijlocul ei: între toate ființele și lucrurile din lume, care sunt laturi ale Absolutului, Sunyata, „vacuumul”, sau tathata, „adevărata ființă a lucrurilor”, domnește o identitate universală. După concepția vajrayanistă, omul trebuie să cunoască acest adevăr de temei, pentru ca apoi să poată dobândi eliberarea.",
+       "Ce trebuie să facă orice adept înainte de consacrare: să fie inițiat temeinic de către un maestru luminat în doctrina și ritualurile tantrice.",
+       "Ce rol au exercițiile de meditație pentru cel deja consacrat, care năzuiește după eliberare: unul hotărâtor.",
+       "Ce face prin meditație: cel inițiat își identifică propriul trup cu universul, recunoscând prin aceasta unitatea sa cu acesta.",
+       "Ce mai face: se identifică cu diferite ființe de sus, buddhași, bodhisattvași, ca să aibă parte de puterile lor supranaturale, pe care să le folosească apoi pentru dobândirea eliberării.",
+       "Ce scop au elementele rituale tantrice: în primul rând acela de a sprijini meditația. În ritualurile tantrice sunt înfățișate prin simboluri abstracte și grafice forțele universului, cu care cel inițiat își propune să se identifice.",
+       "Formulele sacre, dharani sau mantra, pe care inițiatul trebuie să le rostească: stau în parte din cuvinte sau nume, în parte din silabe ezoterice.",
+       "Ce sunt mantrele „monosilabice”, bija: acele silabe cu caracter ezoteric, care simbolizează diferite figuri ale panteonului vajrayanist sau însușiri ale acestora.",
+       "Ce însoțește rostirea formulelor sau a silabelor: deseori anumite mișcări ale mâinii, mudra, care au aceeași însemnătate simbolică precum silabele ezoterice.",
+       "Ce rol au cercurile sau diagramele magice, mandala: un rol deosebit în ritualurile tantrice, ca obiecte care îl ajută pe inițiat să se adune.",
+       "Cum sunt înfățișate: cu ajutorul unor boabe de orez pe pământ, pictate pe pânză, ori săpate pe piatră sau metal. Diferitele figuri ale panteonului sunt înfățișate în aceste diagrame antropomorfic sau simbolic, adică sub forma unor silabe sacre.",
+       "Ce s-a petrecut în câteva școli vajrayaniste: s-a pus accentul și pe alte ritualuri. Cei inițiați au început să se dedea la tot felul de acte cu putință, ca să dovedească faptul că se așază dincolo de tot ce înseamnă noțiunile relative și iluzorii despre bine și rău.",
+       "Ce a apărut treptat: sub înrâurirea șaktismului hinduist, a apărut înlăuntrul budismului tantric inclusiv un cult al sexualității.",
+       "Ce părere stă împotrivă: că, deși polaritatea principiilor masculin și feminin e recunoscută în Tantrele vajrayaniste și e o trăsătură însemnată a simbolismului acesteia, ea se ridică într-un plan la fel de depărtat de sfera simplei sexualități precum alăturarea matematică a semnelor pozitiv și negativ, valabilă deopotrivă în domeniul valorilor iraționale și în cel al conceptelor raționale sau concrete.",
+       "Ce spune L. A. Govinda: a afirma că budismul tibetan a încurajat într-adevăr incestul și desfrânarea e la fel de ridicol ca a-i acuza pe theravadini că au trecut cu vederea matricidul, paricidul și alte crime odioase asemenea.",
+       "Ce argument aduce: dacă cercetăm tradițiile încă vii ale Tantrelor în formele lor autentice, nevătămate, așa cum s-au păstrat până astăzi în mii de mănăstiri și sihăstrii din Tibet, unde idealurile curăției și ale lepădării de sine se bucură de cea mai înaltă prețuire, numai atunci ne putem da seama cât de neîntemeiate și lipsite de preț sunt teoriile curente, care încearcă să mute tantrismul în tărâmul senzualității.",
+       "Ce au făcut, de fapt, Tantrele: au readus pe pământ experiența religioasă din ținuturile abstracte ale intelectului speculativ și i-au dat viață; dar nu cu gândul de a o seculariza, ci de a o împlini, de a face din experiența religioasă o putere lucrătoare.",
+       "Ce știau autorii tantrici: că o cunoaștere întemeiată pe vedere e mai puternică decât forța instinctului și îndemnurile subconștientului, că „înțelepciunea”, prajna, e mai puternică decât orice energie feminină, sakti.",
+       "De ce: pentru că sakti e forța oarbă, creatoare de lume, maya, care duce tot mai adânc spre domeniul devenirii, al materiei și al diferențierii. Lucrarea ei poate fi doar polarizată sau întoarsă prin opusul ei, vederea dinlăuntru care preface puterea devenirii în putere a eliberării."
+      ],
+      "extra": [
+       "Sursa: Nicolae Achimescu, India. Religie și filosofie, capitolul V, secțiunea 9, Vajrayana, paginile 353–356.",
+       "Punctul cel mai însemnat al acestei secțiuni e mutarea autorității pe persoana maestrului: nicio învățătură nu are putere dacă nu vine prin inițierea unui guru, iar cartea însăși nu poate fi citită cu folos fără el. Observă unde a ajuns o religie care pornise cu „nu faceți din persoana mea o autoritate”: la a face din persoana maestrului singura cale de acces la adevăr. Bisericile cunosc și ele primejdia aceasta, și de aceea Ortodoxia leagă povățuirea duhovnicească de Taine și de credința obștii: duhovnicul nu dă harul din sine, ci îl slujește, și de aceea nu poate fi pus în locul lui Dumnezeu.",
+       "Apărarea pe care o aduce Govinda e cinstită și merită luată în seamă: e nedrept să judeci o tradiție întreagă după laturile ei cele mai scandaloase, așa cum ar fi nedrept să judeci monahismul nostru după căderile unora. Dar manualul însuși spune că cultul sexualității a apărut cu adevărat, sub înrâurirea șaktismului, și că unii inițiați făceau orice ca să arate că stau dincolo de bine și de rău. Aici e primejdia de temei a oricărei învățături care socotește binele și răul noțiuni relative: dacă ele sunt iluzorii, atunci nu mai există nimic care să oprească fapta, și tocmai lepădarea de ele devine dovada desăvârșirii.",
+       "Pentru examen reține cele patru elemente rituale cu numele lor, fiindcă se cer ca set: mantra sau dharani, formulele sacre; bija, mantrele monosilabice care simbolizează figuri ale panteonului; mudra, mișcările mâinii cu aceeași însemnătate simbolică; mandala, cercurile sau diagramele magice care ajută adunarea minții, făcute din boabe de orez, pictate pe pânză sau săpate pe piatră. Și reține cele trei trepte ale celor trei vehicule: hinayana cere mănăstirea, mahayana deschide calea laicilor prin credința în bodhisattvași, vajrayana cere maestrul."
+      ],
+      "termeni": [
+       [
+        "Vajrayana / Mantrayana",
+        "„Vehiculul de diamant” și „vehiculul formulelor sacre”."
+       ],
+       [
+        "tantra",
+        "„Urzeală a unei țesături”; doctrină și carte; față în față cu sutra, „fir”."
+       ],
+       [
+        "guru",
+        "Al treilea destinatar al laudei în textele tantrice, uneori cel mai însemnat."
+       ],
+       [
+        "mantra / dharani",
+        "Formulele sacre pe care inițiatul trebuie să le rostească."
+       ],
+       [
+        "bija",
+        "Mantrele „monosilabice”, silabe ezoterice simbolizând figuri ale panteonului."
+       ],
+       [
+        "mudra",
+        "Mișcările mâinii care însoțesc rostirea, cu aceeași însemnătate simbolică."
+       ],
+       [
+        "mandala",
+        "Cercurile sau diagramele magice care ajută adunarea inițiatului."
+       ],
+       [
+        "sakti",
+        "Forța oarbă, creatoare de lume, maya; mai slabă decât prajna."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Când a apărut budismul tantric și cum se numește?",
+        "Pe la mijlocul mileniului I după Hristos. Desemnează anumite sisteme de practici religioase, de cele mai multe ori cu caracter ezoteric, iar adepții săi trebuiau să se supună unor ritualuri deosebite de inițiere. Tantrismul s-a dezvoltat la început în hinduism, cel budist având multe asemănări cu felul de gândire hindus, și a primit denumirea de Vajrayana, „vehiculul de diamant”, sau Mantrayana, „vehiculul formulelor sacre”."
+       ],
+       [
+        "Ce înseamnă tantra și de ce s-a schimbat terminologia?",
+        "Noțiunea tantra, „urzeală a unei țesături”, are înțelesurile derivate de „filiație”, adică doctrină, și de „carte”; în acest din urmă înțeles face concurență vechiului termen sutra, „fir”, desemnând o revelație mai înaltă decât cea transmisă prin mijlocirea obișnuită a sutrelor, fie acestea chiar ale Mahayanei. Schimbarea s-a petrecut fiindcă însuși felul transmiterii e deosebit de cele două etape dinainte: hinayana cerea apropierea de obștea monahală pentru eliberare, mahayana dăduse prin credința în bodhisattvași o nouă dimensiune religiozității laicatului, iar Vajrayana socotește că orice învățătură trebuie să treacă prin legătura nemijlocită de la maestru la ucenic, nicio doctrină nu putând fi transmisă dacă nu e rodul inițierii dată de un maestru, iar cartea însăși nu putând fi citită cu folos decât dacă maestrul îl inițiază ritualic pe ucenic în înțelesurile ei. De aceea lauda adusă buddhașilor și bodhisattvașilor se îmbogățește cu un al treilea destinatar, uneori cel mai însemnat, guru, care duce vechiul precept până la capăt: învățătura lui Buddha e potrivită după puterile ființelor care o primesc."
+       ],
+       [
+        "Care e temeiul teoretic al școlilor tantrice și ce rol are meditația?",
+        "Temeiul teoretic e filosofia mahayanistă: între toate ființele și lucrurile din lume, care sunt laturi ale Absolutului, Sunyata, vacuumul, sau tathata, adevărata ființă a lucrurilor, domnește o identitate universală, iar omul trebuie să cunoască acest adevăr de temei ca să poată dobândi eliberarea. Orice adept, înainte de consacrare, trebuie să fie inițiat temeinic de un maestru luminat în doctrina și ritualurile tantrice, iar pentru cel deja consacrat exercițiile de meditație joacă un rol hotărâtor: prin meditație, cel inițiat își identifică propriul trup cu universul, recunoscând unitatea sa cu acesta, și se identifică cu diferite ființe de sus, buddhași și bodhisattvași, ca să aibă parte de puterile lor supranaturale, pe care să le folosească apoi pentru eliberare."
+       ],
+       [
+        "Care sunt elementele rituale ale tantrismului budist?",
+        "Elementele rituale au în primul rând scopul de a sprijini meditația, iar în ritualuri sunt înfățișate prin simboluri abstracte și grafice forțele universului cu care cel inițiat își propune să se identifice. Formulele sacre, dharani sau mantra, pe care inițiatul trebuie să le rostească, stau în parte din cuvinte sau nume, în parte din silabe ezoterice; acele silabe, mantrele „monosilabice”, bija, simbolizează diferite figuri ale panteonului vajrayanist sau însușiri ale acestora. Rostirea lor e însoțită deseori de anumite mișcări ale mâinii, mudra, cu aceeași însemnătate simbolică. Un rol deosebit îl joacă cercurile sau diagramele magice, mandala, ca obiecte care îl ajută pe inițiat să se adune: ele se fac din boabe de orez pe pământ, se pictează pe pânză ori se sapă pe piatră sau metal, iar figurile panteonului sunt înfățișate în ele antropomorfic sau simbolic, sub forma unor silabe sacre."
+       ],
+       [
+        "Cum stă dezbaterea asupra cultului sexualității?",
+        "În câteva școli vajrayaniste s-a pus accentul și pe alte ritualuri, iar cei inițiați au început să se dedea la tot felul de acte cu putință, ca să arate că se așază dincolo de tot ce înseamnă noțiunile relative și iluzorii despre bine și rău; treptat, sub înrâurirea șaktismului hinduist, a apărut înlăuntrul budismului tantric și un cult al sexualității. Stă însă împotrivă părerea că polaritatea principiilor masculin și feminin, deși recunoscută în Tantre și însemnată pentru simbolismul lor, se ridică într-un plan la fel de depărtat de sfera simplei sexualități precum alăturarea matematică a semnelor pozitiv și negativ. L. A. Govinda spune că a afirma că budismul tibetan a încurajat incestul și desfrânarea e la fel de ridicol ca a-i acuza pe theravadini că au trecut cu vederea matricidul și paricidul, și că, cercetând tradițiile încă vii ale Tantrelor în formele lor nevătămate, păstrate în mii de mănăstiri și sihăstrii din Tibet, unde curăția și lepădarea de sine sunt cel mai înalt prețuite, se vede cât de neîntemeiate sunt teoriile care mută tantrismul în tărâmul senzualității. Tantrele au readus pe pământ experiența religioasă din ținuturile abstracte ale intelectului speculativ, nu ca să o secularizeze, ci ca să facă din ea o putere lucrătoare, autorii tantrici știind că înțelepciunea, prajna, e mai puternică decât orice energie feminină, sakti, fiindcă sakti e forța oarbă, creatoare de lume, maya, care duce tot mai adânc în devenire și materie."
+       ]
+      ],
+      "test": [
+       [
+        "Vajrayana înseamnă:",
+        [
+         "vehiculul formulelor sacre",
+         "vehiculul de diamant",
+         "micul vehicul"
+        ],
+        1
+       ],
+       [
+        "Tantra înseamnă, la temelie:",
+        [
+         "fir",
+         "urzeală a unei țesături",
+         "diamant"
+        ],
+        1
+       ],
+       [
+        "În Vajrayana, orice învățătură trebuie să treacă prin:",
+        [
+         "obștea monahală",
+         "legătura nemijlocită de la maestru la ucenic",
+         "credința în bodhisattvași"
+        ],
+        1
+       ],
+       [
+        "Mantrele „monosilabice” se numesc:",
+        [
+         "mudra",
+         "bija",
+         "mandala"
+        ],
+        1
+       ],
+       [
+        "Mișcările mâinii care însoțesc rostirea formulelor se numesc:",
+        [
+         "mandala",
+         "mudra",
+         "dharani"
+        ],
+        1
+       ],
+       [
+        "Sakti este, după autorii tantrici:",
+        [
+         "mai puternică decât prajna",
+         "forța oarbă, creatoare de lume, mai slabă decât prajna",
+         "numele unui buddha"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "59. Situația de astăzi. Budismul transfrontalier și budismul în Occident",
+      "intro": "La sfârșit de mileniu, lumea budistă e foarte împărțită: nu are limbă sacră comună, nici autoritate religioasă generală, nici dogme limpede formulate. Modulul încheie capitolul cu starea de astăzi a budismului în Asia și cu drumul lui în Apus, inclusiv cu legenda lui Varlaam și Ioasaf, adică Buddha ajuns sfânt creștin.",
+      "retine": "Legenda despre Varlaam și Ioasaf nu e nimic altceva decât legenda lui Buddha, trecută într-o formă încreștinată spre Apus prin Persia, Siria și Bizanț. De fapt, Ioasaf, care e rostirea siriană a cuvântului bodhisattva, nu e altcineva decât un Buddha devenit sfânt creștin, pomenit în fiecare an atât în menologionul Bisericii Ortodoxe, cât și în Martyrologium Romanum.",
+      "ob": [
+       "să arăți cum e împărțită lumea budistă de astăzi și care sunt țările hinayaniste",
+       "să deosebești starea țărilor theravadine de cea a celor mahayaniste",
+       "să explici ce sunt „marea tradiție” și „mica tradiție” și de ce nu există „republici budiste”",
+       "să arăți cum a fost pregătită calea gândirii răsăritene în Apus",
+       "să dai legenda lui Varlaam și Ioasaf și câțiva dintre cei care au adus budismul în Apus"
+      ],
+      "puncte": [
+       "Cum e lumea budistă la sfârșit de mileniu: foarte împărțită. Nu are o limbă sacră comună, o autoritate religioasă generală sau dogme cu definiții limpede formulate, iar felurile de așezare a budismului se deosebesc mult de la o țară la alta.",
+       "Care e împărțirea cea mai vădită și cea mai cunoscută de marele public: aceea care pune Mahayana împotriva Hinayanei.",
+       "Cât de veche e: există de aproape două milenii și e mai de miez ca niciodată.",
+       "Care sunt țările hinayaniste: ele alcătuiesc un întreg relativ omogen în lumea de astăzi: Sri Lanka, adică Ceylon, Birmania, Thailanda, Laos și Cambodgia, alături de ținuturile chineze cu populație thai, sipsong-panna, și de câteva districte din Bangladesh.",
+       "Cum se recunosc popoarele hinayaniste sau theravadine: de multă vreme, drept o comunitate de credință întemeiată pe legături statornice în decursul istoriei. De aceea, hotărârile luate de una din obști privitoare la chestiunile religioase au avut deseori urmări cu caracter internațional.",
+       "Care e o trăsătură de căpătâi a tuturor acestor țări: rolul însemnat pe care îl joacă călugării în domeniul educației în general: până de curând, templul satului, wat, era stâlpul de temei în învățătura de început a populației laice, iar chiar astăzi sistemul modern de educație e departe de a-l fi înlocuit cu totul.",
+       "Cum arată, prin contrast, țările mahayaniste: un chip mult mai felurit, în care nu găsim adunate laolaltă trăsăturile care caracterizează Hinayana.",
+       "Cum stau lucrurile astăzi: cu excepția Bhutanului, nu există nicio țară în care budismul mahayanist să aibă vreo legătură formală cu statul și nici măcar o țară în care să fie cu adevărat majoritar în rândurile populației, statisticile fiind aproape cu neputință de făcut din pricina aparținerii unuia și aceluiași om la mai multe sisteme de credință.",
+       "Ce a mai încurcat starea de fapt: conflictele politice, care au împiedicat evoluția liberă a budismului în Mongolia, întâia țară budistă care a trecut sub un regim comunist, în China, Coreea de Nord, Tibet și Vietnam, fără a mai aduce în discuție vremea naționalismului japonez de dinainte de al doilea război mondial.",
+       "Ce se vede dacă ținem seama de felul în care primește poporul religiozitatea budistă, lăsând la o parte forma savantă din textele canonice: că în viața de toate zilele și la ceremonii budiștii aleargă, de fapt, după caz, la două „religii” deosebite, religia lor de temei, budismul theravadin de pildă, și religia populară.",
+       "Ce urmează din aceasta: ca să se țină seama de însușirile proprii ale unei anume țări, e mai drept să vorbim de „budismul thailandez”, „budismul singalez” și așa mai departe.",
+       "Cum sunt socotite acestea: după părerea unora, ar fi „forme corupte de budism”, întrucât sunt amestecate cu culte, rituri și obiceiuri străine budismului theravadin; alții le privesc ca pe niște „forme sincretice de budism”.",
+       "Cum se arată credințele populare: în diferite rituri, obiceiuri și ceremonii, uneori venite din hinduism, alteori apărute în cultele locale. Însă budismul și credințele populare se deosebesc totuși destul de bine între ele.",
+       "În ce stă „neînțelegerea”: în faptul că unii încearcă să hotărască ce e budismul numai pornind de la texte, fără a ține seama de aplicarea acestora, în vreme ce alții îl cercetează după practicile de astăzi, trecând cu vederea cuprinsul textelor canonice.",
+       "Cu ce corespund, în oarecare măsură, deosebirile dintre budismul theravadin și practicile populare: cu neînvoirile dintre ceea ce se cheamă „marea tradiție” și „mica tradiție”.",
+       "Ce înseamnă ele pe plan sociologic: marea tradiție desemnează cultura marii comunități, alcătuită din monahi, preoți, învățați, scriitori, predicatori, teologi, în vreme ce mica tradiție reprezintă credințele și practicile micii comunități, alcătuită din țărani, muncitori, analfabeți.",
+       "Cum se aplică: în Thailanda, ca și în Sri Lanka, marea tradiție e chiar budismul theravadin, iar mica tradiție e reprezentată de cultul zeilor și de celelalte rituri, credințe și ceremonii folclorice.",
+       "Cine cârmuiește țările theravadine, în care budismul a fost totdeauna „religie de stat” sau „religie oficială”: laici budiști, niciodată monahi.",
+       "Ce socotesc laicii: că rolul monahilor nu e acela de a ține dregătorii administrative sau legislative; viața politică, ca și justiția, nu se întemeiază pe nicio lege zisă budistă, iar de-a lungul istoriei călugării budiști nu au fost niciodată judecători ai societății laice.",
+       "Ce urmează: nu se impune laicilor absolut nicio lege cu caracter religios, și prin urmare nu există primejdia apariției unor „republici budiste”, în felul „republicilor islamice”.",
+       "Ce înseamnă, deci, „religie de stat” în înțelesul țărilor budiste: doar că statul are o anumită răspundere față de religia celor mai mulți, care e totodată și religia istorică legată de obiceiul acestei țări.",
+       "Ce doresc budiștii, mai cu seamă: ca statul să întrețină siturile arheologice, care sunt locuri însemnate din istoria religiei lor; de asemenea, ca statul să le recunoască și să le sprijine așezămintele religioase, dându-le, pe de o parte, un ajutor material, iar pe de alta, un sprijin legislativ. Conducătorul statului într-o țară budistă e, cu titlu oficial, ocrotitorul budismului.",
+       "Cine a pregătit calea spre gândirea răsăriteană în Apus: diferiți filosofi apuseni, care s-au lepădat de credința creștină, încă de mult timp.",
+       "Cu ce a început, practic: cu antropocentrismul lui Descartes și panteismul lui Spinoza, a cărui ontologie se întemeiază pe concepția despre o substanță universală, Deus sive natura.",
+       "Unde se găsește aceeași învățătură: în monismul hinduist, potrivit căruia ar exista doar o singură realitate, o materie duhovnicească veșnică, așa cum o întâlnim în monismul vedantin din opera lui Șankara, cam 780 – cam 820, în care spiritul și materia se amestecă până la absolut, degenerând fie într-un pancosmism, fie într-un panteism, ce se presupun unul pe altul.",
+       "Până unde a înrâurit acest fel de gândire: a înrâurit filosofia, în multe privințe, până în zilele noastre.",
+       "La cine se simte în Apus: în gândirea lui Schopenhauer, Goethe, R. Wagner, Edward Arnold sau Hermann Hesse, care au arătat o deosebită deschidere spre gândirea răsăriteană.",
+       "Când a început în America: filosofia răsăriteană și-a făcut simțită prezența încă de prin anii 1800, când transcendentaliștii din „Noua Anglie”, între care Ralph Waldo Emerson, înfățișau propria lor versiune a panteismului.",
+       "Cum s-a strecurat budismul în țările creștine: mai întâi sub forma unei legende sacre.",
+       "Care e această legendă: legenda despre Varlaam și Ioasaf nu e nimic altceva decât legenda lui Buddha, trecută într-o formă încreștinată spre Apus prin Persia, Siria și Bizanț.",
+       "Cine e Ioasaf: rostirea siriană a cuvântului bodhisattva; nu e altcineva decât un Buddha devenit sfânt creștin, pomenit în fiecare an atât în menologionul Bisericii Ortodoxe, cât și în Martyrologium Romanum.",
+       "Cine a fost întâiul reprezentant de seamă al budismului în Apus: filosoful Schopenhauer, care s-a identificat cu budismul până acolo încât totdeauna scria având în față o statuie tibetană a lui Buddha.",
+       "Pe cine a înrâurit: sub înrâurirea sa, R. Wagner s-a simțit și el atras de idealurile și filosofia budistă; așa se face că găsim multe motive cu caracter budist în Tristan și Isolda, ca și în Parsifal. Tot la fel, Anatole France a fost un mare admirator al lui Buddha.",
+       "Cine a lucrat la cunoașterea științifică: soții englezi Thomas W. și Caroline Rhys Davids care, ca însemnați cercetători și întemeietori ai Pali Text Society, au contribuit foarte mult la cunoașterea budismului theravadin; apoi medicul berlinez Paul Dahlke, judecătorul münchenez Georg Grimm, bacteriologul din Hamburg Hans Much, tălmăcitorul genial Karl Eugen Neumann, autorul danez al unor romane budiste, Karl Gjellerup.",
+       "Ce au făcut multe personalități de cultură prinse de budism: s-au îndreptat spre Răsărit, unde s-au așezat fie ca monahi în diferite mănăstiri budiste din Sri Lanka sau Nepal, cum ar fi aceea sub conducerea lui Nyanatiloka, adică A. Gueth, sau H. le Saux, fie lucrând în diverse universități budiste din Japonia, cum ar fi cazul profesorilor catolici germani H. Dumoulin sau Hugo M. Enomiya-Lassalle.",
+       "Ce s-a zidit în Statele Unite: în multe locuri au fost zidite temple budiste.",
+       "Ce societăți au fost întemeiate: Mahabodhi-Society, care, având centrul în Calcutta, își punea în gând nu doar întărirea budismului în India, ci și răspândirea lui în țările apusene; apoi Buddhist Society în Anglia, societatea Les amis du Bouddhisme în Franța, întemeiată de americanca Constant Lounsbery, care scotea și o revistă proprie, La pensée bouddhique, iar în Statele Unite societatea Fellowship following Buddha.",
+       "Ce așezăminte au apărut: la Londra o mănăstire budistă, iar în Berlin-Fronhau un centru pentru lucrarea unor tehnici de meditație budistă, acestea luând și mai mare întindere, fiind peste tot de față.",
+       "Ce obști s-au organizat în Anglia și Germania: obști budiste, cum ar fi aceea oblăduită de fiica renumitului budolog german G. Grimm, Maya Keller-Grimm, numită „Altbuddhistische Gemeinde”, care scoate și revista Yana. Au apărut și obști budiste mahayaniste, cum ar fi Arya Maitreya Mandala, care își pune în gând să-l propovăduiască pe Buddha sălășluit în fiecare om.",
+       "Ce s-a petrecut după cucerirea Tibetului de către China în 1950: începând mai ales din 1959, mulți budiști tibetani au plecat în țările apusene, între care și membrii ierarhiei lamaiste, desfășurând acolo lucrări serioase de răspândire a învățăturii budiste."
+      ],
+      "extra": [
+       "Sursa: Nicolae Achimescu, India. Religie și filosofie, capitolul V, secțiunile 10 și 11, Situația actuală. Budismul transfrontalier, și Budismul în Occident, paginile 356–360. Cu acest modul se încheie cartea.",
+       "Varlaam și Ioasaf e cel mai uluitor amănunt din toată cartea și se cere știut exact, fiindcă la examen se cere des: Ioasaf e rostirea siriană a cuvântului bodhisattva, iar legenda lui Buddha, trecută prin Persia, Siria și Bizanț, a ajuns viață de sfânt pomenită în calendarul nostru și în Martyrologium Romanum. Nu e un motiv de sminteală, ci o lecție despre cum lucrează cultura: Biserica a primit o povestire frumoasă despre un fiu de rege care lasă palatul pentru nevoință, a curățit-o de ce era străin credinței și a păstrat ce era de folos. Dar arată și de ce trebuie cercetate izvoarele: nu tot ce a intrat într-un sinaxar e istorie.",
+       "Observația despre „republicile budiste” merită cântărită, fiindcă e o deosebire reală și onestă: în țările theravadine budismul e religie de stat, dar cârmuirea e a laicilor, călugării nu au fost niciodată judecători, iar nicio lege religioasă nu se impune laicilor. Comparația o face Achimescu însuși cu republicile islamice. Pentru teologia politică ortodoxă lucrul e de folos: Biserica nu cârmuiește, dar nici nu tace; statul are răspundere față de religia istorică a poporului, așa cum cer și budiștii pentru siturile și așezămintele lor, și cum se vede și la noi în raportul dintre Biserică și stat.",
+       "Reține și tiparul prin care budismul a intrat în Apus, fiindcă e tiparul oricărei religii de import: întâi un drum pregătit de dinainte, prin filosofii apuseni care se lepădaseră de credința creștină, de la antropocentrismul lui Descartes și panteismul lui Spinoza; apoi literatura și muzica, Schopenhauer cu statuia pe masă, Wagner în Tristan și Parsifal, Hesse; apoi cercetarea științifică, soții Rhys Davids și Pali Text Society; apoi așezămintele, societăți, temple, centre de meditație; și la urmă emigrația tibetană de după 1959. Nu doctrina a convertit, ci golul lăsat de credința părăsită, pe care l-a umplut altceva."
+      ],
+      "termeni": [
+       [
+        "wat",
+        "Templul satului; până de curând, stâlpul învățăturii de început în țările theravadine."
+       ],
+       [
+        "sipsong-panna",
+        "Ținuturile chineze cu populație thai, de credință hinayanistă."
+       ],
+       [
+        "marea tradiție / mica tradiție",
+        "Cultura monahilor și învățaților, față de credințele țăranilor și muncitorilor."
+       ],
+       [
+        "Varlaam și Ioasaf",
+        "Legenda lui Buddha încreștinată; Ioasaf e rostirea siriană a lui bodhisattva."
+       ],
+       [
+        "Pali Text Society",
+        "Întemeiată de soții Thomas W. și Caroline Rhys Davids."
+       ],
+       [
+        "Arya Maitreya Mandala",
+        "Obște mahayanistă apuseană; propovăduiește pe Buddha sălășluit în fiecare om."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Cum e împărțită lumea budistă de astăzi?",
+        "Foarte împărțită: nu are o limbă sacră comună, o autoritate religioasă generală sau dogme cu definiții limpede formulate, iar felurile de așezare a budismului se deosebesc mult de la o țară la alta. Împărțirea cea mai vădită și cea mai cunoscută de marele public e cea care pune Mahayana împotriva Hinayanei, veche de aproape două milenii și mai de miez ca niciodată. Țările hinayaniste alcătuiesc un întreg relativ omogen: Sri Lanka, Birmania, Thailanda, Laos și Cambodgia, alături de ținuturile chineze cu populație thai, sipsong-panna, și de câteva districte din Bangladesh. Popoarele theravadine se recunosc de multă vreme drept o comunitate de credință întemeiată pe legături statornice, așa că hotărârile unei obști au avut deseori urmări internaționale, iar o trăsătură de căpătâi a tuturor acestor țări e rolul însemnat al călugărilor în educație: până de curând templul satului, wat, era stâlpul învățăturii de început a laicilor, iar nici astăzi sistemul modern nu l-a înlocuit cu totul."
+       ],
+       [
+        "Cum stau țările mahayaniste?",
+        "Ele arată, prin contrast, un chip mult mai felurit, în care nu găsim adunate laolaltă trăsăturile Hinayanei. Astăzi, cu excepția Bhutanului, nu există nicio țară în care budismul mahayanist să aibă vreo legătură formală cu statul și nici măcar o țară în care să fie cu adevărat majoritar în rândurile populației, statisticile fiind aproape cu neputință de făcut din pricina aparținerii unuia și aceluiași om la mai multe sisteme de credință. Starea s-a încurcat și din pricina conflictelor politice, care au împiedicat evoluția liberă a budismului în Mongolia, întâia țară budistă trecută sub un regim comunist, în China, Coreea de Nord, Tibet și Vietnam, fără a mai vorbi de vremea naționalismului japonez de dinainte de al doilea război mondial."
+       ],
+       [
+        "Ce sunt „marea tradiție” și „mica tradiție”?",
+        "Dacă ținem seama de felul în care primește poporul religiozitatea budistă, lăsând la o parte forma savantă din textele canonice, se vede că budiștii aleargă, după caz, la două religii deosebite: religia lor de temei, budismul theravadin, și religia populară; de aceea e mai drept să vorbim de budismul thailandez, singalez și așa mai departe, pe care unii le socotesc forme corupte, iar alții forme sincretice de budism. Neînțelegerea stă în faptul că unii hotărăsc ce e budismul numai din texte, fără a ține seama de aplicarea lor, iar alții îl cercetează după practicile de astăzi, trecând cu vederea textele canonice. Deosebirile corespund, în oarecare măsură, neînvoirilor dintre marea tradiție, care pe plan sociologic desemnează cultura marii comunități, alcătuită din monahi, preoți, învățați, scriitori, predicatori, teologi, și mica tradiție, care reprezintă credințele micii comunități, alcătuită din țărani, muncitori, analfabeți: în Thailanda și în Sri Lanka marea tradiție e chiar budismul theravadin, iar mica tradiție cultul zeilor și riturile folclorice."
+       ],
+       [
+        "De ce nu există „republici budiste”?",
+        "Toate țările theravadine, în care budismul a fost totdeauna religie de stat sau religie oficială, sunt cârmuite de laici budiști, niciodată de monahi. Laicii socotesc că rolul monahilor nu e acela de a ține dregătorii administrative sau legislative; viața politică, ca și justiția, nu se întemeiază pe nicio lege zisă budistă, iar de-a lungul istoriei călugării budiști nu au fost niciodată judecători ai societății laice, așa că nu se impune laicilor absolut nicio lege cu caracter religios, și prin urmare nu există primejdia apariției unor republici budiste, în felul republicilor islamice. În înțelesul țărilor budiste, religie de stat înseamnă doar că statul are o anumită răspundere față de religia celor mai mulți, care e totodată religia istorică legată de obiceiul țării: budiștii doresc mai cu seamă ca statul să întrețină siturile arheologice și să le recunoască și sprijine așezămintele, cu ajutor material și legislativ, iar conducătorul statului e, cu titlu oficial, ocrotitorul budismului."
+       ],
+       [
+        "Cum a fost pregătită calea gândirii răsăritene în Apus?",
+        "De diferiți filosofi apuseni care s-au lepădat de credința creștină, începând practic cu antropocentrismul lui Descartes și panteismul lui Spinoza, a cărui ontologie se întemeiază pe concepția despre o substanță universală, Deus sive natura. Aceeași învățătură se găsește în monismul hinduist, după care ar exista doar o singură realitate, o materie duhovnicească veșnică, așa cum e în monismul vedantin al lui Șankara, în care spiritul și materia se amestecă până la absolut, degenerând fie într-un pancosmism, fie într-un panteism. Acest fel de gândire a înrâurit filosofia până în zilele noastre, și se simte în gândirea lui Schopenhauer, Goethe, R. Wagner, Edward Arnold sau Hermann Hesse, care au arătat o deosebită deschidere spre gândirea răsăriteană; în America, filosofia răsăriteană și-a făcut simțită prezența încă de prin anii 1800, când transcendentaliștii din Noua Anglie, între care Ralph Waldo Emerson, înfățișau propria lor versiune a panteismului."
+       ],
+       [
+        "Care e legenda lui Varlaam și Ioasaf și cine a adus budismul în Apus?",
+        "Budismul s-a strecurat în țările creștine mai întâi sub forma unei legende sacre: legenda despre Varlaam și Ioasaf nu e nimic altceva decât legenda lui Buddha, trecută într-o formă încreștinată spre Apus prin Persia, Siria și Bizanț, iar Ioasaf, care e rostirea siriană a cuvântului bodhisattva, nu e altcineva decât un Buddha devenit sfânt creștin, pomenit în fiecare an atât în menologionul Bisericii Ortodoxe, cât și în Martyrologium Romanum. Întâiul reprezentant de seamă al budismului în Apus a fost Schopenhauer, care s-a identificat cu budismul până acolo încât scria totdeauna având în față o statuie tibetană a lui Buddha; sub înrâurirea lui, R. Wagner s-a simțit atras de idealurile budiste, de unde multe motive budiste în Tristan și Isolda și în Parsifal, iar Anatole France a fost un mare admirator al lui Buddha. La cunoașterea științifică au lucrat soții Thomas W. și Caroline Rhys Davids, întemeietorii Pali Text Society, apoi Paul Dahlke, Georg Grimm, Hans Much, Karl Eugen Neumann și Karl Gjellerup. Au apărut temple în Statele Unite, societăți ca Mahabodhi-Society, Buddhist Society, Les amis du Bouddhisme și Fellowship following Buddha, o mănăstire budistă la Londra, un centru de meditație în Berlin-Fronhau, obști ca Altbuddhistische Gemeinde și Arya Maitreya Mandala; iar după cucerirea Tibetului de către China în 1950, mai ales din 1959, mulți budiști tibetani, între care membri ai ierarhiei lamaiste, au plecat în Apus și au lucrat acolo la răspândirea învățăturii budiste."
+       ]
+      ],
+      "test": [
+       [
+        "Lumea budistă de astăzi are:",
+        [
+         "o limbă sacră comună și o autoritate generală",
+         "nici limbă sacră comună, nici autoritate religioasă generală, nici dogme limpede formulate",
+         "un singur canon primit de toți"
+        ],
+        1
+       ],
+       [
+        "Templul satului, stâlpul învățăturii de început, se numește:",
+        [
+         "wat",
+         "vihara",
+         "arama"
+        ],
+        1
+       ],
+       [
+        "„Marea tradiție” desemnează:",
+        [
+         "credințele țăranilor și muncitorilor",
+         "cultura monahilor, preoților, învățaților și teologilor",
+         "canonul pali"
+        ],
+        1
+       ],
+       [
+        "În țările theravadine, cârmuirea e ținută de:",
+        [
+         "monahi",
+         "laici budiști, niciodată monahi",
+         "ierarhia lamaistă"
+        ],
+        1
+       ],
+       [
+        "Ioasaf, din legenda lui Varlaam și Ioasaf, este:",
+        [
+         "un sfânt sirian",
+         "rostirea siriană a cuvântului bodhisattva, adică Buddha devenit sfânt creștin",
+         "un ucenic al lui Buddha"
+        ],
+        1
+       ],
+       [
+        "Întâiul reprezentant de seamă al budismului în Apus a fost:",
+        [
+         "Wagner",
+         "Schopenhauer",
+         "Emerson"
         ],
         1
        ]
