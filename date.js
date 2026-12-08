@@ -21786,6 +21786,177 @@ window.PLATFORMA = {
         1
        ]
       ]
+     },
+     {
+      "titlu": "38. Sistemul pericopelor Apostolului și Evangheliei",
+      "intro": "Cum au rânduit Părinții citirile din Noul Testament, de ce se repetă aceleași pericope în zilele de rând, de ce Duminicile lui Luca se mută în decembrie, de ce Duminicile Postului Mare aveau altădată alte evanghelii, și de ce la Liturghia Crăciunului se citește închinarea magilor, nu istoria Nașterii.",
+      "retine": "Părinții care au rânduit șirul citirilor au încercat să împartă pericopele în așa fel încât în decursul unui ciclu anual să se citească întreg Noul Testament în timpul slujbelor, afară de Apocalipsă. Cuvântul lui Dumnezeu cuprins în el trebuie neapărat să fie auzit în întregime la adunările bisericești și să fie obiectul erminiei și al învățăturii date poporului lui Dumnezeu.",
+      "ob": [
+       "să arăți care e temeiul sistemului pericopelor și scopul lui",
+       "să explici de ce se repetă pericopele în zilele de rând",
+       "să arăți cum se mută Duminicile lui Luca în perioada de dinaintea Crăciunului",
+       "să arăți ce pericope aveau altădată Duminicile Postului Mare",
+       "să explici de ce la Liturghia Crăciunului se citește Matei 2, 1–12"
+      ],
+      "puncte": [
+       "Pe ce se întemeiază sistemul pericopelor de citit la Liturghie: pe anul liturgic. Părinții care au rânduit șirul citirilor au încercat să împartă pericopele astfel încât în decursul unui ciclu anual să se citească întreg Noul Testament în timpul slujbelor, afară de Apocalipsă.",
+       "Cum s-a făcut aceasta: prin sistemul citirii continue a Sfintei Scripturi, care începe din Duminica Paștelui cu Evanghelia după Ioan și cu Faptele Apostolilor și se continuă de-a lungul anului cu ceilalți evangheliști, Matei, Luca și Marcu, cu Epistolele lui Pavel și cu Epistolele Sobornicești.",
+       "Care e scopul, și acesta e lucrul de ținut minte: citirea întregului Nou Testament; cuvântul lui Dumnezeu cuprins în el trebuie neapărat să fie auzit în întregime la adunările bisericești și să fie obiectul erminiei și al învățăturii date poporului lui Dumnezeu de către dascălii Bisericii.",
+       "Care e cele patru perioade, după mărturia Tipicului Sfintei Sofia din Constantinopol, codicii Timiou Stavrou 40 și Patmos 266, din secolul al X-lea: „de la Paște până la 50, adică la Cincizecime, Evanghelia după Ioan; de la 50 până la anul nou, adică 23 septembrie, cea după Matei; de la anul nou până la Post, cea a lui Luca; de la începutul postului până la Florii, cea după Marcu”.",
+       "Ce presupune însă împărțirea materialului în tot atâtea pericope câte zile are anul: comunități monastice sau de enorie care vin la biserică în fiecare zi, ca să ia parte la taina Euharistiei și să audă lecturile legate de ea. În mănăstiri se întâmplă acest lucru.",
+       "Ce se petrece în bisericile de mir: creștinii vin numai duminicile și la marile sărbători, așa că nu au prilejul să audă citirea sau tâlcuirea întregului Nou Testament, ci numai a unei mici părți, cele 52 de pericope ale Duminicilor și încă puține — nici măcar o optime din întregul text sfânt.",
+       "Ce a făcut, din aceeași pricină, Biserica Romano-Catolică, care avea un sistem asemenea, așezat și el pe baza anuală: după Conciliul II Vatican a făcut un sistem nou, pe un ciclu de trei ani, cu temeiul numai în Duminici și sărbători.",
+       "Cum judecă Foundoulis însemnătatea pericopelor din zilele de rând: chiar dacă pentru enorii au o valoare practică-pastorală mărginită, nu trebuie să încetăm să ne interesăm de ele; tema e de foarte mare interes teoretic, istoric și de temei.",
+       "Din ce nu vine repetarea acelorași pericope: nu din sistemul citirii continue, în care nu se repetă pericopele, ba chiar se citesc toate pericopele paralele. O istorisire sau o învățătură păstrată de cei trei sinoptici sau și de Ioan se citește după cele trei sau patru variante ale sale, când vine rândul ei.",
+       "Unde se vede asta cel mai limpede: în Săptămâna Mare, în ajunul Crăciunului și al Bobotezei, și la Utreniile și Liturghiile praznicelor împărătești, când se citesc pericope paralele de la mai mulți evangheliști, despre aceleași evenimente prăznuite.",
+       "Din ce vine, deci, repetarea: din sistemul citirii unor pericope care urmează șirul anului calendaristic, de la 1 septembrie până la 31 august. Pentru sărbătorile acestui ciclu, împărătești, ale Maicii Domnului și ale sfinților, s-au ales lecturi potrivite, pe cât a fost cu putință.",
+       "Care a fost un criteriu de alegere: identitatea sfântului — apostol, proroc, mucenic, ierarh, cuvios — așa că pentru sfinți din aceeași categorie se repetă, de obicei, aceleași pericope.",
+       "Ce hotar pune Tipicul: el mărginește citirea pericopelor deosebite ale sfinților numai la sfinții „prăznuiți”, adică la cei la care se prevede la Utrenie cântarea doxologiei mari.",
+       "Cât de mișcător e acest hotar: foarte ușor mișcător. Un sfânt dintre cei „ne-prăznuiți” devine lesne „prăznuit”; în Minee se pune adesea prevederea „iar dacă sfântul este prăznuit” sau „de vei voi, fă doxologie mare”, iar o sărbătoare a numelui, o icoană sau o raclă cu moaște preschimbă slujba unui sfânt în zi de praznic.",
+       "Ce practică a mai înmulțit cazurile: în bisericile de mir se găsește mai lesne, poate și din economie de timp, să se cânte Laudele, la nevoie din stihirile de seară, și doxologia mare, și de acolo să se treacă la Liturghie, omițând ectenia cererilor, stihoavna Utreniei, rugăciunile începătoare și celelalte; astfel se înmulțesc citirile pericopelor sfinților și, prin urmare, și repetarea lor.",
+       "Ce a făcut Foundoulis ca să arate răspândirea practicii: o mică cercetare statistică pe Tipicul în putere, luând o perioadă de 100 de zile din anul 1983, după „Calendarul-Tipic” al Bisericii Greciei din acel an.",
+       "Cât de ermetice sunt perioadele celor patru evangheliști: titlurile din Evangheliar, „Dumnezeiasca și Sfânta Evanghelie după Ioan”, „după Matei”, întărite de icoanele evangheliștilor și de subtitluri, dau impresia unor împărțiri ermetice; inserarea pericopelor de la alți evangheliști trebuie socotită mai degrabă o excepție — dar excepții există din destul.",
+       "Care e perioada cea mai lipsită de asperități: cea a lui Ioan, de la Duminica Paștelui până la Cincizecime; codicele Sinai 754 spune: „Trebuie știut că se citește toată evanghelia după Ioan în toate cele șapte săptămâni, numărate de la marea Duminică a Paștelui, fără trei zile anumite.”",
+       "Care sunt cele trei zile: marțea Săptămânii Luminate, Duminica Mironosițelor și joia Înălțării.",
+       "De ce la Înălțare: pricina e vădită, fiindcă în Evanghelia după Ioan nu se face pomenire de ea; s-a găsit mai potrivită istorisirea lui Luca, 24, 36–52, în legătură cu pericopa din Fapte, 1, 1–12, cu care alcătuia perechea lecturilor Liturghiei praznicului.",
+       "De ce la marțea Luminată e mai greu de lămurit: acolo se citește pericopa lui Luca despre arătarea Domnului către cei doi care mergeau la Emaus, 24, 12–35, adică a cincea Evanghelie eotinală; dar faptul că e o Evanghelie a învierii nu îndreptățește singur citirea ei, de vreme ce în Săptămâna Luminată nu se citesc pericope ale învierii, ci urmarea Evangheliei după Ioan; iar arătarea s-a întâmplat chiar în ziua învierii, nu marți.",
+       "Ce criteriu nu a stat la alegerea Duminicilor lui Luca: praznicul Nașterii Domnului, înaintea căruia cad destul de multe dintre ele. La vremea când s-a înghețat sistemul pericopelor nu se formase încă perioada de dinaintea Crăciunului, de patruzeci de zile, prin imitarea Postului Mare, cu post, cu tropare ale înainte-prăznuirii și cu desele pomeniri ale prorocilor.",
+       "Ce cadru liturgic a avut Crăciunul la început, ca și Teofania și Înălțarea Cinstitei Cruci: numai două Duminici, una a înainte-prăznuirii și una de după-prăznuire, adică Duminicile de astăzi „de dinaintea Nașterii lui Hristos” și „de după Nașterea lui Hristos”.",
+       "Ce e bine de reținut despre cele patru pericope de praznic: cele două ale acestor Duminici, împreună cu cele două ale zilei de praznic, a Utreniei și a Liturghiei, sunt luate toate patru din Evanghelia după Matei — 1, 1–25; 1, 18–25; 2, 1–20 și 2, 13–23 — și desfășoară tema istorică a Nașterii, de la genealogia lui Hristos până la întoarcerea sfintei familii în Nazaret; alcătuiesc deci o grupă compactă de lecturi prăznicare, pusă în anul liturgic, care întrerupe șirul lecturilor Duminicilor lui Luca.",
+       "Ce temă avea în secolul al X-lea Duminica de dinaintea Nașterii: „pomenirea sfinților strămoșilor noștri Avraam, Isaac și Iacov”.",
+       "Cum s-a fasonat rânduiala mai nouă: a rămas șirul lui Luca, dar prin mutare pericopa Duminicii a unsprezecea vine să o înlocuiască pe cea „de rând”; pericopa a unsprezecea a lui Luca e paralelă cu Matei 8, 5–13, dar nu amintește numele strămoșilor.",
+       "Ce s-a mai încorporat mai târziu: Duminica de dinaintea Duminicii Strămoșilor, în care se citește, iarăși prin mutare, evanghelia a zecea a lui Luca, despre vindecarea femeii gârbove, pentru pricina că ea e numită de Domnul „fiică a lui Avraam”, Luca 13, 16.",
+       "Ce se face când decembrie are cinci Duminici: în Duminica cea întâi a lunii se citește, iarăși prin mutare, evanghelia a patrusprezecea a lui Luca, 18, 35–43, vindecarea orbului din Ierihon, vădit pentru îndoita numire de „Fiu al lui David” făcută Domnului de către orb.",
+       "Ce s-a câștigat prin sistemul mutării: fără să se clintească perioada lui Luca, toate Duminicile din decembrie sunt potrivite perioadei de dinaintea Nașterii, de vreme ce pericopele lor se referă, fie și în treacăt, la numele strămoșilor lui Hristos, la David, Avraam și la ceilalți patriarhi, cărora e închinată luna decembrie.",
+       "Cum judecă Foundoulis soluția: poate că e foarte puțin acest lucru, dar practica Bisericii a preferat-o, în loc să facă schimbări mai adânci în sistemul dinainte, punând pericope ale înainte-prăznuirii mai potrivite din ceilalți evangheliști.",
+       "Ce pericope aveau la început Duminicile Postului Mare: nu pe cele de astăzi, după cum mărturisesc vechile Evangheliare și imnografia veche a acestor Duminici.",
+       "Care și-a păstrat pericopa veche: numai Duminica cea întâi, Ioan 1, 44–52, care nu se referă la praznicul restabilirii cultului sfintelor icoane, ci la pomenirea prorocilor Moise, Aaron și Samuel — vezi „despre Care au scris Moise în Lege și prorocii”, versetul 45; la proroci se referă și Apostolul, Evrei 11, 24–26 și 32–40, și prochimenul, și aliluiarul, și destul de vechile tropare ale acestei Duminici.",
+       "Ce evanghelii aveau celelalte: din Luca, și anume pildele fiului risipitor, a vameșului și fariseului, a bunului samarinean și a bogatului și a săracului Lazăr, după cum se vede din imnografia acestor Duminici și a săptămânilor care le urmează.",
+       "Ce nu se știe cu exactitate: unde, când și de ce s-au făcut aceste schimbări, fiindcă problema nu s-a cercetat îndeajuns; oricum, ele presupun o reorganizare generală a sistemului pericopelor în perioadele lui Luca și Marcu, de vreme ce pericopele de mai sus sunt deja cuprinse între cele ale Duminicilor din șirul lui Luca.",
+       "Ce se știe totuși: în secolul al X-lea, după cum se vede din Tipicul Sfintei Sofia din acea vreme, în Duminicile Postului Mare se citeau la Biserica Mare pericopele de astăzi din Apostol și din Evanghelie.",
+       "Ce pricină se poate bănui: schimbările s-au făcut poate ca să se potrivească mai bine lecturile cu temele Postului Mare și ca să se lege cele două Duminici de pe urmă cu Patima și cu Paștile, cum s-a întâmplat și în perioada de dinaintea Nașterii.",
+       "Cine poate schimba pericopele: nu autorul și nici preoții, ci numai o comisie bisericească interortodoxă competentă, în chip oficial, după ce problema a fost mai întâi cercetată; reîmpărțirea pericopelor e socotită temă deschisă și sub cercetare, fiind înscrisă, foarte pe drept, între temele Sfântului și Marelui Sinod.",
+       "De ce la Liturghia Crăciunului se citește închinarea magilor, Matei 2, 1–12, și nu istoria Nașterii, Luca 2, 1–18: fiindcă împărțirea pericopelor s-a făcut în vederea unei comunități, vădit monahale, care merge la biserică în fiecare zi și aude tot șirul lecturilor, nu numai pe cele din Duminici.",
+       "Cum au fost așezate liturgic Crăciunul și Boboteaza: după modelul Paștelui, cu „săptămâna mare” a lor de înainte-prăznuire, cu Ceasuri împărătești în ajun și cu Vecernie-priveghere împreună cu Liturghia Sfântului Vasile cel Mare, prin imitarea slujbelor din Sâmbăta Mare.",
+       "Ce urmează din asta: în lecturile acestor slujbe se epuizează toate pericopele evangheliștilor care istorisesc evenimentul prăznuit, așa că cu Liturghia zilei de praznic se încheie oarecum prăznuirea principală, iar prin pericopa evanghelică „de trecere” se face o deschidere către cele de după prăznuire.",
+       "Unde se vede același lucru: la Paști, unde cu Evanghelia Liturghiei începe citirea Evangheliei după Ioan cu minunatul ei prolog; iar la Crăciun se citește pericopa din Matei, care nu mai istorisește cele întâmplate la Naștere, ci ce s-a petrecut destul de mult timp după aceea, adică închinarea magilor.",
+       "Ce socotește Foundoulis despre propunerea de a se citi amândouă pericopele: o laudă, ca semn al unui om care se gândește și problematizează nu numai la săvârșirea dreaptă a slujbelor, ci și la cele care mai trebuie făcute în ele."
+      ],
+      "extra": [
+       "Sursa: Ioannis Foundoulis, „Dialoguri liturgice”, volumele IV și V, întrebările 421, 423, 427 și 448.",
+       "Schema celor patru perioade, din Tipicul Sfintei Sofia, e cea mai utilă din tot modulul și merită știută pe de rost: Ioan de la Paști la Cincizecime, Matei de la Cincizecime la 23 septembrie, Luca de acolo până la Post, Marcu de la începutul Postului până la Florii. Cu ea în minte se vede îndată și ce e excepție: cele trei zile în care perioada lui Ioan e întreruptă — marțea Luminată, Duminica Mironosițelor și Înălțarea — și grupa compactă de patru pericope din Matei care rupe în decembrie șirul lui Luca.",
+       "Deosebirea dintre cele două sisteme care merg în paralel e cheia întrebării de ce se repetă pericopele: sistemul citirii continue nu repetă nimic, ba chiar citește toate variantele paralele ale aceleiași istorisiri; repetarea vine din celălalt sistem, cel al anului calendaristic de la 1 septembrie, unde pericopa se alege după categoria sfântului, așa că toți ierarhii primesc aceeași pericopă. Iar observația lui Foundoulis despre hotarul „mișcător” al sfinților prăznuiți e un bun exemplu de felul în care practica, nu cartea, hotărăște: o raclă cu moaște sau o sărbătoare a numelui face dintr-un sfânt ne-prăznuit un sfânt prăznuit.",
+       "Partea despre Duminicile lui Luca mutate în decembrie e o lecție despre felul în care Biserica a lucrat: nu a răsturnat sistemul vechi ca să pună pericope noi de înainte-prăznuire, ci a mutat pericopele care aminteau, chiar și în treacăt, de Avraam sau de David — femeia gârbovă „fiică a lui Avraam”, orbul din Ierihon care Îl numește „Fiu al lui David”. Foundoulis recunoaște cinstit că e „foarte puțin acest lucru”, dar arată prețuirea pe care Biserica o pune pe neclintirea rânduielii.",
+       "Observația că Duminica întâi a Postului păstrează singură pericopa veche, care nu e despre icoane ci despre proroci, e dintre cele care schimbă felul în care citești slujba: Apostolul, prochimenul, aliluiarul și troparele vechi ale zilei vorbesc toate despre proroci, iar tema icoanelor s-a adăugat peste un strat mai vechi. Iar celelalte Duminici ale Postului aveau pildele din Luca — fiul risipitor, vameșul și fariseul, bunul samarinean, bogatul și Lazăr — care se mai văd în imnografia săptămânilor următoare."
+      ],
+      "termeni": [
+       [
+        "Evangheliar (Eclogă)",
+        "Cartea cu pericopele evanghelice rânduite pe perioade."
+       ],
+       [
+        "citire continuă",
+        "Sistemul care parcurge Noul Testament de la Paști de-a lungul anului."
+       ],
+       [
+        "ciclul calendaristic",
+        "Șirul de la 1 septembrie la 31 august, cu pericopele sfinților."
+       ],
+       [
+        "sfânt „prăznuit”",
+        "Cel la care se prevede la Utrenie doxologia mare; hotar ușor mișcător."
+       ],
+       [
+        "evanghelie eotinală",
+        "Una din cele unsprezece Evanghelii ale învierii de la Utrenia duminicală."
+       ],
+       [
+        "mutare (a pericopei)",
+        "Felul în care pericopele lui Luca se potrivesc lunii decembrie."
+       ],
+       [
+        "pericopă de trecere",
+        "Cea care, la praznic, deschide spre perioada de după-prăznuire."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Pe ce se întemeiază sistemul pericopelor și care e scopul lui?",
+        "Pe anul liturgic: Părinții care au rânduit șirul citirilor au încercat să împartă pericopele astfel încât în decursul unui ciclu anual să se citească întreg Noul Testament în timpul slujbelor, afară de Apocalipsă. Lucrul s-a făcut prin sistemul citirii continue a Scripturii, care începe din Duminica Paștelui cu Ioan și cu Faptele Apostolilor și se continuă cu Matei, Luca și Marcu, cu Epistolele pauline și cu cele sobornicești; Tipicul Sfintei Sofia, codicii Timiou Stavrou 40 și Patmos 266 din secolul al X-lea, dă cele patru perioade: Ioan de la Paște la Cincizecime, Matei de la Cincizecime la 23 septembrie, Luca de acolo până la Post, Marcu de la începutul Postului până la Florii. Scopul e ca întreg cuvântul lui Dumnezeu să fie auzit la adunările bisericești și să fie obiectul erminiei și al învățăturii date poporului de dascălii Bisericii. Dar împărțirea în atâtea pericope câte zile are anul presupune comunități care vin la biserică în fiecare zi, ceea ce se întâmplă în mănăstiri; în bisericile de mir creștinii vin numai duminicile și la mari sărbători, deci aud cele 52 de pericope ale Duminicilor și încă puține, nici măcar o optime din textul sfânt. Din aceeași pricină Biserica Romano-Catolică a trecut, după Conciliul II Vatican, la un sistem pe trei ani, cu temeiul numai în Duminici și sărbători."
+       ],
+       [
+        "De ce se repetă aceleași pericope în zilele de rând?",
+        "Nu din sistemul citirii continue, în care nu se repetă nimic, ba chiar se citesc toate pericopele paralele: o istorisire păstrată de cei trei sinoptici sau și de Ioan se citește în toate variantele ei când îi vine rândul, lucru vădit în Săptămâna Mare, în ajunul Crăciunului și al Bobotezei și la praznicele împărătești. Repetarea vine din celălalt sistem, al pericopelor care urmează anul calendaristic, de la 1 septembrie la 31 august: pentru sărbătorile acestui ciclu s-au ales lecturi potrivite, iar un criteriu a fost identitatea sfântului — apostol, proroc, mucenic, ierarh, cuvios — așa că pentru sfinți din aceeași categorie se repetă de obicei aceleași pericope. Tipicul pune un hotar, mărginind pericopele proprii la sfinții „prăznuiți”, la care se cântă doxologia mare, dar hotarul e foarte ușor mișcător: Mineele pun „iar dacă sfântul este prăznuit” sau „de vei voi, fă doxologie mare”, iar o sărbătoare a numelui, o icoană sau o raclă cu moaște face dintr-un sfânt ne-prăznuit unul prăznuit. În bisericile de mir se mai adaugă obiceiul de a se cânta Laudele și doxologia mare și de a se trece de acolo la Liturghie, omițând restul Utreniei, ceea ce înmulțește citirile pericopelor sfinților."
+       ],
+       [
+        "Cum se mută Duminicile lui Luca în perioada de dinaintea Crăciunului?",
+        "Pericopele Duminicilor lui Luca nu au fost alese având drept criteriu Crăciunul: când s-a înghețat sistemul, perioada de patruzeci de zile dinaintea praznicului, făcută prin imitarea Postului Mare, nu se formase încă. Crăciunul, ca și Teofania și Înălțarea Crucii, a avut la început numai două Duminici, una înainte și una după praznic, iar cele patru pericope de praznic — ale celor două Duminici și cele două ale zilei, a Utreniei și a Liturghiei — sunt toate din Matei, 1, 1–25; 1, 18–25; 2, 1–20 și 2, 13–23, desfășurând tema istorică a Nașterii de la genealogie până la întoarcerea în Nazaret: o grupă compactă care întrerupe șirul lui Luca. Tema Duminicii de dinaintea Nașterii era, în secolul al X-lea, pomenirea strămoșilor Avraam, Isaac și Iacov; rânduiala mai nouă a păstrat șirul lui Luca, dar prin mutare pericopa a unsprezecea ia locul celei „de rând”. Mai târziu s-a încorporat și Duminica de dinaintea Strămoșilor, cu evanghelia a zecea a lui Luca, despre femeia gârbovă, numită de Domnul „fiică a lui Avraam”; iar când decembrie are cinci Duminici, în cea întâi se citește evanghelia a patrusprezecea, vindecarea orbului din Ierihon, pentru îndoita numire de „Fiu al lui David”. Astfel, fără să se clintească perioada lui Luca, toate Duminicile din decembrie sunt potrivite temei strămoșilor — puțin lucru, recunoaște Foundoulis, dar practica Bisericii a preferat-o în loc de schimbări mai adânci."
+       ],
+       [
+        "Ce pericope aveau la început Duminicile Postului Mare?",
+        "Nu pe cele de astăzi, după cum mărturisesc vechile Evangheliare și imnografia veche. Numai Duminica cea întâi și-a păstrat pericopa veche, Ioan 1, 44–52, care nu se referă la restabilirea cultului sfintelor icoane, ci la pomenirea prorocilor Moise, Aaron și Samuel — „despre Care au scris Moise în Lege și prorocii”, versetul 45; la proroci se referă și Apostolul, Evrei 11, 24–26 și 32–40, și prochimenul, și aliluiarul, și troparele destul de vechi ale zilei. Celelalte Duminici, a doua, a treia, a patra și a cincea, aveau evanghelii din Luca: pildele fiului risipitor, a vameșului și fariseului, a bunului samarinean și a bogatului și a săracului Lazăr, cum se vede din imnografia Duminicilor și a săptămânilor care le urmează. Unde, când și de ce s-au făcut schimbările nu se știe cu exactitate, fiindcă problema nu s-a cercetat îndeajuns, dar ele presupun o reorganizare generală a sistemului în perioadele lui Luca și Marcu; se știe însă că în secolul al X-lea, după Tipicul Sfintei Sofia, la Biserica Mare se citeau deja în Duminicile Postului pericopele de astăzi. Pricina se poate bănui: potrivirea lecturilor cu temele Postului și legarea celor două Duminici de pe urmă cu Patima și cu Paștile."
+       ],
+       [
+        "De ce la Liturghia Crăciunului se citește închinarea magilor și nu istoria Nașterii?",
+        "Pentru că împărțirea pericopelor s-a făcut în vederea unei comunități, vădit monahale, care merge la biserică în fiecare zi și aude tot șirul lecturilor, nu numai pe cele din Duminici. Crăciunul și Boboteaza au fost așezate liturgic după modelul Paștelui, cu „săptămâna mare” a lor de înainte-prăznuire, cu Ceasuri împărătești în ajun și cu Vecernie-priveghere unită cu Liturghia Sfântului Vasile, prin imitarea Sâmbetei Mari; în lecturile acestor slujbe se epuizează toate pericopele evangheliștilor care istorisesc evenimentul prăznuit. Așa că cu Liturghia zilei de praznic se încheie oarecum prăznuirea principală, iar prin pericopa „de trecere” se face o deschidere către cele de după prăznuire: la Paști, cu Evanghelia Liturghiei începe citirea lui Ioan cu prologul lui, iar la Crăciun se citește pericopa din Matei care istorisește nu Nașterea, ci ce s-a petrecut destul de mult timp după aceea, închinarea magilor. Foundoulis adaugă cinstit că schimbarea citirilor nu poate fi făcută nici de el, nici de preoți, ci numai în chip oficial de o comisie interortodoxă competentă, reîmpărțirea pericopelor fiind temă deschisă, înscrisă între temele Sfântului și Marelui Sinod."
+       ]
+      ],
+      "test": [
+       [
+        "Scopul sistemului pericopelor a fost:",
+        [
+         "să se citească pericopele cele mai frumoase",
+         "să se citească întreg Noul Testament într-un ciclu anual, afară de Apocalipsă",
+         "să se citească numai Evangheliile"
+        ],
+        1
+       ],
+       [
+        "Perioada lui Marcu, după Tipicul Sfintei Sofia, ține:",
+        [
+         "de la Paște la Cincizecime",
+         "de la începutul Postului până la Florii",
+         "de la 23 septembrie până la Post"
+        ],
+        1
+       ],
+       [
+        "Repetarea pericopelor în zilele de rând vine din:",
+        [
+         "sistemul citirii continue",
+         "ciclul calendaristic, unde pericopa se alege după categoria sfântului",
+         "greșelile copiștilor"
+        ],
+        1
+       ],
+       [
+        "Duminica întâi a Postului păstrează pericopa veche, care e despre:",
+        [
+         "sfintele icoane",
+         "pomenirea prorocilor Moise, Aaron și Samuel",
+         "fiul risipitor"
+        ],
+        1
+       ],
+       [
+        "La Liturghia Crăciunului se citește din Matei închinarea magilor pentru că:",
+        [
+         "e mai frumoasă",
+         "e pericopa „de trecere” care deschide spre după-prăznuire, celelalte fiind epuizate la slujbele dinainte",
+         "Luca nu era în uz"
+        ],
+        1
+       ],
+       [
+        "Reîmpărțirea pericopelor poate fi făcută de:",
+        [
+         "fiecare preot, după nevoie",
+         "o comisie bisericească interortodoxă competentă, în chip oficial",
+         "episcopul locului"
+        ],
+        1
+       ]
+      ]
      }
     ]
    }
