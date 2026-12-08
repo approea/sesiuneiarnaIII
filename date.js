@@ -21441,6 +21441,186 @@ window.PLATFORMA = {
         1
        ]
       ]
+     },
+     {
+      "titlu": "36. Săptămâna Mare, Paștile și chinonicul",
+      "intro": "Întrebări de tipic din zilele cele mai încărcate ale anului: de ce pericopa Vinerii Mari pare să se contrazică, ce apolis se face în Duminica Floriilor și la Paști, când se scoate icoana Mirelui, de ce Vecernia Sâmbetei Mari nu are prochimen, și dacă chinonicul Paștelui se încheie cu „Aliluia”.",
+      "retine": "Cântarea lui „Aliluia” pregătește sau subliniază cele patru momente principale ale sfintei adunări euharistice a Bisericii: vohodul, ca refren al antifonului de intrare; citirea Evangheliei, ca aliluar; vohodul cu Cinstitele Daruri, ca refren al heruvicului; și Dumnezeiasca împărtășanie, ca refren al chinonicului și al lui „Să se umple”. Iar sfințirea Darurilor e pregătită prin imnul doxologic îngeresc paralel cu „Aliluia”, adică „Sfânt, Sfânt, Sfânt, Domnul Savaot”.",
+      "ob": [
+       "să lămurești potrivnicia aparentă din pericopa Vinerii Mari",
+       "să arăți care e apolisul Duminicii Floriilor și de ce",
+       "să arăți când se face ieșirea cu icoana Mirelui",
+       "să explici de ce Vecernia Sâmbetei Mari nu are prochimen",
+       "să arăți ce e chinonicul și dacă cel al Paștelui se încheie cu „Aliluia”"
+      ],
+      "puncte": [
+       "Cum se pune problema la pericopa de la Vecernia Vinerii Mari: în ea se spune că unul dintre tâlhari Îl hulea pe Hristos, iar celălalt îl certa pe cel care hulea și zicea „Pomenește-mă, Doamne”; puțin mai departe scrie însă: „În același chip Îl ocărau și tâlharii cei împreună-răstigniți cu El”.",
+       "Care e dezlegarea: lunga pericopă e intitulată ca făcând parte din Evanghelia după Matei, însă, după cum se arată în trimiterile scrise de obicei la începutul sau pe marginea pericopelor, are două inserții, una din Luca și una din Ioan.",
+       "Cum anume: deși textul lui Matei curge normal, capitolul 26 versetele 1–61, între versetele 38 și 39 sunt puse patru versete din Luca 23, 39–42, iar între versetele 54 și 55 șapte versete din Ioan 19, 31–37.",
+       "Pentru ce: vădit pentru a se întregi lipsurile din relatarea lui Matei, în cazul întâi pocăința unuia dintre tâlhari, iar în al doilea împungerea coastei lui Hristos.",
+       "Ce mărturie veche avem: Tipicul Sfintei Sofia din Constantinopol, din codicii Patmos 466 și Taphou Stavrou 40, din secolul al X-lea, descrie amănunțit această împletire, arătând de unde se începe, până unde se citește, și unde se întoarce lectura la Matei.",
+       "Unde avem un caz asemenea: la Evanghelia de la Vecernia Joii Mari, unde relatarea principală e din Matei 26, 1 – 27, 2, cu două pericope care o întregesc, una din Ioan 13, 3–17, spălarea picioarelor, și una din Luca 22, 43–45, arătarea îngerului în Ghetsimani.",
+       "Care e apolisul Duminicii Floriilor: el se face, după cum scrie în toate Molitfelnicele și Liturghierele, prin „caracterizarea specială” a acestui praznic împărătesc: „Cel ce pe mânz de asin a primit a ședea pentru mântuirea noastră, Hristos, adevăratul Dumnezeul nostru.”",
+       "De ce nu se adaugă „și Care a înviat din morți”: în această Duminică nu se cântă cântări ale învierii și nici nu se zice la Utrenie „Învierea lui Hristos văzând”. Același lucru se întâmplă și în Duminica Cincizecimii și la celelalte mari praznice împărătești când cad duminica: apolisul lor e neamestecat, după cum neamestecată e și slujba lor.",
+       "Când se unește apolisul praznicului cu cel al învierii: Tipicul în putere vorbește despre unirea lor, de pildă „Cel ce s-a născut în peșteră și în iesle s-a culcat pentru mântuirea noastră și Care a înviat din morți”, numai pentru Duminicile de după-prăznuire și odovaniile praznicelor împărătești, dacă se întâmplă să cadă duminica, când se pun și cele întâi cântări ale învierii la Vecernie, la Utrenie și la Liturghie.",
+       "De ce nu se aplică la Florii: fiindcă e vădit vorba despre o zi principală de praznic împărătesc, în care nu se cântă nimic din cele ale învierii; Foundoulis însuși spune că a auzit această unire neinspirată a apolisului Floriilor cu cel al învierii.",
+       "De unde vin, în general, cuvintele caracteristice ale apolisurilor praznicelor împărătești: fie dintr-o mică prelucrare a refrenului celui de al treilea antifon al praznicului, adică al imnului de intrare, fie din repetarea acelui refren așa cum e; așa se întâmplă la Teofanie, Întâmpinare, Duminica Floriilor, Înălțare, Schimbarea la Față și la Duminici.",
+       "Care au o structură deosebită: cuvintele caracteristice ale apolisurilor din Joia Mare, de la slujba Sfintelor Patimi și din Vinerea Mare, care nu au antifoane și imn de intrare, precum și de la Crăciun, Cincizecime și de la Vecernia plecării genunchilor.",
+       "De unde vin cuvintele „Venind Domnul” de la primele trei zile ale Săptămânii Mari: sunt înrâurite de cea întâi stihiră, foarte cunoscută, de la Laudele Lunii Mari.",
+       "Ce alte înrâuriri din imnografie se văd: elemente care vin cel mai degrabă din tradiția liturgică a Italiei de jos, dar care nu s-au impus, cum ar fi „Cel ce S-a înălțat de voie pe cruce” pentru Înălțarea Cinstitei Cruci, înrâurit de începutul condacului praznicului, și „Cel ce moartea o ai călcat și pe Toma l-ai încredințat” pentru Duminica lui Toma, înrâurit de slava stihirilor de la Vecernie „Ușile fiind încuiate”; situații mișcătoare, dar înnoitoare și nemărturisite în manuscrise.",
+       "Când se făcea, după practica mai veche, ieșirea cu icoana Mirelui: la stihoavna Vecerniei Duminicii Floriilor, și mai exact în timpul cântării celui întâi tropar, „De la stâlpările de finic și de la acele ramuri”.",
+       "Cum se făcea: atunci se da la o parte icoana praznicului de pe proschinitar și se așeza pe el icoana Mirelui, fără prea mare pompă, după cum se obișnuiește astăzi.",
+       "De ce e și mai dreaptă liturgic: de vreme ce de la stihoavna Vecerniei, mai exact de la vohod, se face trecerea de la tema praznicului Floriilor la tema sărbătorească a Lunii Mari și, mai general, a Săptămânii Mari.",
+       "Cine se exprimă în favoarea acestei practici: iconomul Georgios Rigas, epitrop arhieresc al Skiathosului, în cartea sa „Probleme de tipic”, Atena 1954, care o îndreptățește îndelung, trimițând la paralelele și la înțelesul troparului cântat atunci.",
+       "Ce socotește el despre celelalte două obiceiuri: că nu s-a impus nici vechiul obicei după care înlocuirea icoanei se făcea în timpul troparului „Primește Iudea pe împăratul”, adică al șaptelea tropar al pesnei a noua a Triodului, alcătuit de Sfântul Andrei Criteanul, cântat la Pavecerniță; și socotește nefericită legătura dintre ieșirea cu icoana și troparul „Iată Mirele vine”, de la începutul Utreniei.",
+       "De ce are dreptate: pentru că un lucru e subiectul troparului, adică mirele din pilda celor zece fecioare, Matei 25, 1–13 și Luca 12, 35–38, și altceva înfățișează icoana adusă spre închinare, adică pe „Cel tras” spre pătimire.",
+       "Ce prevăd cărțile pentru Vecernia Sâmbetei Mari: după „Lumină lină” nu se zice prochimen, ci „îndată citirile”; Tipicul Sfântului Sava e mai amănunțit: „Lumină lină. Prochimen nu zicem, ci îndată «Înțelepciune» și citețul începe citirile.”",
+       "Cât de neobișnuit e cazul: s-ar putea numi unicat. La Vecernii, după „Lumină lină”, se cântă întotdeauna fie prochimenele zilei, fie prochimenele mari, fie „Aliluia”, fie prochimenele deosebite ale zilelor de rând din Postul Mare; fac excepție numai Vecernia Sâmbetei Mari și Vecerniile Crăciunului și Bobotezei.",
+       "De ce, în fond, nu e decât un singur caz: pentru că slujba acestor două praznice urmează modelul Vecerniei Sâmbetei Mari, după care e întocmită și de care e înrâurită; deci avem un singur caz unicat, cel al Sâmbetei Mari, și copiile lui.",
+       "Ce se vede însă din Tipice: o stare nestatornică, de trecere. Tipicul lui Constantin, când Crăciunul cade duminica, prevede în ediția a doua „Lumină lină. Prochimen: Domnul a împărățit. Apoi citirile”, iar în situația asemănătoare a Bobotezei hotărăște doar „apoi se citesc lecturile”; în ediția întâi face exact pe dos.",
+       "Ce arată aceasta: că a existat o problemă de tipic, căreia alcătuitorul Tipicului a încercat să dea o dezlegare de moment, fără a izbuti; iar după Tipicul lui Biolakis practica se orientase deja hotărâtor spre omiterea prochimenului la toate cele trei praznice.",
+       "Ce temei dă Tipicul mănăstirii Dionisiou pentru Sâmbăta Mare: „iar prochimen nu zicem, deoarece prochimenul se cântă după citirea Apostolului”.",
+       "Ce e chinonicul, în principiu: un psalm care se cântă antifonic în întregime, cu un refren-ipacoi după fiecare stih, adică „Aliluia”.",
+       "Cum se alegea psalmul: fie unul care îndeamnă la Dumnezeiasca împărtășanie, cum e psalmul 33, „Bine voi cuvânta pe Domnul în toată vremea”, fie unul legat de tema sărbătorească a zilei, cum e psalmul doxologic 148, „Lăudați pe Domnul din ceruri”, pentru Duminici.",
+       "Ce a rămas din acest fel de cântare: citirea psalmului 33, ca unul care acoperea practici liturgice asemenea, adică împărțirea anafurei, păstrată mai ales la Liturghia Darurilor, și a pâinii sfințite la litie, în timpul Vecerniilor mari ale privegherilor.",
+       "De ce s-a schimbat: din două pricini. Întâi, pentru că nu s-a putut găsi întotdeauna un psalm întreg în care cuprinsul tuturor stihurilor să se armonizeze cu tema euharistică sau de praznic căutată. Al doilea, și mai însemnat, deoarece mulțimea de oameni din bisericile de mir nu putea să cunoască pe dinafară și să cânte împreună întreg psalmul, lucru care pentru acea epocă veche era de neapărată trebuință.",
+       "Ce soluție s-a impus: să nu se cânte în întregime psalmul chinonic, ci să se aleagă stihul cel mai potrivit, așa-numitul „chinonic”, iar în timp ce acesta se repetă, citețul să cânte stihurile întregului psalm sau stihuri alese din el, până se va acoperi vremea trebuitoare pentru împărtășirea clerului și a poporului.",
+       "Ce s-a asigurat prin acest sistem: și participarea poporului la cântare, și vechea cerință a cântării întregului psalm, dându-se totodată accentul potrivit stihului ales.",
+       "Ce s-a petrecut într-o fază mai târzie: stihul chinonic a rămas singur și se cânta fără stihologie, rar și melismatic, potrivit preferințelor muzicale ale epocii, și numai în timpul împărtășirii clerului, în parte și din pricina că poporul nu venea de obicei să se împărtășească.",
+       "Ce deosebire e față de prochimene: evoluția e paralelă, dar cu câteva deosebiri de temei: prochimenele și-au păstrat și cel întâi stih al psalmului lor, chinonicele nu; chinonicele au întotdeauna ca refren pe „Aliluia”, prochimenele numai în chip excepțional.",
+       "Care e, deci, canonul: chinonicul e un stih din psalm cu refrenul „Aliluia”.",
+       "Care sunt excepțiile de la alegerea din Psaltire: două chinonice sunt luate din Noul Testament, unul de praznic, al Teofaniei, din Epistola către Tit, „Arătatu-s-a harul lui Dumnezeu cel mântuitor tuturor oamenilor”, și unul euharistic, al Înjumătățirii Cincizecimii, din Ioan 6, 56, „Cel ce mănâncă Trupul Meu și bea Sângele Meu întru Mine rămâne și Eu întru el; zis-a Domnul”.",
+       "Care sunt mai îndepărtate de canon: alte două chinonice, care sunt alcătuiri imnografice: al Joii Mari, „Cinei Tale celei de taină”, și al Paștelui, „Trupul lui Hristos primiți, și din izvorul cel fără de moarte gustați”.",
+       "Ce e deosebit la cel al Joii Mari: e un tropar deplin, iar folosirea lui drept chinonic e o situație cu totul excepțională, de vreme ce același tropar se folosește și în loc de heruvic, și în loc de „Am văzut lumina”, și în loc de „Să se umple”; el nu se încheie cu „Aliluia”.",
+       "Ce e, dimpotrivă, cel al Paștelui: limpede un imn chinonic, scurt și cuprinzător, probabil foarte vechi, și are formă de refren; fără îndoială s-a scris pentru această folosire anume, adică pentru a fi chinonic.",
+       "Ce argument aduc cei care spun că el nu are „Aliluia”: că folosirea refrenului se îndreptățește numai la stihurile din psalmi. Lucrul nu e exact.",
+       "De ce: cu „Aliluia” se sfârșesc nu numai cele două chinonice noutestamentare, ci și alte imne și refrene, cum ar fi „Mântuiește-ne pe noi, Fiul lui Dumnezeu”, icoasele pare ale acatistului și toate icoasele condacului pentru morți „Cu sfinții odihnește”; iar foarte revelatoare e situația stihului biblic „Câți în Hristos v-ați botezat”, Galateni 3, 27, care se pecetluiește la sfârșit cu „Aliluia”.",
+       "Care e temeiul cel mai adânc: folosirea lui „Aliluia” ca refren al chinonicului e cerută de folosirea generală a acestei cântări îngerești doxologice în cele patru momente ale Dumnezeieștii Liturghii, „jertfa laudei” Bisericii.",
+       "Care sunt cele patru momente: vohodul, ca refren al antifonului de intrare și al stihului de intrare; citirea textului evanghelic, ca aliluar; vohodul cu Cinstitele Daruri, ca refren al heruvicului sau al imnelor care sunt variante ale lui; și Dumnezeiasca împărtășanie, ca refren al chinonicului și al lui „Să se umple”.",
+       "Ce se petrece cu al cincilea moment: sfințirea Cinstitelor Daruri e pregătită prin cântarea imnului doxologic îngeresc paralel cu „Aliluia”, adică imnul întreit-sfânt „Sfânt, Sfânt, Sfânt, Domnul Savaot”.",
+       "Ce arată cărțile: în cele mai vechi și chiar în cele noi se pune de obicei numai începutul, „Trupul lui Hristos primiți”, nu textul întreg; dintre câteva duzini cercetate, numai Tipicul mai nou al mănăstirii Dionisiou însemnează pe margine „La sfârșitul lui nu se cântă «Aliluia»”, iar Tipicul mănăstirii Xiropotamou are întreg chinonicul împreună cu „Aliluia”.",
+       "Ce argument „prin tăcere” se poate aduce: când toate Tipicele însemnează numai începutul, trebuie că socoteau de la sine înțeles faptul că chinonicul Paștelui urma regula cunoscută din practică, asupra căreia sunt de acord toate celelalte chinonice, anume că are refrenul „Aliluia”; iar manuscrisele și cărțile de muzică cele mai vechi au „Aliluia”, cele mai noi nu.",
+       "Care e, deci, dezlegarea: tălmăcirea greșită a lui „Aliluia”, socotit imn de pocăință și pentru morți, a născut problematizarea nelegiuită dacă trebuie să se cânte la Paști. Încercarea de omitere a lui dinaintea Evangheliei a eșuat de la început; la chinonic însă a găsit un teren mai prielnic, din pricina neclarității Tipicelor.",
+       "Ce nu au văzut susținătorii înnoirii: că „Aliluia” încheie refrenul de înviere al antifonului al doilea și al imnului de intrare pascal, „Mântuiește-ne pe noi, Fiul lui Dumnezeu”."
+      ],
+      "extra": [
+       "Sursa: Ioannis Foundoulis, „Dialoguri liturgice”, volumele IV și V, întrebările 435, 436, 439, 506, 511 și 561.",
+       "Lămurirea pericopei Vinerii Mari e lucrul pe care îl vei putea folosi la prima nedumerire a unui credincios cu Biblia în mână, și e frumoasă pentru că nu dezleagă potrivnicia prin sofisme: pericopa e o împletire, cu patru versete din Luca puse între Matei 27, 38 și 39, și șapte din Ioan între 54 și 55, iar lucrul e mărturisit de Tipicul Sfintei Sofia din secolul al X-lea. Biserica a împletit anume evangheliștii ca să nu lipsească din citirea Vinerii Mari nici pocăința tâlharului, nici împungerea coastei. Nu e o contrazicere, e o alcătuire liturgică.",
+       "Pentru apolise reține regula, fiindcă se greșește des: în ziua însăși a unui praznic împărătesc, chiar dacă e duminică, apolisul rămâne neamestecat, fără „și Care a înviat din morți”, fiindcă în acea zi nu se cântă nimic din cele ale învierii. Unirea celor două se face numai în Duminicile din perioada de după-prăznuire și la odovanie. Și reține de unde vin cuvintele caracteristice: din refrenul antifonului al treilea al praznicului, adică din imnul de intrare — de aceea Joia Mare, Vinerea Mare, Crăciunul și Cincizecimea, care nu au antifoane, au o structură deosebită.",
+       "Partea despre chinonic e cea mai bogată și merită știută ca întreg, fiindcă lămurește și cântarea de astăzi: la început chinonicul era un psalm întreg cântat antifonic cu „Aliluia” după fiecare stih; apoi, pentru că poporul nu putea ține minte tot psalmul, s-a ales un singur stih, repetat, cu citețul cântând restul; iar la urmă a rămas doar stihul, cântat rar și melismatic, numai cât se împărtășeau preoții. Iar argumentul pentru „Aliluia” la chinonicul Paștelui e cel mai elegant din tot volumul: „Aliluia” pecetluiește cele patru momente de temei ale Liturghiei — intrarea, Evanghelia, vohodul mare și împărtășirea — iar al cincilea, sfințirea, e pecetluit de „Sfânt, Sfânt, Sfânt”. Cine scoate „Aliluia” de la chinonicul Paștelui rupe acest șir."
+      ],
+      "termeni": [
+       [
+        "pericopă împletită",
+        "Citire din mai mulți evangheliști, ca la Vecernia Vinerii Mari și a Joii Mari."
+       ],
+       [
+        "apolis neamestecat",
+        "Apolisul praznicului împărătesc fără adaosul învierii, în ziua însăși a praznicului."
+       ],
+       [
+        "„caracterizarea specială”",
+        "Cuvintele proprii ale apolisului fiecărui praznic, din refrenul antifonului de intrare."
+       ],
+       [
+        "proschinitar",
+        "Analogul pe care se așază icoana spre închinare."
+       ],
+       [
+        "chinonic",
+        "La început psalm întreg cântat antifonic cu „Aliluia”; apoi un singur stih ales."
+       ],
+       [
+        "ipacoi",
+        "Refrenul reluat după fiecare stih al psalmului."
+       ],
+       [
+        "aliluar",
+        "„Aliluia” cu stihurile lui, cântat înainte de Evanghelie."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Cum se lămurește potrivnicia din pericopa Vinerii Mari?",
+        "Pericopa e intitulată ca făcând parte din Evanghelia după Matei, dar, cum se arată în trimiterile scrise de obicei la începutul sau pe marginea pericopelor, are două inserții: deși textul lui Matei curge normal, capitolul 26, versetele 1–61, între versetele 38 și 39 sunt puse patru versete din Luca 23, 39–42, iar între 54 și 55 șapte versete din Ioan 19, 31–37. Lucrul se face ca să se întregească lipsurile din relatarea lui Matei: în cazul întâi pocăința unuia dintre tâlhari, în al doilea împungerea coastei. Acest fel de întregire reciprocă a evangheliștilor într-o singură pericopă e mărturisit și de Tipicul Sfintei Sofia din Constantinopol, din codicii Patmos 466 și Taphou Stavrou 40, din secolul al X-lea, care arată amănunțit de unde se începe și unde se întoarce lectura. Un caz asemenea e Evanghelia de la Vecernia Joii Mari, cu relatarea principală din Matei și două întregiri, din Ioan, spălarea picioarelor, și din Luca, arătarea îngerului în Ghetsimani."
+       ],
+       [
+        "Care e apolisul Duminicii Floriilor și de unde vin cuvintele apolisurilor?",
+        "Apolisul se face, cum scriu toate Molitfelnicele și Liturghierele, prin „caracterizarea specială” a praznicului: „Cel ce pe mânz de asin a primit a ședea pentru mântuirea noastră, Hristos, adevăratul Dumnezeul nostru”, fără adaosul învierii, fiindcă în această Duminică nu se cântă cântări ale învierii și nici nu se zice la Utrenie „Învierea lui Hristos văzând”; la fel la Cincizecime și la celelalte mari praznice împărătești care cad duminica, al căror apolis e neamestecat, după cum neamestecată e și slujba lor. Unirea apolisului praznicului cu cel al învierii o prevede Tipicul numai pentru Duminicile de după-prăznuire și odovaniile praznicelor împărătești, când se pun și cele întâi cântări ale învierii. Cuvintele caracteristice ale apolisurilor vin, în general, fie dintr-o mică prelucrare a refrenului celui de al treilea antifon al praznicului, adică al imnului de intrare, fie din repetarea lui: așa la Teofanie, Întâmpinare, Florii, Înălțare, Schimbarea la Față și la Duminici. Structură deosebită au apolisurile Joii Mari, ale Sfintelor Patimi, ale Vinerii Mari, ale Crăciunului, Cincizecimii și Vecerniei plecării genunchilor, zile care nu au antifoane și imn de intrare."
+       ],
+       [
+        "Când se face ieșirea cu icoana Mirelui?",
+        "Practica mai veche prevedea ieșirea cu icoana „Celui tras” spre pătimire, adică a Mirelui, la stihoavna Vecerniei Duminicii Floriilor, mai exact în timpul cântării celui întâi tropar, „De la stâlpările de finic și de la acele ramuri”: atunci se lua icoana praznicului de pe proschinitar și se așeza pe el icoana Mirelui, fără prea mare pompă, cum se face astăzi. Aceasta e și mai dreaptă liturgic, de vreme ce de la stihoavna Vecerniei, mai exact de la vohod, se face trecerea de la tema Floriilor la tema Lunii Mari și, mai general, a Săptămânii Mari. În favoarea ei se exprimă și iconomul Georgios Rigas, în „Probleme de tipic”, Atena 1954, care socotește că nu s-a impus nici vechiul obicei de a înlocui icoana în timpul troparului „Primește Iudea pe împăratul”, al șaptelea tropar al pesnei a noua a Triodului alcătuit de Sfântul Andrei Criteanul, cântat la Pavecerniță, și socotește nefericită legătura cu troparul „Iată Mirele vine” de la începutul Utreniei — și are dreptate, fiindcă un lucru e subiectul troparului, mirele din pilda celor zece fecioare, și altceva înfățișează icoana, pe Cel tras spre pătimire."
+       ],
+       [
+        "De ce Vecernia Sâmbetei Mari nu are prochimen?",
+        "Trioadele tipărite și Tipicele lui Constantin și Biolakis prevăd că după „Lumină lină” nu se zice prochimen, ci „îndată citirile”, iar Tipicul Sfântului Sava e mai amănunțit: „Lumină lină. Prochimen nu zicem, ci îndată «Înțelepciune» și citețul începe citirile.” Cazul ar putea fi numit unicat, fiindcă la Vecernii, după „Lumină lină”, se cântă întotdeauna fie prochimenele zilei, fie cele mari, fie „Aliluia”, fie cele deosebite ale zilelor de rând din Postul Mare; fac excepție numai Sâmbăta Mare și Vecerniile Crăciunului și Bobotezei, dar fiindcă acestea urmează modelul Vecerniei Sâmbetei Mari, nu avem decât un singur caz și copiile lui. Tipicele arată o stare nestatornică, de trecere: Tipicul lui Constantin prevede în edițiile sale lucruri pe dos pentru Crăciun și Bobotează, semn că a existat o problemă căreia alcătuitorul a încercat să dea o dezlegare de moment, fără a izbuti, iar la Biolakis practica se orientase deja spre omiterea prochimenului. Tipicul mănăstirii Dionisiou dă și temeiul pentru Sâmbăta Mare: „prochimen nu zicem, deoarece prochimenul se cântă după citirea Apostolului”."
+       ],
+       [
+        "Ce este chinonicul?",
+        "În principiu, un psalm cântat antifonic în întregime, cu un refren-ipacoi după fiecare stih, adică „Aliluia”; se alegea fie un psalm care îndeamnă la împărtășanie, ca psalmul 33, fie unul legat de tema zilei, ca psalmul 148 pentru Duminici. Acest fel de cântare s-a stins treptat, rămânând ca urmă citirea psalmului 33, care acoperea practici asemenea, împărțirea anafurei și a pâinii sfințite la litie. Schimbarea a venit din două pricini: nu se găsea întotdeauna un psalm întreg cu toate stihurile potrivite temei, și, mai ales, mulțimea din bisericile de mir nu putea ști pe dinafară și cânta tot psalmul, lucru de neapărată trebuință în acea epocă. Soluția impusă a fost să se aleagă stihul cel mai potrivit, „chinonicul”, iar în timp ce acesta se repetă, citețul să cânte stihurile psalmului, până se acoperă vremea împărtășirii; astfel s-a asigurat și participarea poporului și cântarea întregului psalm. Mai târziu stihul a rămas singur, cântat rar și melismatic, numai în timpul împărtășirii clerului, fiindcă poporul nu se mai împărtășea. Față de prochimene, deosebirile de temei sunt că prochimenele și-au păstrat și cel întâi stih al psalmului, chinonicele nu, și că chinonicele au totdeauna ca refren „Aliluia”, prochimenele numai excepțional."
+       ],
+       [
+        "Se încheie chinonicul Paștelui cu „Aliluia”?",
+        "Canonul e că chinonicul e un stih din psalm cu refrenul „Aliluia”, iar excepțiile sunt puține: două chinonice sunt din Noul Testament, al Teofaniei, din Tit, și al Înjumătățirii Cincizecimii, din Ioan 6, 56, iar două sunt alcătuiri imnografice, al Joii Mari, „Cinei Tale celei de taină”, care e un tropar deplin folosit și în loc de heruvic, de „Am văzut lumina” și de „Să se umple”, și care nu se încheie cu „Aliluia”, și al Paștelui, „Trupul lui Hristos primiți”, care e limpede un imn chinonic, scurt, probabil foarte vechi, scris anume pentru această folosire. Argumentul că „Aliluia” s-ar potrivi numai la stihuri din psalmi nu e exact, fiindcă el încheie și cele două chinonice noutestamentare, și „Mântuiește-ne pe noi, Fiul lui Dumnezeu”, și icoasele acatistului, și „Cu sfinții odihnește”, și chiar stihul „Câți în Hristos v-ați botezat”. Temeiul adânc e că „Aliluia” pecetluiește cele patru momente ale Liturghiei: vohodul, Evanghelia ca aliluar, vohodul cu Darurile ca refren al heruvicului, și împărtășania ca refren al chinonicului și al lui „Să se umple”; iar sfințirea Darurilor e pregătită de imnul paralel „Sfânt, Sfânt, Sfânt, Domnul Savaot”. Cărțile pun de obicei numai începutul chinonicului, iar dintre câteva duzini cercetate numai Tipicul mai nou al mănăstirii Dionisiou însemnează că nu se cântă „Aliluia”, în vreme ce Tipicul Xiropotamou scrie chinonicul întreg, cu „Aliluia”; manuscrisele muzicale cele mai vechi îl au, cele noi nu. Argumentul „prin tăcere” arată că Tipicele socoteau de la sine înțeles că regula se aplică și aici, iar pricina îndoielii e tălmăcirea greșită a lui „Aliluia” ca imn de pocăință — încercarea de a-l scoate înaintea Evangheliei a eșuat, dar la chinonic a prins, din pricina neclarității Tipicelor."
+       ]
+      ],
+      "test": [
+       [
+        "Pericopa de la Vecernia Vinerii Mari este:",
+        [
+         "numai din Matei",
+         "o împletire, cu inserții din Luca și din Ioan",
+         "numai din Ioan"
+        ],
+        1
+       ],
+       [
+        "În ziua însăși a unui praznic împărătesc care cade duminica, apolisul:",
+        [
+         "se unește cu cel al învierii",
+         "rămâne neamestecat, fără adaosul învierii",
+         "se omite"
+        ],
+        1
+       ],
+       [
+        "Ieșirea cu icoana Mirelui se făcea, după practica mai veche:",
+        [
+         "la „Iată Mirele vine” de la Utrenie",
+         "la stihoavna Vecerniei Floriilor, la cel întâi tropar",
+         "la canonul Pavecerniței"
+        ],
+        1
+       ],
+       [
+        "Vecernia Sâmbetei Mari nu are prochimen pentru că:",
+        [
+         "e o greșeală de tipic",
+         "prochimenul se cântă după citirea Apostolului",
+         "nu are „Lumină lină”"
+        ],
+        1
+       ],
+       [
+        "La început, chinonicul era:",
+        [
+         "un singur stih cântat melismatic",
+         "un psalm întreg cântat antifonic, cu „Aliluia” după fiecare stih",
+         "un tropar"
+        ],
+        1
+       ],
+       [
+        "„Aliluia” pecetluiește, în Liturghie:",
+        [
+         "doar aliluarul",
+         "cele patru momente: vohodul, Evanghelia, vohodul mare și împărtășirea",
+         "doar chinonicul"
+        ],
+        1
+       ]
+      ]
      }
     ]
    }
