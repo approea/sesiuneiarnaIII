@@ -18658,6 +18658,1028 @@ window.PLATFORMA = {
         0
        ]
       ]
+     },
+     {
+      "titlu": "20. Stilurile arhitectonice apusene: bazilical, romanic, gotic",
+      "intro": "După bazilici și după stilul bizantin, Braniște trece la Apus. Modulul dă cele trei stiluri de căpătâi ale arhitecturii bisericești apusene, cu vremea în care se nasc, trăsăturile care le deosebesc și monumentele cele mai cunoscute.",
+      "retine": "Cele trei caracteristici de temei ale bisericii gotice: bolta de structură ogivală și arcul-butant; reducerea întregului edificiu la elementele strict trebuitoare echilibrului, ceea ce îngăduie dezvoltarea la maximum a liniei verticale; și aspectul elegant al exteriorului, pentru împodobirea căruia se folosește o artă sculptată peste măsură de migăloasă și de costisitoare.",
+      "ob": [
+       "să dai cele patru stiluri principale și cele trei secundare",
+       "să arăți până când ține stilul bazilical în Apus",
+       "să dai trăsăturile stilului romanic și pricinile masivității lui",
+       "să dai trăsăturile stilului gotic și cele trei caracteristici de temei",
+       "să numești câteva monumente pentru fiecare stil"
+      ],
+      "puncte": [
+       "Care sunt stilurile de căpătâi în care s-au zidit bisericile creștine în Apus, de la început până astăzi: stilul bazilical, stilul romanic, stilul gotic și stilul Renașterii.",
+       "Ce se adaugă la acestea: trei stiluri secundare, care sunt de fapt forme evoluate, decadente, ale stilului Renașterii: stilul baroc, stilul rococo și stilul neoclasic sau academic.",
+       "Până când predomină în Apus stilul bazilical: până în vremea lui Carol cel Mare, secolele VIII–IX, când începe să se formeze un stil nou de artă, ale cărui premise apar încă din vremea dinastiei merovingiene, secolele VI–VII.",
+       "Care sunt excepțiile: unele ținuturi, ca Italia, în care a pătruns și stilul bizantin, sau ca Spania, Lombardia și sudul Franței, unde au pătruns mai de timpuriu înrâuriri răsăritene, arabe, venite prin maurii din Spania.",
+       "Ce biserici celebre se zidesc în acea vreme în stil bazilical, la Roma: „Sfânta Praxeda”, secolul al IX-lea, „Sfântul Clement”, rezidit în secolul al XI-lea, „Sfânta Maria” din Transtever, rezidită în secolul al XII-lea.",
+       "Ce se petrece cu elementele bazilicale mai târziu: ele se păstrează, sub diferite forme și în diferite sinteze noi, și în stilurile de mai târziu din Apus, până astăzi, îmbinate cu elemente noi, fie de proveniență locală, fie venite prin înrâuriri străine.",
+       "Cum se numește, inexact, stilul romanic: romano-bizantin sau latin. E cel întâi stil de artă propriu al Apusului medieval.",
+       "Când se naște: în vremea lui Carol cel Mare, secolele VIII–IX, când se face în Apus o întâie simbioză a rămășițelor vechii arte romane a băștinașilor romanizați, galo-romanii, cu cultura națională a popoarelor germanice așezate în Apus, goți, alemani, franci, normanzi, anglo-saxoni, germani, și cu înrâuriri de origine răsăriteană, aduse pe de o parte de maurii din Spania, pe de alta de călugări, comercianți, pelerini, iar mai apoi, de la 1096 înainte, de cruciați, care pun în legătură cultura apuseană cu cea bizantină și arabă.",
+       "Ce reprezintă arta romanică: întâia manifestare însemnată a geniului artistic francez în artă.",
+       "Unde e leagănul ei: Franța și nordul Italiei, Lombardia, unde rămășițele vechii arte galo-romane, amestecate cu înrâuriri noi, asiatice, nasc cele întâi biserici cu cupole pe pandantivi, socotite de unii ca înrâuriri bizantine.",
+       "Cum s-a răspândit: de aici, în toate țările catolice, Anglia, țările germanice, țările scandinave, Polonia, Ungaria, Moravia, mai puțin în Italia și Spania, devenind arta oficială a catolicismului din secolele X–XIII, așa cum devenise mai demult cea bizantină pentru creștinismul răsăritean.",
+       "Cum e totuși: mult mai puțin unitară în evoluția și laturile ei generale decât cea bazilicală și cea bizantină, arta romanică a făcut mai mult loc înrâuririlor și tradițiilor locale, născând școli, tipuri sau substiluri regionale: Lombardia, Provența, Burgundia, Normandia și ținutul Rinului.",
+       "Care sunt cele trei perioade: vremea de formare e secolele VIII–X, faza timpurie sau preromanică; apogeul îl atinge în secolele XI–XII, perioada matură sau romanicul dezvoltat; iar în secolul al XIII-lea începe să fie înlocuit, mai întâi în Franța, de stilul gotic, faza romanicului târziu sau de trecere spre gotic.",
+       "Ce fel de artă e: o artă numai religioasă, zidită de călugări și de oameni ai Bisericii. Bisericile romanice, în cea mai mare parte biserici mănăstirești ale diferitelor ordine călugărești și catedrale de orașe, sunt expresia cea mai potrivită, în artă, a religiozității medievale.",
+       "De ce sunt mari și masive: fiind menite să cuprindă mulțimi uriașe de credincioși, închinători și pelerini, veniți să sărute moaștele de sfinți păstrate în ele, bisericile romanice se deosebesc prin mărimile lor mari, prin masivitatea zidirii, prin chipul sobru și uneori greoi al exteriorului, prin întunecimea interiorului puțin luminos și prin podoaba fantastică.",
+       "Ce aspect iau unele: unele sunt înzestrate cu mijloace de apărare, creneluri, uși și ferestre strâmte, ziduri neobișnuit de groase, luând chip de cetăți sau fortărețe, ca bisericile din Royat în Franța, secolul al XII-lea, sau bisericile-cetăți ale sașilor din Transilvania.",
+       "Întâia trăsătură a stilului romanic: lipsa de unitate în plan. Planul e foarte felurit: cruciform, mai ales în cruce latină, treflat biabsidal, circular, ca înrâurire din Răsărit; de cele mai multe ori apare un plan complex, îmbinare a tipului bazilical cu cel cruciform, făcut prin prezența regulată a navei transversale, transeptul, uneori dublu.",
+       "A doua: materialul de zidire e mai ales piatra, mai puțin cărămida și lemnul, zidăria fiind lăsată aparentă, netencuită, iar zidurile, fiind masive, sunt sprijinite de contraforți, ziduri de sprijin în părțile unde apăsarea masei de zidărie e mai mare.",
+       "A treia: soclul înalt, fațada principală de apus, precedată uneori de o curte închisă cu un portic, e în general monumentală, cu trepte multe și portaluri uriașe, bogat împodobite și însoțite de turnuri pătrate sau octogonale, înrâurire siriană, dintre care unul slujește și de clopotniță; turnul apare uneori și deasupra transeptului sau a chorului.",
+       "A patra: interiorul, precedat uneori de un nartex de mari proporții, e împărțit, ca și la bazilici, în mai multe nave, despărțite între ele prin stâlpi puternici, mai rar prin coloane, cu capiteluri sculptate și legați între ei prin arhivolte în plin centru. Navele laterale se prelungesc de obicei în jurul absidei altarului, formând deambulatoriile, coridoare interioare semicirculare în jurul altarului, însoțite din loc în loc de absidiole sau capele razante, unde se păstrează moaște sau relicve sfinte; ele sunt menite pentru circulația credincioșilor care vin să vadă criptele sau sarcofagele și să le sărute.",
+       "A cincea: acoperișul primelor biserici romanice e în șarpantă, adică cu scheletul de lemn sau metal, ca la bazilici; mai târziu e înlocuit, întâi la navele laterale, cu acoperișul boltit, de piatră sau cărămidă, sub felurite forme: calote sau cupole hemisferice, bolți cilindrice sprijinite de arcuri dublouri, bolți în cruce sau în muchii, rezultate din întretăierea a două bolți cilindrice cu raze egale, semicupole care acoperă absidele.",
+       "A șasea, caracteristică tuturor bisericilor apusene de orice stil: chorul, adică o travee deosebită a interiorului, sub formă de navă transversală, între absida altarului și transept. În general el e mai înalt față de restul bisericii, pentru că sub el și sub altar se zidesc cripte de mari dimensiuni, unele cât niște biserici întregi, în care se pun sarcofage cu moaște de sfinți sau sicrie cu trupurile clericilor slujitori morți. La bisericile mai mari e și un al doilea chor, în capătul apusean.",
+       "A șaptea: sculptura decorativă e folosită mai mult decât în bazilical și bizantin, ca ajutor însemnat al arhitecturii, la capitelurile de pilaștri și coloane, la fațade, portaluri, cadre de uși și ferestre, cornișe. În mare măsură se cultivă sculptura figurativă, cu reprezentări de figuri animaliere, fantastice și omenești sau grotești, izvorul de inspirație al sculptorilor fiind manuscrisele cu miniaturi, bizantine și apusene.",
+       "A opta: arcul rotund, roman, în semicerc desăvârșit, e folosit în largă măsură, atât ca element arhitectonic, de legătură între coloanele sau pilaștrii din interior, cât și ca element decorativ, mai ales la fațade, în galerii de arcade; de aceea stilul romanic e numit uneori și stilul arcului rotund.",
+       "A noua: ferestrele sunt la început puține și mici, apoi mai multe și mai mari, sfârșite totdeauna în arc rotund, simplu sau împărțit bifor, trifor, și cu podoabă bogată; apar primele vitralii în secolul al XII-lea.",
+       "Monumente romanice: din faza preromanică, cele mai multe au fost nimicite de năvălirea normanzilor din secolele IX–X, căzând pradă focului, fiindcă aveau plafonul și acoperișul de lemn. Se păstrează până azi doar câteva din Franța: Capela Palatină din Aachen, zidită la 805, în formă de octogon acoperit de o cupolă sprijinită pe opt pilaștri așezați în cerc, copie greoaie a bisericii „San Vitale” din Ravenna; biserica din Germigny-des-Prés, clădită după 806, în formă de rotondă cu cupolă; biserica „Sfântul Filibert” din Tournus.",
+       "Din romanicul dezvoltat: biserica abațială a mănăstirii „Saint-Étienne” din Caen, cel mai însemnat edificiu al școlii normande, 115 metri lungime și 24 înălțime; biserica mănăstirii benedictine din Cluny, secolele XI–XII, cea mai ilustră izbândă a școlii din Burgundia și cea mai mare biserică creștină de până atunci, 188 metri lungime, 40 lățime, 45 înălțime, cu cinci nave, două transepte, altar cu deambulatoriu și cinci capele razante, devenită model al multor biserici romanice de mai târziu, nimicită în vremea Revoluției franceze din 1789; catedrala „Saint-Front” din Périgueux, cu planul în cruce greacă și cinci cupole, un fel de replică romanică a bazilicii „Sfântul Marcu” din Veneția. În Anglia s-a răspândit mai ales tipul normand, cu catedralele din Durham, Canterbury, Exeter, Winchester și Norwich; în Germania, catedralele din Bonn, Bamberg, Worms, Mainz, Speyer și Hildesheim.",
+       "Cum se mai numește stilul gotic: ogival sau stilul arcului ascuțit. Nu are nimic comun cu goții, cum s-ar presupune după nume.",
+       "Cum ar putea fi numit mai exact: arta franceză, deoarece arhitectura gotică apare la început ca o direcție regională franceză a artei romanice, deși unii îi spun stilul germanic, privindu-l ca pe un stil maturizat în Germania.",
+       "Când se naște: din arta romanică, în a doua jumătate a secolului al XII-lea, sub înrâurirea cruciadelor, a scolasticii și a misticismului religios, predominant în Apusul Evului Mediu, care antrenează mulțimi uriașe de credincioși într-un nestăvilit entuziasm și elan ziditor de biserici de mari proporții.",
+       "În ce împrejurări sociale: stilul gotic se dezvoltă în vremea în care, în statele din Apus, crește puterea centrală a regalității, în opoziție cu cea locală a nobililor feudali, care descrește, se ridică prestigiul clerului mirean alături de al celui monahal și sporește însemnătatea comunelor, a populației din burguri, orașe și sate.",
+       "Care e patria stilului: Franța, mai ales ținuturile din nord, Île-de-France, unde erau mai dinainte biserici romanice foarte înalte, cu turnuri ascuțite.",
+       "Cum s-a răspândit: în tot vestul și nordul Europei, datorită corporațiilor umblătoare de meșteri constructori, ordinelor călugărești, îndeosebi celui al cistercienilor, și dinastiilor regale franceze, domnitoare în Neapole, Ungaria, Constantinopol în vremea cruciadelor, și Cipru.",
+       "Cine a făcut arta gotică: ea datorează mult contribuției masive a societății laice, fiind făcută și reprezentată de meșteri și artiști laici, cu sprijinul material și moral al mulțimilor de credincioși, dar inspirată și oblăduită tot de clerul Bisericii și ajutată uneori de suverani.",
+       "Ce deosebire e față de romanic, în privința zidirilor de frunte: dacă în perioada romanică bisericile cele mai însemnate care s-au clădit erau abațiile, bisericile marilor mănăstiri ale ordinelor călugărești, gloria stilului gotic au reprezentat-o catedralele, adică marile biserici de târguri și orașe, în care se afla o catedră, adică un tron episcopal.",
+       "Ce s-a petrecut cu meșterii: arhitecții, meșterii constructori și lucrătorii, zidarii, pietrarii, decoratorii, sculptorii, pictorii, au început în secolul al XIII-lea să se organizeze în adevărate corporații umblătoare, răspândite mai ales în Germania și Anglia; acestea stau la începutul asociațiilor de francmasoni, adică zidari-liberi, de mai târziu. Unor astfel de corporații se datorează catedralele din Strasbourg, Milano, Paris, Reims și Rouen.",
+       "Întâia trăsătură gotică: planul predominant e cel de cruce latină, iar edificiile sunt de mari dimensiuni.",
+       "A doua: zidurile masive din stilul romanic sunt înlocuite cu ziduri mai subțiri și înalte, sprijinite la exterior de contraforți în formă de arcuri batante, proptitori înguști și înalți, meniți să preia o parte din greutatea bolților. Acești contraforți sunt adesea împodobiți cu sculpturi, iar la marile catedrale se zidesc între ei capele laterale.",
+       "A treia: interiorul e împărțit, ca la bazilici, în mai multe nave longitudinale, trei sau cinci, despărțite prin șiruri de coloane subțiri, suple și elegante sau prin fascicule de coloane, care înlocuiesc coloanele robuste și pilaștrii din stilul romanic; de obicei navele laterale sunt mai joase decât cea centrală și au galerii la etaj.",
+       "A patra: fațadele sunt impunătoare, împărțite de obicei în trei zone orizontale și trei verticale, care arată împărțirea interiorului în nave, împodobite cu rozete uriașe de piatră sculptate à jour. În mijlocul zonei de jos sunt portaluri impunătoare, împodobite cu sculpturi și încununate de frontoane înalte și ascuțite, cu turnulețe piramidale în unghiuri. Deasupra fațadei de apus se ridică unul sau două turnuri laterale, foarte înalte, piramidale, în mai multe etaje, de plan octogonal, hexagonal sau pătrat, dintre care unul slujește de clopotniță. În fața intrării e de obicei un parvis, un fel de atrium închis sau curte pardosită, unde în Evul Mediu se jucau misterele religioase.",
+       "A cincea, elementul nou și propriu stilului: arcul frânt sau ascuțit, unghiul format de întretăierea a două segmente de cerc, dar mai ales ogiva și bolta ogivală, bolta sprijinită pe două arcuri diagonale de susținere, care se încrucișează în punctul de cheie al bolții.",
+       "De unde vin aceste elemente: apăruseră răzleț încă din secolul al XII-lea la unele catedrale romanice din nordul Franței și din Lombardia. Caracteristica ogivelor e că se zidesc din piatră și sunt totdeauna în relief, de sine stătătoare față de bolta pe care o sprijină.",
+       "Cum e bolta: cupola sau bolta simplă, unitară și joasă din stilul romanic e în gotic foarte înaltă, la unele catedrale atingând 56 de metri, iar nervurile încrucișate o susțin și o împart în patru sau mai multe compartimente triunghiulare; bolțile se sfârșesc de obicei prin vârfuri ascuțite în formă de săgeată, care parcă vor să străpungă cerul.",
+       "A șasea: dintre încăperile bisericilor de tip romanic dispar nartica de la fațadă și criptele de sub chor, dar se păstrează deambulatoriile, iar absidele altarului sunt mai mult poligonale decât semicirculare, fiind însoțite spre exterior de mici capele.",
+       "A șaptea: ferestrele sunt foarte numeroase, largi și înalte, sfârșite în formă de rozetă sau de flacără și împărțite longitudinal prin colonete, având geamuri multicolore, vitralii translucide, care dau interiorului lumină multă; goticul a cultivat cel mai mult arta vitraliilor, dintre care unele sunt adevărate opere de artă.",
+       "Ce fac ferestrele cu zidul: reduc la minimum putincios suprafața pereților, dând impresia de spiritualizare a materiei. La unele catedrale zidăria are rolul unei simple carcase, care să sprijine bolțile, să poarte ferestrele și să primească aer și lumină. Pe măsură ce se înalță, arhitectura pare din ce în ce mai aeriană, ca la catedrala din Chartres, care are 125 de ferestre înalte, nouă rozete mari și 97 de rozete mijlocii și mici.",
+       "A opta: în podoaba dinlăuntru, pictura e folosită mai puțin; predomină, mai ales la exterior, sculptura monumentală, statuară, alcătuită din statui gigantice care reprezintă figuri omenești de proporții uneori uriașe ori, mai rar, figuri apocaliptice și grotești, așezate în firide scobite pe toate fațadele sau lipite de coloanele de susținere. Sculptura ornamentală devine naturalistă, copiind cât mai credincios modele vegetale din natura locului.",
+       "A noua: bogăția și luxul dinlăuntru sunt sporite de mobilierul somptuos, bănci și scaune, confesionale, jețuri, amvoane din lemn rar, sculptat, pardoseala de marmură, tapițeriile fine, scrinuri de email și triptice de ivoriu, vase sacre și odăjdii împodobite cu pietre scumpe; unele biserici au colecții bogate de covoare orientale din secolele XV–XIX, cum sunt cele din Biserica Neagră din Brașov.",
+       "Cele trei caracteristici de temei, la care se pot reduce toate: bolta de structură ogivală și arcul-butant; reducerea întregului edificiu la elementele strict trebuitoare echilibrului, adică biruirii apăsării zidurilor și a bolților, ceea ce îngăduie dezvoltarea la maximum a liniei verticale, a formelor îndrăznețe care tind în sus, arătând avântul spre înălțime al sufletului omenesc; și aspectul elegant al exteriorului, pentru împodobirea căruia se folosește o artă sculptată peste măsură de migăloasă și de costisitoare.",
+       "Cum e catedrala gotică, prin urmare: o zidire dinamică, în care ritmul formelor tinde să ducă privirea și luarea-aminte a credincioșilor întâi spre altar și apoi spre cer; de obicei catedralele gotice domină cu înălțimea lor toate clădirile din jur și se văd de la mari depărtări.",
+       "Când e apogeul și cum decade: apogeul e atins în secolul al XIV-lea, când stilul găsește formulele definitive, în marile catedrale din Amiens, Colonia, Rouen, Saint-Ouen. În același secol însă el merge spre forme peste măsură de bogate și luxoase, născând stilul rayonnant, în secolul al XIV-lea, și pe cel numit flamboyant, în secolul al XV-lea, în care accentul se pune nu pe arhitectură, ci pe podoabă, care devine excesivă, reducând toate liniile la sinuozitățile formei de flacără, flamme, de unde vine termenul. Stilul gotic decade în secolul al XVI-lea, când e concurat din ce în ce mai mult de arta nouă a Renașterii.",
+       "Monumentul gotic cel mai vestit: catedrala „Notre-Dame” din Paris, zidită între 1163 și 1245 și remaniată în secolul al XIV-lea, cu cinci nave, galerii și un transept."
+      ],
+      "extra": [
+       "Sursa: Pr. Prof. Ene Braniște, „Liturgica generală”, volumul I, capitolul despre stilurile arhitectonice ale bisericilor din Apus, paginile 475–500 (stilul bazilical, romanic și gotic).",
+       "Pentru examen ține minte împărțirea de la început, fiindcă se cere ca listă: patru stiluri principale, bazilical, romanic, gotic și al Renașterii, plus trei secundare care sunt forme decadente ale Renașterii, barocul, rococoul și neoclasicul. Și reține că nici goticul nu are legătură cu goții, nici romanicul cu Roma propriu-zis: amândouă numele sunt improprii, iar Braniște spune limpede că goticul ar putea fi numit mai exact arta franceză.",
+       "Deosebirea de fond față de stilul bizantin, pe care ai învățat-o la modulul 17, merită spusă în două propoziții, fiindcă acolo se vede teologia fiecărui stil. Bizantinul adună: cupola coboară cerul peste adunare, iar mișcarea e de la înălțime spre mijlocul bisericii, unde stau credincioșii. Goticul înalță: totul e subțiat, ridicat, împins spre săgeata bolții, iar mișcarea e de la om spre cer. Braniște o spune chiar el, că liniile tind să ducă privirea întâi spre altar și apoi spre cer. Nu e o deosebire doar de gust: una arată pogorârea lui Dumnezeu la om, cealaltă năzuința omului către Dumnezeu.",
+       "Observă și amănuntul care se cere la seminar: chorul e caracteristic tuturor bisericilor apusene de orice stil, iar sub el și sub altar se zidesc criptele cu moaște. De aici vin și deambulatoriile cu absidiolele, făcute anume pentru circulația pelerinilor care veneau să sărute moaștele. Arhitectura apuseană e, în bună parte, modelată de pelerinaj, pe când la noi cinstirea moaștelor se face fără a schimba planul bisericii. Iar amănuntul de ținut minte pentru Transilvania: bisericile-cetăți ale sașilor sunt date de Braniște ca pildă de biserici romanice fortificate."
+      ],
+      "termeni": [
+       [
+        "contraforți",
+        "Ziduri de sprijin, unde apăsarea masei de zidărie e mai mare."
+       ],
+       [
+        "arc batant (arc-butant)",
+        "Proptitor îngust și înalt al goticului, care preia greutatea bolților."
+       ],
+       [
+        "chor",
+        "Travee sub formă de navă transversală, între absida altarului și transept; la toate bisericile apusene."
+       ],
+       [
+        "deambulatoriu",
+        "Coridor semicircular în jurul altarului, pentru circulația pelerinilor."
+       ],
+       [
+        "absidiole (capele razante)",
+        "Micile capele de pe deambulatoriu, unde se păstrează moaște."
+       ],
+       [
+        "ogiva",
+        "Bolta sprijinită pe două arcuri diagonale care se încrucișează în cheia bolții."
+       ],
+       [
+        "rayonnant / flamboyant",
+        "Fazele târzii ale goticului, cu accentul mutat pe podoabă."
+       ],
+       [
+        "parvis",
+        "Atriumul închis din fața intrării, unde se jucau misterele religioase."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt stilurile arhitectonice apusene?",
+        "Cele de căpătâi, în care s-au zidit bisericile creștine în Apus de la început până astăzi, sunt stilul bazilical, stilul romanic, stilul gotic și stilul Renașterii. La acestea se adaugă trei stiluri secundare, care sunt de fapt forme evoluate, decadente, ale stilului Renașterii: stilul baroc, stilul rococo și stilul neoclasic sau academic."
+       ],
+       [
+        "Până când predomină stilul bazilical în Apus?",
+        "Până în vremea lui Carol cel Mare, secolele VIII–IX, când începe să se formeze un stil nou de artă, ale cărui premise apar încă din vremea dinastiei merovingiene, secolele VI–VII. Fac excepție unele ținuturi, ca Italia, în care a pătruns și stilul bizantin, ori Spania, Lombardia și sudul Franței, unde au pătruns mai de timpuriu înrâuriri răsăritene, arabe, venite prin maurii din Spania. În acea vreme se zidesc în stil bazilical biserici celebre din Roma, ca „Sfânta Praxeda”, „Sfântul Clement” și „Sfânta Maria” din Transtever, iar elementele bazilicale se păstrează, sub diferite forme și sinteze noi, și în stilurile de mai târziu, până astăzi."
+       ],
+       [
+        "Care sunt trăsăturile stilului romanic?",
+        "E cel întâi stil de artă propriu al Apusului medieval, născut în vremea lui Carol cel Mare din simbioza vechii arte galo-romane cu cultura popoarelor germanice și cu înrâuriri răsăritene, cu leagănul în Franța și nordul Italiei, și devenit arta oficială a catolicismului din secolele X–XIII. Trăsăturile: lipsă de unitate în plan, cel mai des un plan complex, îmbinare a tipului bazilical cu cel cruciform prin transept; zidirea mai ales din piatră, cu zidărie aparentă și ziduri masive sprijinite de contraforți; soclul înalt și fațada monumentală cu portaluri uriașe și turnuri pătrate sau octogonale; interiorul împărțit în nave prin stâlpi puternici, cu deambulatorii și absidiole în jurul altarului; acoperișul la început în șarpantă, apoi boltit, cu bolți cilindrice, în cruce și semicupole; chorul, caracteristic tuturor bisericilor apusene, cu cripte dedesubt; sculptura decorativă și figurativă folosită mult; arcul rotund, de unde și numele de stilul arcului rotund; și ferestrele terminate totdeauna în arc rotund, cu primele vitralii în secolul al XII-lea. Bisericile se deosebesc prin dimensiunile mari, masivitatea zidirii, chipul sobru și greoi, întunecimea interiorului și podoaba fantastică, unele luând chip de cetăți, ca bisericile-cetăți ale sașilor din Transilvania."
+       ],
+       [
+        "Care sunt trăsăturile stilului gotic?",
+        "Numit și ogival sau stilul arcului ascuțit, nu are nimic comun cu goții, și s-ar putea numi mai exact arta franceză. Se naște din arta romanică în a doua jumătate a secolului al XII-lea, sub înrâurirea cruciadelor, a scolasticii și a misticismului religios, cu patria în nordul Franței, și e făcut mai ales de meșteri și artiști laici, organizați din secolul al XIII-lea în corporații umblătoare, de la care vin mai târziu asociațiile francmasonilor. Gloria lui o reprezintă catedralele, nu abațiile. Trăsăturile: planul de cruce latină și dimensiunile mari; ziduri subțiri și înalte, sprijinite de arcuri batante; interiorul împărțit în trei sau cinci nave prin coloane subțiri și suple; fațade impunătoare, cu rozete uriașe, portaluri împodobite, turnuri piramidale și un parvis în față; arcul frânt, ogiva și bolta ogivală foarte înaltă, cu nervuri încrucișate și vârfuri în formă de săgeată; dispariția narticii și a criptelor, dar păstrarea deambulatoriilor, cu abside poligonale; ferestre foarte numeroase, cu vitralii, care reduc zidul la minimum și dau impresia de spiritualizare a materiei; sculptura monumentală la exterior și pictura puțină; și mobilierul somptuos."
+       ],
+       [
+        "Care sunt cele trei caracteristici de temei ale goticului?",
+        "Bolta de structură ogivală și arcul-butant; reducerea întregului edificiu la elementele strict trebuitoare echilibrului, adică biruirii apăsării zidurilor și a bolților, ceea ce îngăduie dezvoltarea la maximum a liniei verticale, a formelor îndrăznețe care tind în sus, arătând avântul spre înălțime al sufletului omenesc; și aspectul elegant al exteriorului, pentru împodobirea căruia se folosește o artă sculptată peste măsură de migăloasă și costisitoare. Catedrala gotică e deci o zidire dinamică, în care ritmul formelor duce privirea credincioșilor întâi spre altar și apoi spre cer. Apogeul e în secolul al XIV-lea, cu catedralele din Amiens, Colonia, Rouen și Saint-Ouen, după care stilul merge spre rayonnant și flamboyant, cu accentul pe podoabă, și decade în secolul al XVI-lea, concurat de arta Renașterii."
+       ]
+      ],
+      "test": [
+       [
+        "Stilurile principale ale arhitecturii apusene sunt:",
+        [
+         "trei",
+         "patru: bazilical, romanic, gotic și al Renașterii",
+         "șapte"
+        ],
+        1
+       ],
+       [
+        "Stilul romanic se naște în vremea:",
+        [
+         "lui Iustinian",
+         "lui Carol cel Mare",
+         "cruciadelor"
+        ],
+        1
+       ],
+       [
+        "Chorul este caracteristic:",
+        [
+         "doar goticului",
+         "tuturor bisericilor apusene de orice stil",
+         "doar bazilicilor"
+        ],
+        1
+       ],
+       [
+        "Deambulatoriile sunt menite:",
+        [
+         "corului de cântăreți",
+         "circulației credincioșilor care vin să sărute moaștele",
+         "procesiunilor episcopale"
+        ],
+        1
+       ],
+       [
+        "Elementul nou și propriu stilului gotic este:",
+        [
+         "arcul rotund",
+         "ogiva și bolta ogivală",
+         "cupola pe pandantivi"
+        ],
+        1
+       ],
+       [
+        "Bisericile-cetăți ale sașilor din Transilvania sunt date ca pildă de:",
+        [
+         "biserici gotice",
+         "biserici romanice fortificate",
+         "bazilici"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "21. Renașterea, barocul, rococoul și neoclasicismul",
+      "intro": "Cu Renașterea, autoritatea Bisericii nu mai îndrumă mâna meșterilor, iar arta se laicizează. Modulul urmărește acest drum până la capăt: Renașterea, reacția barocă a Contrareformei, exagerarea rococo și întoarcerea neoclasică la templul antic, iar la urmă neputința secolelor XIX–XX de a mai crea ceva nou.",
+      "retine": "În Renaștere, autoritatea Bisericii nu mai îndrumă lucrarea meșterilor constructori și decoratori, ca în romanic și gotic, ci voința, personalitatea și fantezia artiștilor se arată liber și nestingherit în alegerea planurilor, a formelor constructive, a subiectelor și a motivelor decorative. De aici urmează, întâi, o felurime nesfârșită a planurilor, deci greutatea de a statornici un tip uniform al bisericilor Renașterii, și, al doilea, caracterul laicizat sau păgânizat al unora dintre aceste monumente.",
+      "ob": [
+       "să arăți când și unde se naște Renașterea și care sunt pricinile ei",
+       "să explici ce se schimbă în raportul dintre Biserică și artist, și ce urmează din asta",
+       "să dai trăsăturile arhitecturale ale bisericii renascentiste",
+       "să arăți ce e barocul și de ce se numește stilul Contrareformei",
+       "să deosebești rococoul de neoclasicism și să arăți ce se petrece în secolele XIX–XX"
+      ],
+      "puncte": [
+       "Când și unde se ivește stilul Renașterii: în Italia, mai întâi în Florența, spre sfârșitul Evului Mediu, secolele XV–XVI, sub înrâurirea studiului clasicismului, adus în Apus, îndeosebi în Italia, de personalitățile culturale ale Bizanțului, fugite după căderea definitivă a Imperiului de Răsărit sub turci, în 1453.",
+       "Care sunt pricinile: renașterea literară și filosofică, ce o premerge pe cea artistică, în secolul al XIV-lea, cu Dante, Petrarca și Boccaccio; studiul cu luare-aminte al rămășițelor artei clasice greco-romane, mai numeroase în Italia decât în alte părți ale Apusului; sprijinul material și moral dat artiștilor de republicile rivale și înfloritoare din Italia secolelor XV–XVI; și născocirea tiparului și a gravurii, care îngăduia tipărirea și răspândirea operelor clasice și a tratatelor despre arta antică, precum cel al lui Vitruvius Pollio, din secolul I înainte de Hristos, Despre arhitectură.",
+       "Cum se arată spiritul Renașterii: ca o pornire de întoarcere la arta Romei și Greciei antice, și se caracterizează prin reașezarea omului în mijlocul grijilor și al interesului filosofic și artistic, adică umanism, prin strădania artiștilor de a se apropia de natură, de realitate și de a o reda în formele plastice ale artei lor, luând ca model formele simple ale artei clasice greco-romane.",
+       "Împotriva cui e o reacție: gustul pentru eleganța, logica, armonia și finețea liniilor și a proporțiilor artei clasice e totodată o reacție împotriva spiritului feudal, iubitor de forță, brutal și masiv, al Evului Mediu.",
+       "Cum nu trebuie socotită arta Renașterii: nu ca o simplă copie sau încreștinare a artei păgâne clasice, ci ca o tălmăcire nouă a conceptului artistic, o creație originală întemeiată pe studiul, înțelegerea și admirarea artei antice, socotită drept cea mai înaltă expresie a frumosului artistic făcut de geniul omenesc până atunci.",
+       "Cine preia rolul de frunte: rolul pe care-l jucase până atunci Franța în istoria artei apusene medievale, în romanic și gotic, e luat acum de Italia. Mai întâi Florența, în secolul al XV-lea, apoi Roma și Veneția, în secolul al XVI-lea, sunt cele mai însemnate centre.",
+       "Cine o oblăduiește: papii și marile familii de nobili și suverani italieni, ocrotitori ai artelor și ai artiștilor: Visconti și Sforza la Milano, îndeosebi Ludovic Le More, Medici la Florența, mai ales Laurențiu Magnificul, Gonzague la Mantua, dogii din Veneția, papii Alexandru VI Borgia, Iuliu II, Leon X și Clement VII la Roma.",
+       "Ce artă ia avânt: pictura în ulei, folosită ca mijloc de căpătâi pentru împodobirea interiorului bisericilor, pe când sculptura e cultivată mai departe ca o artă de sine stătătoare față de arhitectură.",
+       "Ce se schimbă în raportul dintre arte: în Renaștere, atât sculptura, cât și pictura nu mai sunt socotite, ca până atunci, simple arte ajutătoare ale arhitecturii sau mijloace de împodobire a edificiilor religioase, ci nasc opere nemuritoare, tablouri și statui de sine stătătoare, cu viață proprie, care alcătuiesc astăzi tezaurul și gloria marilor muzee, galerii și colecții de artă din Apus. Arta se laicizează.",
+       "Câte biserici se zidesc: ca număr, zidirile religioase ale artei Renașterii sunt mai puține decât cele romanice și gotice. În schimb se înmulțesc edificiile civile, palate, turnuri, vile pentru locuințele nobililor, edificii publice sau municipale.",
+       "Ce se petrece cu zidirile mai vechi: podoabe în stilul Renașterii îmbracă adesea, mai ales la exterior, edificii mai vechi ori chiar contemporane, zidite în alte stiluri, mai ales gotic, cum sunt turnul-clopotniță și baptisteriul domului din Pisa, fațadele unor bazilici mai vechi din Roma, turnul bisericii „Sfântul Kilian” din Heilbronn.",
+       "Ce se schimbă cel mai adânc: autoritatea Bisericii nu mai îndrumă lucrarea meșterilor constructori și decoratori, ca în romanic și gotic, ci voința, personalitatea și fantezia artiștilor se arată liber și nestingherit în alegerea planurilor, a formelor constructive, a subiectelor, a temelor și a motivelor decorative.",
+       "Ce urmează din aceasta, întâi: o felurime nesfârșită a planurilor, a formelor arhitectonice și decorative, deci greutatea de a statornici un tip uniform sau general, ideal ori normativ, al bisericilor Renașterii.",
+       "Și al doilea: caracterul laicizat sau păgânizat, lipsit de orice spirit religios sau bisericesc, al unora dintre aceste monumente, mai ales în ce privește pictura lor murală, în care se răsfață chipuri de dumnezei păgâni, figuri mitologice, fauni, nimfe, sibile și satiri, sau chipuri omenești pline de sănătate, robuste și uriașe, adesea chiar nuduri, care înalță frumusețea trupească, ca în Capela Sixtină a Vaticanului.",
+       "Ce linie predomină în arhitectură: linia orizontală, a stilului clasic, îmbinată însă cu linia curbă din stilul bizantin și din cel romanic. Planul bisericilor e foarte felurit: circular, dreptunghiular, cruciform.",
+       "Care e punctul de plecare: bazilica cu trei nave, având navele laterale boltite, cu bolți semicilindrice, și cupolă centrală, hemisferică sau ovală, pe nava de mijloc.",
+       "Cum se apropie planul de cel cruciform: prin schimbarea transeptului și a mărimii navelor, ca să dea cât mai mult spațiu și cât mai multă lumină interiorului. Chorul dintre altar și naos se lățește, nava centrală se mărește, iar cele laterale se îngustează cât mai mult, fiind împinse tot mai spre zidurile de nord și de sud.",
+       "Ce domină în mijlocul edificiului: o singură cupolă, de mari dimensiuni, la susținerea căreia lucrează întreaga substructură; e domul, caracteristic bisericilor Renașterii. E supraînălțată pe un scurt tambur circular și e străpunsă de deschizături sau ferestre numeroase, pătrate, ovale sau circulare, care dau lumină multă.",
+       "De unde vine frumusețea exteriorului: din folosirea placajului de marmură sau de faianță albă și colorată, cu care sunt acoperite fațadele zidurilor. Dispar contraforții și arcurile butante. La fațada principală, care e centrul luării-aminte al meșterilor decoratori, predomină turnul central, nu cele laterale, ca în gotic.",
+       "Când e apogeul și prin ce se deosebesc artiștii: apogeul e atins în secolul al XVI-lea. Spre deosebire de artiștii rămași în mare parte anonimi ai monumentelor din perioada clasică a romanicului și a goticului, artiștii Renașterii sunt personalități de seamă și bine cunoscute, genii universale, ca Leonardo da Vinci, sau multilaterale, care creează în mai multe arte, ca Michelangelo, Sansovino, Michelozzo, mari arhitecți, sculptori și pictori în același timp.",
+       "Cei trei titani ai Renașterii italiene: Leonardo da Vinci, mort în 1519, care s-a deosebit mai ales ca pictor, dar a fost și mare arhitect, sculptor, inginer, muzician și om de știință; Rafael Sanzio, mort în 1520, unul dintre cei mai mari pictori ai lumii, dar și mare arhitect; și Michelangelo, mort în 1564, care a fost tot atât de mare ca arhitect, cât și ca pictor și sculptor.",
+       "Alți arhitecți de seamă: Filippo Brunelleschi, Donatello, socotit întemeietorul stilului florentin, Leon Battista Alberti, Bramante și Andrea Palladio.",
+       "De unde vine numele barocului: de la spaniolul barrueco, scoică sau perlă neregulată, adică neregulat, bizar, ciudat sau curios. E numit și stilul iezuit, fiindcă a fost cultivat și răspândit mai ales de călugării iezuiți.",
+       "Ce e, de fapt: denumirea care se dă de obicei fazei înaintate a Renașterii, așa cum a evoluat această artă în Italia, unde s-a născut și s-a dezvoltat mai mult, ca o reacție religioasă împotriva caracterului profan al Renașterii.",
+       "Cine a oblăduit această reacție: conducerea Bisericii Catolice, care urmărea pe de o parte să curețe arta Renașterii de excesele ei laicizante și păgâne, iar pe de alta să impresioneze, să zguduie sufletele credincioșilor și să le atragă prin forme și podoabe bogate și fantastice, folosind arta ca mijloc de luptă împotriva protestantismului; de aceea stilul baroc e numit și stilul Contrareformei.",
+       "Cât a domnit și unde s-a întins: barocul domină arta italiană până spre sfârșitul secolului al XVIII-lea; din Italia s-a întins și în Franța, Germania, Austria, Țările de Jos, Spania și chiar în Răsărit, în Rusia.",
+       "Care sunt trăsăturile: barocul e de fapt o dezvoltare și o mărire a formelor clasice din Renaștere, cu amănunte și porniri noi: edificii colosale ca proporții și cu înfățișare dramatică, fațade fastuoase cu frontoane schimbate în diferite chipuri, turnuri duble, cupole înalte și diforme, clădiri-anexe frumos împodobite, ferestre de forme neregulate. Navele colaterale dispar aproape cu totul.",
+       "Ce se schimbă în pictură: în podoaba picturală se leapădă temele profane și păgâne, nudurile și tipurile mitologice; în schimb podoaba se îmbogățește peste măsură cu motive în formă de încolăcituri și volute, cu coloane răsucite în formă de spirală, cu figuri fantastice.",
+       "Cum arată la urmă: liniile drepte se curbează, formele ovale se arcuiesc și iau forme din ce în ce mai sinuoase, suprafețele netede dispar cu totul sub povara de podoabe. Edificiile devin mai mult pricini pentru decor sau îngrămădiri de podoabe dintre cele mai felurite și mai bizare. În interior impresionează risipa de aur, argint, brocart, mătăsuri și tapițerii bogate, mobilier bogat și luxos.",
+       "Cine sunt artiștii de seamă: arhitecții Borromini, Bernini, autorul porticului din fața bisericii „Sfântul Petru”, Longhi și Sardi; dintre pictori, italianul Caravaggio, mort în 1609.",
+       "Ce e stilul rococo: faza din urmă a barocului, din a doua jumătate a secolului al XVIII-lea; numele vine de la francezul rocaille, scoică, adică rotund, încărcat, împopoțonat, numit în derâdere și stilul perucă.",
+       "Unde se naște și unde se cultivă: tot în Italia, ca o exagerare a barocului, dar e strămutat în Franța, unde e cultivat de preferință în vremea regilor Ludovic al XIV-lea și Ludovic al XV-lea, cam între 1700 și 1770; de aceea e numit uneori și stilul Louis XIV sau Louis XV.",
+       "Ce creează: mai mult opere laice, palate, dar și câteva biserici care se deosebesc prin eleganță, decor bogat și rafinat, de un gust feminin. Liniile drepte sunt înlocuite prin linii curbe, cercul prin oval. E o artă feminină, de un gust senzual, în care artiștii pun accentul pe amănuntele și rafinamentul decorului; arhitectul devine de fapt un decorator.",
+       "Unde ajunge: în arta rococoului, libertatea, fantezia și capriciul personal al artiștilor se arată, ca și în Renaștere, din ce în ce mai liber și mai fără frâu, dând viață unor edificii din care a fost izgonit orice spirit religios și care capătă înfățișări din ce în ce mai profane, semănând foarte puțin a biserici.",
+       "Ce e neoclasicismul: ultima înfățișare pe care o capătă Renașterea târzie în arta Apusului; se numește neoclasicism sau academism.",
+       "Când se naște și sub ce înrâuriri: în secolul al XVIII-lea, secolul filosof sau al luminilor, sub înrâurirea filosofiei și a literaturii iluministe germane, Lessing, Goethe, Klopstock, Herder, și a studiilor de arheologie clasică, cu săpăturile de la Pompei.",
+       "Cum se arată: ca un curent de admirație peste măsură pentru arta clasică păgână și de întoarcere la liniile ei simple și limpezi, ca o reacție împotriva formelor bizare și artificiale în care barocul și rococoul înecaseră curăția formelor de început ale Renașterii, din secolele XV–XVI.",
+       "Ce se caută: să se înlăture nu numai înnoirile baroce și rococo, ci și acelea care nu se potriveau cu cele antice. Se revine la linia dreaptă, care predomină în tot edificiul, se leapădă volutele și sinuozitățile formelor decorative de până atunci, păstrându-se numai coloanele răsucite.",
+       "Cum arată bisericile neoclasice: la exterior, seamănă cu niște temple antice, grecești sau romane, cu coloane.",
+       "Care e deosebirea de temei față de Renaștere: pe când arta Renașterii era o tălmăcire nouă, o recreație originală a formelor antice, neoclasicismul nu râvnește să ne dea decât copii sau reproduceri credincioase, mai mult sau mai puțin izbutite, ale monumentelor artei clasice păgâne.",
+       "Ce se schimbă în plan: în interior, bolțile sunt împodobite cu podoabe în relief și cu picturi în frescă. Transeptul lipsește uneori, fiindcă nu se găsește totdeauna în templele antice, iar absida altarului își reia forma clasică de semicerc, pe care o aveau bazilicile păgâne și creștine din antichitate.",
+       "Monumente neoclasice: biserica „Sainte-Geneviève” din Paris, zidită între 1745 și 1780 de arhitectul Soufflot, ca un templu grec cu coloane și cupolă înaltă de 80 de metri, prefăcută de la Revoluția franceză în Panteon național sau mausoleu al personalităților ilustre ale Franței.",
+       "Ce se petrece în secolele XIX–XX: geniul artistic al Apusului creștin, sleit parcă prin strădania de creație din Evul Mediu și de la începutul epocii moderne, se arată neputincios să mai facă ceva nou și vrednic în arta zidirii religioase.",
+       "De ce: fiind lipsit și de temeiul psihologic al râvnei și al evlaviei religioase adânci și puternice, care a însuflat și a călăuzit mâna și ochiul marilor artiști ai goticului și ai Renașterii, artiștii vremurilor din urmă și-au cheltuit energia și talentele mai mult în domeniul artei profane.",
+       "Ce fac, în arta religioasă: ctitorii și artiștii constructori se îndestulează ori să reproducă în întregime modele ale diferitelor stiluri mai vechi, ori să îmbine în unul și același monument elemente felurite, luate din toate stilurile și formulele trecutului, născând edificii de stiluri mixte, hibride, compozite sau eclectice.",
+       "Ce curent a readus goticul: în secolul al XIX-lea, în Franța, curentul romantismului a adus mai ales reînvierea goticului, reprezentat îndeosebi prin lucrările literare și restaurările marelui arhitect Viollet-le-Duc; în stil neogotic se clădesc biserici ca „Sainte-Clotilde” din Paris, biserica votivă a Mântuitorului din Viena și catedrala din New York.",
+       "Ce a încercat regele Bavariei: în Germania s-a arătat mai ales pornirea de întoarcere la formele curate ale vechilor stiluri; pentru aceasta, Ludovic I, regele Bavariei, a zidit în München patru biserici care să slujească drept model pentru zidirile viitoare: una în stil bazilical, „Sfântul Bonifaciu”, alta în stil bizantin, „a Tuturor Sfinților” din palatul regal, alta în stil romanic, „Sfântul Ludovic” a Universității, și alta în stil gotic, biserica parohială din cartierul Au.",
+       "Ce a adus materialul nou: folosirea cimentului și a betonului armat, care înlocuiește pe alocuri piatra și cărămida, folosite numai ele până atunci, a adus și în zidirea bisericilor o tehnică nouă și forme potrivite firii acestui material, dar uneori cu totul depărtate de formulele trecutului, născând edificii de forme și înfățișări bizare, care nu mai seamănă nici pe departe cu bisericile mai vechi, cum e biserica „Notre-Dame” din Raincy, în Franța, zidită în 1922 ca un turn piramidal foarte înalt."
+      ],
+      "extra": [
+       "Sursa: Pr. Prof. Ene Braniște, „Liturgica generală”, volumul I, aceeași secțiune despre stilurile apusene, paginile 500–520: Renașterea, barocul, rococoul, neoclasicismul și arhitectura apuseană în secolele XIX–XX.",
+       "Firul care leagă tot modulul, și care se cere la examen, e mutarea autorității: în romanic și gotic Biserica îndruma mâna meșterului, în Renaștere nu o mai îndrumă, iar de acolo urmează amândouă consecințele pe care le numește Braniște — felurimea nesfârșită a planurilor, deci lipsa unui tip normativ, și păgânizarea unora din monumente. Nu e o chestiune de gust: unde nu mai există o rânduială a Bisericii pentru locașul de cult, locașul ajunge expresia artistului, nu a credinței adunării. Așa se explică de ce la noi, în Răsărit, planul bisericii a rămas în linii mari același o mie de ani.",
+       "Cel mai interesant lucru de cântărit e barocul, fiindcă e o reacție bisericească îndreptățită care greșește ținta. Pornirea era dreaptă: să curețe arta de nuduri și de zei păgâni. Dar mijlocul ales a fost impresionarea, zguduirea sufletelor prin forme bogate și fantastice, arta ca armă de luptă împotriva protestantismului. De aceea barocul ajunge la risipă de aur și la edificii care sunt „pricini pentru decor”. Lecția e că nu orice reacție dreaptă naște artă dreaptă: dacă scopul e să impresionezi, ai mutat deja omul din rugăciune în uimire.",
+       "Pentru încheiere ține minte diagnosticul lui Braniște pentru secolele XIX–XX, fiindcă e dur și memorabil: geniul artistic al Apusului se arată neputincios să mai creeze ceva nou, lipsit de temeiul psihologic al evlaviei adânci care călăuzise mâna meșterilor goticului, iar ce rămâne sunt copii și stiluri hibride. Observă și încercarea regelui Ludovic I al Bavariei, care zidește patru biserici-model în patru stiluri: e semnul cel mai limpede al unei epoci care nu mai are un stil al său, ci alege dintre cele ale altora."
+      ],
+      "termeni": [
+       [
+        "umanism",
+        "Reașezarea omului în mijlocul grijilor filosofice și artistice."
+       ],
+       [
+        "domul",
+        "Cupola unică, mare, de pe tambur circular; caracteristică bisericilor Renașterii."
+       ],
+       [
+        "baroc",
+        "De la barrueco, perlă neregulată; numit și stilul iezuit și stilul Contrareformei."
+       ],
+       [
+        "rococo",
+        "De la rocaille, scoică; faza din urmă a barocului, numită și stilul Louis XIV sau XV."
+       ],
+       [
+        "neoclasicism (academism)",
+        "Întoarcerea la templul antic; copii, nu tălmăciri noi."
+       ],
+       [
+        "stiluri eclectice",
+        "Edificiile mixte, hibride, ale secolelor XIX–XX."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Când și unde se naște Renașterea și care sunt pricinile ei?",
+        "În Italia, mai întâi în Florența, spre sfârșitul Evului Mediu, secolele XV–XVI, sub înrâurirea studiului clasicismului, adus în Apus de personalitățile culturale ale Bizanțului fugite după căderea Imperiului de Răsărit sub turci, în 1453. Pricinile sunt multe: renașterea literară și filosofică, ce o premerge pe cea artistică în secolul al XIV-lea, cu Dante, Petrarca și Boccaccio; studiul atent al rămășițelor artei clasice greco-romane, mai numeroase în Italia; sprijinul material și moral dat artiștilor de republicile rivale și înfloritoare din Italia; și născocirea tiparului și a gravurii, care îngăduia răspândirea operelor clasice și a tratatelor despre arta antică, precum cel al lui Vitruvius. Spiritul ei se arată ca o pornire de întoarcere la arta Romei și Greciei antice, cu reașezarea omului în mijlocul grijilor filosofice și artistice, și e totodată o reacție împotriva spiritului feudal, iubitor de forță, brutal și masiv, al Evului Mediu."
+       ],
+       [
+        "Ce se schimbă în raportul dintre Biserică și artist?",
+        "Autoritatea Bisericii nu mai îndrumă lucrarea meșterilor constructori și decoratori, ca în romanic și gotic, ci voința, personalitatea și fantezia artiștilor se arată liber și nestingherit în alegerea planurilor, a formelor constructive, a subiectelor și a motivelor decorative. De aici urmează, întâi, o felurime nesfârșită a planurilor, a formelor arhitectonice și decorative, deci greutatea de a statornici un tip uniform sau normativ al bisericilor Renașterii; al doilea, caracterul laicizat sau păgânizat al unora dintre aceste monumente, mai ales în pictura murală, în care se răsfață chipuri de dumnezei păgâni, figuri mitologice, fauni, nimfe, sibile și satiri, sau chipuri omenești robuste și uriașe, adesea nuduri, care înalță frumusețea trupească, ca în Capela Sixtină. Totodată, sculptura și pictura nu mai sunt arte ajutătoare ale arhitecturii, ci nasc opere de sine stătătoare: arta se laicizează."
+       ],
+       [
+        "Care sunt trăsăturile arhitecturale ale bisericii renascentiste?",
+        "Predomină linia orizontală, a stilului clasic, îmbinată cu linia curbă din bizantin și romanic, iar planul e foarte felurit: circular, dreptunghiular, cruciform. Punctul de plecare e bazilica cu trei nave, cu navele laterale boltite și cupolă centrală pe nava de mijloc; planul bazilical se apropie de cel cruciform prin schimbarea transeptului și a mărimii navelor, ca să dea mai mult spațiu și lumină: chorul se lățește, nava centrală se mărește, cele laterale se îngustează. În mijloc domină o singură cupolă de mari dimensiuni, domul, supraînălțată pe un scurt tambur circular și străpunsă de ferestre numeroase. Frumusețea exteriorului vine din placajul de marmură sau faianță albă și colorată; dispar contraforții și arcurile butante, iar la fațada principală predomină turnul central, nu cele laterale, ca în gotic. Apogeul e în secolul al XVI-lea, iar artiștii, spre deosebire de cei anonimi ai romanicului și goticului, sunt personalități cunoscute: cei trei titani sunt Leonardo da Vinci, Rafael și Michelangelo."
+       ],
+       [
+        "Ce este barocul și de ce se numește stilul Contrareformei?",
+        "Numele vine de la spaniolul barrueco, perlă neregulată, adică neregulat, bizar, ciudat; e numit și stilul iezuit, fiindcă a fost răspândit mai ales de iezuiți. E denumirea dată fazei înaintate a Renașterii, așa cum a evoluat în Italia, ca o reacție religioasă împotriva caracterului profan al Renașterii, oblăduită de conducerea Bisericii Catolice, care urmărea pe de o parte să curețe arta de excesele laicizante și păgâne, iar pe de alta să impresioneze și să zguduie sufletele credincioșilor prin forme și podoabe bogate și fantastice, folosind arta ca mijloc de luptă împotriva protestantismului: de aceea se numește și stilul Contrareformei. Trăsăturile: edificii colosale cu înfățișare dramatică, fațade fastuoase, turnuri duble, cupole înalte și diforme, ferestre neregulate, navele colaterale dispărând aproape cu totul; în pictură se leapădă nudurile și temele mitologice, dar podoaba se îmbogățește peste măsură cu volute, coloane răsucite și figuri fantastice, iar edificiile devin pricini pentru decor, cu risipă de aur, argint și mătăsuri în interior."
+       ],
+       [
+        "Care e deosebirea dintre rococo și neoclasicism?",
+        "Rococoul e faza din urmă a barocului, din a doua jumătate a secolului al XVIII-lea, cu numele de la rocaille, scoică, adică rotund, încărcat, împopoțonat, numit în derâdere și stilul perucă; se naște tot în Italia, ca exagerare a barocului, dar e cultivat în Franța în vremea lui Ludovic al XIV-lea și al XV-lea, de unde și numele de stilul Louis XIV sau XV. Creează mai mult opere laice, înlocuiește liniile drepte cu linii curbe și cercul cu ovalul, e o artă feminină, de gust senzual, în care arhitectul devine decorator, iar din edificii a fost izgonit orice spirit religios. Neoclasicismul sau academismul e, dimpotrivă, ultima înfățișare a Renașterii târzii: născut în secolul al XVIII-lea sub înrâurirea iluminismului german și a săpăturilor de la Pompei, e o admirație peste măsură pentru arta clasică păgână și o întoarcere la liniile ei simple, ca reacție împotriva formelor bizare ale barocului și rococoului. Se revine la linia dreaptă, bisericile seamănă la exterior cu temple antice cu coloane, transeptul lipsește uneori, iar absida își reia forma de semicerc; deosebirea de temei față de Renaștere e că aceea era o tălmăcire nouă a formelor antice, pe când neoclasicismul nu dă decât copii credincioase."
+       ],
+       [
+        "Ce se petrece în arhitectura bisericească apuseană în secolele XIX–XX?",
+        "Geniul artistic al Apusului creștin, sleit parcă prin strădania de creație din Evul Mediu și de la începutul epocii moderne, se arată neputincios să mai facă ceva nou și vrednic în arta zidirii religioase; lipsit și de temeiul psihologic al râvnei și evlaviei adânci care călăuzise mâna marilor artiști ai goticului și ai Renașterii, artiștii vremurilor din urmă și-au cheltuit energia mai mult în arta profană. În arta religioasă ei ori reproduc în întregime modele ale stilurilor mai vechi, ori îmbină în același monument elemente din toate stilurile trecutului, născând edificii mixte, hibride, eclectice. În secolul al XIX-lea, romantismul a adus în Franța reînvierea goticului, prin Viollet-le-Duc, iar în Germania s-a arătat pornirea de întoarcere la formele curate ale vechilor stiluri: Ludovic I, regele Bavariei, a zidit în München patru biserici-model, în stil bazilical, bizantin, romanic și gotic. Cimentul și betonul armat au adus o tehnică nouă și forme potrivite firii acestui material, dar uneori cu totul depărtate de trecut, cum e „Notre-Dame” din Raincy, zidită în 1922 ca un turn piramidal foarte înalt."
+       ]
+      ],
+      "test": [
+       [
+        "Stilul Renașterii se ivește mai întâi în:",
+        [
+         "Roma",
+         "Florența",
+         "Veneția"
+        ],
+        1
+       ],
+       [
+        "În Renaștere, planurile bisericilor sunt:",
+        [
+         "uniforme, după un tip normativ",
+         "de o felurime nesfârșită, fără un tip uniform",
+         "numai cruciforme"
+        ],
+        1
+       ],
+       [
+        "Cupola unică și mare a bisericilor Renașterii se numește:",
+        [
+         "tambur",
+         "domul",
+         "calotă"
+        ],
+        1
+       ],
+       [
+        "Barocul se numește și:",
+        [
+         "stilul academic",
+         "stilul iezuit și stilul Contrareformei",
+         "stilul perucă"
+        ],
+        1
+       ],
+       [
+        "Neoclasicismul, față de Renaștere:",
+        [
+         "dă o tălmăcire nouă a formelor antice",
+         "nu dă decât copii credincioase ale monumentelor antice",
+         "leapădă cu totul antichitatea"
+        ],
+        1
+       ],
+       [
+        "Cele patru biserici-model din München au fost zidite de:",
+        [
+         "Viollet-le-Duc",
+         "Ludovic I, regele Bavariei",
+         "arhitectul Soufflot"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "22. Cele mai vechi locașuri de cult de pe pământul românesc",
+      "intro": "Locașuri creștine de cult au început să se zidească pe teritoriul României încă din secolul al IV-lea. Modulul dă bazilicile paleocreștine din Dobrogea, cele mai vechi biserici bizantine descoperite la noi și cele câteva biserici apusene din vremea stăpânirii ungurești dinainte de 1330.",
+      "retine": "Bisericile ridicate pe pământul românesc din secolul al IV-lea până azi reprezintă toate stilurile de artă enumerate până acum, începând cu cel bazilical și sfârșind cu diferitele forme ale stilului bizantin, primit în arhitectura noastră.",
+      "ob": [
+       "să arăți de când se zidesc locașuri de cult la noi și unde sunt cele mai multe bazilici",
+       "să numești cetățile dobrogene cu bazilici și să dai felul acestora",
+       "să dai cele mai vechi biserici de stil bizantin descoperite la noi",
+       "să arăți ce biserici apusene s-au zidit înainte de 1330 și de ce"
+      ],
+      "puncte": [
+       "De când se zidesc locașuri creștine de cult pe teritoriul de astăzi al României: încă din secolul al IV-lea.",
+       "Ce reprezintă bisericile ridicate de atunci până azi, în diferitele ținuturi ale pământului românesc: toate stilurile de artă înșirate până acum, începând cu cel bazilical și sfârșind cu diferitele forme ale stilului bizantin, primit în arhitectura noastră.",
+       "Cărui stil aparțin cele mai vechi locașuri creștine zidite pe pământul românesc: stilului bazilical din epoca paleocreștină.",
+       "Unde au fost ridicate cele mai multe: mai ales în Dobrogea de astăzi, vechea provincie Sciția Minor a Imperiului Roman, între secolele IV–VII, în vechile cetăți greco-romane.",
+       "Care sunt aceste cetăți: Tomis, Constanța de azi; Callatis, Mangalia de azi; Histria, pe malul lacului Sinoe; Tropaeum Traiani, Adamclisi de azi; Axiopolis, lângă Cernavodă; Dinogeția, satul Garvăn de azi, județul Tulcea; Argamum, Dolojman; Ibida, Slava Rusă, județul Tulcea; Troesmis, Iglița, județul Tulcea; Ulmetum, Pantelimon; Noviodunum, Isaccea; Berroe, pe malul dobrogean al Dunării, lângă Dăieni; și Capidava, pe malul Dunării, între Cernavodă și Hârșova.",
+       "De ce fel sunt aceste bazilici: în general bazilici de tip elenistic, cu câte trei nave și de mici dimensiuni, zidite din piatră și având uneori și felurite anexe, baptisterii, cripte sau gropnițe, diaconicoane.",
+       "Ce au fost: cele mai multe au fost biserici de parohie, basilicae ecclesiae, intra muros, iar câteva au fost bazilici cimiteriale, extra muros.",
+       "Cum au pierit și cum au ieșit la iveală: dărâmate în cea mai mare parte de avari, în secolul al VII-lea, odată cu cetățile respective, urmele lor, temelii, rămășițe de ziduri, bucăți de coloane, au ieșit la iveală prin săpăturile arheologice începute spre sfârșitul secolului al XIX-lea și continuate în secolul al XX-lea cu multă intensitate.",
+       "Unde s-au mai descoperit bazilici paleocreștine, în restul țării: în Oltenia, la Sucidava, lângă Celei, și în Banat, la Giridava-Morisena, azi Cenad.",
+       "Unde ni s-au păstrat cele mai vechi biserici de stil bizantin descoperite până acum pe teritoriul țării: tot în Dobrogea, din vremea în care această provincie era organizată ca un ducat, o themă, a Imperiului Bizantin, din secolul al X-lea înainte.",
+       "Care sunt ele: bisericuțele săpate în masivul de cretă de la Basarabi, secolul al X-lea; bisericuța cimiterială în plan pătrat și cu cupolă, din fosta cetate romano-bizantină Dinogeția, satul Garvăn de azi, secolele X–XI; și bisericuța mănăstirească de la Cetățuia, lângă Niculițel, cea mai veche biserică în plan treflat descoperită până acum la noi, din secolele XI–XII. Toate au fost descoperite prin săpăturile arheologice făcute în decursul secolului al XX-lea.",
+       "Ce s-a mai păstrat din vremea de dinainte de organizarea Țărilor Românești, adică dinainte de secolul al XIV-lea: rămășițe de biserici de tipul bizantin cel mai simplu, protobizantin, zidite din piatră și cărămidă, la Turnu Severin: două bisericuțe-sală, de plan dreptunghiular, despărțite în pronaos și naos sfârșit cu absida altarului, amândouă din secolul al XIII-lea.",
+       "Ce alte biserici aparțin probabil aceleiași vremi și aceluiași stil: cele pe temeliile cărora s-au ridicat cu vremea altele, de pildă întâia biserică a Mănăstirii Vodița, lângă Turnu Severin, cea mai veche biserică a Mănăstirii Coșuștea-Crivelnicu, lângă Ilovăț, județul Caraș-Severin, și biserica întâi a Palatului domnesc de la Curtea de Argeș, înlocuită în secolul al XIV-lea cu „Sfântul Nicolae” Domnesc.",
+       "Ce s-a petrecut în vremea de început a organizării statelor românești de tip feudal, secolele XIII–XIV: stilul bizantin a suferit, în Muntenia și Oltenia, o scurtă și trecătoare concurență din partea stilurilor arhitectonice apusene.",
+       "Prin ce sunt reprezentate acestea: prin câteva biserici de tip romanic și de tip gotic, zidite sub înrâurirea stăpânirii ungurești dinainte de 1330.",
+       "Care sunt ele: două la Câmpulung, una ortodoxă de tip bazilical romanic, de sub actuala biserică a Mănăstirii Negru-Vodă, în care au fost îngropați cei întâi Basarabi, și alta catolică, de tip gotic, din secolul al XIII-lea, înlocuită cu actuala biserică a Bărăției; și una la Turnu Severin, de tip gotic, din întâia jumătate a secolului al XIV-lea."
+      ],
+      "extra": [
+       "Sursa: Pr. Prof. Ene Braniște, „Liturgica generală”, volumul I, capitolul despre arhitectura bisericească la români de la începuturi până azi, secțiunile 1 și 2, paginile 521–527.",
+       "Lista cetăților dobrogene se cere la examen și e singura parte a modulului care trebuie învățată pe de rost; restul se înțelege citind o dată. Reține cel puțin șirul lor cu numele de astăzi alături: Tomis-Constanța, Callatis-Mangalia, Tropaeum Traiani-Adamclisi, Dinogeția-Garvăn, Ibida-Slava Rusă, Troesmis-Iglița, Ulmetum-Pantelimon, Noviodunum-Isaccea. Și reține forma lor: bazilici de tip elenistic, cu trei nave, de mici dimensiuni, din piatră, unele cu baptisterii și gropnițe.",
+       "Lucrul cel mai de folos pentru cultura ta de teolog e vechimea pe care o dovedesc aceste pietre: din secolul al IV-lea, adică din aceeași generație cu Sinodul I Ecumenic, se zidesc biserici cu trei nave și cu baptisteriu pe pământul Dobrogei. Nu e o creștinare târzie, adusă de alții, ci o Biserică organizată, cu parohii intra muros și cimitire creștine extra muros, care își are episcopii ei la Tomis. Când se pune întrebarea de la ce dată putem vorbi de creștinism pe teritoriul nostru, răspunsul nu e un argument de credință, ci un dosar de temelii săpate.",
+       "Observă și amănuntul despre bisericile apusene de la Câmpulung și Turnu Severin, fiindcă e un caz rar: bazilica romanică de sub Negru-Vodă e ortodoxă, iar în ea au fost îngropați cei întâi Basarabi. Adică o biserică ortodoxă zidită în stil apusean, în vremea stăpânirii ungurești de dinainte de 1330. E dovada că stilul nu hotărăște credința locașului; abia după organizarea Mitropoliei la 1359 stilul bizantin a fost consacrat ca stil oficial al Bisericii românești."
+      ],
+      "termeni": [
+       [
+        "Sciția Minor",
+        "Vechea provincie romană, Dobrogea de astăzi, cu cele mai multe bazilici paleocreștine."
+       ],
+       [
+        "basilicae ecclesiae (intra muros)",
+        "Bazilicile de parohie, dinlăuntrul cetății."
+       ],
+       [
+        "bazilici cimiteriale (extra muros)",
+        "Bazilicile din afara cetății, lângă cimitire."
+       ],
+       [
+        "Basarabi",
+        "Bisericuțele săpate în masivul de cretă, secolul al X-lea."
+       ],
+       [
+        "Dinogeția (Garvăn)",
+        "Bisericuța cimiterială în plan pătrat și cu cupolă, secolele X–XI."
+       ],
+       [
+        "Cetățuia-Niculițel",
+        "Cea mai veche biserică în plan treflat descoperită la noi, secolele XI–XII."
+       ],
+       [
+        "biserică-sală",
+        "Planul dreptunghiular simplu, pronaos și naos cu absida altarului; Turnu Severin."
+       ]
+      ],
+      "intrebari": [
+       [
+        "De când se zidesc locașuri de cult pe pământul românesc și cărui stil aparțin cele mai vechi?",
+        "Locașuri creștine de cult au început să se zidească pe teritoriul de astăzi al României încă din secolul al IV-lea, iar bisericile ridicate de atunci până azi reprezintă toate stilurile de artă înșirate până acum, începând cu cel bazilical și sfârșind cu diferitele forme ale stilului bizantin primit în arhitectura noastră. Cele mai vechi locașuri aparțin stilului bazilical din epoca paleocreștină, iar cele mai multe au fost ridicate în Dobrogea de astăzi, vechea provincie Sciția Minor a Imperiului Roman, între secolele IV–VII, în vechile cetăți greco-romane."
+       ],
+       [
+        "Care sunt cetățile dobrogene cu bazilici și cum arată acestea?",
+        "Tomis, Constanța de azi; Callatis, Mangalia; Histria, pe malul lacului Sinoe; Tropaeum Traiani, Adamclisi; Axiopolis, lângă Cernavodă; Dinogeția, satul Garvăn; Argamum, Dolojman; Ibida, Slava Rusă; Troesmis, Iglița; Ulmetum, Pantelimon; Noviodunum, Isaccea; Berroe, lângă Dăieni; și Capidava, între Cernavodă și Hârșova. Sunt în general bazilici de tip elenistic, cu câte trei nave și de mici dimensiuni, zidite din piatră și având uneori anexe, baptisterii, cripte sau gropnițe, diaconicoane. Cele mai multe au fost biserici de parohie, intra muros, iar câteva bazilici cimiteriale, extra muros. Dărâmate în cea mai mare parte de avari în secolul al VII-lea, odată cu cetățile, urmele lor au ieșit la iveală prin săpăturile începute spre sfârșitul secolului al XIX-lea. În restul țării s-au mai descoperit bazilici paleocreștine în Oltenia, la Sucidava lângă Celei, și în Banat, la Giridava-Morisena, azi Cenad."
+       ],
+       [
+        "Care sunt cele mai vechi biserici de stil bizantin descoperite la noi?",
+        "Tot în Dobrogea, din vremea în care provincia era organizată ca ducat, themă, a Imperiului Bizantin, din secolul al X-lea înainte: bisericuțele săpate în masivul de cretă de la Basarabi, din secolul al X-lea; bisericuța cimiterială în plan pătrat și cu cupolă din fosta cetate romano-bizantină Dinogeția, satul Garvăn, secolele X–XI; și bisericuța mănăstirească de la Cetățuia, lângă Niculițel, cea mai veche biserică în plan treflat descoperită până acum la noi, din secolele XI–XII. Toate au fost descoperite prin săpăturile arheologice din decursul secolului al XX-lea. Din aceeași vreme, dinainte de secolul al XIV-lea, s-au păstrat și rămășițe de biserici de tip protobizantin la Turnu Severin: două bisericuțe-sală, de plan dreptunghiular, despărțite în pronaos și naos cu absida altarului, amândouă din secolul al XIII-lea; probabil aceleiași epoci aparțin și bisericile de sub Vodița, Coșuștea-Crivelnicu și biserica întâi a Palatului domnesc de la Curtea de Argeș."
+       ],
+       [
+        "Ce biserici apusene s-au zidit la noi înainte de 1330?",
+        "În vremea de început a organizării statelor românești de tip feudal, secolele XIII–XIV, stilul bizantin a suferit în Muntenia și Oltenia o scurtă și trecătoare concurență din partea stilurilor apusene, reprezentate prin câteva biserici de tip romanic și gotic, zidite sub înrâurirea stăpânirii ungurești dinainte de 1330. Două sunt la Câmpulung: una ortodoxă, de tip bazilical romanic, de sub actuala biserică a Mănăstirii Negru-Vodă, în care au fost îngropați cei întâi Basarabi, și alta catolică, de tip gotic, din secolul al XIII-lea, înlocuită cu actuala biserică a Bărăției; iar una la Turnu Severin, de tip gotic, din întâia jumătate a secolului al XIV-lea."
+       ]
+      ],
+      "test": [
+       [
+        "Cele mai vechi locașuri de cult de pe pământul românesc aparțin stilului:",
+        [
+         "bizantin",
+         "bazilical paleocreștin",
+         "romanic"
+        ],
+        1
+       ],
+       [
+        "Cele mai multe bazilici paleocreștine au fost ridicate în:",
+        [
+         "Oltenia",
+         "Dobrogea, vechea Sciția Minor",
+         "Banat"
+        ],
+        1
+       ],
+       [
+        "Bazilicile dobrogene sunt, în general:",
+        [
+         "de tip roman, cu cinci nave",
+         "de tip elenistic, cu trei nave și de mici dimensiuni",
+         "rotonde"
+        ],
+        1
+       ],
+       [
+        "Cea mai veche biserică în plan treflat descoperită la noi este la:",
+        [
+         "Basarabi",
+         "Cetățuia, lângă Niculițel",
+         "Dinogeția"
+        ],
+        1
+       ],
+       [
+        "Bazilicile dobrogene au fost dărâmate, în cea mai mare parte, de:",
+        [
+         "turci",
+         "avari, în secolul al VII-lea",
+         "goți"
+        ],
+        1
+       ],
+       [
+        "Bazilica romanică de sub Mănăstirea Negru-Vodă din Câmpulung era:",
+        [
+         "catolică",
+         "ortodoxă, cu mormintele celor întâi Basarabi",
+         "armeană"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "23. Arhitectura bisericească în Țara Românească, secolele XIV–XIX",
+      "intro": "Odată cu organizarea Mitropoliei la 1359, stilul bizantin a fost consacrat ca stil oficial al Bisericii românești. Modulul urmărește drumul lui la noi, de la „Sfântul Nicolae” Domnesc din Curtea de Argeș până la Stavropoleos: tipul constantinopolitan, cel sârbo-bizantin, Neagoe Basarab, stilul vechi muntenesc, Matei Basarab și stilul brâncovenesc.",
+      "retine": "Monumentele brâncovenești reprezintă desăvârșirea sau maturizarea stilului autohton și totodată cea mai înaltă izbândă a geniului muntenesc în arta zidirii bisericești. Ele se caracterizează prin armonia și eleganța proporțiilor și prin bogata lor podoabă sculpturală, cu unele înrâuriri noi, apusene, ale stilului Renașterii, și au în general planul triconc, cu clopotniță pe pronaos și pridvor deschis în față, sprijinit pe stâlpi frumos sculptați.",
+      "ob": [
+       "să arăți când și cum a fost consacrat stilul bizantin la noi și pe ce căi venea înrâurirea",
+       "să dai cele mai vechi biserici de zid păstrate și tipul lor",
+       "să explici ce aduc bisericile de tip sârbo-bizantin și schimbarea pilaștrilor",
+       "să arăți ce aduc Dealu și Curtea de Argeș a lui Neagoe, și tipul athonit",
+       "să dai trăsăturile stilului vechi muntenesc, ale epocii lui Matei Basarab și ale stilului brâncovenesc"
+      ],
+      "puncte": [
+       "Ce s-a petrecut în Țara Românească odată cu întărirea organizării de stat și bisericești, în secolul al XIV-lea: stilul bizantin, deja încetățenit la noi încă din vremea stăpânirii politice bizantine, a fost consacrat definitiv ca stil oficial de artă al Bisericii românești, organizată ca Mitropolie la 1359, sub directa atârnare de Patriarhia Ecumenică din Bizanț.",
+       "Pe ce căi se lucrează de acum înrâurirea Bizanțului asupra arhitecturii noastre: fie de-a dreptul, prin meșteri aduși de la Constantinopol de cei întâi voievozi ai noștri, fie pe ocolite, prin meșteri veniți din ținuturile ortodoxe de la sud de Dunăre, Bulgaria, Serbia și Muntele Athos, ori din Răsărit, Turcia și Armenia.",
+       "Care sunt cele mai vechi biserici românești de zid, piatră și cărămidă, păstrate până astăzi: bisericile „Sân-Nicoară” și „Sfântul Nicolae” Domnesc din Curtea de Argeș, zidite în vremea întemeierii Țării Românești, înainte de anul 1352.",
+       "Ce tip reprezintă amândouă: tipul bizantino-constantinopolitan, adică stilul bizantin cel mai curat, format întâi în capitala imperiului în vremea împăraților macedoneni, secolele IX–XI, și răspândit apoi în toată Peninsula Balcanică.",
+       "Cum e „Sân-Nicoară”: are plan dreptunghiular simplu, alcătuit dintr-un pronaos, acoperit la început cu boltă semicilindrică transversală și însoțit de un înalt turn de aspect apusean, un naos acoperit cu boltă semicilindrică longitudinală și un altar semicircular în interior și cu trei laturi la exterior, însoțit de două mici nișe, absidiole, slujind de proscomidiar și diaconicon.",
+       "Cum e „Sfântul Nicolae” Domnesc: păstrată în întregime, restaurată între 1911 și 1920, fostă paraclis al Curții domnești de la Argeș, de dimensiuni mai mari, are același plan și aceeași împărțire dinlăuntru ca „Sân-Nicoară”, dar naosul e acoperit cu patru bolți semicilindrice așezate în cruce, în jurul unei turle cu cupolă, sprijinită pe patru pilaștri din interiorul naosului; e un plan de cruce greacă înscrisă, adică văzută numai la exteriorul acoperișului.",
+       "Cum e materialul la amândouă: piatra și cărămida sunt lăsate aparente și fără nicio podoabă decorativă decât aceea care iese din deosebirile de culoare pe care le dau șirurile orizontale de piatră, alternate cu cele de cărămidă.",
+       "Ce preț are „Sfântul Nicolae” Domnesc: prin simplitatea planului și masivitatea zidirii, care îi dau un aspect de echilibru, de trăinicie și de sobră eleganță, ca și prin calitatea frescelor care acoperă pereții, multe dintre ele din secolul al XIV-lea, el e nu numai cea mai veche dintre toate bisericile românești păstrate până azi în forma lor de la început, ci totodată și monumentul cel mai de preț al artei bizantine din țara noastră.",
+       "Ce s-a petrecut în a doua jumătate a secolului al XIV-lea: cuceririle turcești din Balcani pun capăt înrâuririi bizantine venite de-a dreptul din Constantinopol și o înlocuiesc cu cele venite prin Serbia și Bulgaria, țări în care se făcuseră până atunci monumente însemnate ale artei bizantine, cu potriviri locale.",
+       "Care sunt bisericile de tip sârbo-bizantin de la noi: Vodița II, zidită de Sfântul Nicodim pe la 1370, azi numai ruine; Tismana, zidită puțin mai târziu și refăcută în secolele XVI, XVIII și XIX; Cozia, zidită de Mircea cel Bătrân pe la 1386, cea mai însemnată și mai bine păstrată; Brădet și Cotmeana, în județul Argeș, amândouă zidite tot în vremea lui Mircea cel Bătrân.",
+       "Prin ce se caracterizează toate acestea: prin planul treflat sau trilobat, cu abside sau sânuri rotunjite la naos, prin procedee noi de sprijinire a bolților care acoperă naosul și prin pornirea spre forme mai înalte.",
+       "Care e schimbarea cea mai însemnată: turla cu cupolă se sprijină în interior pe patru arcuri mari, două longitudinale mai înguste și două transversale mai late, dar pilaștrii care le susțin nu mai sunt în interiorul naosului, ca la „Sfântul Nicolae” Domnesc, ci sunt adosați, adică alipiți de fața dinlăuntru a zidurilor laterale, lăsând astfel liber tot spațiul din naos.",
+       "Ce soartă a avut acest sistem: va fi primit definitiv, fiind generalizat la toate bisericile românești de acum înainte.",
+       "Ce s-a făcut la începutul secolului al XVI-lea: două monumente care, din punct de vedere arhitectonic, par să fie opera unor meșteri constructori autohtoni, dar care în decorul sculptural al fațadelor arată vădite înrâuriri răsăritene, de origine turcească, armeană și georgiană.",
+       "Care sunt: biserica Mănăstirii Dealu de lângă Târgoviște, zidită de Radu cel Mare în jurul anului 1500, și vestita biserică a mănăstirii din Curtea de Argeș, zidită de Sfântul Neagoe Basarab între 1512 și 1517, pe locul vechii catedrale mitropolitane a țării, din secolul al XIV-lea, și restaurată în a doua jumătate a secolului al XIX-lea de arhitectul francez André Lecomte du Noüy.",
+       "Ce păstrează și ce aduc: amândouă păstrează planul treflat al bisericilor de tip sârbo-bizantin, dar aduc o lărgire a pronaosului.",
+       "De ce e Curtea de Argeș un monument singular: îndeosebi ea, cu pronaosul lărgit, care trebuia să ajungă gropniță domnească a familiei ctitorilor, și cu bogatul decor sculptural din afară, alcătuit din brâul median, panouri cu rame de marmură, rozete și stalactitele cornișei, e un monument singular și unic în întreaga arhitectură bisericească răsăriteană, care a stârnit admirația poporului și a tuturor cercetătorilor.",
+       "Care e ultima fază a înrâuririi bizantine indirecte: cea prin filiera Muntelui Athos, în vremea Sfântului Neagoe Basarab, care, în afară de minunea de la Curtea de Argeș, a ctitorit două monumente de tip athonit: biserica de astăzi a Mănăstirii Snagov, zidită în locul celei vechi pe la 1517, și fosta catedrală mitropolitană din Târgoviște, dărâmată la începutul secolului al XX-lea de arhitectul Lecomte du Noüy și înlocuită cu alta.",
+       "Ce e, de fapt, Snagovul: o îmbinare a celor două tipuri de până atunci la noi, cel constantinopolitan și cel sârbesc. Păstrează turla principală a naosului, sprijinită pe cei patru stâlpi din interiorul naosului, ca la „Sfântul Nicolae” Domnesc, dar primește planul treflat al bisericilor sârbo-bizantine, cu sânuri la naos, și arată pornirea de a înmulți turlele.",
+       "Ce element nou aduce: un pronaos în formă de pridvor, la început deschis pe trei laturi și sprijinit pe stâlpi; mai târziu spațiile dintre stâlpi au fost umplute cu zidărie, prefăcând pridvorul deschis în pronaos închis. Acest pronaos are în mijloc, ca și naosul, patru stâlpi puternici, care susțin o turlă tot atât de mare ca cea de pe naos. Două turle mai mici se ridică peste absidiolele altarului la Snagov, iar vechea catedrală mitropolitană din Târgoviște avea în total opt turle, dar păstra planul dreptunghiular al bisericii „Sfântul Nicolae” de la Curtea de Argeș.",
+       "Ce reprezintă tot cursul secolului al XVI-lea, după Neagoe Basarab: faza de formare a unei școli locale în arhitectura bisericească din Țara Românească; se dezvoltă așa-numitul stil vechi românesc sau muntenesc.",
+       "Ce s-a format: o școală de meșteri constructori, sculptori și decoratori băștinași, care nu mai copiază modele străine, ci aleargă la imitarea vechilor zidiri din țară, prefăcând elementele străine într-un spirit nou, potrivit cu gusturile, putințele și împrejurările locale.",
+       "Ce biserici se înalță: o grupă numeroasă de biserici de mici dimensiuni, cele mai multe la țară și, în cea mai mare parte, ctitorii boierești.",
+       "Cum sunt alcătuite: au în general planul treflat de tip sârbesc, mai rar planul drept sau cruciform înscris, și proporții armonioase, fiind alcătuite din pronaos cu o turlă, despărțit de naos prin zid cu ușă sau prin coloane, naos cu turlă și altar semicircular, la început simplu, apoi cu cele două absidiole laterale.",
+       "Ce element nou apare: deocamdată răzleț, la fațada de apus, pridvorul pe arcade deschise.",
+       "Ce material și ce decor: ca material se folosește aproape numai cărămida, iar decorul din afară e alcătuit din brâul median, care încinge toată biserica, despărțind suprafața fațadelor în două registre, împodobite cu panouri sfârșite în arcade, și din alternanța fâșiilor orizontale de cărămizi aparente cu fâșiile de cărămizi tencuite, care înlocuiesc piatra, cele din urmă fiind despărțite în compartimente dreptunghiulare prin cărămizi aparente, așezate vertical din loc în loc.",
+       "Care sunt bisericile mai însemnate din secolul al XVI-lea: biserica fostei Mănăstiri Valea, din comuna Tițești, județul Argeș, zidită de Petru Voievodul, zis Radu Paisie, la 1537; biserica din Stănești-Vâlcea, zidită în același an de boierii Buzești; bolnița Mănăstirii Cozia, zidită la 1542 de Radu Paisie; Biserica Curtea Veche din București, zidită de Mircea Ciobanul înainte de 1559; biserica fostei Mănăstiri Bucovăț de lângă Craiova, 1570; Cobia, 1572; Tutana, 1589; Mărcuța de lângă București, 1588–1592; dar mai ales biserica fostei Mănăstiri Mihai-Vodă din București, ctitorie din 1591 a lui Mihai Viteazul, la care podoaba sculpturală a fațadelor e chintesența și împlinirea strălucită a formelor decorative căutate până atunci.",
+       "Care e monumentul izolat al acestui secol: biserica domnească din Târgoviște, zidită de Petru Cercel în 1583, care imită planul vechii Mitropolii din Târgoviște.",
+       "Ce reprezintă secolul al XVII-lea: o epocă de înflorire a arhitecturii noastre bisericești, mai ales sub domnia lui Matei Basarab, 1632–1653, când se zidesc o mulțime de biserici, ctitorite de domn însuși sau de boierii săi, înnoindu-se totodată multe dintre cele vechi.",
+       "Ce tip nou se naște: zidirile noi au planuri foarte felurite, dar fac un tip nou de biserici, propriu acestei epoci: plan simplu, dreptunghiular, mai rar trilobat, alcătuit din naos cu o singură absidă poligonală, o singură turlă-clopotniță pe bolta pronaosului, cu scară, și pridvor deschis, sprijinit pe coloane octogonale sau circulare.",
+       "Câteva biserici din această grupă: Arnota, 1633; Călinești-Prahova, 1636; Strehaia, 1645.",
+       "Ce aduce a doua jumătate a secolului al XVII-lea: o nouă etapă în evoluția stilului românesc, prin monumentele ctitorite de boierii Cantacuzini: biserica Mănăstirii Cotroceni, Biserica Doamnei și Biserica Colțea din București, biserica veche a Mănăstirii Sinaia, biserica din Filipeștii de Pădure și biserica din Fundenii-Doamnei de lângă București.",
+       "Prin ce se deosebesc acestea: printr-o luare-aminte sporită pentru podoaba dinlăuntru și din afară, și îndeosebi prin bogata ornamentație a motivelor florale care îmbracă coloanele din pridvor și pronaos și chenarele de uși și ferestre.",
+       "Ce sunt ele: premise ale stilului românesc numit „brâncovenesc”, care înflorește sub domnia Sfântului Constantin Brâncoveanu, 1688–1714.",
+       "Ce reprezintă stilul brâncovenesc: desăvârșirea sau maturizarea stilului autohton și totodată cea mai înaltă izbândă a geniului muntenesc în arta zidirii bisericești.",
+       "Prin ce se caracterizează monumentele brâncovenești: prin armonia și eleganța proporțiilor și prin bogata lor podoabă sculpturală, cu unele înrâuriri noi, apusene, ale stilului Renașterii. Au în general planul triconc, cu clopotniță pe pronaos și pridvor deschis în față, sprijinit pe stâlpi frumos sculptați.",
+       "Care sunt: biserica Palatului brâncovenesc de la Mogoșoaia, din 1688, care păstrează încă planul dreptunghiular și trăsăturile bisericilor lui Matei Basarab; Mănăstirea Hurezi, cu întregul ei complex arhitectonic, din 1691 înainte; biserica Curții domnești din Doicești, județul Dâmbovița, 1706; Biserica „Sfântul Gheorghe” Nou din București, 1707, refăcută în secolul al XIX-lea; biserica Schitului Surpatele-Vâlcea, 1706; Mamul, 1696; și biserica de azi a Mănăstirii Govora, 1711.",
+       "Ce se petrece după Brâncoveanu: șirul monumentelor de tip brâncovenesc se continuă și după sfârșitul domniei Sfântului Constantin Brâncoveanu, muncenit de turci la 15 august 1714. La un an după moartea mucenicească a domnitorului s-au isprăvit lucrările de ridicare a bisericii Mănăstirii Antim din București, ctitoria Sfântului Antim Ivireanul.",
+       "Ce a urmat: Mănăstirea Văcărești, ctitoria lui Nicolae Mavrocordat, ridicată între 1716 și 1722 și dărâmată în 1986; Biserica Crețulescu din București, 1722; și Biserica Stavropoleos din București, 1724–1730, socotită drept cea din urmă izbândă de seamă a stilului brâncovenesc.",
+       "Ce aduce epoca fanariotă: decăderea economică și socială, adică fărâmițarea feudală, care caracterizează epoca domniilor fanariote, aduce cu sine și decăderea artei noastre bisericești.",
+       "Ce se mai clădește totuși: în restul secolului al XVIII-lea se clădesc încă biserici de mici dimensiuni, dar vrednice de preț prin proporțiile lor drepte, prin eleganța formelor și coloritul de bun gust al decorului dinlăuntru și din afară.",
+       "Cum sunt alcătuite: au fie plan treflat, fie plan dreptunghiular, mai ales la țară, pronaos lărgit, cu clopotniță, pridvor deschis pe stâlpi și fațade împodobite cu obișnuitul brâu median, arcaturi polilobate ori în arcade frânte, panouri dreptunghiulare din ciubuce aplicate și uneori medalioane pătrate sau circulare.",
+       "Câteva: în București, bisericile Scaune, 1705, Mântuleasa, 1734, „Sfântul Elefterie” Vechi, 1744, Batiște, 1764, „Sfântul Ștefan”, 1768; iar în restul țării, biserica Schitului Balamuci de lângă Căldărușani, 1752, Biserica Râfov, 1742, biserica din Pietroșița, 1765–1767, Biserica „Toți Sfinții” din Râmnicu Vâlcea, 1764.",
+       "Cum se încheie: restul bisericilor din această epocă purtau semnele vădite ale decăderii artistice, care se va agrava în secolul al XIX-lea."
+      ],
+      "extra": [
+       "Sursa: Pr. Prof. Ene Braniște, „Liturgica generală”, volumul I, capitolul despre arhitectura bisericească la români, secțiunea 3, Evoluția arhitecturii bisericești în Țara Românească în secolele XIV–XIX, paginile 527–540.",
+       "Firul de urmărit, și singurul lucru care trebuie știut cu adevărat, e trecerea de la copiere la creație. Întâi tipul constantinopolitan curat, adus de meșteri de la Constantinopol, la Argeș; apoi, după căderea Balcanilor sub turci, tipul sârbo-bizantin, cu planul treflat; apoi, la Neagoe, decorul răsăritean turcesc, armean și georgian pe un plan sârbesc, și tipul athonit la Snagov; apoi, în secolul al XVI-lea, o școală de meșteri băștinași care nu mai copiază, ci imită zidirile din țară și prefac elementele străine într-un spirit nou; iar la capăt stilul brâncovenesc, care e desăvârșirea acestui spirit. Cine ține minte acest șir a învățat modulul.",
+       "Amănuntul tehnic cel mai de preț, fiindcă se cere la seminar și se vede cu ochiul în orice biserică: pilaștrii care susțin turla s-au mutat din mijlocul naosului, unde erau la „Sfântul Nicolae” Domnesc, și au fost alipiți de fața dinlăuntru a zidurilor laterale, lăsând liber tot spațiul naosului. Braniște spune limpede că acest sistem a fost generalizat la toate bisericile românești de acum înainte. Când intri într-o biserică de la noi și nu ai stâlpi în mijloc, acolo e urmarea acestei schimbări.",
+       "Pentru examen reține și cele două judecăți de preț pe care le dă Braniște, fiindcă sunt formulate anume și se cer cuvânt cu cuvânt: „Sfântul Nicolae” Domnesc din Curtea de Argeș e cea mai veche dintre toate bisericile românești păstrate în forma lor de la început și totodată monumentul cel mai de preț al artei bizantine din țara noastră; iar biserica lui Neagoe de la Curtea de Argeș e un monument singular și unic în întreaga arhitectură bisericească răsăriteană. Iar Stavropoleos e socotită cea din urmă izbândă de seamă a stilului brâncovenesc."
+      ],
+      "termeni": [
+       [
+        "tipul bizantino-constantinopolitan",
+        "Stilul bizantin cel mai curat, din vremea împăraților macedoneni."
+       ],
+       [
+        "cruce greacă înscrisă",
+        "Planul văzut numai la exteriorul acoperișului; „Sfântul Nicolae” Domnesc."
+       ],
+       [
+        "plan treflat (trilobat)",
+        "Cu abside sau sânuri rotunjite la naos; tipul sârbo-bizantin."
+       ],
+       [
+        "pilaștri adosați",
+        "Alipiți de fața dinlăuntru a zidurilor, lăsând liber naosul; generalizat la noi."
+       ],
+       [
+        "tip athonit",
+        "Snagov și vechea Mitropolie din Târgoviște, ctitorii ale lui Neagoe."
+       ],
+       [
+        "stil vechi românesc (muntenesc)",
+        "Școala de meșteri băștinași din secolul al XVI-lea."
+       ],
+       [
+        "brâul median",
+        "Podoaba care încinge biserica și împarte fațada în două registre."
+       ],
+       [
+        "stil brâncovenesc",
+        "Desăvârșirea stilului autohton; plan triconc, clopotniță pe pronaos, pridvor deschis."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Când și cum a fost consacrat stilul bizantin la noi?",
+        "În Țara Românească, odată cu întărirea organizării de stat și bisericești, în secolul al XIV-lea, stilul bizantin, deja încetățenit încă din vremea stăpânirii politice bizantine, a fost consacrat definitiv ca stil oficial de artă al Bisericii românești, organizată ca Mitropolie la 1359, sub directa atârnare de Patriarhia Ecumenică din Bizanț. De acum înrâurirea Bizanțului se lucrează pe mai multe căi: fie de-a dreptul, prin meșteri aduși de la Constantinopol de cei întâi voievozi, fie pe ocolite, prin meșteri veniți din ținuturile ortodoxe de la sud de Dunăre, Bulgaria, Serbia și Muntele Athos, ori din Răsărit, Turcia și Armenia."
+       ],
+       [
+        "Care sunt cele mai vechi biserici de zid păstrate și ce tip reprezintă?",
+        "Bisericile „Sân-Nicoară” și „Sfântul Nicolae” Domnesc din Curtea de Argeș, zidite în vremea întemeierii Țării Românești, înainte de 1352; amândouă reprezintă tipul bizantino-constantinopolitan, adică stilul bizantin cel mai curat, format în capitala imperiului în vremea împăraților macedoneni și răspândit apoi în toată Peninsula Balcanică. „Sân-Nicoară” are plan dreptunghiular simplu, cu pronaos acoperit la început cu boltă semicilindrică transversală și un înalt turn de aspect apusean, naos cu boltă semicilindrică longitudinală și altar semicircular în interior și cu trei laturi la exterior, cu două absidiole pentru proscomidiar și diaconicon. „Sfântul Nicolae” Domnesc, fostă paraclis al Curții domnești, are același plan, dar naosul e acoperit cu patru bolți semicilindrice așezate în cruce, în jurul unei turle sprijinite pe patru pilaștri din interiorul naosului, deci un plan de cruce greacă înscrisă. La amândouă, piatra și cărămida sunt lăsate aparente, fără altă podoabă decât deosebirea de culoare a șirurilor alternate. Braniște spune că „Sfântul Nicolae” Domnesc e cea mai veche dintre bisericile românești păstrate în forma lor de la început și monumentul cel mai de preț al artei bizantine din țara noastră."
+       ],
+       [
+        "Ce aduc bisericile de tip sârbo-bizantin?",
+        "În a doua jumătate a secolului al XIV-lea, cuceririle turcești din Balcani pun capăt înrâuririi bizantine venite de-a dreptul din Constantinopol și o înlocuiesc cu cele venite prin Serbia și Bulgaria. Apar astfel Vodița II, zidită de Sfântul Nicodim pe la 1370, Tismana, Cozia, zidită de Mircea cel Bătrân pe la 1386, cea mai însemnată și mai bine păstrată, Brădet și Cotmeana. Toate se caracterizează prin planul treflat sau trilobat, cu abside sau sânuri rotunjite la naos, prin procedee noi de sprijinire a bolților și prin pornirea spre forme mai înalte. Schimbarea cea mai însemnată: turla se sprijină pe patru arcuri mari, două longitudinale mai înguste și două transversale mai late, dar pilaștrii care le susțin nu mai sunt în interiorul naosului, ca la „Sfântul Nicolae” Domnesc, ci sunt adosați, alipiți de fața dinlăuntru a zidurilor laterale, lăsând liber tot spațiul din naos; acest sistem va fi primit definitiv și generalizat la toate bisericile românești de acum înainte."
+       ],
+       [
+        "Ce aduc monumentele lui Neagoe Basarab?",
+        "La începutul secolului al XVI-lea s-au făcut două monumente care par, arhitectonic, opera unor meșteri autohtoni, dar care în decorul sculptural al fațadelor arată vădite înrâuriri răsăritene, turcești, armene și georgiene: biserica Mănăstirii Dealu, zidită de Radu cel Mare în jurul anului 1500, și biserica mănăstirii din Curtea de Argeș, zidită de Sfântul Neagoe Basarab între 1512 și 1517, pe locul vechii catedrale mitropolitane, restaurată în a doua jumătate a secolului al XIX-lea de arhitectul André Lecomte du Noüy. Amândouă păstrează planul treflat sârbo-bizantin, dar lărgesc pronaosul; îndeosebi cea de a doua, cu pronaosul lărgit menit a fi gropniță domnească și cu bogatul decor din afară — brâul median, panouri cu rame de marmură, rozete, stalactitele cornișei — e un monument singular și unic în întreaga arhitectură bisericească răsăriteană. Ultima fază a înrâuririi bizantine indirecte vine prin filiera Muntelui Athos, tot sub Neagoe, cu biserica Mănăstirii Snagov, pe la 1517, și fosta catedrală mitropolitană din Târgoviște; Snagovul e o îmbinare a tipului constantinopolitan și a celui sârbesc și aduce ca element nou un pronaos în formă de pridvor, la început deschis pe trei laturi, cu patru stâlpi puternici care susțin o turlă tot atât de mare ca cea de pe naos."
+       ],
+       [
+        "Care sunt trăsăturile stilului vechi muntenesc și ale celui brâncovenesc?",
+        "Tot cursul secolului al XVI-lea e faza de formare a unei școli locale: se formează o școală de meșteri băștinași, care nu mai copiază modele străine, ci imită vechile zidiri din țară, prefăcând elementele străine într-un spirit nou, potrivit gusturilor și putințelor locale. Se înalță biserici de mici dimensiuni, cele mai multe la țară și în cea mai mare parte ctitorii boierești, cu planul treflat de tip sârbesc, pronaos cu o turlă, naos cu turlă și altar cu absidiole, și, răzleț, pridvorul pe arcade deschise la fațada de apus; materialul e aproape numai cărămida, iar decorul e brâul median și alternanța fâșiilor de cărămizi aparente cu cele tencuite. Secolul al XVII-lea e o epocă de înflorire, mai ales sub Matei Basarab, cu un tip nou: plan simplu dreptunghiular, naos cu o singură absidă poligonală, o singură turlă-clopotniță pe bolta pronaosului și pridvor deschis pe coloane. A doua jumătate a secolului aduce monumentele Cantacuzinilor, cu podoabă florală bogată pe coloane și chenare, premise ale stilului brâncovenesc, care înflorește sub Sfântul Constantin Brâncoveanu, 1688–1714, și care e desăvârșirea stilului autohton și cea mai înaltă izbândă a geniului muntenesc: armonia și eleganța proporțiilor, bogata podoabă sculpturală cu unele înrâuriri apusene ale Renașterii, planul triconc, clopotniță pe pronaos și pridvor deschis pe stâlpi frumos sculptați, ca la Mogoșoaia, Hurezi, „Sfântul Gheorghe” Nou, Surpatele și Govora."
+       ],
+       [
+        "Ce se petrece după Brâncoveanu și în epoca fanariotă?",
+        "Șirul monumentelor brâncovenești se continuă și după sfârșitul domniei Sfântului Constantin Brâncoveanu, muncenit de turci la 15 august 1714: la un an după moartea lui mucenicească s-au isprăvit lucrările bisericii Mănăstirii Antim din București, ctitoria Sfântului Antim Ivireanul, urmate de Mănăstirea Văcărești, ctitoria lui Nicolae Mavrocordat, ridicată între 1716 și 1722 și dărâmată în 1986, de Biserica Crețulescu, 1722, și de Biserica Stavropoleos, 1724–1730, socotită cea din urmă izbândă de seamă a stilului brâncovenesc. Decăderea economică și socială a domniilor fanariote aduce cu sine și decăderea artei bisericești; se mai clădesc totuși biserici mici, vrednice de preț prin proporțiile drepte și coloritul de bun gust, cu plan treflat sau dreptunghiular, pronaos lărgit cu clopotniță, pridvor deschis pe stâlpi și fațade cu brâu median, arcaturi polilobate, panouri din ciubuce și uneori medalioane, cum sunt Scaune, Mântuleasa, „Sfântul Elefterie” Vechi, Batiște și „Sfântul Ștefan” în București. Restul bisericilor din această epocă purtau semnele vădite ale decăderii artistice, care se va agrava în secolul al XIX-lea."
+       ]
+      ],
+      "test": [
+       [
+        "Mitropolia Țării Românești s-a organizat la:",
+        [
+         "1352",
+         "1359",
+         "1386"
+        ],
+        1
+       ],
+       [
+        "Cea mai veche biserică românească păstrată în forma ei de la început este:",
+        [
+         "Cozia",
+         "„Sfântul Nicolae” Domnesc din Curtea de Argeș",
+         "Tismana"
+        ],
+        1
+       ],
+       [
+        "Pilaștrii adosați la zidurile laterale au fost generalizați odată cu:",
+        [
+         "stilul brâncovenesc",
+         "bisericile de tip sârbo-bizantin",
+         "epoca lui Matei Basarab"
+        ],
+        1
+       ],
+       [
+        "Biserica lui Neagoe de la Curtea de Argeș e socotită de Braniște:",
+        [
+         "o copie a tipului athonit",
+         "un monument singular și unic în întreaga arhitectură bisericească răsăriteană",
+         "cea mai veche biserică de zid"
+        ],
+        1
+       ],
+       [
+        "Turla-clopotniță pe bolta pronaosului și pridvorul deschis pe coloane caracterizează epoca:",
+        [
+         "lui Mircea cel Bătrân",
+         "lui Matei Basarab",
+         "lui Neagoe Basarab"
+        ],
+        1
+       ],
+       [
+        "Cea din urmă izbândă de seamă a stilului brâncovenesc este:",
+        [
+         "Mănăstirea Hurezi",
+         "Biserica Stavropoleos",
+         "Mănăstirea Antim"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "24. Arhitectura bisericească în Moldova, secolele XIV–XIX",
+      "intro": "În Moldova, arhitectura bisericească a avut o dezvoltare proprie, deosebită de cea din Țara Românească, cu bizantinul la temelie, goticul la contraforți și armeneștile arcuri piezișe în turle. Modulul urmărește stilul moldovenesc de la Rădăuți până la Frumoasa, cu apogeul lui sub Ștefan cel Mare și Petru Rareș.",
+      "retine": "Epoca Sfântului Ștefan cel Mare aduce, cu aproape un secol mai devreme decât în Țara Românească, maturizarea și închegarea unui stil arhitectonic propriu și original, stilul moldovenesc, care se deosebește prin sistemul „moldovenesc” al supraînălțării bolților în interior, prin suprapunerea arcurilor încrucișate în diagonală, și prin bazele stelate de la exterior, ca și prin bogatul decor al fațadelor, dobândit prin folosirea cu iscusință a materialelor de zidire.",
+      "ob": [
+       "să arăți ce stă la temelia arhitecturii moldovenești și ce înrâuriri a primit",
+       "să dai cele mai vechi biserici moldovene de zid și ce reprezintă fiecare",
+       "să explici ce aduce epoca lui Ștefan cel Mare și care sunt tipurile de plan",
+       "să arăți ce aduc bisericile lui Petru Rareș",
+       "să dai decăderea stilului moldovenesc și ce se petrece în secolele XIX–XX"
+      ],
+      "puncte": [
+       "Cum a fost dezvoltarea arhitecturii bisericești în Moldova: proprie, deosebită de cea din Țara Românească.",
+       "Ce stă la temelia ei: elementul autohton, adică arta meșteșugarilor locali, întruchipată în vechile și modestele bisericuțe de lemn, care le-au premers pe cele de piatră și zid.",
+       "Care e înrâurirea de temei adăugată peste acestea: cea bizantină, arătată în planul predominant al bisericilor, treflat sau drept, și în împărțirea lor, în sistemul de acoperire prin bolți și în multe dintre elementele decorului din afară.",
+       "Cu ce au fost îmbinate elementele bizantine: cu înrâuriri apusene, romanice la început, apoi gotice, mult mai numeroase și mai statornice decât în Țara Românească.",
+       "Ce a dat goticul stilului moldovenesc: unele dintre trăsăturile sale proprii: contraforții care sprijină zidurile, nervurile de piatră ale bolților, pornirea de înălțare a bisericilor, elemente decorative ale sculpturii în piatră, adică profilele de socluri, chenarele de uși și de ferestre, pietrele mormântale și chivotele sau baldachinele de deasupra mormintelor ctitoricești, și forma acoperișului turlelor și clopotnițelor.",
+       "Ce primește Moldova dinspre răsărit: înrâuriri armenești, de asemenea mai bogate și mai statornice decât în Țara Românească, văzute mai ales în sistemul arcurilor piezișe și în elemente de decor din afară, menite să strâmteze și să înalțe turlele bisericilor.",
+       "Ce s-a păstrat din vremea de dinainte de întemeiere: nu ni s-au păstrat în Moldova urme de monumente anterioare întemeierii ei.",
+       "Care sunt cele mai vechi biserici moldovene de zid ajunse până la noi: din vremea întemeierii Moldovei, la mijlocul secolului al XIV-lea: „Sfântul Nicolae” din Rădăuți, probabil ctitorie a lui Bogdan Întemeietorul, din 1359, și „Sfânta Treime” din Siret, probabil ctitoria lui Lațcu Vodă, restaurată.",
+       "Ce reprezintă Rădăuții: o sinteză a celor trei stiluri de artă care se concurează la început în Moldova: cel romanic, tălmăcit în planul bazilical cu trei nave longitudinale și cu galerie neîntreruptă deasupra celor laterale; cel gotic, văzut în contraforții de sprijin și în arcurile încrucișate ale cadrelor de uși și ferestre; și cel bizantin, păzit în împărțirea tradițională a bisericii, în pronaos, naos și altar. Un pridvor închis i s-a adăugat sub Alexandru Lăpușneanu, în secolul al XVI-lea.",
+       "Ce reprezintă „Sfânta Treime” din Siret: prototipul bisericilor de mai târziu: planul treflat simplu, ca la biserica dobrogeană de la Niculițel, din secolele X–XII, pronaos strâmt și dreptunghiular, acoperit cu boltă semicilindrică transversală, și naos acoperit cu calotă sferică.",
+       "Ce s-a petrecut cu bisericile lui Alexandru cel Bun, din întâia jumătate a secolului al XV-lea, ca Moldovița veche, „Sfântul Nicolae” din Poiana Siretului sau vechiul Humor: au fost înlocuite în secolul al XVI-lea cu ctitorii noi, și nu ni se mai păstrează din ele decât ruine.",
+       "Ce aduce epoca Sfântului Ștefan cel Mare, a doua jumătate a secolului al XV-lea și începutul celui următor: cu aproape un secol mai devreme decât în Țara Românească, maturizarea și închegarea unui stil arhitectonic propriu și original, stilul moldovenesc.",
+       "Prin ce se deosebește el: prin sistemul „moldovenesc” al supraînălțării bolților, adică a turlelor, în interior, prin suprapunerea arcurilor încrucișate în diagonală, și prin bazele stelate de la exterior; și prin bogatul decor din afară al fațadelor, dobândit prin folosirea cu iscusință a materialelor de zidire: piatra, brută și de talie, cărămida, simplă sau smălțuită, și uneori ceramica.",
+       "Ce s-a petrecut cu întâia ctitorie mare a lui Ștefan: Putna, 1466–1484, a fost din temelii refăcută în secolele XVII–XVIII, încât biserica de azi nu mai înfățișează zidirea de la început.",
+       "Întâiul tip de plan al bisericilor lui Ștefan rămase în forma lor de la început: planul drept, de tip arhaizat-romanic, fără sânuri și fără turle, ca la „Sfântul Nicolae” din Rădăuți: Dolhești, ctitoria hatmanului Șendrea din 1481, Bălinești, ctitoria logofătului Tăutu din 1499, și Volovăț, ctitoria lui Ștefan din 1500–1502.",
+       "Al doilea tip: planul treflat sau trilobat, ca la „Sfânta Treime” din Siret ori la vechea Moldovița, dar cu o turlă adăugată pe naos: Pătrăuți, 1487, „Sfântul Ilie” din Suceava, Ițcani, 1488, Voroneț, 1488, „Precista” din Bacău, 1491, „Sfântul Nicolae” din Dorohoi, 1495, Popăuți, 1496, dar mai ales „Sfântul Gheorghe” din Hârlău, 1492, care e monumentul cel mai reprezentativ al epocii Sfântului Ștefan, însemnat mai ales prin frumusețea decorului fațadelor.",
+       "Al treilea tip, mixt: ieșit din îmbinarea celor două de dinainte, dreptunghiular și trilobat. La exterior au planul drept, fără turlă, iar în interior sunt acoperite cu calote, și unele au mici abside sau sânuri rotunjite, scobite în grosimea pereților laterali ai naosului, cu arcuri și console treptate, iar unele au arcuri piezișe. Din acestea fac parte bisericile din Borzești, 1493–1494, Piatra Neamț, 1497–1498, Cotnari, Arbore, ctitoria lui Luca Arbore din 1502–1503, și Reuseni, 1503–1504.",
+       "Tipul aparte: biserica principală a Mănăstirii Neamț, 1497, de plan treflat, mult alungit prin adăugarea exonartexului, adică a pridvorului închis, la fațada de apus a pronaosului, și a unei noi încăperi între pronaos și naos, hărăzită mormintelor ctitoricești, gropnița sau camera funerară. Această încăpere nouă o găsim apoi și la Dobrovăț, 1504, care are însă plan dreptunghiular.",
+       "Când atinge apogeul: dezvoltarea artistică din epoca Sfântului Ștefan se continuă în tot cursul secolului al XVI-lea, atingând apogeul sub Petru Rareș, când stilul moldovenesc evoluează, făcându-se un tip nou de biserici la care se generalizează gropnița de la Neamț și se adaugă tainița, adică ascunzătoarea sau camera tezaurului, de deasupra ei.",
+       "Care e elementul nou și caracteristic al bisericilor lui Petru Rareș: pridvorul deschis, adăugat la fațada de apus, și minunata pictură exterioară, care înlocuiește decorul sculptural al fațadelor de până atunci.",
+       "Ce sunt, prin aceste trăsături, bisericile lui: Probota, 1530, Humor, 1530, Moldovița, 1532, „Sfântul Dimitrie” din Suceava, 1534, cu pridvor închis, și Sucevița, ctitoria Movileștilor, 1582–1584, sunt nu numai podoabe alese ale arhitecturii noastre religioase, ci și monumente unice în întreaga artă bisericească din Răsărit.",
+       "Când e ultima epocă de înflorire: după creațiile mai puțin însemnate din a doua jumătate a secolului al XVI-lea, ca Bistrița și Slatina lui Alexandru Lăpușneanu, 1554 și 1561, arta arhitectonică a Moldovei își trăiește ultima epocă de înflorire în secolul al XVII-lea.",
+       "Ce se altoiește atunci: pe elementele vechi se altoiește o puternică înrâurire răsăriteană, de origine caucaziană și arabă, venită prin Rusia și întruchipată în superbul decor sculptural de piatră de la Dragomirna, ctitoria mitropolitului Anastasie Crimca din 1609, și mai ales de la „Sfinții Trei Ierarhi”, „Trisfetitele”, din Iași, ctitoria lui Vasile Lupu din 1639, cu copiile lor de la Solca, ctitoria lui Ștefan Tomșa din 1612, Bârnova din Iași, 1626–1629, și Cetățuia, ctitoria lui Ioan Duca Vodă din 1672.",
+       "Când începe decăderea: încă de la sfârșitul secolului al XVI-lea începe decăderea stilului moldovenesc în arhitectură, prin stricarea lui cu înrâuriri noi, venite mai întâi din Țara Românească.",
+       "Ce schimbă bisericile de atunci: Galata, ctitoria lui Petru Șchiopul, 1584, Aroneanu din Iași, 1594, Secu, 1602, Barnovschi din Iași, 1624, și „Adormirea” din Ițcani înlocuiesc zidul despărțitor dintre gropniță și naos cu o triplă arcadă sprijinită pe doi stâlpi, măresc numărul ferestrelor din naos și altar, lărgesc pridvorul în sensul lățimii bisericii, ca la biserica lui Neagoe din Argeș, și schimbă decorul moldovenesc al fațadelor cu motive ornamentale muntenești: brâul median, arcade oarbe, firide dreptunghiulare și rotunde.",
+       "Ce se petrece de la mijlocul secolului al XVII-lea: o serie nouă de înrâuriri străine, de astă dată venite din Apus, prin Polonia, stâlcește și mai mult unitatea vechiului stil moldovenesc, prin motivele neoclasice care împodobesc fațadele de la Golia, 1650–1660, din Iași.",
+       "Ce naște acest amestec: îmbinate cu cele de stil baroc și cu cele mai vechi, de proveniență munteană, acestea nasc o îngrămădire de decor din afară, altoit pe zidiri din secolul al XVIII-lea, care mai păstrează încă arhitectura și împărțirea dinlăuntru a bisericilor românești, ca la „Sfinții Teodori” din Iași, 1761, „Sfântul Gheorghe”, vechea catedrală mitropolitană din Iași, 1761, Talpalari din Iași și Berzunți, județul Bacău, 1774.",
+       "Ce aduce sfârșitul secolului al XVIII-lea: un nou curent de artă neoclasică, venit de astă dată prin Rusia, care face câteva biserici ca Rotunda din Lețcani, 1793, cu naos de formă rotundă, „Sfântul Spiridon” din Iași, rezidită la 1804, și Frumoasa de lângă Iași, refăcută la 1836, socotită ca ultimul monument de seamă al arhitecturii moldovenești.",
+       "Ce înseamnă secolul al XIX-lea, atât în Țara Românească, cât și în Moldova: dispariția aproape deplină a vechiului stil românesc din arhitectura bisericească, sub năvala copleșitoare a înrâuririlor apusene și a celor rusești, acestea din urmă văzute mai ales în Moldova, în pornirea de a înmulți turlele de felurite forme, mai ales cepiforme.",
+       "Ce a făcut arhitectul austriac Romstörfer, în nordul Moldovei: a restaurat câteva monumente de artă, ca Putna, în forma din secolele XVII–XVIII, „Sfântul Gheorghe” din Suceava, de la începutul secolului al XVI-lea, și Mirăuții din Suceava, în forma din secolul al XVII-lea, cu oarecare respect pentru vechiul stil moldovenesc.",
+       "Ce s-a petrecut, în schimb, în Țara Românească: în vremea domnitorilor Barbu Știrbei și Gheorghe Bibescu, arhitecți ca austriacul Schlatter, fără nicio înțelegere față de valorile artei bizantine și românești, au refăcut într-un stil neogotic hibrid, la modă pe atunci în Austro-Ungaria, biserici vechi ca Bistrița din Oltenia, Tismana, Arnota, Antim și „Sfântul Spiridon” din București, desfigurându-le și schimbându-le din temelii formele de la început.",
+       "Cine a continuat această lucrare: după Unirea Principatelor, în 1859, arhitectul francez André Lecomte du Noüy, care „restaurează”, printr-o fățuială modernă, unele vechi ctitorii fără să le dărâme, mănăstirea lui Neagoe de la Curtea de Argeș și „Trisfetitele” de la Iași, dar dărâmând pe altele, pentru a le reface din materialele vechi, în forme cu totul noi sau prea puțin asemănătoare cu cele vechi: Mitropolia din Târgoviște, „Sfântul Nicolae” Domnesc din Iași, „Sfântul Dimitrie” din Craiova.",
+       "Cum sunt bisericile noi din această vreme: din punct de vedere arhitectonic, ori simple copii neizbutite ale unor modele mai vechi, ori amalgamuri hibride, neomogene, de înrâuriri felurite, mai ales apusene, gotice și neoclasice sau baroce, altoite pe nedrept pe vechiul fond bizantin și românesc.",
+       "Ce se spune chiar de cele mari: chiar cele de mari proporții și făcute cu mijloace costisitoare, ca Mitropolia nouă din Iași, „Sfântul Spiridon” Nou și Domnița Bălașa din București, sunt lipsite de proporții, de unitate de stil și de preț artistic, iar chiar când sunt făcute mai izbutit arhitectonic, nu oglindesc arhitectura românească adevărată.",
+       "Ce aduce sfârșitul secolului al XIX-lea și începutul celui al XX-lea: renașterea nu numai a stilului național în arhitectura civilă, prin arhitecți ca Ion Mincu, ci și a celui bizantino-românesc în arhitectura bisericească, datorită arhitecților și istoricilor de artă adunați în jurul fostei Comisii a Monumentelor Istorice: Nicolae Iorga, Grigore Cerkez, N. Ghika-Budești.",
+       "Ce s-a făcut sub povățuirea lor: se ridică din ruine și se restaurează în formele lor de la început, sau cât mai apropiate de acestea, monumente de preț ale vechii noastre arte bisericești, ca „Sfântul Nicolae” din Curtea de Argeș, Cozia, Snagovul, Mihai-Vodă și Curtea Veche din București, și o mare parte din bisericile moldovene ale Sfântului Ștefan.",
+       "Ce se mai clădește: sub conducerea unor arhitecți ca Petre Antonescu și N. Ionescu-Berechet, se clădesc biserici-catedrale și parohiale monumentale, care se întorc la formele arhitecturii clasice bizantine sau reproduc vechile forme românești."
+      ],
+      "extra": [
+       "Sursa: Pr. Prof. Ene Braniște, „Liturgica generală”, volumul I, capitolul despre arhitectura bisericească la români, secțiunile 4 și 5, Evoluția arhitecturii bisericești în Moldova în secolele XIV–XIX și Arhitectura bisericească în Țara Românească și Moldova în secolele XIX–XX, paginile 540–560.",
+       "Deosebirea dintre Moldova și Muntenia e singurul lucru care trebuie prins bine, fiindcă pe el stă toată comparația de la examen. În Muntenia înrâurirea de temei e cea sud-dunăreană, sârbo-bizantină, iar apoi athonită, și decorul e de cărămidă și brâu median. În Moldova bizantinul dă planul și bolțile, dar goticul dă contraforții, nervurile de piatră, înălțimea și chenarele sculptate, iar armenescul dă arcurile piezișe care strâmtează și înalță turla. De aici vine și faptul că stilul moldovenesc s-a închegat cu aproape un secol mai devreme decât cel muntenesc: avea mai multe elemente de îmbinat și un meșteșug al pietrei mai dezvoltat.",
+       "Cele două elemente tehnice care se cer de obicei la seminar sunt sistemul moldovenesc al supraînălțării bolților prin arcuri încrucișate în diagonală, cu baze stelate la exterior, și adăugirea încăperilor noi: gropnița dintre pronaos și naos, apărută la Neamț în 1497 și generalizată sub Rareș, cu tainița deasupra ei. Când stai într-o biserică moldovenească și numeri încăperile de la apus la răsărit — pridvor, pronaos, gropniță, naos, altar — ai în fața ochilor istoria acestui modul.",
+       "Partea cea mai amară a capitolului e cea despre restaurări, și Braniște nu-și ascunde judecata: Schlatter desfigurează, iar Lecomte du Noüy fățuiește sau de-a dreptul dărâmă ca să refacă din materiale vechi forme noi — Mitropolia din Târgoviște, „Sfântul Nicolae” Domnesc din Iași. E o lecție de păzit pentru orice preot care va avea de restaurat o biserică: o restaurare greșită pierde monumentul mai sigur decât vremea. Iar îndreptarea a venit prin Comisia Monumentelor Istorice, cu Iorga și Ghika-Budești, adică prin cercetare, nu prin gust."
+      ],
+      "termeni": [
+       [
+        "sistemul moldovenesc",
+        "Supraînălțarea bolților prin arcuri încrucișate în diagonală, cu baze stelate."
+       ],
+       [
+        "arcuri piezișe",
+        "Înrâurire armeneană, menită să strâmteze și să înalțe turlele."
+       ],
+       [
+        "gropniță (cameră funerară)",
+        "Încăperea dintre pronaos și naos, pentru mormintele ctitoricești; de la Neamț, 1497."
+       ],
+       [
+        "tainița",
+        "Ascunzătoarea sau camera tezaurului, deasupra gropniței; sub Petru Rareș."
+       ],
+       [
+        "exonartex",
+        "Pridvorul închis, adăugat la fațada de apus a pronaosului."
+       ],
+       [
+        "pridvorul deschis",
+        "Elementul nou al bisericilor lui Petru Rareș, cu pictura exterioară."
+       ],
+       [
+        "turle cepiforme",
+        "Forma turlelor venită prin înrâurire rusească în secolul al XIX-lea."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce stă la temelia arhitecturii moldovenești și ce înrâuriri a primit?",
+        "Arhitectura bisericească din Moldova a avut o dezvoltare proprie, deosebită de cea din Țara Românească, având la temelie elementul autohton, adică arta meșteșugarilor locali, întruchipată în vechile și modestele bisericuțe de lemn, care le-au premers pe cele de piatră. Peste acestea s-a adăugat înrâurirea de temei, cea bizantină, arătată în planul predominant, treflat sau drept, în împărțirea bisericilor, în sistemul de acoperire prin bolți și în multe elemente ale decorului. Elementele bizantine au fost îmbinate cu înrâuriri apusene, romanice la început, apoi gotice, mult mai numeroase și statornice decât în Muntenia, care au dat stilului moldovenesc contraforții, nervurile de piatră ale bolților, pornirea de înălțare, profilele de socluri, chenarele de uși și ferestre, pietrele mormântale, chivotele de deasupra mormintelor ctitoricești și forma acoperișului turlelor. Dinspre răsărit, Moldova a primit înrâuriri armenești, văzute mai ales în sistemul arcurilor piezișe și în elemente de decor menite să strâmteze și să înalțe turlele."
+       ],
+       [
+        "Care sunt cele mai vechi biserici moldovene de zid?",
+        "Nu s-au păstrat în Moldova urme de monumente anterioare întemeierii ei, iar cele mai vechi biserici de zid ajunse până la noi sunt din vremea întemeierii, la mijlocul secolului al XIV-lea: „Sfântul Nicolae” din Rădăuți, probabil ctitorie a lui Bogdan Întemeietorul din 1359, și „Sfânta Treime” din Siret, probabil ctitoria lui Lațcu Vodă. Rădăuții sunt o sinteză a celor trei stiluri care se concurează la început în Moldova: cel romanic, tălmăcit în planul bazilical cu trei nave longitudinale și galerie neîntreruptă deasupra celor laterale; cel gotic, văzut în contraforții de sprijin și în arcurile încrucișate ale cadrelor de uși și ferestre; și cel bizantin, păzit în împărțirea tradițională în pronaos, naos și altar; un pridvor închis i s-a adăugat sub Alexandru Lăpușneanu. „Sfânta Treime” din Siret e prototipul bisericilor de mai târziu: plan treflat simplu, ca la Niculițel, pronaos strâmt și dreptunghiular cu boltă semicilindrică transversală și naos cu calotă sferică. Bisericile lui Alexandru cel Bun au fost înlocuite în secolul al XVI-lea și nu se mai păstrează din ele decât ruine."
+       ],
+       [
+        "Ce aduce epoca lui Ștefan cel Mare și care sunt tipurile de plan?",
+        "Aduce, cu aproape un secol mai devreme decât în Țara Românească, maturizarea și închegarea unui stil arhitectonic propriu și original, stilul moldovenesc, care se deosebește prin sistemul moldovenesc al supraînălțării bolților în interior, prin suprapunerea arcurilor încrucișate în diagonală, și prin bazele stelate de la exterior, ca și prin bogatul decor al fațadelor, dobândit prin folosirea cu iscusință a pietrei brute și de talie, a cărămizii simple sau smălțuite și uneori a ceramicii. Întâia ctitorie mare, Putna, a fost refăcută din temelii în secolele XVII–XVIII. Bisericile rămase în forma lor de la început au trei tipuri: planul drept, de tip arhaizat-romanic, fără sânuri și fără turle, ca la Dolhești, Bălinești și Volovăț; planul treflat cu o turlă pe naos, ca la Pătrăuți, „Sfântul Ilie” din Suceava, Voroneț, „Precista” din Bacău, Dorohoi, Popăuți, dar mai ales „Sfântul Gheorghe” din Hârlău, 1492, monumentul cel mai reprezentativ al epocii; și un tip mixt, cu plan drept la exterior, fără turlă, dar acoperit cu calote în interior, uneori cu sânuri scobite în grosimea pereților și cu arcuri piezișe, ca la Borzești, Piatra Neamț, Cotnari, Arbore și Reuseni. Un tip aparte e biserica Mănăstirii Neamț, 1497, de plan treflat mult alungit prin exonartex și prin încăperea nouă dintre pronaos și naos, gropnița, pentru mormintele ctitoricești, pe care o găsim apoi și la Dobrovăț."
+       ],
+       [
+        "Ce aduc bisericile lui Petru Rareș?",
+        "Apogeul stilului moldovenesc: se face un tip nou de biserici la care se generalizează gropnița de la Neamț și se adaugă tainița, adică ascunzătoarea sau camera tezaurului, de deasupra ei. Elementul nou și caracteristic e pridvorul deschis, adăugat la fațada de apus, și minunata pictură exterioară, care înlocuiește decorul sculptural al fațadelor de până atunci. Prin aceste trăsături, biserici ca Probota și Humor, 1530, Moldovița, 1532, „Sfântul Dimitrie” din Suceava, 1534, cu pridvor închis, și Sucevița, ctitoria Movileștilor, 1582–1584, sunt nu numai podoabe alese ale arhitecturii noastre religioase, ci și monumente unice în întreaga artă bisericească din Răsărit."
+       ],
+       [
+        "Cum decade stilul moldovenesc?",
+        "Ultima epocă de înflorire e secolul al XVII-lea, când pe elementele vechi se altoiește o puternică înrâurire răsăriteană, caucaziană și arabă, venită prin Rusia, întruchipată în decorul sculptural de piatră de la Dragomirna, ctitoria mitropolitului Anastasie Crimca din 1609, și mai ales de la „Sfinții Trei Ierarhi” din Iași, ctitoria lui Vasile Lupu din 1639, cu copiile de la Solca, Bârnova și Cetățuia. Dar încă de la sfârșitul secolului al XVI-lea începe decăderea, prin înrâuriri venite mai întâi din Țara Românească: Galata, Aroneanu, Secu, Barnovschi și „Adormirea” din Ițcani înlocuiesc zidul dintre gropniță și naos cu o triplă arcadă pe doi stâlpi, măresc numărul ferestrelor, lărgesc pridvorul în lățime și schimbă decorul moldovenesc cu motive muntenești. De la mijlocul secolului al XVII-lea vin înrâuriri apusene prin Polonia, cu motivele neoclasice de la Golia, care, îmbinate cu cele baroce și muntenești, nasc o îngrămădire de decor, ca la „Sfinții Teodori” și „Sfântul Gheorghe” din Iași. La sfârșitul secolului al XVIII-lea, un nou curent neoclasic, venit prin Rusia, face Rotunda din Lețcani, cu naos rotund, „Sfântul Spiridon” din Iași și Frumoasa de lângă Iași, socotită ultimul monument de seamă al arhitecturii moldovenești."
+       ],
+       [
+        "Ce se petrece în secolele XIX–XX?",
+        "Secolul al XIX-lea înseamnă, atât în Țara Românească, cât și în Moldova, dispariția aproape deplină a vechiului stil românesc, sub năvala înrâuririlor apusene și rusești, acestea din urmă văzute mai ales în Moldova, în pornirea de a înmulți turlele cepiforme. În nordul Moldovei, arhitectul austriac Romstörfer a restaurat Putna, „Sfântul Gheorghe” și Mirăuții din Suceava cu oarecare respect pentru vechiul stil; în schimb, în Țara Românească, în vremea lui Barbu Știrbei și Gheorghe Bibescu, arhitecți ca austriacul Schlatter au refăcut în stil neogotic hibrid biserici vechi ca Bistrița, Tismana, Arnota, Antim și „Sfântul Spiridon”, desfigurându-le. Lucrarea a fost continuată, după 1859, de André Lecomte du Noüy, care a fățuit unele ctitorii, ca Argeșul și Trisfetitele, dar a dărâmat altele ca să le refacă din materiale vechi în forme noi: Mitropolia din Târgoviște, „Sfântul Nicolae” Domnesc din Iași, „Sfântul Dimitrie” din Craiova. Bisericile noi sunt ori copii neizbutite, ori amalgamuri hibride, chiar cele mari fiind lipsite de proporții și de unitate de stil. Sfârșitul secolului al XIX-lea aduce însă renașterea stilului bizantino-românesc, prin arhitecții și istoricii adunați în jurul Comisiei Monumentelor Istorice, Nicolae Iorga, Grigore Cerkez, N. Ghika-Budești, sub care se restaurează în formele de la început „Sfântul Nicolae” din Curtea de Argeș, Cozia, Snagovul, Mihai-Vodă, Curtea Veche și o mare parte din bisericile lui Ștefan, iar sub Petre Antonescu și N. Ionescu-Berechet se clădesc catedrale care se întorc la formele clasice bizantine și românești."
+       ]
+      ],
+      "test": [
+       [
+        "La temelia arhitecturii moldovenești stă:",
+        [
+         "stilul gotic",
+         "elementul autohton, bisericuțele de lemn",
+         "stilul armenesc"
+        ],
+        1
+       ],
+       [
+        "Arcurile piezișe sunt o înrâurire:",
+        [
+         "gotică",
+         "armeneană",
+         "rusească"
+        ],
+        1
+       ],
+       [
+        "Stilul moldovenesc s-a închegat:",
+        [
+         "odată cu cel muntenesc",
+         "cu aproape un secol mai devreme decât cel muntenesc",
+         "abia în secolul al XVII-lea"
+        ],
+        1
+       ],
+       [
+        "Monumentul cel mai reprezentativ al epocii lui Ștefan cel Mare este:",
+        [
+         "Voroneț",
+         "„Sfântul Gheorghe” din Hârlău",
+         "Putna"
+        ],
+        1
+       ],
+       [
+        "Elementul nou al bisericilor lui Petru Rareș este:",
+        [
+         "gropnița",
+         "pridvorul deschis și pictura exterioară",
+         "tainița"
+        ],
+        1
+       ],
+       [
+        "Ultimul monument de seamă al arhitecturii moldovenești este socotit:",
+        [
+         "Golia",
+         "Frumoasa de lângă Iași",
+         "Dragomirna"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "25. Arhitectura bisericească la românii din Transilvania. Bisericile de lemn",
+      "intro": "În Transilvania, din pricina robiei în care au fost ținuți românii până la 1918, nu s-a putut dezvolta o artă arhitectonică ortodoxă în aceeași măsură ca în Țara Românească și Moldova. Modulul dă bisericile de piatră din Hunedoara și Zarand, ctitoriile voievozilor de peste munți, și, mai ales, bisericile de lemn, monumentele cele mai caracteristice ale arhitecturii religioase a românilor transilvăneni.",
+      "retine": "Bisericile de lemn, zidite de meșteri țărani care își trec din tată în fiu meșteșugul artei lor, cu procedee tehnice păstrate dintr-o adâncă vechime, sunt monumente ale artei noastre curat populare și totodată documente ale celei mai vechi arte constructive la români. Ce le deosebește pe cele transilvănene de cele din alte părți și alcătuiește punctul de greutate al artei lor constructive este turnul-clopotniță ridicat peste pronaos.",
+      "ob": [
+       "să arăți de ce nu s-a dezvoltat în Transilvania o artă ortodoxă deopotrivă cu cea din Țări",
+       "să dai cele mai vechi biserici ortodoxe păstrate acolo și felurile lor de plan",
+       "să numești ctitoriile voievozilor Moldovei și ai Țării Românești în Transilvania",
+       "să arăți ce s-a petrecut cu bisericile mănăstirești de dinainte de secolul al XVII-lea",
+       "să descrii alcătuirea unei biserici de lemn și turnul-clopotniță"
+      ],
+      "puncte": [
+       "De ce nu s-a putut dezvolta în Transilvania o artă arhitectonică ortodoxă în aceeași măsură cu cea din Țara Românească și Moldova: din pricina stării de robie în care au fost ținuți românii până la 1918.",
+       "Ce înrâurire au suferit, mai mult decât cele din restul țării, modestele biserici românești de zid de acolo: pe aceea a bisericilor romanice și gotice ale naționalităților conlocuitoare.",
+       "Care sunt cele mai vechi biserici ortodoxe păstrate în Transilvania: cele de piatră, din ținutul Hunedoarei și al Zarandului, zidite în secolele XIII–XIV. Ca plan și structură sunt foarte felurite.",
+       "Ce amintesc unele dintre ele, ca cea din Densuș de lângă orașul Hațeg: monumente mult mai vechi din arhitectura creștină răsăriteană: naos aproape pătrat, acoperit cu turlă de tip romanic pe bază cubică și sprijinită pe patru stâlpi puternici de piatră așezați în mijlocul navei și legați între ei prin arcuri centrate, altar semicircular, cu o încăpere dreptunghiulară pe latura de sud.",
+       "Cum sunt altele, ca cele din Strei, Cinciș și „Sânta Măria” Orlea, azi calvină reformată: alcătuite dintr-o navă dreptunghiulară acoperită cu boltă semicilindrică, cu absidă dreptunghiulară la răsărit, acoperită cu calotă sau boltă cu nervuri, și un turn-clopotniță înalt la apus, înrâuriri vădite ale stilului romanic, de tip lombard, cu unele înrâuriri gotice.",
+       "Ce material s-a folosit la Strei și la Densuș: pietre din vechile zidiri daco-romane învecinate.",
+       "Ce alte biserici au același plan: Biserica Seghiște și cea din Remetea, lângă Beiuș, cu deosebirea că altarul e semicircular. Biserica din Gura-Sada, cam 1300, are forma unui patrulob acoperit cu bolți cilindrice și calote, peste care se ridică o turlă prismatică, pătrată, acoperită cu o calotă suspendată.",
+       "Ce s-a zidit în a doua jumătate a secolului al XIV-lea: Sfântul Nicodim și ucenicii lui din Țara Românească zidesc biserica Mănăstirii Prislop, singura biserică de tip treflat, cu turlă pe naos, din Transilvania, refăcută în secolele XVI–XVIII.",
+       "Ce s-a petrecut cu celelalte biserici atestate de documente în aceeași vreme: mănăstirea din Cuhea, mănăstirea din Peri, mănăstirea ortodoxă din Scorei, întemeiată de Mircea cel Bătrân la 1391, biserica „Sfânta Parascheva” din Rășinari, zidită de Radu I, au pierit demult.",
+       "Ce se zidește în decursul secolului al XV-lea: bisericile din Criscior, ctitoria jupânului Laslău Bălea din 1404, Ribița, zidită de jupânul Vladislav și jupânița Stana în 1417, și Zlatna, 1424, refăcută, care continuă planul și formele celor din secolul dinainte, cu turn-clopotniță la fațadă, naos și altar dreptunghiular, cu înrâuriri gotice.",
+       "Unde se mai găsesc elemente gotice: contraforturi, cadre de uși și ferestre, nișe în arc frânt, la vechea biserică de zid din Roșcani, județul Hunedoara, zidită probabil tot în secolul al XIV-lea sau al XV-lea și refăcută la 1766.",
+       "Ce plan are biserica „Sângeorgiu” din Strei, 1409: planul în cruce, cu un turn-lanternă peste punctul de întretăiere a brațelor crucii. Un plan asemănător, în cruce greacă, cu turlă scundă pe naos și altar semicircular, are și biserica Mănăstirii Săraca sau Sumig, din Banat, lângă Șemlacul Mic, tot din secolul al XV-lea.",
+       "Ce plan primește biserica fostei Mănăstiri Râmeț, 1487: planul bizantin drept, fără turlă, adăugând la fațada de apus un turn masiv de apărare, cu trei etaje. Din aceeași epocă e și biserica „Sfântul Nicolae” din Hunedoara, cu plan de cruce greacă înscrisă în dreptunghi și turn-clopotniță masiv la fațada de apus.",
+       "Ce ctitorii are Sfântul Ștefan cel Mare în nordul Transilvaniei, de la sfârșitul secolului al XV-lea sau începutul celui al XVI-lea: cea din Feleac, lângă Cluj, 1489, restaurată, și cea din Vad, în stil moldovenesc, cu plan treflat, cu refaceri și adaosuri de mai târziu.",
+       "Ce ctitorii au voievozii Țării Românești în sud: cele ale Sfântului Neagoe Basarab de la „Sfântul Nicolae” Șchei din Brașov și de la Zărnești, 1515, și cea a lui Radu de la Afumați, din Geoagiu, mult prefăcută mai târziu.",
+       "Cum sunt ctitoriile de mai târziu din sudul Transilvaniei, ale voievozilor din secolul al XVII-lea: biserica din Porcești a lui Matei Basarab sau bisericile brâncovenești din Sâmbăta, Poiana Mărului și Făgăraș, cu hramul „Sfântul Nicolae”, ridicată în 1697, aparțin tipului muntenesc din epocile respective, cu unele note proprii ținuturilor în care sunt zidite.",
+       "Ce biserici locale avem din același secol: biserici transilvănene de piatră sau de zid, ridicate de ctitori localnici, cu planul longitudinal al bisericilor de lemn, ca cele din Bucium-Făgăraș, 1603, Sârbi-Suseni din Maramureș, 1665, Silvașul de Sus, 1665, și Cluj-Mănăștur, 1696. Același plan îl primesc în general și bisericile de sat din secolele următoare, ca cea din Avrig, din secolul al XVIII-lea.",
+       "Ce s-a petrecut cu bisericile mănăstirești de dinainte de secolul al XVII-lea, în număr de peste 180: au pierit toate, fiind dărâmate sau arse de prigonitorii catolici, mai ales la 1761, de generalul Bucow, și la 1782, de împăratul Iosif, scăpând numai cele unite și câteva din cele ortodoxe mai vechi.",
+       "Care sunt monumentele cele mai caracteristice și mai de preț pentru arhitectura religioasă a românilor transilvăneni: fără îndoială bisericile de lemn.",
+       "Unde sunt și cât de vechi: foarte numeroase în toată regiunea munților și mai ales în Maramureș și Crișana, ele premerg arhitectura de zid și de piatră, deși, dată fiind lipsa de trăinicie a materialului lemnos, nu ni s-au putut păstra exemplare prea vechi. Despre una dintre bisericile din Ieud-Maramureș se pretinde că ar fi din anul 1364, iar o biserică din Apșa de Mijloc ar fi fost zidită la anul 1400, chiar dacă exemplarele cele mai vechi, sigur datate, sunt din secolele XVII–XVIII.",
+       "Unde se zidesc și pe ce: de obicei pe coline care domină satele și împrejurimile, pe o temelie, un soclu, din pietre, ori pe tălpi groase din lemnul cel mai trainic, stejar sau tisă.",
+       "Cum e corpul lor: pe un plan de cele mai multe ori dreptunghiular, mai rar treflat, e alcătuit dintr-o singură navă, despărțită transversal în două încăperi, pronaos sau tindă și naos, și sfârșită totdeauna spre răsărit printr-o absidă mai îngustă decât nava, de formă dreptunghiulară ori poligonală, cu trei, patru sau mai multe laturi, rareori circulară.",
+       "Cum sunt pereții: făcuți din bârne solide de stejar, carpen, frasin, fag, tisă sau gorun, așezate orizontal și îmbinate la colțuri în chip iscusit și trainic; pe dinăuntru sunt fățuite cu un strat de tencuială, ca să primească pictura.",
+       "Cum sunt acoperite încăperile: pronaosul cu tavan drept, iar naosul de obicei cu boltă semicirculară în sensul lungimii, făcută din bârne așezate în lung și sprijinite uneori de arcuri dublouri transversale.",
+       "Cum e porticul: un portic deschis, sprijinit pe stâlpi, se întinde fie numai pe fațada de apus, fie pe cea de sud, unde în acest caz e și intrarea, fie pe laturile de sud și apus, sau pe amândouă fațadele laterale.",
+       "Cum sunt acoperișurile: din șindrilă, foarte înalte, în două sau mai multe pante repezi, ca să înlesnească scurgerea apei și a zăpezilor, și cu streșini joase și largi, ca să ferească corpul clădirii; bisericile maramureșene au și o poală neîntreruptă, sub nivelul acoperișului principal, ca să ferească ferestrele joase și scunde.",
+       "Ce le deosebește pe cele transilvănene și alcătuiește punctul de greutate al artei lor constructive: turnul-clopotniță ridicat peste pronaos.",
+       "Cum arată: de o înălțime însemnată față de restul edificiului, el țâșnește deasupra acoperișului ca un adevărat turn de catedrală gotică, dând părții de sus a bisericilor un aer exotic.",
+       "Unde sunt cele mai izbutite: făcute cu o artă îngrijită mai ales în Maramureș, unde găsim și cele mai numeroase, mai vechi și mai strălucite împliniri ale arhitecturii bisericești de lemn: Fildul de Sus, Bârsana, Cuhea, Ieud, Apșa de Jos și Josani.",
+       "Din ce sunt alcătuite aceste turnuri-clopotnițe: dintr-o bază în formă de turlă prismatică cu patru laturi, peste care se ridică un foișor deschis pe stâlpi, camera clopotelor, sfârșit printr-un elegant coif piramidal, înalt și ascuțit, ca o săgeată care vrea să străpungă cerul, având în vârf o cruce de metal înfiptă în bulbi mici; uneori, mai ales în Bihor, Cluj și Sătmar, coiful e încadrat la bază de patru mici turnulețe.",
+       "Ce sunt, totuși, aceste turnuri: fără îndoială trădează o înrâurire a artei culte apusene de stil gotic, dar reprezintă de fapt tălmăciri românești izbutite ale modelelor străine și împliniri vrednice de laudă ale artei constructive.",
+       "Cum e podoaba sculpturală: bogată, felurită și lucrată cu îndemânare, îmbracă la multe dintre bisericile transilvănene de lemn capetele grinzilor care susțin acoperișul, stâlpii și cosoroaba pridvorului, chenarele de uși, adică portalurile, și ferestrele, nervurile bolților, imitând pe cele de piatră ale bisericilor gotice.",
+       "Ce motive are: crestături minunate și motive populare de veche tradiție, forme geometrice, flori sau stele încercuite, ramuri, motivul solar, roza vânturilor, rozete, șarpele, frânghia răsucită, ori motive împrumutate din arta mai nouă a bisericilor de piatră, frunza de viță, frunza și vrejul de acant, laleaua.",
+       "Unde se mai află biserici de lemn: și în celelalte ținuturi ale țării, Oltenia, Muntenia și Moldova, dar mai puține, numai în părțile de munte și de deal, și de o arhitectură mult mai arhaică și mai simplă decât cele din Transilvania, fiind lipsite de turnul-clopotniță al acelora.",
+       "Ce plan au: dreptunghiular, cu sau fără turlă, în Oltenia și Muntenia, la Grămești-Vâlcea, Ștefănești și Zătreni-Vâlcea, și plan mai des treflat în Moldova, unde ele caută să imite mai mult arhitectura bisericilor de zid atât la exterior, cât și în interior: biserica de lemn de la Putna, adusă de la Volovăț, bisericile din Broșteni, Rediu, Itrinești, Bistricioara-Neamț, Brusturi, Dragomirești-Neamț, Vama și Horodnicul de Jos.",
+       "Ce sunt, prin urmare, bisericile de lemn: zidite de meșteri țărani, care își trec din tată în fiu meșteșugul artei lor, cu procedee tehnice păstrate dintr-o adâncă vechime, ele sunt monumente ale artei noastre curat populare și totodată documente ale celei mai vechi arte constructive la români.",
+       "Ce s-a putut face cu unele: putându-se desface și reface lesne, unele au fost mutate din locul lor de naștere în alte părți, ca cele refăcute de Patriarhul Justinian la Techirghiol, la Dragoslavele și la Suești-Cermegești.",
+       "Care au fost aduse în Muzeul Satului din București, ca pilde ale artei arhitectonice populare: una din Dragomirești, județul Maramureș, 1727, alta din Răpciuni, din Moldova, 1773, și alta din Turea, județul Cluj, din secolul al XVIII-lea."
+      ],
+      "extra": [
+       "Sursa: Pr. Prof. Ene Braniște, „Liturgica generală”, volumul I, capitolul despre arhitectura bisericească la români, secțiunea 6, Arhitectura bisericească la românii din Transilvania. Bisericile de lemn, paginile 560–570.",
+       "Cifra care trebuie ținută minte și care spune mai mult decât tot capitolul: peste 180 de biserici mănăstirești ortodoxe de dinainte de secolul al XVII-lea au pierit toate, dărâmate sau arse, mai ales la 1761 de generalul Bucow și la 1782 de împăratul Iosif. De aceea întrebarea „de ce nu are Transilvania mănăstiri vechi ca Moldova” are un răspuns istoric, nu artistic. Iar ce a mai rămas s-a păstrat în cea mai mare parte pentru că era de lemn, deci ieftin de refăcut, ori prea neînsemnat ca să merite dărâmat.",
+       "Observă lucrul cel mai frumos din tot capitolul: turnul-clopotniță al bisericilor maramureșene, cu coiful ascuțit ca o săgeată care vrea să străpungă cerul, e o înrâurire gotică, dar Braniște o numește tălmăcire românească izbutită a modelelor străine. Adică același gest pe care l-ai văzut la catedralele din Amiens și Colonia, făcut din bârne de stejar, cu toporul, de un meșter țăran, pe o colină care domină satul. Când se pune întrebarea dacă arta populară poate sta alături de arta cultă, acesta e răspunsul; iar motivele crestate, roza vânturilor, motivul solar, frânghia răsucită, sunt mai vechi decât goticul.",
+       "Pentru examen reține cele trei lucruri care deosebesc o biserică de lemn transilvăneană: turnul-clopotniță peste pronaos, cu bază prismatică, foișor deschis pe stâlpi și coif piramidal; acoperișul foarte înalt din șindrilă, cu streșini largi și, în Maramureș, poala neîntreruptă pentru ferestrele scunde; și o singură navă despărțită în tindă și naos, cu absidă mai îngustă decât nava. Reține și că cele din Oltenia, Muntenia și Moldova nu au turn-clopotniță, iar cele moldovenești caută să imite bisericile de zid, cu plan treflat."
+      ],
+      "termeni": [
+       [
+        "Densuș",
+        "Biserica de piatră cu naos aproape pătrat și turlă pe patru stâlpi, din pietre daco-romane."
+       ],
+       [
+        "Prislop",
+        "Singura biserică de tip treflat din Transilvania, zidită de Sfântul Nicodim."
+       ],
+       [
+        "turn-lanternă",
+        "Turnul de peste întretăierea brațelor crucii, la „Sângeorgiu” din Strei."
+       ],
+       [
+        "tălpi",
+        "Bârnele groase de stejar sau tisă pe care se așază biserica de lemn."
+       ],
+       [
+        "tindă",
+        "Pronaosul bisericii de lemn."
+       ],
+       [
+        "poală",
+        "Streașina neîntreruptă de sub acoperișul principal, la bisericile maramureșene."
+       ],
+       [
+        "coif piramidal",
+        "Vârful ascuțit al turnului-clopotniță, cu cruce de metal în bulbi mici."
+       ],
+       [
+        "cosoroabă",
+        "Grinda de sus a pridvorului, adesea împodobită cu crestături."
+       ]
+      ],
+      "intrebari": [
+       [
+        "De ce nu s-a dezvoltat în Transilvania o artă ortodoxă deopotrivă cu cea din Țări?",
+        "Din pricina stării de robie în care au fost ținuți românii până la 1918, nu s-a putut dezvolta acolo o artă arhitectonică ortodoxă în aceeași măsură cu cea din Țara Românească și Moldova, iar modestele biserici românești de zid zidite acolo au suferit, mai mult decât cele din restul țării, înrâurirea bisericilor romanice și gotice ale naționalităților conlocuitoare. La aceasta se adaugă faptul că bisericile mănăstirești de dinainte de secolul al XVII-lea, în număr de peste 180, au pierit toate, fiind dărâmate sau arse de prigonitorii catolici, mai ales la 1761 de generalul Bucow și la 1782 de împăratul Iosif, scăpând numai cele unite și câteva din cele ortodoxe mai vechi."
+       ],
+       [
+        "Care sunt cele mai vechi biserici ortodoxe păstrate în Transilvania?",
+        "Cele de piatră, din ținutul Hunedoarei și al Zarandului, zidite în secolele XIII–XIV, foarte felurite ca plan și structură. Unele, ca cea din Densuș de lângă Hațeg, amintesc monumente mult mai vechi din arhitectura creștină răsăriteană: naos aproape pătrat, cu turlă de tip romanic pe bază cubică, sprijinită pe patru stâlpi puternici de piatră așezați în mijlocul navei și legați prin arcuri centrate, altar semicircular și o încăpere dreptunghiulară pe latura de sud. Altele, ca cele din Strei, Cinciș și „Sânta Măria” Orlea, azi calvină reformată, au o navă dreptunghiulară cu boltă semicilindrică, absidă dreptunghiulară la răsărit și turn-clopotniță înalt la apus, cu înrâuriri romanice de tip lombard și unele gotice. Atât la Strei, cât și la Densuș s-au folosit pietre din vechile zidiri daco-romane învecinate. Biserica din Gura-Sada, cam 1300, are forma unui patrulob cu bolți cilindrice și calote, peste care se ridică o turlă prismatică pătrată."
+       ],
+       [
+        "Care sunt ctitoriile voievozilor de peste munți în Transilvania?",
+        "În a doua jumătate a secolului al XIV-lea, Sfântul Nicodim și ucenicii lui din Țara Românească zidesc biserica Mănăstirii Prislop, singura biserică de tip treflat, cu turlă pe naos, din Transilvania. De la sfârșitul secolului al XV-lea sau începutul celui al XVI-lea sunt ctitoriile Sfântului Ștefan cel Mare în nordul Transilvaniei: cea din Feleac, lângă Cluj, 1489, și cea din Vad, în stil moldovenesc, cu plan treflat. În sud sunt ctitoriile voievozilor Țării Românești: ale Sfântului Neagoe Basarab de la „Sfântul Nicolae” Șchei din Brașov și de la Zărnești, 1515, și cea a lui Radu de la Afumați, din Geoagiu. Ctitoriile de mai târziu, din secolul al XVII-lea, biserica din Porcești a lui Matei Basarab și bisericile brâncovenești din Sâmbăta, Poiana Mărului și Făgăraș, 1697, aparțin tipului muntenesc din epocile respective, cu unele note proprii ținuturilor în care sunt zidite."
+       ],
+       [
+        "Cum e alcătuită o biserică de lemn?",
+        "Zidită de obicei pe coline care domină satele, pe o temelie de pietre ori pe tălpi groase din lemnul cel mai trainic, stejar sau tisă. Pe un plan de cele mai multe ori dreptunghiular, mai rar treflat, corpul e alcătuit dintr-o singură navă, despărțită transversal în două încăperi, pronaos sau tindă și naos, și sfârșită spre răsărit printr-o absidă mai îngustă decât nava, dreptunghiulară ori poligonală, rareori circulară. Pereții laterali sunt din bârne solide de stejar, carpen, frasin, fag, tisă sau gorun, așezate orizontal și îmbinate iscusit la colțuri, iar pe dinăuntru fățuite cu tencuială ca să primească pictura. Pronaosul e acoperit cu tavan drept, naosul cu boltă semicirculară în lungime, din bârne sprijinite uneori de arcuri dublouri. Un portic deschis pe stâlpi se întinde fie pe fațada de apus, fie pe cea de sud, unde atunci e și intrarea, fie pe amândouă. Acoperișurile, din șindrilă, sunt foarte înalte, în două sau mai multe pante repezi, ca să se scurgă apa și zăpada, cu streșini joase și largi, iar bisericile maramureșene au și o poală neîntreruptă sub acoperișul principal, ca să ferească ferestrele scunde."
+       ],
+       [
+        "Ce este turnul-clopotniță și ce îl deosebește?",
+        "El e ceea ce deosebește bisericile de lemn transilvănene de cele din alte părți ale țării și alcătuiește punctul de greutate al artei lor constructive: ridicat peste pronaos, de o înălțime însemnată față de restul edificiului, țâșnește deasupra acoperișului ca un adevărat turn de catedrală gotică. E alcătuit dintr-o bază în formă de turlă prismatică cu patru laturi, peste care se ridică un foișor deschis pe stâlpi, camera clopotelor, sfârșit printr-un coif piramidal înalt și ascuțit, ca o săgeată care vrea să străpungă cerul, cu o cruce de metal în vârf, înfiptă în bulbi mici; uneori, în Bihor, Cluj și Sătmar, coiful e încadrat la bază de patru mici turnulețe. Cele mai izbutite sunt în Maramureș, la Fildul de Sus, Bârsana, Cuhea, Ieud, Apșa de Jos și Josani. Ele trădează fără îndoială o înrâurire a artei culte apusene de stil gotic, dar sunt de fapt tălmăciri românești izbutite ale modelelor străine."
+       ],
+       [
+        "Ce sunt bisericile de lemn pentru arta noastră?",
+        "Zidite de meșteri țărani, care își trec din tată în fiu meșteșugul artei lor, cu procedee tehnice păstrate dintr-o adâncă vechime, ele sunt monumente ale artei noastre curat populare și totodată documente ale celei mai vechi arte constructive la români, premergând arhitectura de zid și de piatră. Podoaba lor sculpturală, bogată și lucrată cu îndemânare, îmbracă capetele grinzilor, stâlpii și cosoroaba pridvorului, chenarele de uși și ferestre și nervurile bolților, cu crestături și motive populare de veche tradiție: forme geometrice, flori sau stele încercuite, ramuri, motivul solar, roza vânturilor, rozete, șarpele, frânghia răsucită, ori motive împrumutate din arta bisericilor de piatră. Biserici de lemn se află și în Oltenia, Muntenia și Moldova, dar mai puține și mai arhaice, lipsite de turnul-clopotniță; în Moldova ele caută să imite bisericile de zid, cu plan treflat. Putându-se desface și reface lesne, unele au fost mutate, ca cele refăcute de Patriarhul Justinian la Techirghiol, Dragoslavele și Suești-Cermegești, iar trei au fost aduse în Muzeul Satului din București: din Dragomirești-Maramureș, 1727, din Răpciuni, 1773, și din Turea, județul Cluj."
+       ]
+      ],
+      "test": [
+       [
+        "Cele mai vechi biserici ortodoxe păstrate în Transilvania sunt:",
+        [
+         "de lemn",
+         "de piatră, din Hunedoara și Zarand, secolele XIII–XIV",
+         "din cărămidă, de tip muntenesc"
+        ],
+        1
+       ],
+       [
+        "Singura biserică de tip treflat din Transilvania este:",
+        [
+         "Densuș",
+         "Prislop",
+         "Râmeț"
+        ],
+        1
+       ],
+       [
+        "Bisericile mănăstirești ortodoxe de dinainte de secolul al XVII-lea, peste 180, au fost:",
+        [
+         "păstrate toate",
+         "dărâmate sau arse, mai ales la 1761 și 1782",
+         "prefăcute în biserici unite"
+        ],
+        1
+       ],
+       [
+        "Punctul de greutate al artei bisericilor de lemn transilvănene este:",
+        [
+         "pictura interioară",
+         "turnul-clopotniță peste pronaos",
+         "absida poligonală"
+        ],
+        1
+       ],
+       [
+        "Bisericile de lemn din Oltenia, Muntenia și Moldova:",
+        [
+         "au același turn-clopotniță",
+         "sunt lipsite de turnul-clopotniță și mai arhaice",
+         "sunt mai numeroase decât cele transilvănene"
+        ],
+        1
+       ],
+       [
+        "Bisericile de lemn sunt socotite de Braniște:",
+        [
+         "o imitație a artei gotice",
+         "monumente ale artei curat populare și documente ale celei mai vechi arte constructive la români",
+         "fără preț artistic"
+        ],
+        1
+       ]
+      ]
      }
     ]
    }
