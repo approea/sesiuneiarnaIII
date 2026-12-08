@@ -20923,6 +20923,165 @@ window.PLATFORMA = {
         1
        ]
       ]
+     },
+     {
+      "titlu": "33. Slujba înmormântării și pomenirile pentru morți",
+      "intro": "Slujba de astăzi a înmormântării e umbra celei vechi: din Utrenia morților s-au tăiat psalmul 90, canonul, condacul, Fericirile și 158 din cele 176 de stihuri ale catismei a XVII-a. Modulul arată cum s-a ajuns aici, ce se mai poate omite și ce nu, cum se schimbă genul troparelor, și ce rugăciune nu trebuie înlocuită cu nimic.",
+      "retine": "Hotarul dintre „canonic” și „necanonic” e puțin cam mișcător în cultul dumnezeiesc, și de aceea e greu, dacă nu cu neputință, să se spună în multe situații cu siguranță și cu răspundere ce „este îngăduit” și ce „nu se îngăduie” să se treacă cu vederea în timpul săvârșirii sfintelor slujbe. Criteriul de alegere să fie, așadar, tradiția locală în putere.",
+      "ob": [
+       "să dai forma deplină a slujbei înmormântării și ce e ea de fapt",
+       "să arăți ce s-a tăiat din ea și de ce",
+       "să răspunzi la întrebarea dacă se pot omite condacul și Fericirile",
+       "să arăți cum se schimbă genul troparelor și de ce e mai lesne decât la Botez",
+       "să arăți ce se face cu aghiasma în casa celui mort și ce rugăciune nu trebuie înlocuită"
+      ],
+      "puncte": [
+       "Care e forma deplină și oficială din punct de vedere teoretic, în putere astăzi, a slujbei înmormântării: cea tipărită în Molitfelnicul mare.",
+       "Ce e ea, de fapt: o slujbă de Utrenie deosebită, de înmormântare, paralelă cu slujba Utreniei de fiecare zi, cu toate elementele ei proprii.",
+       "Din ce e alcătuită: Psalmul 90 în locul celor șase psalmi; catisma a XVII-a din Psaltire, Psalmul 118, „Fericiți cei fără prihană în cale”, în întregime, cu trei stări; stihirile psalmului, adică Binecuvântările, aici ale morților; sedealna „Odihnește, Mântuitorul nostru”; Psalmul 50; canonul morților pe glasul al VIII-lea, „Întru cămările cerești”, cu sedealna de la peasna a treia și cu condacul și icosul după peasna a șasea, „Cu adevărat toate sunt deșertăciune” și „Cu sfinții odihnește”; opt stihiri idiomele, adică stihirile morților de la cele opt glasuri, pentru Laude; Fericirile cu opt tropare; prochimen, Apostol, Evanghelie, ectenie întreită și rugăciunea; și douăsprezece tropare pentru Stihoavna sărutării, cu „Veniți, fraților, să dăm sărutarea cea mai de pe urmă”.",
+       "Ce se poate spune despre ea: nu e nicio îndoială că slujba înmormântării e o slujbă minunată, cu un material biblic și imnografic de o bogăție deosebită.",
+       "De ce s-a ajuns la prescurtare: fiindcă prescurtările se făceau mai mult sau mai puțin la voia întâmplării, adică fără o intervenție oficială și o călăuzire din partea conducerii bisericești, era firesc să se nască deosebiri de formă în anumite locuri și omisiuni ori rânduiri distrugătoare pentru slujbă.",
+       "Ce au făcut, de aceea, alcătuitorii Tipicelor Bisericii celei mari a lui Hristos: au dat la sfârșitul Tipicului o schiță a săvârșirii slujbei înmormântării pe scurt, după cum se pare că s-a impus a fi cântată la Constantinopol.",
+       "Ce s-a omis în noua slujbă: Psalmul 90; 158 de stihuri de la „Fericiți cei fără prihană”, păstrându-se numai 18, șase din fiecare stare; sedealna de după; psalmul 50; canonul; sedealna dintre cântările canonului; condacul și icosul; Fericirile; și unsprezece tropare, cu Slava și troparul Născătoarei de Dumnezeu de la Stihoavna sărutării.",
+       "Cum judecă Foundoulis aceste tăieturi: sunt cu siguranță îndrăznețe și dureroase pentru frumoasa slujbă veche de înmormântare; Utrenia morților nu mai poate fi nici măcar bănuită, darămite recunoscută în forma de astăzi a slujbei.",
+       "De ce erau totuși trebuitoare: ele au dat o formă viabilă și o lungime firească slujbei și au păzit-o de stricăciunile și mai rele pe care le pricinuiau intervențiile arbitrare, dar de neocolit, asupra ei.",
+       "Ce s-a petrecut cu unele ținuturi: în ciuda acestei intervenții radicale a Tipicului, anumite ținuturi au rămas conservatoare; așa se lămurește că „se obișnuiește în Biserica Greciei să se cânte” condacul și „în unele părți, după obicei”, Fericirile, după cum însemnează Micul Molitfelnic de la Apostoliki Diakonia, în vreme ce „Țările noi” urmează prescurtarea patriarhală.",
+       "Care e, deci, practica mai exactă: amândouă, de vreme ce cea întâi e hotărâtă de Tipic după rânduiala Bisericii celei Mari, iar cea de a doua se păstrează după un obicei vădit mai vechi.",
+       "Care e criteriul de alegere: tradiția locală în putere. Acolo unde se cântă condacul și Fericirile nu e drept să se treacă cu vederea, iar acolo unde nu se cântă ar fi zadarnic să se întreprindă readucerea lor; noua slujbă, cu toate omisiunile, a rămas destul de bogată.",
+       "Ce observă Foundoulis despre hotarul dintre canonic și necanonic: el e puțin cam mișcător în cultul dumnezeiesc, și de aceea e greu, dacă nu cu neputință, să se spună în multe situații cu siguranță și cu răspundere ce e îngăduit și ce nu se îngăduie să se treacă cu vederea; problema ridicată aici e una din pildele cele mai grăitoare ale acestei „relativități”.",
+       "Cum se pune problema genului: la slujba înmormântării unele tropare sunt la plural, altele la singular, de pildă „celor ce s-au mutat” față de „celui ce s-a mutat”, iar toate sunt la masculin.",
+       "Care e greutatea deosebită față de Botez: cele mai multe schimbări au legătură cu tropare cântate de cântăreți, care de regulă nu au nici învățătura, nici deprinderea textelor liturgice pe care o au preoții; iar când la trecerea la feminin se adaugă încă o silabă, la citire nu se simte, dar la cântare naște o oarecare problemă.",
+       "De ce e, totuși, mai lesne: forma concisă în care slujba s-a impus a fi săvârșită în bisericile de mir lasă foarte puțin spațiu pentru schimbări de gen; Foundoulis a numărat în ectenii, rugăciune și tropare cam treizeci de astfel de cazuri, cele mai multe privind expresii lesnicioase și stereotipe, „a robului” față de „a roabei”, „pe robul” față de „pe roaba”, „adormitului robului” față de „adormitei roabei”, „celui ce s-a mutat” față de „celei ce s-a mutat”, „a lui” față de „a ei”, „pe el” față de „pe ea”, care se reiau destul de des.",
+       "Ce s-a făcut în unele ediții: s-a avut în vedere acest lucru și, după fiecare cuvânt sau frază, se află în paranteză și forma potrivită la genul feminin; lucrul acesta nu se întâmplă însă în toate edițiile.",
+       "Unde sunt cazurile cele mai grele: adunate în cea întâi stihiră a sărutării de despărțire, „Veniți să dăm ultima sărutare”.",
+       "Ce se mai spune, pentru comparație: la slujba Sfântului Botez aproape nouăzeci de cuvinte au nevoie să fie schimbate la feminin atunci când pruncul e fetiță.",
+       "De ce la înmormântarea preoților „Aliluia” se zice de două ori, nu de trei: în întâia parte a slujbei înmormântării „la un preot care s-a săvârșit” e prevăzută cântarea a trei psalmi, de unde vine și această rânduială deosebită.",
+       "Se face sfeștanie în casa celui mort după îngropare: ea nu se prevede nici în cărțile noastre de cult, nici în manuscrise, dar e un obicei destul de răspândit în anumite locuri.",
+       "Ce se obișnuiește în multe părți: ca preotul să se întoarcă la casa celui mort, să îi mângâie pe cei întristați, să binecuvânteze și să stea la masă, potrivit unei tradiții foarte vechi și foarte frumoase; atunci, înainte de masă sau după, se săvârșește și aghiasmă mică.",
+       "Ce e, deci: un obicei popular, care înlesnește legătura preotului cu familia îndurerată, într-o atmosferă mai liniștită, care se poate preface într-un izvor de binecuvântare și de mângâiere pentru cei întristați.",
+       "Ce se spune despre originea lui: faptul că această sfeștanie e, fără îndoială, supraviețuirea unor acte precreștine de curățire și de ferire, care urmau îngroparea și apropierea de morți, nu are nicio însemnătate deosebită.",
+       "De ce: Biserica creștină a privit cu multă înțelepciune și înțelegere astfel de obiceiuri populare, pe multe dintre ele primindu-le oficial sau neoficial, dându-le însă un nou cuprins teologic creștin. Dacă există acest obicei, nu se vede pricina pentru care n-ar trebui să se păstreze, dar totdeauna cu cerința unei cât mai bune valorificări pastorale a lui.",
+       "Ce rugăciune se poate folosi la sfeștanie sau la parastas: „Doamne, Cel ce ești mângâierea celor întristați”, care se află și la slujba înmormântării preoților, fie în locul, fie alături de minunata rugăciune străveche „Dumnezeul duhurilor”.",
+       "La ce ajută ea: atât ca rugăciune de moment, cât și ca punct de plecare pentru cuvinte de mângâiere, poate ajuta mult la alinarea durerii celor întristați și la aprinderea nădejdii lor în viața de după moarte și în așteptata înviere a morților.",
+       "Care e grafia dreaptă la sfârșitul rugăciunii „Dumnezeul duhurilor și a tot trupul”, „cuvântul Tău este adevărul” sau „legea Ta este adevărul”: se păstrează manuscrise vechi ale Vechiului Testament care au la psalmul 118, 142 „și cuvântul Tău adevărul”, grafie care, în textul rugăciunii noastre, e cea de la început și exactă, oricum cea mai de preferat.",
+       "Ce avertisment adaugă Foundoulis cu acest prilej: că în vremea din urmă se obișnuiește, în chip greșit, să se înlocuiască acest text fără pereche și foarte vechi, care e unul dintre cele mai minunate texte ale literaturii noastre de rugăciuni, atribuit în câteva manuscrise Sfântului Vasile cel Mare, și cu care au fost petrecute la groapă generații și generații de creștini ortodocși.",
+       "Cu ce se înlocuiește: cu alte rugăciuni târzii și cu multe cuvinte, care se referă la blesteme și anateme și la dezlegarea trupurilor fraților noștri adormiți, și care nici măcar nu sunt rugăciuni de înmormântare, ci rugăciuni de iertare atunci când se face pomenire.",
+       "Se pot săvârși parastase la 14 septembrie, de praznicul Înălțării Cinstitei Cruci: nu, din pricina înălțimii praznicului împărătesc, „care este asemenea Sfintei și Marii Vineri”."
+      ],
+      "extra": [
+       "Sursa: Ioannis Foundoulis, „Dialoguri liturgice”, volumele IV și V, întrebările 443, 452, 458, 467, 487 și 489.",
+       "Lucrul cel mai de folos din acest modul e criteriul pe care îl dă pentru omisiuni, fiindcă îl vei folosi în fiecare parohie: hotarul dintre canonic și necanonic e mișcător, iar criteriul de alegere e tradiția locală în putere. Unde se cântă condacul și Fericirile, nu le omiți; unde nu se cântă, e zadarnic să încerci să le readuci. E un răspuns care te scapă deopotrivă de delăsare și de reformism: nu tăia ce găsești, dar nu adăuga ce nu e.",
+       "Reține ce a fost slujba înmormântării la început, fiindcă se cere la examen și e uimitor: o Utrenie a morților deplină, cu psalm introductiv, catismă întreagă, canon, condac, icos, Laude cu opt stihiri și Fericiri. Din cele 176 de stihuri ale catismei a XVII-a au rămas 18, șase din fiecare stare. Foundoulis nu ascunde durerea, dar recunoaște dreptatea tăierii: o slujbă de trei ceasuri nu putea fi slujită, iar prescurtarea oficială a oprit prescurtările arbitrare, care erau mai rele.",
+       "Avertismentul de la sfârșit e cel pe care trebuie să-l ții minte cel mai bine ca preot: nu înlocui „Dumnezeul duhurilor și a tot trupul”. E una dintre cele mai frumoase rugăciuni ale Bisericii, atribuită în unele manuscrise Sfântului Vasile, și cu ea au fost petrecute la groapă generații de creștini. Ce se pune în locul ei sunt rugăciuni târzii, cu multe cuvinte, despre blesteme și anateme și despre dezlegarea trupurilor, care nici nu sunt rugăciuni de înmormântare, ci de iertare la pomenire. Iar grafia dreaptă e „cuvântul Tău este adevărul”, nu „legea Ta”."
+      ],
+      "termeni": [
+       [
+        "Utrenia morților",
+        "Ce este, de fapt, slujba înmormântării din Molitfelnicul mare."
+       ],
+       [
+        "catisma a XVII-a",
+        "Psalmul 118, „Fericiți cei fără prihană în cale”, cu trei stări."
+       ],
+       [
+        "Binecuvântările morților",
+        "Stihirile psalmului 118 la slujba înmormântării."
+       ],
+       [
+        "prescurtarea patriarhală",
+        "Schița slujbei pe scurt, din Tipicul Bisericii celei mari; urmată în „Țările noi”."
+       ],
+       [
+        "„Dumnezeul duhurilor și a tot trupul”",
+        "Rugăciunea străveche a înmormântării, atribuită în unele manuscrise Sfântului Vasile."
+       ],
+       [
+        "„Doamne, Cel ce ești mângâierea celor întristați”",
+        "Rugăciune de la înmormântarea preoților, folosibilă la parastas și la sfeștanie."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce este, de fapt, slujba înmormântării?",
+        "Forma deplină și oficială în putere astăzi e cea tipărită în Molitfelnicul mare, și ea e o slujbă de Utrenie deosebită, de înmormântare, paralelă cu Utrenia de fiecare zi, cu toate elementele ei: Psalmul 90 în locul celor șase psalmi; catisma a XVII-a, Psalmul 118, „Fericiți cei fără prihană în cale”, în întregime, cu trei stări; Binecuvântările morților; sedealna „Odihnește, Mântuitorul nostru”; Psalmul 50; canonul morților pe glasul al VIII-lea, „Întru cămările cerești”, cu sedealna de la peasna a treia și cu condacul și icosul după a șasea; opt stihiri idiomele pentru Laude; Fericirile cu opt tropare; prochimen, Apostol, Evanghelie, ectenie întreită și rugăciunea; și douăsprezece tropare la Stihoavna sărutării. E, fără îndoială, o slujbă minunată, cu un material biblic și imnografic de o bogăție deosebită."
+       ],
+       [
+        "Ce s-a tăiat din ea și de ce?",
+        "Fiindcă prescurtările se făceau mai mult sau mai puțin la voia întâmplării, fără intervenție oficială, era firesc să se nască deosebiri de formă și omisiuni distrugătoare; de aceea alcătuitorii Tipicelor Bisericii celei mari au dat la sfârșitul Tipicului o schiță a slujbei pe scurt, cum se pare că s-a impus la Constantinopol. S-au omis Psalmul 90, 158 de stihuri din „Fericiți cei fără prihană”, păstrându-se numai 18, șase din fiecare stare, sedealna de după, Psalmul 50, canonul și sedealna dintre cântări, condacul și icosul, Fericirile și unsprezece tropare, cu Slava și troparul Născătoarei de la Stihoavna sărutării. Tăieturile sunt îndrăznețe și dureroase, iar Utrenia morților nu mai poate fi nici bănuită în forma de astăzi; se pare însă că erau trebuitoare, fiindcă au dat o formă viabilă și o lungime firească slujbei și au păzit-o de stricăciunile și mai rele pricinuite de intervențiile arbitrare, dar de neocolit."
+       ],
+       [
+        "Se pot omite condacul și Fericirile de la înmormântare?",
+        "Hotarul dintre canonic și necanonic e puțin cam mișcător în cultul dumnezeiesc, și de aceea e greu, dacă nu cu neputință, să se spună cu siguranță ce e îngăduit și ce nu se îngăduie a fi trecut cu vederea. În ciuda intervenției radicale a Tipicului, unele ținuturi au rămas conservatoare: „se obișnuiește în Biserica Greciei să se cânte” condacul, iar „în unele părți, după obicei”, Fericirile, cum însemnează Micul Molitfelnic, în vreme ce „Țările noi” urmează prescurtarea patriarhală. Practica mai exactă e deci amândouă, fiindcă cea întâi e hotărâtă de Tipicul Bisericii celei Mari, iar cea de a doua se păstrează după un obicei vădit mai vechi. Criteriul de alegere să fie tradiția locală în putere: acolo unde se cântă condacul și Fericirile nu e drept să se omită, iar acolo unde nu se cântă ar fi zadarnic să se întreprindă readucerea lor, fiindcă noua slujbă, cu toate omisiunile, a rămas destul de bogată."
+       ],
+       [
+        "Cum se schimbă genul troparelor la înmormântare?",
+        "Unele tropare sunt la plural, altele la singular, iar toate la masculin. Greutatea deosebită față de Botez e că cele mai multe schimbări privesc tropare cântate de cântăreți, care de regulă nu au nici învățătura, nici deprinderea textelor liturgice pe care o au preoții, iar când la trecerea la feminin se adaugă o silabă, la citire nu se simte, dar la cântare naște o problemă. Din alte puncte de vedere însă lucrurile sunt mai simple: forma concisă în care slujba se săvârșește în bisericile de mir lasă foarte puțin spațiu pentru schimbări, iar Foundoulis a numărat cam treizeci de cazuri, cele mai multe expresii lesnicioase și stereotipe — „a robului” față de „a roabei”, „pe robul” față de „pe roaba”, „adormitului robului” față de „adormitei roabei”, „a lui” față de „a ei” — care se reiau des. În unele ediții s-a avut în vedere lucrul acesta și după fiecare cuvânt e dată în paranteză forma la feminin, dar nu în toate; cazurile cele mai grele sunt adunate în cea întâi stihiră a sărutării, „Veniți să dăm ultima sărutare”. Pentru comparație, la Botez aproape nouăzeci de cuvinte au nevoie de schimbare când pruncul e fetiță."
+       ],
+       [
+        "Se face sfeștanie în casa celui mort după îngropare?",
+        "Ea nu se prevede nici în cărțile de cult, nici în manuscrise, dar e un obicei destul de răspândit în anumite locuri: în multe părți se obișnuiește ca preotul să se întoarcă la casa celui mort, să îi mângâie pe cei întristați, să binecuvânteze și să stea la masă, potrivit unei tradiții foarte vechi și foarte frumoase, iar atunci, înainte sau după masă, se săvârșește și aghiasmă mică. E un obicei popular, care înlesnește legătura preotului cu familia îndurerată, într-o atmosferă mai liniștită, și care se poate preface într-un izvor de binecuvântare și mângâiere. Faptul că e, fără îndoială, supraviețuirea unor acte precreștine de curățire și de ferire care urmau apropierea de morți nu are însemnătate deosebită, fiindcă Biserica a privit cu multă înțelepciune astfel de obiceiuri, primindu-le și dându-le un nou cuprins teologic creștin; dacă obiceiul există, nu se vede de ce n-ar fi păstrat, dar totdeauna cu cerința unei cât mai bune valorificări pastorale. Se poate folosi acolo, ca și la parastas, rugăciunea „Doamne, Cel ce ești mângâierea celor întristați”, de la înmormântarea preoților, care ajută mult la alinarea durerii și la aprinderea nădejdii în înviere."
+       ],
+       [
+        "Ce rugăciune nu trebuie înlocuită la înmormântare?",
+        "„Dumnezeul duhurilor și a tot trupul”. Foundoulis avertizează că în vremea din urmă se obișnuiește, în chip greșit, să se înlocuiască acest text fără pereche și foarte vechi, unul dintre cele mai minunate texte ale literaturii noastre de rugăciuni, atribuit în câteva manuscrise Sfântului Vasile cel Mare, și cu care au fost petrecute la groapă generații și generații de creștini ortodocși — cu alte rugăciuni târzii și cu multe cuvinte, care se referă la blesteme și anateme și la dezlegarea trupurilor fraților adormiți, și care nici măcar nu sunt rugăciuni de înmormântare, ci rugăciuni de iertare atunci când se face pomenire. Cât despre grafia de la sfârșitul ei, se păstrează manuscrise vechi ale Vechiului Testament care au la psalmul 118, 142 „și cuvântul Tău adevărul”, iar aceasta e, în textul rugăciunii noastre, grafia de la început și exactă, oricum cea mai de preferat, față de „legea Ta este adevărul”."
+       ]
+      ],
+      "test": [
+       [
+        "Slujba înmormântării este, de fapt:",
+        [
+         "o Vecernie a morților",
+         "o Utrenie deosebită, de înmormântare",
+         "o Liturghie prescurtată"
+        ],
+        1
+       ],
+       [
+        "Din cele 176 de stihuri ale catismei a XVII-a, în slujba de astăzi au rămas:",
+        [
+         "toate",
+         "18, șase din fiecare stare",
+         "jumătate"
+        ],
+        1
+       ],
+       [
+        "Criteriul de alegere pentru condac și Fericiri este:",
+        [
+         "Molitfelnicul mare",
+         "tradiția locală în putere",
+         "hotărârea cântărețului"
+        ],
+        1
+       ],
+       [
+        "Sfeștania în casa celui mort după îngropare:",
+        [
+         "e prevăzută în Molitfelnic",
+         "nu e prevăzută în cărți, dar e un obicei răspândit, de păstrat",
+         "e oprită de canoane"
+        ],
+        1
+       ],
+       [
+        "Grafia dreaptă la sfârșitul rugăciunii „Dumnezeul duhurilor” este:",
+        [
+         "„legea Ta este adevărul”",
+         "„cuvântul Tău este adevărul”",
+         "amândouă deopotrivă"
+        ],
+        1
+       ],
+       [
+        "Parastase la 14 septembrie, de Înălțarea Sfintei Cruci:",
+        [
+         "se pot face",
+         "nu se săvârșesc, praznicul fiind asemenea Sfintei și Marii Vineri",
+         "se fac numai la mănăstiri"
+        ],
+        1
+       ]
+      ]
      }
     ]
    }
