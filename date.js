@@ -21270,6 +21270,177 @@ window.PLATFORMA = {
         1
        ]
       ]
+     },
+     {
+      "titlu": "35. Liturghia Darurilor mai înainte sfințite",
+      "intro": "Liturghia Darurilor nu e o „liturghie” în înțelesul exact al cuvântului, ci o rânduială de împărtășire în cadrul adunării de seară. Modulul lămurește de ce începe cu „Binecuvântată este împărăția”, de ce Agnețul trebuie întreg, de ce se face înălțarea sub Aer, și ce cere mutarea ei la ceasul cuvenit, seara.",
+      "retine": "Liturghia Darurilor nu e o priveliște sfântă, ci o chemare la Dumnezeiasca împărtășanie, însă o împărtășanie care se încadrează în cadrele și cerințele Postului Mare. Scopul săvârșirii ei nu e altul decât acela de a înlesni creștinilor apropierea de Dumnezeiasca împărtășanie, nu numai sâmbăta și duminica, ci și în celelalte zile ale Postului.",
+      "ob": [
+       "să arăți ce sunt cele două tipice și cum s-a născut forma de astăzi a Liturghiei Darurilor",
+       "să explici de ce începe cu „Binecuvântată este împărăția”",
+       "să arăți de ce Agnețul trebuie să fie întreg, cu temeiul din Sfântul Simeon",
+       "să explici de ce înălțarea se face sub acoperământ",
+       "să arăți ce cere mutarea Liturghiei Darurilor la ceasul de seară"
+      ],
+      "puncte": [
+       "Care sunt cele două tipuri de slujbe ale ciclului zilnic, care au fost în putere în paralel în Biserică până în secolul al XIII-lea, ba chiar până în al XV-lea în unele locuri: tipul de parohie, de mir, lumesc sau asmatic, la temelie antiohian, ținut în bisericile de mir, și tipul monahal, mănăstiresc sau ierusalimitean, care, având punct de plecare mănăstirea Sfântului Sava, s-a răspândit și s-a impus în mănăstiri.",
+       "Care s-a impus la urmă: cel de al doilea, după ce a primit destule elemente din cel întâi; el se ține și astăzi în mănăstiri și în bisericile de mir, cu destule schimbări, sau mai degrabă prescurtări și omisiuni, „pentru că nu se putea să se săvârșească toate de către cei din lume”, după cum observă potrivit Sfântul Simeon al Tesalonicului.",
+       "Care slujbe sunt, deci, monahale: Vecernia, Pavecernița, Miezonoptica, Utrenia și Ceasurile, pe care le săvârșim în parohiile noastre.",
+       "Care au rămas în vechea lor formă asmatică, de parohie: slujbele Tainelor, adică Dumnezeiasca Liturghie, Botezul, Cununia.",
+       "Care au fost totuși înrâurite de practica monahală: unele, fie pentru că s-au alcătuit mai târziu, prin imitarea practicii mănăstirești, fie pentru că au primit adaosuri, mai ales la începutul lor, de la slujbele monahale paralele; de pildă slujba Maslului, care înainte de ectenia sa mare e un fel de Utrenie monahală, slujba Aghiasmei Mici, slujba înmormântării laicilor, chiar și Dumnezeiasca Liturghie, când în locul antifoanelor se cântă psalmii.",
+       "Ce e, deci, Liturghia Darurilor în forma de astăzi: o sinteză între Vecernia monahală și vechea slujbă parohială de împărtășire cu Cinstitele Daruri mai înainte sfințite, care urmează modelul părții respective a Dumnezeieștii Liturghii.",
+       "Ce altă formă se găsește în manuscrise: una legată nu de Vecernia monahală, ci de Vecernia asmatică; e tipul liturgic pe care îl țineau în parohii înainte de impunerea tipicului monahal și în acestea.",
+       "Prin ce se deosebeau cele două tipice, în punctul care ne interesează: slujbele asmatice începeau cu „Binecuvântată este împărăția”, iar cele monahale cu „Binecuvântat este Dumnezeul nostru”.",
+       "Ce s-a petrecut la unirea lor: a intrat, s-a impus și e în putere până astăzi modul asmatic de începere a Vecerniei-Liturghie a Darurilor și la Vecernia monahală-Liturghie a Darurilor pe care o săvârșim astăzi.",
+       "Unde s-a petrecut același lucru: la legarea Dumnezeieștii Liturghii a Sfântului Vasile cel Mare cu Vecernia monahală din Joia Mare, din Sâmbăta Mare și din ajunurile Crăciunului și Bobotezei; și acestea încep cu „Binecuvântată este împărăția”, în loc să înceapă cu „Binecuvântat este Dumnezeul nostru”, cum ar fi firesc.",
+       "Care e pricina: Dumnezeiasca Liturghie, fie deplină, fie a Darurilor mai înainte sfințite, era vădit mai puternică decât Vecernia monahală, de aceea s-a păstrat în amândouă formele acestea modul asmatic de începere a ei.",
+       "Cât au coexistat cele două tradiții: vreme de multe secole, iar Liturghia Darurilor începea fie într-un fel, fie în celălalt, după manuscrisul sau rânduiala pe care o urma fiecare preot.",
+       "Ce mărturie limpede avem: o rânduială a Liturghiei Darurilor din codicele Atena 758, din secolul al XVII-lea, nu numai că are cunoștință de practica dublă, ci o amintește deschis: preotul rostește ecfonisul „Binecuvântată este împărăția”, „trebuie să se știe însă că în mănăstiri și mulți alți preoți zic: «Binecuvântat este Dumnezeul nostru»”.",
+       "Cum s-a generalizat: „Binecuvântată este împărăția” s-a impus prin răspândirea edițiilor tipărite, care au preferat practica de parohie.",
+       "Se poate săvârși Liturghia Darurilor numai cu părticele din Sfântul Agneț, în caz de nevoie: cazurile de nevoie nu se îndreptățesc în cazul Liturghiei Darurilor.",
+       "De ce: preotul, la Liturghiile de sâmbătă și duminică, socotește exact câte Liturghii ale Darurilor urmează să săvârșească în timpul săptămânii următoare și, după aceasta, scoate, sfințește și păstrează în chivot numărul trebuitor de agneți; Tipicele însemnează numărul prevăzut de Liturghii ale Darurilor.",
+       "Ce e de făcut dacă preotul n-a socotit bine: e de preferat să nu se săvârșească Liturghia Darurilor.",
+       "De ce, și aici e precizarea de temei: nu pentru că nu s-ar afla Hristos întreg în fiecare parte sau în fiecare fărâmă din Sfântul Agneț, adică nu din pricini dogmatice, ci din pricini de rânduială liturgică, care sunt întru totul vrednice de cinstire și puternice.",
+       "Ce răspunde Sfântul Simeon al Tesalonicului la întrebarea mitropolitului Gavriil al Pentapolei, dacă la Liturghia Darurilor trebuie să se aducă o bucată din dumnezeiescul artos sau acesta întreg: „Trebuie ca artosul să nu fie o bucată, ci întreg, de vreme ce se va împărți și, frângându-se, se va da ca împărtășanie. Căci acesta este lăsat de la Liturghia deplină.”",
+       "Care e deosebirea față de Liturghia deplină la înălțare: ea nu stă în faptul că acolo se înalță Sfântul Artos, iar la Liturghia Darurilor nu, ci în faptul că la Liturghia deplină „se înalță descoperit”, în vreme ce aici „fiind acoperit”.",
+       "Ce s-a câștigat prin această simplificare: s-a păstrat acoperirea și s-au ocolit primejdiile din timpul înălțării; iar expresia „cu evlavie și cu frică” din manuscrise pune în vedere preotului luarea-aminte cu care trebuie să lucreze în timpul arătării Cinstitului Trup sub acoperământ.",
+       "Ce închipuie înălțarea Sfântului Artos, după Părinți: înălțarea Domnului pe cruce. Sfântul Ioan Damaschin: „Trupul se înalță în mâinile preotului ca pe cruce.” Istoria bisericească și vedere mistică: „iar înălțarea Cinstitului Trup închipuie înălțarea cea de pe cruce și moartea de pe ea și însăși învierea.” Sfântul Simeon al Tesalonicului: „iar a înălța Artosul arată înălțarea pe crucea lui Iisus”, și „se face înălțarea pâinii purtătoare de viață, aceasta închipuind răstignirea cea pentru noi a Mântuitorului”.",
+       "De ce e de prisos a doua înălțare: fiindcă la Dumnezeiasca Liturghie deplină, în timpul căreia, după prevederile manuscriselor și ale cărților, preotul „îi înalță pe toți împreună cu artosul”, înălțarea s-a făcut deja; de aceea e de prisos o a doua înălțare, chiar și sub acoperământ, la Liturghia Darurilor.",
+       "Ce e, de fapt, „Aliluia”: o exclamație doxologică, cuvânt-frază care în ebraică însemnează „Lăudați pe Dumnezeu” sau „Lăudați pe Domnul”, de la allelu, lăudați, și jah, modul prescurtat al numelui lui Dumnezeu.",
+       "Ce caracter are, deci: e chemarea la slăvirea lui Dumnezeu pentru zilele de rând, fără ca nici el, nici troparele treimice care îl însoțesc să aibă caracter de pocăință sau de tânguire.",
+       "Unde a ajuns înțelegerea greșită: la încercarea de ștergere a aliluarului din Săptămâna Luminată. În raportul comisiei de revizuire a Tipicului Bisericii celei Mari, pus în fața ediției Tipicului protopsaltului Georgios Biolakis, Atena 1921, se întreabă dacă trebuie trecut cu vederea „Aliluia” după citirea pericopei din Faptele Apostolilor, „după cum s-a obișnuit de câțiva ani”, deși Penticostarul prevede tocmai pe dos.",
+       "Cum judecă Foundoulis gestul: dacă nu se datora vreunei porniri de la suprafață și potrivnice latinilor, fiindcă în Apus „Aliluia” a fost socotit dintru început imnul pascal prin excelență, tălmăcirea lui greșită e greu de pus la îndoială, fiind o dovadă a felului în care părerile noastre teologice greșite pot ajunge distrugătoare pentru tradiție și pentru rânduiala liturgică veche a Bisericii.",
+       "Care a fost dezlegarea: din fericire, s-a dat cea dreaptă; la capitolul 43 al însemnărilor Tipicului se scrie că la toate Sfintele Liturghii, după Apostol, se cântă „Aliluia” de trei ori, iar „a fi omis «Aliluia» în ziua Paștelui și în Săptămâna Luminată după Apostol și chinonic nu se găsește nicăieri în nici un Tipic vechi, ci dimpotrivă, la sfârșitul fiecărui Apostol al acestei săptămâni se află scris «Aliluia» de trei ori, cu stihurile lui; și datoare sunt stranele să îl cânte”.",
+       "Ce se petrece în vremea din urmă cu ceasul săvârșirii: săvârșirea Liturghiei de seară a Darurilor în Postul Mare, mai ales miercuri, tinde să se îndătineze și e un fenomen îmbucurător de întoarcere la vechea și dreapta practică a Bisericii, după veacuri de aplicare a unei practici „din iconomie”.",
+       "Ce a arătat experiența: nu numai duhul, ci și înțelesul săvârșirii Liturghiei Darurilor în cadrele Postului Mare e în primejdie să piară cu totul prin mutarea ei la ceasurile dimineții, după cum neexistentă e însăși oportunitatea ei pastorală: zilele în care se săvârșește sunt pentru toți zile de lucru, iar săvârșirea ei dimineața slujește numai pe pensionari.",
+       "Ce aduce săvârșirea ei seara: la ceasul firesc, cum a fost dintru început, nu numai readuce lucrurile în starea lor de la început, ci și înlesnește de temei participarea credincioșilor care lucrează și a celor care nu lucrează.",
+       "Ce nu e Liturghia Darurilor: nu e o „liturghie” în înțelesul exact și specializat al acestui termen, adică nu e săvârșirea Tainei Dumnezeieștii Euharistii, oferirea de daruri și sfințirea lor, „proscomidia” în înțelesul vechi al termenului.",
+       "Ce e: o rânduială de împărtășire în cadrele liturgice ale adunării de seară; de aceea se și deosebesc limpede două părți, slujba Vecerniei, până la a doua rugăciune a credincioșilor, și rânduiala Dumnezeieștii împărtășanii, de la „Acum puterile” încolo, după imitarea exactă a părții echivalente a Dumnezeieștii Liturghii.",
+       "Care e scopul ei: nu altul decât acela de a înlesni creștinilor apropierea de Dumnezeiasca împărtășanie, nu numai sâmbăta și duminica, în care se săvârșește Liturghia deplină, ci și în celelalte zile ale Postului.",
+       "Ce e nevoie pentru o restaurare dreaptă: multă cercetare, osteneală, vreme și cheltuieli, cu mult mai mult decât zidirea din nou a unei construcții.",
+       "Care sunt cele două norme vechi de funcționare care trebuie păzite: că Liturghia Darurilor nu e o priveliște sfântă, ci o chemare la Dumnezeiasca împărtășanie; însă o împărtășanie care se încadrează în cadrele și cerințele Postului Mare.",
+       "Ce e postul euharistic: abținerea deplină de la mâncare și de la băutură de la cină sau de la miezul nopții până în momentul împărtășirii.",
+       "Ce se cere, deci, de la cei care vin la Liturghia de seară a Darurilor: să se încadreze în cadrele nevoinței Sfântului și Marelui Post; iar dacă cineva, din pricini de sănătate, nu poate, lucrul să fie dezlegat cu iubire de oameni de duhovnici.",
+       "Ce e totuși de preferat, după Foundoulis: să fie sfătuit să se împărtășească la Liturghia de sâmbătă sau de duminică, iar Liturghia Darurilor să rămână nealterată, cu scopul și premisele ei; altfel, spre ce va duce încercarea de întoarcere la ceasul drept, de vreme ce dintr-o „iconomie” vom trece la o altă „iconomie”?"
+      ],
+      "extra": [
+       "Sursa: Ioannis Foundoulis, „Dialoguri liturgice”, volumele IV și V, întrebările 445, 446, 455, 510 și 564.",
+       "Deosebirea celor două tipice, cel asmatic și cel monahal, e cheia cu care se deschid multe întrebări de liturgică, și merită ținută minte ca schemă: slujbele ceasurilor, Vecernia, Pavecernița, Miezonoptica, Utrenia și Ceasurile, sunt monahale; slujbele Tainelor, Liturghia, Botezul, Cununia, au rămas asmatice, adică parohiale. De aici se lămurește și de ce Liturghia Darurilor începe cu „Binecuvântată este împărăția” deși e o Vecernie: pentru că Liturghia era mai puternică decât Vecernia monahală, așa că și-a impus începutul. Același lucru la Vecerniile unite cu Liturghia Sfântului Vasile, în Joia Mare, în Sâmbăta Mare și în ajunuri.",
+       "Răspunsul despre Agneț e un model de felul în care se deosebește dogma de rânduială, și pe acesta îl vei folosi: nu se poate sluji Liturghia Darurilor cu părticele nu pentru că Hristos n-ar fi întreg în fiecare fărâmă, ci din pricini de rânduială liturgică, fiindcă Agnețul se frânge și se dă ca împărtășanie, fiind lăsat de la Liturghia deplină, cum spune Sfântul Simeon al Tesalonicului. Iar urmarea practică e de ținut minte: dacă n-ai socotit bine câți agneți îți trebuie pentru săptămână, nu slujești Liturghia Darurilor.",
+       "Partea cea mai de folos pastoral e cea despre ceasul de seară, fiindcă se face și la noi. Foundoulis se bucură de întoarcerea la ceasul drept, dar pune o condiție care se uită ușor: Liturghia Darurilor nu e o priveliște, ci o chemare la împărtășire, iar împărtășirea de la ea cere postul euharistic întreg, adică de la miezul nopții. Dacă muți slujba seara dar lași postul, ai trecut dintr-o iconomie în alta. Iar sfatul lui pentru cei care nu pot posti toată ziua e limpede: mai bine să se împărtășească sâmbăta sau duminica."
+      ],
+      "termeni": [
+       [
+        "tipicul asmatic",
+        "Tipul de parohie, de mir, la temelie antiohian; slujbele Tainelor i-au rămas."
+       ],
+       [
+        "tipicul monahal (ierusalimitean)",
+        "De la mănăstirea Sfântului Sava; Vecernia, Utrenia, Ceasurile."
+       ],
+       [
+        "Liturghia Darurilor",
+        "Nu e liturghie propriu-zisă, ci rânduială de împărtășire în adunarea de seară."
+       ],
+       [
+        "agneț",
+        "Sfântul Artos sfințit la Liturghia deplină și păstrat în chivot; trebuie întreg."
+       ],
+       [
+        "„se înalță descoperit” / „fiind acoperit”",
+        "Deosebirea dintre înălțarea de la Liturghia deplină și cea de la Darurile."
+       ],
+       [
+        "Aliluia",
+        "De la allelu, lăudați, și jah; exclamație doxologică, nu de pocăință."
+       ],
+       [
+        "post euharistic",
+        "Abținerea deplină de la mâncare și băutură de la miezul nopții până la împărtășire."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt cele două tipice și cum s-a născut forma de astăzi a Liturghiei Darurilor?",
+        "Până în secolul al XIII-lea, ba chiar al XV-lea în unele locuri, au fost în putere în paralel două tipuri de slujbe ale ciclului zilnic: tipul de parohie, de mir sau asmatic, la temelie antiohian, ținut în bisericile de mir, și tipul monahal sau ierusalimitean, pornit de la mănăstirea Sfântului Sava. La urmă s-a impus cel de al doilea, după ce a primit destule elemente din cel întâi, și se ține și astăzi, cu prescurtări, „pentru că nu se putea să se săvârșească toate de către cei din lume”, cum spune Sfântul Simeon al Tesalonicului. Monahale sunt deci Vecernia, Pavecernița, Miezonoptica, Utrenia și Ceasurile; în vechea formă asmatică au rămas slujbele Tainelor, Liturghia, Botezul, Cununia, deși unele au primit adaosuri monahale la început, ca Maslul, Aghiasma Mică sau înmormântarea laicilor. Liturghia Darurilor, în forma de astăzi, e o sinteză între Vecernia monahală și vechea slujbă parohială de împărtășire cu Cinstitele Daruri, care urmează modelul părții respective a Liturghiei; în manuscrise se găsește și o altă formă, legată de Vecernia asmatică, adică tipul ținut în parohii înainte de impunerea tipicului monahal."
+       ],
+       [
+        "De ce începe Liturghia Darurilor cu „Binecuvântată este împărăția”?",
+        "Cele două tipice se deosebeau în multe puncte, între care și faptul că slujbele asmatice începeau cu „Binecuvântată este împărăția”, iar cele monahale cu „Binecuvântat este Dumnezeul nostru”. La unirea lor a intrat și s-a impus modul asmatic de începere, fiindcă Dumnezeiasca Liturghie, fie deplină, fie a Darurilor, era vădit mai puternică decât Vecernia monahală; același lucru s-a petrecut la Vecerniile unite cu Liturghia Sfântului Vasile, din Joia Mare, Sâmbăta Mare și ajunurile Crăciunului și Bobotezei, care și ele încep cu „Binecuvântată este împărăția” în loc de „Binecuvântat este Dumnezeul nostru”, cum ar fi firesc. Vreme de multe secole au coexistat amândouă tradițiile, iar o rânduială din codicele Atena 758, din secolul al XVII-lea, o spune deschis: preotul zice „Binecuvântată este împărăția”, „trebuie să se știe însă că în mănăstiri și mulți alți preoți zic «Binecuvântat este Dumnezeul nostru»”. Forma de astăzi s-a generalizat prin edițiile tipărite, care au preferat practica de parohie."
+       ],
+       [
+        "De ce Agnețul trebuie să fie întreg?",
+        "Cazurile de nevoie nu se îndreptățesc aici: preotul, la Liturghiile de sâmbătă și duminică, socotește exact câte Liturghii ale Darurilor va săvârși în săptămâna următoare și scoate, sfințește și păstrează în chivot numărul trebuitor de agneți, numărul fiind însemnat de Tipice. Dacă n-a socotit bine, e de preferat să nu se săvârșească Liturghia Darurilor — și nu pentru că Hristos n-ar fi întreg în fiecare parte sau fărâmă din Agneț, adică nu din pricini dogmatice, ci din pricini de rânduială liturgică, care sunt întru totul vrednice de cinstire și puternice. Sfântul Simeon al Tesalonicului, întrebat de mitropolitul Gavriil al Pentapolei dacă trebuie adusă o bucată din dumnezeiescul artos sau acesta întreg, răspunde: „Trebuie ca artosul să nu fie o bucată, ci întreg, de vreme ce se va împărți și, frângându-se, se va da ca împărtășanie. Căci acesta este lăsat de la Liturghia deplină.”"
+       ],
+       [
+        "De ce înălțarea de la Liturghia Darurilor se face sub acoperământ?",
+        "Deosebirea față de Liturghia deplină nu stă în faptul că acolo se înalță Sfântul Artos iar aici nu, ci în faptul că la Liturghia deplină „se înalță descoperit”, iar aici „fiind acoperit”. Prin această simplificare s-au ușurat lucrurile: s-a păstrat acoperirea și s-au ocolit primejdiile din timpul înălțării, iar expresia „cu evlavie și cu frică” din manuscrise pune în vedere preotului luarea-aminte cu care trebuie să lucreze la arătarea Cinstitului Trup sub acoperământ. Înălțarea Sfântului Artos închipuie, după Părinți, înălțarea Domnului pe cruce: Sfântul Ioan Damaschin spune că „Trupul se înalță în mâinile preotului ca pe cruce”, iar Sfântul Simeon al Tesalonicului că „a înălța Artosul arată înălțarea pe crucea lui Iisus” și că înălțarea pâinii purtătoare de viață închipuie răstignirea cea pentru noi. Dar fiindcă la Liturghia deplină preotul „îi înalță pe toți împreună cu artosul”, e de prisos o a doua înălțare, chiar și sub acoperământ, la Liturghia Darurilor."
+       ],
+       [
+        "Ce este „Aliluia” și de ce nu trebuie omis în Săptămâna Luminată?",
+        "E o exclamație doxologică, cuvânt-frază care în ebraică însemnează „Lăudați pe Dumnezeu” sau „Lăudați pe Domnul”, de la allelu, lăudați, și jah, forma prescurtată a numelui lui Dumnezeu; e deci chemarea la slăvirea lui Dumnezeu pentru zilele de rând, fără ca nici el, nici troparele treimice care îl însoțesc să aibă caracter de pocăință ori de tânguire. Înțelegerea greșită, care i-a pus pe seamă un înțeles de pocăință, a ajuns până la încercarea de ștergere a aliluarului din Săptămâna Luminată: comisia de revizuire a Tipicului Bisericii celei Mari a fost întrebată dacă trebuie omis „Aliluia” după Apostol, „după cum s-a obișnuit de câțiva ani”, deși Penticostarul prevede pe dos. Foundoulis socotește că, dacă gestul nu venea dintr-o pornire de la suprafață și potrivnică latinilor — fiindcă în Apus „Aliluia” a fost socotit dintru început imnul pascal prin excelență — tălmăcirea lui greșită e greu de pus la îndoială, fiind o dovadă a felului în care părerile teologice greșite pot ajunge distrugătoare pentru tradiție. Dezlegarea dreaptă s-a dat: Tipicul arată că la toate Liturghiile se cântă „Aliluia” de trei ori după Apostol, iar omiterea lui în Săptămâna Luminată nu se găsește în niciun Tipic vechi."
+       ],
+       [
+        "Ce cere mutarea Liturghiei Darurilor la ceasul de seară?",
+        "Săvârșirea ei seara în Postul Mare, mai ales miercuri, tinde să se îndătineze și e un fenomen îmbucurător de întoarcere la vechea și dreapta practică, după veacuri de practică „din iconomie”: prin mutarea la ceasurile dimineții e în primejdie să piară cu totul nu numai duhul, ci și înțelesul ei în cadrele Postului, iar oportunitatea pastorală e neexistentă, fiindcă acele zile sunt zile de lucru și slujirea de dimineață slujește numai pe pensionari. Dar o restaurare dreaptă cere multă cercetare și osteneală, mai mult decât o zidire nouă, iar cele două norme vechi trebuie păzite: Liturghia Darurilor nu e o priveliște sfântă, ci o chemare la Dumnezeiasca împărtășanie, și anume o împărtășanie care se încadrează în cerințele Postului Mare. Ea nu e o „liturghie” în înțelesul exact, adică săvârșirea Tainei, ci o rânduială de împărtășire în cadrele adunării de seară, cu două părți limpede deosebite: Vecernia, până la a doua rugăciune a credincioșilor, și rânduiala împărtășaniei, de la „Acum puterile” încolo. Postul euharistic e abținerea deplină de la mâncare și băutură de la cină sau de la miezul nopții până la împărtășire; cine nu poate din pricini de sănătate să fie dezlegat cu iubire de oameni de duhovnic, dar de preferat e să fie sfătuit să se împărtășească sâmbăta sau duminica, iar Liturghia Darurilor să rămână nealterată — altfel, dintr-o iconomie trecem la o altă iconomie."
+       ]
+      ],
+      "test": [
+       [
+        "Slujbele Vecerniei, Utreniei și Ceasurilor, așa cum le avem, sunt:",
+        [
+         "asmatice, de parohie",
+         "monahale",
+         "de origine antiohiană"
+        ],
+        1
+       ],
+       [
+        "Liturghia Darurilor începe cu „Binecuvântată este împărăția” pentru că:",
+        [
+         "e o Vecernie monahală",
+         "Liturghia era mai puternică decât Vecernia și și-a impus începutul asmatic",
+         "așa cer canoanele"
+        ],
+        1
+       ],
+       [
+        "Liturghia Darurilor nu se poate sluji cu părticele pentru că:",
+        [
+         "Hristos nu e întreg în fărâmituri",
+         "din pricini de rânduială liturgică: Agnețul se frânge și se dă ca împărtășanie",
+         "nu e îngăduit de tipic"
+        ],
+        1
+       ],
+       [
+        "La Liturghia Darurilor, înălțarea se face:",
+        [
+         "descoperit, ca la Liturghia deplină",
+         "sub acoperământ, „cu evlavie și cu frică”",
+         "deloc"
+        ],
+        1
+       ],
+       [
+        "„Aliluia” are caracter:",
+        [
+         "de pocăință și tânguire",
+         "doxologic, de chemare la slăvirea lui Dumnezeu",
+         "penitențial numai în Postul Mare"
+        ],
+        1
+       ],
+       [
+        "Pentru împărtășirea la Liturghia de seară a Darurilor se cere:",
+        [
+         "post de trei ore",
+         "postul euharistic întreg, de la miezul nopții",
+         "numai spovedanie"
+        ],
+        1
+       ]
+      ]
      }
     ]
    }
