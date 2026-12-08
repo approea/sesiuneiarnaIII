@@ -20595,6 +20595,171 @@ window.PLATFORMA = {
         1
        ]
       ]
+     },
+     {
+      "titlu": "31. Împărtășirea, consumarea Sfintelor și rugăciunile de pregătire",
+      "intro": "Este deplină Liturghia dacă nu se împărtășește nimeni? Cine consumă Sfintele și când? Ce loc au „Slujba Dumnezeieștii împărtășiri” și „Mulțumirea de după”? Modulul adună răspunsurile lui Foundoulis la aceste întrebări, cu încheierea care trebuie ținută minte: Liturghia nu e stricată numai de lipsa de evlavie, ci poate mult mai mult de evlavia exagerată.",
+      "retine": "Dumnezeiasca Liturghie nu e stricată numai de lipsa noastră de evlavie, ci, poate cu mult mai mult, de „evlavia” noastră peste măsură și care nu se supune tradiției vrednice de cinstire.",
+      "ob": [
+       "să arăți dacă Liturghia e deplină fără împărtășiți, deosebind cele două laturi",
+       "să explici de ce Liturghia nu e deplină pentru credinciosul care nu se împărtășește",
+       "să arăți de ce nu se face consumarea parțială a Sfintelor înainte de împărtășirea credincioșilor",
+       "să arăți cine consumă Sfintele și unde",
+       "să dai locul cuvenit al Slujbei Dumnezeieștii împărtășiri"
+      ],
+      "puncte": [
+       "Este deplină Dumnezeiasca Liturghie dacă nu vine nimeni să se împărtășească: Liturghia în sine, ca săvârșire a Tainei Dumnezeieștii Euharistii, nu poate fi înțeleasă decât ca deplină și desăvârșită, chiar dacă nu se împărtășește niciun creștin.",
+       "De ce: valabilitatea sau deplinătatea ei nu se poate să atârne de procentul de participare a poporului la Taine. De altfel, au fost fără îndoială și în trecut, și nu sunt rare nici astăzi, cazuri de săvârșire a ei fără să se împărtășească nici măcar un credincios.",
+       "Ce se cere totuși: e obligatorie prezența măcar a unei mici părți a obștii, ca reprezentant, chiar dacă e numai o persoană, afară de preotul slujitor, fie cleric, fie laic. Se presupune că acesta se va împărtăși; dacă nu se împărtășește, Liturghia, oricum ar fi, rămâne deplină și desăvârșită. Aceasta e una din laturi, și aici putem fi categorici.",
+       "Care e cealaltă latură: legată de credinciosul sau credincioșii de față care nu vin la Dumnezeiasca împărtășanie, Liturghia, în ce îi privește pe aceștia, nu e deplină, de vreme ce participarea lor nu e deplină și dreaptă din punct de vedere deontologic.",
+       "Cum se sfințește, totuși, în parte, cel care vine la biserică: prin intrarea și rămânerea lui în biserica lui Dumnezeu, din participarea la adunarea sfântă, la cântare și la rugăciune, din auzirea citirilor sfinte și a predicii, din închinarea la icoane și din urmărirea actelor sfinte, din tămâiere, din pomenirea lui la ectenii și, înainte de toate, de la prezența Sfântului Duh, de la pomenirea numelui Domnului și din vederea și închinarea la Sfintele Taine, la Trupul și Sângele Domnului.",
+       "Ce nu se poate înțelege altfel: participarea deplină și desăvârșită, care nu se înțelege decât prin împărtășirea cu Tainele.",
+       "De ce: pentru aceasta se și săvârșește Liturghia, și acesta e scopul ei, cuprinsul ei de temei și țelul ei din urmă. Săvârșirea Tainei Cinei celei de Taină se face pentru ca să cineze și să ia parte credincioșii la masa hrănitoare de suflet a Domnului și pentru ca să se sfințească și să se unească într-un singur trup și într-un singur duh cu Hristos.",
+       "Ce nu sunt, deci, elementele principale: adunarea, învățătura și rugăciunea sunt însemnate, însă nu sunt elementele principale ale adunării liturgice a Bisericii.",
+       "Ce s-a petrecut cu vremea: înmulțirea creștinilor și micșorarea adâncimii sufletești, lenevia și obișnuința rea ne-au deprins cu fenomenul de a nu veni la Dumnezeiasca împărtășanie nici chiar cei care nu au piedici sau o oprire pedagogică din partea duhovnicului.",
+       "Unde s-a ajuns: a ajuns să fie socotit regulă faptul de a veni la biserică și a nu se împărtăși, și excepție faptul de a se apropia de Dumnezeiasca împărtășanie; adică săvârșirea Tainei și participarea noastră la ea a ajuns să se prefacă într-un fel de „mergere la biserică” nevătămătoare și foarte puțin folositoare.",
+       "Ce a făcut totuși Biserica: n-a încetat să săvârșească Liturghia în chip regulat, în fiecare zi, ca o chemare, ca o îmbărbătare și ca o aducere-aminte a nevoii noastre de a lua parte la taina vieții, îndemnând cu cuvântul sau cu fapta întoarcerea noastră la ceea ce e drept.",
+       "Care e gestul cel mai grăitor: faptul că, în ciuda schimbării de-a lungul veacurilor a bunelor obiceiuri străvechi, ea a urmat să săvârșească Liturghia Darurilor în Postul Mare, în zilele în care nu e îngăduită săvârșirea Dumnezeieștii Liturghii, amintind astfel că e în putere, ca ceva ideal spre care trebuie să tindem, nu numai împărtășirea din zilele de sâmbătă și duminică, ci și cea din celelalte zile ale săptămânii, mai ales miercurea și vinerea, ca în vremea Sfinților Părinți; Sfântul Vasile cel Mare, Epistola 93, Către patriciana Chesaria.",
+       "Care e încheierea, deci: din punct de vedere subiectiv, legat de credinciosul care nu se împărtășește, Dumnezeiasca Liturghie, sau mai degrabă participarea lui la ea, nu e deplină.",
+       "Se poate face consumarea parțială a Sfintelor înainte de împărtășirea credincioșilor: nu se vede să existe vreo pricină, fie și practică, care să îndreptățească acest lucru.",
+       "Care e rânduiala: preotul se împărtășește el întâi, și după aceea cheamă poporul să se împărtășească și el de Preacuratele Taine.",
+       "Despre ce e vorba: despre un act unitar de apropiere de Dumnezeiasca împărtășanie a clerului și a poporului, care începe cu „Sfintele Sfinților” și cu rugăciunile pregătitoare și se încheie cu îndemnurile diaconești și cu rugăciunea de mulțumire.",
+       "Cum era mai limpede în vechime această unitate: fiindcă nu era întreruptă prin mai noul „Cu frică de Dumnezeu”; nici cântarea chinonicului nu se oprea după împărtășirea preoților, ci se continua și în timpul împărtășirii laicilor, după cum trebuie să se facă și astăzi, dacă sunt mulți care vin la Sfintele Taine.",
+       "Când și unde se face consumarea rămășițelor: după împărtășirea tuturor, la proscomidiar, iar mai demult la diaconicon, după sfârșirea Dumnezeieștii Liturghii.",
+       "De ce nu la Sfânta Masă: fiindcă ea nu e nici din punct de vedere tradițional, nici din pricini practice, locul cel mai potrivit pentru consumarea, chiar și parțială, a Sfintelor.",
+       "Cine trebuie să consume Sfintele, după Rânduiala Dumnezeieștii Liturghii a patriarhului Constantinopolului Filothei Kokkinos, din secolul al XIV-lea: diaconul coliturghisitor, „cu toată atenția și grija”. Același lucru îl repetă și manuscrisele Liturghiei, care de obicei preiau cuvânt cu cuvânt afirmațiile Diataxei.",
+       "Ce spune o rânduială mai veche și mai scurtă, din secolele XII–XIII: „Preotul, ieșind, dă anafura. Iar diaconul se retrage, consumă Sfintele și strânge sfintele vase.”",
+       "Unde se făcea: la diaconicon sau la schevofilax, unde erau mutate sfintele după împărtășirea poporului, loc aflat în răspunderea diaconilor, după cum arată și vechiul termen „diaconicon”. Acolo se citea mai înainte de către preot rugăciunea din urmă a Liturghiei, care din acest motiv se și numește „rugăciune în diaconicon”, „în schevofilax” ori „la consumarea Sfintelor”. Mai târziu, cum se face și astăzi, rămășițele se mutau la proscomidiar.",
+       "Pe ce se pune accentul în rânduială: nu pe cine trebuie să facă consumarea, ci pe faptul că aceasta trebuie să se facă cu mare evlavie și luare-aminte.",
+       "Ce îndrumare dă „Explicarea către preoți și diaconi”: că îndată după împărtășirea cu Dumnezeieștile Taine, preotul sau diaconul trebuie să unească ceea ce a mai rămas pe disc din Dumnezeiescul Trup cu Dumnezeiescul Sânge în Sfântul Potir și să consume din el cu toată luarea-aminte, să nu rămână sau să cadă ceva, nici măcar cea mai mică părticică; așa trebuie să facă preotul la orice liturghie, altfel păcătuiește de moarte.",
+       "Pe cine cade răspunderea: în chip deosebit pe preotul slujitor.",
+       "Ce obicei străvechi se pomenește: după o istorisire din vremea patriarhului Mina al Constantinopolului, 536–552, în care copilul unei familii israelite, care s-a împărtășit din greșeală cu Preacuratele Taine în timpul consumării Sfintelor, a fost păzit nevătămat de focul în care îl aruncase tatăl său mânios, era un obicei străvechi în Constantinopol ca preoții să cheme copii curați să consume rămășițele Sfintelor.",
+       "Până când a dăinuit: Xantopol repetă aceleași lucruri, adăugând că preoții îi chemau pe copii care trebuiau să fi postit, iar mărturia lui are preț deosebit, fiindcă adaugă că și el, pe când era copil, s-a întâmplat să consume Sfintele; deci practica se continua până în secolul al XIV-lea. Obiceiul a supraviețuit chiar până în secolul trecut, la Liturghia din Joia Mare, iar Cuviosul Nicodim Aghioritul, în Pidalion, osândește dur ceea ce fac „unii preoți neînvățați”, care îngăduie laicilor sau citeților să consume Sfintele în Joia Mare.",
+       "Care e încheierea: în principiu, diaconul și preotul fac consumarea Sfintelor; când însă sunt pricini deosebite și e un preot care nu slujește, dacă n-a mâncat nimic, poate să facă și el consumarea.",
+       "Ce sunt „Slujba Dumnezeieștii împărtășiri” și „Mulțumirea după Dumnezeiasca împărtășanie”, cuprinse în ceasloave, liturghiere și cărți de rugăciuni: slujbe târzii.",
+       "De ce nu se pot numi, cu acrivie, slujbe: fiindcă nu au trăsăturile caracteristice care alcătuiesc acel element liturgic numit „slujbă”: în principiu nu presupun prezența vreunui preot, nici a unei obști de credincioși, nici nu urmează vreun plan liturgic anume.",
+       "Din ce e alcătuită: dintr-un canon pe glasul al II-lea, cu acrostih alfabetic, „Pâinea vieții celei de veci”, trei psalmi, trei tropare, zece rugăciuni, încă trei tropare, încă o scurtă rugăciune și cinci rugăciuni de mulțumire după împărtășire.",
+       "Ce arată prevederile tipiconale din ea: o oarecare atârnare nu de slujba de obște din biserică, ci de rugăciunea particulară a fiecărui credincios; astfel se hotărăște ca să se spună canonul „după obișnuita slujbă de seară a Pavecerniței”.",
+       "Ce plan imită partea a doua, care se spune că trebuie rostită a doua zi, după obișnuita rugăciune de dimineață: planul slujbelor Ceasurilor, cu rugăciunile începătoare, trei psalmi, trei tropare și rugăciuni.",
+       "Care sunt cei trei psalmi și de ce: 22, 23 și 115, psalmi de mulțumire potrivit tălmăcirii patristice, „gătit-ai masă înaintea mea... și paharul Tău este adăpându-mă ca un puternic”, „ridicați porțile... și va intra împăratul slavei”, „paharul mântuirii voi lua”; au fost adunați laolaltă fie din pricina cuprinsului lor, fie ca amintiri din folosirea lor drept chinonice.",
+       "Cui sunt atribuite rugăciunile: unor oameni bisericești din felurite epoci, Vasile cel Mare, Ioan Hrisostom, Ioan Damaschin, Simeon Metafrastul, Simeon Noul Teolog, deci secolele IV–XI; la fel și cele de mulțumire, Vasile cel Mare și Simeon Metafrastul, afară de cele citate ca anonime.",
+       "Ce sunt, de fapt: fără nicio îndoială rugăciuni frumoase și foarte bine scrise, care cu alte cuvinte, uneori și cu aceleași, spun același lucru: îl pregătesc pe credincios pentru împărtășire ori mulțumesc pentru ea. E limpede că e o antologie de texte euharistice, formată cu vremea, având scopul de la început nu acela de a alcătui o slujbă, ci ca rugăciunile ei să fie folosite la alegere de credincioșii care urmează să vină la Dumnezeiasca împărtășanie.",
+       "Care e încheierea: ele sunt colecții de imne și rugăciuni pregătitoare pentru Dumnezeiasca împărtășanie și de mulțumire după aceasta, de uz particular, foarte folositoare și care contribuie foarte mult, pe cât e omenește cu putință, la pregătirea pentru apropierea de Preacuratele Taine.",
+       "Ce explică acest caracter particular: forma ei neobișnuită, fiindcă ea nu începe și nu se sfârșește la fel cu slujbele obișnuite.",
+       "Care e locul ei: în afara Dumnezeieștii Liturghii, în momentele de rugăciune particulară a credincioșilor. Dumnezeiasca Liturghie are propria sa colecție de rugăciuni pregătitoare și de mulțumire pentru împărtășanie, care se referă la întreaga obște care se împărtășește de Preacuratele Taine.",
+       "Ce s-a petrecut, din pricini de evlavie: această slujbă sau părți din ea au fost introduse în momentul chinonicului sau după el, lungind fără rost Dumnezeiasca Liturghie, nefiind în potrivire cu practica veche, serioasă și dreaptă, și slăbind și destrămând puternica structură concisă a Liturghiei, schimbând-o într-o practică de evlavie particulară.",
+       "Cuvântul care încheie: Dumnezeiasca Liturghie nu e stricată numai de lipsa noastră de evlavie, ci, poate cu mult mai mult, de „evlavia” noastră peste măsură și care nu se supune tradiției vrednice de cinstire."
+      ],
+      "extra": [
+       "Sursa: Ioannis Foundoulis, „Dialoguri liturgice”, volumul IV, întrebările 428, 451, 460, 461 și 478.",
+       "Deosebirea pe care o face la întrebarea despre Liturghia fără împărtășiți e singura cale dreaptă de a răspunde și în parohie: obiectiv, Liturghia e deplină oricum, fiindcă Taina nu atârnă de numărul celor care se apropie; subiectiv, pentru cel care e de față și nu se împărtășește, participarea lui nu e deplină. Reține și diagnosticul lui, fiindcă e crud și adevărat: a ajuns regulă să vii la biserică fără să te împărtășești, și excepție să te apropii, iar Liturghia s-a prefăcut într-o „mergere la biserică” nevătămătoare și foarte puțin folositoare. Răspunsul Bisericii nu a fost să coboare cerința, ci să slujească mai departe, zi de zi, ca o chemare.",
+       "Argumentul din Liturghia Darurilor merită ținut minte întreg, fiindcă e subtil: Biserica a păstrat o Liturghie fără jertfă tocmai pentru zilele în care nu se poate sluji Liturghie deplină, ca să nu rămână credincioșii nici în acele zile fără împărtășanie. Adică rânduiala însăși mărturisește că idealul e împărtășirea și în timpul săptămânii, miercuri și vineri, ca în vremea Sfinților Părinți, și Foundoulis trimite la Epistola 93 a Sfântului Vasile. Când se discută despre desimea împărtășirii, acesta e argumentul liturgic, nu cel sentimental.",
+       "Partea despre „Slujba Dumnezeieștii împărtășiri” e cea care ți se va cere cel mai des în practică, fiindcă oamenii o citesc în biserică la chinonic. Reține argumentul: ea nu e propriu-zis o slujbă, nu presupune preot, nici obște, nici plan liturgic, ci e o antologie de rugăciuni de uz particular, alcătuită cu vremea, din care credinciosul alegea ce voia. Locul ei e acasă, în rugăciunea particulară; Liturghia are deja rugăciunile sale de pregătire și de mulțumire, care privesc toată obștea. Iar cuvântul de încheiere e cel mai de folos pentru un preot tânăr: Liturghia nu e stricată doar de nepăsare, ci poate mai mult de o evlavie care nu se supune tradiției."
+      ],
+      "termeni": [
+       [
+        "Diataxa lui Filothei Kokkinos",
+        "Rânduiala Liturghiei din secolul al XIV-lea; Sfintele se consumă de diacon."
+       ],
+       [
+        "schevofilax",
+        "Vasele; încăperea unde se mutau Sfintele, în răspunderea diaconilor."
+       ],
+       [
+        "rugăciunea în diaconicon",
+        "Rugăciunea din urmă a Liturghiei, citită la consumarea Sfintelor."
+       ],
+       [
+        "Sfintele Sfinților",
+        "Începutul actului unitar de apropiere de împărtășanie, al clerului și al poporului."
+       ],
+       [
+        "„Cu frică de Dumnezeu”",
+        "Chemare mai nouă, care a întrerupt unitatea împărtășirii clerului și a poporului."
+       ],
+       [
+        "Slujba Dumnezeieștii împărtășiri",
+        "Antologie târzie de rugăciuni, de uz particular, nu slujbă propriu-zisă."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Este deplină Liturghia dacă nu se împărtășește nimeni?",
+        "Trebuie deosebite două laturi. Obiectiv, Liturghia în sine, ca săvârșire a Tainei Dumnezeieștii Euharistii, nu poate fi înțeleasă decât ca deplină și desăvârșită, chiar dacă nu se împărtășește niciun creștin, fiindcă valabilitatea ei nu poate atârna de procentul de participare a poporului la Taine; au fost și în trecut, și nu sunt rare nici astăzi, cazuri de săvârșire fără niciun împărtășit. Se cere totuși prezența măcar a unei mici părți a obștii, ca reprezentant, chiar o singură persoană afară de preot, cleric sau laic, despre care se presupune că se va împărtăși; dar dacă nu se împărtășește, Liturghia rămâne deplină, și aici putem fi categorici. Subiectiv însă, în ce privește pe credincioșii de față care nu vin la împărtășanie, Liturghia nu e deplină, de vreme ce participarea lor nu e deplină și dreaptă din punct de vedere deontologic."
+       ],
+       [
+        "De ce nu e deplină Liturghia pentru credinciosul care nu se împărtășește?",
+        "Cel care vine la biserică se sfințește în parte prin intrarea și rămânerea lui în biserica lui Dumnezeu, din participarea la adunarea sfântă, la cântare și rugăciune, din auzirea citirilor și a predicii, din închinarea la icoane, din urmărirea actelor sfinte, din tămâiere, din pomenirea la ectenii și, înainte de toate, de la prezența Sfântului Duh, de la pomenirea numelui Domnului și din vederea și închinarea la Sfintele Taine. Dar participarea deplină și desăvârșită nu se înțelege decât prin împărtășirea cu Tainele, fiindcă pentru aceasta se și săvârșește Liturghia, și acesta e scopul ei, cuprinsul ei de temei și țelul ei: săvârșirea Tainei Cinei celei de Taină se face pentru ca să cineze credincioșii la masa hrănitoare de suflet a Domnului și să se unească într-un singur trup și un singur duh cu Hristos; adunarea, învățătura și rugăciunea sunt însemnate, dar nu sunt elementele principale ale adunării liturgice. Cu vremea, lenevia și obișnuința rea au făcut regulă din a veni la biserică fără a te împărtăși, prefăcând Liturghia într-o mergere la biserică nevătămătoare și foarte puțin folositoare; Biserica însă n-a încetat să o săvârșească zilnic, ca o chemare, și a păstrat Liturghia Darurilor în Postul Mare tocmai ca să amintească idealul împărtășirii și în zilele săptămânii, mai ales miercuri și vineri, ca în vremea Sfinților Părinți."
+       ],
+       [
+        "De ce nu se face consumarea parțială a Sfintelor înainte de împărtășirea credincioșilor?",
+        "Nu se vede să existe vreo pricină, fie și practică, pentru aceasta. Rânduiala e că preotul se împărtășește el întâi și după aceea cheamă poporul; e vorba de un act unitar de apropiere de împărtășanie a clerului și a poporului, care începe cu „Sfintele Sfinților” și cu rugăciunile pregătitoare și se încheie cu îndemnurile diaconești și cu rugăciunea de mulțumire. În vechime unitatea era mai limpede, nefiind întreruptă prin mai noul „Cu frică de Dumnezeu”, iar cântarea chinonicului nu se oprea după împărtășirea preoților, ci se continua și în timpul împărtășirii laicilor, cum trebuie să se facă și astăzi dacă sunt mulți care vin. Consumarea rămășițelor se face după împărtășirea tuturor, la proscomidiar, mai demult la diaconicon, după sfârșirea Liturghiei, fiindcă Sfânta Masă nu e, nici după tradiție, nici din pricini practice, locul potrivit pentru consumarea, chiar parțială, a Sfintelor."
+       ],
+       [
+        "Cine consumă Sfintele și unde?",
+        "După Rânduiala Liturghiei a patriarhului Filothei Kokkinos, din secolul al XIV-lea, Sfintele se consumă de diaconul coliturghisitor, „cu toată atenția și grija”, iar o rânduială mai veche, din secolele XII–XIII, spune: preotul, ieșind, dă anafura, iar diaconul se retrage, consumă Sfintele și strânge sfintele vase. Consumarea se făcea la diaconicon sau la schevofilax, loc aflat în răspunderea diaconilor, unde preotul citea mai înainte rugăciunea din urmă a Liturghiei, numită de aceea „rugăciune în diaconicon” sau „la consumarea Sfintelor”; mai târziu rămășițele s-au mutat la proscomidiar. Accentul rânduielii nu cade pe cine face consumarea, ci pe faptul că trebuie făcută cu mare evlavie și luare-aminte: „Explicarea către preoți și diaconi” cere ca îndată după împărtășire preotul sau diaconul să unească ce a rămas pe disc cu Sângele în Potir și să consume cu toată luarea-aminte, să nu rămână sau să cadă nici cea mai mică părticică, altfel păcătuiește de moarte. Răspunderea cade însă în chip deosebit pe preotul slujitor. În vechime, la Constantinopol, era obiceiul de a chema copii curați, care postiseră, să consume rămășițele, obicei dăinuind până în secolul al XIV-lea și chiar până în secolul trecut la Liturghia din Joia Mare, osândit dur de Cuviosul Nicodim în Pidalion. Încheierea: în principiu consumă diaconul și preotul, dar când sunt pricini deosebite, un preot care nu slujește, dacă n-a mâncat nimic, poate face și el consumarea."
+       ],
+       [
+        "Care e locul cuvenit al „Slujbei Dumnezeieștii împărtășiri”?",
+        "Ea și „Mulțumirea după Dumnezeiasca împărtășanie” sunt slujbe târzii, iar cu acrivie nici nu se pot numi slujbe, fiindcă nu au trăsăturile acelui element liturgic numit slujbă: nu presupun prezența unui preot, nici a unei obști, nici nu urmează un plan liturgic anume. Sunt alcătuite dintr-un canon pe glasul al II-lea cu acrostih alfabetic, trei psalmi, trei tropare, zece rugăciuni, încă trei tropare, o scurtă rugăciune și cinci rugăciuni de mulțumire; prevederile tipiconale din ele arată atârnarea de rugăciunea particulară a fiecăruia, iar partea a doua imită planul Ceasurilor. Psalmii 22, 23 și 115 sunt psalmi de mulțumire după tălmăcirea patristică, iar rugăciunile sunt atribuite unor Părinți din secolele IV–XI. Sunt rugăciuni frumoase și bine scrise, care spun același lucru cu alte cuvinte, și alcătuiesc o antologie euharistică formată cu vremea, pentru a fi folosită la alegere de credincioși. Locul ei e în afara Dumnezeieștii Liturghii, în momentele de rugăciune particulară, fiindcă Liturghia are propria colecție de rugăciuni de pregătire și de mulțumire, care privesc toată obștea. Introducerea ei la chinonic sau după el, din pricini de evlavie, lungește fără rost Liturghia, nu se potrivește cu practica veche și slăbește puternica structură concisă a Liturghiei, prefăcând-o într-o practică de evlavie particulară: Liturghia nu e stricată numai de lipsa noastră de evlavie, ci, poate cu mult mai mult, de evlavia noastră peste măsură și care nu se supune tradiției vrednice de cinstire."
+       ]
+      ],
+      "test": [
+       [
+        "Dacă nu se împărtășește nimeni, Liturghia este:",
+        [
+         "nedeplină",
+         "deplină și desăvârșită în sine, dar nedeplină pentru cel ce nu se împărtășește",
+         "nevalabilă"
+        ],
+        1
+       ],
+       [
+        "Consumarea rămășițelor Sfintelor se face:",
+        [
+         "la Sfânta Masă, înainte de împărtășirea credincioșilor",
+         "la proscomidiar, după împărtășirea tuturor și după sfârșirea Liturghiei",
+         "oricând în timpul chinonicului"
+        ],
+        1
+       ],
+       [
+        "După Diataxa lui Filothei Kokkinos, Sfintele se consumă de:",
+        [
+         "preotul protos",
+         "diaconul coliturghisitor",
+         "un citeț care a postit"
+        ],
+        1
+       ],
+       [
+        "„Slujba Dumnezeieștii împărtășiri” este:",
+        [
+         "o slujbă veche a Bisericii",
+         "o antologie târzie de rugăciuni, de uz particular",
+         "parte a Liturghiei"
+        ],
+        1
+       ],
+       [
+        "Locul ei cuvenit este:",
+        [
+         "la chinonic",
+         "în afara Liturghiei, în rugăciunea particulară",
+         "înainte de Vohodul mare"
+        ],
+        1
+       ],
+       [
+        "Foundoulis spune că Liturghia este stricată:",
+        [
+         "doar de lipsa de evlavie",
+         "poate mai mult de evlavia peste măsură, care nu se supune tradiției",
+         "de citirea rugăciunilor cu glas tare"
+        ],
+        1
+       ]
+      ]
      }
     ]
    }
