@@ -1,6 +1,6 @@
 /* Datele platformei. Se generează din build.js. */
 window.PLATFORMA = {
- "actualizat": "7 decembrie 2026",
+ "actualizat": "10 decembrie 2026",
  "dosar": "d:1z4zSXnffcJsEdHwKv6_7m9Q_eNHhzNCH",
  "general": true,
  "termene": [
@@ -14,13 +14,13 @@ window.PLATFORMA = {
    "data": "2026-12-04",
    "materie": null,
    "titlu": "Fișa de înscriere anuală",
-   "detaliu": "Se generează din portal.uaic.ro, se semnează și se încarcă în PDF."
+   "detaliu": "Se generează din portal.uaic.ro, se semnează și se încarcă în PDF. Fișa semestrială se fotografiază înainte de a fi predată, ca să poată fi încărcată pe portal după aceea."
   },
   {
    "data": "2026-12-10",
    "materie": "catehetica",
    "titlu": "Cateheza și strategia parohială",
-   "detaliu": "Amândouă în PDF, trimise șefului de an."
+   "detaliu": "Amândouă numai în PDF, pe parinteledecatehetica@gmail.com. Nu se predau fizic."
   },
   {
    "data": "2027-01-11",
@@ -4338,18 +4338,18 @@ window.PLATFORMA = {
      "contact": ""
     }
    ],
-   "nota": "Fiecare student scrie o cateheză pe una dintre cele 14 teme despre Sfintele Taine și o strategie parohială. Cateheza se notează după planul în șapte puncte de mai jos.",
+   "nota": "Fiecare student scrie o cateheză pe una dintre cele 14 teme despre Sfintele Taine și o strategie parohială, care este o analiză SWOT pe o parohie reală. La laborator se prezintă slide-urile; textul scris se trimite separat, în PDF, până la termen. Cateheza se notează după planul în șapte puncte de mai jos.",
    "predat": [
     {
      "ce": "Cateheza pe tema repartizată",
      "cand": "Termen: 10 decembrie",
-     "cum": "3–5 pagini de conținut, redactate după normele academice, pe formularul „Proiect de activitate catehetică”. Se trimite în PDF șefului de an.",
+     "cum": "3–5 pagini de conținut, redactate după normele academice, pe formularul „Proiect de activitate catehetică”. Se trimite numai în PDF, pe adresa parinteledecatehetica@gmail.com. Nu se predă fizic.",
      "stare": "Obligatoriu"
     },
     {
      "ce": "Strategia parohială",
      "cand": "Termen: 10 decembrie",
-     "cum": "Individuală, pe o parohie reală: descrierea parohiei, puncte tari, puncte slabe, amenințări, oportunități. Se trimite în PDF șefului de an.",
+     "cum": "Individuală, pe o parohie reală: descrierea parohiei, puncte tari, puncte slabe, amenințări, oportunități — adică o analiză SWOT. Se trimite numai în PDF, pe adresa parinteledecatehetica@gmail.com. Nu se predă fizic.",
      "stare": "Obligatoriu"
     }
    ],
@@ -4514,7 +4514,7 @@ window.PLATFORMA = {
     {
      "ce": "Lucrarea de seminar, pe tema programată",
      "cand": "Pe email cu o zi înainte de seminar, apoi tipărită și citită integral la seminar",
-     "cum": "Cel mult 10 pagini cu tot cu bibliografie, minimum 5 surse. Pagină de gardă, cuprins, introducere, conținut, concluzii, bibliografie. A4, margini 2,5 cm la stânga și 2 cm în rest, Times New Roman 12, spațiere 1,5, aliniere stânga-dreapta, note de subsol cu corp 10.",
+     "cum": "Între 7 și 10 pagini cu tot cu bibliografie, minimum 5 surse. Pagină de gardă, cuprins, introducere, conținut, concluzii, bibliografie. A4, margini 2,5 cm la stânga și 2 cm în rest, Times New Roman 12, spațiere 1,5, aliniere stânga-dreapta, note de subsol cu corp 10.",
      "stare": "2 puncte"
     },
     {
@@ -6338,12 +6338,14 @@ window.PLATFORMA = {
     {
      "ce": "Lucrarea de seminar: o patimă la un autor filocalic",
      "cand": "La data aleasă în tabelul anului",
-     "cum": "Tema se alege astfel încât să nu se repete aceeași patimă la același autor în grupă. Exemplu: slava deșartă la Sf. Ioan Casian („Despre cele opt gânduri ale răutății”, Filocalia I).",
+     "cum": "Tema se alege astfel încât să nu se repete aceeași patimă la același autor în grupă. Exemplu: slava deșartă la Sf. Ioan Casian („Despre cele opt gânduri ale răutății”, Filocalia I). Lucrarea se predă fizic, nu doar pe email.",
      "stare": "Obligatoriu"
     }
    ],
    "seminar": [
-    "Temele și datele se trec în tabelul comun al anului, ținut de unul dintre studenți."
+    "Temele și datele se trec în tabelul comun al anului, ținut de unul dintre studenți.",
+    "Lucrarea se predă fizic, tipărită, nu numai pe email.",
+    "Se cere un număr minim de prezențe; numărul exact nu e confirmat aici."
    ],
    "curs": [
     "Cursul Pr. Teșu nu este încă în bibliotecă."
@@ -15782,7 +15784,7 @@ window.PLATFORMA = {
     "text": "Lucrare 2 p. + 1 p.",
     "tip": "planificat"
    },
-   "orar": "Laborator miercurea, pe grupe (grupa 4: 18:00–19:00).",
+   "orar": "Laborator miercurea, pe grupe (grupa 4: 18:00–19:00), în sala Sinaxar.",
    "oameni": [
     {
      "rol": "Curs",
@@ -15800,7 +15802,7 @@ window.PLATFORMA = {
     {
      "ce": "Lucrarea de seminar, pe una dintre cele 26 de teme",
      "cand": "La data temei",
-     "cum": "Se urmăresc punctele de discuție date la fiecare temă. La fiecare întâlnire se prezintă două teme. Titlul ales se anunță din timp preotului de la seminar.",
+     "cum": "Se urmăresc punctele de discuție date la fiecare temă. Titlul ales se anunță din timp preotului de la seminar. Prezentarea se face de pe laptop, așa că e nevoie de unul la fiecare oră. În practică se prind patru-cinci teme pe oră, iar cine nu a prins rândul prezintă săptămâna următoare.",
      "stare": "2 puncte"
     }
    ],
@@ -23493,12 +23495,18 @@ window.PLATFORMA = {
      "contact": ""
     }
    ],
-   "nota": "La laborator se predă o lucrare scrisă, trimisă pe email preotului de la laborator.",
+   "nota": "La laborator fiecare student prezintă două teme, amândouă pornite din Statutul pentru organizarea și funcționarea BOR. Lucrarea scrisă se trimite pe email preotului de la laborator.",
    "predat": [
     {
-     "ce": "Lucrarea de laborator",
+     "ce": "Tema întâi: canoanele din spatele Statutului",
+     "cand": "Predată la laborator pe 9 decembrie",
+     "cum": "„Exemplificați prin canoanele (Sinodul Apostolic, Sinoadele I și II Ecumenice, Sinodul IV Ecumenic, Sinodul Trulan, sinoadele locale) reglementările din Statutul pentru organizarea și funcționarea BOR.” Se pornește de la notele de subsol ale Statutului, care arată sinodul de unde vine fiecare prevedere, de pildă ce canoane stau la baza funcției de mitropolit.",
+     "stare": "Obligatoriu"
+    },
+    {
+     "ce": "Tema a doua: un articol din Statut",
      "cand": "În timpul semestrului",
-     "cum": "Exemplu de temă: alegerea ierarhilor în Statutul BOR și temeiul ei în canoane. Se lucrează cu Statutul și cu textul canoanelor.",
+     "cum": "Fiecare își alege un articol din Statut care nu-i era cunoscut, pentru parohie sau pentru mănăstire, și îl anunță pe grupul anului ca să nu se repete; nu există tabel. Articolele luate până acum: 50 (atribuțiile parohului), 52, 54, 56, 59, 61 și 66.",
      "stare": "Obligatoriu"
     }
    ],
@@ -23516,8 +23524,8 @@ window.PLATFORMA = {
     }
    ],
    "lipseste": [
-    "Lista temelor de laborator",
-    "Materia și forma examenului"
+    "Materia și forma examenului",
+    "De confirmat cine ține laboratorul la grupa 4: pe grupul anului s-a spus părintele Năstasă, nu părintele Cojocaru"
    ],
    "resurse": [
     {
@@ -28329,7 +28337,7 @@ window.PLATFORMA = {
     "text": "Proiect de laborator",
     "tip": "planificat"
    },
-   "orar": "Laborator joia.",
+   "orar": "Laborator joia (grupele 3 și 4: 17:00–18:00).",
    "oameni": [
     {
      "rol": "Laborator",
@@ -29150,7 +29158,7 @@ window.PLATFORMA = {
     "text": "Modul pedagogic",
     "tip": "planificat"
    },
-   "orar": "Seminar vinerea, 14:00–15:00, online.",
+   "orar": "Seminar vinerea, 14:00–15:00; pe grupul anului s-a spus că se face fizic, nu online.",
    "oameni": [
     {
      "rol": "Curs și seminar",
@@ -30399,7 +30407,7 @@ window.PLATFORMA = {
   {
    "grup": "Pentru toate materiile",
    "puncte": [
-    "Calendarul sesiunii: datele și sălile examenelor.",
+    "Calendarul sesiunii: datele și sălile examenelor. Pe 9 decembrie s-a pus pe grupul de anunțuri un vot dacă anul e de acord cu propunerea de calendar, deci datele nu sunt încă fixate.",
     "Materia exactă de examen, acolo unde profesorul nu a anunțat-o încă."
    ]
   },
