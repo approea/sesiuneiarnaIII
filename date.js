@@ -177,8 +177,7 @@ window.PLATFORMA = {
    "lipseste": [
     "Lista completă a textelor repartizate la seminar",
     "Capitolele din manual care intră la examen",
-    "Forma examenului",
-    "Modulele pentru restul manualului: de la p. 182 încolo, adică Sf. Maxim, Sf. Grigorie Palama și toată partea a treia"
+    "Forma examenului"
    ],
    "resurse": [
     {
@@ -191,7 +190,7 @@ window.PLATFORMA = {
     "Textele vin din apologeții de limbă greacă (colecția PSB, volumul 2). Exemplu de repartizare: Sf. Teofil al Antiohiei, „Către Autolic”, cartea a II-a, capitolele 1–10."
    ],
    "materie": {
-    "sursa": "Module scrise după „Apologetica ortodoxă”, volumul I, coordonat de Adrian Lemeni (Ed. Basilica), capitol cu capitol. Manualul este scris discursiv; aici sunt ideile lui, rezumate și puse în ordine, cu întrebările de la sfârșitul fiecărui capitol. Deocamdată: Introducerea, toată partea întâi și partea a doua până la capadocieni (p. 17–182). Nu înlocuiește manualul.",
+    "sursa": "Module scrise după „Apologetica ortodoxă”, volumul I, coordonat de Adrian Lemeni (Ed. Basilica), capitol cu capitol. Manualul este scris discursiv; aici sunt ideile lui, rezumate și puse în ordine, cu întrebările de la sfârșitul fiecărui capitol. Acoperă manualul întreg: Introducerea, partea întâi, partea a doua până la Sfântul Grigorie Palama și partea a treia, despre scolastică, Renaștere și știința modernă. Nu înlocuiește manualul.",
     "capitole": [
      {
       "titlu": "1. Ce este Apologetica ortodoxă",
@@ -4563,6 +4562,1423 @@ window.PLATFORMA = {
       "Maslul: „De ce nu se vindecă întotdeauna cel pentru care ne rugăm?” Credință, suferință și vindecare",
       "Evitarea unei înțelegeri „magice” a Tainei, rugăciunea Bisericii, vindecare și mântuire."
      ]
+    ]
+   },
+   "materie": {
+    "sursa": "Module scrise pe cele paisprezece teme ale seminarului de Catehetică și Omiletică, în ordinea din tematica părintelui profesor. Temeiul lor este dublu: textul scripturistic al fiecărei Taine și catehezele patristice din bibliotecă, adică „Catehezele mistagogice” ale Sfântului Chiril al Ierusalimului și „Catehezele baptismale” ale Sfântului Ioan Gură de Aur, care tâlcuiesc Botezul, Mirungerea și Euharistia. Pentru Spovedanie, Cununie, Preoție și Maslu, unde biblioteca nu are încă un text patristic, modulele stau pe temeiul scripturistic al Tainei și pe învățătura Bisericii, iar acest lucru este spus la fiecare. Cursul părintelui profesor nu a fost încă pus la dispoziție, deci modulele nu sunt materia de examen: sunt materia seminarului, pe temele date.",
+    "capitole": [
+     {
+      "titlu": "1. Botezul: nașterea din apă și din Duh",
+      "intro": "Prima temă a seminarului pune întrebarea cea mai simplă și cea mai greu de răspuns: ce se întâmplă cu omul în Taina Botezului. Sfântul Chiril al Ierusalimului răspunde nu cu o definiție, ci ducându-i pe cei botezați înapoi, pas cu pas, prin ce li s-a făcut în baptisteriu, și arătându-le ce înseamnă fiecare gest.",
+      "retine": "Botezul nu dă numai iertarea păcatelor, cum dădea botezul lui Ioan, care era botezul pocăinței întru iertarea păcatelor. Botezul creștin dă și harul înfierii, este pricinuitorul darului Sfântului Duh și este antitipul patimilor lui Hristos.",
+      "ob": [
+       "să arăți temeiul scripturistic al Botezului",
+       "să tâlcuiești gesturile rânduielii: dezbrăcarea, ungerea, cele trei afundări",
+       "să explici de ce apa este și mormânt, și mamă",
+       "să deosebești Botezul creștin de botezul lui Ioan"
+      ],
+      "puncte": [
+       "Temeiul scripturistic de căpătâi: „De nu se va naște cineva din apă și din Duh, nu va putea să intre în împărăția lui Dumnezeu” (Ioan 3, 5).",
+       "Al doilea temei, cel pe care îl citește Sfântul Chiril la începutul catehezei: „Au nu știți că toți câți în Hristos Iisus ne-am botezat, întru moartea Lui ne-am botezat? Ne-am îngropat împreună cu El în moarte” (Romani 6, 3–4).",
+       "Porunca: „Mergând, învățați toate neamurile, botezându-le în numele Tatălui și al Fiului și al Sfântului Duh” (Matei 28, 19).",
+       "Dezbrăcarea de haine, tâlcuită de Sfântul Chiril: înseamnă că v-ați dezbrăcat de omul cel vechi, dimpreună cu toate faptele lui (Coloseni 3, 9).",
+       "Goliciunea este imitarea lui Hristos, Care gol a fost răstignit pe cruce și prin goliciunea Sa a dezbrăcat domniile și stăpâniile (Coloseni 2, 15).",
+       "Sfântul Chiril precizează că nu vorbește despre hainele purtate, ci despre omul cel vechi, cel stricat prin poftele înșelăciunii (Efeseni 4, 22).",
+       "Imaginea raiului: stați goi înaintea tuturor și nu vă rușinați, ca Adam cel dintâi zidit, care era gol în rai și nu se rușina (Facerea 2, 25).",
+       "Ungerea cu untdelemn sfințit, din creștetul capului până la picioare: cel botezat este tăiat din măslinul cel sălbatic și altoit în măslinul cel bun, ajungând părtaș grăsimii adevăratului măslin (Romani 11, 17 și 24).",
+       "Ce lucrează untdelemnul: este simbolul participării la ungerea lui Hristos; prin invocarea lui Dumnezeu și prin rugăciune curăță urmele păcatelor și alungă puterile cele nevăzute ale vicleanului.",
+       "Ducerea la colimvitră este tâlcuită ca ducerea lui Hristos de pe cruce la mormântul care era alături.",
+       "Mărturisirea credinței: fiecare este întrebat de crede în numele Tatălui și al Fiului și al Sfântului Duh.",
+       "Cele trei afundări și cele trei scoateri arată, în chip simbolic, îngroparea cea de trei zile a lui Hristos, după cuvântul că Mântuitorul a stat trei zile și trei nopți în pântecele pământului (Matei 12, 40).",
+       "Tâlcuirea afundării: în timpul cufundării erați ca în noapte și nu vedeați nimic, iar la scoaterea din apă ați ajuns din nou ca în zi.",
+       "Fraza cea mai des citată a catehezei: în aceeași clipă ați și murit, dar v-ați și născut; acea mântuitoare apă v-a fost și mormânt, și mamă.",
+       "Răsturnarea cuvântului lui Solomon: „Vreme este să te naști și vreme este să mori” (Ecclesiastul 3, 2) se întoarce la Botez, unde este vreme să mori și vreme să te naști, într-un singur timp.",
+       "Deosebirea dintre asemănare și adevăr: Hristos a fost răstignit cu adevărat, îngropat cu adevărat și a înviat cu adevărat; noi nu participăm la patimile Lui decât prin asemănare, dar mântuirea este adevărată. Imitarea este chipul acelora, iar mântuirea, adevărată.",
+       "Iubirea de oameni a lui Hristos se vede tocmai aici: El a primit cuie în preacuratele Lui mâini și picioare și a suferit cu adevărat, iar nouă ne dăruiește mântuirea fără să suferim, prin participarea la durerea Sa.",
+       "Deosebirea de botezul lui Ioan: acela era botezul pocăinței întru iertarea păcatelor; Botezul creștin dă și harul înfierii, este pricinuitorul darului Sfântului Duh și antitipul patimilor lui Hristos."
+      ],
+      "termeni": [
+       [
+        "colimvitră",
+        "Cristelnița, vasul sfintelor ape în care se face afundarea."
+       ],
+       [
+        "antitip",
+        "Chipul care răspunde unui adevăr: Botezul este antitipul patimilor lui Hristos."
+       ],
+       [
+        "omul cel vechi",
+        "Firea stricată prin poftele înșelăciunii, de care cel botezat se dezbracă."
+       ],
+       [
+        "înfiere",
+        "Harul prin care cel botezat devine fiu al lui Dumnezeu; botezul lui Ioan nu îl dădea."
+       ],
+       [
+        "mistagogie",
+        "Tâlcuirea Tainelor, făcută celor deja botezați; de aici numele catehezelor mistagogice."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce se întâmplă cu omul în Taina Botezului?",
+        "Moare și se naște în aceeași clipă: moare omul cel vechi și se naște omul cel nou. Apa îi este și mormânt, și mamă. Primește iertarea păcatelor, harul înfierii și darul Sfântului Duh, participând prin asemănare la moartea și învierea lui Hristos."
+       ],
+       [
+        "Ce înseamnă dezbrăcarea de haine la Botez?",
+        "Dezbrăcarea de omul cel vechi dimpreună cu toate faptele lui (Coloseni 3, 9), și imitarea lui Hristos, Care gol a fost răstignit. Starea fără rușine amintește de Adam cel dintâi zidit, care era gol în rai și nu se rușina."
+       ],
+       [
+        "De ce se fac trei afundări?",
+        "Ca să arate, în chip simbolic, îngroparea cea de trei zile a lui Hristos: afundarea este noaptea, scoaterea din apă este ziua, iar cele trei zile și trei nopți sunt cele din pântecele pământului (Matei 12, 40)."
+       ],
+       [
+        "Care este deosebirea dintre Botezul creștin și botezul lui Ioan?",
+        "Botezul lui Ioan era botezul pocăinței întru iertarea păcatelor. Botezul creștin dă pe lângă iertare și harul înfierii, este pricinuitorul darului Sfântului Duh și este antitipul patimilor lui Hristos."
+       ],
+       [
+        "Cum lămurește Sfântul Chiril faptul că nu murim cu adevărat?",
+        "Hristos a fost răstignit, îngropat și a înviat cu adevărat; noi participăm la patimile Lui numai prin asemănare. Dar imitarea este chipul acelora, iar mântuirea este adevărată: El a suferit cu adevărat, ca nouă să ne dăruiască mântuirea fără durere."
+       ]
+      ],
+      "test": [
+       [
+        "După Sfântul Chiril, apa Botezului este:",
+        [
+         "numai mormânt",
+         "și mormânt, și mamă",
+         "numai baie de curățire"
+        ],
+        1
+       ],
+       [
+        "Dezbrăcarea de haine la Botez înseamnă:",
+        [
+         "pregătirea practică pentru afundare",
+         "dezbrăcarea de omul cel vechi cu faptele lui",
+         "semnul sărăciei de bunăvoie"
+        ],
+        1
+       ],
+       [
+        "Botezul lui Ioan dădea:",
+        [
+         "harul înfierii",
+         "iertarea păcatelor, ca botez al pocăinței",
+         "darul Sfântului Duh"
+        ],
+        1
+       ],
+       [
+        "Cele trei afundări arată:",
+        [
+         "Sfânta Treime numai",
+         "îngroparea cea de trei zile a lui Hristos",
+         "cele trei lepădări de satana"
+        ],
+        1
+       ]
+      ],
+      "extra": [
+       "Sfântul Chiril al Ierusalimului, Cateheza a II-a mistagogică, „Despre Botez”, cu citirea din Romani 6, 3–14."
+      ]
+     },
+     {
+      "titlu": "2. De ce botezăm copiii",
+      "intro": "A doua temă este singura din primele patru care pornește de la o obiecție, nu de la un text. Întrebarea se aude des și are greutate: dacă Botezul cere credință, cum poate fi botezat cel care nu poate încă să creadă? Cateheza nu o ocolește, ci arată ce fel de lucru este credința în Biserică.",
+      "retine": "Botezul pruncilor nu se întemeiază pe credința pe care pruncul nu o are încă, ci pe credința Bisericii, mărturisită pentru el de nași, și pe faptul că harul este dar al lui Dumnezeu, nu răsplată pentru o lucrare a omului.",
+      "ob": [
+       "să arăți temeiurile scripturistice ale Botezului pruncilor",
+       "să răspunzi obiecției că pruncul nu poate crede",
+       "să arăți rolul părinților și al nașilor",
+       "să legi Botezul de integrarea în comunitatea bisericească"
+      ],
+      "puncte": [
+       "Temeiul cel dintâi, cuvântul Mântuitorului: „Lăsați copiii să vină la Mine și nu-i opriți, căci a unora ca aceștia este împărăția lui Dumnezeu” (Marcu 10, 14).",
+       "Botezurile caselor întregi din Faptele Apostolilor: casa Lidiei (Fapte 16, 15), temnicerul din Filipi împreună cu toți ai lui (Fapte 16, 33), casa lui Ștefanas (I Corinteni 1, 16).",
+       "Legătura cu tăierea împrejur, care se făcea la opt zile, fără ca pruncul să fie întrebat: Botezul este tăierea împrejur cea nefăcută de mână (Coloseni 2, 11–12).",
+       "Obiecția contemporană, așezată limpede: Botezul cere credință și lepădare de satana, pe care pruncul nu le poate face; nu i se ia astfel libertatea de a alege singur?",
+       "Primul răspuns: harul nu este răsplată pentru lucrarea omului, ci dar. Dacă ar fi răsplată, nimeni nu l-ar putea primi, nici matur.",
+       "Al doilea răspuns: credința care se cere la Botez este credința Bisericii, în care pruncul este primit; nașii o mărturisesc în numele lui, iar prin aceasta își iau asupra lor răspunderea creșterii lui în ea.",
+       "Al treilea răspuns, cel pe care îl cere problematizarea contemporană: a nu boteza nu este neutralitate. Părintele care așteaptă ca pruncul să aleagă singur a ales deja, în locul lui, să îl țină departe de viața Bisericii în anii în care se formează.",
+       "Rolul părinților: Botezul nu este un act izolat, ci începutul unei creșteri. Fără viață bisericească în casă, Taina rămâne nelucrătoare în conștiința copilului, deși harul s-a dat.",
+       "Rolul nașilor: nu sunt martori de onoare, ci garanți ai creșterii în credință. Ei rostesc lepădările și mărturisirea, deci răspund pentru ele.",
+       "Integrarea în comunitate: pruncul botezat este mădular al Bisericii, se împărtășește, este pomenit, are loc în adunare. Acesta este, practic, răspunsul la obiecție: credința nu se naște în singurătate, ci în comunitatea care îl primește.",
+       "Punctul care se cere spus cu grijă la cateheză: Biserica nu susține că pruncul crede, ci că este primit în credința altora până când va crede el însuși, iar Mirungerea și Împărtășania date îndată arată că este mădular întreg, nu pe jumătate."
+      ],
+      "termeni": [
+       [
+        "naș",
+        "Cel care mărturisește credința în numele pruncului și răspunde de creșterea lui în Biserică."
+       ],
+       [
+        "tăierea împrejur cea nefăcută de mână",
+        "Expresia Sfântului Apostol Pavel pentru Botez (Coloseni 2, 11)."
+       ],
+       [
+        "har",
+        "Lucrarea necreată a lui Dumnezeu, dar, nu răsplată pentru lucrarea omului."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt temeiurile scripturistice ale Botezului pruncilor?",
+        "Cuvântul „Lăsați copiii să vină la Mine” (Marcu 10, 14), botezurile caselor întregi din Faptele Apostolilor, între care casa Lidiei și a temnicerului din Filipi, și legătura dintre Botez și tăierea împrejur cea nefăcută de mână (Coloseni 2, 11–12)."
+       ],
+       [
+        "Cum se răspunde obiecției că pruncul nu poate crede?",
+        "Harul este dar, nu răsplată pentru lucrarea omului; credința cerută la Botez este credința Bisericii, mărturisită de nași, care își iau răspunderea creșterii lui în ea. Iar amânarea Botezului nu este neutralitate: este tot o alegere făcută în locul copilului."
+       ],
+       [
+        "Ce răspundere au nașii?",
+        "Nu sunt martori de onoare: ei rostesc lepădările și mărturisirea credinței în numele pruncului, deci răspund pentru creșterea lui în credință."
+       ],
+       [
+        "De ce se dau pruncului îndată și Mirungerea, și Împărtășania?",
+        "Pentru că prin Botez el este mădular întreg al Bisericii, nu pe jumătate: primește pecetea darului Duhului Sfânt și se împărtășește cu Trupul și Sângele lui Hristos."
+       ]
+      ],
+      "test": [
+       [
+        "Credința cerută la Botezul pruncului este:",
+        [
+         "credința pruncului însuși",
+         "credința Bisericii, mărturisită de nași",
+         "credința preotului slujitor"
+        ],
+        1
+       ],
+       [
+        "„Lăsați copiii să vină la Mine” se află la:",
+        [
+         "Marcu 10, 14",
+         "Matei 28, 19",
+         "Ioan 3, 5"
+        ],
+        0
+       ],
+       [
+        "Botezul este numit de Sfântul Apostol Pavel:",
+        [
+         "pecetea darului",
+         "tăierea împrejur cea nefăcută de mână",
+         "baia pocăinței"
+        ],
+        1
+       ]
+      ],
+      "extra": [
+       "Tema cere problematizare contemporană: cateheza se face cu obiecția rostită de la început, nu ocolită."
+      ]
+     },
+     {
+      "titlu": "3. Mirungerea: pecetea darului Duhului Sfânt",
+      "intro": "A treia temă trece de la apă la mir. Sfântul Chiril leagă cele două Taine printr-o singură imagine: Hristos a intrat în Iordan și a ieșit, iar Duhul S-a pogorât peste El; voi ați ieșit din colimvitră și vi s-a dat ungerea, antitipul Aceluia prin Care a fost uns Hristos.",
+      "retine": "Ungerea cu Sfântul Mir este antitipul Sfântului Duh. După cum pâinea Euharistiei, după invocarea Sfântului Duh, nu mai este simplă pâine, ci trup al lui Hristos, tot așa și Sfântul Mir, după invocare, nu mai este simplu mir, ci dar al lui Hristos și al Sfântului Duh, lucrând prin prezența Dumnezeirii Lui.",
+      "ob": [
+       "să arăți legătura dintre Botez și Mirungere",
+       "să explici de ce cei unși se numesc creștini",
+       "să tâlcuiești ungerea fiecărui organ al simțurilor",
+       "să arăți ce este Cincizecimea personală"
+      ],
+      "puncte": [
+       "Temeiul apostolic: „Și voi aveți ungere de la Cel Sfânt și știți toate” (I Ioan 2, 20), textul citit la începutul catehezei.",
+       "Legătura cu Botezul: după ce ați fost botezați în Hristos și v-ați îmbrăcat cu Hristos (Galateni 3, 27), ați ajuns asemenea Fiului lui Dumnezeu.",
+       "Numele: odată ce ați ajuns părtași ai lui Hristos, sunteți numiți unși. Cuvântul grecesc pentru uns este același din care vine numele lui Hristos, Cel Uns.",
+       "De aceea se spune despre cei unși: „Nu vă atingeți de unșii Mei” (Psalmul 104, 15).",
+       "Modelul: Hristos a intrat în râul Iordanului, a împărtășit apele cu buna mireasmă a Dumnezeirii și a ieșit din ele, iar Sfântul Duh S-a pogorât peste El, odihnindu-Se Cel asemenea peste Cel asemenea.",
+       "Hristos n-a fost uns de oameni cu untdelemn sau cu mir material: Tatăl L-a uns prin Sfântul Duh, după cuvântul lui Petru, „pe Iisus cel din Nazaret, pe Care L-a uns Dumnezeu cu Duhul Sfânt” (Fapte 10, 38).",
+       "Untdelemnul bucuriei: „Pentru aceasta Te-a uns pe Tine, Dumnezeule, Dumnezeul Tău, cu untdelemnul bucuriei mai mult decât pe părtașii Tăi” (Psalmul 44, 8–9). Duhul Sfânt este numit untdelemnul bucuriei pentru că El este pricinuitorul bucuriei duhovnicești.",
+       "Paralela pe care se întemeiază toată tâlcuirea: precum la Botez sunteți răstigniți, îngropați și înviați împreună cu Hristos întru asemănare, tot astfel și la ungerea cu Sfântul Mir sunteți unși precum a fost El uns.",
+       "Avertismentul Sfântului Chiril: să nu-ți închipui că Mirul acela este simplu mir. Comparația lui este cu pâinea Euharistiei, care după invocarea Sfântului Duh nu mai este simplă pâine.",
+       "Ce se unge și de ce: trupul se unge cu mir văzut, dar se sfințește sufletul prin Sfântul și de viață făcătorul Duh.",
+       "Fruntea: ca să fiți sloboziți de rușinea pe care primul om călcător de poruncă o purta pretutindeni și ca să priviți ca în oglindă, cu fața descoperită, slava Domnului (II Corinteni 3, 18).",
+       "Urechile: ca să dobândiți auz în stare să asculte tainele dumnezeiești, după cuvântul „Domnul mi-a adăugat mie ureche ca să aud” (Isaia 50, 4) și „cel ce are urechi de auzit să audă”.",
+       "Nările: ca să puteți spune „printre cei ce se mântuiesc suntem lui Dumnezeu buna mireasmă a lui Hristos” (II Corinteni 2, 15).",
+       "Pieptul și celelalte organe ale simțurilor: fiecare simț se sfințește, fiindcă prin fiecare intră și ispita, și lucrarea cea bună.",
+       "Cincizecimea personală: ceea ce s-a dat Apostolilor în ziua Cincizecimii se dă fiecărui creștin la Mirungere; de aceea Taina este numită și pecetea darului Duhului Sfânt, cuvintele rostite la ungere."
+      ],
+      "termeni": [
+       [
+        "Sfântul Mir",
+        "Mirul sfințit, care după invocare nu mai este simplu mir, ci dar al lui Hristos și al Sfântului Duh."
+       ],
+       [
+        "unși",
+        "Numele celor mirunși; din aceeași rădăcină grecească vine și numele lui Hristos, Cel Uns."
+       ],
+       [
+        "untdelemnul bucuriei",
+        "Numele dat Duhului Sfânt în Psalmul 44, pentru că El este pricinuitorul bucuriei duhovnicești."
+       ],
+       [
+        "Cincizecime personală",
+        "Darul pe care Apostolii l-au primit la Cincizecime și pe care fiecare creștin îl primește la Mirungere."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care este legătura dintre Botez și Mirungere?",
+        "Botezul este unirea cu moartea și învierea lui Hristos; Mirungerea este darul Duhului, după modelul Iordanului, unde Hristos a ieșit din ape și Duhul S-a pogorât peste El. Cel botezat se îmbracă în Hristos, iar cel uns primește antitipul Duhului prin Care a fost uns Hristos."
+       ],
+       [
+        "De ce se numesc creștini cei unși?",
+        "Pentru că numele lui Hristos înseamnă Cel Uns, iar cei care au primit ungerea ajung părtași ai Lui și se numesc, cu același cuvânt, unși."
+       ],
+       [
+        "Ce spune Sfântul Chiril despre firea Sfântului Mir?",
+        "Că nu este simplu mir: după cum pâinea Euharistiei, după invocarea Sfântului Duh, nu mai este simplă pâine, ci trup al lui Hristos, tot așa și Mirul, după invocare, este dar al lui Hristos și al Sfântului Duh și lucrează prin prezența Dumnezeirii Lui."
+       ],
+       [
+        "De ce se ung fruntea, urechile și nările?",
+        "Fruntea, ca să fim sloboziți de rușinea lui Adam și să privim cu fața descoperită slava Domnului; urechile, ca să dobândim auz pentru tainele dumnezeiești; nările, ca să fim lui Dumnezeu buna mireasmă a lui Hristos."
+       ]
+      ],
+      "test": [
+       [
+        "Sfântul Mir, după invocare, este:",
+        [
+         "mir obișnuit sfințit prin rugăciune",
+         "dar al lui Hristos și al Sfântului Duh, lucrând prin prezența Dumnezeirii",
+         "simbol fără lucrare proprie"
+        ],
+        1
+       ],
+       [
+        "Modelul Mirungerii este:",
+        [
+         "Cina cea de Taină",
+         "Botezul lui Hristos în Iordan",
+         "Schimbarea la Față"
+        ],
+        1
+       ],
+       [
+        "„Untdelemnul bucuriei” numește:",
+        [
+         "mirul material",
+         "pe Duhul Sfânt",
+         "untdelemnul de la Maslu"
+        ],
+        1
+       ],
+       [
+        "Trupul se unge cu mir văzut, dar se sfințește:",
+        [
+         "numai trupul",
+         "sufletul, prin Sfântul Duh",
+         "și trupul, și averea"
+        ],
+        1
+       ]
+      ],
+      "extra": [
+       "Sfântul Chiril al Ierusalimului, Cateheza a III-a mistagogică, „Despre ungerea cu Sfântul Mir”, cu citirea din I Ioan 2, 20–28."
+      ]
+     },
+     {
+      "titlu": "4. Am primit Duhul Sfânt. Ce facem cu darurile Lui",
+      "intro": "A patra temă este continuarea firească a celei dinainte și singura care cere actualizare, nu tâlcuire. Darul s-a dat o dată; întrebarea este ce se face cu el în viața de toate zilele.",
+      "retine": "Darul Duhului primit la Mirungere nu se repetă, dar se lucrează sau se îngroapă. Sfântul Apostol Pavel cere limpede amândouă: „Nu stingeți Duhul” (I Tesaloniceni 5, 19) și „aprinde și mai mult darul lui Dumnezeu care este în tine” (II Timotei 1, 6).",
+      "ob": [
+       "să arăți că darul se lucrează, nu doar se primește",
+       "să enumeri darurile și roadele Duhului, cu locurile lor",
+       "să legi darul de vocație și de răspundere",
+       "să arăți ce înseamnă mărturisirea în viața obișnuită"
+      ],
+      "puncte": [
+       "Taina nu se repetă: pecetea darului Duhului Sfânt se dă o singură dată, ca și Botezul. Ce urmează ține de lucrarea omului împreună cu harul.",
+       "Porunca de a nu stinge: „Duhul să nu-L stingeți” (I Tesaloniceni 5, 19). Darul poate fi înăbușit prin nepăsare și prin păcat.",
+       "Porunca de a aprinde: „Îți aduc aminte să aprinzi și mai mult darul lui Dumnezeu, care este în tine” (II Timotei 1, 6), cuvânt spus lui Timotei despre darul primit prin punerea mâinilor.",
+       "Cele șapte daruri ale Duhului, după Isaia 11, 2–3: duhul înțelepciunii și al înțelegerii, duhul sfatului și al tăriei, duhul cunoștinței și al bunei-credințe, duhul temerii de Dumnezeu.",
+       "Roadele Duhului, după Galateni 5, 22–23: dragostea, bucuria, pacea, îndelungă-răbdarea, bunătatea, facerea de bine, credința, blândețea, înfrânarea.",
+       "Deosebirea dintre daruri și roade, utilă la cateheză: darurile sunt ale Duhului și se dau, roadele sunt ale omului lucrat de Duh și se arată în timp.",
+       "Felurimea darurilor și unitatea lor: „Darurile sunt felurite, dar același Duh… și fiecăruia se dă arătarea Duhului spre folos” (I Corinteni 12, 4 și 7). Darul nu este pentru sine, ci spre folosul trupului întreg.",
+       "Vocația: fiecare are un dar anume, iar aflarea lui este parte din viața creștină. Un dar neaflat rămâne nelucrat.",
+       "Răspunderea: pilda talanților (Matei 25, 14–30) este, la această temă, textul cel mai potrivit, fiindcă osândește nu risipirea, ci îngroparea.",
+       "Mărturisirea: „Așa să lumineze lumina voastră înaintea oamenilor, încât să vadă faptele voastre cele bune” (Matei 5, 16). Mărturisirea se face întâi prin felul de a trăi, nu prin cuvânt.",
+       "Punctul practic al catehezei: întrebarea „ce fac eu cu darul” se traduce în ceva verificabil, adică într-o lucrare anume în parohie, în familie, la locul de muncă, nu într-o hotărâre generală."
+      ],
+      "termeni": [
+       [
+        "pecetea darului Duhului Sfânt",
+        "Cuvintele rostite la fiecare ungere cu Sfântul Mir; numesc însăși Taina."
+       ],
+       [
+        "daruri ale Duhului",
+        "Cele șapte numite de Isaia 11, 2–3; se dau de Duhul."
+       ],
+       [
+        "roade ale Duhului",
+        "Cele nouă din Galateni 5, 22–23; se arată în omul lucrat de Duh."
+       ],
+       [
+        "vocație",
+        "Darul anume al fiecăruia, dat spre folosul Bisericii."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Se repetă Mirungerea?",
+        "Nu. Pecetea darului Duhului Sfânt se dă o singură dată, ca și Botezul. Ce urmează ține de lucrarea omului împreună cu harul: darul poate fi stins prin nepăsare sau aprins prin osteneală."
+       ],
+       [
+        "Care sunt cele șapte daruri ale Duhului?",
+        "Duhul înțelepciunii și al înțelegerii, duhul sfatului și al tăriei, duhul cunoștinței și al bunei-credințe și duhul temerii de Dumnezeu, după Isaia 11, 2–3."
+       ],
+       [
+        "Care sunt roadele Duhului?",
+        "Dragostea, bucuria, pacea, îndelungă-răbdarea, bunătatea, facerea de bine, credința, blândețea și înfrânarea (Galateni 5, 22–23)."
+       ],
+       [
+        "Pentru cine se dă darul?",
+        "Nu pentru sine: „fiecăruia se dă arătarea Duhului spre folos” (I Corinteni 12, 7), adică spre folosul trupului întreg al Bisericii."
+       ]
+      ],
+      "test": [
+       [
+        "„Duhul să nu-L stingeți” se află la:",
+        [
+         "I Tesaloniceni 5, 19",
+         "Galateni 5, 22",
+         "Isaia 11, 2"
+        ],
+        0
+       ],
+       [
+        "Darurile Duhului, după Isaia, sunt în număr de:",
+        [
+         "șapte",
+         "nouă",
+         "douăsprezece"
+        ],
+        0
+       ],
+       [
+        "Roadele Duhului din Galateni 5 sunt în număr de:",
+        [
+         "șapte",
+         "nouă",
+         "trei"
+        ],
+        1
+       ],
+       [
+        "Pilda talanților osândește:",
+        [
+         "risipirea darului",
+         "îngroparea darului",
+         "înmulțirea darului"
+        ],
+        1
+       ]
+      ],
+      "extra": [
+       "Tema cere actualizare: cateheza se încheie cu o lucrare anume, verificabilă, nu cu o hotărâre generală."
+      ]
+     },
+     {
+      "titlu": "5. Euharistia: „Luați, mâncați”. Centrul vieții Bisericii",
+      "intro": "A cincea temă este inima celorlalte. Sfântul Chiril nu argumentează, ci citează și apoi întreabă: cine va îndrăzni să se îndoiască, odată ce Însuși Domnul a spus „Acesta este trupul Meu”?",
+      "retine": "În chipul pâinii ți se dă trupul, iar în chipul vinului ți se dă sângele, ca să ajungi, prin împărtășirea cu trupul și cu sângele lui Hristos, unit într-un singur trup și sânge cu El. Astfel ajungem purtători de Hristos și, după cuvântul lui Petru, părtași firii dumnezeiești.",
+      "ob": [
+       "să arăți instituirea Euharistiei și textele ei",
+       "să redai argumentul Sfântului Chiril din minunea de la Cana",
+       "să explici de ce nu se judecă Taina după gustare",
+       "să arăți caracterul bisericesc al Euharistiei"
+      ],
+      "puncte": [
+       "Textul instituirii, citit la începutul catehezei: „Că Domnul nostru Iisus Hristos, în noaptea în care a fost vândut, luând pâine și mulțumind, a frânt-o și a dat-o ucenicilor Săi, zicând: Luați, mâncați, acesta este trupul Meu. Și luând paharul și mulțumind, a zis: Luați, beți, acesta este sângele Meu” (I Corinteni 11, 23–25).",
+       "Argumentul de autoritate: cine va îndrăzni să se îndoiască, odată ce Însuși Domnul a spus „Acesta este trupul Meu”? Cine se va îndoi că nu este sângele Lui, odată ce El Însuși a întărit?",
+       "Argumentul de la Cana: Hristos a prefăcut la un semn al Său apa în vin (Ioan 2, 1–10). Nu este oare vrednică de credință și prefacerea vinului în sânge? A fost chemat la o nuntă lumească și a săvârșit minunea aceea; cu cât mai mult le dăruiește nuntașilor trupul și sângele Lui.",
+       "Urmarea împărtășirii: în chipul pâinii ți se dă trupul, în chipul vinului sângele, ca să ajungi unit într-un singur trup și sânge cu El.",
+       "Numele care rezultă: ajungem purtători de Hristos, pentru că trupul și sângele Lui se împărtășesc mădularelor noastre, și ajungem părtași firii dumnezeiești (II Petru 1, 4).",
+       "Cuvântul care a despărțit mulțimea: „Dacă nu veți mânca trupul Fiului Omului și nu veți bea sângele Lui, nu veți avea viață întru voi” (Ioan 6, 53). Iudeii, neînțelegând în chip duhovnicesc cele spuse, s-au depărtat de El.",
+       "Legătura cu Vechiul Testament: acolo erau pâinile punerii înainte, care au luat sfârșit odată cu Vechiul Testament; în Noul Testament avem pâine cerească și pahar al mântuirii, care sfințesc sufletul și trupul.",
+       "Comparația: după cum pâinea este potrivită trupului, tot așa și Cuvântul este potrivit sufletului.",
+       "Avertismentul: nu te uita la pâine și la vin ca la pâine și la vin obișnuite; ele, potrivit hotărârii Stăpânului, sunt trup și sânge al lui Hristos.",
+       "Regula de judecată: chiar dacă simțirea te îndeamnă să gândești altfel, credința să-ți dea certitudinea. Să nu judeci taina după gustare, ci încredințează-te prin credință.",
+       "Tâlcuirea Psalmului 22, 6, „Gătit-ai înaintea mea masă, împotriva celor ce mă necăjesc pe mine”: înainte de venirea Domnului, demonii găteau oamenilor masă spurcată și plină de putere drăcească; după venirea Lui, Dumnezeu gătește masa cea tainică și duhovnicească.",
+       "Caracterul bisericesc: Euharistia nu este o împărtășire individuală, ci face din mulți un singur trup. „Că o pâine, un trup, suntem cei mulți; căci toți ne împărtășim dintr-o pâine” (I Corinteni 10, 17).",
+       "De aceea Liturghia este adunarea Bisericii, nu o slujbă săvârșită pentru fiecare în parte: centrul vieții Bisericii este acolo unde se face unirea celor mulți într-unul."
+      ],
+      "termeni": [
+       [
+        "Euharistie",
+        "Mulțumire; numele Tainei în care pâinea și vinul se fac trup și sânge al lui Hristos."
+       ],
+       [
+        "pâinile punerii înainte",
+        "Pâinile din Vechiul Testament, prefigurare care a luat sfârșit odată cu el."
+       ],
+       [
+        "purtător de Hristos",
+        "Numele celui care s-a împărtășit, fiindcă trupul și sângele Lui se împărtășesc mădularelor lui."
+       ],
+       [
+        "părtaș firii dumnezeiești",
+        "Expresia din II Petru 1, 4, la care duce împărtășirea."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt cuvintele instituirii Euharistiei?",
+        "„Luați, mâncați, acesta este trupul Meu” și „Luați, beți, acesta este sângele Meu”, redate de Sfântul Apostol Pavel în I Corinteni 11, 23–25, ca primite de la Domnul."
+       ],
+       [
+        "Cum argumentează Sfântul Chiril prefacerea?",
+        "Prin cuvântul Domnului, care nu lasă loc îndoielii, și prin minunea de la Cana: Cel care a prefăcut apa în vin la o nuntă lumească poate cu mult mai mult să dăruiască nuntașilor Săi trupul și sângele Lui."
+       ],
+       [
+        "De ce nu se judecă Taina după gustare?",
+        "Pentru că simțirea arată pâine și vin, dar hotărârea Stăpânului le face trup și sânge al lui Hristos; credința, nu gustul, dă certitudinea."
+       ],
+       [
+        "În ce stă caracterul bisericesc al Euharistiei?",
+        "În aceea că face din cei mulți un singur trup: „o pâine, un trup, suntem cei mulți, căci toți ne împărtășim dintr-o pâine” (I Corinteni 10, 17). De aceea Liturghia este adunarea Bisericii, nu o slujbă pentru fiecare în parte."
+       ]
+      ],
+      "test": [
+       [
+        "Argumentul de la Cana slujește pentru a arăta:",
+        [
+         "puterea rugăciunii",
+         "că prefacerea vinului în sânge este vrednică de credință",
+         "cinstirea nunții"
+        ],
+        1
+       ],
+       [
+        "„Dacă nu veți mânca trupul Fiului Omului…” se află la:",
+        [
+         "Ioan 6, 53",
+         "I Corinteni 11, 23",
+         "Matei 26, 26"
+        ],
+        0
+       ],
+       [
+        "Taina se judecă:",
+        [
+         "după gustare",
+         "prin credință",
+         "după starea celui care se împărtășește"
+        ],
+        1
+       ],
+       [
+        "„O pâine, un trup, suntem cei mulți” arată:",
+        [
+         "postul euharistic",
+         "caracterul bisericesc al Euharistiei",
+         "deasa împărtășire"
+        ],
+        1
+       ]
+      ],
+      "extra": [
+       "Sfântul Chiril al Ierusalimului, Cateheza a IV-a mistagogică, „Despre trupul și sângele lui Hristos”, cu citirea din I Corinteni 11, 23."
+      ]
+     },
+     {
+      "titlu": "6. Cât de des ne împărtășim și cum ne pregătim",
+      "intro": "A șasea temă atinge locul unde practica de astăzi și rânduiala veche nu se mai potrivesc. Întrebarea nu este dacă împărtășirea deasă e îngăduită, ci cum se trece de la obligație la întâlnire, fără să se piardă nici frica, nici dorirea.",
+      "retine": "Cele două primejdii stau una lângă alta, iar cateheza trebuie să le numească pe amândouă: împărtășirea rară din nepăsare și împărtășirea deasă din obișnuință. Sfântul Apostol Pavel le taie pe amândouă cu același cuvânt: „Să se cerceteze însă omul pe sine și așa să mănânce din pâine și să bea din pahar” (I Corinteni 11, 28).",
+      "ob": [
+       "să arăți care este rânduiala veche a împărtășirii",
+       "să citezi avertismentul Sfântului Apostol Pavel și sensul lui",
+       "să enumeri cele ale pregătirii",
+       "să arăți legătura dintre Spovedanie și Împărtășanie"
+      ],
+      "puncte": [
+       "Rânduiala primară: creștinii din Ierusalim „stăruiau în învățătura Apostolilor și în împărtășire, în frângerea pâinii și în rugăciuni” (Fapte 2, 42), iar frângerea pâinii se făcea în fiecare duminică.",
+       "Rânduiala Liturghiei însăși presupune împărtășirea: chemarea „Cu frică de Dumnezeu, cu credință și cu dragoste apropiați-vă” este adresată adunării, nu numai slujitorilor.",
+       "Avertismentul: „Cel ce mănâncă și bea cu nevrednicie, osândă își mănâncă și bea, nesocotind trupul Domnului” (I Corinteni 11, 29).",
+       "Ce cere avertismentul: nu depărtarea, ci cercetarea de sine. Textul spune „să se cerceteze omul pe sine și așa să mănânce”, nu „să se cerceteze și să nu mănânce”.",
+       "Nevrednicia despre care vorbește Sfântul Apostol Pavel are în context un înțeles precis: dezbinările și nepăsarea față de cei săraci de la mesele comunității (I Corinteni 11, 18–22), adică nesocotirea trupului, care este și Trupul euharistic, și trupul Bisericii.",
+       "Nimeni nu este vrednic prin sine: rugăciunile dinainte de împărtășire spun „nu sunt vrednic”, iar apropierea se face nu pe temeiul vredniciei, ci al pocăinței și al dorinței de vindecare.",
+       "Pregătirea, cele patru rânduite de obicei: pocăința și Spovedania, postul, rugăciunea cu rânduiala dinainte de împărtășire, împăcarea cu cei cu care omul este certat.",
+       "Împăcarea nu este una dintre condiții, ci cea dintâi: „Dacă îți vei aduce darul tău la altar și acolo îți vei aduce aminte că fratele tău are ceva împotriva ta, lasă darul tău acolo… și mai întâi împacă-te cu fratele tău” (Matei 5, 23–24).",
+       "Participarea liturgică: pregătirea nu se face numai acasă. Cine vine la Liturghie de la Heruvic nu s-a pregătit, oricâte canoane ar fi citit.",
+       "Legătura dintre Spovedanie și Împărtășanie: Spovedania nu este o taxă pentru Împărtășanie, ci Taina care ridică piedica. Deasa împărtășire fără spovedanie și spovedania fără împărtășire sunt amândouă rupte.",
+       "Rânduiala concretă se stabilește cu duhovnicul: tocmai pentru că starea fiecăruia e alta, nu se dă la cateheză o regulă unică, ci se arată criteriul și se trimite la duhovnic.",
+       "Semnul că împărtășirea nu a rămas obișnuință: schimbarea vieții de după. Cine se împărtășește des și trăiește la fel a făcut din Taină un obicei.",
+       "Formularea care închide tema: Euharistia nu este răsplata celor buni, ci hrana celor care se luptă; dar hrana nu se ia cu mâna murdară, ci spălată."
+      ],
+      "termeni": [
+       [
+        "frângerea pâinii",
+        "Numele cel mai vechi al Euharistiei, din Fapte 2, 42."
+       ],
+       [
+        "cercetarea de sine",
+        "Cerința Sfântului Apostol Pavel dinaintea împărtășirii (I Corinteni 11, 28)."
+       ],
+       [
+        "nevrednicie",
+        "În contextul I Corinteni 11, nesocotirea trupului: dezbinarea și nepăsarea față de cei săraci."
+       ],
+       [
+        "canon",
+        "Rânduiala dată de duhovnic, între care și cea privitoare la împărtășire."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce cere Sfântul Apostol Pavel înainte de împărtășire?",
+        "Cercetarea de sine: „Să se cerceteze însă omul pe sine și așa să mănânce din pâine și să bea din pahar” (I Corinteni 11, 28). Cerința este de cercetare înainte de a mânca, nu de depărtare."
+       ],
+       [
+        "Ce înseamnă nevrednicia din I Corinteni 11?",
+        "În contextul textului, nesocotirea trupului: dezbinările din adunare și nepăsarea față de cei săraci la mesele comunității. Trupul nesocotit este și Trupul euharistic, și trupul Bisericii."
+       ],
+       [
+        "Care sunt cele ale pregătirii?",
+        "Pocăința și Spovedania, postul, rugăciunea cu rânduiala dinainte de împărtășire și împăcarea cu cei cu care omul este certat, aceasta din urmă fiind cea dintâi după cuvântul de la Matei 5, 23–24. La ele se adaugă participarea la Liturghie de la început."
+       ],
+       [
+        "Care este legătura dintre Spovedanie și Împărtășanie?",
+        "Spovedania nu este o taxă pentru Împărtășanie, ci Taina care ridică piedica. Deasa împărtășire fără spovedanie și spovedania care nu duce la împărtășire sunt amândouă rupte; rânduiala fiecăruia se așază cu duhovnicul."
+       ]
+      ],
+      "test": [
+       [
+        "„Să se cerceteze însă omul pe sine și așa să mănânce” se află la:",
+        [
+         "I Corinteni 11, 28",
+         "Fapte 2, 42",
+         "Matei 5, 23"
+        ],
+        0
+       ],
+       [
+        "Împăcarea cu fratele, după Matei 5, 23–24, vine:",
+        [
+         "după aducerea darului",
+         "înaintea aducerii darului",
+         "numai dacă fratele cere"
+        ],
+        1
+       ],
+       [
+        "Nevrednicia din I Corinteni 11 privește, în context:",
+        [
+         "lipsa postului",
+         "nesocotirea trupului: dezbinarea și nepăsarea față de săraci",
+         "necunoașterea rugăciunilor"
+        ],
+        1
+       ]
+      ],
+      "extra": [
+       "Tema cere trecerea de la obligație la întâlnire: cateheza arată criteriul și trimite la duhovnic, nu dă o regulă unică pentru toți."
+      ]
+     },
+     {
+      "titlu": "7. Spovedania: Taina întoarcerii și a vindecării",
+      "intro": "A șaptea temă începe cu cuvintele pe care omul le spune cel mai greu. Cateheza are de arătat că ele nu sunt o umilire, ci începutul vindecării, și că Taina nu este un tribunal, ci o doctorie.",
+      "retine": "Temeiul Tainei este cuvântul Mântuitorului către ucenici după Înviere: „Luați Duh Sfânt; cărora veți ierta păcatele, le vor fi iertate; și cărora le veți ține, vor fi ținute” (Ioan 20, 22–23). Puterea de a ierta nu este a preotului, ci a lui Dumnezeu, lucrată prin preot.",
+      "ob": [
+       "să arăți temeiurile scripturistice ale Spovedaniei",
+       "să deosebești pocăința de simpla părere de rău",
+       "să arăți cele trei lucruri cerute celui care se spovedește",
+       "să explici de ce Taina este numită vindecare"
+      ],
+      "puncte": [
+       "Temeiul: „Luați Duh Sfânt; cărora veți ierta păcatele, le vor fi iertate; și cărora le veți ține, vor fi ținute” (Ioan 20, 22–23).",
+       "Al doilea temei, dat mai înainte lui Petru și apoi tuturor: „Oricâte veți lega pe pământ vor fi legate și în cer, și oricâte veți dezlega pe pământ vor fi dezlegate și în cer” (Matei 18, 18).",
+       "Mărturisirea în Biserica primară: „Și veneau mulți dintre cei ce crezuseră, mărturisindu-se și spunând faptele lor” (Fapte 19, 18).",
+       "Îndemnul sobornicesc: „Mărturisiți-vă deci unul altuia păcatele și vă rugați unul pentru altul, ca să vă vindecați” (Iacov 5, 16). De observat cuvântul: ca să vă vindecați.",
+       "Pocăința, în grecește metanoia, înseamnă schimbarea minții, nu doar părerea de rău. Părerea de rău fără schimbare este tristețe, nu pocăință.",
+       "Deosebirea pe care o face Sfântul Apostol Pavel: „Întristarea cea după Dumnezeu aduce pocăință spre mântuire, fără părere de rău; iar întristarea lumii aduce moarte” (II Corinteni 7, 10). Iuda a avut întristarea lumii, Petru pe cea după Dumnezeu.",
+       "Cele trei cerute celui care se spovedește: căința pentru păcat, mărturisirea lui întreagă și hotărârea de a nu-l mai face.",
+       "A patra, care urmează: primirea canonului, nu ca pedeapsă, ci ca doctorie potrivită bolii.",
+       "Pilda care stă în spatele întregii Taine este a fiului risipitor (Luca 15, 11–32): întoarcerea începe cu „venindu-și în sine”, trece prin „voi merge la tatăl meu și-i voi spune”, și se sfârșește cu îmbrățișarea tatălui, care aleargă el întâi.",
+       "De aceea Taina se numește a întoarcerii: lucrarea omului este să se ridice și să pornească; restul face Tatăl.",
+       "De ce se numește vindecare: păcatul este înțeles ca boală a firii, nu numai ca vină juridică. De aici și cuvintele din rânduială, în care duhovnicul se numește doctor, iar scaunul mărturisirii se numește doctorie.",
+       "Rugăciunea de dinaintea mărturisirii spune limpede amândouă: „Iată, fiule, Hristos stă nevăzut, primind mărturisirea ta”, și „nu te sfii, nici te rușina, nici ascunde ceva de mine”.",
+       "Restaurarea comuniunii: păcatul nu rupe doar legătura cu Dumnezeu, ci și cu Biserica; de aceea dezlegarea se dă în Biserică și redă locul în adunare, nu numai pacea cugetului."
+      ],
+      "termeni": [
+       [
+        "metanoia",
+        "Pocăința, în grecește: schimbarea minții, nu doar părerea de rău."
+       ],
+       [
+        "dezlegare",
+        "Iertarea dată prin preot, pe temeiul puterii date Apostolilor la Ioan 20, 22–23."
+       ],
+       [
+        "canon",
+        "Doctoria duhovnicească rânduită de duhovnic, potrivită bolii, nu pedeapsă."
+       ],
+       [
+        "întristarea cea după Dumnezeu",
+        "Cea care aduce pocăință spre mântuire, deosebită de întristarea lumii, care aduce moarte."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care este temeiul scripturistic al Spovedaniei?",
+        "Cuvântul Mântuitorului către ucenici după Înviere: „Luați Duh Sfânt; cărora veți ierta păcatele, le vor fi iertate; și cărora le veți ține, vor fi ținute” (Ioan 20, 22–23), întărit de puterea de a lega și dezlega din Matei 18, 18."
+       ],
+       [
+        "Care este deosebirea dintre pocăință și părerea de rău?",
+        "Pocăința, metanoia, este schimbarea minții și a vieții. Părerea de rău fără schimbare este întristarea lumii, care aduce moarte, pe când întristarea cea după Dumnezeu aduce pocăință spre mântuire (II Corinteni 7, 10). Iuda a avut-o pe cea dintâi, Petru pe cea de-a doua."
+       ],
+       [
+        "Ce se cere celui care se spovedește?",
+        "Căința pentru păcat, mărturisirea lui întreagă și hotărârea de a nu-l mai face, la care se adaugă primirea canonului ca doctorie, nu ca pedeapsă."
+       ],
+       [
+        "De ce se numește Taina vindecare?",
+        "Pentru că păcatul este boală a firii, nu numai vină: de aceea rânduiala îl numește pe duhovnic doctor, iar Sfântul Apostol Iacov leagă mărturisirea de vindecare, „mărturisiți-vă unul altuia păcatele… ca să vă vindecați” (Iacov 5, 16)."
+       ]
+      ],
+      "test": [
+       [
+        "Puterea de a ierta păcatele a fost dată ucenicilor:",
+        [
+         "la Cina cea de Taină",
+         "după Înviere, Ioan 20, 22–23",
+         "la Cincizecime"
+        ],
+        1
+       ],
+       [
+        "Metanoia înseamnă:",
+        [
+         "părere de rău",
+         "schimbarea minții",
+         "mărturisire publică"
+        ],
+        1
+       ],
+       [
+        "Întristarea lumii aduce, după II Corinteni 7, 10:",
+        [
+         "pocăință spre mântuire",
+         "moarte",
+         "smerenie"
+        ],
+        1
+       ],
+       [
+        "Canonul dat de duhovnic este:",
+        [
+         "pedeapsă pentru păcat",
+         "doctorie potrivită bolii",
+         "condiție de intrare în biserică"
+        ],
+        1
+       ]
+      ],
+      "extra": [
+       "Pilda fiului risipitor (Luca 15, 11–32) este textul de temelie al temei: întoarcerea începe cu venirea în sine și se sfârșește cu tatăl care aleargă el întâi."
+      ]
+     },
+     {
+      "titlu": "8. De ce trebuie să-mi spun păcatele unui preot",
+      "intro": "A opta temă este, ca și a doua, o cateheză de obiecție. Întrebarea se aude de la credincioși, dar și din afară, și are mai multe straturi: rușinea, neîncrederea în om, ideea că Dumnezeu iartă și fără mijlocitor.",
+      "retine": "Preotul nu iartă în locul lui Dumnezeu, ci Dumnezeu iartă prin el. Puterea nu este a omului: „Hristos stă nevăzut, primind mărturisirea ta”, iar preotul este martor și doctor, nu stăpân al iertării.",
+      "ob": [
+       "să răspunzi obiecției că Dumnezeu poate ierta direct",
+       "să arăți rolul duhovnicului și al rușinii",
+       "să deosebești Spovedania de consiliere",
+       "să arăți ce înseamnă taina mărturisirii"
+      ],
+      "puncte": [
+       "Obiecția întâi: Dumnezeu poate ierta și fără preot. Răspunsul: desigur că poate, dar El a rânduit altfel, dând limpede această putere ucenicilor (Ioan 20, 22–23). Întrebarea nu este ce poate Dumnezeu, ci ce a rânduit.",
+       "Temeiul mai adânc: întruparea. Dumnezeu lucrează prin cele văzute, prin trup, prin apă, prin pâine, prin mâna omului. A cere iertare fără mijlocire văzută este a cere o altă rânduială decât cea a Întrupării.",
+       "Obiecția a doua: mi-e rușine. Răspunsul: rușinea însăși este parte din vindecare. Păcatul s-a făcut în ascuns și se desface la lumină, iar ceea ce rămâne nespus rămâne și nelucrat.",
+       "Cuvântul din rânduială, care taie rușinea: „nu te sfii, nici te rușina, nici ascunde ceva de mine, ci fără sfială spune toate câte ai făcut, ca să iei iertare”.",
+       "Obiecția a treia: preotul este și el om păcătos. Răspunsul: tocmai de aceea. Harul nu vine din vrednicia lui, iar un doctor bolnav poate totuși da doctoria care vindecă.",
+       "Rolul duhovnicului, trei lucruri deodată: martor al mărturisirii, rugător pentru cel ce se mărturisește și povățuitor care rânduiește doctoria.",
+       "Deosebirea de consiliere: consilierea lucrează cu mintea și cu deprinderile omului și urmărește echilibrul; Spovedania lucrează cu harul și urmărește iertarea și unirea cu Dumnezeu.",
+       "Ce au totuși în comun: ascultarea și păstrarea celor spuse. Dar consilierul nu dezleagă păcate, iar duhovnicul nu ține locul medicului acolo unde este nevoie de el.",
+       "Punctul de spus cu grijă: cele două nu se exclud. Un om care are nevoie și de tratament medical nu este scutit de el pentru că s-a spovedit, iar unul care merge la psiholog nu este scutit de Spovedanie.",
+       "Taina mărturisirii, în sens propriu: ceea ce se spune la scaunul mărturisirii nu se spune nimănui, în nicio împrejurare. Este legătura cea mai strictă a preoției.",
+       "Urmarea practică a acestei legături: tocmai ea face cu putință sinceritatea. Dacă ar exista o singură împrejurare în care mărturisirea s-ar putea spune, nimeni n-ar mai vorbi întreg.",
+       "Încheierea obișnuită a catehezei pe această temă: nu mergem la duhovnic ca să-i spunem lui, ci ca să nu rămânem singuri cu ceea ce nu putem duce singuri."
+      ],
+      "termeni": [
+       [
+        "duhovnic",
+        "Preotul care primește mărturisirea: martor, rugător și povățuitor."
+       ],
+       [
+        "taina mărturisirii",
+        "Legătura prin care cele spuse la Spovedanie nu se spun nimănui, în nicio împrejurare."
+       ],
+       [
+        "mijlocire văzută",
+        "Rânduiala prin care Dumnezeu lucrează prin cele văzute, temeiul fiind Întruparea."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Cum răspunzi obiecției că Dumnezeu poate ierta și fără preot?",
+        "Că poate, dar a rânduit altfel: a dat ucenicilor puterea de a ierta și a ține păcatele (Ioan 20, 22–23). Temeiul mai adânc este Întruparea: Dumnezeu lucrează prin cele văzute, prin apă, prin pâine, prin mâna omului."
+       ],
+       [
+        "Ce se răspunde celui căruia îi e rușine?",
+        "Că rușinea este parte din vindecare: păcatul s-a făcut în ascuns și se desface la lumină, iar ce rămâne nespus rămâne nelucrat. Rânduiala însăși spune: „nu te sfii, nici te rușina, nici ascunde ceva de mine”."
+       ],
+       [
+        "Care este deosebirea dintre Spovedanie și consiliere?",
+        "Consilierea lucrează cu mintea și cu deprinderile și urmărește echilibrul; Spovedania lucrează cu harul și urmărește iertarea și unirea cu Dumnezeu. Consilierul nu dezleagă păcate, iar duhovnicul nu ține locul medicului. Cele două nu se exclud."
+       ],
+       [
+        "Ce este taina mărturisirii?",
+        "Legătura prin care cele spuse la scaunul mărturisirii nu se spun nimănui, în nicio împrejurare; ea este cea care face cu putință sinceritatea celui care se mărturisește."
+       ]
+      ],
+      "test": [
+       [
+        "Temeiul cel mai adânc al mijlocirii preotului este:",
+        [
+         "autoritatea Bisericii",
+         "Întruparea",
+         "rânduiala canonică"
+        ],
+        1
+       ],
+       [
+        "Duhovnicul este, în Taină:",
+        [
+         "judecător",
+         "martor, rugător și povățuitor",
+         "sfătuitor fără rol harismatic"
+        ],
+        1
+       ],
+       [
+        "Taina mărturisirii poate fi încălcată:",
+        [
+         "în cazuri grave",
+         "niciodată",
+         "cu încuviințarea episcopului"
+        ],
+        1
+       ]
+      ],
+      "extra": [
+       "Tema cere problematizare: obiecțiile se rostesc întregi la începutul catehezei, nu se ocolesc."
+      ]
+     },
+     {
+      "titlu": "9. Cununia: nu mai sunt doi, ci un singur trup",
+      "intro": "A noua temă așază căsătoria acolo unde o pune Scriptura: nu la capitolul rânduieli sociale, ci la cel al Tainei. Sfântul Apostol Pavel o numește el însuși taină mare, raportând-o la Hristos și la Biserică.",
+      "retine": "„De aceea va lăsa omul pe tatăl său și pe mama sa și se va lipi de femeia sa și vor fi amândoi un trup. Taina aceasta mare este; iar eu zic în Hristos și în Biserică” (Efeseni 5, 31–32).",
+      "ob": [
+       "să arăți temeiurile scripturistice ale Cununiei",
+       "să explici asemănarea dintre căsătorie și legătura lui Hristos cu Biserica",
+       "să tâlcuiești gesturile rânduielii: cununile, paharul de obște, înconjurarea",
+       "să arăți ce înseamnă Biserica mică"
+      ],
+      "puncte": [
+       "Temeiul dintâi, de la începutul Scripturii: „Nu este bine să fie omul singur” (Facerea 2, 18) și „vor fi amândoi un trup” (Facerea 2, 24).",
+       "Întărirea de către Mântuitorul: „Deci ce a împreunat Dumnezeu omul să nu despartă” (Matei 19, 6), cu precizarea că de la început nu a fost așa, ci îngăduința despărțirii a venit pentru învârtoșarea inimii.",
+       "Binecuvântarea nunții din Cana: cea dintâi minune a Mântuitorului s-a făcut la o nuntă (Ioan 2, 1–11). Nu este amănunt: Biserica o citește ca pe cinstirea nunții.",
+       "Textul de temelie: Efeseni 5, 22–33, unde iubirea bărbatului față de femeie este așezată după măsura iubirii lui Hristos pentru Biserică, „Care S-a dat pe Sine pentru ea”.",
+       "Măsura este, așadar, jertfa, nu stăpânirea: cuvântul despre supunere stă în același text cu cuvântul despre jertfă și se citește numai împreună cu el.",
+       "„Taina aceasta mare este; iar eu zic în Hristos și în Biserică” (Efeseni 5, 32): de aici vine însuși numele de Taină dat Cununii.",
+       "Cununile: se pun pe capetele mirilor ca semn al biruinței asupra patimilor și ca semn împărătesc, al stăpânirii asupra vieții lor. Cuvântul grecesc pentru cunună este același cu cel pentru cununa mucenicilor.",
+       "Legătura cu mucenicia nu este metaforă: nunta este chemare la o jertfă de fiecare zi, iar cântarea „Sfinților Mucenici” se cântă tocmai la înconjurarea mesei.",
+       "Paharul de obște: mirii beau din același pahar, semn al vieții de acum înainte împărțite, cu bucuriile și cu necazurile ei.",
+       "De spus limpede la cateheză: paharul de obște nu este Împărtășanie. Confuzia este deasă și trebuie tăiată.",
+       "Înconjurarea mesei, numită și Dansul lui Isaia: primii pași ai drumului nou se fac în jurul Evangheliei, adică în jurul lui Hristos, Care rămâne centrul.",
+       "Biserica mică: expresia vine din cuvântul Sfântului Apostol Pavel despre „Biserica din casa lor” (Romani 16, 5; I Corinteni 16, 19). Casa are rugăciune, masă, iertare și primire a străinului.",
+       "Ce nu înseamnă Biserica mică: că familia săvârșește cele ce se săvârșesc în adunarea euharistică. Casa nu ține locul bisericii, ci se hrănește din ea.",
+       "Unitatea nu desființează persoanele: „un trup” nu înseamnă topirea unuia în celălalt, ci unirea a două libertăți care rămân întregi.",
+       "Nașterea de prunci este binecuvântare a nunții, iar rugăciunile o cer limpede; dar nunta nu se întemeiază numai pe ea, de vreme ce taina este asemănată cu legătura lui Hristos cu Biserica."
+      ],
+      "termeni": [
+       [
+        "Taina Cununii",
+        "Numită astfel pe temeiul Efeseni 5, 32, unde legătura bărbatului cu femeia este raportată la Hristos și Biserică."
+       ],
+       [
+        "cunună",
+        "Semn al biruinței și semn împărătesc; același cuvânt grecesc ca pentru cununa mucenicilor."
+       ],
+       [
+        "pahar de obște",
+        "Paharul din care beau amândoi mirii, semn al vieții împărțite; nu este Împărtășanie."
+       ],
+       [
+        "Dansul lui Isaia",
+        "Înconjurarea mesei, primii pași ai drumului nou, făcuți în jurul Evangheliei."
+       ],
+       [
+        "Biserica mică",
+        "Familia creștină, după expresia paulină „Biserica din casa lor”."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt temeiurile scripturistice ale Cununiei?",
+        "„Nu este bine să fie omul singur” și „vor fi amândoi un trup” (Facerea 2, 18 și 24); întărirea Mântuitorului, „ce a împreunat Dumnezeu omul să nu despartă” (Matei 19, 6); binecuvântarea nunții din Cana (Ioan 2, 1–11); și mai ales Efeseni 5, 22–33, unde se numește taină mare, raportată la Hristos și la Biserică."
+       ],
+       [
+        "Ce înseamnă cununile?",
+        "Semn al biruinței asupra patimilor și semn împărătesc, al stăpânirii asupra vieții proprii. Cuvântul grecesc este același cu cel pentru cununa mucenicilor, iar la înconjurarea mesei se cântă „Sfinților Mucenici”: nunta este chemare la jertfă de fiecare zi."
+       ],
+       [
+        "Este paharul de obște Împărtășanie?",
+        "Nu. Este semnul vieții de acum înainte împărțite, cu bucuriile și necazurile ei. Confuzia cu Împărtășania se întâlnește des și trebuie lămurită la cateheză."
+       ],
+       [
+        "Ce înseamnă că familia este Biserică mică?",
+        "Că în casă sunt rugăciune, masă, iertare și primirea străinului, după expresia paulină „Biserica din casa lor”. Nu înseamnă că familia ține locul adunării euharistice: casa nu înlocuiește biserica, ci se hrănește din ea."
+       ]
+      ],
+      "test": [
+       [
+        "„Taina aceasta mare este; iar eu zic în Hristos și în Biserică” se află la:",
+        [
+         "Efeseni 5, 32",
+         "Matei 19, 6",
+         "Facerea 2, 24"
+        ],
+        0
+       ],
+       [
+        "Cununile sunt semn:",
+        [
+         "al bogăției",
+         "al biruinței asupra patimilor și semn împărătesc",
+         "al legământului juridic"
+        ],
+        1
+       ],
+       [
+        "Paharul de obște este:",
+        [
+         "Împărtășanie",
+         "semnul vieții împărțite",
+         "aghiasmă"
+        ],
+        1
+       ],
+       [
+        "Măsura iubirii bărbatului, după Efeseni 5, este:",
+        [
+         "stăpânirea",
+         "jertfa lui Hristos pentru Biserică",
+         "buna înțelegere"
+        ],
+        1
+       ]
+      ],
+      "extra": [
+       "Cea dintâi minune a Mântuitorului s-a făcut la o nuntă: Biserica citește faptul ca pe cinstirea nunții."
+      ]
+     },
+     {
+      "titlu": "10. Iubirea este suficientă. Provocările familiei creștine de astăzi",
+      "intro": "A zecea temă coboară de la teologia nunții la viața ei. Titlul este o întrebare retorică la care cateheza are de răspuns cu grijă: nu desființând iubirea, ci arătând ce îi lipsește sentimentului singur.",
+      "retine": "Iubirea pe care o cere Scriptura nu este întâi un sentiment, ci o lucrare: „Dragostea îndelung rabdă; dragostea este binevoitoare… toate le suferă, toate le crede, toate le nădăjduiește, toate le rabdă” (I Corinteni 13, 4 și 7). Toate verbele sunt verbe de făcut, nu de simțit.",
+      "ob": [
+       "să arăți ce lipsește sentimentului singur",
+       "să vorbești despre pregătirea pentru căsătorie",
+       "să arăți cum se trec crizele și ce loc are iertarea",
+       "să arăți ce înseamnă creșterea copiilor în credință",
+       "să spui ce învață Biserica despre a doua și a treia căsătorie"
+      ],
+      "puncte": [
+       "Răspunsul la întrebarea titlului: iubirea este de ajuns, dacă este iubirea din I Corinteni 13; sentimentul singur nu este, fiindcă el se schimbă, iar legământul nu.",
+       "Harul Tainei: la Cununie se dă harul care face cu putință ceea ce firea singură nu duce. De aceea căsătoria creștină nu se sprijină pe tăria celor doi, ci pe Cel chemat în mijlocul lor.",
+       "Pregătirea pentru căsătorie: cateheza premergătoare, cunoașterea rânduielii, lămurirea așteptărilor, vorbirea despre bani, despre părinți, despre copii și despre felul în care se vor rezolva neînțelegerile.",
+       "Ce arată practica parohială: cuplurile care au vorbit despre acestea înainte au mai puține crize ascunse după.",
+       "Crizele nu sunt semn că Taina n-a lucrat: sunt locul unde se cere lucrarea ei. „În lume necazuri veți avea; dar îndrăzniți, Eu am biruit lumea” (Ioan 16, 33).",
+       "Iertarea: fără ea legătura se rupe, fiindcă doi oameni nu pot trăi împreună fără să se rănească. Măsura este cea dată de Mântuitorul lui Petru: nu de șapte ori, ci de șaptezeci de ori câte șapte (Matei 18, 22).",
+       "Iertarea nu înseamnă îngăduirea răului: acolo unde este violență sau primejdie, îndemnul la răbdare fără ocrotire este o greșeală pastorală, iar cateheza trebuie să spună aceasta limpede.",
+       "Copiii: nu se cresc în credință prin îndemnuri, ci prin viața părinților. Ce văd în casă rămâne; ce aud fără să vadă se pierde.",
+       "Rânduiala casei: rugăciunea de dimineață și de seară, masa cu rugăciune, mersul împreună la biserică, postul ținut pe măsura vârstei, cinstirea sărbătorilor în casă.",
+       "Viața duhovnicească a soților: duhovnic, spovedanie, împărtășire, rânduiala postului în căsnicie, așezată cu duhovnicul și cu înțelegerea amândurora, după cuvântul Sfântului Apostol Pavel despre înțelegerea de bunăvoie (I Corinteni 7, 5).",
+       "Deosebirea pe care cateheza trebuie să o facă: Biserica binecuvintează o singură căsătorie ca deplină, dar îngăduie, prin iconomie, a doua și a treia, cu o rânduială de pocăință, pentru neputința omenească.",
+       "A patra căsătorie nu se binecuvintează; iar rânduiala a doua nu are cununii cu cântarea de la cea dintâi, tocmai fiindcă poartă semnul îngăduinței, nu al deplinătății.",
+       "Încheierea temei: provocarea cea mai mare a familiei creștine de astăzi nu este nici sărăcia, nici distanța, ci părerea că legământul ține doar cât sentimentul; iar răspunsul nu este o pledoarie pentru răbdare oarbă, ci arătarea unei iubiri care se lucrează."
+      ],
+      "termeni": [
+       [
+        "iconomie",
+        "Pogorământul Bisericii, prin care îngăduie, pentru neputința omenească, ceea ce nu este deplinătatea rânduielii."
+       ],
+       [
+        "legământ",
+        "Făgăduința care leagă, deosebită de sentimentul care se schimbă."
+       ],
+       [
+        "cateheză premergătoare",
+        "Pregătirea mirilor înainte de Cununie: rânduiala, așteptările, viața de după."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Este iubirea suficientă?",
+        "Da, dacă este iubirea din I Corinteni 13, care îndelung rabdă, toate le suferă și toate le rabdă, adică o lucrare. Sentimentul singur nu este de ajuns, fiindcă el se schimbă, iar legământul nu; de aceea se dă la Cununie harul care face cu putință ceea ce firea singură nu duce."
+       ],
+       [
+        "Ce loc are iertarea în căsnicie?",
+        "Este condiția ei, fiindcă doi oameni nu pot trăi împreună fără să se rănească; măsura este cea dată lui Petru, de șaptezeci de ori câte șapte. Iertarea nu înseamnă însă îngăduirea răului: unde este violență sau primejdie, îndemnul la răbdare fără ocrotire este o greșeală pastorală."
+       ],
+       [
+        "Cum se cresc copiii în credință?",
+        "Prin viața părinților, nu prin îndemnuri: prin rugăciunea de dimineață și de seară, masa cu rugăciune, mersul împreună la biserică, postul pe măsura vârstei și cinstirea sărbătorilor în casă. Ce văd în casă rămâne."
+       ],
+       [
+        "Ce învață Biserica despre a doua căsătorie?",
+        "Că o singură căsătorie este deplinătatea rânduielii, dar că a doua și a treia se îngăduie prin iconomie, pentru neputința omenească, cu o rânduială care poartă semnul pocăinței. A patra nu se binecuvintează."
+       ]
+      ],
+      "test": [
+       [
+        "Iubirea din I Corinteni 13 este descrisă prin:",
+        [
+         "stări sufletești",
+         "verbe de lucrare: rabdă, suferă, crede, nădăjduiește",
+         "făgăduințe"
+        ],
+        1
+       ],
+       [
+        "Măsura iertării dată lui Petru este:",
+        [
+         "de șapte ori",
+         "de șaptezeci de ori câte șapte",
+         "o singură dată"
+        ],
+        1
+       ],
+       [
+        "A doua căsătorie este îngăduită:",
+        [
+         "ca deplinătate a rânduielii",
+         "prin iconomie, cu rânduială de pocăință",
+         "nu este îngăduită"
+        ],
+        1
+       ],
+       [
+        "Acolo unde este violență în familie, îndemnul potrivit este:",
+        [
+         "răbdarea fără alte măsuri",
+         "ocrotirea, nu răbdarea oarbă",
+         "despărțirea imediată, fără altă cale"
+        ],
+        1
+       ]
+      ],
+      "extra": [
+       "Tema cere vorbire despre crize, iertare, copii și viață duhovnicească: cateheza rămâne concretă, nu la nivelul îndemnului general."
+      ]
+     },
+     {
+      "titlu": "11. Preoția: chemarea și slujirea preotului",
+      "intro": "A unsprezecea temă este cea pe care studentul o pregătește despre sine însuși. Titlul ales de părintele profesor taie de la început ideea unei cariere alese: „Nu voi M-ați ales pe Mine, ci Eu v-am ales pe voi”.",
+      "retine": "„Nu voi M-ați ales pe Mine, ci Eu v-am ales pe voi și v-am rânduit să mergeți și roadă să aduceți, și roada voastră să rămână” (Ioan 15, 16). Preoția nu se ia, ci se primește: „nimeni nu-și ia singur cinstea aceasta, ci dacă este chemat de Dumnezeu, ca și Aaron” (Evrei 5, 4).",
+      "ob": [
+       "să arăți instituirea Tainei și temeiurile ei",
+       "să explici succesiunea apostolică",
+       "să enumeri cele trei trepte și ce poate fiecare",
+       "să deosebești preoția sacramentală de preoția universală"
+      ],
+      "puncte": [
+       "Temeiul chemării: „Nu voi M-ați ales pe Mine, ci Eu v-am ales pe voi” (Ioan 15, 16), și „nimeni nu-și ia singur cinstea aceasta, ci dacă este chemat de Dumnezeu, ca și Aaron” (Evrei 5, 4).",
+       "Trimiterea: „Precum M-a trimis pe Mine Tatăl, vă trimit și Eu pe voi” (Ioan 20, 21), cuvânt spus îndată înainte de darea puterii de a ierta păcatele.",
+       "Porunca euharistică: „Aceasta să faceți spre pomenirea Mea” (Luca 22, 19), dată la Cina cea de Taină.",
+       "Trimiterea universală: „Mergând, învățați toate neamurile, botezându-le…” (Matei 28, 19).",
+       "Semnul văzut al Tainei: punerea mâinilor, hirotonia. „Nu fi nepăsător față de harul care este întru tine, care ți s-a dat prin proorocie, cu punerea mâinilor mai-marilor preoților” (I Timotei 4, 14).",
+       "Succesiunea apostolică: șirul neîntrerupt al hirotoniilor, de la Apostoli până astăzi, prin episcopi. Ea nu este o genealogie, ci chezășia că harul și învățătura sunt aceleași.",
+       "Mărturia ei în Biserica veche: Sfântul Irineu de Lyon și Tertulian arată, împotriva gnosticilor, că învățătura Apostolilor s-a păstrat întreagă prin succesiunea neîntreruptă a episcopilor.",
+       "Alegerea celor șapte (Fapte 6, 1–6) arată rânduiala: comunitatea îi alege, Apostolii se roagă și pun mâinile peste ei. Chemarea este a lui Dumnezeu, mărturia este a Bisericii.",
+       "Cele trei trepte: diacon, preot, episcop.",
+       "Diaconul slujește împreună cu preotul și cu episcopul, dar nu săvârșește singur nicio Taină.",
+       "Preotul săvârșește Sfintele Taine în parohia încredințată lui, afară de Hirotonie și de sfințirea Sfântului Mir și a antimisului.",
+       "Episcopul are plinătatea preoției: hirotonește, sfințește biserici și antimise, conduce eparhia și, împreună cu ceilalți episcopi, păstrează unitatea credinței.",
+       "Preoția universală: „voi sunteți seminție aleasă, preoție împărătească, neam sfânt” (I Petru 2, 9), spus tuturor celor botezați.",
+       "Deosebirea, care se cere spusă limpede: preoția universală este chemarea tuturor de a aduce jertfa cea duhovnicească a vieții lor; preoția sacramentală este slujirea dată prin hirotonie, spre a săvârși Tainele. Una nu o desființează pe cealaltă, iar cea de-a doua nu este un grad mai înalt al celei dintâi, ci o altă slujire.",
+       "Preoția se dă o singură dată și nu se repetă, ca și Botezul."
+      ],
+      "termeni": [
+       [
+        "hirotonie",
+        "Punerea mâinilor, semnul văzut al Tainei Preoției."
+       ],
+       [
+        "succesiune apostolică",
+        "Șirul neîntrerupt al hirotoniilor de la Apostoli, chezășia aceluiași har și a aceleiași învățături."
+       ],
+       [
+        "antimis",
+        "Pânza sfințită de episcop, fără de care preotul nu poate săvârși Liturghia."
+       ],
+       [
+        "preoție universală",
+        "Chemarea tuturor celor botezați, după I Petru 2, 9, deosebită de preoția sacramentală."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Cum se primește Preoția?",
+        "Prin chemare, nu prin alegere proprie: „Nu voi M-ați ales pe Mine, ci Eu v-am ales pe voi” (Ioan 15, 16), și „nimeni nu-și ia singur cinstea aceasta, ci dacă este chemat de Dumnezeu, ca și Aaron” (Evrei 5, 4). Semnul văzut este punerea mâinilor."
+       ],
+       [
+        "Ce este succesiunea apostolică?",
+        "Șirul neîntrerupt al hirotoniilor, de la Apostoli până astăzi, prin episcopi. Nu este o genealogie, ci chezășia că harul și învățătura au rămas aceleași; Sfântul Irineu și Tertulian o aduc împotriva gnosticilor."
+       ],
+       [
+        "Care sunt cele trei trepte și ce poate fiecare?",
+        "Diaconul slujește împreună cu preotul și cu episcopul, fără a săvârși singur vreo Taină. Preotul săvârșește Tainele în parohia încredințată, afară de Hirotonie și de sfințirea Mirului și a antimisului. Episcopul are plinătatea preoției: hirotonește, sfințește biserici și antimise și conduce eparhia."
+       ],
+       [
+        "Care este deosebirea dintre preoția universală și cea sacramentală?",
+        "Preoția universală este chemarea tuturor celor botezați de a aduce jertfa duhovnicească a vieții lor (I Petru 2, 9); preoția sacramentală este slujirea dată prin hirotonie spre săvârșirea Tainelor. Nu este un grad mai înalt al celei dintâi, ci o altă slujire."
+       ]
+      ],
+      "test": [
+       [
+        "„Nimeni nu-și ia singur cinstea aceasta” se află la:",
+        [
+         "Evrei 5, 4",
+         "Ioan 15, 16",
+         "I Petru 2, 9"
+        ],
+        0
+       ],
+       [
+        "Semnul văzut al Tainei Preoției este:",
+        [
+         "ungerea cu mir",
+         "punerea mâinilor",
+         "îmbrăcarea veșmintelor"
+        ],
+        1
+       ],
+       [
+        "Sfințirea antimisului o face:",
+        [
+         "preotul",
+         "episcopul",
+         "protopopul"
+        ],
+        1
+       ],
+       [
+        "Preoția universală este:",
+        [
+         "treapta dintâi a preoției sacramentale",
+         "chemarea tuturor celor botezați, de alt fel decât cea sacramentală",
+         "o expresie fără temei scripturistic"
+        ],
+        1
+       ]
+      ],
+      "extra": [
+       "Alegerea celor șapte (Fapte 6, 1–6) arată rânduiala: comunitatea mărturisește, Apostolii se roagă și pun mâinile."
+      ]
+     },
+     {
+      "titlu": "12. Ce așteaptă Biserica de la un preot",
+      "intro": "A douăsprezecea temă nu mai este despre Taină, ci despre omul care a primit-o. Întrebarea este pusă din afară, așa cum o pun oamenii, și cere un răspuns care să nu fie nici apărare, nici lamentație.",
+      "retine": "Cele trei locuri ale preotului, pe care titlul temei le numește, nu sunt trei roluri între care alege, ci unul singur privit din trei părți: la altar este slujitor, în comunitate este păstor, în societate este martor.",
+      "ob": [
+       "să arăți identitatea pastorală a preotului",
+       "să deosebești autoritatea de slujire",
+       "să numești provocările de astăzi",
+       "să arăți ce fel de mărturie se cere"
+      ],
+      "puncte": [
+       "La altar: cel dintâi lucru așteptat este ca slujirea să fie făcută cu credință și cu rânduială, nu grăbit și nu teatral. Ce se vede la slujbă învață mai mult decât predica.",
+       "Pavel îi scrie lui Timotei ce se cere: „Fii pildă credincioșilor cu cuvântul, cu purtarea, cu dragostea, cu duhul, cu credința, cu curăția” (I Timotei 4, 12).",
+       "Cele cerute episcopului, și prin el preotului: „fără de prihană, bărbat al unei singure femei, veghetor, înțelept, cuviincios, iubitor de străini, destoinic să învețe pe alții, nebețiv, nedeprins să bată, neagonisitor de câștig urât, blând, pașnic, neiubitor de argint” (I Timotei 3, 2–3).",
+       "Și rânduiala casei lui: „bine chivernisind casa lui, având copii ascultători… căci dacă nu știe cineva să-și rânduiască propria lui casă, cum va purta grijă de Biserica lui Dumnezeu?” (I Timotei 3, 4–5).",
+       "În comunitate: așteptarea cea mai des rostită de oameni este să fie găsit când e căutat. Prezența la nevoie cântărește mai mult decât orice program.",
+       "Păstorul cunoaște oile: „Eu sunt păstorul cel bun și cunosc pe ale Mele și ale Mele Mă cunosc pe Mine” (Ioan 10, 14). Cunoașterea este condiția lucrării sociale a parohiei, nu doar a celei duhovnicești.",
+       "Deosebirea dintre autoritate și stăpânire: „Știți că ocârmuitorii neamurilor domnesc peste ele… nu tot așa va fi între voi, ci care între voi va vrea să fie mare să fie slujitorul vostru” (Matei 20, 25–26).",
+       "Autoritatea preotului nu vine din funcție, ci din har și din viață; cea din funcție se pierde repede, cea din viață ține.",
+       "În societate: martor, nu purtător de cuvânt al unei tabere. Cuvântul cerut este cel al credinței, nu cel al luptelor trecătoare.",
+       "Măsura mărturiei: „Așa să lumineze lumina voastră înaintea oamenilor, încât să vadă faptele voastre cele bune și să slăvească pe Tatăl vostru Cel din ceruri” (Matei 5, 16). Slava nu se întoarce la cel care mărturisește.",
+       "Provocările de astăzi, numite fără înflorituri: timpul împărțit între slujire, administrație și familie; așteptarea de disponibilitate permanentă; viața publică a preotului văzută de toți, inclusiv online; neîncrederea generală față de instituții, care îl atinge și pe el; singurătatea duhovnicească a preotului însuși, care are de mărturisit și el cuiva.",
+       "Ce se cere spus la cateheză fără ocol: preotul nu este un om fără păcat, ci un om care are duhovnic. Ceea ce i se cere nu este desăvârșirea, ci sinceritatea drumului.",
+       "Legătura cu tema socială: preotul cunoscându-și enoriașii mai bine decât oricine, el este cel care vede nevoia întâi; de aceea identitatea lui pastorală cuprinde și lucrarea filantropică a parohiei, nu ca adaos, ci ca parte a păstoririi."
+      ],
+      "termeni": [
+       [
+        "identitate pastorală",
+        "Felul de a fi al preotului, unul singur, privit la altar, în comunitate și în societate."
+       ],
+       [
+        "slujire",
+        "Măsura autorității în Biserică: „care va vrea să fie mare să fie slujitorul vostru”."
+       ],
+       [
+        "pildă",
+        "Ce se cere celui tânăr în slujire, după I Timotei 4, 12: cu cuvântul, cu purtarea, cu dragostea, cu credința, cu curăția."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce se cere preotului la altar?",
+        "Slujire cu credință și cu rânduială, nici grăbită, nici teatrală, fiindcă ce se vede la slujbă învață mai mult decât predica; și să fie pildă credincioșilor cu cuvântul, cu purtarea, cu dragostea, cu duhul, cu credința, cu curăția (I Timotei 4, 12)."
+       ],
+       [
+        "Care este deosebirea dintre autoritate și stăpânire?",
+        "Ocârmuitorii neamurilor domnesc peste ele, dar între ucenici cel ce vrea să fie mare să fie slujitor (Matei 20, 25–26). Autoritatea preotului nu vine din funcție, ci din har și din viață: cea din funcție se pierde repede."
+       ],
+       [
+        "Care sunt provocările de astăzi ale preotului?",
+        "Timpul împărțit între slujire, administrație și familie; așteptarea de disponibilitate permanentă; viața publică văzută de toți, inclusiv online; neîncrederea generală față de instituții; și singurătatea lui duhovnicească, fiindcă are și el de mărturisit cuiva."
+       ],
+       [
+        "Ce fel de mărturie se cere în societate?",
+        "Mărturia credinței, nu a taberelor: „să vadă faptele voastre cele bune și să slăvească pe Tatăl vostru Cel din ceruri” (Matei 5, 16), slava întorcându-se la Dumnezeu, nu la cel care mărturisește."
+       ]
+      ],
+      "test": [
+       [
+        "„Fii pildă credincioșilor cu cuvântul, cu purtarea…” se află la:",
+        [
+         "I Timotei 4, 12",
+         "I Timotei 3, 2",
+         "Ioan 10, 14"
+        ],
+        0
+       ],
+       [
+        "Autoritatea preotului vine, după temă, din:",
+        [
+         "funcția primită",
+         "har și viață",
+         "vechimea în slujire"
+        ],
+        1
+       ],
+       [
+        "„Care între voi va vrea să fie mare să fie slujitorul vostru” se află la:",
+        [
+         "Matei 20, 26",
+         "Matei 5, 16",
+         "Luca 22, 19"
+        ],
+        0
+       ]
+      ],
+      "extra": [
+       "Legătura cu lucrarea socială: preotul își cunoaște enoriașii mai bine decât oricine, deci el vede nevoia întâi; filantropia nu este adaos la păstorire, ci parte din ea."
+      ]
+     },
+     {
+      "titlu": "13. Maslul: este cineva bolnav între voi",
+      "intro": "A treisprezecea temă pornește de la singurul loc din Noul Testament unde o Taină este descrisă cu rânduiala ei cu tot. Sfântul Apostol Iacov spune cine se cheamă, ce se face și ce urmează.",
+      "retine": "„Este cineva bolnav între voi? Să cheme preoții Bisericii și să se roage pentru el, ungându-l cu untdelemn, în numele Domnului. Și rugăciunea credinței va mântui pe cel bolnav și Domnul îl va ridica, și de va fi făcut păcate se vor ierta lui” (Iacov 5, 14–15).",
+      "ob": [
+       "să citezi și să tâlcuiești Iacov 5, 14–15",
+       "să arăți cine săvârșește Taina și cu ce materie",
+       "să arăți cele două vindecări pe care le dă",
+       "să vorbești despre sensul suferinței"
+      ],
+      "puncte": [
+       "Textul de temelie, Iacov 5, 14–15, singurul loc din Noul Testament care descrie o Taină cu rânduiala ei.",
+       "Cine cheamă: bolnavul însuși, „să cheme preoții Bisericii”. Taina nu se face peste capul lui.",
+       "Cine săvârșește: preoții, la plural. De aici rânduiala cu șapte preoți, acolo unde se poate; se poate sluji și cu mai puțini, dar pluralul rămâne în textul apostolic.",
+       "Materia: untdelemnul, uns „în numele Domnului”.",
+       "Temeiul mai vechi, din lucrarea ucenicilor: „Și scoteau mulți demoni și ungeau cu untdelemn pe mulți bolnavi și-i vindecau” (Marcu 6, 13).",
+       "Ce lucrează Taina, după text, două lucruri deodată: „Domnul îl va ridica” și „de va fi făcut păcate se vor ierta lui”.",
+       "Legătura dintre ele: boala și păcatul nu se identifică, dar nici nu sunt despărțite. Taina atinge omul întreg, nu numai trupul.",
+       "Lămurirea care trebuie dată la cateheză: Mântuitorul însuși taie legătura mecanică dintre boală și păcat. La orbul din naștere: „Nici el n-a păcătuit, nici părinții lui, ci ca să se arate în el lucrările lui Dumnezeu” (Ioan 9, 3).",
+       "Deci nu se spune bolnavului că suferă fiindcă a păcătuit. Este cea mai des întâlnită greșeală pastorală la această temă.",
+       "Iertarea pe care o dă Maslul nu desființează Spovedania: textul vorbește de păcatele rămase, iar rânduiala Bisericii cere mărturisirea acolo unde omul o poate face.",
+       "Sensul suferinței, așa cum îl așază Scriptura: nu este bună în sine și nu se caută; dar poate fi primită și lucrată. „Întru răbdarea voastră veți dobândi sufletele voastre” (Luca 21, 19).",
+       "Sfântul Apostol Pavel despre propriul ghimpe: s-a rugat de trei ori să fie îndepărtat, iar răspunsul a fost „Îți este de ajuns harul Meu, căci puterea Mea se desăvârșește în slăbiciune” (II Corinteni 12, 9).",
+       "De reținut: lui Pavel nu i s-a luat ghimpele. Taina nu este garanția îndepărtării suferinței, ci a prezenței lui Dumnezeu în ea.",
+       "Maslul se poate repeta, spre deosebire de Botez, Mirungere și Preoție, fiindcă privește o stare care se întoarce.",
+       "Se face și celor sănătoși, în obștea bisericii, în Miercurea Mare și în alte rânduri, fiindcă neputința nu este numai trupească."
+      ],
+      "termeni": [
+       [
+        "Maslu",
+        "Taina ungerii cu untdelemn a celui bolnav, descrisă la Iacov 5, 14–15."
+       ],
+       [
+        "rugăciunea credinței",
+        "Expresia Sfântului Apostol Iacov pentru rugăciunea care mântuiește pe cel bolnav."
+       ],
+       [
+        "ghimpele în trup",
+        "Suferința Sfântului Apostol Pavel, nedepărtată, în care s-a desăvârșit puterea lui Dumnezeu."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care este temeiul scripturistic al Maslului?",
+        "Iacov 5, 14–15: „Este cineva bolnav între voi? Să cheme preoții Bisericii și să se roage pentru el, ungându-l cu untdelemn, în numele Domnului. Și rugăciunea credinței va mântui pe cel bolnav și Domnul îl va ridica, și de va fi făcut păcate se vor ierta lui.” Se adaugă și Marcu 6, 13, despre ucenicii care ungeau cu untdelemn pe bolnavi."
+       ],
+       [
+        "Ce lucrează Taina?",
+        "Două lucruri deodată, după textul apostolic: ridicarea celui bolnav și iertarea păcatelor. Taina atinge omul întreg, nu numai trupul."
+       ],
+       [
+        "Se spune bolnavului că suferă fiindcă a păcătuit?",
+        "Nu. Mântuitorul însuși taie legătura mecanică dintre boală și păcat: despre orbul din naștere spune că „nici el n-a păcătuit, nici părinții lui, ci ca să se arate în el lucrările lui Dumnezeu” (Ioan 9, 3). Este cea mai des întâlnită greșeală pastorală la această temă."
+       ],
+       [
+        "Se repetă Maslul?",
+        "Da, spre deosebire de Botez, Mirungere și Preoție, fiindcă privește o stare care se întoarce; se face și celor sănătoși, în obștea bisericii, fiindcă neputința nu este numai trupească."
+       ]
+      ],
+      "test": [
+       [
+        "Taina Maslului este descrisă în Noul Testament la:",
+        [
+         "Iacov 5, 14–15",
+         "Marcu 6, 13",
+         "II Corinteni 12, 9"
+        ],
+        0
+       ],
+       [
+        "Cine cheamă preoții, după textul apostolic:",
+        [
+         "familia",
+         "bolnavul însuși",
+         "preotul paroh"
+        ],
+        1
+       ],
+       [
+        "Despre orbul din naștere Mântuitorul spune:",
+        [
+         "că a păcătuit el",
+         "că au păcătuit părinții",
+         "că nici el, nici părinții n-au păcătuit"
+        ],
+        2
+       ],
+       [
+        "Maslul:",
+        [
+         "se face o singură dată",
+         "se poate repeta",
+         "se face numai celor aflați pe moarte"
+        ],
+        1
+       ]
+      ],
+      "extra": [
+       "Iacov 5, 14–15 este singurul loc din Noul Testament care descrie o Taină cu rânduiala ei: cine cheamă, cine săvârșește, cu ce și ce urmează."
+      ]
+     },
+     {
+      "titlu": "14. De ce nu se vindecă întotdeauna cel pentru care ne rugăm",
+      "intro": "Ultima temă a seminarului este cea mai grea, fiindcă se pune de obicei după o moarte. Cateheza are aici de ferit două lucruri: să nu promită ce nu poate și să nu lase impresia că rugăciunea n-a folosit la nimic.",
+      "retine": "Primejdia pe care titlul o numește este înțelegerea magică a Tainei: ca și cum ungerea ar sili pe Dumnezeu să vindece, iar nevindecarea ar fi dovada unei credințe prea mici. Taina nu este o tehnică, iar Dumnezeu nu este silit de rânduiala ei.",
+      "ob": [
+       "să arăți ce este înțelegerea magică a Tainei și de ce trebuie evitată",
+       "să deosebești vindecarea de mântuire",
+       "să arăți ce face rugăciunea Bisericii când boala rămâne",
+       "să știi ce se spune și ce nu se spune celui îndurerat"
+      ],
+      "puncte": [
+       "Înțelegerea magică: Taina ar lucra prin ea însăși, ca o formulă, iar rezultatul ar depinde de corectitudinea săvârșirii sau de cantitatea credinței. Amândouă sunt greșite.",
+       "De ce este greșită: ea face din Dumnezeu un mijloc și din om un tehnician. Taina este întâlnire, nu procedeu.",
+       "Urmarea ei cea mai dureroasă: cel care nu s-a vindecat ajunge să creadă că a fost vina lui, că n-a crezut destul. Aceasta adaugă la suferință o vinovăție nedreaptă.",
+       "Ce spune Scriptura despre rugăciunea neîmplinită după cerere: Sfântul Apostol Pavel s-a rugat de trei ori pentru ghimpele din trup, iar răspunsul a fost „Îți este de ajuns harul Meu, căci puterea Mea se desăvârșește în slăbiciune” (II Corinteni 12, 9). Rugăciunea a fost ascultată, dar răspunsul a fost altul decât cererea.",
+       "Rugăciunea Mântuitorului în Ghetsimani este măsura oricărei rugăciuni de cerere: „Părintele Meu, de este cu putință, treacă de la Mine paharul acesta! Însă nu precum voiesc Eu, ci precum voiești Tu” (Matei 26, 39). Cererea se rostește întreagă, și apoi se încredințează.",
+       "Deosebirea dintre vindecare și mântuire: vindecarea privește trupul și timpul acesta; mântuirea privește omul întreg și veșnicia. Toți cei vindecați de Mântuitorul au murit mai târziu; vindecarea a fost semn, nu scop.",
+       "Chiar Lazăr, înviat din morți, a murit din nou. Semnul arată spre Înviere, nu o înlocuiește.",
+       "Ce face atunci rugăciunea Bisericii când boala rămâne: dă putere de a răbda, schimbă felul în care omul își poartă boala, scoate singurătatea din suferință și pregătește trecerea.",
+       "Nu este puțin lucru: cel pentru care se roagă Biserica nu este singur, iar aceasta se vede.",
+       "Ce se spune celui îndurerat: că Dumnezeu nu a plecat, că rugăciunea nu a fost zadarnică, că nu el este de vină.",
+       "Ce nu se spune niciodată: că a murit fiindcă nu s-a crezut destul; că Dumnezeu avea nevoie de el acolo; că trebuie să se bucure. Îndemnul la bucurie înaintea vremii este o cruzime, chiar bine intenționată.",
+       "Ce se face: se stă. „Plângeți cu cei ce plâng” (Romani 12, 15) vine înaintea oricărui cuvânt de mângâiere, iar prietenii lui Iov au greșit nu stând șapte zile tăcuți lângă el, ci atunci când au început să vorbească.",
+       "Nădejdea creștină nu este optimism: „Să nu vă întristați ca ceilalți, care nu au nădejde” (I Tesaloniceni 4, 13). Textul nu spune să nu ne întristăm, ci să nu ne întristăm ca cei fără nădejde.",
+       "Încheierea temei: Taina nu promite că boala va trece, ci că omul nu este lăsat singur în ea; iar cea din urmă vindecare, cea pe care o așteptăm toți, este învierea morților."
+      ],
+      "termeni": [
+       [
+        "înțelegere magică",
+        "Socotirea Tainei drept procedeu care silește un rezultat; se cere evitată la această temă."
+       ],
+       [
+        "vindecare",
+        "Ridicarea trupului în timpul acesta; semn, nu scop."
+       ],
+       [
+        "mântuire",
+        "Ținta Tainei: omul întreg, în veșnicie."
+       ],
+       [
+        "nădejde",
+        "Temeiul întristării creștine: nu lipsa durerii, ci întristarea celor care au nădejde."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce este înțelegerea magică a Tainei și de ce trebuie evitată?",
+        "Socotința că Taina lucrează prin ea însăși, ca o formulă, iar rezultatul ar depinde de corectitudinea săvârșirii sau de cantitatea credinței. Trebuie evitată fiindcă face din Dumnezeu un mijloc, iar pe cel nevindecat îl încarcă nedrept cu vina de a nu fi crezut destul."
+       ],
+       [
+        "Ce arată rugăciunea Sfântului Apostol Pavel pentru ghimpele din trup?",
+        "Că rugăciunea poate fi ascultată, iar răspunsul să fie altul decât cererea: „Îți este de ajuns harul Meu, căci puterea Mea se desăvârșește în slăbiciune” (II Corinteni 12, 9). Ghimpele nu i-a fost luat."
+       ],
+       [
+        "Care este deosebirea dintre vindecare și mântuire?",
+        "Vindecarea privește trupul și timpul acesta, mântuirea privește omul întreg și veșnicia. Toți cei vindecați de Mântuitorul au murit mai târziu, iar Lazăr, înviat, a murit din nou: vindecarea este semn care arată spre Înviere, nu scopul ultim."
+       ],
+       [
+        "Ce se spune și ce nu se spune celui îndurerat?",
+        "Se spune că Dumnezeu nu a plecat, că rugăciunea nu a fost zadarnică și că nu el este de vină. Nu se spune niciodată că s-a întâmplat fiindcă nu s-a crezut destul, nici că trebuie să se bucure. Mai întâi se stă lângă el: „plângeți cu cei ce plâng” (Romani 12, 15)."
+       ],
+       [
+        "Ce face rugăciunea Bisericii când boala rămâne?",
+        "Dă putere de a răbda, schimbă felul în care omul își poartă boala, scoate singurătatea din suferință și pregătește trecerea. Cel pentru care se roagă Biserica nu este singur."
+       ]
+      ],
+      "test": [
+       [
+        "Răspunsul primit de Sfântul Apostol Pavel a fost:",
+        [
+         "ghimpele i-a fost luat",
+         "„Îți este de ajuns harul Meu”",
+         "nu a primit niciun răspuns"
+        ],
+        1
+       ],
+       [
+        "„Să nu vă întristați ca ceilalți, care nu au nădejde” cere:",
+        [
+         "să nu ne întristăm deloc",
+         "să nu ne întristăm ca cei fără nădejde",
+         "să ne bucurăm de moarte"
+        ],
+        1
+       ],
+       [
+        "Prietenii lui Iov au greșit:",
+        [
+         "stând tăcuți lângă el",
+         "când au început să vorbească",
+         "plecând prea devreme"
+        ],
+        1
+       ],
+       [
+        "Vindecarea trupească, în Evanghelii, este:",
+        [
+         "scopul ultim al Tainei",
+         "semn care arată spre Înviere",
+         "dovada credinței celui bolnav"
+        ],
+        1
+       ]
+      ],
+      "extra": [
+       "Rugăciunea din Ghetsimani este măsura oricărei cereri: cererea se rostește întreagă, apoi se încredințează, „însă nu precum voiesc Eu, ci precum voiești Tu”."
+      ]
+     }
     ]
    }
   },
