@@ -1,6 +1,6 @@
 /* Datele platformei. Se generează din build.js. */
 window.PLATFORMA = {
- "actualizat": "10 decembrie 2026",
+ "actualizat": "23 decembrie 2026",
  "dosar": "d:1z4zSXnffcJsEdHwKv6_7m9Q_eNHhzNCH",
  "general": true,
  "termene": [
@@ -45,6 +45,72 @@ window.PLATFORMA = {
    "materie": "muzica",
    "titlu": "Sfârșitul activității didactice",
    "detaliu": "Până acum se predă mapa la Muzică și se face verificarea orală."
+  },
+  {
+   "data": "2027-01-14",
+   "materie": "mof",
+   "titlu": "Colocviul la MOF",
+   "detaliu": "Joi, 14 ianuarie, 17:00–20:00, și vineri, 15 ianuarie, 9:00–12:00. Îl dau numai cei care au susținut proiectul și au completat cele trei evaluări pe parcurs."
+  },
+  {
+   "data": "2027-01-15",
+   "materie": "pedagogie",
+   "titlu": "Examen: Instruire asistată de calculator",
+   "detaliu": "În calendarul oficial al sesiunii figurează pe 3 februarie, odată cu Spiritualitatea, dar anul îl dă pe 15 ianuarie."
+  },
+  {
+   "data": "2027-01-20",
+   "materie": "dogmatica",
+   "titlu": "Examen: Teologie Dogmatică",
+   "detaliu": "Miercuri, în prima săptămână de sesiune."
+  },
+  {
+   "data": "2027-01-22",
+   "materie": "apologetica",
+   "titlu": "Examen: Apologetică",
+   "detaliu": "Vineri, în prima săptămână de sesiune."
+  },
+  {
+   "data": "2027-01-26",
+   "materie": "liturgica",
+   "titlu": "Examen: Liturgică",
+   "detaliu": "Marți, în a doua săptămână de sesiune."
+  },
+  {
+   "data": "2027-01-27",
+   "materie": "canonic",
+   "titlu": "Examen: Drept canonic",
+   "detaliu": "Miercuri, în a doua săptămână de sesiune."
+  },
+  {
+   "data": "2027-01-28",
+   "materie": "muzica",
+   "titlu": "Examen: Muzică bisericească",
+   "detaliu": "Joi, în a doua săptămână de sesiune."
+  },
+  {
+   "data": "2027-01-29",
+   "materie": "catehetica",
+   "titlu": "Examen: Catehetică și Omiletică",
+   "detaliu": "Vineri, în a doua săptămână de sesiune."
+  },
+  {
+   "data": "2027-02-01",
+   "materie": "ir",
+   "titlu": "Examen: Istoria și filosofia religiilor",
+   "detaliu": "Luni, în a treia săptămână de sesiune."
+  },
+  {
+   "data": "2027-02-03",
+   "materie": "spiritualitate",
+   "titlu": "Examen: Spiritualitate ortodoxă",
+   "detaliu": "Miercuri, în a treia săptămână de sesiune."
+  },
+  {
+   "data": "2027-02-05",
+   "materie": "morala",
+   "titlu": "Examen: Teologie Morală",
+   "detaliu": "Vineri, în a treia săptămână de sesiune. Ultimul examen al sesiunii."
   }
  ],
  "materii": [
@@ -4525,6 +4591,9 @@ window.PLATFORMA = {
     }
    ],
    "seminar": [
+    "Programările pe grupe sunt făcute din 28 septembrie 2026 de Asist. drd. Dragoș-Constantin Ivan, de la 12 octombrie până la 11 ianuarie. Ultimele două întâlniri sunt pe 4 și pe 11 ianuarie; s-a anunțat că întâlnirea din 4 ianuarie s-ar putea să nu mai aibă loc, iar cei programați atunci pot susține mai devreme sau pe 11 ianuarie.",
+    "La prezentare se merge numai pe ideile principale, din pricina timpului limitat pentru discuții.",
+    "Titlurile date în tabelele celor patru grupe: raportul dintre Scriptură și Tradiție; Sfânta Tradiție ca cale de transmitere a Revelației; Scriptura ca cale de transmitere a revelației; revelația naturală; cunoașterea lui Dumnezeu prin revelația naturală; cunoașterea catafatică; cunoașterea lui Dumnezeu și limitele rațiunii; incomprehensibilitatea ființei dumnezeiești; rolul rugăciunii în cunoașterea lui Dumnezeu; credința și rațiunea în cunoașterea adevărurilor dumnezeiești; frumusețea și ordinea creației; providența dumnezeiască; bunătatea și iubirea de oameni a lui Dumnezeu; iubirea lui Dumnezeu și libertatea omului în iconomia mântuirii; unitatea ființei dumnezeiești și distincția Persoanelor; dumnezeirea Fiului și consubstanțialitatea Sa cu Tatăl; dumnezeirea și lucrarea Sfântului Duh; elemente de antropologie la Sfântul Maxim Mărturisitorul.",
     "Temele au forma „[o temă dogmatică] după învățătura Sfântului Ioan Gură de Aur”. Exemplu: „Sfânta Scriptură, cale de transmitere a revelației dumnezeiești după învățătura Sfântului Ioan Gură de Aur”.",
     "Punctajul lucrării: delimitarea temei 0,2; precizie teologică 0,5; surse patristice și biblice 0,3; structură și redactare 0,3; originalitate 0,2; prezentarea la seminar 0,5.",
     "Metoda din ghid: se pleacă de la o singură operă a autorului, se scot fragmentele pe fișe (carte, pagină, context biblic, citat exact), apoi se formulează ideea dogmatică.",
@@ -4532,8 +4601,8 @@ window.PLATFORMA = {
     "Bibliografia recomandată: Sfânta Scriptură în ediția sinodală, o dogmatică ortodoxă, un studiu de specialitate despre autor, eventual încă o scriere a lui."
    ],
    "curs": [
-    "Cursul Prof. Cristescu, varianta parțială corectată pe 7 noiembrie 2026, are cam 17 pagini. Materia lui este scrisă mai jos, pe capitole.",
-    "Ce s-a predat după 7 noiembrie nu este încă în bibliotecă."
+    "Varianta din 18 decembrie 2026 are 22 de pagini și cuprinde tot ce s-a predat în semestru. Materia ei este scrisă mai jos, pe capitole.",
+    "Față de varianta din 7 noiembrie, cea nouă adaugă patru mari capitole: Sfânta Tradiție cu cele două aspecte ale ei, revelația naturală și supranaturală, cunoașterea lui Dumnezeu, și ființa și lucrările necreate."
    ],
    "citit": [
     {
@@ -4562,8 +4631,7 @@ window.PLATFORMA = {
     }
    ],
    "lipseste": [
-    "Cursul de după 7 noiembrie",
-    "Forma și data examenului"
+    "Forma examenului"
    ],
    "resurse": [
     {
@@ -4603,7 +4671,7 @@ window.PLATFORMA = {
     }
    ],
    "materie": {
-    "sursa": "Rezumat pe capitole al cursului Prof. dr. Vasile Cristescu, varianta parțială din 7 noiembrie 2026. Nu înlocuiește cursul: pentru examen se învață din textul profesorului.",
+    "sursa": "Rezumat pe capitole al cursului Prof. dr. Vasile Cristescu. Modulele 1–9 sunt scrise din varianta parțială din 7 noiembrie 2026, iar modulele 10–15 din varianta din 18 decembrie 2026, care adaugă Sfânta Tradiție, revelația naturală și supranaturală, cuvântul lui Dumnezeu în cele două Testamente, cunoașterea lui Dumnezeu și învățătura despre ființă și energiile necreate. Nu înlocuiește cursul: pentru examen se învață din textul profesorului.",
     "capitole": [
      {
       "titlu": "1. Obiectul Teologiei dogmatice. Dogma",
@@ -5391,6 +5459,732 @@ window.PLATFORMA = {
       "extra": [
        "Revelația este posibilă din amândouă părțile: Dumnezeu Se descoperă din iubire, iar omul este creat ca să o primească.",
        "Biserica se mișcă înlăuntrul Scripturii și al Tradiției; împletirea lor ține de lucrarea Duhului Sfânt, Care a inspirat scrierea revelației."
+      ]
+     },
+     {
+      "titlu": "10. Sfânta Tradiție",
+      "intro": "Cea de a doua cale de transmitere a revelației. Cursul o definește ca dialog al Bisericii cu Hristos și ca viață a Duhului Sfânt în Biserică, nu ca simplă predare de informații dintr-o generație în alta.",
+      "retine": "Sfânta Tradiție este dialogul Bisericii cu Hristos. Apostolii au predat și Biserica a primit, prin succesorii lor, nu numai o învățătură, ci și lucrarea Sfântului Duh; de aceea Tradiția este viața Duhului Sfânt în Biserică, iar prin ea Sfânta Scriptură devine mereu vie și actuală.",
+      "ob": [
+       "să dai cele două înțelesuri ale Tradiției",
+       "să arăți raportul ei cu Scriptura și de ce nu există subordonare",
+       "să arăți lucrarea critică a Tradiției",
+       "să numești temeiurile scripturistice",
+       "să arăți de când începe Tradiția"
+      ],
+      "puncte": [
+       "Prin cuvântul „tradiție” se înțelege acțiunea de transmitere, de predare din gură în gură a unei învățături, și în același timp obiectul acestei acțiuni, care poate fi concretizat în obiceiuri și în tradiții morale.",
+       "Noțiunea de Tradiție dumnezeiască are o sferă mai extinsă, cuprinzând în ea însăși Sfânta Scriptură, care a circulat la început pe cale orală.",
+       "Sfânta Tradiție este dialogul Bisericii cu Hristos. În acest dialog, conținutul Scripturii, primit prin credință de la Sfinții Apostoli, trebuie păzit și înțeles în formele lui nealterate.",
+       "Scriptura trebuie cunoscută și trăită într-o mare adâncime, deoarece Hristos, Care este Revelația desăvârșită, este necuprins, constituie persoana de referință a Scripturii și vrea să fie cunoscut tot mai mult. Aceasta o poate face Tradiția, care păstrează caracterul autentic al Scripturii, menținând explicarea ei adevărată în dimensiunea apostolică.",
+       "Temeiurile scripturistice: pentru înțelegerea epistolelor sale, Sfântul Apostol Pavel trimite la predicile lui orale rămase în comunități — I Corinteni 11, 2 („țineți predaniile cum vi le-am dat”), II Tesaloniceni 2, 15 („fie prin cuvânt, fie prin epistola noastră”), Romani 6, 17. Biserica stăruia de la început în învățătura Apostolilor, Fapte 2, 42.",
+       "Cele două înțelesuri ale Tradiției: 1) totalitatea modalităților de trăire a lui Hristos din viața creștină în forma Bisericii; 2) transmiterea acestor modalități din generație în generație.",
+       "Apostolii au predat și Biserica a primit, prin succesorii lor, episcopii și preoții, nu numai o învățătură, ci și lucrarea Sfântului Duh. Tradiția este astfel viața Duhului Sfânt în Biserică.",
+       "Numai prin ea Scriptura devine mereu vie și actuală; în acest sens ea completează Scriptura. Fără Tradiție nu se poate pătrunde în întregime conținutul Scripturii.",
+       "Toate cântările bisericești sunt pline de texte din Scriptură, iar actele liturgice și sacramentale simbolizează și arată în mod eficient momente din Scriptură și din Revelație. Imnele și actele liturgice dau Scripturii o tâlcuire dogmatică și spirituală adâncă.",
+       "Sfântul Vasile cel Mare a accentuat că fără explicarea liturgică din Sfânta Tradiție și fără aplicarea ei în Taine și în Liturghie, Sfânta Scriptură se usucă și se desfigurează (Despre Duhul Sfânt, cap. 25).",
+       "Accentul nu se pune numai pe acțiunea de transmitere, ci pe acțiunea spirituală a Tradiției. De aceea transmiterea nu privește numai ierarhia, ci are în vedere clerul și poporul: Enciclica patriarhilor ortodocși de la 1848 arată că la noi Biserica și poporul păzesc Tradiția.",
+       "Cât timp ține Tradiția: termenul de la care începe poate fi fixat înainte de era creștină, dacă este cuprinsă în ea și Scriptura, urcând până la tradiția premozaică; în sens strict, termenul de plecare se fixează în momentul nașterii tradiției creștine.",
+       "Necesitatea Tradiției e legată de faptul că ea a fost transmisă pe cale orală, apoi fixată în cele două Testamente. Biserica primește o parte dintre aceste scrieri în virtutea infailibilității ei și își exercită dreptul de discernământ prin prezența și lucrarea Duhului Sfânt.",
+       "Lucrarea critică a Tradiției: ea are și un aspect eliminator, înlăturând „basmele cele lumești” (I Timotei 4, 7), primite de unii care, în cucernicia lor, se întemeiau pe un tradiționalism greșit înțeles.",
+       "Origen arată necesitatea discernământului: multe scrieri tainice au fost alcătuite de necredincioși, de aceea nu trebuie primite toate apocrifele care circulă sub numele sfinților; pe de altă parte, nu trebuie înlăturat fără discernământ tot ce ar putea fi folositor pentru lămurirea Scripturilor (Comentariu la Evanghelia după Matei, 24).",
+       "Deosebirea dintre cele două căi: Scriptura redă cuvântul lui Dumnezeu transmis prin cuvintele oamenilor, iar Tradiția ne transmite adevărul prin intermediul a zeci de generații până astăzi.",
+       "Raportul dintre ele: unii teologi moderni, Țancov și Balanos, au avut tendința de a subordona Tradiția Scripturii, cu argumentul că dogma se poate stabili pe temeiul Scripturii, dar nu există dogme stabilite numai pe temeiul Tradiției. Greșeala constă în introducerea unui raport de subordonare; în realitate, ele sunt de importanță egală.",
+       "Tradiția n-a avut numai un caracter mecanic de transmitere, ci unul pnevmatologic. Vladimir Lossky: „Tradiția are un caracter pnevmatologic; ea este viața Bisericii în Duhul Sfânt”, iar această viață constituie făgașul de păstrare și exprimare a Tradiției, după cum râul sapă și determină albia sa (Teologia mistică)."
+      ],
+      "extra": [
+       "Sursa: cursul Prof. dr. Vasile Cristescu, varianta parțială din 18 decembrie 2026, capitolul „Sfânta Tradiție”.",
+       "Cele două înțelesuri ale Tradiției sunt de reținut exact în ordinea din curs, fiindcă din ele se desprinde toată definiția: întâi totalitatea modalităților de trăire a lui Hristos în forma Bisericii, abia apoi transmiterea lor. Cine inversează ordinea reduce Tradiția la o curea de transmisie, adică exact la ce neagă cursul prin termenul „pnevmatologic”.",
+       "Argumentul împotriva subordonării e cel mai probabil subiect de examen din acest capitol: nu se spune că Tradiția e mai presus de Scriptură, nici invers, ci că raportul de subordonare însuși e greșit pus. Numele celor doi teologi, Țancov și Balanos, merită reținute, fiindcă sunt singurele nume de adversari din capitol.",
+       "Aspectul critic al Tradiției e partea pe care o uită cei mai mulți: Tradiția nu numai păstrează, ci și elimină. Citatul-cheie e I Timotei 4, 7, „basmele cele lumești”, iar temeiul patristic e Origen, cu echilibrul lui între a nu primi orice apocrif și a nu arunca ce poate lămuri Scriptura."
+      ],
+      "termeni": [
+       [
+        "Tradiție dumnezeiască",
+        "Sferă mai largă decât Scriptura, pe care o cuprinde în ea însăși."
+       ],
+       [
+        "caracter pnevmatologic",
+        "Tradiția ca viață a Duhului Sfânt în Biserică, nu simplă transmitere."
+       ],
+       [
+        "aspect eliminator",
+        "Lucrarea critică prin care Tradiția înlătură „basmele cele lumești”."
+       ],
+       [
+        "tradiționalism greșit înțeles",
+        "Primirea fără discernământ a oricărei scrieri purtând nume de sfânt."
+       ],
+       [
+        "Enciclica din 1848",
+        "Arată că Biserica și poporul, nu numai ierarhia, păzesc Tradiția."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce este Sfânta Tradiție și care sunt cele două înțelesuri ale ei?",
+        "Prin „tradiție” se înțelege acțiunea de transmitere, de predare din gură în gură a unei învățături, și totodată obiectul acestei acțiuni. Noțiunea de Tradiție dumnezeiască are însă o sferă mai extinsă, cuprinzând în ea însăși Sfânta Scriptură, care a circulat la început pe cale orală. Cursul o definește ca dialog al Bisericii cu Hristos, în care conținutul Scripturii, primit prin credință de la Apostoli, trebuie păzit și înțeles în formele lui nealterate. Cele două înțelesuri sunt: întâi, totalitatea modalităților de trăire a lui Hristos din viața creștină în forma Bisericii; al doilea, transmiterea acestor modalități din generație în generație. Trebuie specificat că Apostolii au predat și Biserica a primit, prin succesorii lor, episcopii și preoții, nu numai o învățătură, ci și lucrarea Sfântului Duh; de aceea Tradiția este viața Duhului Sfânt în Biserică, iar caracterul ei nu este mecanic, ci pnevmatologic, după cuvântul lui Vladimir Lossky."
+       ],
+       [
+        "Care este raportul dintre Scriptură și Tradiție?",
+        "Scriptura redă cuvântul lui Dumnezeu transmis prin cuvintele oamenilor, iar Tradiția transmite adevărul prin intermediul a zeci de generații până astăzi. Tradiția păstrează caracterul autentic al Scripturii, menținând explicarea ei adevărată în dimensiunea apostolică, iar numai prin ea Scriptura devine mereu vie și actuală; în acest sens ea completează Scriptura, fiindcă fără Tradiție nu se poate pătrunde în întregime conținutul ei. Sfântul Vasile cel Mare accentuează că fără explicarea liturgică din Tradiție și fără aplicarea ei în Taine și în Liturghie, Scriptura se usucă și se desfigurează. Unii teologi moderni, Țancov și Balanos, au avut tendința de a subordona Tradiția Scripturii, cu argumentul că dogma se poate stabili pe temeiul Scripturii, dar nu există dogme stabilite numai pe temeiul Tradiției; greșeala acestui punct de vedere stă în introducerea unui raport de subordonare a uneia față de cealaltă, de vreme ce în realitate ele sunt de importanță egală."
+       ],
+       [
+        "Ce este lucrarea critică a Tradiției?",
+        "Nu numai Scriptura, ci și tradițiile orale primite de la Apostoli sunt păstrate în Sfânta Tradiție, care le descoperă înțelesul și însemnătatea adevărate și necesare pentru Biserică. În acest caz Tradiția acționează în chip critic, arătându-și aspectul eliminator și înlăturând „basmele cele lumești”, după cuvântul de la I Timotei 4, 7, primite de unii care, în cucernicia lor, se întemeiau pe un tradiționalism greșit înțeles. Biserica a dat importanță faptului că o carte poate trece sau nu în canonul Scripturii, exercitându-și dreptul de discernământ prin prezența și lucrarea Duhului Sfânt. Origen arată necesitatea și răspunderea de a înțelege adevărata tradiție: multe dintre scrierile tainice au fost alcătuite de necredincioși, de aceea nu trebuie primite toate apocrifele care circulă din mână în mână sub numele sfinților, dar, pe de altă parte, nu trebuie înlăturat fără discernământ tot ceea ce ar putea fi folositor pentru lămurirea Scripturilor."
+       ]
+      ],
+      "test": [
+       [
+        "Tradiția dumnezeiască, față de Scriptură:",
+        [
+         "este mai restrânsă",
+         "are o sferă mai extinsă, cuprinzând Scriptura în ea însăși",
+         "este egală ca întindere"
+        ],
+        1
+       ],
+       [
+        "Caracterul Tradiției este, după Lossky:",
+        [
+         "mecanic, de transmitere",
+         "pnevmatologic, viața Bisericii în Duhul Sfânt",
+         "juridic"
+        ],
+        1
+       ],
+       [
+        "Țancov și Balanos au greșit pentru că:",
+        [
+         "au negat Tradiția",
+         "au introdus un raport de subordonare între Tradiție și Scriptură",
+         "au respins Scriptura"
+        ],
+        1
+       ],
+       [
+        "Aspectul eliminator al Tradiției se întemeiază pe:",
+        [
+         "Fapte 2, 42",
+         "I Timotei 4, 7, „basmele cele lumești”",
+         "Romani 6, 17"
+        ],
+        1
+       ],
+       [
+        "Enciclica patriarhilor ortodocși de la 1848 arată că Tradiția e păzită de:",
+        [
+         "numai de ierarhie",
+         "Biserică și popor",
+         "numai de monahi"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "11. Aspectul statornic și aspectul dinamic al Tradiției",
+      "intro": "În Tradiție se deosebesc două aspecte: unul statornic, în care Biserica recunoaște fondul tradiției apostolice, și altul dinamic, în care ea prelucrează și dezvoltă acest fond după trebuințele ei. Capitolul dă cele opt izvoare ale aspectului statornic.",
+      "retine": "Progresul înregistrat de aspectul dinamic al Tradiției este unul subiectiv, de înțelegere a adevărului dumnezeiesc. Obiectiv, totul s-a încheiat în Hristos. Progresul din aspectul subiectiv constă într-o pătrundere mai adâncă în conținutul Revelației.",
+      "ob": [
+       "să numești cele opt izvoare ale aspectului statornic",
+       "să arăți ce este aspectul dinamic și ce nu este",
+       "să dai pildele de învățături lămurite prin aspectul dinamic",
+       "să explici în ce constă progresul"
+      ],
+      "puncte": [
+       "În Sfânta Tradiție se pot deosebi două aspecte: unul statornic, în care Biserica recunoaște fondul tradiției apostolice luate de la ea, și altul dinamic, în care prelucrează și dezvoltă, potrivit trebuințelor ei, aspectul statornic.",
+       "Cele opt izvoare ale aspectului statornic: 1) simbolurile de credință, cel apostolic, cel niceo-constantinopolitan și cel atanasian; 2) cele 85 de canoane apostolice, care cuprind rânduieli ale Sfinților Apostoli; 3) definițiile dogmatice ale celor 7 Sinoade Ecumenice și ale celor 9 sinoade particulare confirmate de Sinodul VI Trulan; 4) cărțile de slujbă dumnezeiască, ce cuprind învățături de interes dogmatic; 5) mărturisirile de credință ale martirilor; 6) scrierile Sfinților Părinți; 7) mărturii istorice și arheologice; 8) definițiile dogmatice împotriva ereziilor.",
+       "Aceste izvoare sunt neschimbate în elementul lor dumnezeiesc, dar Biserica le adaptează la timpul prin care trece, în virtutea puterii ei de iconomie. Datorită acesteia, Biserica a arătat uneori înțelegere față de cei ce s-au rupt de ea și vor să se întoarcă.",
+       "Tradiția statornică n-a rămas statică, ci s-a arătat ca formă vie, ca expresie a Duhului în Biserică. Biserica a folosit Tradiția apostolică nu numai ca normă de credință și de viață religioasă, ci și ca mijloc de interpretare a Scripturii.",
+       "Procesul dinamic de înțelegere a Scripturii nu s-a oprit la moartea ultimului apostol, nici la sfârșitul epocii patristice, ci a devenit, împreună cu Scriptura, creator de tradiție nouă cu caracter bisericesc.",
+       "Această Tradiție nouă, care are rădăcini în Tradiția apostolică, se numește Tradiție cu caracter dinamic și constituie o aprofundare a Tradiției permanente, accentuând unele părți ale ei și comentând-o potrivit epocilor prin care a trecut.",
+       "Mărturisirile de credință sunt în acest sens exemple și călăuze pentru dreapta credință. Tot datorită aspectului dinamic s-au dezvoltat slujbele religioase.",
+       "În cărțile de cult s-au lămurit multe învățături dogmatice: preacinstirea Maicii Domnului, cinstirea sfintelor icoane, harul necreat, cinstirea sfintelor moaște, viața de după moarte.",
+       "Progresul înregistrat de aspectul dinamic este unul subiectiv, de înțelegere a adevărului dumnezeiesc. Obiectiv, totul s-a încheiat în Hristos. Progresul din aspectul subiectiv constă într-o pătrundere mai adâncă în conținutul Revelației.",
+       "Fericitul Augustin a spus despre tradiția dinamică: „Ieri înțelegeai puțin, astăzi înțelegi mai mult, mâine cu mult mai mult. Crește în tine lumina lui Dumnezeu Cel de-a pururea desăvârșit” (Cuvântarea 117, 17, la Evanghelia după Ioan).",
+       "Pilde ale lucrării aspectului dinamic: Biserica a stabilit numărul celor șapte Sfinte Taine după perioada patristică, iar sinoadele isihaste din secolul al XIV-lea au scos în evidență caracterul necreat al harului.",
+       "Din punct de vedere ortodox, orice adevăr de credință trebuie întemeiat pe Sfânta Scriptură și pe Sfânta Tradiție.",
+       "Deosebirea dintre Tradiția cu caracter permanent și cea dinamică: ultima nu are rolul să propună adevăruri noi de credință, ci să contribuie la explicarea revelației, dată pentru totdeauna.",
+       "Prin aspectul dinamic se înțelege astfel aprofundarea, accentuarea și precizarea unor învățături și practici cu temeiul în Revelație și primite în întreaga Biserică. Acestea au valoare de dogme, principii morale și canoane.",
+       "Biserica Ortodoxă dezvoltă învățătura dogmatică pe temeiul celor două căi de transmitere a revelației, Scriptura și Tradiția; pentru ea Tradiția constituie norma de interpretare corectă a Scripturii."
+      ],
+      "extra": [
+       "Sursa: cursul Prof. dr. Vasile Cristescu, varianta din 18 decembrie 2026, capitolele despre aspectul statornic și aspectul dinamic al Tradiției.",
+       "Cele opt izvoare sunt cel mai probabil punct de examen cu răspuns de listă, așa că merită învățate în ordine și cu cifrele lor: 3 simboluri, 85 de canoane apostolice, 7 Sinoade Ecumenice și 9 sinoade particulare confirmate de Trulan. Cifrele se țin minte mai ușor decât titlurile.",
+       "Fraza care hotărăște tot capitolul este deosebirea dintre progresul obiectiv și cel subiectiv: obiectiv, totul s-a încheiat în Hristos; progresul este numai în înțelegerea noastră. Fără ea, „Tradiția dinamică” s-ar putea citi ca revelație continuă, ceea ce cursul neagă limpede atunci când spune că aspectul dinamic nu propune adevăruri noi de credință.",
+       "Cele două pilde date de curs sunt cele mai bune de folosit la examen, fiindcă se pot data: fixarea numărului celor șapte Taine după perioada patristică, și sinoadele isihaste din secolul al XIV-lea pentru caracterul necreat al harului. Amândouă arată aprofundare, nu adăugare."
+      ],
+      "termeni": [
+       [
+        "aspect statornic",
+        "Fondul tradiției apostolice, consemnat în opt izvoare."
+       ],
+       [
+        "aspect dinamic",
+        "Aprofundarea și precizarea aceluiași fond, fără adevăruri noi."
+       ],
+       [
+        "iconomie",
+        "Puterea Bisericii de a adapta izvoarele la timpul prin care trece."
+       ],
+       [
+        "progres subiectiv",
+        "Creșterea în înțelegere; obiectiv, totul s-a încheiat în Hristos."
+       ],
+       [
+        "sinoade isihaste",
+        "Secolul al XIV-lea; au scos în evidență caracterul necreat al harului."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt cele opt izvoare ale aspectului statornic al Tradiției?",
+        "Simbolurile de credință, cel apostolic, cel niceo-constantinopolitan și cel atanasian; cele 85 de canoane apostolice, care cuprind rânduieli ale Sfinților Apostoli; definițiile dogmatice ale celor șapte Sinoade Ecumenice și ale celor nouă sinoade particulare confirmate de Sinodul VI Trulan; cărțile de slujbă dumnezeiască, care cuprind învățături de interes dogmatic; mărturisirile de credință ale martirilor; scrierile Sfinților Părinți; mărturiile istorice și arheologice, cu cuprinsul lor bogat pentru învățătura și trăirea creștină; și definițiile dogmatice împotriva ereziilor. Aceste izvoare sunt neschimbate în elementul lor dumnezeiesc, dar Biserica le adaptează la timpul prin care trece, în virtutea puterii ei de iconomie, datorită căreia a arătat uneori înțelegere față de cei ce s-au rupt de ea și vor să se întoarcă."
+       ],
+       [
+        "Ce este aspectul dinamic al Tradiției și în ce constă progresul lui?",
+        "Tradiția statornică n-a rămas statică, ci s-a arătat ca formă vie, ca expresie a Duhului în Biserică, folosită nu numai ca normă de credință și de viață religioasă, ci și ca mijloc de interpretare a Scripturii. Procesul dinamic de înțelegere a Scripturii nu s-a oprit la moartea ultimului apostol, nici la sfârșitul epocii patristice, ci a devenit, împreună cu Scriptura, creator de tradiție nouă cu caracter bisericesc, care are însă rădăcini în Tradiția apostolică și constituie o aprofundare a Tradiției permanente. Deosebirea este că Tradiția dinamică nu are rolul de a propune adevăruri noi de credință, ci de a contribui la explicarea revelației, dată pentru totdeauna: prin ea se înțelege aprofundarea, accentuarea și precizarea unor învățături și practici cu temeiul în Revelație și primite în întreaga Biserică. Progresul este unul subiectiv, de înțelegere a adevărului dumnezeiesc — obiectiv, totul s-a încheiat în Hristos — și constă într-o pătrundere mai adâncă în conținutul Revelației, după cuvântul Fericitului Augustin: „Ieri înțelegeai puțin, astăzi înțelegi mai mult, mâine cu mult mai mult.”"
+       ],
+       [
+        "Ce învățături s-au lămurit prin aspectul dinamic al Tradiției?",
+        "Mărturisirile de credință sunt exemple și călăuze pentru dreapta credință, iar tot datorită aspectului dinamic s-au dezvoltat slujbele religioase. În cărțile de cult s-au lămurit multe învățături dogmatice: preacinstirea Maicii Domnului, cinstirea sfintelor icoane, harul necreat, cinstirea sfintelor moaște și viața de după moarte. Tot astfel, Biserica a stabilit numărul celor șapte Sfinte Taine după perioada patristică, iar sinoadele isihaste din secolul al XIV-lea au scos în evidență caracterul necreat al harului. Niciuna dintre acestea nu este adevăr nou, ci precizare a ceea ce era cuprins în Revelație; de aceea, din punct de vedere ortodox, orice adevăr de credință trebuie întemeiat pe Sfânta Scriptură și pe Sfânta Tradiție, iar Tradiția constituie pentru Biserică norma de interpretare corectă a Scripturii."
+       ]
+      ],
+      "test": [
+       [
+        "Canoanele apostolice cuprinse între izvoarele aspectului statornic sunt în număr de:",
+        [
+         "7",
+         "85",
+         "9"
+        ],
+        1
+       ],
+       [
+        "Sinoadele particulare confirmate de Sinodul VI Trulan sunt:",
+        [
+         "7",
+         "9",
+         "85"
+        ],
+        1
+       ],
+       [
+        "Progresul din aspectul dinamic este:",
+        [
+         "obiectiv, în adevărul însuși",
+         "subiectiv, în înțelegerea adevărului",
+         "și obiectiv, și subiectiv"
+        ],
+        1
+       ],
+       [
+        "Aspectul dinamic al Tradiției:",
+        [
+         "propune adevăruri noi de credință",
+         "explică revelația dată pentru totdeauna",
+         "înlocuiește Scriptura"
+        ],
+        1
+       ],
+       [
+        "Caracterul necreat al harului a fost scos în evidență de:",
+        [
+         "Sinodul VI Trulan",
+         "sinoadele isihaste din secolul al XIV-lea",
+         "Sinodul de la Niceea"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "12. Revelația naturală și revelația supranaturală",
+      "intro": "Biserica Ortodoxă nu a făcut niciodată o separație între cele două, ci a accentuat că revelația naturală e cunoscută deplin numai în lumina celei supranaturale. Capitolul tratează conținutul revelației naturale, raportul omului cu lumea și felul în care cea supranaturală o întărește.",
+      "retine": "Biserica Ortodoxă nu a făcut niciodată o separație între revelația naturală și cea supranaturală, ci a accentuat faptul că revelația naturală este cunoscută deplin numai în lumina revelației supranaturale. Pentru sfinți, arată Sfântul Maxim Mărturisitorul, cele două au aceeași valoare și sunt un întreg care duce spre harul vieții viitoare.",
+      "ob": [
+       "să arăți care e conținutul revelației naturale",
+       "să explici legătura dintre om și lume",
+       "să arăți de ce omul nu se poate împlini decât în relație cu o Persoană supremă",
+       "să arăți cum întărește revelația supranaturală pe cea naturală",
+       "să dai mărturiile scripturistice"
+      ],
+      "puncte": [
+       "Biserica Ortodoxă nu a făcut niciodată o separație între revelația naturală și cea supranaturală, ci a accentuat că revelația naturală e cunoscută deplin numai în lumina revelației supranaturale. Aceasta din urmă stabilește mai precis direcția mișcării lui Dumnezeu în lume prin Revelația naturală.",
+       "Conținutul revelației naturale este cosmosul și omul; însă atât unul, cât și celălalt sunt creați de Dumnezeu și sunt păstrați în existență prin acte cu caracter supranatural.",
+       "Lumea este creată conform puterii naturale de cunoaștere a omului, dar ordinea cosmosului și a proceselor din el și din om sunt rezultatul creației lui Dumnezeu; ele nu ne descoperă ceva numai pur natural.",
+       "Legătura dintre om și lume: lumea este necesară omului pentru a se arăta ca chip al lui Dumnezeu; ea este făcută spre a fi umanizată. Unii Părinți au arătat că omul este un microcosmos, adică o lume care rezumă lumea mai mare; alții au arătat că lumea este obiectul cunoașterii omului, și prin aceasta au arătat superioritatea omului față de lume.",
+       "În structura omului există aspirația după absolut, pe care nu și-o poate potoli decât în legătură cu Persoana dumnezeiască cea infinită. Omul este o persoană ce are nevoie de relație și de comuniune cu Dumnezeu și, în același timp, de deschidere către realitatea lumii.",
+       "În om se împlinește scopul lumii. Pentru a-l împlini, omul se servește de lucrurile din lume, dar scopul lui este dincolo de această lume; dacă scopul lui s-ar limita la ea, viața n-ar mai avea sens. Prin conștiința că lumea nu este ultimul punct al desfășurării lui, omul se deosebește de toate celelalte viețuitoare.",
+       "Ființa umană nu se poate împlini ca persoană decât în relație cu o ființă personală supremă, care îi păstrează caracterul personal și răspunde aspirațiilor ei. Se poate apela la analogia persoanei umane cu altă persoană umană, în care este păstrată libertatea amândurora și se depășește orice tendință de a-l transforma pe celălalt într-un obiect.",
+       "Lumea este, după expresia Sfântului Dumitru Stăniloae, mijlocul unui dialog între Dumnezeu și om, datorită faptului că ea are o structură rațională și că omul are capacitatea de a o înțelege (Teologia Dogmatică Ortodoxă, vol. I). Această structură rațională este dată tocmai pentru a sluji persoana umană, iar Dumnezeu coboară spre om pentru a-l ajuta să urce spre El.",
+       "Teologii moderni numesc dogme naturale adevărurile care au izvorul în revelația naturală și prin care Dumnezeu se face cunoscut omului încă de la creație. Ele nu închid pe om într-un orizont limitat, ci îi deschid o perspectivă infinită, după cuvântul Fericitului Augustin: „neliniștit este sufletul meu până nu se va odihni întru Tine”.",
+       "Credința care își are izvorul în descoperirea lui Dumnezeu prin natură poate fi supusă îndoielii, fiindcă suntem tentați uneori să luăm lumea drept singura realitate dată. Pentru a împlini această credință vine în ajutor revelația supranaturală, prin care Dumnezeu intră din proprie inițiativă în comuniune cu omul.",
+       "Omul își dă seama că cele oferite de natură nu reprezintă starea firească a existenței, ci o stare de cădere; revelația supranaturală întărește evidența unei destinații superioare, o completează și o ajută să învingă această stare nefirească, restabilind astfel pe om și lumea.",
+       "Sfântul Maxim Mărturisitorul arată că pentru sfinți, adică pentru cei ce s-au ridicat la vederea lui Dumnezeu, revelația naturală are aceeași valoare ca și cea supranaturală; amândouă sunt un întreg care duce spre harul vieții viitoare.",
+       "Mărturii din istoria poporului Israel: lui Iov și prietenilor săi Dumnezeu le arată lucrarea Lui din natură; David spune „Cerurile spun slava lui Dumnezeu și facerea mâinilor Lui o vestește tăria” (Psalmul 18, 1); mama fraților Macabei îndeamnă pe fiul ei să cunoască, privind la cer și la pământ, că din ce n-au fost le-a făcut pe ele Dumnezeu (II Macabei 7, 28), iar tânărul răspunde regelui că ascultă de porunca legii date părinților prin Moise (II Macabei 7, 30).",
+       "Reprezentanții filosofiei grecești au ajuns, din revelația naturală, la ideea monoteistă, însă fără să vadă în aceasta caracterul personal al lui Dumnezeu.",
+       "Sfântul Apostol Pavel afirmă posibilitatea revelației naturale atât în inima omului, cât și în natură: „când păgânii care nu au lege, din fire fac ale legii, aceștia, neavând lege, își sunt loruși lege, ceea ce arată fapta legii scrisă în inimile lor” (Romani 2, 14–15).",
+       "Dumnezeu vorbește omului atât prin lume, cât și prin conștiința lui, și chiar prin necazuri sau bucurii, după cum arată Sfântul Dumitru Stăniloae: pe Dumnezeu Îl cunoaște fiecare credincios în acțiunea Lui providențială, uneori hărăzindu-i-se bunuri, alteori fiind privat în mod pedagogic de ele — mod pe care Sfântul Maxim îl numește conducere prin judecată. Același lucru îl descrie Elihu în Cartea Iov, 33, 14–26."
+      ],
+      "extra": [
+       "Sursa: cursul Prof. dr. Vasile Cristescu, varianta din 18 decembrie 2026, capitolul „Revelația naturală și supranaturală”.",
+       "Teza capitolului se poate spune într-o singură frază, și e bine să fie spusă așa la examen: Ortodoxia nu separă cele două revelații, ci susține că cea naturală se cunoaște deplin numai în lumina celei supranaturale. Tot restul capitolului este desfășurarea acestei teze.",
+       "Argumentul antropologic din mijlocul capitolului merită urmărit ca un lanț, fiindcă fiecare verigă îl susține pe următoarea: omul are aspirația după absolut; lumea nu poate potoli această aspirație; în om se împlinește scopul lumii, dar scopul lui e dincolo de lume; deci omul nu se poate împlini ca persoană decât în relație cu o ființă personală supremă. Analogia cu relația dintre două persoane umane e dată tocmai ca să arate că o astfel de relație păstrează libertatea amândurora.",
+       "Mărturiile scripturistice se țin minte mai ușor pe perechi: Psalmul 18, 1 pentru cosmos, Romani 2, 14–15 pentru conștiință, II Macabei 7, 28 și 30 pentru felul în care revelația supranaturală apără credința naturală de alterare, și Iov 33 pentru vorbirea lui Dumnezeu prin întâmplările vieții."
+      ],
+      "termeni": [
+       [
+        "revelație naturală",
+        "Cosmosul și omul, ca descoperire a lui Dumnezeu la nivelul cunoașterii."
+       ],
+       [
+        "microcosmos",
+        "Omul ca lume care rezumă lumea mai mare."
+       ],
+       [
+        "dogme naturale",
+        "Adevărurile cu izvorul în revelația naturală."
+       ],
+       [
+        "conducere prin judecată",
+        "Termenul Sfântului Maxim pentru lipsirea pedagogică de bunuri."
+       ],
+       [
+        "stare de cădere",
+        "Starea nefirească pe care revelația supranaturală ajută să fie învinsă."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care este conținutul revelației naturale și cum se leagă omul de lume?",
+        "Conținutul revelației naturale este cosmosul și omul, însă amândoi sunt creați de Dumnezeu și păstrați în existență prin acte cu caracter supranatural; de aceea ordinea cosmosului și a proceselor din el și din om nu ne descoperă ceva numai pur natural, deși lumea este creată conform puterii naturale de cunoaștere a omului. Între om și lume există o legătură: lumea este necesară omului pentru a se arăta ca chip al lui Dumnezeu și este făcută spre a fi umanizată. Unii Părinți au arătat că omul este un microcosmos, o lume care rezumă lumea mai mare; alții, că lumea este obiectul cunoașterii omului, arătând astfel superioritatea lui față de ea. Lumea este, după Sfântul Dumitru Stăniloae, mijlocul unui dialog între Dumnezeu și om, întrucât are o structură rațională pe care omul o poate înțelege, structură dată tocmai pentru a sluji persoana umană."
+       ],
+       [
+        "De ce nu se poate împlini omul decât în relație cu o Persoană supremă?",
+        "În structura omului există aspirația după absolut, pe care nu și-o poate potoli decât în legătură cu Persoana dumnezeiască cea infinită; omul este astfel o persoană care are nevoie de relație și de comuniune cu Dumnezeu și, deodată, de deschidere către realitatea lumii. În om se împlinește scopul lumii, iar pentru a-l împlini el se servește de lucrurile din ea, dar scopul lui este dincolo de această lume: dacă s-ar limita la ea, viața n-ar mai avea sens, iar prin conștiința că lumea nu este ultimul punct al desfășurării lui, omul se deosebește de toate celelalte viețuitoare. Ființa umană nu se poate împlini ca persoană decât în relație cu o ființă personală supremă, care îi păstrează caracterul personal și răspunde aspirațiilor ei; pentru a înțelege aceasta se poate apela la analogia cu relația dintre două persoane umane, în care libertatea amândurora este păstrată și se depășește orice tendință de a-l transforma pe celălalt într-un obiect. Fiindcă fiecare om poate fi cuprins de moarte, el nu poate descoperi singur sensul existenței în lume."
+       ],
+       [
+        "Cum întărește revelația supranaturală credința izvorâtă din natură?",
+        "Credința care își are izvorul în descoperirea lui Dumnezeu prin natură poate fi supusă îndoielii, fiindcă suntem tentați uneori să luăm lumea drept singura realitate dată și să ne oprim la ordinea fenomenelor cunoscute prin simțuri. Pentru a împlini această credință vine în ajutor revelația supranaturală, prin care Dumnezeu intră din proprie inițiativă în comuniune cu omul: astfel omul își dă seama că cele oferite de natură nu reprezintă starea firească a existenței, ci o stare de cădere, iar revelația supranaturală întărește evidența unei destinații superioare, o completează și o ajută să învingă starea nefirească, confirmând și refăcând credința naturală și chiar natura. Sfântul Maxim Mărturisitorul arată că pentru sfinți cele două revelații au aceeași valoare și sunt un întreg care duce spre harul vieții viitoare. În istoria lui Israel, revelația supranaturală a însoțit de la început pe cea naturală și a apărat-o uneori de alterare, cum se vede la mama fraților Macabei și la fiul ei, care, în fața morții, câștigă siguranța credinței din natură prin faptul că știe Legea lui Moise."
+       ]
+      ],
+      "test": [
+       [
+        "Conținutul revelației naturale este:",
+        [
+         "numai cosmosul",
+         "cosmosul și omul",
+         "numai conștiința"
+        ],
+        1
+       ],
+       [
+        "„Omul este un microcosmos” înseamnă:",
+        [
+         "că omul e mic",
+         "că el rezumă în sine lumea mai mare",
+         "că lumea e superioară omului"
+        ],
+        1
+       ],
+       [
+        "Pentru sfinți, după Sfântul Maxim, revelația naturală are:",
+        [
+         "o valoare mai mică",
+         "aceeași valoare ca cea supranaturală",
+         "nicio valoare"
+        ],
+        1
+       ],
+       [
+        "Filosofii greci au ajuns, din revelația naturală, la:",
+        [
+         "cunoașterea Treimii",
+         "ideea monoteistă, fără caracterul personal al lui Dumnezeu",
+         "ateism"
+        ],
+        1
+       ],
+       [
+        "„Conducerea prin judecată”, la Sfântul Maxim, înseamnă:",
+        [
+         "judecata de apoi",
+         "lipsirea pedagogică de bunuri",
+         "judecata rațiunii"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "13. Cuvântul lui Dumnezeu în Vechiul și în Noul Testament",
+      "intro": "În ebraică, dabar înseamnă deodată cuvânt și eveniment. Capitolul urmărește puterea cuvântului lui Dumnezeu în Vechiul Testament, apoi arată că în Noul Testament Hristos nu doar descoperă pe Dumnezeu, ci este El Însuși Revelația desăvârșită.",
+      "retine": "Hristos este nu numai Cel care descoperă pe Dumnezeu, ci și Revelația desăvârșită a lui Dumnezeu. Cine Îl vede pe El Îl vede pe Tatăl. Nu există numai o învățătură ce cuprinde cuvintele despre Dumnezeu, ci Hristos arată prin acțiunea Sa mântuitoare că cine Îl vede pe El Îl vede pe Dumnezeu.",
+      "ob": [
+       "să explici ce înseamnă dabar",
+       "să arăți puterea cuvântului lui Dumnezeu în Vechiul Testament",
+       "să arăți ce aduce nou Noul Testament",
+       "să dai cele trei realități ale limbajului și deosebirea cuvântului lui Hristos",
+       "să arăți cum se transmite cuvântul prin Apostoli"
+      ],
+      "puncte": [
+       "În istoria poporului Israel s-a făcut resimțită prezența cuvântului din Revelație și, în același timp, evenimentul pe care îl exprimă. Dabar, în ebraică, înseamnă atât cuvânt pronunțat sau scris, cât și evenimentul pe care îl exprimă; expresia „după aceste cuvinte” înseamnă uneori „după evenimente”, iar istoria lui Solomon e prezentată drept cuvintele lui Solomon.",
+       "Evreul nu făcea distincție între cuvânt și cel care îl pronunța: puterea cuvântului este aceea a persoanei care îl rostește. Puterea cuvântului lui Dumnezeu este mare și înseamnă adevărul, în timp ce cuvintele falșilor zei nu sunt decât născociri fără realitate (Isaia).",
+       "Nu se poate concepe un cuvânt al lui Dumnezeu care nu ar putea fi împlinit; el exprimă puterea lui Dumnezeu: „El a zis și s-au făcut, El a poruncit și s-au zidit” (Psalmul 32, 9; vezi și Psalmul 148, 5).",
+       "Cuvântul profetic este cuvântul lui Dumnezeu într-o gură umană și este exprimarea divină a unui eveniment în sânul poporului lui Dumnezeu. Sub influența popoarelor păgâne a existat uneori în Israel tendința de a atribui cuvântului o putere magică, dar profeții au reacționat împotriva acestui mod de a vedea cuvântul și au arătat că profetul e un om al lui Dumnezeu și că al lui cuvânt are în mod real putere.",
+       "Cuvintele lui Dumnezeu sunt întruparea voinței Lui de mântuire, adică ele coincid cu evenimentele pe care Dumnezeu le conduce în ajutorul poporului Său; natura este astfel însuflețită de cuvântul lui Dumnezeu, iar la Deuteronom 8, 3 se arată că omul trăiește din tot ceea ce iese din gura lui Dumnezeu.",
+       "Semnificația aceasta arată că între om și Dumnezeu există o relație de comuniune personală și că lumea nu trebuie interpretată numai dintr-o perspectivă teistă, ci ca fiind creată în perspectiva întâlnirii și a comuniunii personale a omului cu Dumnezeu. Cuvântul lui Dumnezeu este chiar Dumnezeu Însuși, Care îl cheamă pe om în relație cu El.",
+       "Revelația constă în primul rând în acțiunea mântuitoare a lui Dumnezeu, dar își arată semnificația deplină numai atunci când e primită în conștiința religioasă a poporului; acțiunea mântuitoare este săvârșită și clarificată prin cuvântul profetului, iar cuvântul lui Dumnezeu își găsește loc în cuvântul uman.",
+       "În Noul Testament accentul cade pe minuni, în special pe moartea lui Hristos pe cruce și pe Învierea Lui. Hristos este noua și definitiva împlinire a revelației lui Dumnezeu; El stă în mijlocul întregii vestiri a Vechiului Testament, precum și în centrul întregii creații.",
+       "Ce este Dumnezeu în Vechiul Testament și ce face El este cunoscut acum prin persoana, viața și activitatea lui Hristos. Nu există numai o învățătură care cuprinde cuvintele despre Dumnezeu, ci Hristos arată prin acțiunea Sa mântuitoare că cine Îl vede pe El Îl vede pe Dumnezeu.",
+       "Cele trei realități pe care le include limbajul: un conținut, adică cel ce comunică ceva; o invitație sau o chemare, prin care persoana se adresează cuiva; și dialogul, adică participarea reciprocă.",
+       "Deosebirea cuvântului lui Hristos: chemarea umană participă la relativitatea, slăbiciunea și influența altuia asupra noastră, rămânând neputincioasă în fața libertății noastre, în vreme ce cuvântul lui Hristos este un act personal al lui Dumnezeu și poate pătrunde în adâncul nostru — „cuvântul lui Dumnezeu este viu și lucrător și pătrunde până la despărțitura sufletului și duhului” (Evrei 4, 12) — fără ca prin aceasta să atingă libertatea noastră.",
+       "Hristos nu este numai Cel care descoperă pe Dumnezeu, ci și Revelația desăvârșită a Lui. În acest sens a ajuns la o contradicție cu reprezentanții poporului iudeu, propovăduind vestea ultimă, definitivă și hotărâtoare a lui Dumnezeu: „Nimeni nu cunoaște pe Tatăl decât Fiul, nimeni nu cunoaște pe Fiul decât Tatăl” (Matei 11, 27).",
+       "Poziția lui Hristos față de tradiția iudaică: El afirmă că împlinește Legea, însă se exprimă critic cu privire la tradițiile omenești date începând cu Moise și se ridică împotriva interpretării Legii care dăunează oamenilor.",
+       "Sfântul Apostol Pavel accentuează că pe ochii credincioșilor Vechiului Testament există un văl care micșorează ceea ce ar putea cunoaște drept revelație a lui Dumnezeu: „până astăzi, când se citește Moise, stă un văl pe inima lor” (II Corinteni 3, 15), iar vălul se desființează prin Hristos (versetul 14).",
+       "Atât în Evanghelia după Ioan, cât și în scrierile Sfântului Apostol Pavel, Hristos nu este numai centrul unei istorii, ci centrul întregii creații: El este „Cel prin care s-au făcut toate” (Ioan 1, 3).",
+       "Apostolii nu fac decât să transmită cuvântul și să săvârșească Tainele instituite de Însuși Mântuitorul: „Așa să ne socotească pe noi fiecare om: ca slujitori ai lui Hristos și ca iconomi ai tainelor lui Dumnezeu” (I Corinteni 4, 1). Când Sfântul Apostol Pavel numește cuvântul lui Dumnezeu „cuvântul meu”, arată că ceea ce spune el este chiar cuvântul lui Hristos în Apostoli (I Corinteni 2, 4; I Tesaloniceni 2, 13).",
+       "Propovăduirea cuvântului este o diaconie, o slujire și o misiune: „Nu este drept ca noi, lăsând deoparte cuvântul lui Dumnezeu, să slujim la mese” și „noi vom stărui în rugăciune și în slujirea cuvântului” (Fapte 6, 2 și 6, 4). În slujirea cuvântului, Hristos Însuși Se descoperă și continuă să lucreze prin puterea Duhului Sfânt."
+      ],
+      "extra": [
+       "Sursa: cursul Prof. dr. Vasile Cristescu, varianta din 18 decembrie 2026, partea despre cuvântul lui Dumnezeu în cele două Testamente.",
+       "Termenul dabar este cheia întregii prime jumătăți a capitolului și merită spus la examen cu amândouă înțelesurile deodată: cuvânt rostit sau scris și evenimentul pe care îl exprimă. De aici urmează tot restul — că istoria lui Solomon se numește „cuvintele lui Solomon”, că puterea cuvântului este puterea celui care îl rostește, și că un cuvânt al lui Dumnezeu care nu s-ar împlini e de neconceput.",
+       "Deosebirea dintre magie și profeție e un punct fin pe care cursul îl atinge scurt, dar care arată maturitatea credinței lui Israel: sub influența păgână a existat tendința de a atribui cuvântului o putere magică, iar profeții au reacționat împotriva ei. Cuvântul are putere nu prin el însuși, ca o formulă, ci pentru că e al lui Dumnezeu.",
+       "Cele trei realități ale limbajului — conținut, chemare, dialog — sunt date ca să se vadă prin contrast ce aduce în plus cuvântul lui Hristos: el pătrunde în adâncul nostru fără să atingă libertatea noastră, lucru pe care niciun cuvânt omenesc nu îl poate face. Citatul de la Evrei 4, 12 e cel mai potrivit de reținut aici."
+      ],
+      "termeni": [
+       [
+        "dabar",
+        "În ebraică: cuvânt rostit sau scris, și totodată evenimentul exprimat."
+       ],
+       [
+        "cuvânt profetic",
+        "Cuvântul lui Dumnezeu într-o gură umană."
+       ],
+       [
+        "vălul de pe inimă",
+        "II Corinteni 3, 15; se desființează prin Hristos."
+       ],
+       [
+        "diaconie a cuvântului",
+        "Propovăduirea ca slujire, Fapte 6, 2 și 4."
+       ],
+       [
+        "iconomi ai tainelor",
+        "Numirea Apostolilor la I Corinteni 4, 1."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce înseamnă dabar și ce urmează din acest înțeles?",
+        "În ebraică, dabar înseamnă atât cuvânt pronunțat sau scris, cât și evenimentul pe care îl exprimă; de aceea expresia „după aceste cuvinte” înseamnă uneori „după evenimente”, iar istoria lui Solomon este prezentată drept cuvintele lui Solomon. Evreul nu făcea distincție între cuvânt și cel care îl pronunța, așa încât puterea cuvântului este aceea a persoanei care îl rostește: puterea cuvântului lui Dumnezeu este mare și înseamnă adevărul, în timp ce cuvintele falșilor zei nu sunt decât născociri fără realitate. Nu se poate concepe un cuvânt al lui Dumnezeu care să nu poată fi împlinit, fiindcă el exprimă puterea Lui — „El a zis și s-au făcut, El a poruncit și s-au zidit”. Cuvintele lui Dumnezeu sunt astfel întruparea voinței Lui de mântuire și coincid cu evenimentele pe care El le conduce în ajutorul poporului Său; de aici și cuvântul de la Deuteronom 8, 3, că omul trăiește din tot ceea ce iese din gura lui Dumnezeu."
+       ],
+       [
+        "Ce aduce nou Noul Testament în privința cuvântului lui Dumnezeu?",
+        "În Noul Testament, ca și în Vechiul, se arată revelația lui Dumnezeu ca împărtășire de Sine și ca mântuire adusă omului, dar accentul cade pe minuni, în special pe moartea lui Hristos pe cruce și pe Învierea Lui. Hristos este noua și definitiva împlinire a revelației: El stă în mijlocul întregii vestiri a Vechiului Testament și în centrul întregii creații, iar ce este Dumnezeu în Vechiul Testament și ce face El este cunoscut acum prin persoana, viața și activitatea lui Hristos. Nu există numai o învățătură care cuprinde cuvintele despre Dumnezeu, ci Hristos arată prin acțiunea Sa mântuitoare că cine Îl vede pe El Îl vede pe Dumnezeu. El este Cuvântul lui Dumnezeu, Dumnezeu Însuși, Fiul Care ne vorbește personal, un om asemenea nouă, Care comunică cu noi ca persoană și este întâlnit personal ca Fiul lui Dumnezeu. Față de tradiția iudaică, El afirmă că împlinește Legea, dar se exprimă critic cu privire la tradițiile omenești și se ridică împotriva interpretării Legii care dăunează oamenilor; iar Sfântul Apostol Pavel arată că pe ochii credincioșilor Vechiului Testament stă un văl, care se desființează prin Hristos."
+       ],
+       [
+        "Care sunt cele trei realități ale limbajului și prin ce se deosebește cuvântul lui Hristos?",
+        "Analiza limbajului arată că acesta include un conținut, adică cel ce comunică ceva; o invitație sau o chemare, prin care persoana se adresează cuiva; și dialogul, adică participarea reciprocă. Cuvântul lui Hristos include aceste sensuri, dar și multe altele, mai adânci, arătate în istoria mântuirii, fiind o chemare la credință care nu atinge libertatea noastră. Deosebirea stă în aceea că o chemare umană participă la relativitatea, slăbiciunea și influența altuia asupra noastră și rămâne neputincioasă în fața libertății noastre, în vreme ce cuvântul lui Hristos este un act personal al lui Dumnezeu și poate pătrunde în adâncul nostru, după cuvântul de la Evrei 4, 12: „cuvântul lui Dumnezeu este viu și lucrător și pătrunde până la despărțitura sufletului și duhului dintre încheieturi și măduvă”. Apostolii nu fac decât să transmită acest cuvânt și să săvârșească Tainele instituite de Mântuitorul, fiind „iconomi ai tainelor lui Dumnezeu”, iar propovăduirea este o diaconie, o slujire și o misiune, în care Hristos Însuși Se descoperă și continuă să lucreze prin puterea Duhului Sfânt."
+       ]
+      ],
+      "test": [
+       [
+        "Dabar înseamnă, în ebraică:",
+        [
+         "numai cuvânt rostit",
+         "cuvânt și, totodată, evenimentul exprimat",
+         "numai eveniment"
+        ],
+        1
+       ],
+       [
+        "Profeții au reacționat împotriva:",
+        [
+         "cuvântului profetic",
+         "atribuirii unei puteri magice cuvântului",
+         "scrierii Legii"
+        ],
+        1
+       ],
+       [
+        "Cele trei realități ale limbajului sunt:",
+        [
+         "sunet, sens, scriere",
+         "conținut, chemare, dialog",
+         "cuvânt, faptă, gând"
+        ],
+        1
+       ],
+       [
+        "Cuvântul lui Hristos pătrunde în adâncul nostru:",
+        [
+         "silindu-ne libertatea",
+         "fără să atingă libertatea noastră",
+         "numai prin minuni"
+        ],
+        1
+       ],
+       [
+        "„Iconomi ai tainelor lui Dumnezeu” sunt numiți Apostolii la:",
+        [
+         "Fapte 6, 4",
+         "I Corinteni 4, 1",
+         "Evrei 4, 12"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "14. Cunoașterea lui Dumnezeu. Apofatic și catafatic",
+      "intro": "Dumnezeu este deodată cognoscibil și incognoscibil: cunoscut prin lucrările Lui, necunoscut după ființa Lui. Capitolul urmărește cele două căi ale cunoașterii, critica adusă lui Origen și precizările Sfântului Grigore Palama împotriva lui Varlaam, încheind cu cele cinci puncte ale tradiției patristice.",
+      "retine": "Dumnezeu este cunoscut prin lucrările Lui, iar după ființa Lui rămâne necunoscut. De aceea Sfinții Părinți Îl numesc deodată Cel cu multe nume și Cel fără de nume: cea dintâi numire se referă la lucrările Lui, cea de a doua la ființa Lui.",
+      "ob": [
+       "să arăți căile și organele cunoașterii",
+       "să explici cum se împacă locurile scripturistice potrivnice",
+       "să arăți ce este apofatismul",
+       "să expui critica adusă lui Origen",
+       "să dai cele cinci puncte ale tradiției patristice"
+      ],
+      "puncte": [
+       "Căile cunoașterii lui Dumnezeu sunt revelația naturală și revelația supranaturală. Acestora le corespund, ca organe de sesizare, puterile naturale de cunoaștere ale omului — conștiința și rațiunea — iar pentru revelația supranaturală, credința produsă de Dumnezeu prin Duhul Sfânt: „în har sunteți mântuiți, prin credință, și aceasta nu este de la voi, este darul lui Dumnezeu” (Efeseni 2, 8).",
+       "Prin cunoașterea naturală omul Îl înțelege pe Dumnezeu ca creator, înțelept și atotputernic al lumii (Psalmul 18, 1). Primind revelația supranaturală prin credință, omul primește o cunoștință mai completă și, înaintând prin viață, ajunge la cunoașterea celor duhovnicești împlinite de Mântuitorul.",
+       "Învățătura ortodoxă este că Dumnezeu este, pe de o parte, cognoscibil, iar pe de altă parte incognoscibil: este cunoscut prin lucrările Lui, iar după ființa Lui rămâne necunoscut.",
+       "Astfel se împacă expresiile aparent contradictorii: „pe Care nu L-a văzut nimeni dintre oameni, nici nu poate să-L vadă” (I Timotei 6, 16) și „Cuvântul S-a făcut trup și S-a sălășluit între noi și am văzut slava Lui” (Ioan 1, 14).",
+       "Pe acest temei, Sfinții Părinți dau lui Dumnezeu o mulțime de numiri, numindu-L Cel cu multe nume și arătându-L totodată ca Cel fără de nume: cea dintâi numire se referă la lucrările Lui, cea de a doua la ființa Lui.",
+       "Lucrările lui Dumnezeu le cunoaștem din contemplarea creației și prin credință, iar trăirea lor ajută la vederea luminii dumnezeiești. Vederea deplină se face în viața viitoare, dar experiența ei are loc în viața înduhovnicită. Ortodoxia afirmă cu tărie posibilitatea unui progres în cunoașterea lui Dumnezeu, având ca scop prefacerea chipului dumnezeiesc din om în asemănare cu Dumnezeu.",
+       "Ortodoxia afirmă că ființa dumnezeiască nu poate fi văzută niciodată și că vederea luminii dumnezeiești nu poate fi cuprinsă niciodată rațional.",
+       "Apofatismul: cunoașterea lui Dumnezeu are loc prin puterea Duhului Sfânt, fiind o cunoaștere experimentală care implică conștiința că Dumnezeu este incognoscibil; de aceea ea se exprimă în termeni antinomici.",
+       "Critica adusă lui Origen: învățăturile greșite cu care s-au confruntat Părinții își aveau rădăcina într-o anumită lipsă de sensibilitate față de neputința cunoașterii lui Dumnezeu. Atitudinea lui Origen nu era în mod fundamental apofatică, ceea ce a făcut din el mai mult un filosof religios decât un teolog.",
+       "În unele lucrări Origen admite doctrina filosofică după care Dumnezeu este o natură intelectuală simplă, ce nu admite nicio complexitate; un astfel de Dumnezeu nu este sensibil nici la crearea lumii din nimic, nemaifiind Dumnezeul incognoscibil al Scripturii. El marchează astfel introducerea elenismului în Biserică, o concepție venită din afară, care își are originea în felul de a gândi propriu oamenilor.",
+       "Biserica a luptat împotriva origenismului și a altor învățături ce atentează la caracterul incognoscibil al lui Dumnezeu, înlocuind experiența adâncă a unirii cu El prin concepte filosofice. Sfinții Părinți consideră ineficientă o astfel de cunoaștere intelectuală și arată că ea trebuie completată cu o cunoaștere superioară, prin care este sesizată mai adânc infinitatea lui Dumnezeu — cunoașterea apofatică.",
+       "Sfântul Grigore de Nazianz îmbină cunoașterea apofatică cu cea catafatică, vorbind în numele lui Moise care s-a urcat pe Sinai: a pătruns în norul care l-a despărțit de cele materiale, dar de-abia a văzut spatele lui Dumnezeu, acoperit de piatră, adică de Cuvântul întrupat (Cuvântarea 38). Cele două feluri de cunoaștere sunt strâns legate și greu de delimitat.",
+       "În cunoașterea apofatică, prezența lui Dumnezeu este sesizată mai accentuat ca persoană; ea nu depinde de o judecată rațională, ci este sesizată printr-o stare de sensibilitate spirituală, legată de curățirea omului de patimile trupești. Există o gradație în înțelegerea dogmelor, care reprezintă modalitățile de simțire a adâncului în Dumnezeu.",
+       "În Răsărit s-a pus accentul pe o cunoaștere prin experiență, de aceea Părinții răsăriteni o numesc mai mult „unire cu Dumnezeu”. Sfântul Grigore de Nazianz: prin ceea ce este sesizat, Dumnezeu ne atrage spre El; prin ceea ce este nesesizat, ne stoarce admirația; iar fiind dorit, ne curățește și ne dă chip dumnezeiesc (Cuvântarea 38).",
+       "Cunoașterea apofatică creștină implică atât o coborâre a lui Dumnezeu la capacitatea noastră de înțelegere, cât și transcendența Lui: coborârea se face prin energii, iar transcendența e asigurată prin caracterul de persoană.",
+       "Dogma ne apare ca un mister insondabil, care trebuie trăit într-un proces în cursul căruia, în loc să asimilăm taina modului nostru de înțelegere, urmărim o transformare interioară a spiritului nostru, ca o transfigurare a rațiunii în lumina adevărului revelat păstrat în Tradiție.",
+       "Numai cel care rămâne în Tradiție este sigur că experiența sa spirituală este un dar al Duhului; a fi fiu al Tradiției înseamnă a avea partea sa la experiența tainelor revelate în Biserică.",
+       "Sfântul Grigore de Nyssa tâlcuiește astfel cuvântul „nu va vedea omul fața Mea rămânând viu” (Ieșire 33, 20): Scriptura nu vrea să spună că vederea lui Dumnezeu e pricină de moarte, căci cum ar putea fi fața Vieții pricină de moarte, ci, întrucât Dumnezeu este prin fire de viață făcător, caracteristica firii dumnezeiești este de a fi deasupra oricărei cunoașteri (Despre viața lui Moise).",
+       "Sfântul Grigore Palama nu contestă că mintea naturală poate cunoaște pe Dumnezeu, dar precizează că filosofii s-au abătut de la uzul ei normal: „vederea și cunoașterea lui Dumnezeu din făpturi se numește lege naturală, de aceea, și înainte de patriarhi și prooroci și de legea scrisă, ea a chemat și a întors neamul omenesc la Dumnezeu” (Triada întâi).",
+       "Odată cu întruparea Fiului, credința adusă de El ne-a ridicat la o cunoaștere superioară: „credința noastră este o vedere mai presus de minte, iar posesiunea celor crezute este o vedere mai presus de această vedere” (Triada a II-a).",
+       "Vederea lui Dumnezeu în lumină este mai presus de cunoașterea rațională și de cea în credință și depășește și cunoașterea apofatică. Față de afirmația lui Varlaam, că cea mai înaltă cunoaștere a lui Dumnezeu este cea prin negare rațională, Sfântul Grigore Palama răspunde: „altceva este vederea și altceva teologia, întrucât nu este același lucru a grăi ceva despre Dumnezeu și a dobândi și a vedea pe Dumnezeu” (Triada a doua).",
+       "Cele cinci puncte în care se rezumă tradiția patristică: 1) există posibilitatea naturală de cunoaștere rațională a lui Dumnezeu, dar ea este foarte anevoioasă în afara revelației supranaturale, a harului; 2) cunoașterea prin credință, pe baza revelației supranaturale, este superioară celei raționale; 3) în participarea la lucrarea pe care o comunică Dumnezeu, cunoașterea prin credință se dezvoltă prin purificarea de patimi, fiind mai presus de cunoaștere, dar fără a-L exclude pe Dumnezeu drept cauză; 4) cel ce are vederea sau trăirea lui Dumnezeu are deodată conștiința că, după ființă, Dumnezeu este dincolo de această vedere; 5) trăirea apofatică a lui Dumnezeu este o caracteristică ce definește Ortodoxia în experiența Sfintei Liturghii, a Sfintelor Taine și a Ierurgiilor, și este superioară celei raționale."
+      ],
+      "extra": [
+       "Sursa: cursul Prof. dr. Vasile Cristescu, varianta din 18 decembrie 2026, capitolul „Cunoașterea lui Dumnezeu”.",
+       "Cele cinci puncte de la sfârșitul capitolului sunt rezumatul pe care îl dă cursul însuși, deci cel mai probabil subiect de examen cu răspuns structurat. Merită învățate ca atare, în ordine, fiindcă urcă în trepte: rațiune, credință, curățire de patimi, conștiința că ființa rămâne dincolo, trăire apofatică în Liturghie și în Taine.",
+       "Perechea celor două locuri scripturistice potrivnice — I Timotei 6, 16 și Ioan 1, 14 — este cheia întregului capitol, fiindcă împăcarea lor dă deodată toată învățătura: cunoscut prin lucrări, necunoscut după ființă, de unde și cele două numiri, Cel cu multe nume și Cel fără de nume.",
+       "Critica adusă lui Origen e singurul loc din curs unde se spune limpede ce se întâmplă când lipsește apofatismul: omul ajunge mai mult filosof religios decât teolog, iar Dumnezeul lui, fiind o natură intelectuală simplă, nu mai e nici Dumnezeul incognoscibil al Scripturii, nici Cel care creează din nimic. Formula „introducerea elenismului în Biserică” e de reținut.",
+       "Replica Sfântului Grigore Palama către Varlaam e cea mai scurtă și mai tare formulare din tot capitolul și merită știută pe de rost: altceva este vederea și altceva teologia, nefiind același lucru a grăi ceva despre Dumnezeu și a vedea pe Dumnezeu. Ea arată că vederea în lumină trece și dincolo de cunoașterea apofatică."
+      ],
+      "termeni": [
+       [
+        "apofatic",
+        "Cunoaștere experimentală care implică incognoscibilitatea; termeni antinomici."
+       ],
+       [
+        "catafatic",
+        "Cunoașterea prin afirmare, din lucrările lui Dumnezeu."
+       ],
+       [
+        "Cel cu multe nume / Cel fără de nume",
+        "Numirile date lucrărilor, respectiv ființei lui Dumnezeu."
+       ],
+       [
+        "origenism",
+        "Introducerea elenismului; Dumnezeu ca natură intelectuală simplă."
+       ],
+       [
+        "Varlaam",
+        "Susținea că cea mai înaltă cunoaștere e negarea rațională."
+       ],
+       [
+        "Triadele",
+        "Scrierile Sfântului Grigore Palama pentru apărarea sfinților isihaști."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Cum se împacă locurile scripturistice care spun că Dumnezeu nu poate fi văzut și că a fost văzut?",
+        "Învățătura ortodoxă este că Dumnezeu este, pe de o parte, cognoscibil, iar pe de altă parte incognoscibil: este cunoscut prin lucrările Lui, iar după ființa Lui rămâne necunoscut. Prin aceasta se împacă expresia aparent contradictorie care arată, pe de o parte, că pe Dumnezeu nimeni nu L-a văzut — „Cel ce singur are nemurire și locuiește întru lumină neapropiată; pe Care nu L-a văzut nimeni dintre oameni, nici nu poate să-L vadă”, I Timotei 6, 16 — cu cea care afirmă că Dumnezeu a fost și este văzut: „Și Cuvântul S-a făcut trup și S-a sălășluit între noi și am văzut slava Lui”, Ioan 1, 14. Pe baza acestor locuri, Sfinții Părinți dau lui Dumnezeu o mulțime de numiri, numindu-L Cel cu multe nume și arătându-L totodată ca Cel fără de nume: cea dintâi numire se referă la lucrările Lui, cea de a doua la ființa Lui."
+       ],
+       [
+        "Ce este apofatismul și de ce a fost criticat Origen?",
+        "Apofatismul înseamnă că cunoașterea lui Dumnezeu are loc prin puterea Duhului Sfânt, fiind o cunoaștere experimentală care implică conștiința că Dumnezeu este incognoscibil, de aceea ea se exprimă în termeni antinomici. Învățăturile greșite cu care s-au confruntat Părinții, și de care era învinuit chiar Origen, își aveau rădăcina într-o anumită lipsă de sensibilitate față de neputința cunoașterii lui Dumnezeu: atitudinea lui nu era în mod fundamental apofatică, ceea ce a făcut din el mai mult un filosof religios decât un teolog. În unele lucrări el admite doctrina filosofică după care Dumnezeu este o natură intelectuală simplă, ce nu admite nicio complexitate; un astfel de Dumnezeu nu este sensibil nici la crearea lumii din nimic și nu mai este Dumnezeul incognoscibil al Scripturii. El marchează astfel introducerea elenismului în Biserică, o concepție venită din afară, care își are originea în felul de a gândi propriu oamenilor, iar Biserica a luptat împotriva origenismului și a altor învățături care atentează la caracterul incognoscibil al lui Dumnezeu, înlocuind experiența adâncă a unirii cu El prin concepte filosofice."
+       ],
+       [
+        "Care sunt cele cinci puncte în care se rezumă tradiția patristică despre cunoașterea lui Dumnezeu?",
+        "Întâi, există posibilitatea naturală de cunoaștere rațională a lui Dumnezeu, dar ea este foarte anevoioasă în afara revelației supranaturale, a harului. Al doilea, cunoașterea prin credință, pe baza revelației supranaturale, este superioară cunoașterii raționale. Al treilea, în participarea la lucrarea pe care o comunică Dumnezeu, cunoașterea prin credință se dezvoltă prin purificarea de patimi; aceasta este mai presus de cunoaștere, dar nu-L exclude pe Dumnezeu drept cauză. Al patrulea, cel ce are vederea sau trăirea lui Dumnezeu are deodată conștiința că, după ființă, Dumnezeu este dincolo de această vedere. Al cincilea, trăirea apofatică a lui Dumnezeu este o caracteristică ce definește Ortodoxia în experiența Sfintei Liturghii, a Sfintelor Taine și a Ierurgiilor, și este superioară celei raționale. La acestea se adaugă precizarea Sfântului Grigore Palama împotriva lui Varlaam, care socotea că cea mai înaltă cunoaștere este negarea rațională: „altceva este vederea și altceva teologia, întrucât nu este același lucru a grăi ceva despre Dumnezeu și a dobândi și a vedea pe Dumnezeu”."
+       ]
+      ],
+      "test": [
+       [
+        "Dumnezeu este cunoscut prin:",
+        [
+         "ființa Lui",
+         "lucrările Lui",
+         "amândouă deopotrivă"
+        ],
+        1
+       ],
+       [
+        "„Cel fără de nume” se referă la:",
+        [
+         "lucrările lui Dumnezeu",
+         "ființa lui Dumnezeu",
+         "Persoanele Treimii"
+        ],
+        1
+       ],
+       [
+        "Lipsa apofatismului l-a făcut pe Origen, după curs:",
+        [
+         "eretic formal",
+         "mai mult filosof religios decât teolog",
+         "mistic"
+        ],
+        1
+       ],
+       [
+        "Varlaam susținea că cea mai înaltă cunoaștere este:",
+        [
+         "vederea luminii",
+         "negarea rațională",
+         "credința"
+        ],
+        1
+       ],
+       [
+        "În cunoașterea apofatică, coborârea lui Dumnezeu se face prin:",
+        [
+         "ființă",
+         "energii",
+         "ipostas"
+        ],
+        1
+       ]
+      ]
+     },
+     {
+      "titlu": "15. Ființa și lucrările necreate ale lui Dumnezeu",
+      "intro": "Mântuirea are ca scop unirea omului cu Dumnezeu, dar Dumnezeu nu Se împărtășește după ființă. Capitolul expune învățătura despre energiile necreate, temeiurile ei scripturistice, deosebirea dintre potență și act, și răspunsul la obiecția că ar face din Dumnezeu o realitate compusă.",
+      "retine": "Dumnezeu nu Se împărtășește nouă după ființa și ipostasurile Sfintei Treimi; Se împărtășește numai după lucrările Sale. Lucrările care izvorăsc din ființa divină și se lasă împărtășite sunt necreate, nedespărțite de ființa lui Dumnezeu, dar distincte de ea.",
+      "ob": [
+       "să arăți scopul mântuirii și antinomia împărtășirii",
+       "să dai dovezile scripturistice pentru energiile necreate",
+       "să explici deosebirea dintre potență și act",
+       "să răspunzi la obiecția compunerii",
+       "să arăți de ce lucrarea e una și multiplă deodată"
+      ],
+      "puncte": [
+       "Mântuirea are ca scop unirea omului cu Dumnezeu. Mântuitorul făgăduiește celor ce vor împlini poruncile Sale că Se va sălășlui cu Tatăl în ei: „Dacă Mă iubește cineva, va păzi cuvântul Meu, și Tatăl Meu îl va iubi, și vom veni la el și vom face locaș la el” (Ioan 14, 23).",
+       "Scriptura arată, pe de o parte, că Dumnezeu este comunicabil, iar pe de altă parte că nu Se comunică. Sfântul Grigore Palama spune că natura divină trebuie să fie în același timp neîmpărtășibilă și, într-un anumit sens, împărtășibilă, iar acestea trebuie afirmate amândouă deodată.",
+       "Dumnezeu nu Se împărtășește nouă după ființa și ipostasurile Sfintei Treimi. În ipostas, unirea nu a avut loc decât o dată, prin Fiul întrupat. Dumnezeu Se împărtășește numai după lucrările Sale: nu după ființă, ci celor vrednici prin har.",
+       "Tradiția patristică a arătat că lucrările care izvorăsc din ființa divină și se lasă împărtășite sunt necreate, nedespărțite de ființa lui Dumnezeu, dar distincte de ea.",
+       "Dovezi scripturistice pentru har ca energii necreate: Schimbarea la Față a lui Hristos (Matei 17, 2); „în zilele din urmă, zice Domnul, voi vărsa din Duhul Meu peste tot trupul” (Fapte 2, 17); și lumina de pe drumul Damascului — „am văzut, o rege, la amiază, în calea mea, o lumină din cer, mai puternică decât strălucirea soarelui, strălucind împrejurul meu și a celor ce mergeau împreună cu mine” (Fapte 26, 13–14).",
+       "După Sfântul Grigore Palama, energiile necreate sunt relații ale ființei lui Dumnezeu cu creația; el precizează însă că existența lor nu depinde în mod necesar de existența creației, deoarece Dumnezeu are unele dintre aceste energii în relație cu ideile eterne ale lumii, care sunt în El.",
+       "Deosebirea dintre potență și act: ca potență, energiile dumnezeiești există deodată cu ființa divină, dar ca acte și lucrări aceste potențe devin realități prin voia lui Dumnezeu. El le poate face active pe unele chiar înainte de lume, deoarece poate gândi totul din veșnicie.",
+       "Părinții au arătat că există o veșnică iradiație a ființei divine, care poate fi comparată cu lumina soarelui ce se revarsă în afară. Termenul „în afară” rămâne pentru ei inadecvat, deoarece acest „afară” există odată cu creația; trebuie însă precizat că, chiar înainte de creație, exista un loc în care era posibil să fie așezată creația.",
+       "După ființa Sa, Dumnezeu este arătat ca Cel fără nume; după lucrările Sale, însă, este Cel cu multe nume.",
+       "Energiile necreate înseamnă posibilitatea lui Dumnezeu de a Se manifesta în chipuri diferite, în actele Lui. Fără această posibilitate, Dumnezeu nu ar fi liber.",
+       "Obiecția adversarilor: învățătura răsăriteană despre ființă și energii L-ar transforma pe Dumnezeu într-o realitate compusă.",
+       "Răspunsul Părinților: lucrarea nu face compusă ființa, ci este o manifestare a ei și ține de firea ființei. Ființa fără putere sau lucrare nu poate exista, după cum nici lucrarea fără ființă; nu poate fi ceva compus cu propria sa lucrare, după cum nu este compusă raza pentru că luminează.",
+       "Adversarii energiilor necreate confundau o abstracție a minții cu realitatea. Sfântul Grigore Palama: „Ființa fără energie este o iluzie regretabilă”.",
+       "Despre ființa lui Dumnezeu, Palama arată că ea nu poate fi așa cum o gândim noi printr-un concept rațional care reduce totul la o singură categorie, simplitatea. Unitatea lui Dumnezeu nu este o abstracție filosofică, ci realitatea vie, trăită concret ca bogăție infinită, și nu exclude distincția.",
+       "Această unitate face ca posibilitățile de manifestare ale lui Dumnezeu să fie unitare și conforme cu ființa Lui; de aceea teologia răsăriteană vorbește când de un număr nesfârșit de lucrări, când de una singură. Lucrarea lui Dumnezeu este una pentru că este manifestarea ființei Lui, și este multiplă pentru că lucrarea Lui este multiformă și diferită."
+      ],
+      "extra": [
+       "Sursa: cursul Prof. dr. Vasile Cristescu, varianta din 18 decembrie 2026, capitolul „Ființa și lucrările necreate ale lui Dumnezeu”.",
+       "Antinomia pe care o formulează Palama trebuie dată la examen ca antinomie, nu dezlegată: natura divină este deodată neîmpărtășibilă și, într-un anumit sens, împărtășibilă, iar amândouă trebuie afirmate deodată. Cine „rezolvă” contradicția alegând una dintre laturi pierde tocmai învățătura.",
+       "Deosebirea dintre potență și act lămurește întrebarea care se pune totdeauna aici, dacă energiile depind de existența creației: ca potență, ele există deodată cu ființa divină, deci din veșnicie; ca acte, devin realități prin voia lui Dumnezeu. De aceea Palama poate spune că existența lor nu atârnă de existența creației.",
+       "Răspunsul la obiecția compunerii merită reținut cu comparația cu care îl dă cursul, fiindcă e cea mai limpede: nu poate fi ceva compus cu propria sa lucrare, după cum nu este compusă raza pentru că luminează. Iar formula finală a lui Palama, „ființa fără energie este o iluzie regretabilă”, încheie argumentul.",
+       "Ultimul paragraf lămurește o nedumerire de vocabular care încurcă mulți studenți: de ce se vorbește uneori de o singură lucrare și alteori de lucrări nenumărate. Răspunsul e că lucrarea este una pentru că e manifestarea ființei, și multiplă pentru că e multiformă și diferită."
+      ],
+      "termeni": [
+       [
+        "energii necreate",
+        "Lucrările izvorâte din ființa divină, nedespărțite de ea, dar distincte."
+       ],
+       [
+        "neîmpărtășibil / împărtășibil",
+        "Antinomia pe care Palama cere să o afirmăm deodată."
+       ],
+       [
+        "potență și act",
+        "Energiile există deodată cu ființa; devin lucrări prin voia lui Dumnezeu."
+       ],
+       [
+        "iradiație a ființei",
+        "Comparația cu lumina soarelui care se revarsă."
+       ],
+       [
+        "idei eterne ale lumii",
+        "Rațiunile lucrurilor aflate în Dumnezeu înainte de creație."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Cum Se împărtășește Dumnezeu omului?",
+        "Mântuirea are ca scop unirea omului cu Dumnezeu, iar Mântuitorul făgăduiește celor ce vor împlini poruncile Sale că Se va sălășlui cu Tatăl în ei, după cuvântul de la Ioan 14, 23. Scriptura arată însă deodată că Dumnezeu este comunicabil și că nu Se comunică, iar Sfântul Grigore Palama spune că natura divină trebuie să fie în același timp neîmpărtășibilă și, într-un anumit sens, împărtășibilă, aceste două lucruri trebuind afirmate amândouă deodată. Dezlegarea este că Dumnezeu nu Se împărtășește nouă după ființa și ipostasurile Sfintei Treimi — în ipostas unirea nu a avut loc decât o dată, prin Fiul întrupat — ci Se împărtășește numai după lucrările Sale, celor vrednici prin har. Tradiția patristică a arătat că lucrările care izvorăsc din ființa divină și se lasă împărtășite sunt necreate, nedespărțite de ființa lui Dumnezeu, dar distincte de ea; dovezile scripturistice sunt Schimbarea la Față, Matei 17, 2, Fapte 2, 17 și lumina de pe drumul Damascului, Fapte 26, 13–14."
+       ],
+       [
+        "Depind energiile necreate de existența creației?",
+        "Nu. După Sfântul Grigore Palama, energiile necreate sunt relații ale ființei lui Dumnezeu cu creația, dar el precizează că existența lor nu depinde în mod necesar de existența creației, deoarece Dumnezeu are unele dintre aceste energii în relație cu ideile eterne ale lumii, care sunt în El. Lămurirea vine din deosebirea dintre potență și act: ca potență, energiile dumnezeiești există deodată cu ființa divină, dar ca acte și lucrări aceste potențe devin realități prin voia lui Dumnezeu, Care le poate face active pe unele chiar înainte de lume, de vreme ce poate gândi totul din veșnicie. Părinții au arătat că există o veșnică iradiație a ființei divine, care poate fi comparată cu lumina soarelui ce se revarsă în afară, deși termenul „în afară” le rămâne inadecvat, fiindcă acest „afară” există odată cu creația."
+       ],
+       [
+        "Cum se răspunde obiecției că învățătura despre energii L-ar face pe Dumnezeu compus?",
+        "Obiecția a fost adusă împotriva învățăturii răsăritene despre ființă și energii, susținând că aceasta L-ar transforma pe Dumnezeu într-o realitate compusă. Părinții au răspuns că lucrarea nu face compusă ființa, ci este o manifestare a ei și ține de firea ființei: ființa fără putere sau lucrare nu poate exista, după cum nici lucrarea fără ființă, și nu poate fi ceva compus cu propria sa lucrare, după cum nu este compusă raza pentru că luminează. Adversarii energiilor necreate confundau astfel o abstracție a minții cu realitatea, iar Sfântul Grigore Palama spune limpede: „Ființa fără energie este o iluzie regretabilă”. El arată mai departe că ființa lui Dumnezeu nu poate fi așa cum o gândim noi printr-un concept rațional care reduce totul la o singură categorie, simplitatea: unitatea lui Dumnezeu nu este o abstracție filosofică, ci realitatea vie, trăită concret ca bogăție infinită, și nu exclude distincția. De aceea teologia răsăriteană vorbește când de un număr nesfârșit de lucrări, când de una singură — lucrarea este una pentru că este manifestarea ființei Lui, și multiplă pentru că este multiformă și diferită."
+       ]
+      ],
+      "test": [
+       [
+        "Dumnezeu Se împărtășește omului:",
+        [
+         "după ființă",
+         "după lucrările Sale, prin har",
+         "după ipostas"
+        ],
+        1
+       ],
+       [
+        "Unirea în ipostas a avut loc:",
+        [
+         "la fiecare Liturghie",
+         "o singură dată, prin Fiul întrupat",
+         "niciodată"
+        ],
+        1
+       ],
+       [
+        "Ca potență, energiile dumnezeiești există:",
+        [
+         "numai odată cu creația",
+         "deodată cu ființa divină",
+         "numai după Întrupare"
+        ],
+        1
+       ],
+       [
+        "La obiecția compunerii, Părinții răspund că:",
+        [
+         "Dumnezeu este compus",
+         "nu e compus ceva cu propria sa lucrare, cum nu e compusă raza pentru că luminează",
+         "energiile sunt create"
+        ],
+        1
+       ],
+       [
+        "„Ființa fără energie este o iluzie regretabilă” aparține:",
+        [
+         "lui Varlaam",
+         "Sfântului Grigore Palama",
+         "lui Origen"
+        ],
+        1
+       ]
       ]
      }
     ]
@@ -6395,6 +7189,12 @@ window.PLATFORMA = {
    ],
    "nota": "Seminarul face 3 puncte din nota semestrului I: portofoliul 1 punct, testările neanunțate 2 puncte. Prezența minimă este 75%; fără ea nu se poate intra nici în examen, nici în restanță, și seminarul se reface.",
    "predat": [
+    {
+     "ce": "Portofoliul cu cele 12 fișe de lectură",
+     "cand": "La ultimul seminar al grupei",
+     "cum": "Toate fișele se completează de mână și se leagă în ordinea temelor. Prima pagină cuprinde denumirea facultății, titlul „Portofoliu la Istoria și Filosofia Religiilor”, numele și prenumele studentului, grupa și anul de studiu. Cele douăsprezece teme: T1 Iliada și Odiseea; T2 Moira grecilor și conceptul de destin în cultura românească; T3 Elemente religioase în opera lui Ovidiu; T4 Influențe grecești în creștinismul răsăritean; T5 Este creștinismul o religie misterică?; T6 India în cultura occidentală în trecut și în prezent; T7 Triada hindusă și Absolutul; T8 Dharma, karma, samsara și moksa: precizări terminologice; T9 Reglementarea vieții morale individuale și sociale în hinduism și creștinism; T10 Mistica upanișadică și mistica creștină: convergențe și antinomii; T11 Yoga și isihasmul, o falsă identitate; T12 Yoga, da; rugăciune, nu! Fascinația contemporană pentru spiritualitatea Orientului. Paginile din Achimescu pentru ultimele trei teme: T10 pp. 57–68, T11 pp. 182–196, T12 pp. 197–201, care le cuprinde și pe cele de la T11.",
+     "stare": "Obligatoriu"
+    },
     {
      "ce": "Portofoliul semestrial",
      "cand": "La ultimul seminar",
@@ -28334,7 +29134,7 @@ window.PLATFORMA = {
    "nume": "Managementul organizațiilor filantropice",
    "scurt": "MOF",
    "stare": {
-    "text": "Proiect de laborator",
+    "text": "Proiect + colocviu",
     "tip": "planificat"
    },
    "orar": "Laborator joia (grupele 3 și 4: 17:00–18:00).",
@@ -28372,6 +29172,10 @@ window.PLATFORMA = {
      "leg": "f:1LgceKLzZHC-y-PHT3vbFARNpilx-S39_",
      "fel": "docx"
     }
+   ],
+   "examen": [
+    "Subiectele de examen, douăzeci și opt la număr, fiecare cu două cerințe. Întrebările de teorie: cum se numește disciplina; definiția managementului; ce este un ONG și cum se definește ONG-ul filantropic; diferența dintre un ONG și o parohie din perspectivă socială; cum poate deveni parohia o organizație filantropică; ce este filantropia și filantropia în Sfânta Scriptură; când și cine a introdus filantropia în creștinism; vasiliadele; filantropie și Liturghie; ce este un serviciu social; nomenclatorul serviciilor sociale, HG 867/2015, rolul și componența lui; acreditarea unui furnizor de servicii sociale; licențierea unui serviciu social; standardele minime de calitate; evaluarea și autoevaluarea în serviciile de asistență socială; tipurile de beneficiari; managementul serviciilor sociale; etapele unui proiect social; minimum cinci surse de finanțare pentru un ONG; oportunitățile și etapele înființării unui ONG; sponsorizarea și scopul ei; economia socială; tipuri de management; cum poate fi un preot sau un asistent social un bun manager; istoricul și componența Federației Filantropia a Patriarhiei Române; programul social-filantropic al Bisericii; Statutul BOR cu programul de asistență socială; comitetul parohial și rolul lui social; partenerii publici și cei privați ai parohiei sau ai ONG-ului; grupul parohial de tineret și rolul lui; centrul de tineret și voluntariat; centrul de excelență pentru dezvoltarea resurselor intelectuale și culturale; centrul de creație, artă și tradiție; vizitele pastorale; preotul ca rugător și filantrop; misiunea socială în parohie.",
+    "Cerințele practice cer exemple: instituții cu care se încheie parteneriate sociale; activități social-culturale cu membrii comunității parohiale; activități educaționale cu copiii din parohie; grupuri vulnerabile din parohie, cu trăsăturile bătrânilor singuri la domiciliu și ale persoanelor cu boli cronice și paliative; bune practici în asistența socială a comunității eclesiale, cu un model de mănăstire din România și unul din categoria ONG."
    ],
    "materie": {
     "sursa": "Module scrise după „Managementul organizațiilor filantropice. Prezentarea laboratorului”, de Lect. dr. pr. Ilarion Mâță, cele 14 teme ale laboratorului, și după Statutul BOR unde prezentarea trimite la el. Nu înlocuiesc prezentarea de laborator.",
@@ -30407,8 +31211,9 @@ window.PLATFORMA = {
   {
    "grup": "Pentru toate materiile",
    "puncte": [
-    "Calendarul sesiunii: datele și sălile examenelor. Pe 9 decembrie s-a pus pe grupul de anunțuri un vot dacă anul e de acord cu propunerea de calendar, deci datele nu sunt încă fixate.",
-    "Materia exactă de examen, acolo unde profesorul nu a anunțat-o încă."
+    "Sălile examenelor. Datele sunt fixate și trecute la termene; calendarul a fost votat de an și comunicat părinților profesori.",
+    "Materia exactă de examen, acolo unde profesorul nu a anunțat-o încă.",
+    "Două zile din sesiune sunt libere, fiind sărbători: 19 ianuarie, Boboteaza pe stil vechi, și 2 februarie, Întâmpinarea Domnului."
    ]
   },
   {
@@ -30416,7 +31221,6 @@ window.PLATFORMA = {
    "puncte": [
     "Cursul de Catehetică și Omiletică.",
     "Cursul de Spiritualitate.",
-    "Cursul de Dogmatică de după 7 noiembrie.",
     "Lista celor 15 teme de la Morală.",
     "Programa catehetică.",
     "Foundoulis, „Dialoguri liturgice”, volumul 3.",
