@@ -8824,7 +8824,6 @@ window.PLATFORMA = {
     }
    ],
    "lipseste": [
-    "Lecturile pentru T10, T11 și T12",
     "Lista completă de pagini pentru examen",
     "Din „Religii ale lumii antice”: paginile 292–293 și 310–317, care nu erau în lista de examen"
    ],
@@ -8862,7 +8861,7 @@ window.PLATFORMA = {
     "Fișa model are trei rubrici: A. idei principale; B. un aspect care mi-a atras atenția; C. observații din seminar."
    ],
    "materie": {
-    "sursa": "Modulele 1–5, despre India, sunt alcătuite din rezumatul de test al lecturilor (Achimescu, „India. Religie și filosofie”; M. Itu; M. Handoca). Modulele 6–15, despre religia grecilor, sunt scrise direct din Pr. Nicolae Achimescu, „Religii ale lumii antice”, paginile anunțate pentru examen: 282–291, 294–309 și 318–334. Modulele 16–20 sunt scrise din „India. Religie și filosofie”, paginile 118–156 (lecturile temelor T8 și T9). Modulele 21–28 sunt scrise capitol cu capitol din aceeași carte, capitolul al II-lea, Vedismul și postvedismul, paginile 24–88. Modulele 29–41 sunt scrise din capitolul al III-lea, Hinduismul, de la un capăt la altul, paginile 89–254. Modulul 42 e scris din capitolul al IV-lea, Jainismul, paginile 256–272, iar modulele 43–59 din capitolul al V-lea, Budismul, de la un capăt la altul, paginile 276–360. Cu modulul 59 cartea e acoperită în întregime. Nu înlocuiesc cartea",
+    "sursa": "Ultimele două module, despre yoga și isihasm și despre fascinația pentru spiritualitatea Orientului, răspund temelor 11 și 12 ale seminarului: partea despre yoga vine din Achimescu, iar partea creștină stă pe învățătura ortodoxă, fiindcă biblioteca nu are un text comparativ al profesorului. Modulele 1–5, despre India, sunt alcătuite din rezumatul de test al lecturilor (Achimescu, „India. Religie și filosofie”; M. Itu; M. Handoca). Modulele 6–15, despre religia grecilor, sunt scrise direct din Pr. Nicolae Achimescu, „Religii ale lumii antice”, paginile anunțate pentru examen: 282–291, 294–309 și 318–334. Modulele 16–20 sunt scrise din „India. Religie și filosofie”, paginile 118–156 (lecturile temelor T8 și T9). Modulele 21–28 sunt scrise capitol cu capitol din aceeași carte, capitolul al II-lea, Vedismul și postvedismul, paginile 24–88. Modulele 29–41 sunt scrise din capitolul al III-lea, Hinduismul, de la un capăt la altul, paginile 89–254. Modulul 42 e scris din capitolul al IV-lea, Jainismul, paginile 256–272, iar modulele 43–59 din capitolul al V-lea, Budismul, de la un capăt la altul, paginile 276–360. Cu modulul 59 cartea e acoperită în întregime. Nu înlocuiesc cartea",
     "capitole": [
      {
       "titlu": "1. Orientul și Occidentul",
@@ -18000,6 +17999,239 @@ window.PLATFORMA = {
         1
        ]
       ]
+     },
+     {
+      "titlu": "60. Yoga și isihasmul: o falsă identitate",
+      "intro": "Tema a unsprezecea a seminarului cere o comparație pe care literatura de popularizare o face adesea în grabă: tehnica respirației, poziția trupului, repetarea unei formule, concentrarea asupra unui punct al corpului. Asemănările de suprafață sunt reale, iar tocmai de aceea comparația trebuie făcută cu exactitate: ele privesc mijloacele, nu ținta, iar ținta este cea care deosebește cele două căi până la capăt.",
+      "retine": "Deosebirea nu stă în tehnică, ci în ceea ce se caută și în Cine răspunde. Yoga urmărește izolarea sinelui, kaivalya, prin suprimarea stărilor de conștiință; isihasmul urmărește unirea cu Dumnezeul cel personal, prin lucrarea harului, și rămâne rugăciune adresată cuiva, nu tehnică de suprimare.",
+      "ob": [
+       "să numești asemănările de suprafață dintre yoga și isihasm",
+       "să arăți ce urmărește yoga, cu definiția lui Patanjali",
+       "să arăți ce urmărește rugăciunea inimii",
+       "să deosebești izolarea de unirea personală",
+       "să explici de ce tehnica nu este criteriul"
+      ],
+      "puncte": [
+       "Asemănările de suprafață, care explică de ce comparația se face: amândouă cer retragere, liniște, o așezare anume a trupului, luare-aminte la respirație, repetarea stăruitoare a unei formule scurte și concentrarea atenției într-un punct, inclusiv în zona inimii.",
+       "Amândouă cer îndrumare: yoga nu poate fi însușită singur, ci sub conducerea unui guru, fiindcă are o structură inițiatică; isihasmul cere duhovnic, fiindcă fără el rătăcirea este socotită aproape sigură.",
+       "Amândouă cer vreme îndelungată și o viață așezată: nu sunt deprinderi care se iau în câteva ședințe.",
+       "Aici se opresc asemănările. Ceea ce urmează le desparte.",
+       "Ce urmărește yoga, după definiția lui Patanjali: suprimarea stărilor de conștiință. Ceea ce se suprimă dintâi este fluxul continuu al gândurilor; scopul este înlăturarea conștiinței obișnuite în favoarea uneia calitativ deosebite.",
+       "Capătul drumului în yoga: eliberarea finală, kaivalya, adică izolarea desăvârșită a sinelui, purușa, de materie, prakriti. Cuvântul însuși înseamnă singurătate, izolare.",
+       "Ce fel de eliberare este aceasta: nu o întâlnire, ci o desprindere. Sinele nu se unește cu cineva, ci se descoperă pe sine ca fiind dintotdeauna liber și nelegat.",
+       "Ce urmărește rugăciunea inimii: nu suprimarea conștiinței, ci adunarea minții în inimă și statornicia ei înaintea lui Dumnezeu. Mintea nu se golește, ci se umple de un singur lucru.",
+       "Formula însăși arată deosebirea: „Doamne, Iisuse Hristoase, Fiul lui Dumnezeu, miluiește-mă pe mine, păcătosul.” Este o chemare adresată unei Persoane și o cerere de milă, nu o silabă fără înțeles, aleasă pentru puterea ei sonoră.",
+       "Cuvântul isihie înseamnă liniște, tăcere, pace. Nu este însă tăcerea golului, ci liniștea celui care ascultă.",
+       "Lucrătorul rugăciunii nu urcă prin propria tehnică: ceea ce se cere este pocăința, iar ceea ce lucrează este harul. Nicio treaptă nu se dobândește prin îndemânare.",
+       "Temeiul dogmatic al deosebirii: după învățătura Sfântului Grigorie Palama, omul se unește cu Dumnezeu prin lucrările Lui necreate, nu prin ființa Lui, care rămâne de nepătruns. Unirea este reală, dar nu desființează deosebirea dintre Creator și făptură.",
+       "De aceea isihasmul nu poate sfârși în contopire: cel care se roagă rămâne el însuși, iar Dumnezeu rămâne Dumnezeu. În misticile indiene, dimpotrivă, varianta cea mai răspândită este contopirea sinelui individual cu Absolutul, cu anihilarea oricărei urme de individualitate.",
+       "Al doilea temei al deosebirii: trupul. În yoga, trupul este unealta prin care se obține desprinderea de materie. În isihasm, trupul este părtaș la rugăciune și la sfințire, fiindcă este templu al Duhului Sfânt și fiindcă Hristos S-a întrupat.",
+       "Primejdia practică, pe care o semnalează scrierile filocalice: luarea-aminte la respirație și la inimă nu este rugăciunea, ci numai un ajutor. Cine le ia drept rugăciune ajunge la o stare sufletească plăcută și la înșelare, nu la întâlnire.",
+       "Criteriul de judecată, așadar, nu este tehnica, ci trei lucruri: cui te adresezi, ce ceri și ce primești. Rugăciunea inimii se adresează lui Hristos, cere milă și primește har.",
+       "Formularea care închide tema: asemănarea procedeelor nu dovedește identitatea căilor, după cum asemănarea a două drumuri la început nu spune nimic despre unde ajung."
+      ],
+      "termeni": [
+       [
+        "isihie",
+        "Liniște, tăcere, pace; nu tăcerea golului, ci liniștea celui care ascultă."
+       ],
+       [
+        "rugăciunea inimii",
+        "Rugăciunea lui Iisus, chemare adresată unei Persoane și cerere de milă."
+       ],
+       [
+        "kaivalya",
+        "Eliberarea finală în yoga: izolarea desăvârșită a sinelui de materie; cuvântul înseamnă singurătate."
+       ],
+       [
+        "purușa și prakriti",
+        "Sinele și materia, a căror desprindere este ținta yoga."
+       ],
+       [
+        "lucrări necreate",
+        "Energiile prin care, după Sfântul Grigorie Palama, omul se unește cu Dumnezeu, ființa Lui rămânând de nepătruns."
+       ],
+       [
+        "înșelare",
+        "Starea celui care ia o simțire plăcută drept lucrare a harului."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt asemănările dintre yoga și isihasm?",
+        "Amândouă cer retragere și liniște, o așezare anume a trupului, luare-aminte la respirație, repetarea stăruitoare a unei formule scurte, concentrarea atenției, îndrumare de la un învățător și vreme îndelungată. Toate acestea privesc însă mijloacele."
+       ],
+       [
+        "Ce urmărește yoga și cum o definește Patanjali?",
+        "Patanjali o definește ca suprimare a stărilor de conștiință, ceea ce se suprimă dintâi fiind fluxul continuu al gândurilor. Ținta este eliberarea finală, kaivalya, adică izolarea desăvârșită a sinelui de materie; cuvântul însuși înseamnă singurătate."
+       ],
+       [
+        "Ce urmărește rugăciunea inimii?",
+        "Nu suprimarea conștiinței, ci adunarea minții în inimă și statornicia ei înaintea lui Dumnezeu. Mintea nu se golește, ci se umple de un singur lucru, iar formula însăși este o chemare adresată unei Persoane și o cerere de milă."
+       ],
+       [
+        "De ce isihasmul nu poate sfârși în contopire?",
+        "Pentru că, după învățătura Sfântului Grigorie Palama, unirea se face prin lucrările necreate ale lui Dumnezeu, nu prin ființa Lui. Unirea este reală, dar deosebirea dintre Creator și făptură rămâne: cel care se roagă rămâne el însuși."
+       ],
+       [
+        "De ce nu este tehnica criteriul de judecată?",
+        "Pentru că asemănarea procedeelor nu dovedește identitatea căilor. Criteriul este întreit: cui te adresezi, ce ceri și ce primești. Rugăciunea inimii se adresează lui Hristos, cere milă și primește har."
+       ]
+      ],
+      "test": [
+       [
+        "Kaivalya înseamnă:",
+        [
+         "unire cu Absolutul personal",
+         "izolare desăvârșită a sinelui",
+         "iluminare colectivă"
+        ],
+        1
+       ],
+       [
+        "Patanjali definește yoga ca:",
+        [
+         "unire cu Dumnezeu",
+         "suprimare a stărilor de conștiință",
+         "cunoaștere a Vedelor"
+        ],
+        1
+       ],
+       [
+        "După Sfântul Grigorie Palama, unirea cu Dumnezeu se face prin:",
+        [
+         "ființa Lui",
+         "lucrările Lui necreate",
+         "efortul ascetic singur"
+        ],
+        1
+       ],
+       [
+        "În isihasm, luarea-aminte la respirație este:",
+        [
+         "rugăciunea însăși",
+         "un ajutor, nu rugăciunea",
+         "o practică interzisă"
+        ],
+        1
+       ],
+       [
+        "În isihasm, trupul este:",
+        [
+         "unealtă de desprindere de materie",
+         "părtaș la rugăciune și la sfințire",
+         "indiferent"
+        ],
+        1
+       ]
+      ],
+      "extra": [
+       "Materialul despre yoga vine din Pr. Nicolae Achimescu, „India. Religie și filosofie”, p. 182–201, cu definiția lui Patanjali și eliberarea finală; partea despre isihasm stă pe învățătura ortodoxă a rugăciunii inimii și pe deosebirea palamită dintre ființă și lucrările necreate, fiindcă biblioteca nu are încă un text comparativ al profesorului."
+      ]
+     },
+     {
+      "titlu": "61. „Yoga, da; rugăciune, nu!” Fascinația pentru spiritualitatea Orientului",
+      "intro": "Tema a douăsprezecea pornește de la o constatare, nu de la o controversă: astăzi, în Occident, practici venite din India sunt primite fără rezervă de oameni care privesc rugăciunea creștină cu neîncredere. Întrebarea seminarului este de ce, iar răspunsul cere mai întâi să înțelegem ce anume caută omul acolo.",
+      "retine": "Ceea ce atrage nu este, de obicei, doctrina indiană, ci forma: o practică fără pretenții dogmatice, care cere exerciții și nu convertire, dă rezultate măsurabile și lasă libertatea de a nu te supune nimănui. Rugăciunea cere exact ce lipsește din acest tablou: o relație, ascultare și o schimbare a vieții.",
+      "ob": [
+       "să arăți ce anume atrage în practicile orientale",
+       "să explici de ce rugăciunea este privită cu neîncredere",
+       "să arăți ce se pierde când yoga este luată ca simplă gimnastică",
+       "să dai o judecată ortodoxă așezată, fără dispreț și fără confuzie"
+      ],
+      "puncte": [
+       "Prima pricină a fascinației: forma tehnică. Occidentalul de astăzi este deprins să caute metode, iar o practică prezentată ca metodă, cu trepte și cu rezultate, i se pare serioasă.",
+       "A doua: nu cere credință, cel puțin nu de la început. Se poate începe fără a mărturisi nimic, ceea ce pentru omul care se ferește de angajamente este o ușurare.",
+       "A treia: nu cere ascultare de o instituție. Într-o vreme de neîncredere față de instituții, aceasta cântărește mult.",
+       "A patra: rezultatul se simte. Liniștirea trupului și a respirației are efecte reale și imediate, pe care rugăciunea nu le făgăduiește.",
+       "A cincea: lipsa cerinței morale explicite. Yoga, așa cum este propusă în Occident, nu cere pocăință; iar pocăința este tocmai ceea ce omul de astăzi primește cel mai greu.",
+       "De ce este privită rugăciunea cu neîncredere: fiindcă ea presupune un Cineva căruia i te adresezi, iar aceasta cere o hotărâre, nu un exercițiu.",
+       "A doua pricină a neîncrederii: rugăciunea nu garantează rezultat. Ea nu se poate măsura, iar uscăciunea face parte din ea.",
+       "A treia: a fost adesea înfățișată ca formalitate, ca obicei de duminică, fără conținut. Unde a fost trăită așa, reproșul are temei.",
+       "Observația care trebuie făcută fără înconjur: o parte din vina acestei imagini ne aparține. Unde rugăciunea a fost predată ca datorie și nu ca întâlnire, nu e de mirare că omul caută în altă parte ceea ce nu i s-a arătat acasă.",
+       "Ce se pierde când yoga este luată ca simplă gimnastică: tocmai contextul ei. În tradiția indiană, exercițiile trupești sunt treptele a treia și a patra ale unui drum cu opt trepte, al cărui capăt este izolarea sinelui de materie.",
+       "A spune că sunt doar exerciții fizice este, așadar, o sărăcire a lor, nu o apărare: le desparte de ceea ce le dă rostul.",
+       "Judecata ortodoxă așezată are două jumătăți, iar amândouă trebuie rostite.",
+       "Întâi: nu se disprețuiește. Căutarea omului care ajunge acolo este adevărată, iar neliniștea lui este reală. Dispretul față de căutare închide orice vorbire.",
+       "Apoi: nu se amestecă. Cele două căi au ținte deosebite, iar amestecul lor nu dă o cale mai bogată, ci una care nu duce nicăieri, fiindcă pleacă în două direcții deodată.",
+       "Ce se poate spune cu temei: deprinderile trupești de liniștire nu sunt rele în sine; devin altceva când sunt legate de o metafizică a izolării și când iau locul rugăciunii.",
+       "Întrebarea pe care creștinul trebuie să și-o pună întâi, înainte de a răspunde altora: de ce pare rugăciunea mai puțin atrăgătoare decât o tehnică. Dacă răspunsul este că nu a fost deprinsă niciodată cu adevărat, atunci acolo este lucrul de făcut.",
+       "Cuvântul Sfântului Apostol Pavel rămâne măsura: „Toate îmi sunt îngăduite, dar nu toate îmi folosesc. Toate îmi sunt îngăduite, dar nu mă voi lăsa biruit de ceva” (I Corinteni 6, 12).",
+       "Iar criteriul final nu este cel al eficienței, ci al ținței: „Căutați mai întâi împărăția lui Dumnezeu și dreptatea Lui, și toate acestea se vor adăuga vouă” (Matei 6, 33)."
+      ],
+      "termeni": [
+       [
+        "sincretism",
+        "Amestecul a două căi cu ținte deosebite; nu dă o cale mai bogată, ci una fără direcție."
+       ],
+       [
+        "uscăciune",
+        "Starea rugăciunii fără simțire, parte firească a ei; una dintre pricinile pentru care rugăciunea pare mai puțin atrăgătoare decât o tehnică."
+       ],
+       [
+        "cele opt trepte",
+        "Drumul yoga, în care exercițiile trupești sunt treptele a treia și a patra, nu un scop în sine."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce anume atrage în practicile orientale?",
+        "Forma tehnică, cu trepte și rezultate; faptul că nu cer credință de la început; că nu cer ascultare de o instituție; că rezultatul se simte îndată; și că nu cer pocăință, lucrul pe care omul de astăzi îl primește cel mai greu."
+       ],
+       [
+        "De ce este rugăciunea privită cu neîncredere?",
+        "Fiindcă presupune Cineva căruia i te adresezi, deci o hotărâre, nu un exercițiu; fiindcă nu garantează rezultat și nu se poate măsura, uscăciunea făcând parte din ea; și fiindcă a fost adesea înfățișată ca formalitate, iar unde a fost trăită așa, reproșul are temei."
+       ],
+       [
+        "Ce se pierde când yoga este luată ca simplă gimnastică?",
+        "Contextul ei: în tradiția indiană exercițiile trupești sunt treptele a treia și a patra ale unui drum cu opt trepte, al cărui capăt este izolarea sinelui de materie. A le numi simple exerciții fizice le desparte de ceea ce le dă rostul."
+       ],
+       [
+        "Care este judecata ortodoxă așezată?",
+        "Are două jumătăți: nu se disprețuiește, fiindcă neliniștea celui care caută este reală și disprețul închide orice vorbire; și nu se amestecă, fiindcă cele două căi au ținte deosebite, iar amestecul nu dă o cale mai bogată, ci una care pleacă în două direcții deodată."
+       ]
+      ],
+      "test": [
+       [
+        "În drumul yoga, exercițiile trupești sunt:",
+        [
+         "scopul practicii",
+         "treptele a treia și a patra din opt",
+         "ultima treaptă"
+        ],
+        1
+       ],
+       [
+        "„Toate îmi sunt îngăduite, dar nu toate îmi folosesc” se află la:",
+        [
+         "I Corinteni 6, 12",
+         "Matei 6, 33",
+         "Romani 12, 2"
+        ],
+        0
+       ],
+       [
+        "Judecata ortodoxă așezată cere:",
+        [
+         "dispreț față de căutare",
+         "nici dispreț, nici amestec",
+         "primirea practicii ca neutră"
+        ],
+        1
+       ],
+       [
+        "Uscăciunea în rugăciune este:",
+        [
+         "semn că rugăciunea e greșită",
+         "parte firească a ei",
+         "pricină de a o părăsi"
+        ],
+        1
+       ]
+      ],
+      "extra": [
+       "Partea despre yoga stă pe Achimescu, „India. Religie și filosofie”; partea despre felul în care este primită astăzi în Occident și judecata ortodoxă stau pe învățătura Bisericii, fiindcă biblioteca nu are încă textul profesorului pe această temă."
+      ]
      }
     ]
    }
@@ -18065,8 +18297,7 @@ window.PLATFORMA = {
    "lipseste": [
     "Capitolele de examen din Braniște",
     "Foundoulis, volumul 3",
-    "Din Braniște, nescrise: stilurile apusene și arhitectura bisericească la români (p. 475–570)",
-    "Imnografia (temele 11–12): nu este în volumul I din Braniște"
+    "Pentru imnografie (temele 11–12), volumul al II-lea din Braniște: modulele stau deocamdată pe cărțile de cult"
    ],
    "resurse": [
     {
@@ -18268,7 +18499,7 @@ window.PLATFORMA = {
     ]
    },
    "materie": {
-    "sursa": "Module scrise direct din Pr. Prof. Ene Braniște, „Liturgica generală”, volumul I, capitol cu capitol, în ordinea temelor de seminar. Sunt scrise paginile 23–206 (Liturgica privită ca disciplină, cultul, persoanele liturgice, calendarul și anul bisericesc) , 261–269 (Paștile și data lor) , 417–471 (primele locașuri de cult, bazilicile și stilul bizantin), 571–603 (părțile unei biserici ortodoxe) și 475–570 (stilurile apusene, arhitectura bisericească la români și locașurile de cult secundare). Modulele 29–41 sunt scrise din Ioannis Foundoulis, „Dialoguri liturgice”, volumele IV și V, întrebările 401–600, grupate pe teme: rugăciunile și ecfonisele Liturghiei, împărtășirea, Sfintele Taine, înmormântarea, canoanele Utreniei, Liturghia Darurilor, Săptămâna Mare și chinonicul, rânduiala ceasurilor, sistemul pericopelor, vohodul și trisaghionul, Agnețul și miridele, și slujba Cununiei. Modulul 16 este așezat după arhitectură doar fiindcă a fost scris mai târziu; ca materie, ține de calendar. Nu înlocuiesc manualul.",
+    "sursa": "Ultimele două module, despre imnografie și despre denumirile cântărilor, răspund temelor 11 și 12 ale seminarului și nu sunt scrise din volumul I, care nu le cuprinde, ci din rânduiala cărților de cult. Celelalte module sunt scrise direct din Pr. Prof. Ene Braniște, „Liturgica generală”, volumul I, capitol cu capitol, în ordinea temelor de seminar. Sunt scrise paginile 23–206 (Liturgica privită ca disciplină, cultul, persoanele liturgice, calendarul și anul bisericesc) , 261–269 (Paștile și data lor) , 417–471 (primele locașuri de cult, bazilicile și stilul bizantin), 571–603 (părțile unei biserici ortodoxe) și 475–570 (stilurile apusene, arhitectura bisericească la români și locașurile de cult secundare). Modulele 29–41 sunt scrise din Ioannis Foundoulis, „Dialoguri liturgice”, volumele IV și V, întrebările 401–600, grupate pe teme: rugăciunile și ecfonisele Liturghiei, împărtășirea, Sfintele Taine, înmormântarea, canoanele Utreniei, Liturghia Darurilor, Săptămâna Mare și chinonicul, rânduiala ceasurilor, sistemul pericopelor, vohodul și trisaghionul, Agnețul și miridele, și slujba Cununiei. Modulul 16 este așezat după arhitectură doar fiindcă a fost scris mai târziu; ca materie, ține de calendar. Nu înlocuiesc manualul.",
     "capitole": [
      {
       "titlu": "1. Liturgica, disciplină teologică",
@@ -24669,6 +24900,271 @@ window.PLATFORMA = {
         ],
         1
        ]
+      ]
+     },
+     {
+      "titlu": "42. Poezia imnografică în cultul ortodox: izvoare și rol teologic",
+      "intro": "Tema a unsprezecea a seminarului privește partea cântată a slujbelor, adică cea mai întinsă dintre toate. Imnografia nu este podoabă adăugată rânduielii: ea este felul în care Biserica își rostește credința zi de zi, iar cine o citește cu luare-aminte găsește în ea dogma întreagă.",
+      "retine": "Imnografia s-a născut din trei izvoare care se împletesc: textul biblic, mai cu seamă psalmii și cântările scripturistice; predica Părinților, din care a crescut mai ales condacul; și mărturisirea de credință, fiindcă multe imne au fost alcătuite tocmai ca răspuns la erezii.",
+      "ob": [
+       "să arăți ce este imnografia și ce loc are în cult",
+       "să numești izvoarele ei",
+       "să arăți legătura dintre imnografie și dogmă",
+       "să numești marii imnografi și ce a adus fiecare",
+       "să arăți legătura dintre imnografie și predică"
+      ],
+      "puncte": [
+       "Imnografia este alcătuirea de cântări bisericești în proză ritmată, cu text propriu, deosebite de textul scripturistic pe care îl însoțesc.",
+       "Locul ei în slujbă: imnele se așază între stihurile psalmilor, după cântările scripturistice de la canon, la Vecernie, la Utrenie și la Liturghie. Ele tâlcuiesc ceea ce s-a citit.",
+       "Primul izvor, Scriptura: cele mai vechi cântări creștine sunt scripturistice, între ele cântarea Maicii Domnului, „Mărește, suflete al meu, pe Domnul” (Luca 1, 46–55), și cântarea Dreptului Simeon (Luca 2, 29–32), amândouă rămase până astăzi în rânduială.",
+       "Îndemnul apostolic pe care se întemeiază cântarea însăși: „Vorbiți între voi în psalmi și în laude și în cântări duhovnicești, lăudând și cântând Domnului în inimile voastre” (Efeseni 5, 19; Coloseni 3, 16).",
+       "Al doilea izvor, predica Părinților: condacul, în forma lui dezvoltată, este o predică versificată, cu mai multe strofe, cântată în locul cuvântului de învățătură.",
+       "Al treilea izvor, mărturisirea de credință: multe imne s-au alcătuit ca răspuns la erezii, fiindcă ereticii înșiși foloseau cântarea pentru a-și răspândi învățătura. Cântarea a fost, de la început, mijloc de propovăduire.",
+       "Rolul teologic: ceea ce Biserica crede se rostește în cântare înainte de a fi învățat din manual. Credinciosul primește dogma prin imn, nu prin definiție.",
+       "Imnul „Unule-Născut, Fiule și Cuvântul lui Dumnezeu”, cântat la fiecare Liturghie, cuprinde într-o singură frază mărturisirea despre Întrupare, despre Cele două firi și despre moartea de bunăvoie a Fiului.",
+       "Dogmaticile, cântate la Vecernia de sâmbătă seara pe fiecare glas, poartă acest nume tocmai fiindcă mărturisesc învățătura despre Maica Domnului și despre Întrupare.",
+       "Legătura cu lecturile biblice: imnul nu repetă textul citit, ci îl tâlcuiește, adesea punând în gura celor din istorisire cuvinte care arată înțelesul ei.",
+       "Marii imnografi, în ordinea în care îi așază îndeobște manualele.",
+       "Sfântul Efrem Sirul, veacul al IV-lea: a alcătuit imne în limba siriacă, folosind forma cântată împotriva învățăturilor greșite ale vremii lui. Este socotit cel dintâi mare imnograf creștin.",
+       "Sfântul Roman Melodul, veacurile V–VI: cel mai însemnat alcătuitor de condace; condacul lui la Nașterea Domnului, „Fecioara astăzi pe Cel mai presus de ființă naște”, se cântă și astăzi.",
+       "Sfântul Andrei Criteanul, veacurile VII–VIII: Canonul cel Mare, citit în Postul Mare, cea mai întinsă alcătuire penitențială a cultului ortodox.",
+       "Sfântul Ioan Damaschin, veacul al VIII-lea: canoane, între care cel de la Paști, și lucrarea de rânduire a cântărilor pe cele opt glasuri, de unde legătura numelui lui cu Octoihul.",
+       "Sfântul Cosma de Maiuma, contemporan cu el: canoanele praznicelor împărătești.",
+       "Sfântul Iosif Imnograful, veacul al IX-lea: un număr foarte mare de canoane, intrate în Minei.",
+       "Monahiile și monahii Mănăstirii Studion au lucrat la alcătuirea și rânduirea Triodului; cuvioasa Casiana, veacul al IX-lea, este cea mai cunoscută femeie imnograf, prin stihira care îi poartă numele, cântată în Miercurea Mare.",
+       "Legătura dintre imnografie și predică, pe care tema o cere limpede: condacul a luat locul predicii, iar predica bună se hrănește din imn. Cine predică la un praznic fără să citească slujba lui predică pe lângă sărbătoare.",
+       "Observația practică pentru preot: cărțile de cult sunt cea dintâi carte de teologie de care dispune o parohie, iar tâlcuirea unui tropar la vremea lui ține loc de multe cuvântări."
+      ],
+      "termeni": [
+       [
+        "imnografie",
+        "Alcătuirea de cântări bisericești cu text propriu, deosebite de textul scripturistic pe care îl însoțesc."
+       ],
+       [
+        "Octoih",
+        "Cartea cântărilor rânduite pe cele opt glasuri; numele ei se leagă de lucrarea Sfântului Ioan Damaschin."
+       ],
+       [
+        "Canonul cel Mare",
+        "Alcătuirea penitențială a Sfântului Andrei Criteanul, citită în Postul Mare."
+       ],
+       [
+        "dogmatică",
+        "Stihira cântată la Vecernia de sâmbătă seara, care mărturisește învățătura despre Întrupare și despre Maica Domnului."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt izvoarele imnografiei?",
+        "Textul biblic, mai ales psalmii și cântările scripturistice; predica Părinților, din care a crescut condacul; și mărturisirea de credință, multe imne fiind alcătuite ca răspuns la erezii, fiindcă și ereticii foloseau cântarea pentru a-și răspândi învățătura."
+       ],
+       [
+        "Care este rolul teologic al imnografiei?",
+        "Credinciosul primește dogma prin cântare înainte de a o învăța din manual. „Unule-Născut” cuprinde într-o frază învățătura despre Întrupare și despre cele două firi, iar dogmaticile de la Vecernie poartă acest nume tocmai pentru că mărturisesc credința."
+       ],
+       [
+        "Cine sunt marii imnografi și ce a adus fiecare?",
+        "Sfântul Efrem Sirul, imnele siriace din veacul al IV-lea; Sfântul Roman Melodul, condacele; Sfântul Andrei Criteanul, Canonul cel Mare; Sfântul Ioan Damaschin, canoane și rânduirea pe cele opt glasuri; Sfântul Cosma de Maiuma, canoanele praznicelor; Sfântul Iosif Imnograful, canoanele din Minei; cuvioasa Casiana, stihira din Miercurea Mare."
+       ],
+       [
+        "Care este legătura dintre imnografie și predică?",
+        "Condacul, în forma lui dezvoltată, era o predică versificată, cântată în locul cuvântului de învățătură. De aceea predica se hrănește din imn: cine predică la un praznic fără să citească slujba lui predică pe lângă sărbătoare."
+       ]
+      ],
+      "test": [
+       [
+        "Cel dintâi mare imnograf creștin este socotit:",
+        [
+         "Sfântul Roman Melodul",
+         "Sfântul Efrem Sirul",
+         "Sfântul Ioan Damaschin"
+        ],
+        1
+       ],
+       [
+        "Canonul cel Mare a fost alcătuit de:",
+        [
+         "Sfântul Andrei Criteanul",
+         "Sfântul Cosma de Maiuma",
+         "Cuvioasa Casiana"
+        ],
+        0
+       ],
+       [
+        "Dogmaticile se cântă:",
+        [
+         "la Liturghie",
+         "la Vecernia de sâmbătă seara",
+         "la Utrenia praznicelor"
+        ],
+        1
+       ],
+       [
+        "Condacul, în forma lui dezvoltată, ținea loc de:",
+        [
+         "citire din Apostol",
+         "predică",
+         "ectenie"
+        ],
+        1
+       ]
+      ],
+      "extra": [
+       "Tema nu se află în volumul I al Liturgicii generale a Părintelui Ene Braniște: modulul este scris pe temeiul rânduielii cărților de cult și al datelor îndeobște primite despre imnografi, până când va fi la îndemână volumul al doilea."
+      ]
+     },
+     {
+      "titlu": "43. Denumirile și formele cântărilor bisericești",
+      "intro": "Tema a douăsprezecea cere ceva foarte practic: să recunoști, deschizând o carte de cult, ce fel de cântare ai în față și ce rost are ea acolo. Fiecare denumire arată un loc anume în slujbă și o funcție anume, iar confundarea lor se vede îndată la strană.",
+      "retine": "Troparul este cântarea scurtă care arată, într-o frază, ce se prăznuiește. Condacul și icosul îl urmează și îl dezvoltă. Stihira se cântă între stihurile psalmilor. Sedealna se cântă la Utrenie, când se șade. Mărimurile și polieleul aparțin praznicelor.",
+      "ob": [
+       "să deosebești troparul, condacul, icosul, stihira și sedealna",
+       "să arăți ce sunt mărimurile și polieleul",
+       "să numești formele orientale și să spui ce este fiecare",
+       "să recunoști funcția fiecăreia în cartea de cult"
+      ],
+      "puncte": [
+       "Troparul: cântarea scurtă care rostește pe scurt ce se prăznuiește sau cine este sfântul cinstit. Este cea mai des întâlnită formă și dă glasul zilei.",
+       "Condacul: strofa care urmează troparului și îl dezvoltă. La origine era o alcătuire lungă, cu multe strofe; în slujba de astăzi a rămas de obicei numai cea dintâi.",
+       "Icosul: strofa care urmează condacului și îl desfășoară mai pe larg. Condacul și icosul merg împreună.",
+       "Stihira: cântarea care se așază între stihurile psalmilor, la Doamne strigat-am, la Stihoavnă și la Laude. Numele ei vine chiar de la stih.",
+       "Slava: stihira care se cântă după „Slavă Tatălui și Fiului și Sfântului Duh”; este de obicei cea mai întinsă și cea mai frumoasă a slujbei, de unde și locul ei de frunte în tematica de la Muzică.",
+       "Sedealna: cântarea de la Utrenie, după catisme, în timpul căreia se îngăduia șederea, de unde și numele.",
+       "Luminânda, numită și svetilna: cântarea de la sfârșitul canonului, la Utrenie, înainte de Laude.",
+       "Antifonul: cântarea care se execută pe rând, de două strane, de unde și numele.",
+       "Prochimenul: stihul cântat înaintea citirii din Apostol sau a altor lecturi, pregătind citirea.",
+       "Polieleul: psalmii 134 și 135, cântați la Utrenia praznicelor și a sfinților cu ținere; numele vine de la mulțimea milei, cuvintele care se repetă, și de la mulțimea luminilor aprinse atunci.",
+       "Mărimurile: stihurile de laudă cântate la praznice, după polieleu, începând cu „Mărimu-te pe tine”.",
+       "Irmosul: strofa dintâi a fiecărei cântări din canon, care dă măsura și melodia celorlalte strofe.",
+       "Catavasia: irmosul cântat la sfârșitul cântării, când cele două strane coborau să cânte împreună, de unde și numele.",
+       "Axionul: cântarea către Maica Domnului de la Liturghie, după sfințirea Darurilor; la praznice se înlocuiește cu axionul praznicului.",
+       "Chinonicul: cântarea de la împărtășirea slujitorilor, numită și priceasnă.",
+       "Formele orientale, pe care tema le cere anume, din tradiția siriacă.",
+       "Madrasha: imnul siriac strofic, cu refren, cântat de obicei de un cor; Sfântul Efrem Sirul este cel mai cunoscut alcătuitor de madrashe.",
+       "Memra: omilia versificată, rostită sau cântată, fără refren; forma ei este mai apropiată de predică decât de cântarea strofică.",
+       "Soghitha: alcătuirea dialogată, în care două personaje vorbesc pe rând, de pildă îngerul și Fecioara; forma ei dramatică a trecut și în imnografia bizantină.",
+       "Qala: termenul siriac pentru melodie sau ton, folosit și pentru cântarea alcătuită pe o melodie anume; corespunde, ca funcție, glasului din tradiția bizantină.",
+       "Legătura dintre cele două tradiții: formele siriace sunt mai vechi, iar unele trăsături ale lor, mai cu seamă refrenul și dialogul, se regăsesc în condacul bizantin.",
+       "Recunoașterea în cartea de cult: după locul unde se află cântarea și după titlul care o precedă. Mineiul dă tropare, condace, stihiri și canoane pentru fiecare zi; Octoihul le dă pe cele ale celor opt glasuri, rânduite pe zile ale săptămânii; Triodul și Penticostarul pe cele ale perioadelor lor.",
+       "Regula practică pentru strană: ce se cântă la Doamne strigat-am și la Laude este stihiră; ce se cântă după catisme este sedealnă; ce vine îndată după tropar este condac."
+      ],
+      "termeni": [
+       [
+        "tropar",
+        "Cântarea scurtă care rostește ce se prăznuiește; dă glasul zilei."
+       ],
+       [
+        "condac și icos",
+        "Strofele care urmează troparului și îl dezvoltă; merg împreună."
+       ],
+       [
+        "stihiră",
+        "Cântarea așezată între stihurile psalmilor; numele vine de la stih."
+       ],
+       [
+        "sedealnă",
+        "Cântarea de la Utrenie, după catisme, în timpul căreia se îngăduia șederea."
+       ],
+       [
+        "polieleu",
+        "Psalmii 134 și 135 la Utrenia praznicelor; numele vine de la mulțimea milei și de la mulțimea luminilor."
+       ],
+       [
+        "mărimuri",
+        "Stihurile de laudă de la praznice, după polieleu, începând cu „Mărimu-te pe tine”."
+       ],
+       [
+        "irmos și catavasie",
+        "Strofa dintâi a unei cântări din canon, care dă măsura; cântată la sfârșit de amândouă stranele, se numește catavasie."
+       ],
+       [
+        "madrasha",
+        "Imnul siriac strofic, cu refren; forma în care a scris Sfântul Efrem Sirul."
+       ],
+       [
+        "memra",
+        "Omilia versificată siriacă, fără refren."
+       ],
+       [
+        "soghitha",
+        "Alcătuirea siriacă dialogată, între două personaje."
+       ],
+       [
+        "qala",
+        "Termenul siriac pentru melodie sau ton; corespunde ca funcție glasului bizantin."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care este deosebirea dintre tropar, condac și icos?",
+        "Troparul rostește pe scurt ce se prăznuiește și dă glasul zilei. Condacul urmează troparului și îl dezvoltă; la origine era o alcătuire lungă, din care a rămas de obicei prima strofă. Icosul urmează condacului și îl desfășoară mai pe larg; cele două merg împreună."
+       ],
+       [
+        "Ce este stihira și ce este sedealna?",
+        "Stihira se cântă între stihurile psalmilor, la Doamne strigat-am, la Stihoavnă și la Laude, iar numele vine de la stih. Sedealna se cântă la Utrenie, după catisme, în timpul ei fiind îngăduită șederea."
+       ],
+       [
+        "Ce sunt polieleul și mărimurile?",
+        "Polieleul este alcătuit din psalmii 134 și 135, cântați la Utrenia praznicelor; numele vine de la mulțimea milei, cuvintele care se repetă, și de la mulțimea luminilor aprinse atunci. Mărimurile sunt stihurile de laudă cântate după polieleu, începând cu „Mărimu-te pe tine”."
+       ],
+       [
+        "Care sunt formele orientale și ce este fiecare?",
+        "Madrasha, imnul strofic cu refren, forma Sfântului Efrem Sirul; memra, omilia versificată fără refren; soghitha, alcătuirea dialogată între două personaje; qala, termenul pentru melodie sau ton, corespunzând ca funcție glasului bizantin."
+       ],
+       [
+        "Cum se recunoaște o cântare în cartea de cult?",
+        "După locul ei în slujbă și după titlul care o precedă: ce se cântă la Doamne strigat-am și la Laude este stihiră, ce urmează catismelor este sedealnă, ce vine îndată după tropar este condac. Mineiul dă cântările zilei, Octoihul pe cele ale celor opt glasuri, Triodul și Penticostarul pe cele ale perioadelor lor."
+       ]
+      ],
+      "test": [
+       [
+        "Cântarea așezată între stihurile psalmilor se numește:",
+        [
+         "sedealnă",
+         "stihiră",
+         "luminândă"
+        ],
+        1
+       ],
+       [
+        "Irmosul cântat la sfârșitul cântării, de amândouă stranele, se numește:",
+        [
+         "catavasie",
+         "antifon",
+         "prochimen"
+        ],
+        0
+       ],
+       [
+        "Madrasha este:",
+        [
+         "omilie versificată fără refren",
+         "imn strofic cu refren",
+         "alcătuire dialogată"
+        ],
+        1
+       ],
+       [
+        "Soghitha este:",
+        [
+         "melodie sau ton",
+         "alcătuire dialogată între două personaje",
+         "cântare de la împărtășire"
+        ],
+        1
+       ],
+       [
+        "Polieleul este alcătuit din psalmii:",
+        [
+         "103 și 140",
+         "134 și 135",
+         "50 și 90"
+        ],
+        1
+       ]
+      ],
+      "extra": [
+       "Ca și tema dinainte, aceasta nu se află în volumul I al Liturgicii generale: modulul este scris pe temeiul cărților de cult și al datelor îndeobște primite despre formele siriace."
       ]
      }
     ]
