@@ -2,7 +2,8 @@
 <html lang="ro">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#5A2A14">
 <title>Sesiunea de iarnă, anul III</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Cardo:wght@400&display=swap" rel="stylesheet">
@@ -15,17 +16,17 @@
 }
 *{box-sizing:border-box}
 html,body{margin:0}
-body{background:var(--umbra);color:var(--cerneala);font:400 16px/1.5 var(--text)}
+body{background:#5A2A14;color:var(--cerneala);font:400 16px/1.5 var(--text)}
 a{color:var(--albastru);text-underline-offset:3px}
 a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--albastru);outline-offset:2px}
 h1,h2,h3{margin:0;font-weight:400;text-wrap:balance}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 @keyframes urca{from{opacity:.4;transform:translateY(10px)}to{opacity:1;transform:none}}
 
-.fundal{position:fixed;inset:0;background:#33080E center 15%/cover no-repeat;filter:saturate(1.1) brightness(1.07)}
-.fundal::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(21,6,9,.36) 0,rgba(21,6,9,.30) 300px,rgba(21,6,9,.11) 420px,rgba(21,6,9,.11) 100%)}
-.tot{position:relative;max-width:1080px;margin:0 auto;padding:0 clamp(12px,3vw,32px) 48px}
-.bara{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;padding:22px 4px 0;color:#fff}
+.fundal{position:fixed;top:0;left:0;right:0;height:100vh;height:100lvh;background:#5A2A14 center 15%/cover no-repeat;filter:saturate(1.1) brightness(1.07)}
+.fundal::after{content:"";position:absolute;top:0;left:0;right:0;bottom:0;background:linear-gradient(180deg,rgba(21,6,9,.36) 0,rgba(21,6,9,.30) 300px,rgba(21,6,9,.11) 420px,rgba(21,6,9,.11) 100%)}
+.tot{position:relative;max-width:1080px;margin:0 auto;padding:0 clamp(12px,3vw,32px) calc(48px + env(safe-area-inset-bottom))}
+.bara{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;padding:calc(22px + env(safe-area-inset-top)) 4px 0;color:#fff}
 .marca{display:flex;align-items:center;gap:10px;text-decoration:none}
 .marca img{filter:brightness(0) invert(1);display:block}
 .marca .semn{width:30px;height:30px} .titlu-mic{color:#fff;font-size:15px;font-weight:500}
