@@ -20,7 +20,7 @@ window.PLATFORMA = {
    "data": "2026-12-10",
    "materie": "catehetica",
    "titlu": "Cateheza și strategia parohială",
-   "detaliu": "Amândouă numai în PDF, pe parinteledecatehetica@gmail.com. Nu se predau fizic."
+   "detaliu": "Amândouă numai în PDF, pe parinteledecatehetica@gmail.com, cu o copie la șeful de an. Nu se predau fizic. Termenul a fost prelungit pe grupul anului până pe 11 decembrie, ora 11:30."
   },
   {
    "data": "2027-01-11",
@@ -4420,14 +4420,14 @@ window.PLATFORMA = {
    "predat": [
     {
      "ce": "Cateheza pe tema repartizată",
-     "cand": "Termen: 10 decembrie",
-     "cum": "3–5 pagini de conținut, redactate după normele academice, pe formularul „Proiect de activitate catehetică”. Se trimite numai în PDF, pe adresa parinteledecatehetica@gmail.com. Nu se predă fizic.",
+     "cand": "Termen: 10 decembrie, prelungit pe grupul anului până pe 11 decembrie, ora 11:30",
+     "cum": "3–5 pagini de conținut, redactate după normele academice, pe formularul „Proiect de activitate catehetică”. Se trimite numai în PDF, pe adresa parinteledecatehetica@gmail.com, cu o copie la șeful de an. Nu se predă fizic.",
      "stare": "Obligatoriu"
     },
     {
      "ce": "Strategia parohială",
-     "cand": "Termen: 10 decembrie",
-     "cum": "Individuală, pe o parohie reală: descrierea parohiei, puncte tari, puncte slabe, amenințări, oportunități — adică o analiză SWOT. Se trimite numai în PDF, pe adresa parinteledecatehetica@gmail.com. Nu se predă fizic.",
+     "cand": "Termen: 10 decembrie, prelungit pe grupul anului până pe 11 decembrie, ora 11:30",
+     "cum": "Individuală, pe o parohie reală: descrierea parohiei, puncte tari, puncte slabe, amenințări, oportunități — adică o analiză SWOT. Se trimite numai în PDF, pe adresa parinteledecatehetica@gmail.com, cu o copie la șeful de an. Nu se predă fizic.",
      "stare": "Obligatoriu"
     }
    ],
@@ -31225,6 +31225,7 @@ window.PLATFORMA = {
    "puncte": [
     "Data verificării la Ansamblu coral IV, singura nefixată în planificarea oficială.",
     "Materia exactă de examen, acolo unde profesorul nu a anunțat-o încă.",
+    "Orele de seminar și de laborator trecute la fiecare materie sunt cele ale grupei 4; celelalte grupe au alte ore, în aceeași zi sau în alta. La fel, datele de seminar date ca exemplu sunt ale grupei 4.",
     "Planificarea oficială a facultății nu a păstrat propunerea anului în câteva puncte: Apologetica a fost pusă pe 19 ianuarie, zi pe care anul o ceruse liberă pentru Boboteaza pe stil vechi, Dreptul canonic a urcat de pe 27 pe 22 ianuarie, Dogmatica a coborât de pe 20 pe 21, iar Spiritualitatea de pe 3 pe 4 februarie."
    ]
   },
