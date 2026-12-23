@@ -22,6 +22,42 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 h1,h2,h3{margin:0;font-weight:400;text-wrap:balance}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 @keyframes urca{from{opacity:.4;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes apare{from{opacity:0}to{opacity:1}}
+@keyframes creste{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes pulsa{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
+
+/* Poarta de intrare */
+.poarta{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;padding:24px;background:#5A2A14 url(img/rau.jpg) center 20%/cover no-repeat;filter:none;animation:apare .5s both}
+.poarta[hidden]{display:none}
+.poarta::before{content:"";position:absolute;inset:0;background:rgba(21,6,9,.42)}
+.cutie-intrare{position:relative;width:100%;max-width:430px;background:var(--alb);border-radius:26px;padding:clamp(26px,5vw,38px);box-shadow:0 30px 70px rgba(21,6,9,.34);animation:urca .6s cubic-bezier(.16,1,.3,1) both}
+.cutie-intrare h2{font-family:var(--veche);font-size:34px;line-height:1.05;letter-spacing:-.02em}
+.cutie-intrare p.de{margin:12px 0 22px;color:var(--stins);font-size:15px;line-height:1.5}
+.cutie-intrare label{display:block;font-size:13px;font-weight:500;color:var(--stins);margin:0 0 6px}
+.cutie-intrare input{width:100%;font:400 16px/1.4 var(--text);color:var(--cerneala);padding:13px 15px;border:1px solid var(--linie);border-radius:13px;background:var(--piatra);transition:border-color .25s,background-color .25s}
+.cutie-intrare input:focus{background:var(--alb);border-color:var(--albastru)}
+.cutie-intrare .camp+.camp{margin-top:14px}
+.cutie-intrare input.cod{text-align:center;letter-spacing:.42em;font-size:25px;padding:15px 10px;font-variant-numeric:tabular-nums}
+.b-plin{display:block;width:100%;margin-top:22px;font:500 16px/1 var(--text);color:#fff;background:var(--visiniu);border:0;border-radius:13px;padding:15px;cursor:pointer;transition:transform .2s cubic-bezier(.16,1,.3,1),opacity .2s}
+.b-plin:hover,.b-plin:disabled{background:var(--visiniu)} .b-plin:hover{transform:translateY(-1px)} .b-plin:disabled{opacity:.5;cursor:default;transform:none}
+.b-gol:hover{background:none;color:var(--visiniu)}
+.b-gol{margin-top:14px;background:none;border:0;padding:0;font:500 15px var(--text);color:var(--cerneala);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.spus{margin-top:14px;font-size:14px;line-height:1.45;color:var(--visiniu);min-height:1px}
+.spus.bun{color:var(--verde)}
+
+/* Cine e intrat */
+.cine{display:flex;align-items:center;gap:10px;color:rgba(255,255,255,.86);font-size:14px}
+.cine b{font-weight:500;color:#fff}
+.cine button{background:none;border:0;color:rgba(255,255,255,.86);font:400 14px var(--text);text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:0}
+
+/* Progresul pe materie */
+.materie .jos{display:block}
+.materie .prog{display:block;margin-top:10px;height:5px;border-radius:999px;background:var(--linie);overflow:hidden}
+.materie .prog i{display:block;height:100%;border-radius:999px;background:var(--visiniu);transform-origin:left;animation:creste .8s cubic-bezier(.16,1,.3,1) both}
+.materie .prog.plin i{background:var(--verde)}
+.materie .cat{display:block;margin-top:7px;font-size:12.5px;color:var(--stins);font-variant-numeric:tabular-nums}
+.materii a .bulin{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--verde);margin-left:5px;animation:pulsa 2.4s ease-in-out infinite}
+.cerc.facut{animation:pulsa .5s cubic-bezier(.16,1,.3,1) 1}
 
 .fundal{position:fixed;top:0;left:0;right:0;height:100vh;height:100lvh;background:#5A2A14 center 15%/cover no-repeat;filter:saturate(1.1) brightness(1.07)}
 .fundal::after{content:"";position:absolute;top:0;left:0;right:0;bottom:0;background:linear-gradient(180deg,rgba(21,6,9,.36) 0,rgba(21,6,9,.30) 300px,rgba(21,6,9,.11) 420px,rgba(21,6,9,.11) 100%)}
@@ -153,7 +189,8 @@ button:hover{background:#0A1217}
 </head>
 <body>
 <div class="fundal" id="fundal"></div>
-<div class="tot">
+<div class="poarta" id="poarta" hidden></div>
+<div class="tot" id="tot" hidden>
   <header class="bara">
     <a class="marca" href="#acasa" aria-label="Pagina de început"><img class="semn" src="img/semn.png" alt=""><span class="titlu-mic">Teologie Pastorală · anul III</span></a>
     <nav id="meniu" aria-label="Pagini"></nav>
@@ -163,6 +200,7 @@ button:hover{background:#0A1217}
   <main class="foaie" id="pagina"></main>
   <div class="subsol">Teologie Ortodoxă Pastorală, Iași · anul III · semestrul I, 2026–2027</div>
 </div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.58.0/dist/umd/supabase.js"></script>
 <script src="date.js"></script>
 <script>
 (function(){
@@ -183,7 +221,20 @@ function peste(n){return n<0?"a trecut":n===0?"azi":n===1?"mâine":"peste "+n+" 
 function eticheta(st){return'<span class="eticheta '+e(st.tip)+'"><span class="punct '+e(st.tip)+'"></span>'+e(st.text)+'</span>'}
 var SAGEATA='<svg viewBox="0 0 16 16" aria-hidden="true" style="width:16px;height:16px;flex:none;color:#5B6166"><path d="M6.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg>';
 var bife={};try{bife=JSON.parse(localStorage.getItem("teologie-bife")||"{}")}catch(x){}
-function tine(){try{localStorage.setItem("teologie-bife",JSON.stringify(bife))}catch(x){}}
+function tine(k){try{localStorage.setItem("teologie-bife",JSON.stringify(bife))}catch(x){}
+  if(k)AUTH.urca(k); if(document.getElementById("pagina"))semne();}
+
+// Cât s-a făcut dintr-o materie: module terminate din câte sunt.
+function progresul(m){var c=m.materie&&(m.materie.capitole||m.materie);if(!c||!c.length)return null;
+  var f=0;for(var k=0;k<c.length;k++)if(bife['modul-'+m.id+'-'+k])f++;return{f:f,n:c.length}}
+
+// Împrospătează barele fără a reface pagina (bifa nu trebuie să sară de sub deget).
+function semne(){document.querySelectorAll("[data-prog]").forEach(function(el){
+  var m=materie(el.getAttribute("data-prog")),pr=m&&progresul(m);if(!pr)return;
+  var b=el.querySelector("i"),t=el.parentNode.querySelector(".cat");
+  if(b)b.style.width=Math.round(100*pr.f/pr.n)+"%";
+  el.classList.toggle("plin",pr.f===pr.n);
+  if(t)t.textContent=pr.f+" din "+pr.n+" module"+(pr.f===pr.n?" · terminată":"")})}
 
 function acasa(){
   var s='<h2>Termene</h2><ul class="lista">';
@@ -193,7 +244,9 @@ function acasa(){
        (m?'<a class="spre" href="#'+m.id+'">'+e(m.scurt)+'</a>':'')+'</li>'});
   s+='</ul>';
   s+='<h2>Materii</h2><div class="grila">';
-  D.materii.forEach(function(m){s+='<a class="materie" href="#'+m.id+'"><strong>'+e(m.scurt)+'</strong>'+eticheta(m.stare)+'</a>'});
+  D.materii.forEach(function(m){var pr=progresul(m);
+    s+='<a class="materie" href="#'+m.id+'"><strong>'+e(m.scurt)+'</strong><span class="jos">'+eticheta(m.stare)+
+       (pr?'<span class="prog'+(pr.f===pr.n?' plin':'')+'" data-prog="'+m.id+'"><i style="width:'+Math.round(100*pr.f/pr.n)+'%"></i></span><span class="cat">'+pr.f+' din '+pr.n+' module'+(pr.f===pr.n?' · terminată':'')+'</span>':'')+'</span></a>'});
   s+='</div><h2>Cum folosești pagina</h2><ul class="puncte"><li>Fiecare materie are pagina ei: ce ai de făcut, cursul pe module, temele de seminar, lecturile și resursele.</li><li>Un modul se face în cinci pași: citești materia, fixezi termenii pe fișe, răspunzi la întrebările de verificare, dai testul, bifezi modulul. La sfârșit este testul întregii materii.</li><li>Unde un lucru nu se știe încă, scrie limpede că lipsește. Nimic nu e pus din presupuneri.</li><li>Datele de seminar diferă de la o grupă la alta. Unde apare o oră, este a grupei 4.</li></ul>';
   return{titlu:"Sesiunea de iarnă",sub:"Fiecare materie, pas cu pas: ce ai de făcut, cursul pe module, întrebări, teste și resurse. Nu trebuie să știi totul de azi. Trebuie doar să începi cu primul modul. Actualizat pe "+D.actualizat+".",html:s};
 }
@@ -290,7 +343,7 @@ function arata(){
   var p=sub==="test"?pagTest(m):sub!==null?pagModul(m,sub):m?pagMaterie(m):h==="resurse"?resurse():h==="lipsuri"?lipsuri():acasa();
   document.getElementById("fundal").style.backgroundImage="url(img/"+(m?"vrej":PICTURI[h])+".jpg)";
   document.getElementById("meniu").innerHTML=PAGINI.map(function(x){return'<a href="#'+x[0]+'"'+(h===x[0]?' aria-current="page"':'')+'>'+x[1]+'</a>'}).join('');
-  document.getElementById("materii").innerHTML=D.materii.map(function(x){return'<a href="#'+x.id+'"'+(h===x.id?' aria-current="page"':'')+' title="'+e(x.stare.text)+'"><span class="punct '+e(x.stare.tip)+'"></span>'+e(x.scurt)+'</a>'}).join('');
+  document.getElementById("materii").innerHTML=D.materii.map(function(x){var pr=progresul(x);return'<a href="#'+x.id+'"'+(h===x.id?' aria-current="page"':'')+' title="'+e(x.stare.text)+(pr?' · '+pr.f+' din '+pr.n+' module':'')+'"><span class="punct '+e(x.stare.tip)+'"></span>'+e(x.scurt)+(pr&&pr.f===pr.n?'<span class="bulin"></span>':'')+'</a>'}).join('');
   var cap=document.getElementById("cap");cap.innerHTML='<h1>'+e(p.titlu)+'</h1>'+(p.sub?'<p>'+e(p.sub)+'</p>':'');
   var pg=document.getElementById("pagina");pg.innerHTML=p.html;
   [cap,pg].forEach(function(el){el.style.animation="none";void el.offsetWidth;el.style.animation=""});
@@ -304,9 +357,9 @@ document.addEventListener("change",function(ev){
     if(al!==ok)ev.target.parentNode.classList.add("gresit");else f.setAttribute("data-bun","1");
     var cutie=f.closest("[data-test]"),tot=cutie.querySelectorAll(".itest").length,date=cutie.querySelectorAll(".itest[data-dat]").length,bune=cutie.querySelectorAll(".itest[data-bun]").length,r=cutie.querySelector(".rezultat");
     r.textContent=bune+" corecte din "+date+" date, "+tot+" în total."+(date===tot?(bune===tot?" Fără greșeală.":bune>=tot*0.75?" Bine. Mai citește o dată ideile greșite.":" Reia materia și dă testul din nou."):"");r.className="rezultat "+(date===tot?(bune===tot?"bine":"slab"):"");
-    var ch=cutie.getAttribute("data-cheie");if(ch&&date===tot){var v=bife[ch];if(!v||bune>v[0]){bife[ch]=[bune,tot];tine()}}
+    var ch=cutie.getAttribute("data-cheie");if(ch&&date===tot){var v=bife[ch];if(!v||bune>v[0]){bife[ch]=[bune,tot];tine(ch)}}
     return}
-  var k=ev.target.getAttribute&&ev.target.getAttribute("data-bifa");if(k){bife[k]=ev.target.checked;tine()}});
+  var k=ev.target.getAttribute&&ev.target.getAttribute("data-bifa");if(k){bife[k]=ev.target.checked;tine(k)}});
 document.addEventListener("input",function(ev){if(ev.target.id!=="cauta")return;var q=ev.target.value.trim().toLowerCase();
   document.querySelectorAll("[data-grup]").forEach(function(g){var v=0;g.querySelectorAll("[data-nume]").forEach(function(li){var ok=!q||li.getAttribute("data-nume").indexOf(q)>=0;li.style.display=ok?"":"none";if(ok)v++});g.style.display=v?"":"none"})});
 document.addEventListener("click",function(ev){
@@ -320,8 +373,164 @@ document.addEventListener("click",function(ev){
   var id=ev.target.getAttribute&&ev.target.getAttribute("data-copie");if(!id)return;var b=ev.target,el=document.getElementById(id);
   function ales(){var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent="Selectat, apasă Ctrl+C"}
   try{navigator.clipboard.writeText(el.textContent).then(function(){b.textContent="Copiat";setTimeout(function(){b.textContent="Copiază textul"},1800)},ales)}catch(x){ales()}});
+
+// ════════════════════════════════════════════════════════════════════════════
+// Intrarea în platformă și progresul legat de cont
+// ────────────────────────────────────────────────────────────────────────────
+// Cheia de mai jos e cea publică a proiectului: e făcută să stea în pagină, iar
+// ce poate citi sau scrie cineva cu ea o hotărăsc politicile de rând din bază,
+// nu ascunderea ei.
+//
+// Codul de șase cifre, nu linkul: tiparul e cel din aplicația ROEA, ales fiindcă
+// un link scoate omul din pagină, iar un cod se tastează pe loc.
+// ════════════════════════════════════════════════════════════════════════════
+var AUTH=(function(){
+  var URL="https://zqyufjzhkohvplufwcaj.supabase.co";
+  var CHEIA="sb_publishable_kDneOKyAUEleKXW8OtN66A_lHuBElC8";
+  var sb=null,eu=null,asteapta={},ceas=null;
+  try{sb=window.supabase.createClient(URL,CHEIA)}catch(x){}
+
+  function el(id){return document.getElementById(id)}
+  function spune(t,bun){var z=el("spus");if(z){z.textContent=t||"";z.className="spus"+(bun?" bun":"")}}
+
+  // ── Poarta: pasul numelui, apoi pasul codului ─────────────────────────────
+  function poartaNume(){
+    el("poarta").innerHTML='<div class="cutie-intrare">'+
+      '<h2>Sesiunea de iarnă</h2>'+
+      '<p class="de">Materialele sunt ale profesorilor și stau sub drept de autor, așa că intrarea se face cu cont. Scrie-ți numele și adresa; îți trimitem un cod din șase cifre.</p>'+
+      '<form id="f-nume" novalidate>'+
+        '<div class="camp"><label for="i-nume">Numele și prenumele</label><input id="i-nume" autocomplete="name" required></div>'+
+        '<div class="camp"><label for="i-mail">Adresa de e-mail</label><input id="i-mail" type="email" inputmode="email" autocomplete="email" required></div>'+
+        '<button class="b-plin" type="submit">Trimite codul</button>'+
+        '<p class="spus" id="spus" aria-live="polite"></p>'+
+      '</form></div>';
+    el("poarta").hidden=false;
+    el("f-nume").addEventListener("submit",function(ev){ev.preventDefault();trimite()});
+  }
+  function poartaCod(mail){
+    el("poarta").innerHTML='<div class="cutie-intrare">'+
+      '<h2>Codul</h2>'+
+      '<p class="de">Am trimis un cod din șase cifre la <strong>'+e(mail)+'</strong>. Dacă nu-l vezi, uită-te și în mesajele nedorite.</p>'+
+      '<form id="f-cod" novalidate>'+
+        '<div class="camp"><label for="i-cod">Codul primit</label><input id="i-cod" class="cod" inputmode="numeric" autocomplete="one-time-code" maxlength="6" required></div>'+
+        '<button class="b-plin" type="submit">Intră</button>'+
+        '<p class="spus" id="spus" aria-live="polite"></p>'+
+      '</form>'+
+      '<button class="b-gol" id="din-nou">Trimite codul din nou</button> &nbsp; '+
+      '<button class="b-gol" id="alta">Altă adresă</button></div>';
+    el("i-cod").focus();
+    el("f-cod").addEventListener("submit",function(ev){ev.preventDefault();verifica(mail)});
+    el("din-nou").addEventListener("click",function(){trimite(mail)});
+    el("alta").addEventListener("click",poartaNume);
+  }
+
+  function trimite(mailGata){
+    var nume=mailGata?null:el("i-nume").value.trim();
+    var mail=mailGata||el("i-mail").value.trim();
+    if(!mailGata&&(!nume||nume.length<3))return spune("Scrie numele întreg.");
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(mail))return spune("Adresa nu pare întreagă.");
+    var b=document.querySelector(".b-plin");if(b)b.disabled=true;
+    spune("Se trimite…");
+    sb.auth.signInWithOtp({email:mail,options:{shouldCreateUser:true,data:nume?{nume:nume}:undefined}})
+      .then(function(r){
+        if(b)b.disabled=false;
+        if(r.error){spune(r.error.message&&/rate|limit|seconds/i.test(r.error.message)?"Prea multe cereri într-un timp scurt. Mai așteaptă un minut.":"Nu s-a putut trimite codul. Încearcă din nou peste puțin.");return}
+        if(mailGata)spune("Codul a fost trimis din nou.",true);else poartaCod(mail);
+      },function(){if(b)b.disabled=false;spune("Nu s-a putut ajunge la server.")});
+  }
+
+  function verifica(mail){
+    var cod=el("i-cod").value.replace(/\D/g,"");
+    if(cod.length!==6)return spune("Codul are șase cifre.");
+    var b=document.querySelector(".b-plin");if(b)b.disabled=true;
+    spune("Se verifică…");
+    sb.auth.verifyOtp({email:mail,token:cod,type:"email"}).then(function(r){
+      if(b)b.disabled=false;
+      if(r.error){spune("Codul nu e bun sau i-a trecut vremea.");return}
+      intrat(r.data&&r.data.session);
+    },function(){if(b)b.disabled=false;spune("Nu s-a putut ajunge la server.")});
+  }
+
+  // ── Progresul: cheile din pagină ↔ rândurile din bază ─────────────────────
+  // 'modul-liturgica-7' și 'scor-liturgica-7' sunt același modul: materia
+  // 'liturgica', modulul 8 (în bază se numără de la 1). Un rând ține și bifa,
+  // și scorul, de aceea cheile se adună pe aceeași pereche.
+  function desparte(k){var p=k.split("-");if(p.length!==3)return null;
+    var i=parseInt(p[2],10);if(!(i>=0))return null;return{tip:p[0],materie:p[1],modul:i+1,k:p[2]}}
+
+  function coboara(){
+    return sb.from("progres").select("materie,modul,citit,scor,din").then(function(r){
+      if(r.error||!r.data)return;
+      var schimbat=false;
+      r.data.forEach(function(x){
+        var k=x.modul-1;
+        if(x.citit&&!bife['modul-'+x.materie+'-'+k]){bife['modul-'+x.materie+'-'+k]=true;schimbat=true}
+        if(x.scor!=null){var v=bife['scor-'+x.materie+'-'+k];
+          if(!v||x.scor>v[0]){bife['scor-'+x.materie+'-'+k]=[x.scor,x.din];schimbat=true}}
+      });
+      if(schimbat){try{localStorage.setItem("teologie-bife",JSON.stringify(bife))}catch(x){}}
+      // Ce era numai în browser urcă acum la cont, ca să nu se piardă.
+      var ale=Object.keys(bife).filter(function(k){return desparte(k)});
+      if(ale.length)urcaMulte(ale);
+    },function(){});
+  }
+
+  function randul(d){
+    var k=d.k,sc=bife['scor-'+d.materie+'-'+k];
+    return{student_id:eu,materie:d.materie,modul:d.modul,
+           citit:!!bife['modul-'+d.materie+'-'+k],
+           scor:sc?sc[0]:null,din:sc?sc[1]:null,actualizat:new Date().toISOString()}
+  }
+  function urcaMulte(chei){
+    var vazut={},randuri=[];
+    chei.forEach(function(k){var d=desparte(k);if(!d)return;var id=d.materie+"/"+d.modul;
+      if(vazut[id])return;vazut[id]=1;randuri.push(randul(d))});
+    if(randuri.length)sb.from("progres").upsert(randuri,{onConflict:"student_id,materie,modul"}).then(function(){},function(){});
+  }
+
+  // O scriere se adună cu celelalte dintr-o secundă: cine dă un test bifează
+  // repede, iar o cerere pe bifă ar însemna zece cereri degeaba.
+  function urca(k){
+    if(!eu||!desparte(k))return;
+    asteapta[k]=1;clearTimeout(ceas);
+    ceas=setTimeout(function(){var ch=Object.keys(asteapta);asteapta={};urcaMulte(ch)},900);
+  }
+
+  // ── Intrarea și ieșirea ───────────────────────────────────────────────────
+  function intrat(ses){
+    eu=ses&&ses.user&&ses.user.id;if(!eu)return poartaNume();
+    var nume=(ses.user.user_metadata&&ses.user.user_metadata.nume)||ses.user.email;
+    el("poarta").hidden=true;el("poarta").innerHTML="";
+    el("tot").hidden=false;
+    var bara=document.querySelector(".bara");
+    if(bara&&!document.getElementById("cine")){
+      var z=document.createElement("div");z.className="cine";z.id="cine";
+      z.innerHTML='<span>Intrat ca <b></b></span><button type="button">Ieși</button>';
+      z.querySelector("b").textContent=nume;
+      z.querySelector("button").addEventListener("click",function(){
+        sb.auth.signOut().then(function(){location.reload()},function(){location.reload()})});
+      bara.appendChild(z);
+    }
+    arata();
+    coboara().then(function(){arata()},function(){});
+  }
+
+  function porneste(){
+    if(!sb){ // fără bibliotecă nu se poate intra; pagina rămâne închisă, cu o vorbă limpede
+      el("poarta").hidden=false;
+      el("poarta").innerHTML='<div class="cutie-intrare"><h2>Nu se poate intra</h2><p class="de">Partea care face autentificarea nu s-a încărcat. Reîncarcă pagina; dacă nici așa, ești probabil fără internet.</p></div>';
+      return}
+    sb.auth.getSession().then(function(r){
+      var ses=r&&r.data&&r.data.session;
+      if(ses)intrat(ses);else poartaNume();
+    },poartaNume);
+  }
+
+  return{porneste:porneste,urca:urca};
+})();
+
 window.addEventListener("hashchange",arata);
-arata();
+AUTH.porneste();
 })();
 </script>
 </body>
