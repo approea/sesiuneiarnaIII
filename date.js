@@ -29190,93 +29190,143 @@ window.PLATFORMA = {
     "Cerințele practice cer exemple: instituții cu care se încheie parteneriate sociale; activități social-culturale cu membrii comunității parohiale; activități educaționale cu copiii din parohie; grupuri vulnerabile din parohie, cu trăsăturile bătrânilor singuri la domiciliu și ale persoanelor cu boli cronice și paliative; bune practici în asistența socială a comunității eclesiale, cu un model de mănăstire din România și unul din categoria ONG."
    ],
    "materie": {
-    "sursa": "Module scrise după „Managementul organizațiilor filantropice. Prezentarea laboratorului”, de Lect. dr. pr. Ilarion Mâță, cele 14 teme ale laboratorului, și după Statutul BOR unde prezentarea trimite la el. Nu înlocuiesc prezentarea de laborator.",
+    "sursa": "Module scrise după cursul complet „Managementul organizațiilor filantropice” al Lect. dr. pr. Ilarion Mâță, 81 de diapozitive, cele paisprezece teme ale laboratorului, și după Statutul pentru organizarea și funcționarea Bisericii Ortodoxe Române, acolo unde cursul trimite la el. Modulele urmează ordinea temelor din curs și acoperă cerințele de teorie ale celor douăzeci și opt de subiecte de examen. Nu înlocuiesc cursul: pentru examen se învață din textul părintelui profesor.",
     "capitole": [
      {
-      "titlu": "1. Managementul și organizația neguvernamentală",
-      "intro": "Prezentarea pornește de la o definiție și de la o întrebare. Definiția: managementul e știința și arta de a conduce eficient și de a optimiza valorificarea tuturor resurselor în vederea obținerii succesului. Întrebarea: cum poate fi un asistent social un bun manager? Iar răspunsul nu e luat din teoria organizațiilor, ci din Taina Preoției: preoții, prin investirea harului Duhului Sfânt, primesc puterea de a fi buni iconomi ai comunității date spre păstorire.",
-      "retine": "Organizațiile neguvernamentale sunt forme asociative create în chip voluntar de persoane fizice sau juridice, cu rolul de promovare a valorilor civice, ale democrației și ale statului de drept, așa cum prevede Ordonanța 26/2000 cu privire la asociații și fundații. Cele două acte de temelie ale unui ONG sunt Actul constitutiv și Statutul.",
+      "titlu": "1. Managementul. Definiție, tipuri și iconomia preotului",
+      "intro": "Cursul se deschide cu o definiție luată din teoria organizațiilor și o închide, în aceeași temă, cu un temei luat din Taina Preoției. Legătura dintre ele este cheia întregii discipline: conducerea unei comunități nu este, pentru preot, o tehnică împrumutată din afară, ci o lucrare a harului primit la hirotonie.",
+      "retine": "Managementul este știința și arta de a conduce eficient și de a optimiza valorificarea tuturor resurselor în vederea obținerii succesului. Orice domeniu comportă un tip de management.",
       "ob": [
-       "să dai definiția managementului și tipurile lui",
-       "să arăți ce este un ONG, pe ce lege se întemeiază și care sunt actele lui de temelie",
-       "să numeri etapele înființării și oportunitățile unui ONG",
-       "să arăți ce deosebește un ONG filantropic de unul clasic"
+       "să dai definiția managementului, cu termenii cursului",
+       "să enumeri cele șase tipuri de management",
+       "să arăți pe ce temei poate fi preotul sau asistentul social un bun manager"
       ],
       "puncte": [
-       "Definiția: managementul e un termen venit din limba engleză și luat ca atare, cu o semantică foarte complexă, care numește știința și arta de a conduce eficient și de a optimiza valorificarea tuturor resurselor în vederea obținerii succesului.",
-       "Cele șase tipuri de management pe care prezentarea le numește: managementul științific, managementul administrativ, managementul birocratic, managementul behaviorist, managementul modern și managementul sistematic.",
-       "Observația care le leagă: orice domeniu comportă un tip de management.",
-       "Cum poate fi un asistent social un bun manager, în răspunsul prezentării: preoții, prin investirea harului Duhului Sfânt la Taina Preoției, primesc puterea de a fi buni iconomi ai comunității date spre păstorire.",
-       "Modelul: după chipul lui Hristos, Cap al Bisericii, preotul va gestiona cu multă înțelepciune patrimoniul spiritual, moral, social și material al comunității. Deci cele patru feluri de patrimoniu, nu doar cel material.",
-       "Definiția ONG-ului: organizațiile neguvernamentale sunt forme asociative create în chip voluntar de persoane fizice sau juridice, cu rolul de promovare a valorilor civice, ale democrației și ale statului de drept, așa cum prevede principalul act normativ în materie, Ordonanța 26/2000 cu privire la asociații și fundații.",
-       "Cele două acte de temelie: Actul constitutiv și Statutul. Ele arată cum e organizat ONG-ul, obiectul de activitate, sediul social, fondatorii, corpul de conducere.",
-       "Ce face fiecare: Statutul definește scopul și obiectivele, patrimoniul, sediul, drepturile membrilor; Actul constitutiv întărește hotărârea fondatorilor de a înființa Asociația ori Fundația și desemnează Consiliul Executiv.",
-       "Etapele înființării: înființarea unui ONG cere parcurgerea mai multor etape și obținerea unui număr de documente, începând cu rezervarea numelui, constituirea patrimoniului și deschiderea contului bancar, acte care trebuie depuse la Judecătoria din raza sediului ONG-ului ce urmează a fi înființat.",
-       "Cele trei oportunități ale înființării unui ONG, cum le dă prezentarea: derularea de proiecte, înființarea de servicii sociale și coeziunea actorilor sociali.",
-       "Specificul caritabil: ONG-ul filantropic aduce un plus de valoare componentei sociale, caritabile și de întrajutorare. Deși Statutul e alcătuit pe temeiul legii, totuși e îngăduită abordarea filantropică în alcătuirea textului care stă la baza statutului.",
-       "Temeiul din Statutul BOR, Partea a II-a, Capitolul III, Secțiunea a II-a, art. 137 alin. 1: sistemul de asistență socială al Bisericii Ortodoxe Române e integrat și funcționează în cadrul structurilor sale administrativ-organizatorice sau în organizații social-filantropice patronate de ea.",
-       "Art. 137 alin. 2: Biserica Ortodoxă Română, prin unitățile sale componente locale și centrale, adică parohia, mănăstirea, protopopiatul, vicariatul, eparhia, mitropolia și patriarhia, precum și prin organizațiile neguvernamentale care funcționează cu aprobarea autorităților bisericești competente, asigură servicii sociale, acreditate conform legislației în vigoare.",
-       "Cu ce se deosebește un ONG filantropic de unul clasic, în răspunsul scurt al prezentării: prin viziune, misiune, scop, obiectiv și acțiunea socială.",
-       "Cadrul legal al activității ONG-urilor în România: Ordonanța 26/2000 privind asociațiile și fundațiile, și Ordonanța 37/2003 pentru modificarea și completarea Ordonanței 26/2000.",
-       "Cadrul legal privind accesul ONG-urilor la fonduri publice, legislația generală: Legea finanțelor publice 500/2002; Legea 350/2005 privind finanțările nerambursabile de la autoritățile de stat pentru unități non-profit; Legea 189/1998 privind finanțele publice locale; Legea administrației publice locale nr. 215/2001.",
-       "Legislația specifică în domeniul cultural: Legea 245/2001 pentru aprobarea Ordonanței 51/1998 privind îmbunătățirea sistemului de finanțare a programelor și proiectelor culturale; și Hotărârea de Guvern nr. 45/2003 pentru aprobarea Normelor metodologice privind criteriile de acordare a unor subvenții asociațiilor și fundațiilor române cu personalitate juridică, precum și altor organizații neguvernamentale fără scop lucrativ, care inițiază și organizează programe și proiecte culturale.",
-       "Bibliografia pe care prezentarea o dă pentru aceste teme: Pr. Ilarion Mâță, „Resurse, limite și oportunități în creșterea calității vieții persoanelor vârstnice”, Editura Filocalia, 2017."
-      ],
-      "extra": [
-       "Temele 1–3 din prezentarea laboratorului.",
-       "La examen, dacă îți cere definiția ONG-ului, dă-o cu legea: Ordonanța 26/2000. E actul normativ principal și se cere totdeauna.",
-       "Deosebirea dintre Statut și Act constitutiv e punctul care se încurcă cel mai des: Statutul definește scopul, patrimoniul, drepturile; Actul constitutiv întărește hotărârea fondatorilor și desemnează Consiliul Executiv."
+       "Termenul vine din limba engleză și a fost luat ca atare, cu o semantică foarte complexă.",
+       "Definiția cursului: știința și arta de a conduce eficient și de a optimiza valorificarea tuturor resurselor în vederea obținerii succesului.",
+       "Cele șase tipuri numite în curs: managementul științific, managementul administrativ, managementul birocratic, managementul behaviorist, managementul modern și managementul sistematic.",
+       "Observația care le leagă: orice domeniu comportă un tip de management. Nu există lucrare organizată fără o formă de conducere.",
+       "Temeiul pentru preot: prin investirea harului Duhului Sfânt la Taina Preoției, preoții primesc puterea de a fi buni iconomi ai comunității date spre păstorire.",
+       "Modelul: Hristos, Cap al Bisericii. După acest model, preotul gestionează cu multă înțelepciune patrimoniul duhovnicesc, moral, social și material al comunității.",
+       "Cele patru feluri de patrimoniu sunt numite împreună, și aceasta este important: administrarea materială nu este despărțită de cea duhovnicească, ci o slujește."
       ],
       "termeni": [
        [
         "management",
-        "Știința și arta de a conduce eficient și de a optimiza valorificarea resurselor."
-       ],
-       [
-        "ONG",
-        "Formă asociativă creată voluntar, pentru promovarea valorilor civice, ale democrației și ale statului de drept."
-       ],
-       [
-        "Ordonanța 26/2000",
-        "Principalul act normativ privind asociațiile și fundațiile."
-       ],
-       [
-        "Act constitutiv",
-        "Actul care întărește hotărârea fondatorilor și desemnează Consiliul Executiv."
+        "Știința și arta de a conduce eficient și de a optimiza valorificarea tuturor resurselor în vederea obținerii succesului."
        ],
        [
         "iconom",
-        "Administrator; în prezentare, preotul ca iconom al patrimoniului comunității."
+        "Administrator, chivernisitor. Termenul pe care îl folosește cursul pentru preotul care conduce comunitatea dată spre păstorire."
        ],
        [
         "patrimoniu",
-        "Cele patru feluri pe care preotul le gestionează: spiritual, moral, social, material."
-       ],
-       [
-        "Consiliu Executiv",
-        "Organul de conducere desemnat prin Actul constitutiv."
-       ],
-       [
-        "asociație și fundație",
-        "Cele două forme de ONG prevăzute de Ordonanța 26/2000."
+        "În curs, cele patru domenii pe care preotul le administrează: duhovnicesc, moral, social și material."
        ]
       ],
       "intrebari": [
        [
-        "Ce este managementul și care sunt tipurile lui?",
-        "Știința și arta de a conduce eficient și de a optimiza valorificarea tuturor resurselor în vederea obținerii succesului. Tipurile: științific, administrativ, birocratic, behaviorist, modern și sistematic, cu observația că orice domeniu comportă un tip de management."
+        "Cum definește cursul managementul?",
+        "Știința și arta de a conduce eficient și de a optimiza valorificarea tuturor resurselor în vederea obținerii succesului. Termenul provine din limba engleză și a fost adoptat ca atare, cu o semantică foarte complexă."
        ],
        [
-        "Ce este un ONG și care sunt actele lui de temelie?",
-        "O formă asociativă creată voluntar de persoane fizice sau juridice, cu rolul de promovare a valorilor civice, ale democrației și ale statului de drept, după Ordonanța 26/2000. Actele de temelie sunt Actul constitutiv, care întărește hotărârea fondatorilor și desemnează Consiliul Executiv, și Statutul, care definește scopul și obiectivele, patrimoniul, sediul și drepturile membrilor."
+        "Care sunt tipurile de management enumerate în curs?",
+        "Științific, administrativ, birocratic, behaviorist, modern și sistematic, cu precizarea că orice domeniu comportă un tip de management."
        ],
        [
-        "Care sunt etapele și oportunitățile înființării unui ONG?",
-        "Etapele: rezervarea numelui, constituirea patrimoniului, deschiderea contului bancar și celelalte acte, depuse la Judecătoria din raza sediului. Oportunitățile, cum le numește prezentarea: derularea de proiecte, înființarea de servicii sociale și coeziunea actorilor sociali."
+        "Pe ce temei poate fi preotul un bun manager?",
+        "Pe harul primit la Taina Preoției, prin care primește puterea de a fi bun iconom al comunității date spre păstorire. Modelul este Hristos, Cap al Bisericii, iar preotul administrează după acest model patrimoniul duhovnicesc, moral, social și material al comunității."
        ],
        [
-        "Ce deosebește un ONG filantropic de unul clasic?",
-        "Prin viziune, misiune, scop, obiectiv și acțiunea socială. ONG-ul filantropic aduce un plus de valoare componentei sociale, caritabile și de întrajutorare, iar deși Statutul se alcătuiește pe temeiul legii, e îngăduită abordarea filantropică în alcătuirea textului. Temeiul bisericesc e art. 137 din Statutul BOR."
+        "Ce rol are asistentul social alături de preot?",
+        "Este lucrătorul de specialitate al laturii sociale. Preotul, cunoscându-și enoriașii mai bine, îl informează asupra cazurilor sociale din parohie, iar asistentul social întreprinde demersurile necesare acordării ajutorului."
+       ]
+      ],
+      "test": [
+       [
+        "Definiția managementului din curs cuprinde:",
+        [
+         "numai știința de a conduce",
+         "știința și arta de a conduce eficient și de a optimiza valorificarea resurselor",
+         "numai administrarea resurselor materiale"
+        ],
+        1
+       ],
+       [
+        "Tipurile de management enumerate în curs sunt în număr de:",
+        [
+         "patru",
+         "șase",
+         "zece"
+        ],
+        1
+       ],
+       [
+        "Puterea preotului de a fi bun iconom al comunității vine, după curs:",
+        [
+         "din pregătirea administrativă dobândită la facultate",
+         "din harul investit la Taina Preoției",
+         "din hotărârea Adunării parohiale"
+        ],
+        1
+       ]
+      ],
+      "extra": [
+       "Bibliografia temei: Pr. Ilarion Mâță, „Resurse, limite și oportunități în creșterea calității vieții persoanelor vârstnice”, Editura Filocalia, 2017."
+      ]
+     },
+     {
+      "titlu": "2. Organizația neguvernamentală. Legislație, acte, etape, oportunități",
+      "intro": "A doua temă așază temelia juridică a întregii discipline. Fără ea, discuția despre filantropie rămâne la nivelul bunei intenții: un ONG se înființează după o lege anume, cu acte anume, pe etape anume.",
+      "retine": "Organizațiile neguvernamentale sunt forme asociative create în mod voluntar de persoane fizice sau juridice, cu rolul de promovare a valorilor civice, ale democrației și ale statului de drept, potrivit Ordonanței 26/2000 cu privire la asociații și fundații. Cele două acte de temelie sunt Actul constitutiv și Statutul.",
+      "ob": [
+       "să dai definiția ONG-ului și actul normativ care îl reglementează",
+       "să deosebești Statutul de Actul constitutiv",
+       "să arăți etapele înființării și oportunitățile unui ONG"
+      ],
+      "puncte": [
+       "Actul normativ principal: Ordonanța 26/2000 cu privire la asociații și fundații, cu completările ulterioare, între care Ordonanța 37/2003.",
+       "Definiția: forme asociative create în mod voluntar de persoane fizice sau juridice, cu rolul de promovare a valorilor civice, ale democrației și ale statului de drept.",
+       "Actul constitutiv și Statutul sunt principalele acte ale unui ONG. Ele arată cum este organizat ONG-ul, obiectul de activitate, sediul social, fondatorii, corpul de conducere.",
+       "Statutul definește scopul și obiectivele, patrimoniul, sediul, drepturile membrilor.",
+       "Actul constitutiv consfințește hotărârea fondatorilor de înființare a asociației sau fundației și desemnează Consiliul Executiv.",
+       "Etapele înființării, așa cum le numește cursul: rezervarea numelui, constituirea patrimoniului, deschiderea contului bancar și celelalte acte, depuse la Judecătoria din raza sediului ONG-ului care urmează a fi înființat.",
+       "Oportunitățile înființării, trei la număr: derularea de proiecte, înființarea de servicii sociale, coeziunea actorilor sociali."
+      ],
+      "termeni": [
+       [
+        "ONG",
+        "Formă asociativă creată voluntar de persoane fizice sau juridice, pentru promovarea valorilor civice, ale democrației și ale statului de drept."
+       ],
+       [
+        "Ordonanța 26/2000",
+        "Principalul act normativ cu privire la asociații și fundații în România."
+       ],
+       [
+        "act constitutiv",
+        "Actul prin care fondatorii hotărăsc înființarea și desemnează Consiliul Executiv."
+       ],
+       [
+        "statut",
+        "Actul care definește scopul, obiectivele, patrimoniul, sediul și drepturile membrilor."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce este un ONG și pe ce lege se întemeiază?",
+        "O formă asociativă creată în mod voluntar de persoane fizice sau juridice, cu rolul de promovare a valorilor civice, ale democrației și ale statului de drept, potrivit Ordonanței 26/2000 cu privire la asociații și fundații, completată prin Ordonanța 37/2003."
+       ],
+       [
+        "Care este deosebirea dintre Statut și Actul constitutiv?",
+        "Statutul definește scopul și obiectivele, patrimoniul, sediul și drepturile membrilor. Actul constitutiv consfințește hotărârea fondatorilor de a înființa asociația sau fundația și desemnează Consiliul Executiv."
+       ],
+       [
+        "Care sunt etapele înființării unui ONG?",
+        "Rezervarea numelui, constituirea patrimoniului, deschiderea contului bancar și întocmirea celorlalte acte, depuse apoi la Judecătoria din raza sediului viitorului ONG."
+       ],
+       [
+        "Care sunt oportunitățile înființării unui ONG?",
+        "Derularea de proiecte, înființarea de servicii sociale și coeziunea actorilor sociali."
        ]
       ],
       "test": [
@@ -29290,320 +29340,548 @@ window.PLATFORMA = {
         1
        ],
        [
-        "Actul care desemnează Consiliul Executiv este:",
+        "Consiliul Executiv este desemnat prin:",
         [
-         "Statutul",
+         "Statut",
          "Actul constitutiv",
-         "Regulamentul"
+         "hotărârea Judecătoriei"
         ],
         1
        ],
        [
-        "Actele de înființare se depun la:",
+        "Dosarul de înființare a unui ONG se depune la:",
         [
          "Judecătoria din raza sediului",
          "Ministerul Muncii",
-         "Patriarhie"
+         "Consiliul Județean"
         ],
         0
-       ],
-       [
-        "Asistența socială a BOR este reglementată în Statut la articolul:",
-        [
-         "45",
-         "66",
-         "137"
-        ],
-        2
-       ],
-       [
-        "Patrimoniul pe care preotul îl gestionează, după prezentare, este:",
-        [
-         "numai material",
-         "spiritual, moral, social și material",
-         "numai spiritual"
-        ],
-        1
-       ],
-       [
-        "Deosebirea dintre ONG-ul filantropic și cel clasic stă în:",
-        [
-         "mărimea bugetului",
-         "viziune, misiune, scop, obiectiv și acțiunea socială",
-         "numărul de membri"
-        ],
-        1
        ]
+      ],
+      "extra": [
+       "Ordonanța 37/2003 modifică și completează Ordonanța 26/2000."
       ]
      },
      {
-      "titlu": "2. Cele douăsprezece surse de finanțare și economia socială",
-      "intro": "Prezentarea numără douăsprezece surse de venit pentru un ONG, iar fiecare vine cu avantajele și neajunsurile ei. Cea mai ușor de uitat la examen e a treia, direcționarea a 3,5 la sută din impozitul pe venit, care se face numai între ianuarie și 31 martie, prin formularul 230 pentru salariați și formularul 200 pentru cei cu venituri din alte surse. Iar banii intră în contul ONG-ului în cel mult 90 de zile de la depunere.",
-      "retine": "Cele douăsprezece surse: cotizațiile membrilor, donațiile individuale, direcționarea a 3,5 la sută din impozitul pe venit, sponsorizările companiilor, granturile UE, granturile de la autorități publice românești, granturile de la instituții guvernamentale străine, granturile de la fundații străine, subvențiile din Legea 34/1998, fundațiile private românești, activitățile economice și economia socială.",
+      "titlu": "3. ONG-ul filantropic al Bisericii. Ce îl deosebește de unul clasic",
+      "intro": "Un ONG bisericesc se înființează după aceeași lege a statului ca oricare altul. Întrebarea temei este ce îl face totuși altceva, iar răspunsul cursului are două părți: una ține de libertatea pe care legea o lasă în redactarea statutului, cealaltă de Statutul Bisericii Ortodoxe Române.",
+      "retine": "Deși Statutul unui ONG este alcătuit în baza legii civile, este îngăduită abordarea filantropică în compunerea textului. Ceea ce deosebește ONG-ul filantropic de unul clasic sunt viziunea, misiunea, scopul, obiectivul și acțiunea socială.",
       "ob": [
-       "să numeri cele douăsprezece surse de finanțare",
-       "să arăți condițiile de deducere a sponsorizărilor",
-       "să deosebești granturile europene de cele de la autoritățile românești, cu avantajele și neajunsurile fiecăruia",
-       "să arăți ce sunt subvențiile din Legea 34/1998 și economia socială"
+       "să arăți ce îngăduie legea în redactarea statutului unui ONG filantropic",
+       "să citezi articolul 137 din Statutul BOR, cu cele două alineate",
+       "să spui prin ce se deosebește un ONG filantropic de unul clasic"
       ],
       "puncte": [
-       "Întâia sursă, cotizațiile: există organizații care, pentru a recunoaște apartenența membrilor, le cer o taxă periodică, lunară ori anuală. Taxa se deosebește de la ONG la ONG, dar pentru fiecare e o sursă de venit.",
-       "A doua, donațiile individuale: donația e procesul prin care o persoană fizică, membră ori nu a organizației, sau juridică transmite în chip gratuit dreptul asupra unor bunuri ori sume în folosul unui ONG.",
-       "Deosebirea față de cotizație și o trăsătură de reținut: donațiile făcute de membri se deosebesc de cotizațiile percepute de organizație, iar odată făcute sunt ireversibile, ONG-ul având drepturi deplin asupra lor, de cele mai multe ori recunoscute pe temeiul unui contract de donație.",
-       "A treia, direcționarea a 3,5 la sută din impozitul pe venit: orice persoană fizică are dreptul de a direcționa 3,5 la sută din impozitul pe venit către o asociație, fundație ori organizație neguvernamentală.",
-       "Cum se face: în perioada ianuarie–31 martie, prin completarea unui formular, anume formularul 230 pentru orice salariat și formularul 200 pentru persoanele cu venituri din alte surse. Formularele se depun la administrațiile financiare locale, însoțite de o împuternicire, iar veniturile intră în contul ONG-ului în cel mult 90 de zile de la data depunerii.",
-       "A patra, sponsorizările companiilor: în bani, în bunuri ori în servicii, adică instruire, consultanță. Scopul lor e să susțină activitatea ONG-ului, prin sprijin financiar, dar și prin bunuri ori produse care pot ajuta la desfășurarea activităților.",
-       "Cele două condiții cumulative pentru deducere, pe care prezentarea le dă explicit: persoanele juridice care acordă sponsorizări au dreptul la scăderea din impozitul pe profit datorat a sumelor aferente dacă acestea sunt în limita a 3 la mie din cifra de afaceri și dacă nu depășesc mai mult de 20 la sută din impozitul pe venit sau profit datorat statului.",
-       "De ce o fac companiile: cele mai multe dintre cele care oferă sponsorizări o fac fiindcă le văd ca pe o activitate de responsabilitate socială a companiei.",
-       "A cincea, granturile Uniunii Europene, adică proiectele finanțate din fonduri nerambursabile. În ultimii ani fondurile europene au fost accesate de tot mai multe organizații românești.",
-       "Cât durează: procesul de accesare a unui grant european e unul de durată, din pricina procedurilor, adică realizarea documentației, completarea unui formular, stabilirea parteneriatelor; iar dacă acest prim pas e trecut, abia atunci începe greul, anume implementarea, apoi evaluarea proiectelor.",
-       "Întâiul neajuns al granturilor europene: în cele mai multe cazuri ONG-urile trebuie să contribuie totuși cu 2 până la 20 la sută din bugetul total al proiectului, plus nevoia acută de disponibil bănesc.",
-       "Al doilea neajuns: accesarea fondurilor în două etape, prima înaintea proiectului și a doua după evaluarea lui. În urma evaluării e cu putință ca a doua tranșă de bani să nu mai corespundă cu cea cerută, din pricina nerespectării cerințelor finanțatorului.",
-       "A șasea, granturile de la autoritățile publice românești, din bugetul de stat ori din bugetele locale. Avantajul: sunt mult mai ușor de accesat decât cele europene.",
-       "Neajunsurile lor: autoritățile publice lansează apelul o dată pe an, în perioada aprilie–mai, iar proiectele pot fi depuse vreme de aproximativ o lună, răgaz destul de scurt, ceea ce e un neajuns pentru ONG-urile fără experiență; iar bugetele autorităților sunt văzut mai mici decât cele oferite de Uniunea Europeană.",
-       "Pilde de astfel de finanțatori, pe care prezentarea le dă: Consiliul Județean, Agenția Națională pentru Sport și Tineret, Direcția Județeană pentru Sport și Tineret.",
-       "A șaptea, granturile de la instituții guvernamentale străine, altele decât Uniunea Europeană: diverse instituții care investesc în dezvoltarea socială, educație, mediu. O pildă sunt ambasadele, care de cele mai multe ori promovează și se implică în proiecte ce privesc diversitatea culturală și educația.",
-       "A opta, granturile de la fundații străine sau de la alte organizații internaționale: sunt și mai greu de accesat decât cele locale, naționale ori europene, din pricina faptului simplu că întrecerea e mult mai mare între ONG-urile care aplică, iar procesul de aplicare poate să se deosebească. O pildă de fundație străină e Ford Foundation.",
-       "A noua, subvențiile din Legea nr. 34/1998 privind acordarea unor subvenții asociațiilor și fundațiilor române cu personalitate juridică care înființează și administrează unități de asistență socială.",
-       "Condiția esențială: orice organizație acreditată ca furnizor care își desfășoară activitatea în acest domeniu, în cel puțin două județe, poate avea subvenții care pot fi surse de venit însemnate.",
-       "Lărgirea din 2017: de la 1 mai, și cultele recunoscute în România, acreditate ca furnizori de servicii sociale, au drepturile prevăzute de Legea nr. 34/1998. Completarea a fost introdusă prin Legea nr. 79/2017, publicată în Monitorul Oficial nr. 305/2017.",
-       "A zecea, fundațiile private românești: tot mai multe își fac apariția cu scopul de a ajuta diverse categorii de oameni ori grupuri-țintă. Ajutorul poate fi dat atât sub forma unor burse individuale, cât și sub forma unor finanțări acordate ONG-urilor. Cele mai cunoscute pe care prezentarea le numește: Fundația Regina Maria și UNICEF.",
-       "A unsprezecea, activitățile economice, adică social enterprise și plata pentru servicii: un concept tot mai des întâlnit în mediul ONG, pe care unii îl socotesc o componentă a strategiei financiare a unei organizații.",
-       "Ce e, mai limpede: o sursă de venit care vine din orice activitate întreprinsă de ONG prin care se vine în sprijinul misiunii organizației. Aici intră și taxele cerute în schimbul serviciilor ori bunurilor oferite, de pildă taxa de participare la un proiect sau festival organizat de ONG, ori vânzarea produselor artizanale făcute de membri.",
-       "Ce se face cu banii: toate aceste resurse câștigate de pe urma activităților economice pot fi folosite pentru a sprijini scopul organizației.",
-       "O resursă în plus pe care prezentarea o semnalează: pentru ONG-urile din România, Google oferă până la 10.000 de dolari în fiecare lună pentru promovare.",
-       "A douăsprezecea, economia socială: Legea 219/2015, cu Hotărârea nr. 585/2016 pentru Normele de aplicare.",
-       "Pildele de activități din sfera economiei sociale, pe care prezentarea le dă: patiserie și brutărie socială, atelier de tip hand-made, croitorie și broderie tradițională, fermă de animale și sere de legume."
-      ],
-      "extra": [
-       "Tema 4 din prezentarea laboratorului, cu cele douăsprezece surse și economia socială.",
-       "Cifrele care se cer: 3,5 la sută direcționare, formularele 230 și 200, ianuarie–31 martie, 90 de zile; sponsorizări deductibile în limita a 3 la mie din cifra de afaceri și a 20 la sută din impozit; contribuție proprie 2–20 la sută la granturile europene; cel puțin două județe pentru subvențiile din Legea 34/1998.",
-       "Dacă îți cere o singură sursă dezvoltată, ia subvențiile din Legea 34/1998: are condiția celor două județe și lărgirea din 2017 către cultele recunoscute, deci e cea mai legată de ce te interesează pe tine."
+       "ONG-ul filantropic aduce un plus de valoare componentei sociale, caritabile și de întrajutorare.",
+       "Deși Statutul este alcătuit în baza legii, este permisă abordarea filantropică în compunerea textului care stă la baza statutului.",
+       "Statutul BOR, Partea a II-a, Capitolul III, Secțiunea a II-a, tratează Asistența socială în Biserica Ortodoxă Română.",
+       "Articolul 137, alineatul 1: sistemul de asistență socială al BOR este integrat și funcționează în cadrul structurilor sale administrativ-organizatorice sau în organizații social-filantropice patronate de ea.",
+       "Articolul 137, alineatul 2: Biserica Ortodoxă Română, prin unitățile sale componente locale și centrale — parohia, mănăstirea, protopopiatul, vicariatul, eparhia, mitropolia și patriarhia — precum și prin organizațiile neguvernamentale care funcționează cu aprobarea autorităților bisericești competente, asigură servicii sociale acreditate, conform legislației în vigoare.",
+       "Alineatul 2 numește, așadar, două căi: unitățile bisericești înseși și ONG-urile care funcționează cu aprobarea autorităților bisericești competente.",
+       "Deosebirea față de un ONG clasic stă în cinci puncte: viziune, misiune, scop, obiectiv și acțiune socială."
       ],
       "termeni": [
        [
-        "cotizație",
-        "Taxa periodică pe care unele organizații o cer membrilor."
+        "ONG filantropic",
+        "Organizație neguvernamentală care aduce un plus de valoare componentei sociale, caritabile și de întrajutorare."
        ],
        [
-        "donație",
-        "Transmiterea gratuită a dreptului asupra unor bunuri ori sume; ireversibilă odată făcută."
+        "articolul 137",
+        "Articolul din Statutul BOR care așază sistemul de asistență socială al Bisericii, cu cele două alineate ale lui."
        ],
        [
-        "formularul 230",
-        "Formularul prin care un salariat direcționează 3,5 la sută din impozitul pe venit."
-       ],
-       [
-        "sponsorizare",
-        "Sprijin în bani, bunuri ori servicii din partea unei companii, deductibil în două limite cumulative."
-       ],
-       [
-        "grant nerambursabil",
-        "Finanțare care nu se restituie, dar care de regulă cere contribuție proprie."
-       ],
-       [
-        "subvenție",
-        "Sprijinul din Legea 34/1998, pentru furnizorii acreditați care lucrează în cel puțin două județe."
-       ],
-       [
-        "social enterprise",
-        "Activitatea economică a ONG-ului care vine în sprijinul misiunii lui."
-       ],
-       [
-        "economie socială",
-        "Sfera reglementată prin Legea 219/2015 și Hotărârea 585/2016."
+        "autorități bisericești competente",
+        "Cele a căror aprobare este cerută pentru ca un ONG să funcționeze ca organizație a Bisericii."
        ]
       ],
       "intrebari": [
        [
-        "Care sunt cele douăsprezece surse de finanțare?",
-        "Cotizațiile membrilor; donațiile individuale; direcționarea a 3,5 la sută din impozitul pe venit; sponsorizările companiilor; granturile Uniunii Europene; granturile de la autoritățile publice românești; granturile de la instituții guvernamentale străine; granturile de la fundații străine ori organizații internaționale; subvențiile din Legea 34/1998; fundațiile private românești; activitățile economice; și economia socială."
+        "Prin ce se deosebește un ONG filantropic de un ONG clasic?",
+        "Prin viziune, misiune, scop, obiectiv și acțiune socială. Deși statutul se alcătuiește în baza aceleiași legi, este îngăduită abordarea filantropică în compunerea textului."
        ],
        [
-        "Care sunt condițiile de deducere a sponsorizărilor?",
-        "Două, cumulative: să fie în limita a 3 la mie din cifra de afaceri, și să nu depășească mai mult de 20 la sută din impozitul pe venit sau profit datorat statului. Numai atunci persoana juridică are dreptul la scăderea sumelor din impozitul pe profit datorat."
+        "Ce prevede articolul 137 alineatul 1 din Statutul BOR?",
+        "Că sistemul de asistență socială al Bisericii Ortodoxe Române este integrat și funcționează în cadrul structurilor sale administrativ-organizatorice sau în organizații social-filantropice patronate de ea."
        ],
        [
-        "Ce deosebește granturile europene de cele românești?",
-        "Cele europene au bugete mai mari, dar un proces de accesare de durată, cu contribuție proprie de 2 până la 20 la sută, nevoie acută de disponibil bănesc și accesare în două etape, în care a doua tranșă poate să nu mai corespundă cu cea cerută. Cele românești sunt mult mai ușor de accesat, dar apelul se lansează o dată pe an, în aprilie–mai, cu un răgaz de depunere de aproximativ o lună, iar bugetele sunt vizibil mai mici."
+        "Prin ce structuri asigură Biserica servicii sociale acreditate?",
+        "Prin unitățile sale componente locale și centrale, adică parohia, mănăstirea, protopopiatul, vicariatul, eparhia, mitropolia și patriarhia, și prin organizațiile neguvernamentale care funcționează cu aprobarea autorităților bisericești competente."
        ],
        [
-        "Ce sunt subvențiile din Legea 34/1998 și economia socială?",
-        "Subvențiile se dau asociațiilor și fundațiilor române cu personalitate juridică care înființează și administrează unități de asistență socială; condiția e să fie acreditate ca furnizor și să lucreze în cel puțin două județe. Din 1 mai 2017, prin Legea nr. 79/2017, și cultele recunoscute acreditate au aceste drepturi. Economia socială e reglementată prin Legea 219/2015 cu Hotărârea 585/2016, și cuprinde patiserie și brutărie socială, ateliere hand-made, croitorie și broderie tradițională, ferme și sere."
+        "În ce parte a Statutului BOR se află asistența socială?",
+        "În Partea a II-a, Capitolul III, Secțiunea a II-a."
        ]
       ],
       "test": [
        [
-        "Procentul care se poate direcționa din impozitul pe venit este:",
+        "Asistența socială în Statutul BOR este tratată la articolul:",
         [
-         "2 la sută",
-         "3,5 la sută",
-         "20 la sută"
+         "45",
+         "137",
+         "66"
         ],
         1
        ],
        [
-        "Direcționarea se face în perioada:",
+        "Un ONG filantropic se deosebește de unul clasic prin:",
+        [
+         "forma juridică de înființare",
+         "viziune, misiune, scop, obiectiv și acțiune socială",
+         "numărul membrilor fondatori"
+        ],
+        1
+       ],
+       [
+        "Serviciile sociale ale Bisericii, după art. 137 alin. 2, trebuie să fie:",
+        [
+         "acreditate conform legislației în vigoare",
+         "scutite de acreditare, fiind bisericești",
+         "aprobate numai de Adunarea parohială"
+        ],
+        0
+       ]
+      ],
+      "extra": [
+       "Bibliografia temei: Statutul pentru organizarea și funcționarea Bisericii Ortodoxe Române."
+      ]
+     },
+     {
+      "titlu": "4. Cadrul legal al finanțării și primele patru surse de venit",
+      "intro": "Tema a patra este cea mai întinsă din curs și singura care se desfășoară pe douăsprezece puncte numerotate. Înainte de ele, cursul așază legile care îngăduie unui ONG să primească bani publici: fără acest cadru, jumătate din cele douăsprezece surse ar fi inaccesibile.",
+      "retine": "Cele douăsprezece surse de venit ale unui ONG încep cu patru care vin de la oameni și de la firme: cotizațiile membrilor, donațiile individuale, direcționarea a 3,5% din impozitul pe venit și sponsorizările din partea companiilor.",
+      "ob": [
+       "să numești legile care reglementează accesul ONG-urilor la fonduri publice",
+       "să explici cotizația, donația și deosebirea dintre ele",
+       "să arăți cum se direcționează 3,5% din impozitul pe venit",
+       "să dai condițiile cumulative ale deducerii sponsorizării"
+      ],
+      "puncte": [
+       "Cadrul care reglementează activitatea: Ordonanța 26/2000 privind asociațiile și fundațiile și Ordonanța 37/2003 care o modifică și completează.",
+       "Legislația generală privind accesul la fonduri publice: Legea finanțelor publice 500/2002; Legea 350/2005 privind finanțările nerambursabile de la autoritățile de stat pentru unități non-profit; Legea 189/1998 privind finanțele publice locale; Legea administrației publice locale nr. 219/2001.",
+       "Legislația specifică în domeniul cultural: Legea 245/2001 pentru aprobarea Ordonanței Guvernului nr. 51/1998 privind îmbunătățirea sistemului de finanțare a programelor și proiectelor culturale; Hotărârea de Guvern nr. 45/2003 pentru Normele metodologice privind criteriile de acordare a unor subvenții asociațiilor și fundațiilor române cu personalitate juridică.",
+       "Sursa I, cotizațiile: taxa periodică, lunară sau anuală, prin care organizația recunoaște apartenența membrilor. Diferă de la ONG la ONG, dar pentru fiecare este o sursă de venit.",
+       "Sursa a II-a, donațiile individuale: procesul prin care o persoană fizică, membră sau nu a organizației, ori o persoană juridică transmite în mod gratuit dreptul asupra unor bunuri sau sume în favoarea unui ONG.",
+       "Deosebirea dintre cotizație și donație: donațiile făcute de membri sunt altceva decât cotizațiile percepute de organizație. Odată făcute, donațiile sunt ireversibile, ONG-ul având drepturi depline asupra lor, recunoscute de cele mai multe ori în baza unui contract de donație.",
+       "Sursa a III-a, direcționarea a 3,5% din impozitul pe venit: orice persoană fizică are dreptul de a direcționa acest procent către o asociație, fundație sau organizație neguvernamentală.",
+       "Cum se face: în perioada ianuarie–31 martie, prin completarea formularului 230 de către orice salariat, iar de către persoanele cu venituri din alte surse prin formularul 200.",
+       "Formularele se depun la administrațiile financiare locale, însoțite de o împuternicire, iar veniturile intră în contul ONG-ului în maximum 90 de zile de la data depunerii.",
+       "Sursa a IV-a, sponsorizările din partea companiilor: în bani, în bunuri sau produse, și în servicii, precum training sau consultanță.",
+       "Scopul sponsorizării: susținerea activității ONG-ului prin sprijin financiar, dar și prin oferirea de bunuri sau produse care îl ajută în desfășurarea activităților.",
+       "Sponsorizările se fac pe baza unui contract. Persoanele juridice care le acordă beneficiază, potrivit legii sponsorizării și legii bibliotecilor, de scăderea din impozitul pe profit datorat a sumelor aferente, dacă sunt îndeplinite cumulativ două condiții: să fie în limita a 3 la mie din cifra de afaceri și să nu depășească 20% din impozitul pe venit sau pe profit datorat statului.",
+       "Cele două condiții sunt cumulative: nu este de ajuns să fie îndeplinită una.",
+       "Motivul pentru care companiile sponsorizează: majoritatea o văd ca pe o activitate de responsabilitate socială corporativă."
+      ],
+      "termeni": [
+       [
+        "cotizație",
+        "Taxa periodică, lunară sau anuală, prin care organizația recunoaște apartenența membrilor."
+       ],
+       [
+        "donație",
+        "Transmiterea gratuită a dreptului asupra unor bunuri sau sume către un ONG; odată făcută, este ireversibilă."
+       ],
+       [
+        "formularul 230",
+        "Formularul prin care un salariat direcționează 3,5% din impozitul pe venit către un ONG."
+       ],
+       [
+        "formularul 200",
+        "Formularul aceleiași direcționări, pentru persoanele cu venituri din alte surse."
+       ],
+       [
+        "sponsorizare",
+        "Sprijin în bani, bunuri sau servicii dat de o companie unui ONG, pe bază de contract și cu deducere fiscală în limite legale."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce legi reglementează accesul ONG-urilor la fonduri publice?",
+        "Legea finanțelor publice 500/2002, Legea 350/2005 privind finanțările nerambursabile de la autoritățile de stat pentru unități non-profit, Legea 189/1998 privind finanțele publice locale și Legea administrației publice locale nr. 219/2001."
+       ],
+       [
+        "Care este deosebirea dintre cotizație și donație?",
+        "Cotizația este taxa periodică prin care organizația recunoaște apartenența membrilor. Donația este transmiterea gratuită a dreptului asupra unor bunuri sau sume, făcută de membri sau de oricine altcineva; odată făcută, este ireversibilă, ONG-ul având drepturi depline asupra ei."
+       ],
+       [
+        "Cum se direcționează 3,5% din impozitul pe venit?",
+        "În perioada ianuarie–31 martie, prin formularul 230 pentru salariați sau 200 pentru cei cu venituri din alte surse, depus la administrația financiară locală împreună cu o împuternicire. Banii intră în contul ONG-ului în cel mult 90 de zile de la depunere."
+       ],
+       [
+        "În ce condiții se deduce o sponsorizare?",
+        "Cumulativ: să fie în limita a 3 la mie din cifra de afaceri și să nu depășească 20% din impozitul pe venit sau pe profit datorat statului."
+       ]
+      ],
+      "test": [
+       [
+        "Direcționarea procentului din impozitul pe venit se face în perioada:",
         [
          "ianuarie–31 martie",
          "aprilie–mai",
-         "oricând"
+         "oricând în cursul anului"
         ],
         0
        ],
        [
-        "Sponsorizările sunt deductibile în limita a:",
+        "Condițiile deducerii sponsorizării sunt:",
         [
-         "3 la mie din cifra de afaceri",
-         "3 la sută din cifra de afaceri",
-         "20 la mie"
+         "alternative, e de ajuns una",
+         "cumulative, trebuie îndeplinite amândouă",
+         "lăsate la aprecierea sponsorului"
+        ],
+        1
+       ],
+       [
+        "Veniturile din direcționarea procentului intră în contul ONG-ului în cel mult:",
+        [
+         "30 de zile",
+         "90 de zile",
+         "un an"
+        ],
+        1
+       ],
+       [
+        "Legea finanțărilor nerambursabile de la autoritățile de stat pentru unități non-profit este:",
+        [
+         "Legea 350/2005",
+         "Legea 500/2002",
+         "Legea 219/2001"
+        ],
+        0
+       ]
+      ],
+      "extra": [
+       "Cele douăsprezece surse se continuă în modulul următor, de la granturile Uniunii Europene până la economia socială."
+      ]
+     },
+     {
+      "titlu": "5. Granturi, subvenții, activități economice și economia socială",
+      "intro": "A doua jumătate a celor douăsprezece surse cuprinde banii care vin din afara organizației prin competiție: granturi europene, naționale, străine și de la fundații. Cursul nu le laudă, ci le cântărește, arătând la fiecare și dezavantajul.",
+      "retine": "Sursele V–XII sunt: granturile Uniunii Europene, granturile de la autoritățile publice românești, granturile de la instituții guvernamentale străine, granturile de la fundații străine sau organizații internaționale, subvențiile din Legea 34/1998, fundațiile private românești, activitățile economice și economia socială.",
+      "ob": [
+       "să enumeri sursele de la a cincea la a douăsprezecea",
+       "să arăți avantajele și dezavantajele granturilor europene și ale celor de la autoritățile românești",
+       "să explici Legea 34/1998 și completarea ei din 2017",
+       "să dai exemple de activități din sfera economiei sociale"
+      ],
+      "puncte": [
+       "Sursa a V-a, granturile Uniunii Europene, adică proiectele finanțate din fonduri nerambursabile. În ultimii ani, fondurile europene au fost accesate și de tot mai multe organizații românești.",
+       "Procesul este de durată: realizarea documentației, completarea unui formular, stabilirea de parteneriate. După acest prim pas începe greul, adică implementarea, apoi evaluarea proiectelor.",
+       "Dezavantajele granturilor europene: ONG-urile trebuie să contribuie în majoritatea cazurilor cu între 2 și 20% din bugetul total al proiectului, de unde nevoia acută de lichidități; iar fondurile se accesează în două etape, una înainte de proiect și alta după evaluare, astfel că a doua tranșă poate să nu mai corespundă celei solicitate, dacă nu au fost respectate cerințele finanțatorului.",
+       "Exemple de finanțatori europeni date în curs: Tineret în Acțiune, CEE Trust, Cetățeni pentru Europa.",
+       "Sursa a VI-a, granturile de la autoritățile publice românești, din bugetul de stat sau din bugetele locale. Avantajul: sunt mult mai ușor de accesat decât cele europene.",
+       "Dezavantajele: apelul se lansează o singură dată pe an, în aprilie–mai, iar proiectele pot fi depuse aproximativ o lună, timp scurt pentru organizațiile fără experiență; iar bugetele autorităților sunt vizibil mai mici decât cele oferite de Uniunea Europeană.",
+       "Exemple: Consiliul Județean, Agenția Națională pentru Sport și Tineret, Direcția Județeană pentru Sport și Tineret.",
+       "Sursa a VII-a, granturile de la instituții guvernamentale străine, altele decât Uniunea Europeană: instituții care investesc în dezvoltare socială, educație, mediu. Exemplul dat este al ambasadelor, care promovează proiecte de diversitate culturală și educație.",
+       "Sursa a VIII-a, granturile de la fundații străine sau alte organizații internaționale. Sunt mai greu de accesat decât cele locale, naționale sau europene, fiindcă este o competiție mult mai mare între organizațiile care aplică, iar procesul de aplicare poate să difere. Exemplu: Ford Foundation.",
+       "Sursa a IX-a, subvențiile din Legea 34/1998 privind acordarea unor subvenții asociațiilor și fundațiilor române cu personalitate juridică care înființează și administrează unități de asistență socială.",
+       "Condiția: organizația să fie acreditată ca furnizor și să își desfășoare activitatea în acest domeniu în cel puțin două județe.",
+       "Completarea esențială: prin Legea nr. 79/2017, publicată în Monitorul Oficial nr. 305/2017, și cultele recunoscute în România, acreditate ca furnizori de servicii sociale, beneficiază de drepturile prevăzute de Legea 34/1998.",
+       "Sursa a X-a, fundațiile private românești, care ajută fie prin burse individuale, fie prin finanțări acordate ONG-urilor. Exemple date: Fundația Regina Maria, UNICEF.",
+       "Sursa a XI-a, activitățile economice: întreprinderea socială și taxele pentru servicii. Este o sursă care vine din orice activitate întreprinsă de ONG prin care se sprijină misiunea organizației.",
+       "Intră aici taxele cerute în schimbul serviciilor sau bunurilor oferite: taxa de participare la un proiect sau festival organizat de ONG, vânzarea produselor artizanale făcute de membri. Toate resursele astfel câștigate pot sprijini scopul organizației.",
+       "Sursa a XII-a, economia socială, reglementată prin Legea 219/2015 cu Hotărârea nr. 585/2016 pentru Normele de aplicare.",
+       "Exemple de activități din sfera economiei sociale date în curs: patiserie și brutărie socială, atelier de tip hand-made, croitorie și broderie tradițională, fermă de animale, sere de legume."
+      ],
+      "termeni": [
+       [
+        "grant",
+        "Proiect finanțat din fonduri nerambursabile."
+       ],
+       [
+        "cofinanțare",
+        "Partea din bugetul proiectului pe care o suportă ONG-ul, între 2 și 20% la granturile europene."
+       ],
+       [
+        "Legea 34/1998",
+        "Legea subvențiilor pentru asociațiile și fundațiile care înființează și administrează unități de asistență socială."
+       ],
+       [
+        "Legea 79/2017",
+        "Completarea prin care și cultele recunoscute, acreditate ca furnizori, beneficiază de subvențiile din Legea 34/1998."
+       ],
+       [
+        "economie socială",
+        "Activitate economică cu scop social, reglementată prin Legea 219/2015 și Hotărârea 585/2016."
+       ],
+       [
+        "întreprindere socială",
+        "Sursă de venit care provine din orice activitate a ONG-ului prin care se sprijină misiunea organizației."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt dezavantajele granturilor europene?",
+        "Cofinanțarea de 2–20% din bugetul total, cu nevoia acută de lichidități, și accesarea în două etape, una înainte de proiect și alta după evaluare, a doua tranșă putând să nu mai corespundă celei solicitate dacă nu au fost respectate cerințele finanțatorului."
+       ],
+       [
+        "Care este avantajul și care dezavantajul granturilor de la autoritățile publice românești?",
+        "Avantajul este că sunt mult mai ușor de accesat. Dezavantajele sunt apelul lansat o singură dată pe an, în aprilie–mai, cu aproximativ o lună de depunere, și bugetele vizibil mai mici decât cele europene."
+       ],
+       [
+        "Ce prevede Legea 34/1998 și ce aduce Legea 79/2017?",
+        "Legea 34/1998 acordă subvenții asociațiilor și fundațiilor române cu personalitate juridică ce înființează și administrează unități de asistență socială, acreditate ca furnizori și active în cel puțin două județe. Legea 79/2017 extinde aceste drepturi și asupra cultelor recunoscute în România, acreditate ca furnizori de servicii sociale."
+       ],
+       [
+        "Ce este economia socială și ce activități cuprinde?",
+        "O formă de activitate economică cu scop social, reglementată prin Legea 219/2015 cu Hotărârea 585/2016. Exemple: patiserie și brutărie socială, atelier hand-made, croitorie și broderie tradițională, fermă de animale, sere de legume."
+       ],
+       [
+        "Enumeră minimum cinci surse de finanțare pentru un ONG.",
+        "Cotizațiile membrilor, donațiile individuale, direcționarea a 3,5% din impozitul pe venit, sponsorizările companiilor, granturile europene, granturile de la autoritățile publice românești, subvențiile din Legea 34/1998, activitățile economice și economia socială."
+       ]
+      ],
+      "test": [
+       [
+        "Cofinanțarea cerută ONG-ului la granturile europene este, de regulă:",
+        [
+         "între 2 și 20% din bugetul total",
+         "jumătate din buget",
+         "zero"
         ],
         0
        ],
        [
-        "Subvențiile din Legea 34/1998 cer activitate în cel puțin:",
+        "Apelul autorităților publice românești se lansează:",
         [
-         "un județ",
-         "două județe",
-         "trei județe"
+         "lunar",
+         "o dată pe an, în aprilie–mai",
+         "de două ori pe an"
         ],
         1
        ],
        [
         "Economia socială este reglementată prin:",
         [
-         "Ordonanța 26/2000",
-         "Legea 219/2015",
-         "Legea 350/2005"
+         "Legea 34/1998",
+         "Legea 219/2015 cu Hotărârea 585/2016",
+         "Ordonanța 26/2000"
         ],
         1
        ],
        [
-        "Contribuția proprie la granturile europene este, de regulă, de:",
+        "Legea 79/2017 a extins subvențiile din Legea 34/1998 și asupra:",
         [
-         "2–20 la sută",
-         "50 la sută",
-         "zero"
+         "companiilor private",
+         "cultelor recunoscute acreditate ca furnizori",
+         "unităților administrativ-teritoriale"
         ],
-        0
+        1
        ]
+      ],
+      "extra": [
+       "Cursul notează și că Google oferă ONG-urilor din România până la 10.000 de dolari lunar pentru promovare prin Google Ads."
       ]
      },
      {
-      "titlu": "3. Parohia ca organizație filantropică. Filantropia",
-      "intro": "Filantropie e un termen care a apărut prin secolul al XVIII-lea și vine din grecescul philos, prieten, și anthropos, om, adică prietenie sau dragoste față de oameni. Dar lucrul pe care îl numește e mult mai vechi decât termenul, iar prezentarea îl urmărește de la Vechiul Testament până la Vasiliada Sfântului Vasile cel Mare, așezământ care a rămas unic în felul lui chiar în istoria creștinismului.",
-      "retine": "Filantropia socială a Bisericii e, în primul rând, o filantropie pastorală, adică are în vedere îndrumarea omului pe calea mântuirii. Iubirea Bisericii față de om trebuie să fie întâi grija pentru hrănirea lui cu hrana duhovnicească a Evangheliei, vindecarea cu harul Sfintelor Taine și creșterea prin cultivarea virtuților; iar împreună cu ea se dezvoltă și filantropia materială.",
+      "titlu": "6. Parohia și ONG-ul. Cum poate deveni parohia organizație filantropică",
+      "intro": "Tema aceasta este inima disciplinei pentru un viitor preot: nu cum se face un ONG, ci cum devine parohia însăși o structură care lucrează social. Cursul răspunde prin trei lucruri: misiunea, Comitetul parohial și cele două feluri de programe.",
+      "retine": "Comitetul parohial este organismul bisericesc parohial care funcționează sub președinția de drept a preotului paroh, cu membri aleși de Adunarea parohială, și are cinci servicii, potrivit articolelor 66–68 din Statutul BOR: social, misionar, cultural, pentru tineret și administrativ-gospodăresc.",
       "ob": [
-       "să dai etimologia și definiția filantropiei",
-       "să arăți temeiurile scripturistice ale filantropiei",
-       "să descrii Vasiliada și locul ei în istoria carității creștine",
-       "să arăți cum poate deveni o parohie organizație filantropică, prin Comitetul parohial și prin programele ei"
+       "să arăți care este misiunea durabilă a Bisericii și pe ce text se întemeiază",
+       "să enumeri cele cinci servicii ale Comitetului parohial",
+       "să spui ce drepturi au credincioșii parohiei după articolul 45",
+       "să arăți rolul preotului și al asistentului social în filantropia parohială",
+       "să numești cele două feluri de programe filantropice"
       ],
       "puncte": [
-       "Etimologia și data termenului: filantropie a apărut prin secolul al XVIII-lea și vine din grecescul philos, prieten, și anthropos, om, adică prietenie ori dragoste față de oameni. Filantropia e dovada arătării iubirii față de Dumnezeu și față de frate, aproapele ori semenul nostru.",
-       "Temeiul din Vechiul Testament: Biblia e temeiul esențial al oricărei activități socotite creștine, iar Vechiul Testament dă modelul unei legi morale mult superioare celor întâlnite la popoarele contemporane evreilor. Dumnezeu e milostiv și de aceea le cere fiilor Săi să fie milostivi: de va striga către Mine, îl voi auzi, pentru că sunt milostiv (Ieșire 22, 27); a Ta, Doamne, este mila (Psalm 61, 11).",
-       "Alte locuri din Vechiul Testament pe care prezentarea le dă: răscumpără păcatele tale prin fapte de dreptate, și nedreptățile tale prin milă către cei săraci, dacă vrei ca bunăstarea în care te afli să dăinuiască (Daniel 4, 24); și ea întinde mâna spre cel sărman și brațul ei spre cel necăjit (Pilde 31, 20).",
-       "Porunca nouă, din Noul Testament: poruncă nouă dau vouă, să vă iubiți unul pe altul; precum Eu v-am iubit pe voi, așa și voi să vă iubiți unul pe altul; întru aceasta vor cunoaște toți că sunteți ucenicii Mei, dacă veți avea dragoste unii față de alții (Ioan 13, 34–35).",
-       "Celelalte locuri de temelie: mai mare dragoste decât aceasta nimeni nu are, ca sufletul său să și-l pună pentru prietenii săi (Ioan 15, 13); nimeni să nu caute ale sale, ci fiecare pe ale aproapelui (I Corinteni 10, 24); cinstește pe tatăl tău și pe mama ta și să iubești pe aproapele tău ca pe tine însuți (Matei 19, 19).",
-       "Locul care leagă iubirea de Dumnezeu cu iubirea de aproapele: dacă zice cineva, iubesc pe Dumnezeu, iar pe fratele său îl urăște, mincinos este; pentru că cel ce nu iubește pe fratele său, pe care l-a văzut, pe Dumnezeu, pe Care nu L-a văzut, nu poate să-L iubească; și această poruncă avem de la El, cine iubește pe Dumnezeu să iubească și pe fratele său (I Ioan 4, 20–21).",
-       "Locul despre fapta și nu vorba: iar cine are bogăția lumii acesteia și se uită la fratele său care este în nevoie și își închide inima față de el, cum rămâne în acela dragostea lui Dumnezeu? Fiii mei, să nu iubim cu vorba, numai din gură, ci cu fapta și cu adevărul (I Ioan 3, 17–18).",
-       "Lucrarea Mântuitorului ca filantropie: și a străbătut Iisus toată Galileea, învățând în sinagogile lor și propovăduind Evanghelia Împărăției și tămăduind toată boala și toată neputința din popor; și s-a dus vestea despre El în toată Siria, și aduceau la El pe toți cei ce se aflau în suferințe, fiind cuprinși de multe feluri de boli și de chinuri, pe demonizați, pe lunatici, pe slăbănogi, și El îi vindeca (Matei 4, 23–24).",
-       "Judecata de apoi, textul care face din filantropie criteriu: căci flămând am fost și Mi-ați dat să mănânc, însetat am fost și Mi-ați dat să beau, străin am fost și M-ați primit, gol am fost și M-ați îmbrăcat, bolnav am fost și M-ați cercetat, în temniță am fost și ați venit la Mine; adevărat zic vouă, întrucât ați făcut unuia dintr-acești frați ai Mei prea mici, Mie Mi-ați făcut (Matei 25, 35–40).",
-       "Definiția cucerniciei din Iacov 1, 27: cucernicia curată și neîntinată înaintea lui Dumnezeu și Tatăl, aceasta este, să cercetăm pe orfani și pe văduve în necazurile lor, și să ne păzim pe noi fără de pată din partea lumii.",
-       "O pildă din Fapte: iar în Iope era o ucenică, cu numele Tavita, care tâlcuindu-se se zice Căprioară; aceasta era plină de fapte bune și de milosteniile pe care le făcea (Fapte 9, 36).",
-       "Cine a introdus filantropia în creștinism, în răspunsul prezentării: Iisus Hristos, filantrop desăvârșit. Mântuitorul, prin însăși jertfa răscumpărătoare de pe Cruce, Își arată iubirea față de oameni; iar prin vindecările minunate și prin grija față de sufletele și trupurile Apostolilor și ale ucenicilor acestora, Hristos devine modelul suprem de filantropie.",
-       "Ce este lucrarea filantropică a Bisericii: continuarea lucrării filantropice, vindecătoare, sfințitoare și mântuitoare a Mântuitorului Iisus Hristos, Fiul lui Dumnezeu, Care din iubire pentru oameni și pentru mântuirea lor S-a făcut Om, ca omul să poată participa la viața și iubirea veșnică a Preasfintei Treimi.",
-       "Ordinea pe care prezentarea o apasă: filantropia socială a Bisericii e, în primul rând, o filantropie pastorală, adică are în vedere îndrumarea omului pe calea mântuirii.",
-       "Ce înseamnă aceasta concret: iubirea Bisericii față de om trebuie să fie întâi grija pentru hrănirea lui cu hrana duhovnicească a Sfintei Evanghelii, vindecarea lui cu harul Sfintelor Taine și creșterea lui prin cultivarea virtuților și săvârșirea faptelor bune. Iar împreună cu această filantropie pastorală ori duhovnicească se dezvoltă și filantropia materială a hranei și a îmbrăcămintei trupești, a vindecării medicale, a îngrijirii de cele trebuitoare vieții biologice.",
-       "Modelul din care se inspiră această ordine: lucrarea Mântuitorului, Care hrănește duhovnicește mulțimile cu binevestirea Evangheliei mântuirii, vindecă pe cei bolnavi și apoi înmulțește pâinile. Urmând lui Hristos, Biserica dă întâietate rugăciunii ori vieții duhovnicești, ca izvor de lumină și iubire sfântă pentru opera ei socială.",
-       "Cum se explică de aici o practică: așa se lămurește prezența preoților de caritate în spitale, unități militare, penitenciare.",
-       "Vasiliada: coroana așezămintelor și faptelor de caritate o alcătuiește opera filantropică uimitoare a Sfântului Vasile cel Mare, model de dragoste creștină și de organizare. El a ridicat o instituție de binefacere completă, care a rămas unică în felul ei chiar în istoria creștinismului.",
-       "Ce cuprindea: case de îngrijire a săracilor, un cămin pentru străini, un spital pentru leproși, un xenodohion, adică o casă de primire pentru călători, și celelalte. Așezământul era neobișnuit pentru vremea aceea prin amploarea și felurimea activităților lui, o adevărată minune a iubirii evanghelice.",
-       "Cum era rânduit pe dinăuntru: în așezămintele Sfântului Vasile cel Mare fiecare boală, fiecare fel de suferință își avea compartimentul ei, locuința potrivită, îngrijirea deosebită; și de aceea la aceste așezăminte veneau cu îmbulzire toți cei care aveau nevoie de ajutor.",
-       "Ce a stârnit: o operă atât de mare nu putea trezi numai admirația și zelul creștin, ci și invidia ereticilor și a păgânilor.",
-       "Filantropie și Liturghie: lucrarea sfântă și sfințitoare în care e prăznuită în chipul cel mai intens iubirea milostivă a lui Dumnezeu pentru oameni, adică filantropia divină, e Sfânta Liturghie euharistică. Centrul Liturghiei e filantropia divină, iar iubirea divină prăznuită devine iubire divină comunicată, împărtășită celor care o prăznuiesc.",
-       "Ce face legătura: Liturghia euharistică e în primul rând lucrare de recunoștință adusă lui Dumnezeu pentru iubirea Sa față de oameni; iar prezența iubitoare a lui Hristos, prin Sfântul Duh, în creștinii care se împărtășesc euharistic cu El, face legătura între filantropia divină a Preasfintei Treimi și filantropia eclesială și socială a creștinilor.",
-       "Misiunea unității de cult, de la care pornește tema parohiei: transmiterea mesajului evanghelic privind ultima poruncă a lui Hristos, mergând, învățați toate neamurile, botezându-le în numele Tatălui și al Fiului și al Sfântului Duh, învățându-le să păzească toate câte v-am poruncit vouă (Matei 28, 19), e misiunea durabilă a Bisericii.",
-       "Temeiul din Statut, art. 45: credincioșii parohiei au următoarele drepturi, de a beneficia de asistență religioasă, de a alege și de a fi aleși în organismele parohiale, de a beneficia de ajutor filantropic, după posibilități.",
-       "Structura socială a parohiei, adică forma de organizare a managementului social: Comitetul parohial, organismul bisericesc parohial care funcționează sub președinția de drept a preotului paroh, cu membri aleși de Adunarea parohială.",
-       "Cele cinci servicii ale Comitetului parohial, după art. 66–68 din Statut: serviciul social, serviciul misionar, serviciul cultural, serviciul pentru tineret și serviciul administrativ-gospodăresc.",
-       "Misiunea socială în parohie: Biserica Ortodoxă Română, prin unitățile sale componente și prin ONG-urile care funcționează cu aprobarea autorităților bisericești competente, asigură servicii sociale acreditate conform legislației în vigoare, tuturor persoanelor și comunităților aflate în situații de dificultate, fără deosebire.",
-       "Ce pot face parohiile fără licențiere: pot dezvolta structuri socio-educaționale nelicențiate, de felul Centrelor de creație, artă și spiritualitate, Centrelor de tineret și misiune, Centrelor de zi pentru copii și mai ales Centrelor de socializare pentru vârstnici.",
-       "Preotul ca rugător și filantrop: preotul trebuie să țină seamă de exercitarea activă a filantropiei în comunitatea sa, însă poate fi ajutat de oricine are interes pentru arătarea activă a ei, iar un rol hotărâtor, pe lângă cel al preotului, îl are asistentul social.",
-       "Ce îl face pe preot neînlocuit în această lucrare: cunoscându-și enoriașii mai bine decât asistentul social, îl poate înștiința pe acesta asupra cazurilor sociale existente în parohia sa.",
-       "Ce poate face mai departe: pe lângă îndrumarea duhovnicească, preotul poate îndruma fiii duhovnicești ori persoanele pe care le știe având nevoie de servicii sociale către asistentul social din parohia sa, care va împlini demersurile trebuitoare pentru acordarea ajutorului.",
-       "Programele social-caritative și culturale, pe care prezentarea le înșiră: cantine sociale, cabinete medicale, librării, cămine pentru persoane vârstnice, biblioteci, ateliere de icoane pe sticlă, centre de zi, centre de îngrijiri paliative, cercuri de pictură, programe de integrare și reintegrare socială, de consiliere, de ajutor alimentar și farmaceutic.",
-       "Observația practică pe care o face despre ele: genul acesta de programe e foarte felurit și nu se împlinește întreg doar la nivelul unei parohii, ci poate fi complet la nivelul mai multor parohii ori la cel al protopopiatelor."
-      ],
-      "extra": [
-       "Temele 5 și 6 din prezentarea laboratorului.",
-       "Dacă îți cere un singur lucru despre filantropie, dă ordinea: filantropia Bisericii e întâi pastorală, adică hrana Evangheliei, harul Tainelor, cultivarea virtuților, iar materială pe urmă; iar modelul e că Hristos hrănește duhovnicește mulțimile, vindecă, și apoi înmulțește pâinile.",
-       "Bibliografia pe care prezentarea o dă: Pr. prof. Ion Vicovan, „Lucrarea social-filantropică a Bisericii Ortodoxe Române în trecut și astăzi”; Pr. Mihai Vizitiu, „Filantropia divină și filantropia Bisericii după Noul Testament”, 2002; Antonie Plămădeală, „Biserica slujitoare”; Patriarhul Justinian, „Apostolat social”."
+       "Misiunea durabilă a Bisericii: transmiterea mesajului evanghelic privind ultima poruncă a lui Hristos, „mergând, învățați toate neamurile, botezându-le în numele Tatălui și al Fiului și al Sfântului Duh, învățându-le să păzească toate câte v-am poruncit vouă” (Matei 28, 19).",
+       "Statutul BOR, articolul 45: credincioșii parohiei au dreptul de a beneficia de asistență religioasă, de a alege și de a fi aleși în organismele parohiale, de a beneficia de ajutor filantropic, după posibilități.",
+       "Ajutorul filantropic este, așadar, un drept al credinciosului înscris în Statut, nu o favoare.",
+       "Comitetul parohial este forma de organizare a managementului social din cadrul parohiei.",
+       "Funcționează sub președinția de drept a preotului paroh, iar membrii lui sunt aleși de Adunarea parohială.",
+       "Cele cinci servicii, conform articolelor 66–68: serviciul social, serviciul misionar, serviciul cultural, serviciul pentru tineret, serviciul administrativ-gospodăresc.",
+       "Misiunea socială în parohie: Biserica Ortodoxă Română, prin unitățile sale componente și prin ONG-urile care funcționează cu aprobarea autorităților bisericești competente, asigură servicii sociale acreditate tuturor persoanelor și comunităților aflate în situații de dificultate, fără discriminare.",
+       "Totodată, parohiile pot dezvolta structuri socio-educaționale nelicențiate: centre de creație, artă și spiritualitate, centre de tineret și misiune, centre de zi pentru copii și mai ales centre de socializare pentru vârstnici.",
+       "Deosebirea este importantă la examen: serviciile sociale se acreditează și se licențiază, structurile socio-educaționale pot funcționa nelicențiate.",
+       "Preotul rugător și filantrop: el trebuie să țină seama de exercitarea activă a filantropiei în comunitatea sa, dar poate fi ajutat de oricine are interes pentru aceasta, iar un rol hotărâtor îl are asistentul social.",
+       "Rolul propriu al preotului: cunoscându-și enoriașii mai bine decât asistentul social, îl poate informa pe acesta asupra cazurilor sociale existente în parohie. Pe lângă îndrumarea duhovnicească, îi poate îndruma pe cei care au nevoie către asistentul social, care întreprinde demersurile necesare.",
+       "Cele două feluri de programe în care se concretizează filantropia unei comunități, după posibilitățile financiare și culturale ale parohiei: programe social-caritative și programe culturale.",
+       "Exemplele date de curs: cantine sociale, cabinete medicale, librării, cămine pentru persoane vârstnice, biblioteci, ateliere de icoane pe sticlă, centre de zi, centre de îngrijiri paliative, cercuri de pictură, programe de integrare și reintegrare socială, de consiliere, de ajutor alimentar și farmaceutic.",
+       "Observația care încheie tema: acest gen de programe nu se împlinește integral la nivelul unei singure parohii, ci poate fi complet la nivelul mai multor parohii sau la cel al protopopiatelor."
       ],
       "termeni": [
        [
-        "filantropie",
-        "Din philos, prieten, și anthropos, om; prietenie ori dragoste față de oameni."
-       ],
-       [
-        "filantropie pastorală",
-        "Îndrumarea omului pe calea mântuirii; cea de care Biserica dă întâietate."
-       ],
-       [
-        "Vasiliada",
-        "Așezământul Sfântului Vasile cel Mare, cu case pentru săraci, cămin pentru străini, spital pentru leproși și xenodohion."
-       ],
-       [
-        "xenodohion",
-        "Casă de primire pentru călători."
-       ],
-       [
-        "filantropie divină",
-        "Iubirea milostivă a lui Dumnezeu, prăznuită cel mai intens în Liturghia euharistică."
-       ],
-       [
         "Comitet parohial",
-        "Organismul cu cele cinci servicii, forma de organizare a managementului social în parohie."
+        "Organismul parohial de sub președinția de drept a preotului paroh, cu membri aleși de Adunarea parohială, forma de organizare a managementului social din parohie."
        ],
        [
-        "structură nelicențiată",
-        "Centrele de creație, de tineret, de zi ori de socializare, pe care parohia le poate dezvolta fără licență."
+        "articolul 45",
+        "Articolul din Statutul BOR care enumeră drepturile credincioșilor parohiei, între care ajutorul filantropic."
        ],
        [
-        "preot de caritate",
-        "Preotul care slujește în spitale, unități militare, penitenciare."
+        "structuri socio-educaționale nelicențiate",
+        "Centre de creație, de tineret, de zi sau de socializare pe care parohia le poate dezvolta fără licențiere ca serviciu social."
        ]
       ],
       "intrebari": [
        [
-        "Care sunt etimologia și definiția filantropiei?",
-        "Termenul a apărut prin secolul al XVIII-lea și vine din grecescul philos, prieten, și anthropos, om, adică prietenie ori dragoste față de oameni. Filantropia e dovada arătării iubirii față de Dumnezeu și față de frate, aproapele ori semenul nostru."
+        "Care sunt cele cinci servicii ale Comitetului parohial?",
+        "Serviciul social, serviciul misionar, serviciul cultural, serviciul pentru tineret și serviciul administrativ-gospodăresc, conform articolelor 66–68 din Statutul BOR."
        ],
        [
-        "Care sunt temeiurile scripturistice ale filantropiei?",
-        "În Vechiul Testament: Ieșire 22, 27 și Psalm 61, 11, fiindcă Dumnezeu e milostiv și cere milostivire; Daniel 4, 24; Pilde 31, 20. În Noul Testament: porunca nouă din Ioan 13, 34–35; Ioan 15, 13; I Corinteni 10, 24; I Ioan 4, 20–21 și 3, 17–18; cucernicia din Iacov 1, 27; lucrarea Mântuitorului din Matei 4, 23–24; și Judecata de apoi din Matei 25, 35–40, care face din filantropie criteriu."
+        "Ce drepturi are credinciosul parohiei după articolul 45?",
+        "De a beneficia de asistență religioasă, de a alege și de a fi ales în organismele parohiale și de a beneficia de ajutor filantropic, după posibilități."
        ],
        [
-        "Ce a fost Vasiliada?",
-        "Instituția de binefacere completă ridicată de Sfântul Vasile cel Mare, rămasă unică în felul ei chiar în istoria creștinismului. Cuprindea case de îngrijire a săracilor, un cămin pentru străini, un spital pentru leproși și un xenodohion, adică o casă de primire pentru călători. Fiecare boală și fiecare fel de suferință își avea compartimentul, locuința potrivită și îngrijirea deosebită, iar amploarea ei a trezit nu doar admirație, ci și invidia ereticilor și a păgânilor."
+        "Cum poate deveni parohia o organizație filantropică?",
+        "Prin Comitetul parohial ca formă de organizare a managementului social, prin servicii sociale acreditate asigurate direct sau prin ONG-uri care funcționează cu aprobarea autorităților bisericești, și prin structuri socio-educaționale nelicențiate precum centrele de creație, de tineret, de zi sau de socializare pentru vârstnici."
        ],
        [
-        "Cum poate deveni o parohie organizație filantropică?",
-        "Prin Comitetul parohial, organismul de sub președinția de drept a parohului, cu cele cinci servicii din art. 66–68: social, misionar, cultural, pentru tineret și administrativ-gospodăresc. Parohia poate dezvolta structuri nelicențiate, adică centre de creație, de tineret și misiune, de zi pentru copii și de socializare pentru vârstnici; iar prin ONG propriu, cu aprobarea autorităților bisericești, poate asigura servicii sociale acreditate. Preotul lucrează împreună cu asistentul social, pe care îl înștiințează despre cazurile din parohie, fiindcă își cunoaște enoriașii mai bine."
+        "Care este rolul preotului față de asistentul social?",
+        "Cunoscându-și enoriașii mai bine, preotul îl informează pe asistentul social asupra cazurilor sociale din parohie și îi îndrumă pe cei în nevoie către el, iar asistentul social întreprinde demersurile necesare acordării ajutorului."
+       ],
+       [
+        "Care sunt cele două feluri de programe filantropice?",
+        "Programe social-caritative și programe culturale: cantine sociale, cabinete medicale, cămine pentru vârstnici, centre de zi, centre de îngrijiri paliative, biblioteci, ateliere de icoane pe sticlă, cercuri de pictură, programe de consiliere, de integrare socială și de ajutor alimentar și farmaceutic."
        ]
       ],
       "test": [
        [
-        "Termenul filantropie a apărut prin secolul:",
+        "Comitetul parohial funcționează sub președinția:",
         [
-         "al IV-lea",
-         "al XVIII-lea",
-         "al XX-lea"
+         "protopopului",
+         "de drept a preotului paroh",
+         "a unui mirean ales"
         ],
         1
        ],
        [
-        "Filantropia socială a Bisericii este, în primul rând:",
+        "Serviciile Comitetului parohial sunt în număr de:",
+        [
+         "trei",
+         "cinci",
+         "șapte"
+        ],
+        1
+       ],
+       [
+        "Ajutorul filantropic este, după articolul 45:",
+        [
+         "o favoare lăsată la aprecierea parohului",
+         "un drept al credinciosului parohiei",
+         "o obligație a credinciosului"
+        ],
+        1
+       ],
+       [
+        "Centrele de creație și cele de socializare pentru vârstnici pot funcționa:",
+        [
+         "numai licențiate ca servicii sociale",
+         "ca structuri socio-educaționale nelicențiate",
+         "numai prin ONG separat"
+        ],
+        1
+       ]
+      ],
+      "extra": [
+       "Bibliografia temei: Statutul BOR; Studii Teologice, 1990, nr. 4, articolul „Filantropia creștină în trecut și astăzi” de Pr. Ilie V. Iacobescu; Patriarhul Justinian, „Apostolat social”, 1976."
+      ]
+     },
+     {
+      "titlu": "7. Filantropia. Temei scripturistic, Vasiliadele și legătura cu Liturghia",
+      "intro": "Tema a șasea din curs este cea care dă disciplinei temeiul ei teologic. Filantropia nu este, aici, asistență socială cu nume grecesc: este iubirea lui Dumnezeu față de oameni, celebrată în Liturghie și revărsată în faptă.",
+      "retine": "Filantropia vine din grecescul φίλος, prieten, și ἄνθρωπος, om, și înseamnă prietenie sau dragoste față de oameni. Este dovada manifestării iubirii față de Dumnezeu și față de fratele, aproapele sau semenul nostru. Termenul a apărut ca atare în secolul al XVIII-lea.",
+      "ob": [
+       "să dai etimologia și definiția filantropiei",
+       "să citezi temeiurile ei din Vechiul și din Noul Testament",
+       "să arăți cine a introdus filantropia în creștinism și cum",
+       "să descrii Vasiliadele",
+       "să explici legătura dintre filantropie și Sfânta Liturghie"
+      ],
+      "puncte": [
+       "Etimologia: φίλος, prieten, și ἄνθρωπος, om. Termenul a apărut prin secolul al XVIII-lea.",
+       "Definiția cursului: filantropia este dovada manifestării iubirii față de Dumnezeu și față de fratele, aproapele sau semenul nostru.",
+       "Temeiul vechitestamentar: Dumnezeu este milostiv și de aceea le cere fiilor Săi să fie milostivi. „De va striga către Mine îl voi auzi, pentru că sunt milostiv” (Ieșire 22, 27); „a Ta, Doamne, este mila” (Psalmul 61, 11).",
+       "Vechiul Testament oferă modelul unei legi morale mult superioare celor întâlnite la popoarele contemporane evreilor.",
+       "Porunca cea nouă: „Poruncă nouă dau vouă: Să vă iubiți unul pe altul. Precum Eu v-am iubit pe voi, așa și voi să vă iubiți unul pe altul. Întru aceasta vor cunoaște toți că sunteți ucenicii Mei, dacă veți avea dragoste unii față de alții” (Ioan 13, 34–35).",
+       "„Mai mare dragoste decât aceasta nimeni nu are, ca sufletul său să și-l pună pentru prietenii săi” (Ioan 15, 13).",
+       "„Nimeni să nu caute ale sale, ci fiecare pe ale aproapelui” (I Corinteni 10, 24).",
+       "Criteriul sfântului Ioan: „Dacă zice cineva: iubesc pe Dumnezeu, iar pe fratele său îl urăște, mincinos este! Pentru că cel ce nu iubește pe fratele său, pe care l-a văzut, pe Dumnezeu, pe Care nu L-a văzut, nu poate să-L iubească” (I Ioan 4, 20–21).",
+       "Judecata de apoi, textul cel mai des citat al filantropiei: „Căci flămând am fost și Mi-ați dat să mănânc… întrucât ați făcut unuia dintr-acești frați ai Mei, prea mici, Mie Mi-ați făcut” (Matei 25, 35–40).",
+       "Definiția cucerniciei: „Cucernicia curată și neîntinată înaintea lui Dumnezeu și Tatăl, aceasta este: să cercetăm pe orfani și pe văduve în necazurile lor, și să ne păzim pe noi fără de pată din partea lumii” (Iacov 1, 27).",
+       "Lucrarea Mântuitorului: „Și a străbătut Iisus toată Galileea, învățând în sinagogile lor și propovăduind Evanghelia Împărăției și tămăduind toată boala și toată neputința din popor” (Matei 4, 23–24).",
+       "Alte temeiuri date în curs: Daniel 4, 24, despre răscumpărarea păcatelor prin fapte de dreptate și a nedreptăților prin milă către cei săraci; Pilde 31, 20; Matei 19, 19; Fapte 9, 36 despre Tavita, plină de fapte bune și de milostenii; I Ioan 3, 17–18, „să nu iubim cu vorba, numai din gură, ci cu fapta și cu adevărul”.",
+       "Cine a introdus filantropia în creștinism: Iisus Hristos, filantrop desăvârșit. Prin însăși jertfa răscumpărătoare de pe Cruce Își arată iubirea față de oameni, iar prin vindecările minunate și prin grija față de sufletele și trupurile Apostolilor devine modelul suprem de filantropie.",
+       "Programul social-filantropic al Bisericii: lucrarea filantropică a Bisericii este continuarea lucrării filantropice, vindecătoare, sfințitoare și mântuitoare a Mântuitorului, Care din iubire pentru oameni S-a făcut Om, ca omul să poată participa la viața și iubirea veșnică a Preasfintei Treimi.",
+       "Ordinea celor două filantropii, punctul cel mai important al temei: filantropia socială a Bisericii este în primul rând o filantropie pastorală, adică are în vedere îndrumarea omului pe calea mântuirii. Iubirea Bisericii față de om trebuie să fie întâi grija pentru hrănirea lui cu hrana duhovnicească a Evangheliei, vindecarea cu harul Sfintelor Taine și creșterea prin cultivarea virtuților.",
+       "Împreună cu filantropia pastorală se dezvoltă și filantropia materială: a hranei și îmbrăcămintei trupești, a vindecării medicale, a îngrijirii celor necesare vieții biologice.",
+       "Modelul acestei ordini este însuși Hristos, Care hrănește duhovnicește mulțimile cu binevestirea Evangheliei, vindecă pe cei bolnavi și apoi înmulțește pâinile. Urmând Lui, Biserica dă întâietate rugăciunii și vieții duhovnicești ca izvor de lumină și iubire sfântă pentru opera ei socială.",
+       "De aici se explică prezența preoților de caritate în spitale, unități militare, penitenciare.",
+       "Vasiliadele: coroana așezămintelor și faptelor de caritate este opera filantropică a Sfântului Vasile cel Mare, model de dragoste creștină și de organizare.",
+       "Ce cuprindea Vasiliada: case de îngrijire a săracilor, un cămin pentru străini, un spital pentru leproși, un xenodohion, adică o casă de primire pentru călători.",
+       "Era o instituție de binefacere completă, rămasă unică în felul ei chiar în istoria creștinismului, neobișnuită pentru vremea aceea prin amploarea și diversitatea activităților.",
+       "Rânduiala ei: fiecare boală și fiecare fel de suferință își avea compartimentul respectiv, locuința potrivită și îngrijire deosebită. De aceea veneau cu afluență toți cei care aveau nevoie de ajutor.",
+       "Cursul notează și urmarea: o operă atât de mare nu putea trezi numai admirația și zelul creștin, ci și invidia ereticilor și a păgânilor.",
+       "Filantropie și Liturghie: lucrarea sfântă și sfințitoare în care este celebrată în modul cel mai intens iubirea milostivă a lui Dumnezeu pentru oameni, adică filantropia divină, este Sfânta Liturghie euharistică.",
+       "Centrul Sfintei Liturghii este filantropia divină, iar iubirea divină celebrată devine iubire divină comunicată, împărtășită celor care o celebrează.",
+       "Liturghia este în primul rând lucrare de recunoștință adusă lui Dumnezeu pentru iubirea Sa față de oameni; în ea sunt celebrate frumusețea și binefacerea filantropiei Preasfintei Treimi, descoperită lumii prin Iisus Hristos.",
+       "Veriga finală: prezența iubitoare a lui Hristos, prin Sfântul Duh, în creștinii care se împărtășesc euharistic cu El face legătura între filantropia divină a Preasfintei Treimi și filantropia eclesială și socială a creștinilor."
+      ],
+      "termeni": [
+       [
+        "filantropie",
+        "Din φίλος, prieten, și ἄνθρωπος, om: dragoste față de oameni; dovada manifestării iubirii față de Dumnezeu și față de aproapele."
+       ],
+       [
+        "Vasiliada",
+        "Așezământul de binefacere al Sfântului Vasile cel Mare, cu case pentru săraci, cămin pentru străini, spital pentru leproși și xenodohion."
+       ],
+       [
+        "xenodohion",
+        "Casă de primire pentru călători, parte a Vasiliadei."
+       ],
+       [
+        "filantropie divină",
+        "Iubirea milostivă a lui Dumnezeu pentru oameni, celebrată cel mai intens în Sfânta Liturghie euharistică."
+       ],
+       [
+        "filantropie pastorală",
+        "Îndrumarea omului pe calea mântuirii; după curs, aceasta vine întâi, iar filantropia materială se dezvoltă împreună cu ea."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce este filantropia și de unde vine termenul?",
+        "Din grecescul φίλος, prieten, și ἄνθρωπος, om, adică dragoste față de oameni; termenul a apărut prin secolul al XVIII-lea. Este dovada manifestării iubirii față de Dumnezeu și față de fratele, aproapele sau semenul nostru."
+       ],
+       [
+        "Cine a introdus filantropia în creștinism și cum?",
+        "Iisus Hristos, filantropul desăvârșit, prin jertfa răscumpărătoare de pe Cruce, prin vindecările minunate și prin grija față de sufletele și trupurile Apostolilor și ale ucenicilor acestora."
+       ],
+       [
+        "Ce erau Vasiliadele?",
+        "Așezământul filantropic al Sfântului Vasile cel Mare: case de îngrijire a săracilor, un cămin pentru străini, un spital pentru leproși și un xenodohion. Fiecare boală își avea compartimentul, locuința și îngrijirea ei, iar așezământul a rămas unic în istoria creștinismului prin amploarea și diversitatea activităților."
+       ],
+       [
+        "Care este legătura dintre filantropie și Sfânta Liturghie?",
+        "Centrul Liturghiei este filantropia divină, iar iubirea celebrată devine iubire comunicată celor care o celebrează. Prezența lui Hristos, prin Sfântul Duh, în cei care se împărtășesc face legătura dintre filantropia divină a Preasfintei Treimi și filantropia eclesială și socială a creștinilor."
+       ],
+       [
+        "În ce ordine stau filantropia pastorală și cea materială?",
+        "Filantropia socială a Bisericii este în primul rând pastorală: hrănirea cu Evanghelia, vindecarea prin harul Tainelor, creșterea prin virtuți. Împreună cu ea se dezvoltă și filantropia materială. Modelul este Hristos, Care hrănește duhovnicește mulțimile, vindecă pe bolnavi și apoi înmulțește pâinile."
+       ]
+      ],
+      "test": [
+       [
+        "Termenul „filantropie” vine din:",
+        [
+         "latinescul philanthropia",
+         "grecescul φίλος și ἄνθρωπος",
+         "ebraicul hesed"
+        ],
+        1
+       ],
+       [
+        "Spitalul pentru leproși și xenodohionul făceau parte din:",
+        [
+         "Federația Filantropia",
+         "Vasiliada Sfântului Vasile cel Mare",
+         "programul AJPIS"
+        ],
+        1
+       ],
+       [
+        "După curs, filantropia socială a Bisericii este în primul rând:",
         [
          "materială",
          "pastorală",
@@ -29612,155 +29890,77 @@ window.PLATFORMA = {
         1
        ],
        [
-        "Vasiliada cuprindea, printre altele:",
+        "Textul „întrucât ați făcut unuia dintr-acești frați ai Mei, prea mici, Mie Mi-ați făcut” se află la:",
         [
-         "o școală de teologie",
-         "un spital pentru leproși și un xenodohion",
-         "o tipografie"
-        ],
-        1
-       ],
-       [
-        "Comitetul parohial are, după Statut:",
-        [
-         "trei servicii",
-         "cinci servicii",
-         "șapte servicii"
-        ],
-        1
-       ],
-       [
-        "Drepturile credincioșilor parohiei sunt la articolul:",
-        [
-         "45",
-         "66",
-         "137"
+         "Matei 25, 35–40",
+         "Ioan 15, 13",
+         "Iacov 1, 27"
         ],
         0
-       ],
-       [
-        "În Liturghia euharistică, centrul este:",
-        [
-         "filantropia socială",
-         "filantropia divină",
-         "pomenirea ctitorilor"
-        ],
-        1
        ]
+      ],
+      "extra": [
+       "Bibliografia temei: Pr. prof. univ. dr. Ion Vicovan, „Lucrarea social-filantropică a Bisericii Ortodoxe Române în trecut și astăzi”; prof. Iorgu D. Ivan, studiu introductiv la Sfântul Vasile cel Mare, „Scrieri”, partea a doua, Asceticele, colecția Părinți și Scriitori Bisericești, 1989; Sf. Vasile cel Mare, Omilia VII, 5, PG XXXI; Pr. Mihai Vizitiu, „Filantropia divină și filantropia Bisericii după Noul Testament”, 2002; Antonie Plămădeală, „Biserica slujitoare în Sfânta Scriptură, Sfânta Tradiție și în teologia contemporană”."
       ]
      },
      {
-      "titlu": "4. Acreditarea, licențierea și serviciile sociale",
-      "intro": "Acreditarea și licențierea furnizorilor de servicii sociale e primul pas în asigurarea calității serviciilor, prin care se certifică respectarea unor standarde minime. Sunt două lucruri deosebite și vin în ordine: mai întâi se acreditează furnizorul, apoi se licențiază fiecare serviciu social în parte, cu un număr mult mai mare de documente. Licența are o valabilitate de cinci ani.",
-      "retine": "Serviciile sociale sunt activitatea ori ansamblul de activități realizate pentru a răspunde nevoilor sociale, precum și celor speciale, individuale, familiale ori de grup, în vederea depășirii situațiilor de dificultate, prevenirii și combaterii riscului de excluziune socială, promovării incluziunii sociale și creșterii calității vieții. Au caracter proactiv și presupun o abordare integrată a nevoilor persoanei.",
+      "titlu": "8. Acreditarea furnizorului de servicii sociale",
+      "intro": "De aici începe partea procedurală a cursului. Acreditarea privește furnizorul, licențierea privește serviciul: dacă deosebirea aceasta nu e limpede, tot ce urmează se amestecă.",
+      "retine": "Acreditarea și licențierea furnizorilor de servicii sociale sunt primul pas în asigurarea calității serviciilor, prin care se certifică respectarea unor standarde minime.",
       "ob": [
-       "să deosebești acreditarea furnizorului de licențierea serviciului",
-       "să numeri actele trebuitoare fiecăreia",
-       "să dai definiția serviciului social și categoriile de beneficiari",
-       "să arăți rolul AJPIS și indicatorii de evaluare a unui serviciu"
+       "să arăți ce se depune pentru acreditare",
+       "să definești standardele minime de calitate și să spui cine le verifică",
+       "să explici ce este Nomenclatorul serviciilor sociale și ce cuprinde un regulament de organizare și funcționare"
       ],
       "puncte": [
-       "Întâiul pas, acreditarea: acreditarea și licențierea furnizorilor de servicii sociale e primul pas în asigurarea calității serviciilor, prin care se certifică respectarea unor standarde minime.",
-       "Actele cu care începe procedura de acreditare: cererea de acreditare completată după formularul prevăzut în anexa nr. 7 la Normele metodologice; documentele justificative, care se deosebesc după statutul furnizorului, adică persoană juridică de drept public ori privat, sau după experiența managerială a acestuia în domeniul serviciilor sociale; și alte documente.",
-       "Ce sunt standardele minime de calitate: un set de reguli de împlinit în vederea asigurării minimului calității serviciilor, din perspectiva instituțiilor cu putere decizională.",
-       "La ce slujesc: standardele de calitate alcătuiesc de cele mai multe ori instrumentul de inspecție al persoanelor și instituțiilor acreditate în acest scop, de pildă inspectorii din cadrul Agențiilor Județene pentru Plăți și Inspecții Sociale.",
-       "Nomenclatorul serviciilor sociale și regulamentele-cadru de organizare și funcționare: Hotărârea de Guvern 867/2015.",
-       "Ce cuprinde Regulamentul de organizare și funcționare, documentul propriu al serviciului social, cel puțin: identificarea serviciului social potrivit Nomenclatorului, scopul lui, cadrul legal de înființare, organizare și funcționare, principiile care stau la baza acordării serviciilor, funcțiile și activitățile principale, condițiile de accesare, drepturile și obligațiile persoanelor beneficiare, structura organizatorică, numărul de posturi și categoriile orientative de personal.",
-       "Al doilea pas, licențierea: la baza procesului stă obținerea certificatului de acreditare și depunerea unui număr mult mai mare de documente trebuitoare dovedirii capacității de a acorda servicii de asistență socială potrivit standardelor minime de calitate din domeniu.",
-       "Valabilitatea: perioada de valabilitate a licenței e de cinci ani.",
-       "Actele trebuitoare licențierii, pe scurt: cererea de licențiere a serviciului social, adică anexa 7 din Hotărârea de Guvern nr. 118/2014; certificatul de acreditare al furnizorului serviciului; extras de carte funciară; actul ori documentul legal privind decizia de înființare a serviciului social; Regulamentul de organizare și funcționare al serviciului social.",
-       "Urmarea actelor: autorizația sanitară de funcționare; autorizația sanitar-veterinară, pentru serviciile care asigură activități de preparare și distribuire a hranei; avizul de prevenire a incendiilor ori documentul prin care s-a cerut avizul; certificatul de înregistrare fiscală, numai în cazul serviciilor sociale cu personalitate juridică; angajamente ale furnizorului; și fișa de autoevaluare, completată obligatoriu cu date potrivite realității din teren.",
-       "Definiția serviciului social: activitatea ori ansamblul de activități realizate pentru a răspunde nevoilor sociale, precum și celor speciale, individuale, familiale ori de grup, în vederea depășirii situațiilor de dificultate, prevenirii și combaterii riscului de excluziune socială, promovării incluziunii sociale și creșterii calității vieții.",
-       "Două trăsături pe care definiția le adaugă: serviciile sociale au caracter proactiv și presupun o abordare integrată a nevoilor persoanei, în legătură cu situația socio-economică, starea de sănătate, nivelul de educație și mediul social de viață al ei.",
-       "Întinderea lor: pornind de la nevoile fiecărei persoane, serviciile sociale pot avea o adresabilitate mai largă, la nivel de grup ori de comunitate.",
-       "Categoriile de beneficiari, în lista prezentării: servicii sociale destinate copilului ori familiei, persoanelor cu dizabilități, persoanelor vârstnice, victimelor violenței în familie, persoanelor fără adăpost.",
-       "Urmarea categoriilor: persoanelor cu diferite adicții, adică de consum de alcool, droguri, alte substanțe toxice, internet, jocuri de noroc; victimelor traficului de persoane; persoanelor private de libertate; persoanelor sancționate cu măsură educativă ori pedeapsă neprivativă de libertate aflate în supravegherea serviciilor de probațiune.",
-       "Ultimele categorii: persoanelor cu afecțiuni psihice; persoanelor din comunități izolate; șomerilor de lungă durată; precum și servicii sociale de suport pentru aparținătorii beneficiarilor.",
-       "Rolul Agenției Județene pentru Plăți și Inspecții Sociale: stabilește, acordă și efectuează plata beneficiilor de asistență socială, gestionează sumele destinate susținerii serviciilor sociale și asigură evaluarea, monitorizarea și controlul respectării legislației specifice în domeniul asistenței sociale.",
-       "Procedurile de evaluare: se folosește o metodologie proprie de evaluare a serviciilor de asistență socială, orientată în principal asupra calității serviciilor acordate și a eficacității prestației personalului.",
-       "Ce folosește instituția: un set limpede de indicatori pentru evaluarea rezultatelor serviciilor acordate și măsurarea gradului de mulțumire a beneficiarului, în urma cărora se întocmesc rapoarte pentru răspândirea informațiilor despre activitatea desfășurată și rezultatele obținute, adică Raportul anual de activitate.",
-       "Întâii indicatori: chestionarul de măsurare a gradului de mulțumire a beneficiarilor; chestionarul de măsurare a gradului de mulțumire a aparținătorilor.",
-       "Ceilalți indicatori: teste și formulare de evaluare a performanțelor angajaților; numărul beneficiarilor care au accesat serviciile; și perioada de timp în care centrul nu a izbutit să ajungă la ocuparea în întregime a locurilor de cazare.",
-       "Ce se obține din ele: prin analiza informațiilor se obțin date prețioase privind volumul, profilul și calitatea activității centrului. Corelarea datelor cu bugetul centrului îngăduie efectuarea calculelor de eficiență, iar analiza comparativă cu datele altor centre din rețea dă un feedback extern eficace.",
-       "Domeniile de performanță urmărite la evaluarea periodică a personalului: cunoștințe, calitatea muncii, planificarea muncii și gândirea strategică, relațiile de muncă, dezvoltarea profesională, atitudinea față de muncă și față de organizație, abilitățile de conducere și adaptabilitatea.",
-       "Cu ce se evaluează: teste grilă cu întrebări din domeniul de muncă, dar și formularul de evaluare a performanțelor."
-      ],
-      "extra": [
-       "Temele 7 și 8 din prezentarea laboratorului.",
-       "Deosebirea care se cere la examen: acreditarea e a furnizorului, licențierea e a fiecărui serviciu social în parte; licențierea cere mai întâi certificatul de acreditare, deci ordinea nu se poate inversa. Licența ține cinci ani.",
-       "Numerele și actele: anexa 7 din Normele metodologice pentru acreditare, anexa 7 din Hotărârea 118/2014 pentru licențiere, Hotărârea 867/2015 pentru Nomenclator și regulamentele-cadru."
+       "Acreditarea și licențierea sunt primul pas în asigurarea calității serviciilor, prin care se certifică respectarea unor standarde minime.",
+       "Procedura de acreditare începe cu depunerea cererii de acreditare, completată conform formularului prevăzut în anexa nr. 7 la Normele metodologice.",
+       "Se depun apoi documentele justificative, care diferă în funcție de statutul furnizorului, persoană juridică de drept public sau privat, și de experiența lui managerială în domeniul serviciilor sociale.",
+       "La acestea se adaugă alte documente cerute de procedură.",
+       "Standardele minime de calitate: un set de reguli de îndeplinit în vederea asigurării minimului calității serviciilor, din perspectiva instituțiilor cu putere decizională.",
+       "Rolul lor practic: sunt de cele mai multe ori instrumentul de inspecție al persoanelor și instituțiilor acreditate în acest sens, de pildă inspectorii din cadrul Agențiilor Județene pentru Plăți și Inspecții Sociale.",
+       "Nomenclatorul serviciilor sociale și regulamentele-cadru de organizare și funcționare a serviciilor sociale sunt reglementate prin Hotărârea de Guvern 867/2015.",
+       "Regulamentul de organizare și funcționare este un document propriu serviciului social.",
+       "Ce cuprinde el, cel puțin: identificarea serviciului social potrivit Nomenclatorului; scopul acestuia; cadrul legal de înființare, organizare și funcționare; principiile care stau la baza acordării serviciilor; funcțiile și activitățile principale; condițiile de accesare; drepturile și obligațiile persoanelor beneficiare; structura organizatorică; numărul de posturi și categoriile orientative de personal.",
+       "Ordinea de învățat pentru examen: acreditarea privește furnizorul, licențierea privește serviciul, iar certificatul de acreditare stă la baza licențierii."
       ],
       "termeni": [
        [
         "acreditare",
-        "Certificarea furnizorului de servicii sociale; primul pas."
-       ],
-       [
-        "licențiere",
-        "Certificarea fiecărui serviciu social în parte; valabilitate cinci ani."
+        "Procedura prin care se certifică furnizorul de servicii sociale; se cere înaintea licențierii serviciului."
        ],
        [
         "standarde minime de calitate",
-        "Setul de reguli de împlinit, folosit și ca instrument de inspecție."
+        "Set de reguli de îndeplinit pentru asigurarea minimului calității serviciilor, din perspectiva instituțiilor cu putere decizională."
        ],
        [
-        "Nomenclatorul serviciilor sociale",
-        "Lista serviciilor, aprobată prin Hotărârea 867/2015."
+        "HG 867/2015",
+        "Hotărârea care aprobă Nomenclatorul serviciilor sociale și regulamentele-cadru de organizare și funcționare."
        ],
        [
         "ROF",
-        "Regulamentul de organizare și funcționare, documentul propriu al serviciului social."
-       ],
-       [
-        "AJPIS",
-        "Agenția Județeană pentru Plăți și Inspecții Sociale: plătește beneficiile și controlează respectarea legislației."
-       ],
-       [
-        "fișă de autoevaluare",
-        "Documentul completat obligatoriu cu date potrivite realității din teren."
-       ],
-       [
-        "serviciu proactiv",
-        "Trăsătura serviciilor sociale de a nu aștepta cererea, ci de a preveni."
+        "Regulamentul de organizare și funcționare, document propriu al serviciului social."
        ]
       ],
       "intrebari": [
        [
-        "Ce deosebește acreditarea de licențiere?",
-        "Acreditarea privește furnizorul și e primul pas; licențierea privește fiecare serviciu social în parte și cere, la bază, tocmai certificatul de acreditare, plus un număr mult mai mare de documente care dovedesc capacitatea de a acorda servicii potrivit standardelor minime. Licența are o valabilitate de cinci ani."
+        "Cu ce începe procedura de acreditare?",
+        "Cu depunerea cererii de acreditare completată conform formularului prevăzut în anexa nr. 7 la Normele metodologice, însoțită de documentele justificative, care diferă după statutul furnizorului, public sau privat, și după experiența lui managerială în domeniu."
        ],
        [
-        "Care sunt actele trebuitoare licențierii?",
-        "Cererea de licențiere, anexa 7 din Hotărârea 118/2014; certificatul de acreditare al furnizorului; extras de carte funciară; actul legal de înființare a serviciului; Regulamentul de organizare și funcționare; autorizația sanitară de funcționare; autorizația sanitar-veterinară, pentru serviciile cu preparare și distribuire de hrană; avizul de prevenire a incendiilor; certificatul de înregistrare fiscală, numai la serviciile cu personalitate juridică; angajamentele furnizorului; și fișa de autoevaluare."
+        "Ce sunt standardele minime de calitate și cine le verifică?",
+        "Un set de reguli de îndeplinit pentru asigurarea minimului calității serviciilor, din perspectiva instituțiilor cu putere decizională. Sunt instrumentul de inspecție al persoanelor și instituțiilor acreditate în acest sens, de pildă inspectorii din Agențiile Județene pentru Plăți și Inspecții Sociale."
        ],
        [
-        "Ce este un serviciu social și cine sunt beneficiarii?",
-        "Activitatea ori ansamblul de activități realizate pentru a răspunde nevoilor sociale și celor speciale, individuale, familiale ori de grup, pentru depășirea situațiilor de dificultate, prevenirea și combaterea riscului de excluziune socială, promovarea incluziunii și creșterea calității vieții; are caracter proactiv și abordare integrată. Beneficiarii: copilul și familia, persoanele cu dizabilități, vârstnicii, victimele violenței în familie, persoanele fără adăpost, cele cu adicții, victimele traficului de persoane, persoanele private de libertate ori sub probațiune, cele cu afecțiuni psihice, cele din comunități izolate, șomerii de lungă durată și aparținătorii beneficiarilor."
+        "Ce este Nomenclatorul serviciilor sociale?",
+        "Lista serviciilor sociale, aprobată prin HG 867/2015 împreună cu regulamentele-cadru de organizare și funcționare; după el se face identificarea serviciului în propriul regulament."
        ],
        [
-        "Care sunt rolul AJPIS și indicatorii de evaluare?",
-        "AJPIS stabilește, acordă și plătește beneficiile de asistență socială, gestionează sumele pentru servicii sociale și asigură evaluarea, monitorizarea și controlul respectării legislației. Indicatorii: chestionarele de mulțumire a beneficiarilor și a aparținătorilor, testele și formularele de evaluare a performanțelor angajaților, numărul beneficiarilor care au accesat serviciile, și perioada în care centrul nu a ajuns la ocuparea deplină a locurilor de cazare. Din ele se întocmește Raportul anual de activitate."
+        "Ce cuprinde regulamentul de organizare și funcționare?",
+        "Cel puțin: identificarea serviciului potrivit Nomenclatorului, scopul, cadrul legal de înființare și funcționare, principiile acordării serviciilor, funcțiile și activitățile principale, condițiile de accesare, drepturile și obligațiile beneficiarilor, structura organizatorică, numărul de posturi și categoriile orientative de personal."
        ]
       ],
       "test": [
-       [
-        "Primul pas în asigurarea calității serviciilor este:",
-        [
-         "licențierea serviciului",
-         "acreditarea furnizorului",
-         "fișa de autoevaluare"
-        ],
-        1
-       ],
-       [
-        "Licența unui serviciu social este valabilă:",
-        [
-         "doi ani",
-         "cinci ani",
-         "nelimitat"
-        ],
-        1
-       ],
        [
         "Nomenclatorul serviciilor sociale este aprobat prin:",
         [
@@ -29771,196 +29971,591 @@ window.PLATFORMA = {
         1
        ],
        [
-        "Autorizația sanitar-veterinară se cere pentru serviciile care:",
+        "Cererea de acreditare se completează după formularul din:",
         [
-         "cazează persoane",
-         "prepară și distribuie hrană",
-         "fac consiliere"
+         "anexa nr. 7 la Normele metodologice",
+         "anexa nr. 1 la Statutul BOR",
+         "Legea 350/2005"
         ],
-        1
+        0
        ],
        [
-        "Instituția care plătește beneficiile și controlează legislația este:",
+        "Acreditarea privește:",
         [
-         "DGASPC",
-         "AJPIS",
-         "SPAS"
-        ],
-        1
-       ],
-       [
-        "Serviciile sociale au, după definiție, caracter:",
-        [
-         "reactiv",
-         "proactiv",
-         "facultativ"
+         "serviciul social",
+         "furnizorul de servicii sociale",
+         "beneficiarul"
         ],
         1
        ]
+      ],
+      "extra": [
+       "Deosebirea se cere la examen ca subiect de sine stătător: acreditarea furnizorului, pe de o parte, licențierea serviciului, pe de alta."
       ]
      },
      {
-      "titlu": "5. Federația Filantropia, proiectul social și grupurile vulnerabile",
-      "intro": "Federația Filantropia e prima organizație neguvernamentală de tip federativ din Patriarhia Română. S-a născut dintr-o nevoie limpede: lucrarea social-filantropică se desfășura și prin sectoarele eparhiale, și prin asociații și fundații, iar consilierii coordonatori de la centrele eparhiale au propus o structură federativă prin care să se lucreze unitar, pe temeiul unei strategii comune de implicare socială la nivel național.",
-      "retine": "Inițiativa s-a împlinit în 2007, când cele mai puternice și mai reprezentative opt organizații din eparhiile Patriarhiei Române, active în toate cele opt regiuni de dezvoltare din România, au cerut Sfântului Sinod binecuvântarea pentru înființarea unei asemenea structuri. Cu binecuvântarea Sfântului Sinod, temei nr. 292/2007, a luat ființă Federația Filantropia; Statutul a fost înregistrat la Tribunalul Municipiului București în 29 mai 2008. Astăzi reunește 23 de organizații membre.",
+      "titlu": "9. Licențierea serviciului social, beneficiarii, AJPIS și evaluarea",
+      "intro": "Dacă acreditarea spune cine poate lucra, licențierea spune ce anume are voie să funcționeze. Tema adună aici și definiția serviciului social, și lista beneficiarilor, și felul în care se măsoară ce s-a făcut.",
+      "retine": "La baza licențierii stă obținerea certificatului de acreditare și depunerea unui număr mult mai mare de documente, prin care se dovedește capacitatea de a acorda servicii în acord cu standardele minime de calitate. Perioada de valabilitate a licenței este de cinci ani.",
       "ob": [
-       "să dai istoricul, viziunea și misiunea Federației Filantropia",
-       "să cunoști structura unui proiect social și echipa de management",
-       "să numeri grupurile vulnerabile din parohie",
-       "să dai pilde de bune practici și de activități social-culturale, și să arăți cadrul parteneriatelor"
+       "să definești serviciul social",
+       "să enumeri actele necesare licențierii",
+       "să clasifici beneficiarii după categorii",
+       "să arăți rolul AJPIS",
+       "să explici evaluarea și autoevaluarea, cu indicatorii lor"
       ],
       "puncte": [
-       "Punctul de plecare: lucrarea social-filantropică a Bisericii Ortodoxe Române se desfășoară atât prin sectoarele de specialitate din cadrul eparhiilor, cât și prin asociații și fundații înființate de centrele eparhiale ori care funcționează cu binecuvântarea acestora.",
-       "De ce s-a simțit nevoia unei federații: pentru a uni și a aduna laolaltă resursele existente, consilierii coordonatori ai sectoarelor de specialitate de la centrele eparhiale au propus crearea unei structuri federative prin care să se lucreze unitar, pe temeiul unei strategii comune de implicare socială, la nivel național.",
-       "Cum s-a împlinit: în anul 2007, cele mai puternice și mai reprezentative opt organizații din eparhiile Patriarhiei Române, active în toate cele opt regiuni de dezvoltare din România, au cerut Sfântului Sinod să dea binecuvântarea pentru înființarea unei asemenea structuri.",
-       "Actele de naștere: cu binecuvântarea Sfântului Sinod al Bisericii Ortodoxe Române, temei nr. 292/2007, a luat ființă Federația Filantropia, prima organizație neguvernamentală de tip federativ din Patriarhia Română. În ziua de 29 mai 2008 a fost înregistrat Statutul organizației la Tribunalul Municipiului București.",
-       "Câte sunt astăzi: Federația Filantropia reunește 23 de organizații membre.",
-       "Viziunea, în formularea ei: o Biserică mereu vie prin membrii Săi și relevantă prin faptele sale pentru oameni și comunitățile lor.",
-       "Misiunea: sprijinim Biserica Ortodoxă Română în lucrarea ei social-filantropică săvârșită pentru oameni și comunitățile lor, în spiritul învățăturii creștine.",
-       "Întâiele organizații membre: Fundația Bucuria Ajutorului, București; Asociația Diaconia, București; Fundația Solidaritate și Speranță, Iași; Asociația Filantropia Ortodoxă Sibiu; Asociația Filantropică Medical-Creștină Christiana, Cluj; Asociația Vasiliada, Craiova; Fundația Filantropia Timișoara; Asociația Centrul Diaconal Casa Creștină Târgoviște.",
-       "Alte organizații membre: Asociația Filantropia Ortodoxă Alba Iulia; Fundația Episcop Melchisedec, Bacău; Asociația Sfântul Voievod Ștefan cel Mare, Hârja; Asociația Creștină de Caritate și Ajutor Ovidenia Bacău 2005; Fundația pentru copii Sfântul Sava, Buzău; Asociația Filantropică Creștin-Ortodoxă Sfântul Vasile cel Mare, Galați.",
-       "Și celelalte: Asociația Filantropia Arad; Misiunea Socială Diaconia, Chișinău; Asociația Filantropia Oradea; Asociația Filantropia Severin; Asociația Socio-Culturală Matei Basarab, Slobozia; Asociația Filantropia Porolissum, Zalău; Asociația Filantropia Ortodoxă Deva; Asociația Filantropia Maramureșeană; Asociația Filantropică Sfântul Ierarh Iosif Mărturisitorul.",
-       "Pildele de bune practici la nivel de mănăstire, protopopiat și parohie: Mănăstirea Bogdana, Rădăuți, cu Complexul social pentru copii Sfântul Leontie; Protopopiatul Onești, cu cantina socială, activitățile de voluntariat, Masa Bucuriei și ATOR Onești; și Parohia Sfântul Gheorghe, Hârja.",
-       "Pildele la nivel de asociații și fundații: Fundația Solidaritate și Speranță din cadrul Arhiepiscopiei Iașilor, și Asociația Sfântul Voievod Ștefan cel Mare din cadrul Arhiepiscopiei Romanului și Bacăului.",
-       "Structura unui proiect social, cele cinci puncte pe care prezentarea le dă: viziune, misiune, obiectiv general, obiective specifice, activități și durata implementării.",
-       "Celelalte elemente ale managementului unui proiect social: echipa de management, partenerii din cadrul proiectului, și indicatorii.",
-       "Întâiul grup vulnerabil din parohie, bătrânii singuri la domiciliu: persoane vârstnice, singure ori cu copii la sute de kilometri distanță, bolnave, greu deplasabile ori imobilizate, care trăiesc în lipsuri și singurătate.",
-       "Starea lor: veniturile sunt limitate, mulți au doar ajutorul social, așa că din economii abia izbutesc să își facă rost de hrană de la o lună la alta. Din pricina climatului economic și social, vârstnicii au nevoie de o îngrijire potrivită și la domiciliu, mai ales cei cu venituri mici ori foarte mici.",
-       "Al doilea grup, persoanele cu boli cronice și paliative. Definiția Organizației Mondiale a Sănătății: îngrijirea paliativă e abordarea care îmbunătățește calitatea vieții atât pacienților, cât și familiilor lor, pe perioada confruntării cu problemele legate de bolile cronice incurabile.",
-       "Cum lucrează: prin prevenirea și ușurarea suferințelor, identificând timpuriu, evaluând și tratând fără greș durerea, precum și alte probleme de ordin fizic, psihosocial și duhovnicesc.",
-       "Al treilea grup, copiii cu risc de abandon școlar și marginalizare socială: un număr însemnat de copii se află în riscul excluziunii sociale. Urmările în plan socio-educațional sunt numeroase, pe termen lung și pe termen scurt: abandon școlar, purtare violentă, instituționalizare, sărăcie, abuz, consum.",
-       "De ce se întâmplă: într-o societate în continuă schimbare, de regulă părinții își adună puterile ca să se adapteze repede la schimbările socio-economice, dar sunt frecvente cazurile când nu găsesc resursele trebuitoare și dezlegările cele mai bune pentru a asigura copiilor climatul și mediul de viață potrivit nevoilor lor de dezvoltare, intrând astfel în categoria familiilor cu risc pentru copil.",
-       "Cum se adună problemele: în aceste familii se strâng o seamă de probleme care ating viața și dezvoltarea copiilor, și care se corelează și se potențează una pe alta, mai ales în mediul rural.",
-       "Al patrulea grup, enoriașii cu risc ridicat de sărăcie. Sărăcia relativă e înțeleasă ca situația unei persoane ale cărei resurse, în principal bănești, nu îi îngăduie atingerea unui anumit nivel de bunăstare împlinit de întreaga populație din țara respectivă.",
-       "Cum se măsoară: cu un set complex de indicatori statistici, care descriu dimensiunea, incidența, profilul și gravitatea sărăciei din fiecare țară, făcând cu putință și comparația internațională. Indicatorul principal îl alcătuiește venitul bănesc disponibil al unei persoane, la un anumit moment.",
-       "Întâia activitate social-educațională, centrul de zi de tip after school: pilda e „Sfântul Dionisie Exiguul”. Programul pentru copii e un serviciu deschis către comunitate, care nu ține locul familiei, dar ajută părinții.",
-       "În ce constă: oferirea copiilor din clasele I–VIII sau chiar mai mici, după terminarea orelor de școală ori de grădiniță, sau în zilele sfârșitului de săptămână, a unor programe de terapie ocupațională, activități recreative, activități menite să promoveze relațiile sociale, reintegrarea comunitară, socializarea și petrecerea timpului liber în chip folositor și plăcut.",
-       "Ce își dorește să fie: un adaos social și etic, de calitate, în care se împletește armonios deprinderea aptitudinilor intelectuale și practice cu formarea caracterului.",
-       "A doua, centrele de creație, artă și tradiție: copiii deprind pricepere în atelierul de meșteșuguri tradiționale, adică țesătorie, cusături tradiționale, broderie, olărit, pictură și sculptură, teatru de păpuși, confecționare de păpuși, dansuri populare, cântece populare, șezători, cor de copii, cateheză, lecturi duhovnicești, împletitul coșurilor.",
-       "Pildele de centre și parteneri: Centrul de cultură, artă și tradiție Sfântul Andrei Apostolul, Hârja; Centrul Sfânta Parascheva, în parteneriat cu Școala Gimnazială Ferăstrău; Centrul Sfinții Împărați Constantin și Elena, în parteneriat cu Școala Gimnazială nr. 2 Oituz.",
-       "A treia, centrele de tineret și voluntariat: Asociația Sfântul Voievod Ștefan cel Mare, Hârja, a dezvoltat începând din 2009 trei centre, în parteneriat cu trei licee din municipiul Onești. Centrul Sfântul Dimitrie Izvorâtorul de Mir, cu Colegiul Național Dimitrie Cantemir; Centrul Sfânta Filofteia, cu Colegiul Național Grigore Moisil; Centrul Sfinții Trei Ierarhi, cu Colegiul Tehnic Gheorghe Asachi și Parohia Sfinții Împărați Constantin și Elena.",
-       "A patra, grupul parohial de tineret: e alcătuit dintr-un grup de cinci persoane tinere, care la rândul lor mai adună lângă ele încă cinci, toate venind în sprijinul oamenilor.",
-       "Ce face: își pune ca scop întâi de toate să vină în ajutorul persoanelor vulnerabile, aflate în dificultate locomotorie ori materială. Membrii fac vizite periodice prin parohie, ca să răspundă tuturor cererilor venite de la beneficiari către preotul paroh, și îi ajută pe parohieni la activitățile administrativ-gospodărești și la procurarea celor trebuincioase de zi cu zi.",
-       "A cincea, Centrul de Excelență în Dezvoltarea Resurselor Intelectuale și Culturale ale tinerilor: își pune ca scop să descopere abilități practice ale tinerilor și să dezvolte noi perspective ale implicării lor în activități culturale felurite, adică teatru creștin, cor, editorial, orchestră și ateliere de obiecte făcute cu mâna.",
-       "Când s-a deschis: a fost inaugurat în 2015, cu binecuvântarea Înaltpreasfințitului Ioachim, în aula Bibliotecii Municipale Radu Rosetti din Onești, când a fost lansat și primul număr al revistei centrului, „Copiii împreună pentru o lume mai bună”. Tot atunci a început și trupa de teatru a centrului, Micul Prinț.",
-       "A șasea, vizitele pastorale, cu rânduiala pe care prezentarea o dă: după anunțarea prealabilă a vizitei, preotul poate începe un dialog cu persoanele în cauză. Apropierea de acești enoriași e bine să se facă într-un chip delicat, tema apropierii de Dumnezeu fiind adusă în discuție pe parcurs.",
-       "Ordinea: mai întâi e bine să se facă un cadru de încredere și un dialog legat de preocupările și năzuințele sufletești ale celui aflat în atenția preotului; după trecerea acestui prag, poate fi adusă în discuție și putința apropierii de Biserică.",
-       "Parteneriatul public-privat, Legea nr. 233 din 24 noiembrie 2016: are ca obiect realizarea unui bun ori, după caz, realizarea unor lucrări de intervenție ori de extindere a unui bun sau a unor bunuri care vor aparține patrimoniului partenerului public, destinate prestării unui serviciu public ori operării unui serviciu public.",
-       "Partenerii publici, în lista prezentării: Ministerul Muncii; consiliile județene; Direcția Generală de Asistență Socială și Protecția Copilului; Direcția Generală de Asistență Socială; Serviciul Public de Asistență Socială; unitățile administrativ-teritoriale; și unitățile de învățământ.",
-       "Partenerii privați: alte organizații neguvernamentale și antreprenorii."
-      ],
-      "extra": [
-       "Temele 9–14 din prezentarea laboratorului.",
-       "Cifrele Federației, care se cer la examen: opt organizații fondatoare din toate cele opt regiuni de dezvoltare, binecuvântarea Sfântului Sinod cu temei nr. 292/2007, Statutul înregistrat la 29 mai 2008, și 23 de organizații membre astăzi.",
-       "Pentru proiectul de laborator, structura e dată: viziune, misiune, obiectiv general, obiective specifice, activități, durata implementării, echipa de management, partenerii și indicatorii. Modelul de lucrare de laborator e pe Drive, lângă prezentare."
+       "Definiția serviciului social: activitatea sau ansamblul de activități realizate pentru a răspunde nevoilor sociale, precum și celor speciale, individuale, familiale sau de grup, în vederea depășirii situațiilor de dificultate, prevenirii și combaterii riscului de excluziune socială, promovării incluziunii sociale și creșterii calității vieții.",
+       "Caracterul lor: serviciile sociale au caracter proactiv și presupun o abordare integrată a nevoilor persoanei, în relație cu situația socio-economică, starea de sănătate, nivelul de educație și mediul social de viață.",
+       "Pornind de la nevoile fiecărei persoane, serviciile sociale pot avea o adresabilitate mai largă, la nivel de grup sau de comunitate.",
+       "Licențierea: la baza ei stă certificatul de acreditare, plus un număr mult mai mare de documente. Valabilitatea licenței este de cinci ani.",
+       "Actele necesare licențierii: cererea de licențiere a serviciului social, anexa 7 din Hotărârea de Guvern nr. 118/2014; certificatul de acreditare al furnizorului; extrasul de carte funciară; actul legal privind decizia de înființare a serviciului social; regulamentul de organizare și funcționare al serviciului; autorizația sanitară de funcționare; autorizația sanitar-veterinară, pentru serviciile care asigură prepararea și distribuirea hranei; avizul de prevenire și stingere a incendiilor sau documentul prin care s-a solicitat avizul; certificatul de înregistrare fiscală, numai pentru serviciile sociale cu personalitate juridică; angajamentele furnizorului; fișa de autoevaluare, completată obligatoriu cu date conforme cu realitatea din teren.",
+       "Categoriile de beneficiari, după care se clasifică serviciile sociale: copilul și familia; persoanele cu dizabilități; persoanele vârstnice; victimele violenței în familie; persoanele fără adăpost; persoanele cu diferite adicții, adică de alcool, droguri, alte substanțe toxice, internet, jocuri de noroc; victimele traficului de persoane; persoanele private de libertate; persoanele sancționate cu măsură educativă sau pedeapsă neprivativă de libertate aflate în supravegherea serviciilor de probațiune; persoanele cu afecțiuni psihice; persoanele din comunități izolate; șomerii de lungă durată; la care se adaugă serviciile de suport pentru aparținătorii beneficiarilor.",
+       "Rolul Agenției Județene pentru Plăți și Inspecții Sociale: stabilește, acordă și efectuează plata beneficiilor de asistență socială; gestionează sumele destinate susținerii serviciilor sociale; asigură evaluarea, monitorizarea și controlul respectării legislației specifice în domeniul asistenței sociale.",
+       "Evaluarea serviciilor: se folosește o metodologie proprie, orientată în principal asupra calității serviciilor acordate și a eficacității prestației personalului.",
+       "Instituția folosește un set clar de indicatori pentru evaluarea rezultatelor și pentru măsurarea gradului de satisfacție a beneficiarului, în urma cărora se întocmesc rapoarte, între care raportul anual de activitate.",
+       "Indicatorii numiți în curs: chestionar de măsurare a gradului de satisfacție a beneficiarilor; chestionar de măsurare a gradului de satisfacție a aparținătorilor; teste și formulare de evaluare a performanțelor angajaților; numărul beneficiarilor care au accesat serviciile; perioada de timp în care centrul nu a reușit să ajungă la ocuparea în totalitate a locurilor de cazare.",
+       "La ce folosesc: prin analiza informațiilor se obțin date despre volumul, profilul și calitatea activității centrului; corelarea cu bugetul permite calculele de eficiență; analiza comparativă cu datele altor centre din rețea dă un feedback extern eficace.",
+       "Evaluarea periodică a performanțelor personalului urmărește mai multe domenii: cunoștințe, calitatea muncii, planificarea muncii și gândirea strategică, relațiile de muncă, dezvoltarea profesională, atitudinea față de muncă și față de organizație, abilitățile de conducere și adaptabilitatea."
       ],
       "termeni": [
        [
-        "Federația Filantropia",
-        "Prima organizație neguvernamentală de tip federativ din Patriarhia Română, 2007."
+        "licențiere",
+        "Procedura prin care funcționează un serviciu social anume; se întemeiază pe certificatul de acreditare și are valabilitate de cinci ani."
        ],
        [
-        "temei sinodal",
-        "Numărul hotărârii Sfântului Sinod; pentru Federație, 292/2007."
+        "serviciu social",
+        "Activitatea sau ansamblul de activități pentru a răspunde nevoilor sociale și celor speciale, în vederea depășirii situațiilor de dificultate și a creșterii calității vieții."
        ],
        [
-        "regiune de dezvoltare",
-        "Cele opt regiuni din România; fondatorii Federației acopereau toate."
+        "AJPIS",
+        "Agenția Județeană pentru Plăți și Inspecții Sociale: plătește beneficiile, gestionează sumele pentru servicii și face evaluarea, monitorizarea și controlul."
        ],
        [
-        "îngrijire paliativă",
-        "Abordarea care îmbunătățește calitatea vieții pacienților și familiilor în bolile cronice incurabile."
-       ],
-       [
-        "sărăcie relativă",
-        "Situația celui ale cărui resurse nu îi îngăduie nivelul de bunăstare al populației din țara sa."
-       ],
-       [
-        "after school",
-        "Centrul de zi care nu ține locul familiei, dar ajută părinții."
-       ],
-       [
-        "grup parohial de tineret",
-        "Cinci tineri care adună fiecare încă cinci, în sprijinul persoanelor vulnerabile."
-       ],
-       [
-        "parteneriat public-privat",
-        "Reglementat prin Legea 233/2016; bunul rezultat intră în patrimoniul partenerului public."
+        "fișă de autoevaluare",
+        "Document obligatoriu la licențiere, completat cu date conforme cu realitatea din teren."
        ]
       ],
       "intrebari": [
        [
-        "Care sunt istoricul, viziunea și misiunea Federației Filantropia?",
-        "În 2007, cele mai puternice opt organizații din eparhiile Patriarhiei Române, active în toate cele opt regiuni de dezvoltare, au cerut Sfântului Sinod binecuvântarea pentru o structură federativă; cu temeiul nr. 292/2007 a luat ființă Federația Filantropia, prima organizație neguvernamentală de tip federativ din Patriarhia Română, cu Statutul înregistrat la Tribunalul Municipiului București în 29 mai 2008; astăzi reunește 23 de organizații. Viziunea: o Biserică mereu vie prin membrii Săi și relevantă prin faptele sale. Misiunea: sprijinirea Bisericii în lucrarea ei social-filantropică, în spiritul învățăturii creștine."
+        "Ce este un serviciu social?",
+        "Activitatea sau ansamblul de activități realizate pentru a răspunde nevoilor sociale, precum și celor speciale, individuale, familiale sau de grup, în vederea depășirii situațiilor de dificultate, a prevenirii și combaterii riscului de excluziune socială, a promovării incluziunii sociale și a creșterii calității vieții. Are caracter proactiv și presupune o abordare integrată a nevoilor persoanei."
        ],
        [
-        "Care este structura unui proiect social?",
-        "Viziune, misiune, obiectiv general, obiective specifice, activități și durata implementării; la care se adaugă echipa de management, partenerii din cadrul proiectului și indicatorii."
+        "Cât este valabilă licența unui serviciu social și ce stă la baza ei?",
+        "Cinci ani. La baza ei stă certificatul de acreditare al furnizorului, la care se adaugă un număr mult mai mare de documente, între care regulamentul de organizare și funcționare, autorizația sanitară, avizul de incendiu și fișa de autoevaluare."
        ],
        [
-        "Care sunt grupurile vulnerabile din parohie?",
-        "Patru. Bătrânii singuri la domiciliu, cu venituri limitate, mulți doar cu ajutorul social, greu deplasabili ori imobilizați. Persoanele cu boli cronice și paliative, pentru care îngrijirea paliativă îmbunătățește calitatea vieții lor și a familiilor. Copiii cu risc de abandon școlar și marginalizare, din familii cu risc, cu probleme care se potențează mai ales în mediul rural. Și enoriașii cu risc ridicat de sărăcie, măsurat prin venitul bănesc disponibil."
+        "Care sunt tipurile de beneficiari?",
+        "Copilul și familia, persoanele cu dizabilități, persoanele vârstnice, victimele violenței în familie, persoanele fără adăpost, persoanele cu adicții, victimele traficului de persoane, persoanele private de libertate, cele aflate în supravegherea serviciilor de probațiune, persoanele cu afecțiuni psihice, cele din comunități izolate, șomerii de lungă durată, plus serviciile de suport pentru aparținători."
        ],
        [
-        "Ce pilde de activități social-culturale dă prezentarea?",
-        "Centrul de zi de tip after school Sfântul Dionisie Exiguul; centrele de creație, artă și tradiție, cu ateliere de meșteșuguri; cele trei centre de tineret și voluntariat dezvoltate din 2009 de Asociația Sfântul Voievod Ștefan cel Mare în parteneriat cu trei licee din Onești; grupul parohial de tineret, cu cei cinci care adună fiecare încă cinci; Centrul de Excelență inaugurat în 2015 cu binecuvântarea IPS Ioachim; și vizitele pastorale, cu rânduiala apropierii delicate."
+        "Care este rolul AJPIS?",
+        "Stabilește, acordă și plătește beneficiile de asistență socială, gestionează sumele destinate susținerii serviciilor sociale și asigură evaluarea, monitorizarea și controlul respectării legislației specifice."
+       ],
+       [
+        "Ce indicatori se folosesc la evaluarea serviciilor sociale?",
+        "Chestionarele de satisfacție ale beneficiarilor și ale aparținătorilor, testele și formularele de evaluare a performanțelor angajaților, numărul beneficiarilor care au accesat serviciile și perioada în care centrul nu a atins ocuparea totală a locurilor de cazare."
        ]
       ],
       "test": [
        [
-        "Federația Filantropia a luat ființă cu temeiul sinodal:",
+        "Licența unui serviciu social este valabilă:",
         [
-         "292/2007",
-         "381/2011",
-         "4150/2022"
+         "un an",
+         "trei ani",
+         "cinci ani"
+        ],
+        2
+       ],
+       [
+        "Cererea de licențiere se face după anexa 7 din:",
+        [
+         "HG 118/2014",
+         "HG 867/2015",
+         "Legea 219/2015"
         ],
         0
        ],
        [
-        "Statutul Federației a fost înregistrat în:",
+        "Autorizația sanitar-veterinară se cere:",
+        [
+         "la toate serviciile sociale",
+         "numai la cele care prepară și distribuie hrană",
+         "numai la centrele pentru vârstnici"
+        ],
+        1
+       ],
+       [
+        "Plata beneficiilor de asistență socială se face de:",
+        [
+         "DGASPC",
+         "AJPIS",
+         "Ministerul Sănătății"
+        ],
+        1
+       ]
+      ],
+      "extra": [
+       "Fișa de autoevaluare se completează obligatoriu cu date conforme cu realitatea din teren: cursul insistă asupra acestui lucru."
+      ]
+     },
+     {
+      "titlu": "10. Federația Filantropia a Patriarhiei Române",
+      "intro": "Tema a noua arată ce se întâmplă când lucrarea socială a unei Biserici întregi se organizează. Federația Filantropia este răspunsul instituțional la o problemă simplă: resurse bune, dar risipite.",
+      "retine": "Federația Filantropia a luat ființă în 2007, cu binecuvântarea Sfântului Sinod, temeiul nr. 292/2007, ca prima organizație neguvernamentală de tip federativ din Patriarhia Română. Statutul ei a fost înregistrat la Tribunalul Municipiului București în ziua de 29 mai 2008. Astăzi reunește 23 de organizații membre.",
+      "ob": [
+       "să povestești istoricul Federației Filantropia",
+       "să dai viziunea și misiunea ei",
+       "să arăți componența și câteva organizații membre",
+       "să numești proiecte ale Federației"
+      ],
+      "puncte": [
+       "Punctul de plecare: lucrarea social-filantropică a Bisericii Ortodoxe Române se desfășoară atât prin sectoarele de specialitate din cadrul eparhiilor, cât și prin asociații și fundații înființate de centrele eparhiale sau care funcționează cu binecuvântarea acestora.",
+       "Motivul înființării: pentru a unifica și coaliza resursele existente, consilierii coordonatori ai sectoarelor de specialitate de la centrele eparhiale au propus crearea unei structuri federative prin care să se acționeze unitar, în baza unei strategii comune de implicare socială, la nivel național.",
+       "Cum s-a concretizat: în anul 2007, cele mai puternice și mai reprezentative opt organizații din eparhiile Patriarhiei Române, active în toate cele opt regiuni de dezvoltare din România, au solicitat Sfântului Sinod binecuvântarea pentru înființarea unei asemenea structuri.",
+       "Temeiul: binecuvântarea Sfântului Sinod al Bisericii Ortodoxe Române, temei nr. 292/2007.",
+       "Ce a luat ființă: Federația Filantropia, prima organizație neguvernamentală de tip federativ din Patriarhia Română.",
+       "Înregistrarea Statutului: 29 mai 2008, la Tribunalul Municipiului București.",
+       "Numărul de membri în prezent: 23 de organizații.",
+       "Viziunea: o Biserică mereu vie prin membrii Săi și relevantă prin faptele sale pentru oameni și comunitățile lor.",
+       "Misiunea: sprijinim Biserica Ortodoxă Română în lucrarea ei social-filantropică săvârșită pentru oameni și comunitățile lor, în spiritul învățăturii creștine.",
+       "Organizații membre, din cele 23: Fundația „Bucuria Ajutorului”, București; Asociația „Diaconia”, București; Fundația „Solidaritate și Speranță”, Iași; Asociația „Filantropia Ortodoxă Sibiu”; Asociația Filantropică Medical-Creștină „Christiana”, Cluj; Asociația „Vasiliada”, Craiova; Fundația „Filantropia Timișoara”; Asociația Centrul Diaconal „Casa Creștină Târgoviște”; Asociația „Filantropia Ortodoxă Alba Iulia”; Fundația „Episcop Melchisedec”, Bacău; Asociația „Sfântul Voievod Ștefan cel Mare”, Hârja.",
+       "Celelalte: Asociația Creștină de Caritate și Ajutor „Ovidenia Bacău 2005”; Fundația pentru copii „Sfântul Sava”, Buzău; Asociația Filantropică Creștin-Ortodoxă „Sfântul Vasile cel Mare”, Galați; Asociația „Filantropia Arad”; Misiunea Socială Diaconia, Chișinău; Asociația „Filantropia Oradea”; Asociația „Filantropia Severin”; Asociația Socio-Culturală „Matei Basarab”, Slobozia; Asociația „Filantropia Porolissum”, Zalău; Asociația „Filantropia Ortodoxă Deva”; Asociația „Filantropia Maramureșeană”; Asociația Filantropică „Sfântul Ierarh Iosif Mărturisitorul”.",
+       "De observat: una dintre organizațiile membre este din Chișinău, adică Federația trece hotarul țării.",
+       "Proiecte în derulare numite în curs: Politici publice alternative în domeniul sănătății; FOCUS, pentru dezvoltarea capacității asistenților sociali de a preda deprinderi de viață; susținerea specializării pedagogilor sociali din organizațiile membre, prin International Orthodox Christian Charities; FORTE, formare trainică pentru parteneriat social; Împreună pentru servicii sociale mai bune, pentru construirea capacității organizaționale a unei rețele naționale de ONG-uri creștine.",
+       "Proiecte încheiate: ANIMANOVA, integrare pe piața muncii pentru persoanele traficate; Rețea teritorială de furnizori creștini de servicii sociale; SOCIAL, Strategia de Ocupare și Calificare prin Învățare și Activități pentru Libertate; consolidarea capacității Federației de gestionare a ciclului de proiect; Întreprinderi sociale pentru incluziune socială."
+      ],
+      "termeni": [
+       [
+        "Federația Filantropia",
+        "Prima organizație neguvernamentală de tip federativ din Patriarhia Română, înființată în 2007 cu temeiul sinodal nr. 292/2007."
+       ],
+       [
+        "temei nr. 292/2007",
+        "Binecuvântarea Sfântului Sinod prin care a luat ființă Federația Filantropia."
+       ],
+       [
+        "structură federativă",
+        "Formă de organizare prin care organizații deja existente acționează unitar, în baza unei strategii comune."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Când și de ce a luat ființă Federația Filantropia?",
+        "În 2007, cu binecuvântarea Sfântului Sinod, temei nr. 292/2007, la propunerea consilierilor coordonatori ai sectoarelor de specialitate de la centrele eparhiale, pentru a unifica și coaliza resursele existente și a se acționa unitar, în baza unei strategii comune de implicare socială la nivel național. Statutul a fost înregistrat la 29 mai 2008 la Tribunalul Municipiului București."
+       ],
+       [
+        "Câte organizații au cerut înființarea și câte sunt astăzi membre?",
+        "Au cerut-o cele mai puternice și mai reprezentative opt organizații din eparhiile Patriarhiei Române, active în toate cele opt regiuni de dezvoltare ale țării. Astăzi Federația reunește 23 de organizații membre."
+       ],
+       [
+        "Care sunt viziunea și misiunea Federației?",
+        "Viziunea: o Biserică mereu vie prin membrii Săi și relevantă prin faptele sale pentru oameni și comunitățile lor. Misiunea: sprijinirea Bisericii Ortodoxe Române în lucrarea ei social-filantropică săvârșită pentru oameni și comunitățile lor, în spiritul învățăturii creștine."
+       ],
+       [
+        "Dă câteva organizații membre ale Federației.",
+        "Fundația „Bucuria Ajutorului” București, Asociația „Diaconia” București, Fundația „Solidaritate și Speranță” Iași, Asociația „Vasiliada” Craiova, Asociația „Sfântul Voievod Ștefan cel Mare” Hârja, Misiunea Socială Diaconia Chișinău și celelalte, până la 23."
+       ]
+      ],
+      "test": [
+       [
+        "Federația Filantropia a luat ființă în:",
         [
          "2007",
-         "29 mai 2008",
+         "2008",
          "2015"
         ],
-        1
+        0
        ],
        [
-        "Numărul organizațiilor membre astăzi este:",
+        "Statutul Federației a fost înregistrat la Tribunalul Municipiului București în:",
         [
-         "8",
-         "23",
-         "40"
+         "29 mai 2008",
+         "1 ianuarie 2007",
+         "13 decembrie 2015"
+        ],
+        0
+       ],
+       [
+        "Numărul organizațiilor membre este astăzi:",
+        [
+         "opt",
+         "douăzeci și trei",
+         "patruzeci"
         ],
         1
        ],
        [
-        "Centrul de zi de tip after school, după prezentare:",
+        "Fundația „Solidaritate și Speranță” este din:",
         [
-         "ține locul familiei",
-         "nu ține locul familiei, dar ajută părinții",
-         "înlocuiește școala"
+         "București",
+         "Iași",
+         "Cluj"
+        ],
+        1
+       ]
+      ],
+      "extra": [
+       "Fundația „Solidaritate și Speranță” aparține Arhiepiscopiei Iașilor și este dată de curs și ca exemplu de bună practică."
+      ]
+     },
+     {
+      "titlu": "11. Exemple de bune practici în asistența socială a comunității eclesiale",
+      "intro": "Tema a zecea este singura alcătuită numai din exemple. Rostul ei la examen este să poți numi lucrări reale, nu categorii: cerințele practice ale subiectelor cer tocmai asta.",
+      "retine": "Cursul împarte exemplele în două: cele ale unităților bisericești, adică mănăstire, protopopiat și parohie, și cele ale asociațiilor și fundațiilor.",
+      "ob": [
+       "să dai exemple de bune practici la nivel de mănăstire, protopopiat și parohie",
+       "să dai exemple de asociații și fundații cu lucrare socială"
+      ],
+      "puncte": [
+       "Prima categorie: mănăstire, protopopiat, parohie.",
+       "Mănăstirea Bogdana, Rădăuți: complexul social pentru copii „Sfântul Leontie”.",
+       "Protopopiatul Onești: cantina socială și activitățile de voluntariat, programul Masa Bucuriei, Asociația Tinerilor Ortodocși Români Onești.",
+       "Parohia „Sfântul Gheorghe” Hârja: lucrarea parohială luată de curs ca model întins, de la care vin și multe dintre exemplele temelor următoare.",
+       "A doua categorie: asociații și fundații.",
+       "Fundația „Solidaritate și Speranță” din cadrul Arhiepiscopiei Iașilor, membră a Federației Filantropia.",
+       "Asociația „Sfântul Voievod Ștefan cel Mare” din cadrul Arhiepiscopiei Romanului și Bacăului, tot membră a Federației, cea care a dezvoltat centrele de tineret și voluntariat de la Onești.",
+       "Observația de reținut: exemplele acoperă toate treptele, de la mănăstire până la federația națională, ceea ce arată că lucrarea socială nu este rezervată unei singure forme de organizare."
+      ],
+      "termeni": [
+       [
+        "Masa Bucuriei",
+        "Program de cantină socială și ajutor alimentar, dat ca exemplu la Protopopiatul Onești."
+       ],
+       [
+        "ATOR",
+        "Asociația Tinerilor Ortodocși Români, prezentă în exemplul de la Onești."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Dă exemple de bune practici la nivel de unitate bisericească.",
+        "Mănăstirea Bogdana din Rădăuți, cu complexul social pentru copii „Sfântul Leontie”; Protopopiatul Onești, cu cantina socială, activitățile de voluntariat, Masa Bucuriei și ATOR Onești; Parohia „Sfântul Gheorghe” din Hârja."
+       ],
+       [
+        "Dă exemple de asociații și fundații cu lucrare socială.",
+        "Fundația „Solidaritate și Speranță” din Arhiepiscopia Iașilor și Asociația „Sfântul Voievod Ștefan cel Mare” din Arhiepiscopia Romanului și Bacăului, amândouă membre ale Federației Filantropia."
+       ]
+      ],
+      "test": [
+       [
+        "Complexul social pentru copii „Sfântul Leontie” aparține:",
+        [
+         "Mănăstirii Bogdana, Rădăuți",
+         "Protopopiatului Onești",
+         "Parohiei Hârja"
+        ],
+        0
+       ],
+       [
+        "Fundația „Solidaritate și Speranță” aparține:",
+        [
+         "Arhiepiscopiei Romanului și Bacăului",
+         "Arhiepiscopiei Iașilor",
+         "Patriarhiei Române"
+        ],
+        1
+       ]
+      ],
+      "extra": [
+       "Cursul trimite pentru fiecare exemplu la materiale video de prezentare."
+      ]
+     },
+     {
+      "titlu": "12. Managementul serviciilor sociale. Cum se construiește un proiect social",
+      "intro": "Tema aceasta este scheletul lucrării de laborator: ce pune cineva pe hârtie când propune un proiect social. Cursul o dă ca structură în cinci puncte, iar modelul de lucrare o desfășoară.",
+      "retine": "Structura unui proiect social, așa cum o dă cursul: viziune, misiune, obiectiv general, obiective specifice, activități, durata implementării. La acestea se adaugă echipa de management, partenerii și indicatorii.",
+      "ob": [
+       "să arăți ce cuprinde managementul serviciilor sociale ca temă",
+       "să enumeri elementele structurii unui proiect social",
+       "să spui ce rol au echipa de management, partenerii și indicatorii"
+      ],
+      "puncte": [
+       "Cele cinci puncte ale temei, așa cum le numește cursul: managementul serviciilor sociale ca și concept și oportunități; structura unui proiect social; echipa de management; partenerii din cadrul proiectului; indicatorii.",
+       "Structura unui proiect social cuprinde: viziunea, misiunea, obiectivul general, obiectivele specifice, activitățile și durata implementării.",
+       "Deosebirea dintre obiectivul general și cele specifice: obiectivul general spune ce se schimbă în viața grupului țintă, obiectivele specifice sunt pașii prin care se ajunge acolo, fiecare măsurabil.",
+       "Echipa de management: oamenii care răspund de ducerea proiectului la capăt, cu rolurile lor distincte.",
+       "Partenerii din cadrul proiectului: cei publici și cei privați, cu care se încheie parteneriate; tema a paisprezecea îi numește pe fiecare.",
+       "Indicatorii: felul în care se arată că proiectul a făcut ce a spus că face; cursul îi leagă de evaluarea serviciilor sociale, cu chestionarele de satisfacție și numărul beneficiarilor.",
+       "Modelul de lucrare de laborator desfășoară aceeași structură în fișa proiectului: contextul și justificarea proiectului, adică situația grupului țintă înainte de implementare, problema identificată, cauzele și efectele ei, soluția și impactul la nivelul grupului țintă.",
+       "Titlul proiectului, cere modelul, trebuie să fie clar, concis și să reflecte nevoia și grupul vulnerabil, iar localizarea se dă pe județ.",
+       "Rostul acestei ordini: fără problema identificată și fără cauzele ei, activitățile rămân o listă de bune intenții, iar finanțatorul nu are ce evalua."
+      ],
+      "termeni": [
+       [
+        "obiectiv general",
+        "Ce se schimbă în viața grupului țintă prin proiect."
+       ],
+       [
+        "obiective specifice",
+        "Pașii măsurabili prin care se ajunge la obiectivul general."
+       ],
+       [
+        "grup țintă",
+        "Categoria de beneficiari pentru care se face proiectul; titlul proiectului trebuie să o reflecte."
+       ],
+       [
+        "indicatori",
+        "Măsurile prin care se arată ce a realizat proiectul."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt etapele și elementele unui proiect social?",
+        "Viziunea, misiunea, obiectivul general, obiectivele specifice, activitățile și durata implementării, la care se adaugă echipa de management, partenerii și indicatorii."
+       ],
+       [
+        "Ce cuprinde contextul și justificarea unui proiect social?",
+        "Situația grupului țintă înainte de implementare, problema identificată, cauzele și efectele ei, soluția pentru rezolvarea problemei și impactul la nivelul grupului țintă."
+       ],
+       [
+        "Cum trebuie să fie titlul unui proiect social?",
+        "Clar, concis, și să reflecte nevoia și grupul vulnerabil căruia i se adresează."
+       ]
+      ],
+      "test": [
+       [
+        "În structura unui proiect social, obiectivele specifice sunt:",
+        [
+         "sinonime cu obiectivul general",
+         "pașii măsurabili către obiectivul general",
+         "lista activităților"
         ],
         1
        ],
+       [
+        "Titlul unui proiect social trebuie să reflecte:",
+        [
+         "numele parohiei",
+         "nevoia și grupul vulnerabil",
+         "sursa de finanțare"
+        ],
+        1
+       ]
+      ],
+      "extra": [
+       "Modelul de lucrare de laborator din bibliotecă desfășoară această structură pe fișa proiectului și dă un exemplu complet."
+      ]
+     },
+     {
+      "titlu": "13. Grupurile vulnerabile din parohie",
+      "intro": "Înainte de a face un proiect, trebuie știut pentru cine. Cursul numește patru grupuri vulnerabile pe care un preot le găsește în orice parohie și le descrie pe fiecare cu pricinile ei, nu doar cu numele.",
+      "retine": "Cele patru grupuri vulnerabile numite în curs: bătrânii singuri la domiciliu, persoanele cu boli cronice și paliative, copiii cu risc de abandon școlar și marginalizare socială, enoriașii cu risc ridicat de sărăcie.",
+      "ob": [
+       "să enumeri grupurile vulnerabile din parohie",
+       "să descrii situația fiecăruia, cu pricinile ei",
+       "să dai definiția îngrijirii paliative și pe cea a sărăciei relative"
+      ],
+      "puncte": [
+       "Primul grup, bătrânii singuri la domiciliu: persoane vârstnice, singure sau cu copii la sute de kilometri distanță, bolnave, greu deplasabile sau imobilizate, care trăiesc în lipsuri și singurătate.",
+       "Situația lor materială: veniturile sunt limitate, mulți beneficiază doar de ajutorul social, astfel că din economii abia reușesc să își procure hrana de la o lună la alta.",
+       "Nevoia lor: din pricina climatului economic și social, vârstnicii au nevoie de îngrijire adecvată și la domiciliu, mai ales cei cu venituri mici sau foarte mici.",
+       "Al doilea grup, persoanele cu boli cronice și paliative.",
+       "Definiția Organizației Mondiale a Sănătății: îngrijirea paliativă este abordarea care îmbunătățește calitatea vieții atât a pacienților, cât și a familiilor acestora, pe perioada confruntării cu problemele asociate bolilor cronice incurabile, prin prevenția și ușurarea suferințelor, identificând timpuriu, evaluând și tratând impecabil durerea, precum și alte probleme de ordin fizic, psihosocial și spiritual.",
+       "De observat în definiție: îngrijirea paliativă privește și familia, nu numai bolnavul, și cuprinde și latura spirituală, ceea ce face locul preotului firesc în ea.",
+       "Al treilea grup, copiii cu risc de abandon școlar și marginalizare socială.",
+       "Consecințele numite de curs, pe termen scurt și lung: abandon școlar, comportament violent, instituționalizare, sărăcie, abuz, consum.",
+       "Pricina de fond: într-o societate în continuă schimbare, părinții își mobilizează forțele pentru a se adapta rapid la schimbările socio-economice, dar sunt frecvente cazurile în care nu găsesc resursele și soluțiile cele mai bune pentru a asigura copiilor climatul și mediul de viață potrivit nevoilor lor de dezvoltare, intrând astfel în categoria familiilor cu risc pentru copil.",
+       "Observația care încheie: în aceste familii se acumulează o serie de probleme care se corelează și se potențează reciproc, mai ales în mediul rural.",
+       "Al patrulea grup, enoriașii cu risc ridicat de sărăcie.",
+       "Definiția sărăciei relative: situația unei persoane ale cărei resurse, în principal monetare, nu îi permit atingerea unui anumit nivel de bunăstare realizat de întreaga populație din țara respectivă.",
+       "Cum se măsoară: cu un set complex de indicatori statistici, care descriu dimensiunea, incidența, profilul și gravitatea fenomenului sărăciei din fiecare țară, făcând posibilă și comparația internațională.",
+       "Indicatorul principal: venitul bănesc disponibil al unei persoane, într-un anumit moment de timp.",
+       "Deosebirea de reținut: sărăcia relativă se măsoară prin raportare la nivelul de bunăstare al populației țării, nu la un prag absolut de supraviețuire."
+      ],
+      "termeni": [
+       [
+        "îngrijire paliativă",
+        "Abordarea care îmbunătățește calitatea vieții pacienților cu boli cronice incurabile și a familiilor lor, prin prevenția și ușurarea suferințelor fizice, psihosociale și spirituale."
+       ],
+       [
+        "sărăcie relativă",
+        "Situația persoanei ale cărei resurse nu îi permit atingerea nivelului de bunăstare realizat de întreaga populație a țării."
+       ],
+       [
+        "familie cu risc pentru copil",
+        "Familia care nu găsește resursele și soluțiile pentru a asigura copilului climatul și mediul de viață potrivit nevoilor lui de dezvoltare."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Care sunt grupurile vulnerabile din parohie?",
+        "Bătrânii singuri la domiciliu, persoanele cu boli cronice și paliative, copiii cu risc de abandon școlar și marginalizare socială și enoriașii cu risc ridicat de sărăcie."
+       ],
+       [
+        "Cum definește Organizația Mondială a Sănătății îngrijirea paliativă?",
+        "Abordarea care îmbunătățește calitatea vieții atât a pacienților, cât și a familiilor lor, pe perioada confruntării cu problemele asociate bolilor cronice incurabile, prin prevenția și ușurarea suferințelor, identificând timpuriu, evaluând și tratând impecabil durerea și celelalte probleme de ordin fizic, psihosocial și spiritual."
+       ],
+       [
+        "Ce este sărăcia relativă și cum se măsoară?",
+        "Situația unei persoane ale cărei resurse, în principal monetare, nu îi permit atingerea nivelului de bunăstare realizat de întreaga populație a țării. Se măsoară cu un set complex de indicatori statistici privind dimensiunea, incidența, profilul și gravitatea fenomenului, indicatorul principal fiind venitul bănesc disponibil al persoanei la un moment dat."
+       ],
+       [
+        "Care sunt consecințele riscului de abandon școlar?",
+        "Abandonul școlar, comportamentul violent, instituționalizarea, sărăcia, abuzul și consumul, probleme care se corelează și se potențează reciproc, mai ales în mediul rural."
+       ]
+      ],
+      "test": [
+       [
+        "Îngrijirea paliativă privește, după definiția OMS:",
+        [
+         "numai pacientul",
+         "pacientul și familia lui",
+         "numai latura medicală"
+        ],
+        1
+       ],
+       [
+        "Indicatorul principal al sărăciei relative este:",
+        [
+         "numărul de camere al locuinței",
+         "venitul bănesc disponibil al persoanei",
+         "nivelul de studii"
+        ],
+        1
+       ],
+       [
+        "Grupurile vulnerabile numite în curs sunt în număr de:",
+        [
+         "două",
+         "patru",
+         "șase"
+        ],
+        1
+       ]
+      ],
+      "extra": [
+       "Grupurile acestea sunt și punctul de plecare pentru analiza SWOT a parohiei, cerută la Catehetică."
+      ]
+     },
+     {
+      "titlu": "14. Activități social-culturale, centrele de tineret și parteneriatele",
+      "intro": "Ultimele două teme ale cursului sunt, de fapt, răspunsul practic la tema dinainte: ce anume se face pentru fiecare grup vulnerabil și cu cine se face. Toate exemplele sunt lucrări care există.",
+      "retine": "Parteneriatul public-privat este reglementat prin Legea nr. 233 din 24 noiembrie 2016 și are ca obiect realizarea unui bun sau a unor lucrări de intervenție ori extindere a unui bun care va aparține patrimoniului partenerului public, destinate prestării sau operării unui serviciu public.",
+      "ob": [
+       "să descrii centrul de zi de tip after school și centrele de creație, artă și tradiție",
+       "să arăți ce este un centru de tineret și voluntariat și un grup parohial de tineret",
+       "să spui ce este C.E.D.R.I.C.",
+       "să arăți cum se face o vizită pastorală",
+       "să enumeri partenerii publici și pe cei privați"
+      ],
+      "puncte": [
+       "Centrul de zi pentru copii cu risc de abandon școlar, de tip after school, cu exemplul „Sfântul Dionisie Exiguul”.",
+       "Principiul lui: programul pentru copii este un serviciu deschis către comunitate, care nu se substituie familiei, dar ajută părinții.",
+       "Ce cuprinde: pentru copiii din clasele I–VIII sau chiar mai mici, după terminarea orelor de școală, de grădiniță sau în zilele sfârșitului de săptămână, programe de terapie ocupațională, activități recreative, activități menite să promoveze relațiile sociale, reintegrarea comunitară, socializarea și petrecerea timpului liber în mod util și plăcut.",
+       "Ce urmărește: un adaos social-etic de calitate, în care se împletește armonios deprinderea aptitudinilor intelectuale și practice cu formarea caracterului.",
+       "Centrele de creație, artă și tradiție: programe educative, asistență sociopedagogică, spirituală și psihologică, activități recreative pentru copiii din clasele I–VIII.",
+       "Atelierul de meșteșuguri tradiționale: țesătorie, cusături tradiționale, broderie, olărit, pictură și sculptură, teatru de păpuși, confecționare de păpuși, dansuri populare, cântece populare, șezători, cor de copii, cateheză, lecturi duhovnicești, împletitul coșurilor.",
+       "Exemplele date: Centrul „Sfântul Andrei Apostolul” Hârja; Centrul „Sfânta Parascheva”, în parteneriat cu Școala Gimnazială Ferăstrău; Centrul „Sfinții Împărați Constantin și Elena”, în parteneriat cu Școala Gimnazială nr. 2 Oituz.",
+       "De observat: fiecare centru lucrează în parteneriat cu o școală, ceea ce este chiar modelul de parteneriat din tema următoare.",
+       "Centrele de tineret și voluntariat: Asociația „Sfântul Voievod Ștefan cel Mare” Hârja a dezvoltat, începând cu anul 2009, trei centre în parteneriat cu trei licee din municipiul Onești.",
+       "Cele trei: Centrul „Sfântul Dimitrie Izvorâtorul de Mir”, cu Colegiul Național „Dimitrie Cantemir” Onești; Centrul „Sfânta Filofteia”, cu Colegiul Național „Grigore Moisil” Onești; Centrul „Sfinții Trei Ierarhi”, cu Colegiul Tehnic „Gheorghe Asachi” Onești și Parohia „Sfinții Împărați Constantin și Elena”, Protopopiatul Onești.",
+       "Grupul parohial de tineret: un grup de cinci persoane tinere, care la rândul lor mai adună lângă ele încă cinci persoane, toate venind în sprijinul oamenilor.",
+       "Ce își propune: să vină în ajutorul persoanelor vulnerabile, aflate în dificultate locomotorie, materială și de alt fel.",
+       "Cum lucrează: efectuează periodic vizite prin parohie pentru a răspunde solicitărilor venite din partea beneficiarilor către preotul paroh, îi ajută pe parohieni la activități administrativ-gospodărești și la procurarea celor trebuincioase de zi cu zi.",
+       "Centrul de Excelență în Dezvoltarea Resurselor Intelectuale și Culturale ale tinerilor, C.E.D.R.I.C.: își propune să descopere abilitățile practice ale tinerilor și să dezvolte noi perspective ale implicării lor în activități culturale.",
+       "Ce cuprinde: teatru creștin, cor, activitate editorială, orchestră și ateliere de obiecte hand-made.",
+       "Când a fost inaugurat: în 2015, cu binecuvântarea Înaltpreasfințitului Ioachim, în aula Bibliotecii Municipale „Radu Rosetti” din Onești, odată cu lansarea primei ediții a revistei centrului, „Copiii împreună pentru o lume mai bună”. Tot atunci a debutat și trupa de teatru a centrului, Micul Prinț.",
+       "Vizitele pastorale: după anunțarea prealabilă a vizitei, preotul poate începe un dialog cu persoanele în cauză.",
+       "Rânduiala apropierii: apropierea de acești enoriași e bine să se facă într-o manieră delicată, tema apropierii de Dumnezeu fiind adusă în discuție pe parcurs; mai întâi e bine să se creeze un ambient de încredere și un dialog legat de preocupările și năzuințele sufletești ale celui aflat în atenția preotului, iar după depășirea acestui stadiu poate fi adusă în discuție și oportunitatea apropierii de Biserică.",
+       "Parteneriatul public-privat: Legea nr. 233 din 24 noiembrie 2016 reglementează încheierea și derularea lui.",
+       "Obiectul lui: realizarea unui bun sau realizarea unor lucrări de intervenție ori de extindere a unui bun sau a unor bunuri care vor aparține patrimoniului partenerului public, destinate prestării unui serviciu public ori operării unui serviciu public.",
+       "Partenerii publici numiți în curs: Ministerul Muncii; Consiliile Județene; Direcția Generală de Asistență Socială și Protecția Copilului; Direcția Generală de Asistență Socială; Serviciul Public de Asistență Socială; unitățile administrativ-teritoriale; unitățile de învățământ.",
+       "Partenerii privați: alte organizații neguvernamentale și antreprenorii."
+      ],
+      "termeni": [
+       [
+        "after school",
+        "Centru de zi pentru copii cu risc de abandon școlar, serviciu deschis comunității care nu se substituie familiei, dar ajută părinții."
+       ],
+       [
+        "C.E.D.R.I.C.",
+        "Centrul de Excelență în Dezvoltarea Resurselor Intelectuale și Culturale ale tinerilor, inaugurat în 2015 la Onești."
+       ],
+       [
+        "grup parohial de tineret",
+        "Grup de cinci tineri, fiecare adunând lângă el încă cinci, care face vizite periodice în parohie și ajută persoanele în dificultate."
+       ],
+       [
+        "parteneriat public-privat",
+        "Reglementat prin Legea nr. 233/2016; are ca obiect un bun care va aparține patrimoniului partenerului public, destinat unui serviciu public."
+       ],
+       [
+        "DGASPC",
+        "Direcția Generală de Asistență Socială și Protecția Copilului, partener public."
+       ],
+       [
+        "SPAS",
+        "Serviciul Public de Asistență Socială, partener public la nivel local."
+       ]
+      ],
+      "intrebari": [
+       [
+        "Ce este un centru de zi de tip after school și ce principiu îl guvernează?",
+        "Un serviciu deschis către comunitate pentru copiii din clasele I–VIII sau mai mici, cu terapie ocupațională, activități recreative și activități care promovează relațiile sociale și reintegrarea comunitară. Principiul: nu se substituie familiei, dar ajută părinții."
+       ],
+       [
+        "Ce activități cuprinde un centru de creație, artă și tradiție?",
+        "Țesătorie, cusături tradiționale, broderie, olărit, pictură și sculptură, teatru de păpuși, confecționare de păpuși, dansuri și cântece populare, șezători, cor de copii, cateheză, lecturi duhovnicești și împletitul coșurilor, alături de programe educative și asistență sociopedagogică, spirituală și psihologică."
+       ],
+       [
+        "Ce este grupul parohial de tineret și ce face?",
+        "Un grup de cinci tineri, fiecare adunând lângă el încă cinci persoane. Vine în ajutorul persoanelor vulnerabile, face vizite periodice prin parohie pentru a răspunde solicitărilor adresate preotului paroh și îi ajută pe parohieni la activități administrativ-gospodărești și la procurarea celor trebuincioase."
+       ],
+       [
+        "Ce este C.E.D.R.I.C. și când a fost inaugurat?",
+        "Centrul de Excelență în Dezvoltarea Resurselor Intelectuale și Culturale ale tinerilor, cu teatru creștin, cor, activitate editorială, orchestră și ateliere hand-made. A fost inaugurat în 2015, cu binecuvântarea Înaltpreasfințitului Ioachim, în aula Bibliotecii Municipale „Radu Rosetti” din Onești."
+       ],
+       [
+        "Cu ce instituții se încheie parteneriate sociale?",
+        "Publice: Ministerul Muncii, Consiliile Județene, DGASPC, DGAS, SPAS, unitățile administrativ-teritoriale și unitățile de învățământ. Private: alte organizații neguvernamentale și antreprenori."
+       ],
+       [
+        "Cum se face o vizită pastorală?",
+        "După anunțarea prealabilă, preotul începe un dialog într-o manieră delicată; mai întâi se creează un ambient de încredere și un dialog despre preocupările și năzuințele sufletești ale celui vizitat, iar abia după aceea poate fi adusă în discuție oportunitatea apropierii de Biserică."
+       ]
+      ],
+      "test": [
        [
         "Parteneriatul public-privat este reglementat prin:",
         [
          "Legea 233/2016",
-         "Legea 219/2015",
-         "Legea 34/1998"
+         "Legea 350/2005",
+         "Ordonanța 26/2000"
         ],
         0
        ],
        [
-        "Grupul parohial de tineret este alcătuit, la început, din:",
+        "Centrul de zi de tip after school, după curs:",
         [
-         "trei persoane",
+         "înlocuiește familia",
+         "nu se substituie familiei, dar ajută părinții",
+         "este rezervat copiilor instituționalizați"
+        ],
+        1
+       ],
+       [
+        "Grupul parohial de tineret pornește de la:",
+        [
          "cinci persoane",
-         "zece persoane"
+         "zece persoane",
+         "douăzeci de persoane"
+        ],
+        0
+       ],
+       [
+        "DGASPC este:",
+        [
+         "partener privat",
+         "partener public",
+         "organ de control fiscal"
         ],
         1
        ]
+      ],
+      "extra": [
+       "Centrele de creație, artă și tradiție din Oituz și centrele de tineret din Onești funcționează toate în parteneriat cu școli și colegii: este exemplul cel mai limpede de parteneriat între parohie și unitatea de învățământ."
       ]
      }
     ]
