@@ -1,6 +1,6 @@
 /* Datele platformei. Se generează din build.js. */
 window.PLATFORMA = {
- "actualizat": "23 decembrie 2026",
+ "actualizat": "23 decembrie 2026 (planificarea oficială a examenelor)",
  "dosar": "d:1z4zSXnffcJsEdHwKv6_7m9Q_eNHhzNCH",
  "general": true,
  "termene": [
@@ -49,68 +49,80 @@ window.PLATFORMA = {
   {
    "data": "2027-01-14",
    "materie": "mof",
-   "titlu": "Colocviul la MOF",
-   "detaliu": "Joi, 14 ianuarie, 17:00–20:00, și vineri, 15 ianuarie, 9:00–12:00. Îl dau numai cei care au susținut proiectul și au completat cele trei evaluări pe parcurs."
+   "titlu": "Testarea finală de laborator la MOF",
+   "detaliu": "Anunțată de șeful de an pentru 14 ianuarie, 17:00–20:00, și 15 ianuarie, 9:00–12:00. O dau numai cei care au susținut proiectul și au completat cele trei evaluări pe parcurs. Examenul din sesiune este altul, pe 18 ianuarie."
   },
   {
-   "data": "2027-01-15",
-   "materie": "pedagogie",
-   "titlu": "Examen: Instruire asistată de calculator",
-   "detaliu": "În calendarul oficial al sesiunii figurează pe 3 februarie, odată cu Spiritualitatea, dar anul îl dă pe 15 ianuarie."
+   "data": "2027-01-18",
+   "materie": "mof",
+   "titlu": "Examen: Managementul organizațiilor filantropice",
+   "detaliu": "Luni, 18:00–20:00, sala S2. Lect. dr. Ilarion Mâță."
+  },
+  {
+   "data": "2027-01-19",
+   "materie": "apologetica",
+   "titlu": "Examen: Teologie Fundamentală (Apologetică ortodoxă)",
+   "detaliu": "Marți, 8:30–11:00, sala Iustin Moisescu. Diac. lect. dr. Adrian-Sorin Mihalache. Cel dintâi examen al sesiunii."
   },
   {
    "data": "2027-01-20",
+   "materie": "pedagogie",
+   "titlu": "Examen: Practică pedagogică de specialitate",
+   "detaliu": "Miercuri, 13:00–15:00, la CSN. Numai pentru cei de la modulul psihopedagogic."
+  },
+  {
+   "data": "2027-01-21",
    "materie": "dogmatica",
-   "titlu": "Examen: Teologie Dogmatică",
-   "detaliu": "Miercuri, în prima săptămână de sesiune."
+   "titlu": "Examen: Teologie Dogmatică și Simbolică I",
+   "detaliu": "Joi, 12:00–15:00, sala Iustin Moisescu. Prof. dr. Vasile Cristescu."
   },
   {
    "data": "2027-01-22",
-   "materie": "apologetica",
-   "titlu": "Examen: Apologetică",
-   "detaliu": "Vineri, în prima săptămână de sesiune."
+   "materie": "canonic",
+   "titlu": "Examen: Drept canonic ortodox I",
+   "detaliu": "Vineri, 8:00–14:00, sala S2. Pr. conf. dr. Iustinian-Emilian Roman."
   },
   {
    "data": "2027-01-26",
    "materie": "liturgica",
-   "titlu": "Examen: Liturgică",
-   "detaliu": "Marți, în a doua săptămână de sesiune."
-  },
-  {
-   "data": "2027-01-27",
-   "materie": "canonic",
-   "titlu": "Examen: Drept canonic",
-   "detaliu": "Miercuri, în a doua săptămână de sesiune."
+   "titlu": "Examen: Teologie Liturgică I",
+   "detaliu": "Marți, 12:00–14:00, sala Iustin Moisescu. Pr. prof. dr. Viorel Sava."
   },
   {
    "data": "2027-01-28",
    "materie": "muzica",
-   "titlu": "Examen: Muzică bisericească",
-   "detaliu": "Joi, în a doua săptămână de sesiune."
+   "titlu": "Examen: Muzică bisericească V",
+   "detaliu": "Joi, 8:00–14:00, la Catedrala „Sfântul Gheorghe”. Pr. lect. dr. Ionuț-Gabriel Nastasă. Tot la el se face și verificarea la Ansamblu coral IV, fără dată fixată."
   },
   {
    "data": "2027-01-29",
    "materie": "catehetica",
-   "titlu": "Examen: Catehetică și Omiletică",
-   "detaliu": "Vineri, în a doua săptămână de sesiune."
+   "titlu": "Examen: Catehetică și Omiletică I",
+   "detaliu": "Vineri, 9:00–11:30, sala Iustin Moisescu. Pr. conf. dr. Roger Coresciuc."
   },
   {
    "data": "2027-02-01",
    "materie": "ir",
-   "titlu": "Examen: Istoria și filosofia religiilor",
-   "detaliu": "Luni, în a treia săptămână de sesiune."
+   "titlu": "Examen: Istoria și filosofia religiilor I",
+   "detaliu": "Luni, 14:00–17:00, sala Iustin Moisescu. Pr. prof. dr. Constantin-Iulian Damian."
   },
   {
    "data": "2027-02-03",
+   "materie": "pedagogie",
+   "titlu": "Examen: Instruire asistată de calculator",
+   "detaliu": "Miercuri, 9:00–11:00, sala S1. Lect. dr. Ana-Nicoleta Grigore. Anul a hotărât să îl dea mai devreme, pe 15 ianuarie."
+  },
+  {
+   "data": "2027-02-04",
    "materie": "spiritualitate",
-   "titlu": "Examen: Spiritualitate ortodoxă",
-   "detaliu": "Miercuri, în a treia săptămână de sesiune."
+   "titlu": "Examen: Spiritualitate Ortodoxă I",
+   "detaliu": "Joi, 12:00–15:00, sala Iustin Moisescu. Pr. prof. dr. Ioan-Cristinel Teșu."
   },
   {
    "data": "2027-02-05",
    "materie": "morala",
-   "titlu": "Examen: Teologie Morală",
-   "detaliu": "Vineri, în a treia săptămână de sesiune. Ultimul examen al sesiunii."
+   "titlu": "Examen: Morală creștină I",
+   "detaliu": "Vineri, 16:00–19:00, sala S1. Pr. conf. dr. Petru Cernat. Ultimul examen al sesiunii."
   }
  ],
  "materii": [
@@ -31211,9 +31223,9 @@ window.PLATFORMA = {
   {
    "grup": "Pentru toate materiile",
    "puncte": [
-    "Sălile examenelor. Datele sunt fixate și trecute la termene; calendarul a fost votat de an și comunicat părinților profesori.",
+    "Data verificării la Ansamblu coral IV, singura nefixată în planificarea oficială.",
     "Materia exactă de examen, acolo unde profesorul nu a anunțat-o încă.",
-    "Două zile din sesiune sunt libere, fiind sărbători: 19 ianuarie, Boboteaza pe stil vechi, și 2 februarie, Întâmpinarea Domnului."
+    "Planificarea oficială a facultății nu a păstrat propunerea anului în câteva puncte: Apologetica a fost pusă pe 19 ianuarie, zi pe care anul o ceruse liberă pentru Boboteaza pe stil vechi, Dreptul canonic a urcat de pe 27 pe 22 ianuarie, Dogmatica a coborât de pe 20 pe 21, iar Spiritualitatea de pe 3 pe 4 februarie."
    ]
   },
   {
