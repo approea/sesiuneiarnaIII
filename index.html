@@ -26,6 +26,26 @@ h1,h2,h3{margin:0;font-weight:400;text-wrap:balance}
 @keyframes creste{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @keyframes pulsa{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
 @keyframes aseaza{from{transform:scale(.97);opacity:.55}to{transform:none;opacity:1}}
+/* Panoul de situatie */
+.situatie{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 2px}
+.cif{background:var(--piatra);border-radius:14px;padding:16px 15px 14px}
+.cif b{display:block;font-family:var(--veche);font-size:29px;line-height:1.05;color:var(--ton);font-weight:400}
+.cif b i{font-style:normal;font-size:15px;color:var(--stins)}
+.cif small{display:block;font-size:12.5px;line-height:1.35;color:var(--stins);margin-top:7px}
+@media(max-width:700px){.situatie{grid-template-columns:repeat(2,1fr)}.cif b{font-size:25px}}
+.bara-an{height:8px;border-radius:999px;background:var(--piatra);overflow:hidden;margin:16px 0 0}
+.bara-an i{display:block;height:100%;border-radius:999px;background:var(--ton);transform-origin:left;animation:creste .9s cubic-bezier(.16,1,.3,1) both}
+.subbara{font-size:13.5px;color:var(--stins);margin:9px 0 0}
+/* File pe pagina materiei */
+.file{display:flex;gap:7px;overflow-x:auto;padding:2px 0 0;margin:0 0 20px;scrollbar-width:none}
+.file::-webkit-scrollbar{display:none}
+.fila{flex:none;font:500 14px/1 var(--text);color:var(--stins);background:var(--piatra);border:0;border-radius:999px;padding:11px 16px;cursor:pointer;white-space:nowrap;transition:background-color .2s,color .2s}
+.fila:hover{background:var(--piatra);color:var(--cerneala)}
+.fila[aria-selected="true"],.fila[aria-selected="true"]:hover{background:var(--ton);color:#fff}
+.fila u{text-decoration:none;opacity:.62;margin-left:7px;font-variant-numeric:tabular-nums}
+.foi>section{animation:apare .28s both}
+.foi>section[hidden]{display:none}
+.foi>section>:first-child{margin-top:0}
 
 /* Poarta de intrare */
 .poarta{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;padding:24px;background:#1E3A69 url(img/vrej.jpg) center 28%/cover no-repeat;filter:none;animation:apare .5s both}
@@ -241,18 +261,35 @@ function semne(){document.querySelectorAll("[data-prog]").forEach(function(el){
   el.classList.toggle("plin",pr.f===pr.n);
   if(t)t.textContent=pr.f+" din "+pr.n+" module"+(pr.f===pr.n?" · terminată":"")})}
 
+function situatia(){
+  var tf=0,tn=0,inc=0,caps=0;
+  D.materii.forEach(function(x){var q=progresul(x);if(q){tf+=q.f;tn+=q.n;caps++;if(q.f)inc++}});
+  var bune=0,tot=0,date=0;
+  for(var k in bife){if(k.indexOf("scor-")===0){var v=bife[k];if(v&&v.length===2){bune+=v[0];tot+=v[1];date++}}}
+  var urm=null;
+  D.termene.forEach(function(t){var z=zile(t.data);if(z.n>=0&&(!urm||z.n<urm.z.n))urm={t:t,z:z}});
+  var pc=tn?Math.round(100*tf/tn):0;
+  var s='<h2>Situația ta</h2><div class="situatie">';
+  s+='<div class="cif"><b>'+tf+' <i>din '+tn+'</i></b><small>module terminate</small></div>';
+  s+='<div class="cif"><b>'+inc+' <i>din '+caps+'</i></b><small>materii începute</small></div>';
+  s+='<div class="cif"><b>'+(tot?Math.round(100*bune/tot)+"%":"&mdash;")+'</b><small>'+
+     (tot?bune+" răspunsuri bune din "+tot+", în "+date+(date===1?" test":" teste"):"niciun test dat încă")+'</small></div>';
+  s+='<div class="cif"><b>'+(urm?urm.z.n:"&mdash;")+(urm?' <i>'+(urm.z.n===1?"zi":"zile")+'</i>':"")+'</b><small>'+
+     (urm?"până la următorul termen":"niciun termen rămas")+'</small></div>';
+  s+='</div><div class="bara-an"><i style="width:'+pc+'%"></i></div>';
+  s+='<p class="subbara">'+(tf?"Ai parcurs <b>"+pc+"%</b> din cursul anului.":"Încă nu ai început. Alege o materie mai jos și deschide modulul 1.")+
+     (urm?' Urmează <b>'+e(urm.t.titlu)+'</b>, '+ZILE[urm.z.d.getDay()]+' '+urm.z.d.getDate()+' '+LUNI[urm.z.d.getMonth()]+'.':'')+'</p>';
+  return s;
+}
 function acasa(){
-  var s='<h2>Termene</h2><ul class="lista">';
+  var s=situatia();
+  s+='<h2>Termene</h2><ul class="lista">';
   D.termene.forEach(function(t){var z=zile(t.data),m=t.materie&&materie(t.materie);
     s+='<li class="rand'+(z.n<0?' trecut':'')+'"><span class="cerc'+(z.n>=0&&z.n<=7?' aproape':'')+'">'+z.d.getDate()+'</span>'+
        '<span class="miez"><b>'+e(t.titlu)+'</b><small>'+ZILE[z.d.getDay()]+', '+z.d.getDate()+' '+LUNI[z.d.getMonth()]+' · '+peste(z.n)+'</small><small>'+e(t.detaliu)+'</small></span>'+
        (m?'<a class="spre" href="#'+m.id+'">'+e(m.scurt)+'</a>':'')+'</li>'});
   s+='</ul>';
-  var tf=0,tn=0;D.materii.forEach(function(x){var q=progresul(x);if(q){tf+=q.f;tn+=q.n}});
-  s+='<h2>Materii</h2>';
-  if(tn)s+='<p class="nota" style="margin:0 0 12px">Ai terminat <b>'+tf+'</b> din cele '+tn+' module ale anului.'+
-    (tf?'':' Nimic încă: deschide o materie și începe cu modulul 1.')+'</p>';
-  s+='<div class="grila">';
+  s+='<h2>Materii</h2><div class="grila">';
   D.materii.forEach(function(m){var pr=progresul(m);
     s+='<a class="materie" href="#'+m.id+'"><strong>'+e(m.scurt)+'</strong><span class="jos">'+eticheta(m.stare)+
        (pr?'<span class="prog'+(pr.f===pr.n?' plin':'')+'" data-prog="'+m.id+'"><i style="width:'+Math.round(100*pr.f/pr.n)+'%"></i></span><span class="cat">'+pr.f+' din '+pr.n+' module'+(pr.f===pr.n?' · terminată':'')+'</span>':'')+'</span></a>'});
@@ -261,25 +298,43 @@ function acasa(){
 }
 
 function pagMaterie(m){
-  var s='<dl class="fapte"><dt>Stare</dt><dd>'+eticheta(m.stare)+'</dd><dt>Orar</dt><dd>'+e(m.orar)+'</dd>';
-  m.oameni.forEach(function(o){s+='<dt>'+e(o.rol)+'</dt><dd>'+e(o.nume)+(o.contact?' · '+e(o.contact):'')+'</dd>'});
-  s+='</dl>'+(m.nota?'<div class="nota">'+e(m.nota)+'</div>':'');
-  s+='<h2>Ce ai de făcut</h2>';
-  if(m.predat&&m.predat.length){s+='<ul class="lista">';m.predat.forEach(function(p){
-    s+='<li class="predare"><h3>'+e(p.ce)+'</h3><span class="eticheta">'+e(p.stare)+'</span><div class="cand">'+e(p.cand)+'</div><p>'+e(p.cum)+'</p></li>'});s+='</ul>'}
-  else s+='<p class="gol">Nimic de predat.</p>';
-  s+=listaModule(m);
-  if(m.teme){s+='<h2>Temele de seminar</h2><div class="tabel"><table><thead><tr><th>Tema</th><th>Data</th><th>Titlu</th><th>De citit</th></tr></thead><tbody>';
-    m.teme.forEach(function(t){s+='<tr><td class="nr">'+e(t.nr)+'</td><td class="cand">'+e(t.data)+'</td><td>'+e(t.titlu)+'</td><td>'+(t.lecturi.length?t.lecturi.map(function(l){return a(l.text,l.leg)}).join('<br>'):'<span class="gol">nu am lecturile</span>')+'</td></tr>'});
-    s+='</tbody></table></div>'}
-  if(m.tematica){s+='<h2>'+e(m.tematica.titlu)+'</h2>'+(m.tematica.nota?'<p class="lamurire" style="margin-bottom:10px">'+e(m.tematica.nota)+'</p>':'')+'<ul class="lista">';
-    m.tematica.teme.forEach(function(t){s+='<li class="rand" style="align-items:flex-start"><span class="cerc'+(t[0].length>2?' lat':'')+'">'+e(t[0])+'</span><span class="miez"><b>'+e(t[1])+'</b><small>'+e(t[2])+'</small>'+(t[3]?'<small>'+e(t[3])+'</small>':'')+'</span></li>'});s+='</ul>'}
-  if(m.seminar&&m.seminar.length)s+='<h2>La seminar</h2><ul class="puncte">'+m.seminar.map(function(x){return'<li>'+e(x)+'</li>'}).join('')+'</ul>';
-  if(m.curs&&m.curs.length)s+='<h2>La curs</h2><ul class="puncte">'+m.curs.map(function(x){return'<li>'+e(x)+'</li>'}).join('')+'</ul>';
-  if(m.citit&&m.citit.length)s+='<h2>De citit</h2><ul class="lista">'+m.citit.map(function(c){return'<li class="rand"><span class="miez">'+a(c.text,c.leg)+(c.leg?'':' <span class="gol">· nu am textul</span>')+'</span></li>'}).join('')+'</ul>';
-  if(m.lipseste&&m.lipseste.length)s+='<h2>Ce lipsește</h2><div class="lipsa">'+m.lipseste.map(function(x){return'<span>'+e(x)+'</span>'}).join('')+'</div>';
-  if(m.resurse&&m.resurse.length)s+='<h2>Resurse</h2>'+listaRes(m.resurse);
-  return{titlu:m.nume,sub:"",html:s};
+  var G=[],g;
+  // 1. De facut
+  g='<dl class="fapte"><dt>Stare</dt><dd>'+eticheta(m.stare)+'</dd><dt>Orar</dt><dd>'+e(m.orar)+'</dd>';
+  m.oameni.forEach(function(o){g+='<dt>'+e(o.rol)+'</dt><dd>'+e(o.nume)+(o.contact?' \u00b7 '+e(o.contact):'')+'</dd>'});
+  g+='</dl>'+(m.nota?'<div class="nota">'+e(m.nota)+'</div>':'');
+  g+='<h2>Ce ai de f\u0103cut</h2>';
+  var np=(m.predat&&m.predat.length)||0;
+  if(np){g+='<ul class="lista">';m.predat.forEach(function(p){
+    g+='<li class="predare"><h3>'+e(p.ce)+'</h3><span class="eticheta">'+e(p.stare)+'</span><div class="cand">'+e(p.cand)+'</div><p>'+e(p.cum)+'</p></li>'});g+='</ul>'}
+  else g+='<p class="gol">Nimic de predat.</p>';
+  G.push(["De f\u0103cut",g,np||""]);
+  // 2. Module
+  var pr=progresul(m);
+  G.push(["Module",listaModule(m),pr?pr.f+"/"+pr.n:""]);
+  // 3. Materia
+  g='';
+  if(m.teme){g+='<h2>Temele de seminar</h2><div class="tabel"><table><thead><tr><th>Tema</th><th>Data</th><th>Titlu</th><th>De citit</th></tr></thead><tbody>';
+    m.teme.forEach(function(t){g+='<tr><td class="nr">'+e(t.nr)+'</td><td class="cand">'+e(t.data)+'</td><td>'+e(t.titlu)+'</td><td>'+(t.lecturi.length?t.lecturi.map(function(l){return a(l.text,l.leg)}).join('<br>'):'<span class="gol">nu am lecturile</span>')+'</td></tr>'});
+    g+='</tbody></table></div>'}
+  if(m.tematica){g+='<h2>'+e(m.tematica.titlu)+'</h2>'+(m.tematica.nota?'<p class="lamurire" style="margin-bottom:10px">'+e(m.tematica.nota)+'</p>':'')+'<ul class="lista">';
+    m.tematica.teme.forEach(function(t){g+='<li class="rand" style="align-items:flex-start"><span class="cerc'+(t[0].length>2?' lat':'')+'">'+e(t[0])+'</span><span class="miez"><b>'+e(t[1])+'</b><small>'+e(t[2])+'</small>'+(t[3]?'<small>'+e(t[3])+'</small>':'')+'</span></li>'});g+='</ul>'}
+  if(m.seminar&&m.seminar.length)g+='<h2>La seminar</h2><ul class="puncte">'+m.seminar.map(function(x){return'<li>'+e(x)+'</li>'}).join('')+'</ul>';
+  if(m.curs&&m.curs.length)g+='<h2>La curs</h2><ul class="puncte">'+m.curs.map(function(x){return'<li>'+e(x)+'</li>'}).join('')+'</ul>';
+  if(g)G.push(["Materia",g,""]);
+  // 4. Resurse
+  g='';var nr=0;
+  if(m.citit&&m.citit.length){nr+=m.citit.length;
+    g+='<h2>De citit</h2><ul class="lista">'+m.citit.map(function(c){return'<li class="rand"><span class="miez">'+a(c.text,c.leg)+(c.leg?'':' <span class="gol">\u00b7 nu am textul</span>')+'</span></li>'}).join('')+'</ul>'}
+  if(m.resurse&&m.resurse.length){nr+=m.resurse.length;g+='<h2>Resurse</h2>'+listaRes(m.resurse)}
+  if(m.lipseste&&m.lipseste.length)g+='<h2>Ce lipse\u0219te</h2><div class="lipsa">'+m.lipseste.map(function(x){return'<span>'+e(x)+'</span>'}).join('')+'</div>';
+  if(g)G.push(["Resurse",g,nr||""]);
+  // filele
+  var nav='<div class="file" role="tablist">',foi='<div class="foi">';
+  G.forEach(function(x,i){
+    nav+='<button class="fila" type="button" role="tab" data-fila="'+i+'" aria-selected="'+(i===0?"true":"false")+'">'+x[0]+(x[2]!==""?'<u>'+x[2]+'</u>':'')+'</button>';
+    foi+='<section data-foaie="'+i+'"'+(i?' hidden':'')+'>'+x[1]+'</section>'});
+  return{titlu:m.nume,sub:"",html:nav+'</div>'+foi+'</div>'};
 }
 function accent(t){var x=e(t);if(x.indexOf("**")>=0)return x.replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>');
   var m=/^([^:]{3,64}):\s/.exec(x);return m?'<strong>'+m[1]+'</strong>: '+x.slice(m[0].length):x}
@@ -538,6 +593,15 @@ var AUTH=(function(){
   return{porneste:porneste,urca:urca};
 })();
 
+document.addEventListener("click",function(ev){
+  var b=ev.target.closest&&ev.target.closest(".fila");if(!b)return;
+  var w=b.closest(".file"),f=w&&w.parentNode;if(!f)return;
+  var i=b.getAttribute("data-fila");
+  Array.prototype.forEach.call(w.querySelectorAll(".fila"),function(x){x.setAttribute("aria-selected",x===b?"true":"false")});
+  Array.prototype.forEach.call(f.querySelectorAll("[data-foaie]"),function(x){x.hidden=x.getAttribute("data-foaie")!==i});
+  if(w.getBoundingClientRect().top<0)w.scrollIntoView({block:"start",behavior:"smooth"});
+  if(document.getElementById("pagina"))semne();
+});
 window.addEventListener("hashchange",arata);
 AUTH.porneste();
 })();
