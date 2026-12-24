@@ -1,0 +1,26 @@
+{
+  "name": "Sesiunea de iarnă, anul III",
+  "short_name": "Sesiunea",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#1E3A69",
+  "theme_color": "#1E3A69",
+  "lang": "ro",
+  "description": "Platforma anului III: materii, module, întrebări, teste și resurse.",
+  "icons": [
+    {
+      "src": "img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
