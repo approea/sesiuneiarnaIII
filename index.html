@@ -43,6 +43,30 @@ h1,h2,h3{margin:0;font-weight:400;text-wrap:balance}
 .bara-an{height:8px;border-radius:999px;background:var(--piatra);overflow:hidden;margin:16px 0 0}
 .bara-an i{display:block;height:100%;border-radius:999px;background:var(--ton);transform-origin:left;animation:creste .9s cubic-bezier(.16,1,.3,1) both}
 .subbara{font-size:13.5px;color:var(--stins);margin:9px 0 0}
+/* Meniul lateral */
+@keyframes intra{from{transform:translateX(-100%)}to{transform:none}}
+.deschide{display:flex;align-items:center;gap:9px;background:rgba(7,15,36,.44);border:0;border-radius:999px;color:#fff;font:500 14px/1 var(--text);padding:0 15px 0 13px;min-height:38px;cursor:pointer;flex:none}
+.deschide:hover{background:rgba(7,15,36,.62)}
+.valul{position:fixed;inset:0;z-index:60;background:rgba(7,15,36,.52);animation:apare .25s both}
+.valul[hidden]{display:none}
+.sertar{position:fixed;top:0;bottom:0;left:0;z-index:61;width:min(87vw,336px);background:var(--alb);
+  display:flex;flex-direction:column;box-shadow:0 0 60px rgba(7,15,36,.42);
+  padding:calc(18px + env(safe-area-inset-top)) 0 calc(16px + env(safe-area-inset-bottom));
+  animation:intra .34s cubic-bezier(.16,1,.3,1) both;overflow-y:auto;-webkit-overflow-scrolling:touch}
+.sertar[hidden]{display:none}
+.sertar .sus{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 18px 10px}
+.sertar .sus b{font-family:var(--veche);font-size:20px;font-weight:400}
+.inchide{background:var(--piatra);color:var(--stins);border:0;border-radius:999px;width:34px;height:34px;min-height:0;padding:0;font:400 19px/1 var(--text);cursor:pointer;flex:none}
+.inchide:hover{background:var(--linie);color:var(--cerneala)}
+.sertar nav{display:flex;flex-direction:column;padding:0 10px}
+.sertar nav a{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--cerneala);font-size:15px;padding:11px 12px;border-radius:11px;transition:background-color .18s}
+.sertar nav a:hover{background:var(--piatra)}
+.sertar nav a[aria-current="page"]{background:var(--ton);color:#fff}
+.sertar nav a em{margin-left:auto;font-style:normal;font-size:12.5px;color:var(--stins);font-variant-numeric:tabular-nums}
+.sertar nav a[aria-current="page"] em{color:rgba(255,255,255,.78)}
+.sertar nav a .punct{flex:none}
+.grup{font-family:var(--veche);font-size:14px;color:var(--stins);margin:14px 0 2px;padding:0 22px}
+.capat{margin-top:auto;padding:16px 22px 0;border-top:1px solid var(--linie);font-size:13.5px;color:var(--stins);line-height:1.5}
 /* Fasia care arata cum se pune pe ecranul principal */
 .pune{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:40;
   display:flex;align-items:center;gap:12px;background:var(--alb);border-radius:16px;
@@ -234,13 +258,19 @@ button:hover{background:#0A1217}
 <div class="fundal" id="fundal"></div>
 <div class="poarta" id="poarta" hidden></div>
   <div class="pune" id="pune" hidden></div>
+  <div class="valul" id="valul" hidden></div>
+  <aside class="sertar" id="sertar" hidden aria-label="Meniu">
+    <div class="sus"><b>Meniu</b><button class="inchide" id="inchide" type="button" aria-label="Închide meniul">&times;</button></div>
+    <nav id="meniu" aria-label="Pagini și materii"></nav>
+    <div class="capat" id="capat"></div>
+  </aside>
 <div class="tot" id="tot" hidden>
   <header class="bara">
+    <button class="deschide" id="deschide" type="button" aria-label="Deschide meniul" aria-expanded="false">
+      <svg width="16" height="12" viewBox="0 0 16 12" aria-hidden="true"><path d="M1 1h14M1 6h14M1 11h14" stroke="#fff" stroke-width="1.7" stroke-linecap="round"/></svg>Meniu</button>
     <a class="marca" href="#acasa" aria-label="Pagina de început"><img class="semn" src="img/semn.png" alt=""><span class="titlu-mic">Teologie Pastorală · anul III</span></a>
-    <nav id="meniu" aria-label="Pagini"></nav>
   </header>
   <div class="cap" id="cap"></div>
-  <nav class="materii" id="materii" aria-label="Materii"></nav>
   <main class="foaie" id="pagina"></main>
   <div class="subsol">Teologie Ortodoxă Pastorală, Iași · anul III · semestrul I, 2026–2027</div>
 </div>
@@ -299,6 +329,21 @@ function situatia(){
   s+='<p class="subbara">'+(tf?"Ai parcurs <b>"+pc+"%</b> din cursul anului.":"Încă nu ai început. Alege o materie mai jos și deschide modulul 1.")+
      (urm?' Urmează <b>'+e(urm.t.titlu)+'</b>, '+ZILE[urm.z.d.getDay()]+' '+urm.z.d.getDate()+' '+LUNI[urm.z.d.getMonth()]+'.':'')+'</p>';
   return s;
+}
+function umpleMeniul(h){
+  var v=document.getElementById("meniu"); if(!v)return;
+  var s='<p class="grup">Pagini</p>';
+  s+=PAGINI.map(function(x){return'<a href="#'+x[0]+'"'+(h===x[0]?' aria-current="page"':'')+'>'+x[1]+'</a>'}).join('');
+  s+='<p class="grup">Materii</p>';
+  s+=D.materii.map(function(x){var pr=progresul(x);
+    return'<a href="#'+x.id+'"'+(h===x.id?' aria-current="page"':'')+' title="'+e(x.stare.text)+'">'+
+      '<span class="punct '+e(x.stare.tip)+'"></span>'+e(x.scurt)+
+      (pr?'<em>'+pr.f+'/'+pr.n+'</em>':'<em>&mdash;</em>')+'</a>'}).join('');
+  v.innerHTML=s;
+  var tf=0,tn=0;D.materii.forEach(function(x){var q=progresul(x);if(q){tf+=q.f;tn+=q.n}});
+  var c=document.getElementById("capat");
+  if(c)c.innerHTML=(tn?'Ai terminat <b>'+tf+'</b> din '+tn+' module.':'')+
+    '<br>Teologie Ortodoxă Pastorală, Iași &middot; anul III';
 }
 function acasa(){
   var s=situatia();
@@ -425,8 +470,7 @@ function arata(){
   if(!m&&!PICTURI[h])h="acasa";
   var p=sub==="test"?pagTest(m):sub!==null?pagModul(m,sub):m?pagMaterie(m):h==="resurse"?resurse():h==="lipsuri"?lipsuri():acasa();
   document.getElementById("fundal").style.backgroundImage="url(img/"+(m?"vrej":PICTURI[h])+".jpg)";
-  document.getElementById("meniu").innerHTML=PAGINI.map(function(x){return'<a href="#'+x[0]+'"'+(h===x[0]?' aria-current="page"':'')+'>'+x[1]+'</a>'}).join('');
-  document.getElementById("materii").innerHTML=D.materii.map(function(x){var pr=progresul(x);return'<a href="#'+x.id+'"'+(h===x.id?' aria-current="page"':'')+' title="'+e(x.stare.text)+(pr?' · '+pr.f+' din '+pr.n+' module':'')+'"><span class="punct '+e(x.stare.tip)+'"></span>'+e(x.scurt)+(pr&&pr.f===pr.n?'<span class="bulin"></span>':'')+'</a>'}).join('');
+  umpleMeniul(h);
   var cap=document.getElementById("cap");cap.innerHTML='<h1>'+e(p.titlu)+'</h1>'+(p.sub?'<p>'+e(p.sub)+'</p>':'');
   var pg=document.getElementById("pagina");pg.innerHTML=p.html;
   [cap,pg].forEach(function(el){el.style.animation="none";void el.offsetWidth;el.style.animation=""});
@@ -612,6 +656,30 @@ var AUTH=(function(){
   return{porneste:porneste,urca:urca};
 })();
 
+// ── Meniul lateral: deschidere, inchidere, taste ──────────────────────────
+(function(){
+  var sertar=document.getElementById("sertar"),val=document.getElementById("valul"),
+      buton=document.getElementById("deschide"),x=document.getElementById("inchide");
+  if(!sertar||!val||!buton)return;
+  function deschide(){
+    sertar.hidden=false; val.hidden=false;
+    buton.setAttribute("aria-expanded","true");
+    document.body.style.overflow="hidden";
+    var a=sertar.querySelector('nav a[aria-current="page"]')||sertar.querySelector("nav a");
+    if(a)a.focus({preventScroll:true});
+  }
+  function inchide(){
+    sertar.hidden=true; val.hidden=true;
+    buton.setAttribute("aria-expanded","false");
+    document.body.style.overflow="";
+  }
+  buton.addEventListener("click",deschide);
+  if(x)x.addEventListener("click",inchide);
+  val.addEventListener("click",inchide);
+  sertar.addEventListener("click",function(ev){if(ev.target.closest("a"))inchide()});
+  document.addEventListener("keydown",function(ev){if(ev.key==="Escape"&&!sertar.hidden)inchide()});
+  window.addEventListener("hashchange",inchide);
+})();
 // ── Indemnul de a pune platforma pe ecranul principal ─────────────────────
 (function(){
   var cutie=document.getElementById("pune"); if(!cutie) return;
