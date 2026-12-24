@@ -421,7 +421,7 @@ var AUTH=(function(){
       '<h2>Codul</h2>'+
       '<p class="de">Am trimis un cod din șase cifre la <strong>'+e(mail)+'</strong>. Dacă nu-l vezi, uită-te și în mesajele nedorite.</p>'+
       '<form id="f-cod" novalidate>'+
-        '<div class="camp"><label for="i-cod">Codul primit</label><input id="i-cod" class="cod" inputmode="numeric" autocomplete="one-time-code" maxlength="6" required></div>'+
+        '<div class="camp"><label for="i-cod">Codul primit</label><input id="i-cod" class="cod" inputmode="numeric" autocomplete="one-time-code" maxlength="10" required></div>'+
         '<button class="b-plin" type="submit">Intră</button>'+
         '<p class="spus" id="spus" aria-live="polite"></p>'+
       '</form>'+
@@ -450,7 +450,7 @@ var AUTH=(function(){
 
   function verifica(mail){
     var cod=el("i-cod").value.replace(/\D/g,"");
-    if(cod.length!==6)return spune("Codul are șase cifre.");
+    if(!/^[0-9]{6,10}$/.test(cod))return spune("Scrie codul din email, numai cifre.");
     var b=document.querySelector(".b-plin");if(b)b.disabled=true;
     spune("Se verifică…");
     sb.auth.verifyOtp({email:mail,token:cod,type:"email"}).then(function(r){
