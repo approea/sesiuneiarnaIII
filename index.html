@@ -406,7 +406,7 @@ var AUTH=(function(){
   function poartaNume(){
     el("poarta").innerHTML='<div class="cutie-intrare">'+
       '<h2>Sesiunea de iarnă</h2>'+
-      '<p class="de">Materialele sunt ale profesorilor și stau sub drept de autor, așa că intrarea se face cu cont. Scrie-ți numele și adresa; îți trimitem un cod din șase cifre.</p>'+
+      '<p class="de">Platforma anului III. Scrie-ți numele și adresa; îți trimitem un cod pe e-mail.</p>'+
       '<form id="f-nume" novalidate>'+
         '<div class="camp"><label for="i-nume">Numele și prenumele</label><input id="i-nume" autocomplete="name" required></div>'+
         '<div class="camp"><label for="i-mail">Adresa de e-mail</label><input id="i-mail" type="email" inputmode="email" autocomplete="email" required></div>'+
@@ -419,7 +419,7 @@ var AUTH=(function(){
   function poartaCod(mail){
     el("poarta").innerHTML='<div class="cutie-intrare">'+
       '<h2>Codul</h2>'+
-      '<p class="de">Am trimis un cod din șase cifre la <strong>'+e(mail)+'</strong>. Dacă nu-l vezi, uită-te și în mesajele nedorite.</p>'+
+      '<p class="de">Am trimis codul la <strong>'+e(mail)+'</strong>. Dacă nu-l vezi, uită-te și în mesajele nedorite.</p>'+
       '<form id="f-cod" novalidate>'+
         '<div class="camp"><label for="i-cod">Codul primit</label><input id="i-cod" class="cod" inputmode="numeric" autocomplete="one-time-code" maxlength="10" required></div>'+
         '<button class="b-plin" type="submit">Intră</button>'+
