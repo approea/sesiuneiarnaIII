@@ -337,8 +337,15 @@ function zile(iso){var p=iso.split("-"),d=new Date(+p[0],p[1]-1,+p[2]);return{d:
 function peste(n){return n<0?"a trecut":n===0?"azi":n===1?"mâine":"peste "+n+" zile"}
 function eticheta(st){return'<span class="eticheta '+e(st.tip)+'"><span class="punct '+e(st.tip)+'"></span>'+e(st.text)+'</span>'}
 var SAGEATA='<svg viewBox="0 0 16 16" aria-hidden="true" style="width:16px;height:16px;flex:none;color:#5B6166"><path d="M6.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path></svg>';
-var bife={};try{bife=JSON.parse(localStorage.getItem("teologie-bife")||"{}")}catch(x){}
-function tine(k){try{localStorage.setItem("teologie-bife",JSON.stringify(bife))}catch(x){}
+var bife={},CHEIE_BIFE=null;
+// Ce a facut fiecare se tine sub cheia contului lui. Altfel, doi oameni care
+// intra de pe acelasi telefon ar mosteni unul progresul celuilalt.
+function incarcaBife(uid){
+  CHEIE_BIFE="teologie-bife-"+uid;
+  try{bife=JSON.parse(localStorage.getItem(CHEIE_BIFE)||"{}")}catch(x){bife={}}
+  try{localStorage.removeItem("teologie-bife")}catch(x){}
+}
+function tine(k){if(CHEIE_BIFE){try{localStorage.setItem(CHEIE_BIFE,JSON.stringify(bife))}catch(x){}}
   if(k)AUTH.urca(k); if(document.getElementById("pagina"))semne();}
 
 // Cât s-a făcut dintr-o materie: module terminate din câte sunt.
@@ -639,7 +646,7 @@ var AUTH=(function(){
         if(x.scor!=null){var v=bife['scor-'+x.materie+'-'+k];
           if(!v||x.scor>v[0]){bife['scor-'+x.materie+'-'+k]=[x.scor,x.din];schimbat=true}}
       });
-      if(schimbat){try{localStorage.setItem("teologie-bife",JSON.stringify(bife))}catch(x){}}
+      if(schimbat&&CHEIE_BIFE){try{localStorage.setItem(CHEIE_BIFE,JSON.stringify(bife))}catch(x){}}
       // Ce era numai în browser urcă acum la cont, ca să nu se piardă.
       var ale=Object.keys(bife).filter(function(k){return desparte(k)});
       if(ale.length)urcaMulte(ale);
@@ -670,6 +677,7 @@ var AUTH=(function(){
   // ── Intrarea și ieșirea ───────────────────────────────────────────────────
   function intrat(ses){
     eu=ses&&ses.user&&ses.user.id;if(!eu)return poartaNume();
+    incarcaBife(eu);
     var nume=(ses.user.user_metadata&&ses.user.user_metadata.nume)||ses.user.email;
     el("poarta").hidden=true;el("poarta").innerHTML="";
     el("tot").hidden=false;document.body.classList.add("intrat");
