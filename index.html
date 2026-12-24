@@ -127,7 +127,11 @@ h1,h2,h3{margin:0;font-weight:400;text-wrap:balance}
 .fundal{position:fixed;top:0;left:0;right:0;height:100vh;height:100lvh;background:#1E3A69 center 15%/cover no-repeat;filter:saturate(1.1) brightness(1.07)}
 .fundal::after{content:"";position:absolute;top:0;left:0;right:0;bottom:0;background:linear-gradient(180deg,rgba(7,15,36,.38) 0,rgba(7,15,36,.32) 300px,rgba(7,15,36,.12) 420px,rgba(7,15,36,.12) 100%)}
 .tot{position:relative;max-width:1080px;margin:0 auto;padding:0 clamp(12px,3vw,32px) calc(48px + env(safe-area-inset-bottom))}
-.bara{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;padding:calc(22px + env(safe-area-inset-top)) 4px 0;color:#fff}
+.bara{position:sticky;top:0;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;color:#fff;
+  margin:0 calc(-1 * clamp(12px,3vw,32px));
+  padding:calc(22px + env(safe-area-inset-top)) calc(4px + clamp(12px,3vw,32px)) 14px;
+  transition:background-color .28s ease,box-shadow .28s ease}
+.bara.lipit{background:rgba(10,20,48,.82);-webkit-backdrop-filter:saturate(150%) blur(16px);backdrop-filter:saturate(150%) blur(16px);box-shadow:0 10px 34px rgba(7,15,36,.26)}
 .marca{display:flex;align-items:center;gap:10px;text-decoration:none}
 .marca img{filter:brightness(0) invert(1);display:block}
 .marca .semn{width:30px;height:30px} .titlu-mic{color:#fff;font-size:15px;font-weight:500}
@@ -247,7 +251,11 @@ button:hover{background:#0A1217}
 .subsol img{height:12px;filter:brightness(0) invert(1);opacity:.8}
 
 @media (max-width:700px){
-  .bara{padding-top:16px} .bara nav a{padding:7px 11px;font-size:14px}
+  .bara{padding-top:calc(16px + env(safe-area-inset-top))}
+  .bara.lipit{padding-top:calc(10px + env(safe-area-inset-top));padding-bottom:10px}
+  .bara.lipit .cine{display:none}
+  .bara.lipit .titlu-mic{font-size:14px}
+  .bara.lipit .marca .semn{width:24px;height:24px}
   .cap{padding-top:40px}
   .fapte{grid-template-columns:1fr;gap:0} .fapte dd{margin-bottom:10px}
   .spre{display:none}
@@ -656,6 +664,18 @@ var AUTH=(function(){
   return{porneste:porneste,urca:urca};
 })();
 
+// ── Antetul ramane sus cand derulezi ──────────────────────────────────────
+(function(){
+  var bara=document.querySelector(".bara"); if(!bara)return;
+  var lipit=false;
+  function vezi(){
+    var da=window.scrollY>12;
+    if(da!==lipit){lipit=da;bara.classList.toggle("lipit",da)}
+  }
+  window.addEventListener("scroll",vezi,{passive:true});
+  window.addEventListener("hashchange",function(){setTimeout(vezi,30)});
+  vezi();
+})();
 // ── Meniul lateral: deschidere, inchidere, taste ──────────────────────────
 (function(){
   var sertar=document.getElementById("sertar"),val=document.getElementById("valul"),
