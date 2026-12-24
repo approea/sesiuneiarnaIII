@@ -43,6 +43,17 @@ h1,h2,h3{margin:0;font-weight:400;text-wrap:balance}
 .bara-an{height:8px;border-radius:999px;background:var(--piatra);overflow:hidden;margin:16px 0 0}
 .bara-an i{display:block;height:100%;border-radius:999px;background:var(--ton);transform-origin:left;animation:creste .9s cubic-bezier(.16,1,.3,1) both}
 .subbara{font-size:13.5px;color:var(--stins);margin:9px 0 0}
+/* Fasia care arata cum se pune pe ecranul principal */
+.pune{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:40;
+  display:flex;align-items:center;gap:12px;background:var(--alb);border-radius:16px;
+  padding:13px 14px;box-shadow:0 14px 40px rgba(7,15,36,.3);animation:urca .5s .6s both}
+.pune[hidden]{display:none}
+.pune p{margin:0;font-size:13.5px;line-height:1.4;color:var(--cerneala);flex:1}
+.pune b{font-weight:500}
+.pune svg{flex:none;vertical-align:-3px;margin:0 1px}
+.pune button{flex:none;border:0;background:var(--piatra);color:var(--stins);border-radius:9px;
+  font:500 13px/1 var(--text);padding:9px 11px;cursor:pointer}
+.pune button.da{background:var(--ton);color:#fff}
 /* File pe pagina materiei */
 .file{display:flex;gap:7px;overflow-x:auto;padding:2px 0 0;margin:0 0 20px;scrollbar-width:none}
 .file::-webkit-scrollbar{display:none}
@@ -222,6 +233,7 @@ button:hover{background:#0A1217}
 <body>
 <div class="fundal" id="fundal"></div>
 <div class="poarta" id="poarta" hidden></div>
+  <div class="pune" id="pune" hidden></div>
 <div class="tot" id="tot" hidden>
   <header class="bara">
     <a class="marca" href="#acasa" aria-label="Pagina de început"><img class="semn" src="img/semn.png" alt=""><span class="titlu-mic">Teologie Pastorală · anul III</span></a>
@@ -600,6 +612,44 @@ var AUTH=(function(){
   return{porneste:porneste,urca:urca};
 })();
 
+// ── Indemnul de a pune platforma pe ecranul principal ─────────────────────
+(function(){
+  var cutie=document.getElementById("pune"); if(!cutie) return;
+  var ACASA="teologie-pus-pe-acasa";
+  function singura(){try{return localStorage.getItem(ACASA)==="1"}catch(x){return false}}
+  function gata(){try{localStorage.setItem(ACASA,"1")}catch(x){} cutie.hidden=true}
+  function aplicatie(){
+    return (window.matchMedia&&window.matchMedia("(display-mode: standalone)").matches)||window.navigator.standalone===true;
+  }
+  var SHARE='<svg width="15" height="18" viewBox="0 0 15 18" fill="none" aria-hidden="true">'+
+    '<path d="M7.5 1.2v10.1M7.5 1.2 4.4 4.4M7.5 1.2l3.1 3.2" stroke="#1E3A69" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>'+
+    '<path d="M3.2 7.6H2.1v8.3h10.8V7.6h-1.1" stroke="#1E3A69" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  function arataIos(){
+    cutie.innerHTML='<p>Pune platforma pe ecranul principal: apasă '+SHARE+' jos în Safari, apoi <b>Adaugă pe ecranul principal</b>.</p>'+
+      '<button type="button" id="pune-nu">Am înțeles</button>';
+    cutie.hidden=false;
+    document.getElementById("pune-nu").addEventListener("click",gata);
+  }
+  function arataAndroid(ev){
+    cutie.innerHTML='<p>Pune platforma pe ecranul principal, ca să o deschizi ca pe o aplicație.</p>'+
+      '<button type="button" class="da" id="pune-da">Adaugă</button><button type="button" id="pune-nu">Nu</button>';
+    cutie.hidden=false;
+    document.getElementById("pune-nu").addEventListener("click",gata);
+    document.getElementById("pune-da").addEventListener("click",function(){
+      gata(); try{ev.prompt()}catch(x){}
+    });
+  }
+  window.addEventListener("beforeinstallprompt",function(ev){
+    ev.preventDefault();
+    if(singura()||aplicatie())return;
+    setTimeout(function(){arataAndroid(ev)},2500);
+  });
+  if(singura()||aplicatie())return;
+  var ios=/iphone|ipad|ipod/i.test(navigator.userAgent)||
+          (navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+  var safari=/safari/i.test(navigator.userAgent)&&!/crios|fxios|edgios/i.test(navigator.userAgent);
+  if(ios&&safari)setTimeout(function(){ if(!aplicatie()) arataIos(); },2500);
+})();
 document.addEventListener("click",function(ev){
   var b=ev.target.closest&&ev.target.closest(".fila");if(!b)return;
   var w=b.closest(".file"),f=w&&w.parentNode;if(!f)return;
