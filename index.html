@@ -11,12 +11,12 @@
 /* Plan: stilul Theoulogos. Pictură veche pe tot fundalul, titlu mare cu literă veche direct pe pictură, foaie albă rotunjită dedesubt. O singură temă, luminoasă. */
 :root{color-scheme:light;
   --alb:#FFFFFF; --piatra:#F3F3F2; --cerneala:#0A1217; --stins:#5B6166; --linie:#ECECEA;
-  --albastru:#14254A; --visiniu:#7A2418; --verde:#224B50; --umbra:#150609;
+  --albastru:#1E3A69; --ton:#1E3A69; --atentie:#6B4668; --verde:#2A5E52; --umbra:#0C1428;
   --veche:'SangBleu Empire','SangBleu Empire Trial','Cardo',Georgia,serif; --text:'Inter',system-ui,sans-serif;
 }
 *{box-sizing:border-box}
 html,body{margin:0}
-body{background:#5A2A14;color:var(--cerneala);font:400 16px/1.5 var(--text)}
+body{background:#1E3A69;color:var(--cerneala);font:400 16px/1.5 var(--text)}
 a{color:var(--albastru);text-underline-offset:3px}
 a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--albastru);outline-offset:2px}
 h1,h2,h3{margin:0;font-weight:400;text-wrap:balance}
@@ -28,7 +28,7 @@ h1,h2,h3{margin:0;font-weight:400;text-wrap:balance}
 @keyframes aseaza{from{transform:scale(.97);opacity:.55}to{transform:none;opacity:1}}
 
 /* Poarta de intrare */
-.poarta{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;padding:24px;background:#5A2A14 url(img/rau.jpg) center 20%/cover no-repeat;filter:none;animation:apare .5s both}
+.poarta{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;padding:24px;background:#1E3A69 url(img/vrej.jpg) center 28%/cover no-repeat;filter:none;animation:apare .5s both}
 .poarta[hidden]{display:none}
 .poarta::before{content:"";position:absolute;inset:0;background:rgba(21,6,9,.42)}
 .cutie-intrare{position:relative;width:100%;max-width:430px;background:var(--alb);border-radius:26px;padding:clamp(26px,5vw,38px);box-shadow:0 30px 70px rgba(21,6,9,.34);animation:urca .6s cubic-bezier(.16,1,.3,1) both}
@@ -39,11 +39,11 @@ h1,h2,h3{margin:0;font-weight:400;text-wrap:balance}
 .cutie-intrare input:focus{background:var(--alb);border-color:var(--albastru)}
 .cutie-intrare .camp+.camp{margin-top:14px}
 .cutie-intrare input.cod{text-align:center;letter-spacing:.42em;font-size:25px;padding:15px 10px;font-variant-numeric:tabular-nums}
-.b-plin{display:block;width:100%;margin-top:22px;font:500 16px/1 var(--text);color:#fff;background:var(--visiniu);border:0;border-radius:13px;padding:15px;cursor:pointer;transition:transform .2s cubic-bezier(.16,1,.3,1),opacity .2s}
-.b-plin:hover,.b-plin:disabled{background:var(--visiniu)} .b-plin:hover{transform:translateY(-1px)} .b-plin:disabled{opacity:.5;cursor:default;transform:none}
-.b-gol:hover{background:none;color:var(--visiniu)}
+.b-plin{display:block;width:100%;margin-top:22px;font:500 16px/1 var(--text);color:#fff;background:var(--ton);border:0;border-radius:11px;padding:15px;cursor:pointer;transition:transform .2s cubic-bezier(.16,1,.3,1),opacity .2s}
+.b-plin:hover,.b-plin:disabled{background:var(--ton)} .b-plin:hover{transform:translateY(-1px)} .b-plin:disabled{opacity:.5;cursor:default;transform:none}
+.b-gol:hover{background:none;color:var(--ton)}
 .b-gol{margin-top:14px;background:none;border:0;padding:0;font:500 15px var(--text);color:var(--cerneala);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
-.spus{margin-top:14px;font-size:14px;line-height:1.45;color:var(--visiniu);min-height:1px}
+.spus{margin-top:14px;font-size:14px;line-height:1.45;color:var(--atentie);min-height:1px}
 .spus.bun{color:var(--verde)}
 
 /* Cine e intrat */
@@ -54,7 +54,7 @@ h1,h2,h3{margin:0;font-weight:400;text-wrap:balance}
 /* Progresul pe materie */
 .materie .jos{display:block}
 .materie .prog{display:block;margin-top:10px;height:5px;border-radius:999px;background:var(--linie);overflow:hidden}
-.materie .prog i{display:block;height:100%;border-radius:999px;background:var(--visiniu);transform-origin:left;animation:creste .8s cubic-bezier(.16,1,.3,1) both}
+.materie .prog i{display:block;height:100%;border-radius:999px;background:var(--ton);transform-origin:left;animation:creste .8s cubic-bezier(.16,1,.3,1) both}
 .materie .prog.plin i{background:var(--verde)}
 .materie .cat{display:block;margin-top:7px;font-size:12.5px;color:var(--stins);font-variant-numeric:tabular-nums}
 .materii a .bulin{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--verde);margin-left:5px;animation:pulsa 2.4s ease-in-out infinite}
@@ -83,7 +83,7 @@ h1,h2,h3{margin:0;font-weight:400;text-wrap:balance}
 .materii a:hover{background:rgba(21,6,9,.6)}
 .materii a[aria-current="page"]{background:#fff;color:var(--cerneala);font-weight:500}
 .punct{width:7px;height:7px;border-radius:50%;flex:none;background:currentColor;opacity:.55}
-.punct.urgent{background:#E8A090;opacity:1} a[aria-current="page"] .punct.urgent,.eticheta .punct.urgent{background:var(--visiniu)}
+.punct.urgent{background:#B79BB4;opacity:1} a[aria-current="page"] .punct.urgent,.eticheta .punct.urgent{background:var(--atentie)}
 .punct.gata{background:#9CCBB4;opacity:1} a[aria-current="page"] .punct.gata,.eticheta .punct.gata{background:var(--verde)}
 .punct.asteptare{background:#A9BDE6;opacity:1} a[aria-current="page"] .punct.asteptare,.eticheta .punct.asteptare{background:var(--albastru)}
 
@@ -92,7 +92,7 @@ h1,h2,h3{margin:0;font-weight:400;text-wrap:balance}
 h2{font-family:var(--veche);font-size:30px;line-height:1.05;letter-spacing:-.01em;margin:44px 0 10px}
 .lamurire{color:var(--stins);font-size:14px;margin:6px 0 0;max-width:68ch}
 .eticheta{display:inline-flex;align-items:center;gap:7px;padding:5px 12px;border-radius:999px;font-size:13px;font-weight:500;background:var(--piatra);color:var(--cerneala);white-space:nowrap}
-.eticheta.urgent{background:var(--visiniu);color:#fff} .eticheta.urgent .punct{display:none}
+.eticheta.urgent{background:var(--atentie);color:#fff} .eticheta.urgent .punct{display:none}
 .lista{list-style:none;margin:0;padding:0}
 .lista>li{padding:16px 0;border-top:1px solid var(--linie)}
 .lista>li:first-child{border-top-color:transparent}
@@ -101,7 +101,7 @@ h2{font-family:var(--veche);font-size:30px;line-height:1.05;letter-spacing:-.01e
 .rand b{display:block;font-weight:500;font-size:16px}
 .rand small{display:block;margin-top:3px;font-size:13px;color:var(--stins);line-height:1.45}
 .cerc{width:44px;height:44px;flex:none;border-radius:50%;background:var(--piatra);display:flex;align-items:center;justify-content:center;font-family:var(--veche);font-size:20px;line-height:1;font-variant-numeric:tabular-nums}
-.cerc.aproape{background:var(--visiniu);color:#fff}
+.cerc.aproape{background:var(--atentie);color:#fff}
 .deschidere{font:400 clamp(21px,2.4vw,26px)/1.3 var(--veche);margin:14px 0 0;max-width:34em;text-wrap:pretty}
 .materia strong,.puncte strong{font-weight:500;background:linear-gradient(transparent 62%,#D5DEEF 62%)}
 .retine{background:var(--albastru);color:#fff;border-radius:16px;padding:20px 22px;margin:26px 0 0;max-width:80ch}
@@ -114,7 +114,7 @@ h2{font-family:var(--veche);font-size:30px;line-height:1.05;letter-spacing:-.01e
 .fisa .fata{font:400 24px/1.15 var(--veche)} .fisa .verso{opacity:0;font-size:14px;line-height:1.45}
 .fisa.intoarsa{background:var(--albastru);color:#fff} .fisa.intoarsa .fata{opacity:0} .fisa.intoarsa .verso{opacity:1}
 .nota-mea{display:flex;gap:8px;margin:0 0 16px} button.mic{min-height:34px;padding:0 14px;font-size:13px} button.gol-b{background:var(--piatra);color:var(--cerneala)} button.gol-b:hover{background:#E9E9E7}
-.intrebare[data-nota="1"] summary::after{content:" · am știut";color:var(--verde);font-weight:400} .intrebare[data-nota="0"] summary::after{content:" · de reluat";color:var(--visiniu);font-weight:400}
+.intrebare[data-nota="1"] summary::after{content:" · am știut";color:var(--verde);font-weight:400} .intrebare[data-nota="0"] summary::after{content:" · de reluat";color:var(--atentie);font-weight:400}
 .itest[data-dat] label{cursor:default}
 .cerc.facut{background:var(--verde);color:#fff}
 .buton{display:inline-flex;align-items:center;min-height:40px;padding:0 20px;border-radius:999px;background:var(--albastru);color:#fff;text-decoration:none;font-size:14px;font-weight:500;transition:background-color .4s cubic-bezier(.16,1,.3,1)}
@@ -132,10 +132,10 @@ h2{font-family:var(--veche);font-size:30px;line-height:1.05;letter-spacing:-.01e
 .itest label{display:flex;gap:12px;align-items:center;padding:10px 14px;border-radius:12px;background:var(--piatra);margin-top:6px;cursor:pointer;font-size:15px}
 .itest input{width:18px;height:18px;margin:0;accent-color:var(--albastru);flex:none}
 .itest label.corect,.itest label.gresit{animation:aseaza .3s cubic-bezier(.16,1,.3,1)}
-.itest label.corect{background:#DDEBE4;box-shadow:inset 0 0 0 1.5px var(--verde)} .itest label.corect span::after{content:" · corect";color:var(--verde);font-weight:500}
-.itest label.gresit{background:#F3E1DE;box-shadow:inset 0 0 0 1.5px var(--visiniu)} .itest label.gresit span::after{content:" · greșit";color:var(--visiniu);font-weight:500}
+.itest label.corect{background:#E1EBE6;box-shadow:inset 0 0 0 1.5px var(--verde)} .itest label.corect span::after{content:" · corect";color:var(--verde);font-weight:500}
+.itest label.gresit{background:#EFE8EF;box-shadow:inset 0 0 0 1.5px var(--atentie)} .itest label.gresit span::after{content:" · greșit";color:var(--atentie);font-weight:500}
 .rezultat{font-weight:500;margin:0 0 12px;min-height:1px}
-.rezultat:not(:empty){animation:aseaza .3s cubic-bezier(.16,1,.3,1)} .rezultat.bine{color:var(--verde)} .rezultat.slab{color:var(--visiniu)}
+.rezultat:not(:empty){animation:aseaza .3s cubic-bezier(.16,1,.3,1)} .rezultat.bine{color:var(--verde)} .rezultat.slab{color:var(--atentie)}
 .inainte{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:28px}
 .cerc.lat{width:auto;min-width:44px;padding:0 14px;border-radius:999px;font-size:15px;white-space:nowrap}
 .capitol{font:500 17px/1.35 var(--text);margin:26px 0 6px}
@@ -150,7 +150,7 @@ a.spre:hover{color:var(--cerneala)}
 .materie{display:flex;flex-direction:column;justify-content:space-between;gap:22px;min-height:124px;padding:18px;border-radius:16px;background:var(--piatra);text-decoration:none;color:var(--cerneala);transition:background-color .2s cubic-bezier(.16,1,.3,1)}
 .materie:hover{background:#E9E9E7}
 .materie strong{font-family:var(--veche);font-weight:400;font-size:26px;line-height:1}
-.materie .eticheta{background:var(--alb);align-self:flex-start} .materie .eticheta.urgent{background:var(--visiniu)}
+.materie .eticheta{background:var(--alb);align-self:flex-start} .materie .eticheta.urgent{background:var(--atentie)}
 .etape{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
 .etapa{padding:16px;border-radius:16px;background:var(--piatra);font-size:13px;color:var(--stins);line-height:1.45}
 .etapa i{display:block;font:400 26px/1 var(--veche);color:var(--cerneala);margin-bottom:10px}
@@ -162,7 +162,7 @@ a.spre:hover{color:var(--cerneala)}
 .nota{background:var(--piatra);border-radius:16px;padding:16px 18px;margin-top:20px;max-width:74ch;font-size:15px}
 .predare{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px}
 .predare h3{font:500 16px/1.4 var(--text)} .predare .eticheta{align-self:start;justify-self:end}
-.predare .cand{font-size:13px;color:var(--visiniu);font-weight:500;grid-column:1/-1}
+.predare .cand{font-size:13px;color:var(--atentie);font-weight:500;grid-column:1/-1}
 .predare p{grid-column:1/-1;margin:2px 0 0;color:var(--stins);font-size:14px;max-width:74ch}
 .puncte{margin:0;padding:0 0 0 20px;max-width:78ch;font-size:15px} .puncte li{margin:8px 0}
 .lipsa{display:flex;flex-wrap:wrap;gap:8px}
@@ -213,7 +213,7 @@ var D=window.PLATFORMA, AZI=new Date(); AZI.setHours(0,0,0,0);
 var LUNI=["ianuarie","februarie","martie","aprilie","mai","iunie","iulie","august","septembrie","octombrie","noiembrie","decembrie"];
 var ZILE=["duminică","luni","marți","miercuri","joi","vineri","sâmbătă"];
 var PAGINI=[["acasa","Termene și materii"],["resurse","Resurse"],["lipsuri","Ce lipsește"]];
-var PICTURI={acasa:"rau",resurse:"munti",lipsuri:"munti"};
+var PICTURI={acasa:"vrej",resurse:"vrej",lipsuri:"vrej"};
 function e(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 function leg(l){if(!l)return"";var t=l.slice(0,2),id=l.slice(2);
   if(t==="f:")return"https://drive.google.com/file/d/"+id+"/view";
