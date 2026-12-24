@@ -25,6 +25,7 @@ h1,h2,h3{margin:0;font-weight:400;text-wrap:balance}
 @keyframes apare{from{opacity:0}to{opacity:1}}
 @keyframes creste{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @keyframes pulsa{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
+@keyframes aseaza{from{transform:scale(.97);opacity:.55}to{transform:none;opacity:1}}
 
 /* Poarta de intrare */
 .poarta{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;padding:24px;background:#5A2A14 url(img/rau.jpg) center 20%/cover no-repeat;filter:none;animation:apare .5s both}
@@ -58,6 +59,8 @@ h1,h2,h3{margin:0;font-weight:400;text-wrap:balance}
 .materie .cat{display:block;margin-top:7px;font-size:12.5px;color:var(--stins);font-variant-numeric:tabular-nums}
 .materii a .bulin{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--verde);margin-left:5px;animation:pulsa 2.4s ease-in-out infinite}
 .cerc.facut{animation:pulsa .5s cubic-bezier(.16,1,.3,1) 1}
+.rand.terminat b{color:var(--stins);font-weight:400}
+.rand.terminat{opacity:.72;transition:opacity .25s} .rand.terminat:hover{opacity:1}
 
 .fundal{position:fixed;top:0;left:0;right:0;height:100vh;height:100lvh;background:#5A2A14 center 15%/cover no-repeat;filter:saturate(1.1) brightness(1.07)}
 .fundal::after{content:"";position:absolute;top:0;left:0;right:0;bottom:0;background:linear-gradient(180deg,rgba(21,6,9,.36) 0,rgba(21,6,9,.30) 300px,rgba(21,6,9,.11) 420px,rgba(21,6,9,.11) 100%)}
@@ -128,9 +131,11 @@ h2{font-family:var(--veche);font-size:30px;line-height:1.05;letter-spacing:-.01e
 .itest{border:0;margin:0 0 18px;padding:0;max-width:80ch} .itest legend{font-weight:500;padding:0;margin-bottom:8px}
 .itest label{display:flex;gap:12px;align-items:center;padding:10px 14px;border-radius:12px;background:var(--piatra);margin-top:6px;cursor:pointer;font-size:15px}
 .itest input{width:18px;height:18px;margin:0;accent-color:var(--albastru);flex:none}
+.itest label.corect,.itest label.gresit{animation:aseaza .3s cubic-bezier(.16,1,.3,1)}
 .itest label.corect{background:#DDEBE4;box-shadow:inset 0 0 0 1.5px var(--verde)} .itest label.corect span::after{content:" · corect";color:var(--verde);font-weight:500}
 .itest label.gresit{background:#F3E1DE;box-shadow:inset 0 0 0 1.5px var(--visiniu)} .itest label.gresit span::after{content:" · greșit";color:var(--visiniu);font-weight:500}
-.rezultat{font-weight:500;margin:0 0 12px;min-height:1px} .rezultat.bine{color:var(--verde)} .rezultat.slab{color:var(--visiniu)}
+.rezultat{font-weight:500;margin:0 0 12px;min-height:1px}
+.rezultat:not(:empty){animation:aseaza .3s cubic-bezier(.16,1,.3,1)} .rezultat.bine{color:var(--verde)} .rezultat.slab{color:var(--visiniu)}
 .inainte{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:28px}
 .cerc.lat{width:auto;min-width:44px;padding:0 14px;border-radius:999px;font-size:15px;white-space:nowrap}
 .capitol{font:500 17px/1.35 var(--text);margin:26px 0 6px}
@@ -243,7 +248,11 @@ function acasa(){
        '<span class="miez"><b>'+e(t.titlu)+'</b><small>'+ZILE[z.d.getDay()]+', '+z.d.getDate()+' '+LUNI[z.d.getMonth()]+' · '+peste(z.n)+'</small><small>'+e(t.detaliu)+'</small></span>'+
        (m?'<a class="spre" href="#'+m.id+'">'+e(m.scurt)+'</a>':'')+'</li>'});
   s+='</ul>';
-  s+='<h2>Materii</h2><div class="grila">';
+  var tf=0,tn=0;D.materii.forEach(function(x){var q=progresul(x);if(q){tf+=q.f;tn+=q.n}});
+  s+='<h2>Materii</h2>';
+  if(tn)s+='<p class="nota" style="margin:0 0 12px">Ai terminat <b>'+tf+'</b> din cele '+tn+' module ale anului.'+
+    (tf?'':' Nimic încă: deschide o materie și începe cu modulul 1.')+'</p>';
+  s+='<div class="grila">';
   D.materii.forEach(function(m){var pr=progresul(m);
     s+='<a class="materie" href="#'+m.id+'"><strong>'+e(m.scurt)+'</strong><span class="jos">'+eticheta(m.stare)+
        (pr?'<span class="prog'+(pr.f===pr.n?' plin':'')+'" data-prog="'+m.id+'"><i style="width:'+Math.round(100*pr.f/pr.n)+'%"></i></span><span class="cat">'+pr.f+' din '+pr.n+' module'+(pr.f===pr.n?' · terminată':'')+'</span>':'')+'</span></a>'});
@@ -284,7 +293,7 @@ function listaModule(m){
   s+='<p class="nota" style="margin:0 0 6px">'+e(m.materie.sursa)+'</p>';
   s+='<div class="mers"><div class="bara-mers"><span style="width:'+Math.round(100*f/c.length)+'%"></span></div><span>'+f+' din '+c.length+' module terminate</span>'+
      '<a class="buton" href="#'+m.id+'-m'+((urm<0?0:urm)+1)+'">'+(f===0?'Începe cu modulul 1':urm<0?'Reia de la început':'Continuă cu modulul '+(urm+1))+'</a></div><ul class="lista">';
-  c.forEach(function(x,k){s+='<li><a class="rand" style="text-decoration:none;color:inherit" href="#'+m.id+'-m'+(k+1)+'"><span class="cerc'+(gata(m,k)?' facut':'')+'">'+(k+1)+'</span><span class="miez"><b>'+e(fn(x.titlu))+'</b><small>'+x.puncte.length+' idei · '+(x.intrebari?x.intrebari.length:0)+' întrebări de verificare · test cu '+(x.test?x.test.length:0)+' întrebări'+(scor(m,k)?' · cel mai bun scor: '+scor(m,k):'')+(gata(m,k)?' · terminat':'')+'</small></span>'+SAGEATA+'</a></li>'});
+  c.forEach(function(x,k){s+='<li><a class="rand'+(gata(m,k)?' terminat':'')+'" style="text-decoration:none;color:inherit" href="#'+m.id+'-m'+(k+1)+'"><span class="cerc'+(gata(m,k)?' facut':'')+'">'+(k+1)+'</span><span class="miez"><b>'+e(fn(x.titlu))+'</b><small>'+x.puncte.length+' idei · '+(x.intrebari?x.intrebari.length:0)+' întrebări de verificare · test cu '+(x.test?x.test.length:0)+' întrebări'+(scor(m,k)?' · cel mai bun scor: '+scor(m,k):'')+(gata(m,k)?' · terminat':'')+'</small></span>'+SAGEATA+'</a></li>'});
   s+='</ul><p style="margin:14px 0 0"><a class="buton gol-b" href="#'+m.id+'-test">Testul întregii materii</a></p>';
   return s;
 }
